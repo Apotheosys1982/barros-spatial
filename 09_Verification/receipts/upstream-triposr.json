@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-07T04:55:30.532879+00:00",
+  "scope": "Public metadata only",
+  "repository": {
+    "method": "GET https://api.github.com/repos/VAST-AI-Research/TripoSR/commits/main",
+    "commit": "107cefdc244c39106fa830359024f6a2f1c78871"
+  },
+  "mps_pull_request": {
+    "method": "GET https://api.github.com/repos/VAST-AI-Research/TripoSR/pulls/155",
+    "state": "open",
+    "merged": false
+  },
+  "metadata_receipts": [
+    "upstream-repository-metadata.json",
+    "upstream-model-metadata.json",
+    "upstream-wheel-metadata.json"
+  ]
+}

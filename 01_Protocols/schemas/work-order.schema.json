@@ -1,0 +1,236 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:barros:spatial:work-order:1",
+  "title": "work-order",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "enum": [
+        1
+      ]
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{1,79}$"
+    },
+    "revision": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "issuing_authority": {
+      "type": "string",
+      "minLength": 1
+    },
+    "assigned_engine": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{1,79}$"
+    },
+    "objective": {
+      "type": "string",
+      "minLength": 1
+    },
+    "authorized_scope": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1,
+      "uniqueItems": false
+    },
+    "required_inputs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0,
+      "uniqueItems": false
+    },
+    "source_authority": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1,
+      "uniqueItems": false
+    },
+    "dependencies": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0,
+      "uniqueItems": false
+    },
+    "implementation_stages": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1,
+      "uniqueItems": false
+    },
+    "resource_constraints": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1,
+      "uniqueItems": false
+    },
+    "acceptance_criteria": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1,
+      "uniqueItems": false
+    },
+    "deliverables": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1,
+      "uniqueItems": false
+    },
+    "verification_procedures": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1,
+      "uniqueItems": false
+    },
+    "release_authorization": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "scope_approval": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "state": {
+      "enum": [
+        "draft",
+        "authorized",
+        "in_progress",
+        "blocked",
+        "verification_pending",
+        "rejected",
+        "passed",
+        "released",
+        "archived"
+      ]
+    },
+    "history": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "timestamp": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "from": {
+            "enum": [
+              "draft",
+              "authorized",
+              "in_progress",
+              "blocked",
+              "verification_pending",
+              "rejected",
+              "passed",
+              "released",
+              "archived"
+            ]
+          },
+          "to": {
+            "enum": [
+              "draft",
+              "authorized",
+              "in_progress",
+              "blocked",
+              "verification_pending",
+              "rejected",
+              "passed",
+              "released",
+              "archived"
+            ]
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "sha256": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                }
+              },
+              "required": [
+                "path",
+                "sha256"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "timestamp",
+          "from",
+          "to",
+          "reason",
+          "evidence"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0,
+      "uniqueItems": false
+    }
+  },
+  "required": [
+    "schema_version",
+    "id",
+    "revision",
+    "issuing_authority",
+    "assigned_engine",
+    "objective",
+    "authorized_scope",
+    "required_inputs",
+    "source_authority",
+    "dependencies",
+    "implementation_stages",
+    "resource_constraints",
+    "acceptance_criteria",
+    "deliverables",
+    "verification_procedures",
+    "release_authorization",
+    "scope_approval",
+    "state",
+    "history"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>TERMINUS Spatial rendering qualification</title>
+<style>
+  body { background: #18202d; color: #f4f6f8; font: 16px system-ui; }
+  canvas { display: block; }
+</style>
+<h1>Rendering qualification</h1>
+<canvas id="frame" width="256" height="256" aria-label="Indexed cuboid rendered by WebGL2"></canvas>
+<pre id="receipt"></pre>
+<script>
+"use strict";
+
+const canvas = document.getElementById("frame");
+const output = document.getElementById("receipt");
+const vertices = new Float32Array([
+  -.38,-.32,.28, .38,-.32,.28, .38,.32,.28, -.38,.32,.28,
+   .38,-.32,-.28, -.38,-.32,-.28, -.38,.32,-.28, .38,.32,-.28
+]);
+const indices = new Uint16Array([
+  0,1,2, 0,2,3, 1,4,7, 1,7,2, 4,5,6, 4,6,7,
+  5,0,3, 5,3,6, 3,2,7, 3,7,6, 5,4,1, 5,1,0
+]);
+const colours = [
+  [52,175,204], [48,106,160], [196,102,65],
+  [61,115,142], [129,218,223], [27,49,75]
+];
+const background = [14,23,37];
+
+function probe(target, name) {
+  const started = performance.now();
+  const gl = target.getContext(name, {
+    alpha: false, antialias: false, depth: true, preserveDrawingBuffer: true,
+    failIfMajorPerformanceCaveat: true
+  });
+  if (!gl) throw new Error(name + " context unavailable");
+  const modern = name === "webgl2";
+  const header = modern ? "#version 300 es\n" : "";
+  function compile(type, source) {
+    const shader = gl.createShader(type);
+    gl.shaderSource(shader, header + source);
+    gl.compileShader(shader);
+    if (!gl.getShaderParameter(shader, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(shader));
+    return shader;
+  }
+  const program = gl.createProgram();
+  gl.attachShader(program, compile(gl.VERTEX_SHADER, `
+    ${modern ? "in" : "attribute"} vec3 position;
+    uniform mat3 rotation;
+    void main() {
+      vec3 point = rotation * position;
+      gl_Position = vec4(point.xy, -point.z, 1.0);
+    }`));
+  gl.attachShader(program, compile(gl.FRAGMENT_SHADER, `
+    precision mediump float;
+    uniform vec3 faceColour;
+    ${modern ? "out vec4 fragment;" : ""}
+    void main() { ${modern ? "fragment" : "gl_FragColor"} = vec4(faceColour, 1.0); }`));
+  gl.linkProgram(program);
+  if (!gl.getProgramParameter(program, gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(program));
+  gl.useProgram(program);
+
+  function buffer(target, data) {
+    gl.bindBuffer(target, gl.createBuffer());
+    gl.bufferData(target, data, gl.STATIC_DRAW);
+  }
+  buffer(gl.ARRAY_BUFFER, vertices);
+  const attribute = gl.getAttribLocation(program, "position");
+  gl.enableVertexAttribArray(attribute);
+  gl.vertexAttribPointer(attribute, 3, gl.FLOAT, false, 0, 0);
+  buffer(gl.ELEMENT_ARRAY_BUFFER, indices);
+  const uniform = gl.getUniformLocation(program, "faceColour");
+  const rotation = gl.getUniformLocation(program, "rotation");
+  gl.viewport(0, 0, target.width, target.height);
+  gl.clearColor(...background.map(value => value / 255), 1);
+
+  function draw(face) {
+    gl.uniform3fv(uniform, colours[face].map(value => value / 255));
+    gl.drawElements(gl.TRIANGLES, 6, gl.UNSIGNED_SHORT, face * 12);
+  }
+  function pixels(x, y, width, height) {
+    const data = new Uint8Array(width * height * 4);
+    gl.readPixels(x, y, width, height, gl.RGBA, gl.UNSIGNED_BYTE, data);
+    return data;
+  }
+
+  // Draw the near face first and the far face second. Depth testing must preserve the near face.
+  gl.uniformMatrix3fv(rotation, false, [1,0,0, 0,1,0, 0,0,1]);
+  gl.enable(gl.DEPTH_TEST);
+  gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
+  draw(0);
+  draw(2);
+  const depthOn = Array.from(pixels(128,128,1,1));
+  gl.disable(gl.DEPTH_TEST);
+  draw(2);
+  const depthOff = Array.from(pixels(128,128,1,1));
+
+  const a = -.60, b = .43;
+  const c = Math.cos(a), s = Math.sin(a), d = Math.cos(b), t = Math.sin(b);
+  gl.uniformMatrix3fv(rotation, false, [c,t*s,-d*s, 0,d,t, s,-t*c,d*c]);
+  gl.enable(gl.DEPTH_TEST);
+  gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
+  for (let face = 0; face < colours.length; face++) draw(face);
+  const all = pixels(0,0,target.width,target.height);
+  const histogram = {};
+  for (let i = 0; i < all.length; i += 4) {
+    const key = all.slice(i,i+4).join(",");
+    histogram[key] = (histogram[key] ?? 0) + 1;
+  }
+  const debug = gl.getExtension("WEBGL_debug_renderer_info");
+  return {
+    context: name, api: gl.getParameter(gl.VERSION), shadingLanguage: gl.getParameter(gl.SHADING_LANGUAGE_VERSION),
+    vendor: debug ? gl.getParameter(debug.UNMASKED_VENDOR_WEBGL) : null,
+    renderer: debug ? gl.getParameter(debug.UNMASKED_RENDERER_WEBGL) : null,
+    contextAttributes: gl.getContextAttributes(), shaderProgramLinked: true,
+    width: target.width, height: target.height, triangles: indices.length / 3,
+    depthOn, depthOff, histogram, glError: gl.getError(),
+    durationMs: performance.now() - started
+  };
+}
+
+const results = [];
+let png = null;
+for (const name of ["webgl2", "webgl"]) {
+  const target = name === "webgl2" ? canvas : document.createElement("canvas");
+  target.width = target.height = 256;
+  try {
+    results.push(probe(target, name));
+    if (name === "webgl2") png = target.toDataURL("image/png").split(",")[1];
+  } catch (error) {
+    results.push({context: name, error: error.message});
+  }
+}
+output.textContent = JSON.stringify({results, png});
+</script>
+</html>

@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "engines": {
+    "AssetForge": {
+      "status": "research",
+      "mission": "Neural reconstruction and source ingestion",
+      "contract": "05_Experiments/AF-EXP-001.md",
+      "qualified_capabilities": []
+    },
+    "GeometryForge": {
+      "status": "qualified_substrate",
+      "mission": "Procedural geometry, topology, dimensions, component separation, Boolean operations and optimization",
+      "contract": "08_EngineeringKnowledge/mesh-inspection.md",
+      "qualified_capabilities": [
+        "geometry.obj-inspect"
+      ]
+    },
+    "MaterialForge": {
+      "status": "defined",
+      "mission": "PBR, UVs, texture processing and surface integrity",
+      "contract": null,
+      "qualified_capabilities": []
+    },
+    "RigForge": {
+      "status": "defined",
+      "mission": "Articulations, skeletal hierarchies, constraints and animation",
+      "contract": null,
+      "qualified_capabilities": []
+    },
+    "RenderForge": {
+      "status": "qualified_substrate",
+      "mission": "Cameras, lights, shaders, scenes and render inspection",
+      "contract": "08_EngineeringKnowledge/rendering.md",
+      "qualified_capabilities": [
+        "render.webgl"
+      ]
+    },
+    "SimulationForge": {
+      "status": "defined",
+      "mission": "Computational systems, physics, rules and environments",
+      "contract": null,
+      "qualified_capabilities": []
+    },
+    "VectorForge": {
+      "status": "defined",
+      "mission": "Semantic SVG layers, geometry and editable vectors",
+      "contract": null,
+      "qualified_capabilities": []
+    },
+    "BrowserForge": {
+      "status": "qualified_substrate",
+      "mission": "Portable runtime, WebGL execution, glTF loading and interaction",
+      "contract": "08_EngineeringKnowledge/rendering.md",
+      "qualified_capabilities": [
+        "browser.chrome-headless"
+      ]
+    },
+    "VerificationForge": {
+      "status": "qualified_substrate",
+      "mission": "Independent verification of contracts, geometry, rendering and runtime",
+      "contract": "01_Protocols/verification.md",
+      "qualified_capabilities": [
+        "verification.contracts",
+        "render.webgl"
+      ]
+    },
+    "BlackBox": {
+      "status": "qualified_substrate",
+      "mission": "Chronological execution evidence, decisions, recovery and reporting",
+      "contract": "12_BlackBox/README.md",
+      "qualified_capabilities": [
+        "operations.resume"
+      ]
+    }
+  }
+}

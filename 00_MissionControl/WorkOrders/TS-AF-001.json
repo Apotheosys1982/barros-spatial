@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "TS-AF-001",
+  "revision": "1.0.0",
+  "issuing_authority": "BARROS Mission Control",
+  "assigned_engine": "AssetForge",
+  "objective": "Qualify the TripoSR-to-browser production pathway for one approved reference object",
+  "authorized_scope": [
+    "Proposed scope: single approved reference image to geometry, refinement, portable runtime and measured evaluation"
+  ],
+  "required_inputs": [
+    "Approved visual package and signed-off criteria",
+    "Specific approvals for dependencies, checkpoint download and substantive inference"
+  ],
+  "source_authority": [
+    "Mission Control-approved frozen Visual Authority Package",
+    "Applicable scientific and quantitative sources"
+  ],
+  "dependencies": [
+    "Pinned arm64 Python and PyTorch",
+    "Pinned CPU marching-cubes implementation",
+    "Approved model revision and weights",
+    "Three.js and Chrome"
+  ],
+  "implementation_stages": [
+    "Intake",
+    "Raw inference",
+    "Independent mesh inspection",
+    "Geometry refinement",
+    "Material refinement",
+    "Three.js",
+    "Comparative rendering",
+    "Resource and fidelity"
+  ],
+  "resource_constraints": [
+    "Serial work on 8 GiB host; stop thresholds to be confirmed before execution",
+    "Weight and storage budget approval"
+  ],
+  "acceptance_criteria": [
+    "Verified source lineage",
+    "Mesh and visual criteria accepted",
+    "Runs in reference Chrome with declared interaction",
+    "Approved resource limits observed"
+  ],
+  "deliverables": [
+    "Editable mesh sources",
+    "GLB and portable browser package",
+    "Comparison images and independent receipts"
+  ],
+  "verification_procedures": [
+    "Compare raw and refined mesh",
+    "Validate schema, dimensions and viewer interaction",
+    "Measure runtime resources and fidelity"
+  ],
+  "release_authorization": null,
+  "scope_approval": null,
+  "state": "draft",
+  "history": []
+}

@@ -1,0 +1,114 @@
+[
+  {
+    "repo": "VAST-AI-Research/TripoSR",
+    "name": "VAST-AI-Research/TripoSR",
+    "license": "MIT",
+    "archived": false,
+    "branch": "main",
+    "server_status": 0
+  },
+  {
+    "repo": "ZimengXiong/Hunyuan3D-Swift",
+    "name": "ZimengXiong/Hunyuan3D-Swift",
+    "license": "MIT",
+    "archived": false,
+    "branch": "main",
+    "server_status": 0
+  },
+  {
+    "repo": "ZimengXiong/Modelr",
+    "name": "ZimengXiong/Modelr",
+    "license": "MIT",
+    "archived": false,
+    "branch": "main",
+    "server_status": 0
+  },
+  {
+    "repo": "crafter-station/local3d",
+    "name": "crafter-station/local3d",
+    "license": "MIT",
+    "archived": false,
+    "branch": "main",
+    "server_status": 0
+  },
+  {
+    "repo": "Stability-AI/stable-fast-3d",
+    "name": "Stability-AI/stable-fast-3d",
+    "license": "NOASSERTION",
+    "archived": false,
+    "branch": "main",
+    "server_status": 0
+  },
+  {
+    "repo": "DreamTechAI/VecShape",
+    "name": "DreamTechAI/VecShape",
+    "license": "MIT",
+    "archived": false,
+    "branch": "main",
+    "server_status": 0
+  },
+  {
+    "repo": "DreamTechAI/Direct3D-V3",
+    "name": "DreamTechAI/Direct3D-V3",
+    "license": "MIT",
+    "archived": false,
+    "branch": "main",
+    "server_status": 0
+  },
+  {
+    "repo": "Tencent-Hunyuan/Hunyuan3D-2",
+    "name": "Tencent-Hunyuan/Hunyuan3D-2",
+    "license": "NOASSERTION",
+    "archived": false,
+    "branch": "main",
+    "server_status": 0
+  },
+  {
+    "repo": "microsoft/TRELLIS",
+    "name": "microsoft/TRELLIS",
+    "license": "MIT",
+    "archived": false,
+    "branch": "main",
+    "server_status": 0
+  },
+  {
+    "repo": "microsoft/TRELLIS.2",
+    "name": "microsoft/TRELLIS.2",
+    "license": "MIT",
+    "archived": false,
+    "branch": "main",
+    "server_status": 0
+  },
+  {
+    "repo": "elalish/manifold",
+    "name": "elalish/manifold",
+    "license": "Apache-2.0",
+    "archived": false,
+    "branch": "master",
+    "server_status": 0
+  },
+  {
+    "repo": "mrdoob/three.js",
+    "name": "mrdoob/three.js",
+    "license": "MIT",
+    "archived": false,
+    "branch": "dev",
+    "server_status": 0
+  },
+  {
+    "repo": "mikedh/trimesh",
+    "name": "mikedh/trimesh",
+    "license": "MIT",
+    "archived": false,
+    "branch": "main",
+    "server_status": 0
+  },
+  {
+    "repo": "tatsy/torchmcubes",
+    "name": "tatsy/torchmcubes",
+    "license": "MPL-2.0",
+    "archived": false,
+    "branch": "main",
+    "server_status": 0
+  }
+]

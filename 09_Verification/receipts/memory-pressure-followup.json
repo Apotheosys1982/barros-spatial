@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-12-07T04:55:30.532879+00:00",
+  "work_order_id": "TS-BOOT-001",
+  "operations": [
+    {
+      "method": "sysctl kern.memorystatus_vm_pressure_level",
+      "observed": "kern.memorystatus_vm_pressure_level: 1"
+    },
+    {
+      "method": "memory_pressure -Q",
+      "observed": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 61%"
+    }
+  ]
+}

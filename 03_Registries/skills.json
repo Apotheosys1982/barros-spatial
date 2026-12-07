@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "skills": [
+    {
+      "name": "barros-spatial",
+      "version": "1.0.0",
+      "path": ".agents/skills/barros-spatial/SKILL.md",
+      "authored": true,
+      "registered": "repository-native",
+      "discoverable": true,
+      "invoked": true,
+      "independently_verified_capability": "Transcript-free recovery using persisted checkpoint; fresh bounded Codex turn",
+      "evidence": "09_Verification/receipts/codex-recovery.json",
+      "final_checkpoint_evidence": "09_Verification/receipts/codex-recovery-final.json"
+    }
+  ]
+}

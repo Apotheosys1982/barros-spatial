@@ -1,0 +1,139 @@
+{
+  "timestamp": "2026-12-07T04:44:51.956672+00:00",
+  "work_order_id": "TS-BOOT-001",
+  "environment": "ComputeNode-001",
+  "operation": "Local Chrome indexed rendering qualification",
+  "input_references": [
+    "04_Engines/RenderForge/probe.html"
+  ],
+  "artifacts": [
+    "09_Verification/receipts/webgl.png"
+  ],
+  "status": "passed",
+  "checks": [
+    "WebGL and WebGL2 contexts",
+    "GLSL compile and link",
+    "indexed cuboid draw",
+    "depth on/off reference pixels",
+    "full framebuffer histogram",
+    "Chrome PNG capture"
+  ],
+  "errors": [],
+  "resources_before": {
+    "vm_stat": "Mach Virtual Memory Statistics: (page size of 16384 bytes)\nPages free:                                     8345.\nPages active:                                 158550.\nPages inactive:                               155881.\nPages speculative:                              2124.\nPages throttled:                                   0.\nPages wired down:                             110681.\nPages purgeable:                                3807.\n\"Translation faults\":                     2734847657.\nPages copy-on-write:                        35317129.\nPages zero filled:                        1991890171.\nPages reactivated:                         744938384.\nPages purged:                               84493280.\nFile-backed pages:                            116542.\nAnonymous pages:                              200013.\nPages stored in compressor:                   277305.\nPages occupied by compressor:                  58801.\nDecompressions:                            777785328.\nCompressions:                              856890442.\nPageins:                                   206709329.\nPageouts:                                    3213708.\nSwapins:                                    12733492.\nSwapouts:                                   14489048.",
+    "sysctl vm.swapusage": "vm.swapusage: total = 2048.00M  used = 1113.62M  free = 934.38M  (encrypted)",
+    "memory_pressure": "The system has 8589934592 (524288 pages with a page size of 16384).\n\nStats: \nPages free: 8282 \nPages purgeable: 3807 \nPages purged: 84493280 \n\nSwap I/O:\nSwapins: 12733492 \nSwapouts: 14489048 \n\nPage Q counts:\nPages active: 158544 \nPages inactive: 155877 \nPages speculative: 2130 \nPages throttled: 0 \nPages wired down: 110681 \n\nCompressor Stats:\nPages used by compressor: 58801 \nPages decompressed: 777785328 \nPages compressed: 856890442 \n\nFile I/O:\nPageins: 206709333 \nPageouts: 3213708 \n\nSystem-wide memory free percentage: 65%",
+    "df -h .": "Filesystem      Size    Used   Avail Capacity iused ifree %iused  Mounted on\n/dev/disk3s5   228Gi   188Gi    16Gi    93%    1.8M  171M    1%   /System/Volumes/Data"
+  },
+  "browser": "Google Chrome 158.0.8127.108",
+  "method": "Chrome CLI --dump-dom with a temporary user profile and file URL",
+  "flags": [
+    "--headless",
+    "--dump-dom",
+    "--no-first-run",
+    "--no-default-browser-check",
+    "--disable-background-networking",
+    "--disable-component-update",
+    "--disable-sync",
+    "--disable-software-rasterizer",
+    "--no-proxy-server"
+  ],
+  "chrome_exit_code": 0,
+  "stderr": "[41160:10639500:1206/204453.364700:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670\n[41160:10639534:1206/204453.365090:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670\n[41160:10639500:1206/204453.366498:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670\n[41160:10639534:1206/204453.366566:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670\n[41160:10639500:1206/204453.366660:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670\n[41160:10639534:1206/204453.366721:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670\n[41160:10639500:1206/204453.397726:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670\n[41160:10639534:1206/204453.397782:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670\nTrying to load the allocator multiple times. This is *not* supported.\n[41160:10639500:1206/204454.695127:ERROR:gpu/command_buffer/service/shared_image/shared_image_manager.cc:376] SharedImageManager::ProduceOverlay: Trying to Produce a Overlay representation from a non-existent mailbox.\n[41160:10639500:1206/204454.695137:ERROR:components/viz/service/display_embedder/skia_output_device_buffer_queue.cc:258] Invalid mailbox.\n[41160:10639500:1206/204454.695139:ERROR:gpu/command_buffer/service/shared_image/shared_image_manager.cc:376] SharedImageManager::ProduceOverlay: Trying to Produce a Overlay representation from a non-existent mailbox.\n[41160:10639500:1206/204454.695141:ERROR:components/viz/service/display_embedder/skia_output_device_buffer_queue.cc:258] Invalid mailbox.\n[41160:10639500:1206/204454.695216:ERROR:gpu/command_buffer/service/shared_image/shared_image_manager.cc:376] SharedImageManager::ProduceOverlay: Trying to Produce a Overlay representation from a non-existent mailbox.\n[41160:10639500:1206/204454.695222:ERROR:components/viz/service/display_embedder/skia_output_device_buffer_queue.cc:258] Invalid mailbox.\n[41160:10639500:1206/204454.695224:ERROR:gpu/command_buffer/service/shared_image/shared_image_manager.cc:376] SharedImageManager::ProduceOverlay: Trying to Produce a Overlay representation from a non-existent mailbox.\n[41160:10639500:1206/204454.695225:ERROR:components/viz/service/display_embedder/skia_output_device_buffer_queue.cc:258] Invalid mailbox.\n[41160:10639500:1206/204454.695227:ERROR:gpu/command_buffer/service/shared_image/shared_image_manager.cc:376] SharedImageManager::ProduceOverlay: Trying to Produce a Overlay representation from a non-existent mailbox.\n[41160:10639500:1206/204454.695228:ERROR:components/viz/service/display_embedder/skia_output_device_buffer_queue.cc:258] Invalid mailbox.\n        2.52 real         0.84 user         0.73 sys\n           199540736  maximum resident set size\n                   0  average shared memory size\n                   0  average unshared data size\n                   0  average unshared stack size\n               63770  page reclaims\n               10762  page faults\n                   0  swaps\n                   0  block input operations\n                   0  block output operations\n                  51  messages sent\n                  60  messages received\n                  11  signals received\n                1312  voluntary context switches\n               28956  involuntary context switches\n          3695301089  instructions retired\n          1839087149  cycles elapsed\n            56362544  peak memory footprint\n",
+  "chrome_reported_max_rss_bytes": 199540736,
+  "observed": [
+    {
+      "context": "webgl2",
+      "api": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "shadingLanguage": "WebGL GLSL ES 3.00 (OpenGL ES GLSL ES 3.0 Chromium)",
+      "vendor": "Google Inc. (Apple)",
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+      "contextAttributes": {
+        "alpha": false,
+        "antialias": false,
+        "depth": true,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": true,
+        "powerPreference": "default",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": true,
+        "stencil": false,
+        "xrCompatible": false
+      },
+      "shaderProgramLinked": true,
+      "width": 256,
+      "height": 256,
+      "triangles": 12,
+      "depthOn": [
+        52,
+        175,
+        204,
+        255
+      ],
+      "depthOff": [
+        196,
+        102,
+        65,
+        255
+      ],
+      "histogram": {
+        "14,23,37,255": 53698,
+        "52,175,204,255": 5957,
+        "48,106,160,255": 2979,
+        "129,218,223,255": 2902
+      },
+      "glError": 0,
+      "durationMs": 745
+    },
+    {
+      "context": "webgl",
+      "api": "WebGL 1.0 (OpenGL ES 2.0 Chromium)",
+      "shadingLanguage": "WebGL GLSL ES 1.0 (OpenGL ES GLSL ES 1.0 Chromium)",
+      "vendor": "Google Inc. (Apple)",
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+      "contextAttributes": {
+        "alpha": false,
+        "antialias": false,
+        "depth": true,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": true,
+        "powerPreference": "default",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": true,
+        "stencil": false,
+        "xrCompatible": false
+      },
+      "shaderProgramLinked": true,
+      "width": 256,
+      "height": 256,
+      "triangles": 12,
+      "depthOn": [
+        52,
+        175,
+        204,
+        255
+      ],
+      "depthOff": [
+        196,
+        102,
+        65,
+        255
+      ],
+      "histogram": {
+        "14,23,37,255": 53698,
+        "52,175,204,255": 5957,
+        "48,106,160,255": 2979,
+        "129,218,223,255": 2902
+      },
+      "glError": 0,
+      "durationMs": 23.399999976158142
+    }
+  ],
+  "duration_seconds": 3.04,
+  "resources_after": {
+    "vm_stat": "Mach Virtual Memory Statistics: (page size of 16384 bytes)\nPages free:                                    29894.\nPages active:                                 136625.\nPages inactive:                               129779.\nPages speculative:                              6523.\nPages throttled:                                   0.\nPages wired down:                             116670.\nPages purgeable:                                 441.\n\"Translation faults\":                     2734965618.\nPages copy-on-write:                        35321756.\nPages zero filled:                        1991922735.\nPages reactivated:                         744998464.\nPages purged:                               84493558.\nFile-backed pages:                            124476.\nAnonymous pages:                              148451.\nPages stored in compressor:                   315037.\nPages occupied by compressor:                  75247.\nDecompressions:                            777790353.\nCompressions:                              856934418.\nPageins:                                   206726125.\nPageouts:                                    3213715.\nSwapins:                                    12733515.\nSwapouts:                                   14489048.",
+    "sysctl vm.swapusage": "vm.swapusage: total = 2048.00M  used = 1113.62M  free = 934.38M  (encrypted)",
+    "memory_pressure": "The system has 8589934592 (524288 pages with a page size of 16384).\n\nStats: \nPages free: 29824 \nPages purgeable: 441 \nPages purged: 84493558 \n\nSwap I/O:\nSwapins: 12733515 \nSwapouts: 14489048 \n\nPage Q counts:\nPages active: 136626 \nPages inactive: 129779 \nPages speculative: 6523 \nPages throttled: 0 \nPages wired down: 116670 \n\nCompressor Stats:\nPages used by compressor: 75247 \nPages decompressed: 777790357 \nPages compressed: 856934418 \n\nFile I/O:\nPageins: 206726127 \nPageouts: 3213715 \n\nSystem-wide memory free percentage: 61%",
+    "df -h .": "Filesystem      Size    Used   Avail Capacity iused ifree %iused  Mounted on\n/dev/disk3s5   228Gi   188Gi    16Gi    93%    1.8M  171M    1%   /System/Volumes/Data"
+  }
+}

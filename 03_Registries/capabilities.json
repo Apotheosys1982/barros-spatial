@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "capabilities": {
+    "render.webgl": {
+      "engine": "RenderForge",
+      "version": "1.0.0",
+      "contract": "08_EngineeringKnowledge/rendering.md",
+      "receipt": "09_Verification/receipts/render-qualification.json",
+      "verified_scope": "Chrome WebGL1/2 shaders, indexed geometry, depth and framebuffer"
+    },
+    "browser.chrome-headless": {
+      "engine": "BrowserForge",
+      "version": "1.0.0",
+      "contract": "08_EngineeringKnowledge/rendering.md",
+      "receipt": "09_Verification/receipts/render-qualification.json",
+      "verified_scope": "Isolated Chrome file-URL execution and inspected Metal evidence"
+    },
+    "geometry.obj-inspect": {
+      "engine": "GeometryForge",
+      "version": "1.0.0",
+      "contract": "08_EngineeringKnowledge/mesh-inspection.md",
+      "receipt": "09_Verification/receipts/bootstrap-verification.json",
+      "verified_scope": "Triangular OBJ analysis verified with analytic and negative fixtures"
+    },
+    "verification.contracts": {
+      "engine": "VerificationForge",
+      "version": "1.0.0",
+      "contract": "01_Protocols/verification.md",
+      "receipt": "09_Verification/receipts/bootstrap-verification.json",
+      "verified_scope": "Local contract validation and negative cases"
+    },
+    "operations.resume": {
+      "engine": "BlackBox",
+      "version": "1.0.0",
+      "contract": "12_BlackBox/README.md",
+      "receipt": "09_Verification/receipts/codex-recovery.json",
+      "verified_scope": "Fresh Codex recovery and matching repository checkpoint"
+    }
+  }
+}

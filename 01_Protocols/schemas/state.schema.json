@@ -1,0 +1,166 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:barros:spatial:state:1",
+  "title": "state",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "enum": [
+        1
+      ]
+    },
+    "laboratory_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "node": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{1,79}$"
+    },
+    "active_work_orders": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{1,79}$"
+          },
+          "file": {
+            "type": "string",
+            "minLength": 1
+          },
+          "state": {
+            "enum": [
+              "draft",
+              "authorized",
+              "in_progress",
+              "blocked",
+              "verification_pending",
+              "rejected",
+              "passed",
+              "released",
+              "archived"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "file",
+          "state"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1,
+      "uniqueItems": false
+    },
+    "experiment_registry": {
+      "type": "string",
+      "minLength": 1
+    },
+    "available_engines": {
+      "type": "string",
+      "minLength": 1
+    },
+    "verified_capabilities": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{1,79}$"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "pending_operations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0,
+      "uniqueItems": false
+    },
+    "blocked_operations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0,
+      "uniqueItems": false
+    },
+    "dependency_versions": {
+      "type": "object"
+    },
+    "last_verified_execution": {
+      "type": "string",
+      "minLength": 1
+    },
+    "next_authorized_action": {
+      "type": "string",
+      "minLength": 1
+    },
+    "outstanding_approval_requirements": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0,
+      "uniqueItems": false
+    },
+    "resume_check": {
+      "type": "string",
+      "minLength": 1
+    },
+    "last_completed_work_order": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{1,79}$"
+        },
+        "file": {
+          "type": "string",
+          "minLength": 1
+        },
+        "state": {
+          "enum": [
+            "draft",
+            "authorized",
+            "in_progress",
+            "blocked",
+            "verification_pending",
+            "rejected",
+            "passed",
+            "released",
+            "archived"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "file",
+        "state"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schema_version",
+    "laboratory_version",
+    "node",
+    "active_work_orders",
+    "experiment_registry",
+    "available_engines",
+    "verified_capabilities",
+    "pending_operations",
+    "blocked_operations",
+    "dependency_versions",
+    "last_verified_execution",
+    "next_authorized_action",
+    "outstanding_approval_requirements",
+    "resume_check"
+  ],
+  "additionalProperties": false
+}

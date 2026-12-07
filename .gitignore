@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+.venv/
+node_modules/
+*.ckpt
+*.safetensors
+.env*
+/10_Releases/*.zip
+/10_Releases/*.zip.sha256
+/00_MissionControl/WorkOrders/.transition.lock
+/10_Releases/*-verification.json

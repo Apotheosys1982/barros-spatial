@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-07T04:54:47.279687+00:00",
+  "work_order_id": "TS-BOOT-001",
+  "work_order_revision": "1.0.0",
+  "environment": "ComputeNode-001",
+  "operation": "Bootstrap contract and evidence verification",
+  "method": "python3 09_Verification/acceptance.py",
+  "input_references": [
+    "01_Protocols/schemas",
+    "09_Verification/fixtures",
+    "12_BlackBox/state.json"
+  ],
+  "artifacts": [],
+  "observed_results": [
+    "Controlled fixtures and independent recorded execution checks"
+  ],
+  "errors": [],
+  "corrective_actions": [],
+  "status": "passed",
+  "checks": [
+    "8 JSON Schemas conform to Draft 2020-12",
+    "Checkpoint, work orders, referenced digests, receipts and BlackBox journal validate",
+    "SpatialICS YAML, declared image, digests, component ID and synthetic approval verified",
+    "SpatialICS rejects a corrupted file, invalid image, duplicate YAML key, mismatched revision and nonlocal path",
+    "Work-order state machine accepts scoped approval and matching receipts, rejects skipped gates and wrong approvals",
+    "BlackBox accepts a validated record, rejects out-of-order timestamp and preserves journal bytes",
+    "Analytic 1\u00d72\u00d73 cuboid measures 6 m\u00b3, missing face has three boundary edges, invalid OBJ index is rejected",
+    "ZIP manifest verifies controlled bytes and rejects a tampered entry",
+    "All engine, capability and experiment identities reconcile with the directive and evidence references",
+    "Hardware WebGL1/WebGL2 receipts and the clean-session skill invocation verified"
+  ],
+  "next_authorized_action": "Review verification and create the local initialization tag."
+}

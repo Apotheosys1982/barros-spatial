@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-12-07T04:50:28.028529+00:00",
+  "status": "passed",
+  "methods": [
+    "Codex app-server skills/list over stdio",
+    "codex -a never exec --ephemeral --ignore-user-config -s read-only --json"
+  ],
+  "errors": [],
+  "skill": {
+    "name": "barros-spatial",
+    "scope": "repo",
+    "enabled": true,
+    "path": ".agents/skills/barros-spatial/SKILL.md"
+  },
+  "codex_exit": 0,
+  "fresh_thread_started": true,
+  "checkpoint_command_observed": true,
+  "skill_read_observed": true,
+  "recovered": {
+    "skill_file": ".agents/skills/barros-spatial/SKILL.md",
+    "resume_check": "render-receipt-metal-a18p-256",
+    "laboratory_version": "1.0.0",
+    "active_order": "TS-BOOT-001",
+    "active_order_state": "in_progress",
+    "last_verified_execution": "09_Verification/receipts/render-qualification.json",
+    "next_authorized_action": "Finish the read-only bootstrap recovery check. Validate a Mission Control-approved Visual Authority Package for TS-AF-001 when supplied and record separate approval before dependencies, model weights or inference."
+  }
+}

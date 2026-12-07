@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "id": "TS-BOOT-001",
+  "revision": "1.0.0",
+  "issuing_authority": "BARROS Mission Control",
+  "assigned_engine": "VerificationForge",
+  "objective": "Commission the local TERMINUS Spatial laboratory",
+  "authorized_scope": [
+    "Inspect local environment and public sources",
+    "Create isolated lab and local Git checkpoint",
+    "Run lightweight local verification and browser probes",
+    "Prepare prospective asset work"
+  ],
+  "required_inputs": [
+    "TS-BOOT-001 commissioning directive"
+  ],
+  "source_authority": [
+    "00_MissionControl/Directives/TS-BOOT-001.md"
+  ],
+  "dependencies": [
+    "Python",
+    "Ruby",
+    "Git",
+    "Chrome",
+    "Codex"
+  ],
+  "implementation_stages": [
+    "Environment",
+    "Workspace",
+    "Protocols",
+    "Codex",
+    "Research",
+    "Rendering",
+    "Experiment preparation",
+    "Verification"
+  ],
+  "resource_constraints": [
+    "Use installed tools and read-only public research",
+    "Keep heavy downloads and substantive inference gated"
+  ],
+  "acceptance_criteria": [
+    "Contracts and state recoverable",
+    "Render evidence captured",
+    "Verification results and initialization tag recorded"
+  ],
+  "deliverables": [
+    "SITREP",
+    "Local source and verification receipts"
+  ],
+  "verification_procedures": [
+    "Independent local acceptance harness",
+    "Fresh Codex resume"
+  ],
+  "release_authorization": null,
+  "scope_approval": "00_MissionControl/Approvals/TS-BOOT-001-scope.json",
+  "state": "passed",
+  "history": [
+    {
+      "timestamp": "2026-12-07T04:49:42.260495+00:00",
+      "from": "draft",
+      "to": "authorized",
+      "reason": "Apply the commissioning directive",
+      "evidence": [
+        {
+          "path": "00_MissionControl/Approvals/TS-BOOT-001-scope.json",
+          "sha256": "dc9ab2b9a03a336ce3c563be139e2068f19cc54d87048fb7bb17e3023ad5d9ff"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-07T04:49:42.342259+00:00",
+      "from": "authorized",
+      "to": "in_progress",
+      "reason": "Begin authorized bootstrap",
+      "evidence": [
+        {
+          "path": "00_MissionControl/Directives/TS-BOOT-001.md",
+          "sha256": "e4bb43ec80fc1aa024ae9bed91e384a9189f30604d72e5b09e9c045a317ec525"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-07T04:55:30.629269+00:00",
+      "from": "in_progress",
+      "to": "verification_pending",
+      "reason": "Complete controlled bootstrap work packages and review persisted evidence",
+      "evidence": [
+        {
+          "path": "09_Verification/receipts/bootstrap-verification.json",
+          "sha256": "ac01e981e40b1d4fb8920daf4d1968d2048b13e915d12484440b569feba062f7"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-07T04:55:30.711316+00:00",
+      "from": "verification_pending",
+      "to": "passed",
+      "reason": "Ten bootstrap acceptance groups passed, including hardware rendering and fresh Codex recovery",
+      "evidence": [
+        {
+          "path": "09_Verification/receipts/bootstrap-verification.json",
+          "sha256": "ac01e981e40b1d4fb8920daf4d1968d2048b13e915d12484440b569feba062f7"
+        }
+      ]
+    }
+  ]
+}

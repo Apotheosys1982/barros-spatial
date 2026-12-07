@@ -1,0 +1,5 @@
+# WebGL substrate capability contract
+
+Version 1.0.0. The local Chrome fixture opens a file URL and draws a rotated indexed cuboid in an isolated temporary browser profile. Separate WebGL and WebGL2 paths compile their appropriate shader dialects and read out all 65,536 pixels. The verifier checks known near and occluded colours with depth toggled, expected framebuffer coverage and three visible faces. The actual renderer identifier is recorded. The Chrome CLI, Python standard library, and macOS diagnostics are sufficient for the probe.
+
+Run `python3 04_Engines/RenderForge/qualify.py 09_Verification/receipts/<unique-run>.json`; archive failures and their correction with BlackBox. The adjacent PNG comes from the live framebuffer. The probe assumes controlled colours, clipping and exact 8-bit colour output. It qualifies the substrate for this one path. It does not benchmark production scenes or qualify Three.js, asset ingestion, visual likeness, Safari or GPU peak memory. Rollback by running probe sources at the previous qualified Git ref and retaining new receipts.

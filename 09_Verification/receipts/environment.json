@@ -1,0 +1,288 @@
+{
+  "timestamp": "2026-12-07T04:49:41.214415+00:00",
+  "work_order_id": "TS-BOOT-001",
+  "execution_environment": "local macOS / ComputeNode-001",
+  "measurements": [
+    {
+      "method": [
+        "sw_vers"
+      ],
+      "exit": 0,
+      "stdout": "ProductName:\t\tmacOS\nProductVersion:\t\t26.5.2\nBuildVersion:\t\t25F84",
+      "stderr": ""
+    },
+    {
+      "method": [
+        "uname",
+        "-m"
+      ],
+      "exit": 0,
+      "stdout": "arm64",
+      "stderr": ""
+    },
+    {
+      "method": [
+        "sysctl",
+        "hw.model",
+        "hw.physicalcpu",
+        "hw.logicalcpu",
+        "hw.perflevel0.physicalcpu",
+        "hw.perflevel1.physicalcpu",
+        "hw.memsize",
+        "machdep.cpu.brand_string"
+      ],
+      "exit": 0,
+      "stdout": "hw.model: Mac17,5\nhw.physicalcpu: 6\nhw.logicalcpu: 6\nhw.perflevel0.physicalcpu: 2\nhw.perflevel1.physicalcpu: 4\nhw.memsize: 8589934592\nmachdep.cpu.brand_string: Apple A18 Pro",
+      "stderr": ""
+    },
+    {
+      "method": [
+        "system_profiler",
+        "SPDisplaysDataType"
+      ],
+      "exit": 0,
+      "stdout": "Graphics/Displays:\n\n    Apple A18 Pro:\n\n      Chipset Model: Apple A18 Pro\n      Type: GPU\n      Bus: Built-In\n      Total Number of Cores: 5\n      Vendor: Apple (0x106b)\n      Metal Support: Metal 4\n      Displays:\n        Color LCD:\n          Display Type: Built-in Liquid Retina Display\n          Resolution: 2408 x 1506 Retina\n          Main Display: Yes\n          Mirror: Off\n          Online: Yes\n          Automatically Adjust Brightness: Yes\n          Connection Type: Internal",
+      "stderr": ""
+    },
+    {
+      "method": [
+        "vm_stat"
+      ],
+      "exit": 0,
+      "stdout": "Mach Virtual Memory Statistics: (page size of 16384 bytes)\nPages free:                                    15105.\nPages active:                                 144836.\nPages inactive:                               137362.\nPages speculative:                              7290.\nPages throttled:                                   0.\nPages wired down:                             116383.\nPages purgeable:                                1887.\n\"Translation faults\":                     2735232274.\nPages copy-on-write:                        35341039.\nPages zero filled:                        1992115017.\nPages reactivated:                         744998905.\nPages purged:                               84494946.\nFile-backed pages:                            129983.\nAnonymous pages:                              159505.\nPages stored in compressor:                   304595.\nPages occupied by compressor:                  73353.\nDecompressions:                            777800280.\nCompressions:                              856934418.\nPageins:                                   206732847.\nPageouts:                                    3213715.\nSwapins:                                    12733588.\nSwapouts:                                   14489048.",
+      "stderr": ""
+    },
+    {
+      "method": [
+        "sysctl",
+        "vm.swapusage"
+      ],
+      "exit": 0,
+      "stdout": "vm.swapusage: total = 2048.00M  used = 1113.62M  free = 934.38M  (encrypted)",
+      "stderr": ""
+    },
+    {
+      "method": [
+        "memory_pressure"
+      ],
+      "exit": 0,
+      "stdout": "The system has 8589934592 (524288 pages with a page size of 16384).\n\nStats: \nPages free: 15019 \nPages purgeable: 1887 \nPages purged: 84494946 \n\nSwap I/O:\nSwapins: 12733588 \nSwapouts: 14489048 \n\nPage Q counts:\nPages active: 144858 \nPages inactive: 137340 \nPages speculative: 7290 \nPages throttled: 0 \nPages wired down: 116383 \n\nCompressor Stats:\nPages used by compressor: 73353 \nPages decompressed: 777800280 \nPages compressed: 856934418 \n\nFile I/O:\nPageins: 206732849 \nPageouts: 3213715 \n\nSystem-wide memory free percentage: 61%",
+      "stderr": ""
+    },
+    {
+      "method": [
+        "df",
+        "-h",
+        "."
+      ],
+      "exit": 0,
+      "stdout": "Filesystem      Size    Used   Avail Capacity iused ifree %iused  Mounted on\n/dev/disk3s5   228Gi   188Gi    16Gi    93%    1.8M  171M    1%   /System/Volumes/Data",
+      "stderr": ""
+    },
+    {
+      "method": [
+        "python3",
+        "--version"
+      ],
+      "exit": 0,
+      "stdout": "Python 3.14.6",
+      "stderr": ""
+    },
+    {
+      "method": [
+        "node",
+        "--version"
+      ],
+      "exit": 0,
+      "stdout": "v22.22.3",
+      "stderr": ""
+    },
+    {
+      "method": [
+        "npm",
+        "--version"
+      ],
+      "exit": 0,
+      "stdout": "10.9.8",
+      "stderr": ""
+    },
+    {
+      "method": [
+        "git",
+        "--version"
+      ],
+      "exit": 0,
+      "stdout": "git version 2.50.1 (Apple Git-155)",
+      "stderr": ""
+    },
+    {
+      "method": [
+        "brew",
+        "--version"
+      ],
+      "exit": 0,
+      "stdout": "Homebrew 6.0.9",
+      "stderr": ""
+    },
+    {
+      "method": [
+        "uv",
+        "--version"
+      ],
+      "exit": 0,
+      "stdout": "uv 0.11.12 (63c5f57d3 2026-05-08 aarch64-apple-darwin)",
+      "stderr": ""
+    },
+    {
+      "method": [
+        "ruby",
+        "-rpsych",
+        "-e",
+        "puts [RUBY_VERSION,Psych::VERSION]"
+      ],
+      "exit": 0,
+      "stdout": "2.6.10\n3.1.0",
+      "stderr": ""
+    },
+    {
+      "method": [
+        "codex",
+        "--version"
+      ],
+      "exit": 0,
+      "stdout": "codex-cli 0.144.4",
+      "stderr": ""
+    },
+    {
+      "method": [
+        "xcrun",
+        "--find",
+        "swift"
+      ],
+      "exit": 0,
+      "stdout": "/Library/Developer/CommandLineTools/usr/bin/swift",
+      "stderr": ""
+    },
+    {
+      "method": [
+        "ffmpeg",
+        "-version"
+      ],
+      "exit": 0,
+      "stdout": "ffmpeg version 8.1.1 Copyright (c) 2000-2026 the FFmpeg developers\nbuilt with Apple clang version 21.0.0 (clang-2100.0.123.102)\nconfiguration: --prefix=/opt/homebrew/Cellar/ffmpeg/8.1.1 --enable-shared --enable-pthreads --enable-version3 --cc=clang --host-cflags= --host-ldflags= --enable-ffplay --enable-gpl --enable-libsvtav1 --enable-libopus --enable-libx264 --enable-libmp3lame --enable-libdav1d --enable-libvmaf --enable-libvpx --enable-libx265 --enable-openssl --enable-videotoolbox --enable-audiotoolbox --enable-neon\nlibavutil      60. 26.101 / 60. 26.101\nlibavcodec     62. 28.101 / 62. 28.101\nlibavformat    62. 12.101 / 62. 12.101\nlibavdevice    62.  3.101 / 62.  3.101\nlibavfilter    11. 14.101 / 11. 14.101\nlibswscale      9.  5.101 /  9.  5.101\nlibswresample   6.  3.101 /  6.  3.101\n\nExiting with exit code 0",
+      "stderr": ""
+    }
+  ],
+  "installed_apps_in_standard_location": {
+    "Google Chrome": {
+      "method": [
+        "/usr/libexec/PlistBuddy",
+        "-c",
+        "Print CFBundleShortVersionString",
+        "/Applications/Google Chrome.app/Contents/Info.plist"
+      ],
+      "exit": 0,
+      "stdout": "158.0.8127.108",
+      "stderr": ""
+    },
+    "Safari": {
+      "method": [
+        "/usr/libexec/PlistBuddy",
+        "-c",
+        "Print CFBundleShortVersionString",
+        "/Applications/Safari.app/Contents/Info.plist"
+      ],
+      "exit": 0,
+      "stdout": "26.5.2",
+      "stderr": ""
+    }
+  },
+  "apps_not_found_in_standard_location": [
+    "Firefox",
+    "Microsoft Edge",
+    "Chromium",
+    "Blender",
+    "FreeCAD",
+    "MeshLab",
+    "PrusaSlicer"
+  ],
+  "interpreters": [
+    {
+      "method": [
+        "/usr/bin/python3",
+        "-c",
+        "import importlib.util as u, sys; print(sys.version.split()[0]); print({n:bool(u.find_spec(n)) for n in ('yaml', 'jsonschema', 'numpy', 'torch', 'mlx', 'trimesh', 'manifold3d', 'playwright')})"
+      ],
+      "exit": 0,
+      "stdout": "3.9.6\n{'yaml': False, 'jsonschema': True, 'numpy': False, 'torch': False, 'mlx': False, 'trimesh': False, 'manifold3d': False, 'playwright': False}",
+      "stderr": ""
+    },
+    {
+      "method": [
+        "/opt/homebrew/bin/python3.13",
+        "-c",
+        "import importlib.util as u, sys; print(sys.version.split()[0]); print({n:bool(u.find_spec(n)) for n in ('yaml', 'jsonschema', 'numpy', 'torch', 'mlx', 'trimesh', 'manifold3d', 'playwright')})"
+      ],
+      "exit": 0,
+      "stdout": "3.13.13\n{'yaml': False, 'jsonschema': False, 'numpy': False, 'torch': False, 'mlx': False, 'trimesh': False, 'manifold3d': False, 'playwright': False}",
+      "stderr": ""
+    },
+    {
+      "method": [
+        "/opt/homebrew/bin/python3.14",
+        "-c",
+        "import importlib.util as u, sys; print(sys.version.split()[0]); print({n:bool(u.find_spec(n)) for n in ('yaml', 'jsonschema', 'numpy', 'torch', 'mlx', 'trimesh', 'manifold3d', 'playwright')})"
+      ],
+      "exit": 0,
+      "stdout": "3.14.6\n{'yaml': False, 'jsonschema': True, 'numpy': False, 'torch': False, 'mlx': True, 'trimesh': False, 'manifold3d': False, 'playwright': False}",
+      "stderr": ""
+    }
+  ],
+  "tool_paths": {
+    "node": "/Users/johnbarros/.local/bin/node",
+    "npm": "/Users/johnbarros/.local/bin/npm",
+    "git": "/usr/bin/git",
+    "brew": "/opt/homebrew/bin/brew",
+    "uv": "/Users/johnbarros/.local/bin/uv",
+    "port": null,
+    "conda": null,
+    "micromamba": null,
+    "blender": null,
+    "meshlabserver": null,
+    "assimp": null,
+    "gltf-transform": null,
+    "cmake": null,
+    "ffmpeg": "/opt/homebrew/bin/ffmpeg",
+    "chromedriver": null,
+    "safaridriver": "/System/Cryptexes/App/usr/bin/safaridriver",
+    "playwright": null,
+    "codex": "/Users/johnbarros/.local/bin/codex"
+  },
+  "active_python_environment": {
+    "VIRTUAL_ENV": false,
+    "CONDA_PREFIX": false
+  },
+  "repository_virtual_environments": [],
+  "selected_package_versions": {
+    "jsonschema": "4.26.0",
+    "mlx": "0.31.2"
+  },
+  "mlx_gpu_arithmetic": {
+    "method": [
+      "python3",
+      "-c",
+      "import mlx.core as m; o=m.add(m.array([1,2]),m.array([3,4]),stream=m.gpu); m.eval(o); assert o.tolist()==[4,6]; print(m.default_device(),m.metal.is_available(),o.tolist())"
+    ],
+    "exit": 0,
+    "stdout": "Device(gpu, 0) True [4, 6]",
+    "stderr": ""
+  },
+  "observed_execution_permissions": [
+    "Read machine diagnostics",
+    "Write inside the isolated lab",
+    "Initialize local Git",
+    "Launch child processes and Chrome",
+    "HTTPS read of public upstream metadata"
+  ],
+  "scope": "Standard app locations, current PATH and interpreters, local workspace only"
+}

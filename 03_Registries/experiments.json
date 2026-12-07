@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "experiments": [
+    {
+      "id": "EXP-001",
+      "namespace": "FrontierLab",
+      "discipline": "Computational Architecture",
+      "status": "awaiting_authoritative_plan",
+      "proposed_intake": null
+    },
+    {
+      "id": "EXP-002",
+      "namespace": "FrontierLab",
+      "discipline": "Mechanical Architecture",
+      "status": "awaiting_authoritative_plan",
+      "proposed_intake": null
+    },
+    {
+      "id": "EXP-003",
+      "namespace": "FrontierLab",
+      "discipline": "Procedural World Architecture",
+      "status": "awaiting_authoritative_plan",
+      "proposed_intake": null
+    },
+    {
+      "id": "EXP-004",
+      "namespace": "FrontierLab",
+      "discipline": "Physics Architecture",
+      "status": "awaiting_authoritative_plan",
+      "proposed_intake": null
+    },
+    {
+      "id": "EXP-005",
+      "namespace": "FrontierLab",
+      "discipline": "Biological Architecture",
+      "status": "awaiting_authoritative_plan",
+      "proposed_intake": "Interactive Human Digestive Atlas: stomach, duodenum and pancreas subassembly"
+    },
+    {
+      "id": "EXP-006",
+      "namespace": "FrontierLab",
+      "discipline": "Asset Architecture",
+      "status": "awaiting_authoritative_plan",
+      "proposed_intake": null
+    },
+    {
+      "id": "EXP-007",
+      "namespace": "FrontierLab",
+      "discipline": "Vector Architecture",
+      "status": "awaiting_authoritative_plan",
+      "proposed_intake": null
+    },
+    {
+      "id": "AF-EXP-001",
+      "namespace": "AssetForge",
+      "discipline": "Local Image-to-3D Qualification",
+      "status": "draft",
+      "work_order": "TS-AF-001",
+      "plan": "05_Experiments/AF-EXP-001.md"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "laboratory_version": "1.0.0",
+  "node": "ComputeNode-001",
+  "active_work_orders": [
+    {
+      "id": "TS-AF-001",
+      "file": "00_MissionControl/WorkOrders/TS-AF-001.json",
+      "state": "draft"
+    }
+  ],
+  "experiment_registry": "03_Registries/experiments.json",
+  "available_engines": "03_Registries/engines.json",
+  "verified_capabilities": [
+    "browser.chrome-headless",
+    "geometry.obj-inspect",
+    "operations.resume",
+    "render.webgl",
+    "verification.contracts"
+  ],
+  "pending_operations": [
+    "Receive and validate the approved TS-AF-001 visual package and written scope when supplied",
+    "Receive and register the authoritative FrontierLab plans when supplied"
+  ],
+  "blocked_operations": [
+    "TS-AF-001 dependency installation, model download and inference await approval and reference package",
+    "FrontierLab EXP-005 awaits source plan, frozen imagery and a separate work order"
+  ],
+  "dependency_versions": {
+    "python": "3.14.6",
+    "jsonschema": "4.26.0",
+    "ruby": "2.6.10",
+    "psych": "3.1.0",
+    "codex": "0.144.4",
+    "chrome": "158.0.8127.108",
+    "git": "2.50.1 (Apple Git-155)",
+    "node": "22.22.3",
+    "npm": "10.9.8",
+    "mlx": "0.31.2"
+  },
+  "last_verified_execution": "09_Verification/receipts/bootstrap-verification.json",
+  "next_authorized_action": "Validate a Mission Control-approved Visual Authority Package for TS-AF-001 when supplied and record separate approval before dependencies, model weights or inference.",
+  "outstanding_approval_requirements": [
+    "TS-AF-001 scope, approved image package and derivative permissions",
+    "Dependency and weight budget, substantive inference, and release by Mission Control"
+  ],
+  "resume_check": "render-receipt-metal-a18p-256",
+  "last_completed_work_order": {
+    "id": "TS-BOOT-001",
+    "file": "00_MissionControl/WorkOrders/TS-BOOT-001.json",
+    "state": "passed"
+  }
+}

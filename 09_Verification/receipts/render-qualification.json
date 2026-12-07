@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-07T04:49:42.138934+00:00",
+  "work_order_id": "TS-BOOT-001",
+  "work_order_revision": "1.0.0",
+  "environment": "ComputeNode-001 / macOS 26.5.2",
+  "operation": "Chrome rendering qualification",
+  "method": "python3 04_Engines/RenderForge/qualify.py 09_Verification/receipts/webgl.json",
+  "input_references": [
+    "00_MissionControl/Directives/TS-BOOT-001.md"
+  ],
+  "artifacts": [
+    "09_Verification/receipts/webgl.json",
+    "09_Verification/receipts/webgl.png"
+  ],
+  "observed_results": [
+    "WebGL and WebGL2 report ANGLE Metal Renderer: Apple A18 Pro",
+    "Both control probes produced expected depth and framebuffer pixels"
+  ],
+  "errors": [],
+  "corrective_actions": [],
+  "status": "passed",
+  "checks": [
+    "WebGL and WebGL2 contexts",
+    "GLSL compile and link",
+    "indexed cuboid draw",
+    "depth on/off reference pixels",
+    "full framebuffer histogram",
+    "Chrome PNG capture"
+  ],
+  "next_authorized_action": "Complete bootstrap contract verification."
+}
