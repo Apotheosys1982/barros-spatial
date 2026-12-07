@@ -77,6 +77,34 @@
       "contract": "08_EngineeringKnowledge/worldforge-capability.md",
       "receipt": "09_Verification/receipts/worldshell-qualification.json",
       "verified_scope": "Measured profile buffers, triangle budgets, resource observations and diagnostics"
+    },
+    "motion.fixed-step-player": {
+      "engine": "MotionForge",
+      "version": "0.1.0",
+      "contract": "04_Engines/MotionForge/README.md",
+      "receipt": "09_Verification/receipts/motionforge-qualification.json",
+      "verified_scope": "120 Hz capsule movement, gait, grounding, jump, crouch, simple registered solid contacts and timing invariance"
+    },
+    "motion.multimode-camera": {
+      "engine": "MotionForge",
+      "version": "0.1.0",
+      "contract": "04_Engines/MotionForge/README.md",
+      "receipt": "09_Verification/receipts/motionforge-qualification.json",
+      "verified_scope": "First, obstructed Third, independent Flight and saved Director views hand off one preserved body"
+    },
+    "motion.input-effects": {
+      "engine": "MotionForge",
+      "version": "0.1.0",
+      "contract": "04_Engines/MotionForge/README.md",
+      "receipt": "09_Verification/receipts/motionforge-qualification.json",
+      "verified_scope": "Configurable keys, real pointer lock/release, reduced-motion optics, synthesized user-enabled footsteps and per-mode diagnostics"
+    },
+    "motion.character-attachment": {
+      "engine": "MotionForge",
+      "version": "0.1.0",
+      "contract": "04_Engines/MotionForge/README.md",
+      "receipt": "09_Verification/receipts/motionforge-qualification.json",
+      "verified_scope": "Foot-based visual attachment with explicit yaw, movement/gait events and visibility contract"
     }
   }
 }

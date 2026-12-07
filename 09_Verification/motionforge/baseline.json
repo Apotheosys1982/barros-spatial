@@ -1,0 +1,7 @@
+{
+  "zip": "10_Releases/WorldShell-v0.1.0-rc.1.zip",
+  "files_verified": 130,
+  "sha256": "fe0f9c0208a7569b462427fb152c2d1459a38f4d94cc5160a0d03dc814aab52d",
+  "commit": "105e8728be68bd2bc28e8ef02e870cf263f14bac",
+  "trace": "Read-only check; TS-WF-001 and TS-AF-001 files preserved."
+}

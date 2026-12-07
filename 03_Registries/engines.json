@@ -84,6 +84,17 @@
         "world.semantic-picking",
         "world.profile-diagnostics"
       ]
+    },
+    "MotionForge": {
+      "status": "qualified_substrate",
+      "mission": "Independent physical locomotion, input and camera modes for WorldForge",
+      "contract": "04_Engines/MotionForge/README.md",
+      "qualified_capabilities": [
+        "motion.fixed-step-player",
+        "motion.multimode-camera",
+        "motion.input-effects",
+        "motion.character-attachment"
+      ]
     }
   }
 }

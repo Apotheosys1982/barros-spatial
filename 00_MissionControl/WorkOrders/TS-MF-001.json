@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "id": "TS-MF-001",
+  "revision": "1.0.0",
+  "issuing_authority": "BARROS Mission Control",
+  "assigned_engine": "MotionForge",
+  "objective": "Establish a reusable physical player and four camera modes independently of a visible character",
+  "authorized_scope": [
+    "Implement and qualify MotionForge in the existing WorldShell runtime",
+    "Use the existing local browser and tooling for numeric and rendered motion verification",
+    "Stage a private candidate and reproducible record"
+  ],
+  "required_inputs": [
+    "Qualified WorldShell candidate worldshell-v0.1.0-rc.1"
+  ],
+  "source_authority": [
+    "TS-MF-001 commissioning-session directive",
+    "Five user-supplied camera and controller reference images"
+  ],
+  "dependencies": [
+    "WorldForge terrain and asset runtime",
+    "Existing pinned Three.js and installed Chrome"
+  ],
+  "implementation_stages": [
+    "Recover baseline",
+    "Fixed-step body, grounding, solid collision and input",
+    "Locomotion effects, camera modes and character contract",
+    "Browser integration, diagnostics and recordings",
+    "Before and after benchmark",
+    "Private candidate qualification"
+  ],
+  "resource_constraints": [
+    "Serial render and capture on 8 GiB host",
+    "No paid services, new neural dependencies, characters or production content"
+  ],
+  "acceptance_criteria": [
+    "Demonstrated physical locomotion, terrain, solids and timing independence",
+    "Four compatible camera modes and user-initiated input capture",
+    "Camera effects and audio control independent of simulation",
+    "Offline execution and measured incremental performance",
+    "Actual motion recording and character contract"
+  ],
+  "deliverables": [
+    "Standalone WorldShell with editable MotionForge modules and config",
+    "Numeric tests, Chrome recording and sustained results",
+    "Local tagged archive, state, registries and commissioning SITREP"
+  ],
+  "verification_procedures": [
+    "Independent numerical geometry and step schedules",
+    "Actual Chrome interaction with keyboard and mouse",
+    "Comparable baseline and updated performance measurement",
+    "SHA-256 reproducibility check"
+  ],
+  "release_authorization": null,
+  "scope_approval": "00_MissionControl/Approvals/TS-MF-001-scope.json",
+  "state": "passed",
+  "history": [
+    {
+      "timestamp": "2026-12-07T05:50:13.934810+00:00",
+      "from": "draft",
+      "to": "authorized",
+      "reason": "Register the Mission Control directive after WorldShell passed",
+      "evidence": [
+        {
+          "path": "00_MissionControl/Approvals/TS-MF-001-scope.json",
+          "sha256": "71dbbd26fbc2d3cbf410e0c30b08fdf21b42292d41160ff5b0d880bbede68f43"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-07T05:50:14.015895+00:00",
+      "from": "authorized",
+      "to": "in_progress",
+      "reason": "Verify baseline and start independent controller",
+      "evidence": [
+        {
+          "path": "00_MissionControl/Directives/TS-MF-001.md",
+          "sha256": "3bf2c1adb57d14aa104242ce90d79aa88ad5e615448e0d9bd855f27b8eae918f"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-07T06:03:18.118758+00:00",
+      "from": "in_progress",
+      "to": "verification_pending",
+      "reason": "Browser input, independent physics and live capture passed; match against the pinned render baseline",
+      "evidence": [
+        {
+          "path": "09_Verification/motionforge/final/browser-qa.json",
+          "sha256": "b5c6c20444a819e62d0da977048909a76cd935d11e7d75095c7b344079ec106c"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-07T06:05:01.345678+00:00",
+      "from": "verification_pending",
+      "to": "passed",
+      "reason": "Physical, browser, motion capture, configuration and sustained rendering gates passed",
+      "evidence": [
+        {
+          "path": "09_Verification/receipts/motionforge-qualification.json",
+          "sha256": "26a68facd19c7e67305040c5b0ebf5cbd44c1ef33dc3db44716a91a3816fd36f"
+        }
+      ]
+    }
+  ]
+}

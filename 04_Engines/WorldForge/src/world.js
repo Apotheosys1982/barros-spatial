@@ -1,4 +1,6 @@
 import * as T from 'three';
+import motionDefaults from '../../MotionForge/controller.json';
+import {resolveMotionSettings} from '../../MotionForge/settings.js';
 import {loadConfig} from './config.js';
 import {createRenderer} from './renderer.js';
 import {createTerrain} from './terrain.js';
@@ -45,10 +47,38 @@ export function createWorld(canvas) {
     population.group.traverse(measureNode);
     state.scene.add(population.group);
     state.population=population;
+    registerEnvironmentSolids();
     state.profile=name;
     device.applyProfile(profile);
     state.lighting.set(state.preset,profile);
     samples=[];
+  }
+
+  function registerEnvironmentSolids() {
+    const {navigation,config,population}=state;
+    const solids=navigation.solids;
+    for(const id of solids.ids()) if(id.startsWith('terrain-object/')) solids.remove(id);
+    const dimensions={fir:[.17,2.45],aspen:[.145,3.55],slate:[.61,.55],granite:[.63,.82]};
+    for(const [name,entries] of Object.entries(population.transforms)){
+      if(!Object.hasOwn(dimensions,name)) continue;
+      entries.forEach(({position:[x,y,z],scale},index)=>{
+        const [radius,height]=dimensions[name];
+        solids.register({id:`terrain-object/${name}/${index}`,type:'cylinder',x,z,
+          radius:radius*scale,bottom:y,top:y+height*scale});
+      });
+    }
+    const zone=config.integration;
+    const [x,,z]=zone.position;
+    const floor=state.terrain.heightAt(x,z);
+    solids.register({id:'survey-deck',type:'cylinder',x,z,radius:zone.radius,bottom:floor-.1,top:floor+zone.deckHeight});
+    keepPhysicalClear(navigation);
+  }
+
+  function keepPhysicalClear(navigation) {
+    const body=navigation.player.state;
+    if(navigation.solids.contacts(...body.position,body.height,navigation.radius).length){
+      navigation.player.recover(body.position);
+    }
   }
 
   function setLight(name) {
@@ -58,6 +88,7 @@ export function createWorld(canvas) {
 
   function configure(source,fixture) {
     const config=loadConfig(source);
+    config.motion=resolveMotionSettings(motionDefaults,config.motion);
     release(state);
     const abort=new AbortController(), signal=abort.signal;
     const scene=new T.Scene();
@@ -69,11 +100,22 @@ export function createWorld(canvas) {
     scene.add(terrain.mesh,station);
     scene.traverse(measureNode);
     const assets=createAssets(scene,terrain.heightAt);
-    const navigation=createNavigation(camera,canvas,config,terrain.heightAt);
+    const navigation=createNavigation(camera,canvas,scene,config,terrain.heightAt);
     const interaction=createInteraction(scene,camera,canvas,assets,navigation,config.interaction);
     assets.events.addEventListener('asset',event=>{
       const {id,state:assetState}=event.detail;
       if(assetState==='ready') assets.records.get(id).group.traverse(measureNode);
+      const solidId=`asset-footing/${id}`;
+      if(assetState==='detaching'||assetState==='removed') navigation.solids.remove(solidId);
+      if(assetState==='ready'||assetState==='placed'){
+        const record=assets.records.get(id);
+        const footing=record.nodes.find(object=>object.name==='Footing');
+        if(footing){
+          const bounds=new T.Box3().setFromObject(footing,true);
+          navigation.solids.register({id:solidId,type:'box',min:bounds.min.toArray(),max:bounds.max.toArray()});
+          keepPhysicalClear(navigation);
+        }
+      }
       renderer.shadowMap.needsUpdate=true;
       emit('asset',event.detail);
     },{signal});
@@ -81,6 +123,9 @@ export function createWorld(canvas) {
       renderer.shadowMap.needsUpdate=true;
       emit('selection',event.detail);
     },{signal});
+    for(const name of ['mode','capture','diagnostics']){
+      navigation.events.addEventListener(name,event=>emit(`motion:${name}`,event.detail),{signal});
+    }
     state={config,abort,scene,assets,terrain,station,atmosphere,lighting,interaction,navigation,preset:config.lighting.initial};
     navigation.preset(config.camera.initial);
     setProfile(config.quality.initial);
@@ -88,9 +133,9 @@ export function createWorld(canvas) {
     return assets.register(config.integration.asset.id,fixture,config.integration.asset,'Survey fixture A');
   }
 
-  function draw(now) {
+  function draw(now,advance=false) {
     const elapsed=(now-clock)/1000;
-    state.navigation.update(Math.min(.05,(now-previous)/1000||0));
+    if(advance) state.navigation.update(Math.min(.1,Math.max(0,(now-previous)/1000||0)));
     state.atmosphere.tick(elapsed,camera);
     state.interaction.update();
     seen.clear();
@@ -108,7 +153,7 @@ export function createWorld(canvas) {
         samples.push(now-previous);
         if(samples.length>120) samples.shift();
       }
-      draw(now);
+      draw(now,true);
     }
     previous=now;
     raf=requestAnimationFrame(frame);

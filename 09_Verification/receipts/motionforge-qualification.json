@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-07T06:03:07.455Z",
+  "work_order_id": "TS-MF-001",
+  "work_order_revision": "1.0.0",
+  "environment": "ComputeNode-001 / local macOS / Chrome 158.0.8127.108",
+  "operation": "Qualify the MotionForge v0.1.0 private candidate",
+  "method": "Numerical fixed-step tests, offline Chrome input and live capture, WorldShell regression, serial 60-second performance comparison",
+  "input_references": [
+    "00_MissionControl/Directives/TS-MF-001.md",
+    "105e8728be68bd2bc28e8ef02e870cf263f14bac",
+    "04_Engines/MotionForge/controller.json"
+  ],
+  "artifacts": [
+    "04_Engines/WorldForge/dist/index.html",
+    "09_Verification/motionforge/final/motionforge-worldshell.webm",
+    "09_Verification/motionforge/final/browser-qa.json",
+    "09_Verification/motionforge/benchmark/performance.json"
+  ],
+  "observed_results": [
+    "Director 60.00 FPS versus baseline 60.00 FPS at matched render workload",
+    "Live physical player circuit 60.00 FPS, p95 16.70 ms",
+    "Decoded 233 captured frames across the four observed modes",
+    "Actual pointer-lock entry and Escape release; registered capsule collision and third-person obstruction passed"
+  ],
+  "errors": [],
+  "corrective_actions": [
+    "Validated controller overrides before scene replacement and verified malformed time-step input rejection."
+  ],
+  "status": "passed",
+  "checks": [
+    "equal fixed-step replay across render schedules",
+    "acceleration walk sprint and braking",
+    "jump apex and landing event",
+    "registered wall collision with capsule clearance and camera cast",
+    "cylinder step and terrain return",
+    "crouch under low ceiling with blocked stance extension",
+    "slope grounding, steep-slope limit, bounds and invalid recovery",
+    "distance-driven gait verified while cosmetic effects disabled",
+    "Offline hardware render",
+    "Invalid motion configuration is rejected before replacing the live scene",
+    "Director orbit and saved world-space viewpoint",
+    "Grounded body walks, sprints, brakes, jumps, lands and crouches; mouse aim changes",
+    "Actual pointer lock, Escape release, scoped diagnostics and blur-state cleanup",
+    "Reduced camera motion leaves locomotion and the user-enabled audio graph intact",
+    "Capsule stops at an actual registered solid, third-person boom retracts, view changes preserve the body",
+    "Free flight ascends, descends and returns without moving the physical player",
+    "Recorded live WebGL camera movement in all four modes",
+    "Director zoom, pan, reset and automatic reduced-motion preference",
+    "Existing survey selection, GLB replacement and restoration",
+    "Portrait viewport adapts without overflow; application console remains clear",
+    "Remapped motion key and configured flight acceleration",
+    "Decoded 1440 \u00d7 900 recording and four-mode trace",
+    "Sustained matched baseline, Director and live runs checked"
+  ],
+  "next_authorized_action": "Await Mission Control experiential acceptance and the approved TS-AF-001 Visual Authority Package."
+}

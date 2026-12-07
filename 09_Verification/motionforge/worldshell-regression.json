@@ -1,0 +1,30 @@
+{
+  "started": "2026-12-07T06:03:56.652Z",
+  "status": "passed",
+  "sha256": "fba6e6e65e4ac0aca2d2ac1f590fd1de4bc3dac03e2d54fb9ebe008ba543083e",
+  "checks": [
+    {
+      "name": "Director zoom, pan, reset and automatic reduced-motion preference",
+      "zoomBefore": 25.874504826179766,
+      "zoomAfter": 22.184153575345874,
+      "panMeters": 1.877613539344648
+    },
+    {
+      "name": "Existing survey selection, GLB replacement and restoration"
+    },
+    {
+      "name": "Portrait viewport adapts without overflow; application console remains clear",
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "name": "Remapped motion key and configured flight acceleration",
+      "configuredSpeed": 17,
+      "boostedVerticalSpeed": 18.4
+    }
+  ],
+  "errors": [],
+  "finished": "2026-12-07T06:04:01.817Z"
+}

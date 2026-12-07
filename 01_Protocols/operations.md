@@ -31,6 +31,7 @@ Run the normative checks in `verification.md`. Use receipts with work order ID, 
 | `@@CapabilityForge;Activate` | Apply the CapabilityForge lifecycle to the authorized capability. |
 | `@@AssetForge;Activate` | Read the order, confirm visual intake and qualification gates. |
 | `@@WorldForge;Activate` | Recover the lab state, then use the active work order and [WorldShell runtime contract](../04_Engines/WorldForge/README.md). |
+| `@@MotionForge;Activate` | Recover the lab state and use the work order and [physical controller contract](../04_Engines/MotionForge/README.md). |
 | `@@RenderForge;Activate` | Run the authorized render plan and preserve evidence. |
 | `@@BrowserForge;Activate` | Apply the artifact runtime contract and verify in the reference browser. |
 | `@@BlackBox;Activate` | Reconcile journal, checkpoint, work-order revisions and receipts. |

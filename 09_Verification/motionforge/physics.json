@@ -1,0 +1,51 @@
+{
+  "status": "passed",
+  "timestamp": "2026-12-07T05:56:26.620Z",
+  "schedules": [
+    "30 Hz",
+    "60 Hz",
+    "144 Hz",
+    "mixed 6–43 ms"
+  ],
+  "fixedSchedules": {
+    "position": [
+      0.9792671162504273,
+      0,
+      -10.616014029376085
+    ],
+    "velocity": [
+      0,
+      0,
+      0
+    ],
+    "yaw": -1.5408252401057536,
+    "height": 1.82,
+    "grounded": true,
+    "crouched": false,
+    "gait": "idle",
+    "duration": 3.249999999999991,
+    "ticks": 390,
+    "groundDistance": 11.069528308375432,
+    "gaitPhase": 39.56534367960526,
+    "landings": 0,
+    "jumps": 0,
+    "impacts": 0,
+    "steps": 12
+  },
+  "apexMeters": 0.8732083333333328,
+  "landingSpeed": 5.623333333333338,
+  "cameraObstructionFraction": 0.4066666666666667,
+  "unblockedCrouch": 1.16,
+  "maxWalkBob": 0.0068163501971150306,
+  "stepCount": 9,
+  "checks": [
+    "equal fixed-step replay across render schedules",
+    "acceleration walk sprint and braking",
+    "jump apex and landing event",
+    "registered wall collision with capsule clearance and camera cast",
+    "cylinder step and terrain return",
+    "crouch under low ceiling with blocked stance extension",
+    "slope grounding, steep-slope limit, bounds and invalid recovery",
+    "distance-driven gait verified while cosmetic effects disabled"
+  ]
+}

@@ -55,16 +55,46 @@ async function start() {
     }
     const [x,,z]=config.integration.position;
     find('location').textContent=`X ${x.toFixed(1)} · Z ${z.toFixed(1)}`;
+    for(const name of world.current.navigation.views()){
+      if(!Array.from(find('view').options).some(option=>option.value===name)) find('view').add(new Option(name,name));
+    }
     syncNav();
+    syncMotionSettings();
   }
 
+  const motion=()=>world.current.navigation;
+  const modeButtons={director:'orbit',first:'explore',third:'third',flight:'flight'};
   function syncNav() {
-    const inspect=world.current.navigation.mode==='inspection';
-    find('orbit').setAttribute('aria-pressed',inspect);
-    find('explore').setAttribute('aria-pressed',!inspect);
-    find('control-help').textContent=inspect
-      ? 'Drag to orbit · Scroll to zoom · Right-drag to pan'
-      : 'WASD or arrows to move · Drag to look';
+    const {mode}=motion();
+    for(const [label,id] of Object.entries(modeButtons)) find(id).setAttribute('aria-pressed',label===mode);
+    find('view').hidden=find('save-view').hidden=mode!=='director';
+    find('capture').hidden=mode==='director';
+    find('aim').hidden=mode!=='first';
+    find('control-help').textContent={
+      director:'Drag to orbit · Scroll to zoom · Right-drag to pan · V to change mode',
+      first:'WASD move · Shift sprint · Space jump · Ctrl crouch · V mode · F fly',
+      third:'WASD move · Drag to orbit the controller · V mode · F fly',
+      flight:'WASD fly · Space ascend · Ctrl descend · Shift boost · F return',
+    }[mode];
+  }
+
+  function syncMotionSettings() {
+    const data=motion().snapshot();
+    for(const [id,value] of Object.entries({bob:data.settings.intensity,fov:data.settings.fov,
+      'flight-speed':data.flightSpeed,'audio-volume':data.audio.volume})) find(id).value=value;
+    find('bob-value').textContent=`${Math.round(data.settings.intensity*100)}%`;
+    find('fov-value').textContent=`${data.settings.fov}°`;
+    find('flight-value').textContent=`${data.flightSpeed} m/s`;
+    find('audio-value').textContent=`${Math.round(data.audio.volume*100)}%`;
+    find('reduced-motion').checked=data.settings.reducedMotion;
+    find('disable-effects').checked=!data.settings.enabled;
+    find('audio-muted').checked=data.audio.muted;
+  }
+
+  function toggleDiagnostics() {
+    const panel=find('diagnostics');
+    panel.hidden=!panel.hidden;
+    find('toggle-diagnostics').setAttribute('aria-pressed',!panel.hidden);
   }
 
   function syncPlacement(value) {
@@ -80,12 +110,31 @@ async function start() {
     return loaded;
   }
   await configure(canonical);
+  world.events.addEventListener('motion:mode',syncNav);
+  world.events.addEventListener('motion:diagnostics',toggleDiagnostics);
+  world.events.addEventListener('motion:capture',event=>{
+    find('capture').textContent=event.detail==='locked'?'Release mouse':'Capture mouse';
+    if(event.detail==='fallback') find('control-help').textContent='Mouse capture unavailable · Drag to look';
+  });
   find('quality').onchange=event=>action(()=>world.setProfile(event.target.value));
   find('light').onchange=event=>action(()=>world.setLight(event.target.value));
   find('view').onchange=event=>{world.current.navigation.preset(event.target.value);syncNav();};
-  find('reset').onclick=()=>{world.current.navigation.preset();find('view').value=world.current.config.camera.initial;syncNav();};
-  find('orbit').onclick=()=>{world.current.navigation.setMode('inspection');syncNav();};
-  find('explore').onclick=()=>{world.current.navigation.setMode('exploration');syncNav();canvas.focus();};
+  find('reset').onclick=()=>{motion().reset();find('view').value=world.current.config.camera.initial;syncNav();};
+  for(const [mode,id] of Object.entries(modeButtons)) find(id).onclick=()=>motion().setMode(mode);
+  find('capture').onclick=()=>void motion().capture();
+  find('save-view').onclick=()=>{
+    const name='Saved viewpoint';
+    motion().saveView(name);
+    if(!Array.from(find('view').options).some(option=>option.value===name)) find('view').add(new Option(name,name));
+    find('view').value=name;
+  };
+  for(const [id,key] of [['bob','intensity'],['fov','fov'],['flight-speed','flightSpeed']]){
+    find(id).oninput=event=>{motion().tune({[key]:event.target.valueAsNumber});syncMotionSettings();};
+  }
+  find('reduced-motion').onchange=event=>motion().tune({reducedMotion:event.target.checked});
+  find('disable-effects').onchange=event=>motion().tune({enabled:!event.target.checked});
+  find('audio-volume').oninput=event=>{motion().setVolume(event.target.valueAsNumber);syncMotionSettings();};
+  find('audio-muted').onchange=event=>void motion().setMuted(event.target.checked).catch(loadFailure);
   find('focus').onclick=()=>{world.current.interaction.focus();syncNav();};
   find('clear').onclick=()=>world.current.interaction.clear();
   find('isolate').onclick=()=>world.current.interaction.isolate();
@@ -110,14 +159,12 @@ async function start() {
       position:['x','y','z'].map(value),rotationDegrees:[0,value('yaw'),0],scale:Array(3).fill(value('scale'))
     }));
   };
-  find('toggle-diagnostics').onclick=()=>{
-    const panel=find('diagnostics');
-    panel.hidden=!panel.hidden;
-    find('toggle-diagnostics').setAttribute('aria-pressed',!panel.hidden);
-  };
+  find('toggle-diagnostics').onclick=toggleDiagnostics;
   ticker=setInterval(()=>{
     if(find('diagnostics').hidden) return;
     const stats=world.frameSnapshot();
+    const spatial=motion().snapshot();
+    const body=spatial.player;
     find('stats').textContent=[
       `${stats.fps.toFixed(1)} FPS · ${stats.milliseconds.toFixed(1)} ms (RAF mean)`,
       `${stats.calls??0} calls · ${stats.triangles??0} triangles`,
@@ -125,13 +172,23 @@ async function start() {
       `${stats.submittedMeshes??0} submitted mesh nodes`,
       `${stats.buffer.join(' × ')} buffer · ${stats.profile}`,
       `Camera ${stats.camera.map(val=>val.toFixed(1)).join(' / ')} m`,
+      `${spatial.mode} · ${body.gait} · ${body.grounded?'grounded':'airborne'}`,
+      `Speed ${Math.hypot(...body.velocity).toFixed(2)} m/s · ${body.steps} steps`,
+      `Capsule ${body.height.toFixed(2)} m · ${spatial.solids} solids · ${motion().config().simulation.hz} Hz simulation`,
       world.capability.gpu??world.capability.api,loadStatus.textContent
     ].join('\n');
   },260);
 
   window.worldShell={
-    version:'0.1.0', capability:world.capability,
+    version:'0.2.0', capability:world.capability,
     config:()=>structuredClone(world.current.config),
+    motion:{
+      snapshot:()=>motion().snapshot(),settings:()=>motion().config(),
+      setMode:mode=>motion().setMode(mode),reset:()=>motion().reset(),tune:changes=>motion().tune(changes),
+      capture:()=>motion().capture(),saveView:name=>motion().saveView(name),view:name=>motion().preset(name),
+      registerSolid:solid=>motion().solids.register(solid),removeSolid:id=>motion().solids.remove(id),
+      characterAttachment:()=>motion().characterAttachment,
+    },
     stats:()=>world.frameSnapshot(),
     population:()=>world.populationSummary(),
     environmentalEntities:id=>world.environmentalEntities(id),

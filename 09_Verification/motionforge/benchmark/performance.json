@@ -1,0 +1,3802 @@
+{
+  "started": "2026-12-07T05:59:59.215Z",
+  "status": "passed",
+  "view": [
+    1440,
+    900
+  ],
+  "profile": "balanced",
+  "deviceScaleFactor": 1,
+  "description": "Three serial isolated Chrome contexts, same compiled scene for matched Director measurements, followed by a live input circuit.",
+  "sessions": {
+    "worldshellBaseline": {
+      "label": "worldshellBaseline",
+      "artifactSha256": "f317f16407d148486e647c4473f68aadb15b7ad2938f813c0ec299667045f7f9",
+      "capabilities": {
+        "three": "187",
+        "api": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+        "maxTextureSize": 16384,
+        "maxSamples": 4
+      },
+      "seconds": 60.0143,
+      "frames": 3601,
+      "fps": 60.00236610274552,
+      "p50Ms": 16.69999999999709,
+      "p95Ms": 16.799999999995634,
+      "p99Ms": 16.80000000000291,
+      "over33ms": 0,
+      "maxMs": 16.80000000000291,
+      "render": {
+        "calls": 24,
+        "triangles": 110212,
+        "buffer": [
+          1440,
+          900
+        ]
+      },
+      "scriptDurationDeltaSeconds": 3.141423,
+      "taskDurationDeltaSeconds": 4.417964,
+      "usedJsHeapBytes": 10851400,
+      "memory": [
+        {
+          "at": "2026-12-07T06:00:02.021Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1089.62M  free = 958.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 56%",
+          "processRssKiB": [
+            {
+              "type": "browser",
+              "rss": 190016
+            },
+            {
+              "type": "renderer",
+              "rss": 62000
+            },
+            {
+              "type": "renderer",
+              "rss": 171248
+            },
+            {
+              "type": "renderer",
+              "rss": 113600
+            },
+            {
+              "type": "GPU",
+              "rss": 127008
+            },
+            {
+              "type": "network.mojom.NetworkService",
+              "rss": 55424
+            },
+            {
+              "type": "storage.mojom.StorageService",
+              "rss": 38960
+            }
+          ]
+        },
+        {
+          "at": "2026-12-07T06:00:12.051Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1089.62M  free = 958.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 59%",
+          "processRssKiB": [
+            {
+              "type": "browser",
+              "rss": 190080
+            },
+            {
+              "type": "renderer",
+              "rss": 61968
+            },
+            {
+              "type": "renderer",
+              "rss": 174704
+            },
+            {
+              "type": "renderer",
+              "rss": 113584
+            },
+            {
+              "type": "GPU",
+              "rss": 127376
+            },
+            {
+              "type": "network.mojom.NetworkService",
+              "rss": 57008
+            },
+            {
+              "type": "storage.mojom.StorageService",
+              "rss": 38944
+            }
+          ]
+        },
+        {
+          "at": "2026-12-07T06:00:22.052Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1089.62M  free = 958.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 58%",
+          "processRssKiB": [
+            {
+              "type": "browser",
+              "rss": 190080
+            },
+            {
+              "type": "renderer",
+              "rss": 61968
+            },
+            {
+              "type": "renderer",
+              "rss": 168864
+            },
+            {
+              "type": "renderer",
+              "rss": 113584
+            },
+            {
+              "type": "GPU",
+              "rss": 127376
+            },
+            {
+              "type": "network.mojom.NetworkService",
+              "rss": 57008
+            },
+            {
+              "type": "storage.mojom.StorageService",
+              "rss": 38944
+            }
+          ]
+        },
+        {
+          "at": "2026-12-07T06:00:32.053Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1089.62M  free = 958.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 61%",
+          "processRssKiB": [
+            {
+              "type": "browser",
+              "rss": 191584
+            },
+            {
+              "type": "renderer",
+              "rss": 61968
+            },
+            {
+              "type": "renderer",
+              "rss": 169248
+            },
+            {
+              "type": "renderer",
+              "rss": 114800
+            },
+            {
+              "type": "GPU",
+              "rss": 127424
+            },
+            {
+              "type": "network.mojom.NetworkService",
+              "rss": 57008
+            },
+            {
+              "type": "storage.mojom.StorageService",
+              "rss": 38944
+            }
+          ]
+        },
+        {
+          "at": "2026-12-07T06:00:42.057Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1089.62M  free = 958.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 58%",
+          "processRssKiB": [
+            {
+              "type": "browser",
+              "rss": 191584
+            },
+            {
+              "type": "renderer",
+              "rss": 61968
+            },
+            {
+              "type": "renderer",
+              "rss": 170320
+            },
+            {
+              "type": "renderer",
+              "rss": 114800
+            },
+            {
+              "type": "GPU",
+              "rss": 127424
+            },
+            {
+              "type": "network.mojom.NetworkService",
+              "rss": 57008
+            },
+            {
+              "type": "storage.mojom.StorageService",
+              "rss": 38944
+            }
+          ]
+        },
+        {
+          "at": "2026-12-07T06:00:52.057Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1089.62M  free = 958.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 61%",
+          "processRssKiB": [
+            {
+              "type": "browser",
+              "rss": 191584
+            },
+            {
+              "type": "renderer",
+              "rss": 61968
+            },
+            {
+              "type": "renderer",
+              "rss": 171280
+            },
+            {
+              "type": "renderer",
+              "rss": 114800
+            },
+            {
+              "type": "GPU",
+              "rss": 127424
+            },
+            {
+              "type": "network.mojom.NetworkService",
+              "rss": 57008
+            },
+            {
+              "type": "storage.mojom.StorageService",
+              "rss": 38944
+            }
+          ]
+        },
+        {
+          "at": "2026-12-07T06:01:02.061Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1089.62M  free = 958.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 58%",
+          "processRssKiB": [
+            {
+              "type": "browser",
+              "rss": 192336
+            },
+            {
+              "type": "renderer",
+              "rss": 62080
+            },
+            {
+              "type": "renderer",
+              "rss": 173664
+            },
+            {
+              "type": "renderer",
+              "rss": 114848
+            },
+            {
+              "type": "GPU",
+              "rss": 127472
+            },
+            {
+              "type": "network.mojom.NetworkService",
+              "rss": 57120
+            },
+            {
+              "type": "storage.mojom.StorageService",
+              "rss": 39312
+            }
+          ]
+        },
+        {
+          "at": "2026-12-07T06:01:02.093Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1089.62M  free = 958.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 58%",
+          "processRssKiB": [
+            {
+              "type": "browser",
+              "rss": 192336
+            },
+            {
+              "type": "renderer",
+              "rss": 62080
+            },
+            {
+              "type": "renderer",
+              "rss": 173664
+            },
+            {
+              "type": "renderer",
+              "rss": 114848
+            },
+            {
+              "type": "GPU",
+              "rss": 127472
+            },
+            {
+              "type": "network.mojom.NetworkService",
+              "rss": 57120
+            },
+            {
+              "type": "storage.mojom.StorageService",
+              "rss": 39312
+            }
+          ]
+        }
+      ],
+      "scenes": [
+        {
+          "at": 0,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.666666666666668,
+            "fps": 59.99999999999999,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              12.999999999999998,
+              7.5,
+              17
+            ],
+            "target": [
+              -0.9999999999999999,
+              1.8,
+              -3.9999999999999996
+            ],
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "inspection"
+          },
+          "player": null
+        },
+        {
+          "at": 3016.5,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.665833333333335,
+            "fps": 60.003000150007495,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              12.999999999999998,
+              7.5,
+              17
+            ],
+            "target": [
+              -0.9999999999999999,
+              1.8,
+              -3.9999999999999996
+            ],
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "inspection"
+          },
+          "player": null
+        },
+        {
+          "at": 6016.400000000001,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.66583333333334,
+            "fps": 60.00300015000748,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              12.999999999999998,
+              7.5,
+              17
+            ],
+            "target": [
+              -0.9999999999999999,
+              1.8,
+              -3.9999999999999996
+            ],
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "inspection"
+          },
+          "player": null
+        },
+        {
+          "at": 9016.3,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.66583333333333,
+            "fps": 60.00300015000751,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              12.999999999999998,
+              7.5,
+              17
+            ],
+            "target": [
+              -0.9999999999999999,
+              1.8,
+              -3.9999999999999996
+            ],
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "inspection"
+          },
+          "player": null
+        },
+        {
+          "at": 12016.2,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.666666666666668,
+            "fps": 59.99999999999999,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              12.999999999999998,
+              7.5,
+              17
+            ],
+            "target": [
+              -0.9999999999999999,
+              1.8,
+              -3.9999999999999996
+            ],
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "inspection"
+          },
+          "player": null
+        },
+        {
+          "at": 15016,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.66583333333333,
+            "fps": 60.00300015000751,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              12.999999999999998,
+              7.5,
+              17
+            ],
+            "target": [
+              -0.9999999999999999,
+              1.8,
+              -3.9999999999999996
+            ],
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "inspection"
+          },
+          "player": null
+        },
+        {
+          "at": 18015.9,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.665833333333346,
+            "fps": 60.00300015000745,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              12.999999999999998,
+              7.5,
+              17
+            ],
+            "target": [
+              -0.9999999999999999,
+              1.8,
+              -3.9999999999999996
+            ],
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "inspection"
+          },
+          "player": null
+        },
+        {
+          "at": 21015.8,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.666666666666668,
+            "fps": 59.99999999999999,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              12.999999999999998,
+              7.5,
+              17
+            ],
+            "target": [
+              -0.9999999999999999,
+              1.8,
+              -3.9999999999999996
+            ],
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "inspection"
+          },
+          "player": null
+        },
+        {
+          "at": 24015.7,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.666666666666668,
+            "fps": 59.99999999999999,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              12.999999999999998,
+              7.5,
+              17
+            ],
+            "target": [
+              -0.9999999999999999,
+              1.8,
+              -3.9999999999999996
+            ],
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "inspection"
+          },
+          "player": null
+        },
+        {
+          "at": 27015.5,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.664999999999996,
+            "fps": 60.00600060006002,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              12.999999999999998,
+              7.5,
+              17
+            ],
+            "target": [
+              -0.9999999999999999,
+              1.8,
+              -3.9999999999999996
+            ],
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "inspection"
+          },
+          "player": null
+        },
+        {
+          "at": 30015.4,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.665833333333346,
+            "fps": 60.00300015000745,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              12.999999999999998,
+              7.5,
+              17
+            ],
+            "target": [
+              -0.9999999999999999,
+              1.8,
+              -3.9999999999999996
+            ],
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "inspection"
+          },
+          "player": null
+        },
+        {
+          "at": 33015.299999999996,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.665833333333346,
+            "fps": 60.00300015000745,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              12.999999999999998,
+              7.5,
+              17
+            ],
+            "target": [
+              -0.9999999999999999,
+              1.8,
+              -3.9999999999999996
+            ],
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "inspection"
+          },
+          "player": null
+        },
+        {
+          "at": 36015.2,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.665833333333346,
+            "fps": 60.00300015000745,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              12.999999999999998,
+              7.5,
+              17
+            ],
+            "target": [
+              -0.9999999999999999,
+              1.8,
+              -3.9999999999999996
+            ],
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "inspection"
+          },
+          "player": null
+        },
+        {
+          "at": 39015.1,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.665833333333346,
+            "fps": 60.00300015000745,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              12.999999999999998,
+              7.5,
+              17
+            ],
+            "target": [
+              -0.9999999999999999,
+              1.8,
+              -3.9999999999999996
+            ],
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "inspection"
+          },
+          "player": null
+        },
+        {
+          "at": 42014.899999999994,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.664999999999964,
+            "fps": 60.00600060006014,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              12.999999999999998,
+              7.5,
+              17
+            ],
+            "target": [
+              -0.9999999999999999,
+              1.8,
+              -3.9999999999999996
+            ],
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "inspection"
+          },
+          "player": null
+        },
+        {
+          "at": 45014.899999999994,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.666666666666668,
+            "fps": 59.99999999999999,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              12.999999999999998,
+              7.5,
+              17
+            ],
+            "target": [
+              -0.9999999999999999,
+              1.8,
+              -3.9999999999999996
+            ],
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "inspection"
+          },
+          "player": null
+        },
+        {
+          "at": 48014.7,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.665833333333346,
+            "fps": 60.00300015000745,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              12.999999999999998,
+              7.5,
+              17
+            ],
+            "target": [
+              -0.9999999999999999,
+              1.8,
+              -3.9999999999999996
+            ],
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "inspection"
+          },
+          "player": null
+        },
+        {
+          "at": 51014.6,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.665833333333346,
+            "fps": 60.00300015000745,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              12.999999999999998,
+              7.5,
+              17
+            ],
+            "target": [
+              -0.9999999999999999,
+              1.8,
+              -3.9999999999999996
+            ],
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "inspection"
+          },
+          "player": null
+        },
+        {
+          "at": 54014.5,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.665833333333346,
+            "fps": 60.00300015000745,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              12.999999999999998,
+              7.5,
+              17
+            ],
+            "target": [
+              -0.9999999999999999,
+              1.8,
+              -3.9999999999999996
+            ],
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "inspection"
+          },
+          "player": null
+        },
+        {
+          "at": 57014.399999999994,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.665833333333286,
+            "fps": 60.00300015000767,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              12.999999999999998,
+              7.5,
+              17
+            ],
+            "target": [
+              -0.9999999999999999,
+              1.8,
+              -3.9999999999999996
+            ],
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "inspection"
+          },
+          "player": null
+        },
+        {
+          "at": 60014.299999999996,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.665833333333346,
+            "fps": 60.00300015000745,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              12.999999999999998,
+              7.5,
+              17
+            ],
+            "target": [
+              -0.9999999999999999,
+              1.8,
+              -3.9999999999999996
+            ],
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "inspection"
+          },
+          "player": null
+        }
+      ],
+      "externalRequests": [],
+      "pageErrors": []
+    },
+    "motionDirector": {
+      "label": "motionDirector",
+      "artifactSha256": "fba6e6e65e4ac0aca2d2ac1f590fd1de4bc3dac03e2d54fb9ebe008ba543083e",
+      "capabilities": {
+        "three": "187",
+        "api": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+        "maxTextureSize": 16384,
+        "maxSamples": 4
+      },
+      "seconds": 60.0143,
+      "frames": 3601,
+      "fps": 60.00236610274552,
+      "p50Ms": 16.69999999999709,
+      "p95Ms": 16.700000000004366,
+      "p99Ms": 16.80000000000291,
+      "over33ms": 0,
+      "maxMs": 16.80000000000291,
+      "render": {
+        "calls": 24,
+        "triangles": 110212,
+        "buffer": [
+          1440,
+          900
+        ]
+      },
+      "scriptDurationDeltaSeconds": 3.2805619999999998,
+      "taskDurationDeltaSeconds": 4.564002,
+      "usedJsHeapBytes": 11715316,
+      "memory": [
+        {
+          "at": "2026-12-07T06:01:04.376Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1089.62M  free = 958.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 58%",
+          "processRssKiB": [
+            {
+              "type": "browser",
+              "rss": 196240
+            },
+            {
+              "type": "renderer",
+              "rss": 62032
+            },
+            {
+              "type": "renderer",
+              "rss": 173056
+            },
+            {
+              "type": "renderer",
+              "rss": 113664
+            },
+            {
+              "type": "GPU",
+              "rss": 130112
+            },
+            {
+              "type": "network.mojom.NetworkService",
+              "rss": 58992
+            },
+            {
+              "type": "storage.mojom.StorageService",
+              "rss": 40720
+            }
+          ]
+        },
+        {
+          "at": "2026-12-07T06:01:14.400Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1089.62M  free = 958.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 58%",
+          "processRssKiB": [
+            {
+              "type": "browser",
+              "rss": 196144
+            },
+            {
+              "type": "renderer",
+              "rss": 62032
+            },
+            {
+              "type": "renderer",
+              "rss": 176416
+            },
+            {
+              "type": "renderer",
+              "rss": 113648
+            },
+            {
+              "type": "GPU",
+              "rss": 130448
+            },
+            {
+              "type": "network.mojom.NetworkService",
+              "rss": 59136
+            },
+            {
+              "type": "storage.mojom.StorageService",
+              "rss": 40720
+            }
+          ]
+        },
+        {
+          "at": "2026-12-07T06:01:24.402Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1089.62M  free = 958.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 57%",
+          "processRssKiB": [
+            {
+              "type": "browser",
+              "rss": 196096
+            },
+            {
+              "type": "renderer",
+              "rss": 62032
+            },
+            {
+              "type": "renderer",
+              "rss": 176928
+            },
+            {
+              "type": "renderer",
+              "rss": 113648
+            },
+            {
+              "type": "GPU",
+              "rss": 130448
+            },
+            {
+              "type": "network.mojom.NetworkService",
+              "rss": 59168
+            },
+            {
+              "type": "storage.mojom.StorageService",
+              "rss": 40720
+            }
+          ]
+        },
+        {
+          "at": "2026-12-07T06:01:34.408Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1089.62M  free = 958.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 58%",
+          "processRssKiB": [
+            {
+              "type": "browser",
+              "rss": 196128
+            },
+            {
+              "type": "renderer",
+              "rss": 62032
+            },
+            {
+              "type": "renderer",
+              "rss": 171520
+            },
+            {
+              "type": "renderer",
+              "rss": 115008
+            },
+            {
+              "type": "GPU",
+              "rss": 130448
+            },
+            {
+              "type": "network.mojom.NetworkService",
+              "rss": 59168
+            },
+            {
+              "type": "storage.mojom.StorageService",
+              "rss": 40720
+            }
+          ]
+        },
+        {
+          "at": "2026-12-07T06:01:44.405Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1089.62M  free = 958.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 58%",
+          "processRssKiB": [
+            {
+              "type": "browser",
+              "rss": 196112
+            },
+            {
+              "type": "renderer",
+              "rss": 62032
+            },
+            {
+              "type": "renderer",
+              "rss": 172128
+            },
+            {
+              "type": "renderer",
+              "rss": 115008
+            },
+            {
+              "type": "GPU",
+              "rss": 130448
+            },
+            {
+              "type": "network.mojom.NetworkService",
+              "rss": 59168
+            },
+            {
+              "type": "storage.mojom.StorageService",
+              "rss": 40720
+            }
+          ]
+        },
+        {
+          "at": "2026-12-07T06:01:54.407Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1089.62M  free = 958.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 58%",
+          "processRssKiB": [
+            {
+              "type": "browser",
+              "rss": 196144
+            },
+            {
+              "type": "renderer",
+              "rss": 62032
+            },
+            {
+              "type": "renderer",
+              "rss": 173696
+            },
+            {
+              "type": "renderer",
+              "rss": 115008
+            },
+            {
+              "type": "GPU",
+              "rss": 130448
+            },
+            {
+              "type": "network.mojom.NetworkService",
+              "rss": 59168
+            },
+            {
+              "type": "storage.mojom.StorageService",
+              "rss": 40720
+            }
+          ]
+        },
+        {
+          "at": "2026-12-07T06:02:04.408Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1089.62M  free = 958.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 58%",
+          "processRssKiB": [
+            {
+              "type": "browser",
+              "rss": 197184
+            },
+            {
+              "type": "renderer",
+              "rss": 62144
+            },
+            {
+              "type": "renderer",
+              "rss": 175536
+            },
+            {
+              "type": "renderer",
+              "rss": 115056
+            },
+            {
+              "type": "GPU",
+              "rss": 130544
+            },
+            {
+              "type": "network.mojom.NetworkService",
+              "rss": 59280
+            },
+            {
+              "type": "storage.mojom.StorageService",
+              "rss": 40720
+            }
+          ]
+        },
+        {
+          "at": "2026-12-07T06:02:04.444Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1089.62M  free = 958.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 58%",
+          "processRssKiB": [
+            {
+              "type": "browser",
+              "rss": 197200
+            },
+            {
+              "type": "renderer",
+              "rss": 62144
+            },
+            {
+              "type": "renderer",
+              "rss": 176096
+            },
+            {
+              "type": "renderer",
+              "rss": 115056
+            },
+            {
+              "type": "GPU",
+              "rss": 130544
+            },
+            {
+              "type": "network.mojom.NetworkService",
+              "rss": 59280
+            },
+            {
+              "type": "storage.mojom.StorageService",
+              "rss": 40720
+            }
+          ]
+        }
+      ],
+      "scenes": [
+        {
+          "at": 0,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.665833333333335,
+            "fps": 60.003000150007495,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              12.999999999999998,
+              7.5,
+              17
+            ],
+            "target": [
+              -0.9999999999999999,
+              1.8,
+              -3.9999999999999996
+            ],
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "director"
+          },
+          "player": {
+            "position": [
+              6,
+              -0.22699462413787794,
+              9
+            ],
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "yaw": 0.5934119456780721,
+            "height": 1.82,
+            "grounded": true,
+            "crouched": false,
+            "gait": "idle",
+            "duration": 2.1833333333333282,
+            "ticks": 262,
+            "groundDistance": 0,
+            "gaitPhase": 0,
+            "landings": 0,
+            "jumps": 0,
+            "impacts": 0,
+            "steps": 0
+          }
+        },
+        {
+          "at": 3016.5999999999995,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.66583333333333,
+            "fps": 60.00300015000751,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              12.999999999999998,
+              7.5,
+              17
+            ],
+            "target": [
+              -0.9999999999999999,
+              1.8,
+              -3.9999999999999996
+            ],
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "director"
+          },
+          "player": {
+            "position": [
+              6,
+              -0.22699462413787794,
+              9
+            ],
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "yaw": 0.5934119456780721,
+            "height": 1.82,
+            "grounded": true,
+            "crouched": false,
+            "gait": "idle",
+            "duration": 5.200000000000048,
+            "ticks": 624,
+            "groundDistance": 0,
+            "gaitPhase": 0,
+            "landings": 0,
+            "jumps": 0,
+            "impacts": 0,
+            "steps": 0
+          }
+        },
+        {
+          "at": 6016.400000000001,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.66583333333334,
+            "fps": 60.00300015000748,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              12.999999999999998,
+              7.5,
+              17
+            ],
+            "target": [
+              -0.9999999999999999,
+              1.8,
+              -3.9999999999999996
+            ],
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "director"
+          },
+          "player": {
+            "position": [
+              6,
+              -0.22699462413787794,
+              9
+            ],
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "yaw": 0.5934119456780721,
+            "height": 1.82,
+            "grounded": true,
+            "crouched": false,
+            "gait": "idle",
+            "duration": 8.200000000000175,
+            "ticks": 984,
+            "groundDistance": 0,
+            "gaitPhase": 0,
+            "landings": 0,
+            "jumps": 0,
+            "impacts": 0,
+            "steps": 0
+          }
+        },
+        {
+          "at": 9016.3,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.66583333333333,
+            "fps": 60.00300015000751,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              12.999999999999998,
+              7.5,
+              17
+            ],
+            "target": [
+              -0.9999999999999999,
+              1.8,
+              -3.9999999999999996
+            ],
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "director"
+          },
+          "player": {
+            "position": [
+              6,
+              -0.22699462413787794,
+              9
+            ],
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "yaw": 0.5934119456780721,
+            "height": 1.82,
+            "grounded": true,
+            "crouched": false,
+            "gait": "idle",
+            "duration": 11.200000000000005,
+            "ticks": 1344,
+            "groundDistance": 0,
+            "gaitPhase": 0,
+            "landings": 0,
+            "jumps": 0,
+            "impacts": 0,
+            "steps": 0
+          }
+        },
+        {
+          "at": 12016.2,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.66583333333333,
+            "fps": 60.00300015000751,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              12.999999999999998,
+              7.5,
+              17
+            ],
+            "target": [
+              -0.9999999999999999,
+              1.8,
+              -3.9999999999999996
+            ],
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "director"
+          },
+          "player": {
+            "position": [
+              6,
+              -0.22699462413787794,
+              9
+            ],
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "yaw": 0.5934119456780721,
+            "height": 1.82,
+            "grounded": true,
+            "crouched": false,
+            "gait": "idle",
+            "duration": 14.199999999999834,
+            "ticks": 1704,
+            "groundDistance": 0,
+            "gaitPhase": 0,
+            "landings": 0,
+            "jumps": 0,
+            "impacts": 0,
+            "steps": 0
+          }
+        },
+        {
+          "at": 15016,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.664999999999996,
+            "fps": 60.00600060006002,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              12.999999999999998,
+              7.5,
+              17
+            ],
+            "target": [
+              -0.9999999999999999,
+              1.8,
+              -3.9999999999999996
+            ],
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "director"
+          },
+          "player": {
+            "position": [
+              6,
+              -0.22699462413787794,
+              9
+            ],
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "yaw": 0.5934119456780721,
+            "height": 1.82,
+            "grounded": true,
+            "crouched": false,
+            "gait": "idle",
+            "duration": 17.199999999999665,
+            "ticks": 2064,
+            "groundDistance": 0,
+            "gaitPhase": 0,
+            "landings": 0,
+            "jumps": 0,
+            "impacts": 0,
+            "steps": 0
+          }
+        },
+        {
+          "at": 18016,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.666666666666668,
+            "fps": 59.99999999999999,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              12.999999999999998,
+              7.5,
+              17
+            ],
+            "target": [
+              -0.9999999999999999,
+              1.8,
+              -3.9999999999999996
+            ],
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "director"
+          },
+          "player": {
+            "position": [
+              6,
+              -0.22699462413787794,
+              9
+            ],
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "yaw": 0.5934119456780721,
+            "height": 1.82,
+            "grounded": true,
+            "crouched": false,
+            "gait": "idle",
+            "duration": 20.199999999999495,
+            "ticks": 2424,
+            "groundDistance": 0,
+            "gaitPhase": 0,
+            "landings": 0,
+            "jumps": 0,
+            "impacts": 0,
+            "steps": 0
+          }
+        },
+        {
+          "at": 21015.9,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.666666666666668,
+            "fps": 59.99999999999999,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              12.999999999999998,
+              7.5,
+              17
+            ],
+            "target": [
+              -0.9999999999999999,
+              1.8,
+              -3.9999999999999996
+            ],
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "director"
+          },
+          "player": {
+            "position": [
+              6,
+              -0.22699462413787794,
+              9
+            ],
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "yaw": 0.5934119456780721,
+            "height": 1.82,
+            "grounded": true,
+            "crouched": false,
+            "gait": "idle",
+            "duration": 23.199999999999324,
+            "ticks": 2784,
+            "groundDistance": 0,
+            "gaitPhase": 0,
+            "landings": 0,
+            "jumps": 0,
+            "impacts": 0,
+            "steps": 0
+          }
+        },
+        {
+          "at": 24015.7,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.665833333333346,
+            "fps": 60.00300015000745,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              12.999999999999998,
+              7.5,
+              17
+            ],
+            "target": [
+              -0.9999999999999999,
+              1.8,
+              -3.9999999999999996
+            ],
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "director"
+          },
+          "player": {
+            "position": [
+              6,
+              -0.22699462413787794,
+              9
+            ],
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "yaw": 0.5934119456780721,
+            "height": 1.82,
+            "grounded": true,
+            "crouched": false,
+            "gait": "idle",
+            "duration": 26.199999999999154,
+            "ticks": 3144,
+            "groundDistance": 0,
+            "gaitPhase": 0,
+            "landings": 0,
+            "jumps": 0,
+            "impacts": 0,
+            "steps": 0
+          }
+        },
+        {
+          "at": 27015.600000000002,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.666666666666668,
+            "fps": 59.99999999999999,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              12.999999999999998,
+              7.5,
+              17
+            ],
+            "target": [
+              -0.9999999999999999,
+              1.8,
+              -3.9999999999999996
+            ],
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "director"
+          },
+          "player": {
+            "position": [
+              6,
+              -0.22699462413787794,
+              9
+            ],
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "yaw": 0.5934119456780721,
+            "height": 1.82,
+            "grounded": true,
+            "crouched": false,
+            "gait": "idle",
+            "duration": 29.199999999998983,
+            "ticks": 3504,
+            "groundDistance": 0,
+            "gaitPhase": 0,
+            "landings": 0,
+            "jumps": 0,
+            "impacts": 0,
+            "steps": 0
+          }
+        },
+        {
+          "at": 30015.5,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.665833333333314,
+            "fps": 60.00300015000757,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              12.999999999999998,
+              7.5,
+              17
+            ],
+            "target": [
+              -0.9999999999999999,
+              1.8,
+              -3.9999999999999996
+            ],
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "director"
+          },
+          "player": {
+            "position": [
+              6,
+              -0.22699462413787794,
+              9
+            ],
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "yaw": 0.5934119456780721,
+            "height": 1.82,
+            "grounded": true,
+            "crouched": false,
+            "gait": "idle",
+            "duration": 32.199999999998816,
+            "ticks": 3864,
+            "groundDistance": 0,
+            "gaitPhase": 0,
+            "landings": 0,
+            "jumps": 0,
+            "impacts": 0,
+            "steps": 0
+          }
+        },
+        {
+          "at": 33015.299999999996,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.665833333333346,
+            "fps": 60.00300015000745,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              12.999999999999998,
+              7.5,
+              17
+            ],
+            "target": [
+              -0.9999999999999999,
+              1.8,
+              -3.9999999999999996
+            ],
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "director"
+          },
+          "player": {
+            "position": [
+              6,
+              -0.22699462413787794,
+              9
+            ],
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "yaw": 0.5934119456780721,
+            "height": 1.82,
+            "grounded": true,
+            "crouched": false,
+            "gait": "idle",
+            "duration": 35.199999999998646,
+            "ticks": 4224,
+            "groundDistance": 0,
+            "gaitPhase": 0,
+            "landings": 0,
+            "jumps": 0,
+            "impacts": 0,
+            "steps": 0
+          }
+        },
+        {
+          "at": 36015.2,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.665833333333346,
+            "fps": 60.00300015000745,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              12.999999999999998,
+              7.5,
+              17
+            ],
+            "target": [
+              -0.9999999999999999,
+              1.8,
+              -3.9999999999999996
+            ],
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "director"
+          },
+          "player": {
+            "position": [
+              6,
+              -0.22699462413787794,
+              9
+            ],
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "yaw": 0.5934119456780721,
+            "height": 1.82,
+            "grounded": true,
+            "crouched": false,
+            "gait": "idle",
+            "duration": 38.199999999998475,
+            "ticks": 4584,
+            "groundDistance": 0,
+            "gaitPhase": 0,
+            "landings": 0,
+            "jumps": 0,
+            "impacts": 0,
+            "steps": 0
+          }
+        },
+        {
+          "at": 39015.1,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.665833333333346,
+            "fps": 60.00300015000745,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              12.999999999999998,
+              7.5,
+              17
+            ],
+            "target": [
+              -0.9999999999999999,
+              1.8,
+              -3.9999999999999996
+            ],
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "director"
+          },
+          "player": {
+            "position": [
+              6,
+              -0.22699462413787794,
+              9
+            ],
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "yaw": 0.5934119456780721,
+            "height": 1.82,
+            "grounded": true,
+            "crouched": false,
+            "gait": "idle",
+            "duration": 41.199999999998305,
+            "ticks": 4944,
+            "groundDistance": 0,
+            "gaitPhase": 0,
+            "landings": 0,
+            "jumps": 0,
+            "impacts": 0,
+            "steps": 0
+          }
+        },
+        {
+          "at": 42015,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.665833333333346,
+            "fps": 60.00300015000745,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              12.999999999999998,
+              7.5,
+              17
+            ],
+            "target": [
+              -0.9999999999999999,
+              1.8,
+              -3.9999999999999996
+            ],
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "director"
+          },
+          "player": {
+            "position": [
+              6,
+              -0.22699462413787794,
+              9
+            ],
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "yaw": 0.5934119456780721,
+            "height": 1.82,
+            "grounded": true,
+            "crouched": false,
+            "gait": "idle",
+            "duration": 44.199999999998134,
+            "ticks": 5304,
+            "groundDistance": 0,
+            "gaitPhase": 0,
+            "landings": 0,
+            "jumps": 0,
+            "impacts": 0,
+            "steps": 0
+          }
+        },
+        {
+          "at": 45014.899999999994,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.666666666666668,
+            "fps": 59.99999999999999,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              12.999999999999998,
+              7.5,
+              17
+            ],
+            "target": [
+              -0.9999999999999999,
+              1.8,
+              -3.9999999999999996
+            ],
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "director"
+          },
+          "player": {
+            "position": [
+              6,
+              -0.22699462413787794,
+              9
+            ],
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "yaw": 0.5934119456780721,
+            "height": 1.82,
+            "grounded": true,
+            "crouched": false,
+            "gait": "idle",
+            "duration": 47.199999999997964,
+            "ticks": 5664,
+            "groundDistance": 0,
+            "gaitPhase": 0,
+            "landings": 0,
+            "jumps": 0,
+            "impacts": 0,
+            "steps": 0
+          }
+        },
+        {
+          "at": 48014.7,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.665833333333346,
+            "fps": 60.00300015000745,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              12.999999999999998,
+              7.5,
+              17
+            ],
+            "target": [
+              -0.9999999999999999,
+              1.8,
+              -3.9999999999999996
+            ],
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "director"
+          },
+          "player": {
+            "position": [
+              6,
+              -0.22699462413787794,
+              9
+            ],
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "yaw": 0.5934119456780721,
+            "height": 1.82,
+            "grounded": true,
+            "crouched": false,
+            "gait": "idle",
+            "duration": 50.19999999999779,
+            "ticks": 6024,
+            "groundDistance": 0,
+            "gaitPhase": 0,
+            "landings": 0,
+            "jumps": 0,
+            "impacts": 0,
+            "steps": 0
+          }
+        },
+        {
+          "at": 51014.7,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.666666666666668,
+            "fps": 59.99999999999999,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              12.999999999999998,
+              7.5,
+              17
+            ],
+            "target": [
+              -0.9999999999999999,
+              1.8,
+              -3.9999999999999996
+            ],
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "director"
+          },
+          "player": {
+            "position": [
+              6,
+              -0.22699462413787794,
+              9
+            ],
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "yaw": 0.5934119456780721,
+            "height": 1.82,
+            "grounded": true,
+            "crouched": false,
+            "gait": "idle",
+            "duration": 53.19999999999762,
+            "ticks": 6384,
+            "groundDistance": 0,
+            "gaitPhase": 0,
+            "landings": 0,
+            "jumps": 0,
+            "impacts": 0,
+            "steps": 0
+          }
+        },
+        {
+          "at": 54014.5,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.665833333333346,
+            "fps": 60.00300015000745,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              12.999999999999998,
+              7.5,
+              17
+            ],
+            "target": [
+              -0.9999999999999999,
+              1.8,
+              -3.9999999999999996
+            ],
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "director"
+          },
+          "player": {
+            "position": [
+              6,
+              -0.22699462413787794,
+              9
+            ],
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "yaw": 0.5934119456780721,
+            "height": 1.82,
+            "grounded": true,
+            "crouched": false,
+            "gait": "idle",
+            "duration": 56.19999999999745,
+            "ticks": 6744,
+            "groundDistance": 0,
+            "gaitPhase": 0,
+            "landings": 0,
+            "jumps": 0,
+            "impacts": 0,
+            "steps": 0
+          }
+        },
+        {
+          "at": 57014.399999999994,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.665833333333286,
+            "fps": 60.00300015000767,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              12.999999999999998,
+              7.5,
+              17
+            ],
+            "target": [
+              -0.9999999999999999,
+              1.8,
+              -3.9999999999999996
+            ],
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "director"
+          },
+          "player": {
+            "position": [
+              6,
+              -0.22699462413787794,
+              9
+            ],
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "yaw": 0.5934119456780721,
+            "height": 1.82,
+            "grounded": true,
+            "crouched": false,
+            "gait": "idle",
+            "duration": 59.19999999999728,
+            "ticks": 7104,
+            "groundDistance": 0,
+            "gaitPhase": 0,
+            "landings": 0,
+            "jumps": 0,
+            "impacts": 0,
+            "steps": 0
+          }
+        },
+        {
+          "at": 60014.299999999996,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.666666666666668,
+            "fps": 59.99999999999999,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              12.999999999999998,
+              7.5,
+              17
+            ],
+            "target": [
+              -0.9999999999999999,
+              1.8,
+              -3.9999999999999996
+            ],
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "director"
+          },
+          "player": {
+            "position": [
+              6,
+              -0.22699462413787794,
+              9
+            ],
+            "velocity": [
+              0,
+              0,
+              0
+            ],
+            "yaw": 0.5934119456780721,
+            "height": 1.82,
+            "grounded": true,
+            "crouched": false,
+            "gait": "idle",
+            "duration": 62.19999999999711,
+            "ticks": 7464,
+            "groundDistance": 0,
+            "gaitPhase": 0,
+            "landings": 0,
+            "jumps": 0,
+            "impacts": 0,
+            "steps": 0
+          }
+        }
+      ],
+      "externalRequests": [],
+      "pageErrors": []
+    },
+    "motionLive": {
+      "label": "motionLive",
+      "artifactSha256": "fba6e6e65e4ac0aca2d2ac1f590fd1de4bc3dac03e2d54fb9ebe008ba543083e",
+      "capabilities": {
+        "three": "187",
+        "api": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+        "maxTextureSize": 16384,
+        "maxSamples": 4
+      },
+      "seconds": 60.014199999999995,
+      "frames": 3601,
+      "fps": 60.00246608302702,
+      "p50Ms": 16.69999999999709,
+      "p95Ms": 16.700000000004366,
+      "p99Ms": 16.80000000000291,
+      "over33ms": 0,
+      "maxMs": 16.80000000000291,
+      "render": {
+        "calls": 24,
+        "triangles": 110212,
+        "buffer": [
+          1440,
+          900
+        ]
+      },
+      "scriptDurationDeltaSeconds": 3.426742,
+      "taskDurationDeltaSeconds": 4.748964,
+      "usedJsHeapBytes": 8520804,
+      "memory": [
+        {
+          "at": "2026-12-07T06:02:06.780Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1089.62M  free = 958.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 58%",
+          "processRssKiB": [
+            {
+              "type": "browser",
+              "rss": 198864
+            },
+            {
+              "type": "renderer",
+              "rss": 62096
+            },
+            {
+              "type": "renderer",
+              "rss": 172896
+            },
+            {
+              "type": "renderer",
+              "rss": 113840
+            },
+            {
+              "type": "GPU",
+              "rss": 131104
+            },
+            {
+              "type": "network.mojom.NetworkService",
+              "rss": 59296
+            },
+            {
+              "type": "storage.mojom.StorageService",
+              "rss": 40976
+            }
+          ]
+        },
+        {
+          "at": "2026-12-07T06:02:16.805Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1089.62M  free = 958.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 59%",
+          "processRssKiB": [
+            {
+              "type": "browser",
+              "rss": 198784
+            },
+            {
+              "type": "renderer",
+              "rss": 62064
+            },
+            {
+              "type": "renderer",
+              "rss": 177792
+            },
+            {
+              "type": "renderer",
+              "rss": 113824
+            },
+            {
+              "type": "GPU",
+              "rss": 131376
+            },
+            {
+              "type": "network.mojom.NetworkService",
+              "rss": 59296
+            },
+            {
+              "type": "storage.mojom.StorageService",
+              "rss": 40976
+            }
+          ]
+        },
+        {
+          "at": "2026-12-07T06:02:26.806Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1089.62M  free = 958.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 59%",
+          "processRssKiB": [
+            {
+              "type": "browser",
+              "rss": 198784
+            },
+            {
+              "type": "renderer",
+              "rss": 62064
+            },
+            {
+              "type": "renderer",
+              "rss": 177440
+            },
+            {
+              "type": "renderer",
+              "rss": 113824
+            },
+            {
+              "type": "GPU",
+              "rss": 131376
+            },
+            {
+              "type": "network.mojom.NetworkService",
+              "rss": 59296
+            },
+            {
+              "type": "storage.mojom.StorageService",
+              "rss": 40976
+            }
+          ]
+        },
+        {
+          "at": "2026-12-07T06:02:36.810Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1089.62M  free = 958.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 59%",
+          "processRssKiB": [
+            {
+              "type": "browser",
+              "rss": 198736
+            },
+            {
+              "type": "renderer",
+              "rss": 62064
+            },
+            {
+              "type": "renderer",
+              "rss": 177552
+            },
+            {
+              "type": "renderer",
+              "rss": 115040
+            },
+            {
+              "type": "GPU",
+              "rss": 131376
+            },
+            {
+              "type": "network.mojom.NetworkService",
+              "rss": 59296
+            },
+            {
+              "type": "storage.mojom.StorageService",
+              "rss": 40976
+            }
+          ]
+        },
+        {
+          "at": "2026-12-07T06:02:46.813Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1089.62M  free = 958.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 59%",
+          "processRssKiB": [
+            {
+              "type": "browser",
+              "rss": 198736
+            },
+            {
+              "type": "renderer",
+              "rss": 62064
+            },
+            {
+              "type": "renderer",
+              "rss": 177712
+            },
+            {
+              "type": "renderer",
+              "rss": 115152
+            },
+            {
+              "type": "GPU",
+              "rss": 131376
+            },
+            {
+              "type": "network.mojom.NetworkService",
+              "rss": 59296
+            },
+            {
+              "type": "storage.mojom.StorageService",
+              "rss": 40976
+            }
+          ]
+        },
+        {
+          "at": "2026-12-07T06:02:56.814Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1089.62M  free = 958.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 59%",
+          "processRssKiB": [
+            {
+              "type": "browser",
+              "rss": 198736
+            },
+            {
+              "type": "renderer",
+              "rss": 62064
+            },
+            {
+              "type": "renderer",
+              "rss": 178176
+            },
+            {
+              "type": "renderer",
+              "rss": 115152
+            },
+            {
+              "type": "GPU",
+              "rss": 131376
+            },
+            {
+              "type": "network.mojom.NetworkService",
+              "rss": 59296
+            },
+            {
+              "type": "storage.mojom.StorageService",
+              "rss": 40976
+            }
+          ]
+        },
+        {
+          "at": "2026-12-07T06:03:06.823Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1089.62M  free = 958.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 58%",
+          "processRssKiB": [
+            {
+              "type": "browser",
+              "rss": 198960
+            },
+            {
+              "type": "renderer",
+              "rss": 62176
+            },
+            {
+              "type": "renderer",
+              "rss": 180368
+            },
+            {
+              "type": "renderer",
+              "rss": 115168
+            },
+            {
+              "type": "GPU",
+              "rss": 130320
+            },
+            {
+              "type": "network.mojom.NetworkService",
+              "rss": 59328
+            },
+            {
+              "type": "storage.mojom.StorageService",
+              "rss": 40976
+            }
+          ]
+        },
+        {
+          "at": "2026-12-07T06:03:07.199Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1089.62M  free = 958.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 59%",
+          "processRssKiB": [
+            {
+              "type": "browser",
+              "rss": 198960
+            },
+            {
+              "type": "renderer",
+              "rss": 62176
+            },
+            {
+              "type": "renderer",
+              "rss": 180736
+            },
+            {
+              "type": "renderer",
+              "rss": 115168
+            },
+            {
+              "type": "GPU",
+              "rss": 130320
+            },
+            {
+              "type": "network.mojom.NetworkService",
+              "rss": 59328
+            },
+            {
+              "type": "storage.mojom.StorageService",
+              "rss": 40976
+            }
+          ]
+        }
+      ],
+      "scenes": [
+        {
+          "at": 0,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.666666666666668,
+            "fps": 59.99999999999999,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              5.997879726907674,
+              1.5868387091954554,
+              8.99685656587073
+            ],
+            "target": null,
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "first"
+          },
+          "player": {
+            "position": [
+              5.997879726907674,
+              -0.0931612908045446,
+              8.99685656587073
+            ],
+            "velocity": [
+              -0.10438267531453943,
+              5.205,
+              -0.1547536802102744
+            ],
+            "yaw": 0.5934119456780722,
+            "height": 1.82,
+            "grounded": false,
+            "crouched": false,
+            "gait": "airborne",
+            "duration": 2.2416666666666614,
+            "ticks": 269,
+            "groundDistance": 0,
+            "gaitPhase": 0,
+            "landings": 0,
+            "jumps": 1,
+            "impacts": 0,
+            "steps": 0
+          }
+        },
+        {
+          "at": 3016.3999999999996,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.66583333333333,
+            "fps": 60.00300015000751,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              8.937930642490837,
+              1.4620212804588544,
+              8.88093779995225
+            ],
+            "target": null,
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "first"
+          },
+          "player": {
+            "position": [
+              8.94209524701823,
+              -0.22397961783659828,
+              8.878128738729242
+            ],
+            "velocity": [
+              -2.8788828894295118,
+              0,
+              1.9866129004244644
+            ],
+            "yaw": 2.1748225337608353,
+            "height": 1.82,
+            "grounded": true,
+            "crouched": false,
+            "gait": "walk",
+            "duration": 5.250000000000051,
+            "ticks": 630,
+            "groundDistance": 7.037624254834358,
+            "gaitPhase": 28.478533584740273,
+            "landings": 1,
+            "jumps": 1,
+            "impacts": 0,
+            "steps": 9
+          }
+        },
+        {
+          "at": 6016.3,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.66583333333334,
+            "fps": 60.00300015000748,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              8.00807312362473,
+              2.2207147649666004,
+              6.578869351668816
+            ],
+            "target": null,
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "first"
+          },
+          "player": {
+            "position": [
+              8.008085875868307,
+              0.5407182878207116,
+              6.578860750171914
+            ],
+            "velocity": [
+              1.2164295788972599,
+              -2.6566666666666703,
+              1.6405155116484147
+            ],
+            "yaw": -2.503558761063614,
+            "height": 1.82,
+            "grounded": false,
+            "crouched": false,
+            "gait": "airborne",
+            "duration": 8.250000000000172,
+            "ticks": 990,
+            "groundDistance": 15.405694739831052,
+            "gaitPhase": 62.312418045904224,
+            "landings": 1,
+            "jumps": 2,
+            "impacts": 0,
+            "steps": 19
+          }
+        },
+        {
+          "at": 9016.3,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.666666666666668,
+            "fps": 59.99999999999999,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              6.483616146112307,
+              1.6544999157935885,
+              5.275347548252885
+            ],
+            "target": null,
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "first"
+          },
+          "player": {
+            "position": [
+              6.476026507249811,
+              -0.030808372095770552,
+              5.280466824305397
+            ],
+            "velocity": [
+              3.730669076497687,
+              0,
+              -2.516368065618361
+            ],
+            "yaw": -0.9773843811168245,
+            "height": 1.82,
+            "grounded": true,
+            "crouched": false,
+            "gait": "walk",
+            "duration": 11.250000000000002,
+            "ticks": 1350,
+            "groundDistance": 24.263784030163755,
+            "gaitPhase": 98.14575264647485,
+            "landings": 2,
+            "jumps": 2,
+            "impacts": 0,
+            "steps": 31
+          }
+        },
+        {
+          "at": 12016.099999999999,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.66583333333333,
+            "fps": 60.00300015000751,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              5.407402032572537,
+              1.5767536839480187,
+              7.743367872489338
+            ],
+            "target": null,
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "first"
+          },
+          "player": {
+            "position": [
+              5.402314993837687,
+              -0.10043322907932706,
+              7.746799123441502
+            ],
+            "velocity": [
+              -0.09599478176248046,
+              0,
+              -0.14231811662195218
+            ],
+            "yaw": 0.593411945678072,
+            "height": 1.82,
+            "grounded": true,
+            "crouched": false,
+            "gait": "walk",
+            "duration": 14.249999999999831,
+            "ticks": 1710,
+            "groundDistance": 31.413541350892928,
+            "gaitPhase": 127.0633235494975,
+            "landings": 3,
+            "jumps": 3,
+            "impacts": 0,
+            "steps": 40
+          }
+        },
+        {
+          "at": 15016,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.66583333333333,
+            "fps": 60.00300015000751,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              7.012189829284119,
+              1.425506219885406,
+              9.951746408361167
+            ],
+            "target": null,
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "first"
+          },
+          "player": {
+            "position": [
+              7.0117405814868965,
+              -0.2593881622076628,
+              9.952049429826566
+            ],
+            "velocity": [
+              -1.3047834414317427,
+              0,
+              -1.9344210026284303
+            ],
+            "yaw": 0.5934119456780722,
+            "height": 1.82,
+            "grounded": true,
+            "crouched": false,
+            "gait": "walk",
+            "duration": 17.249999999999662,
+            "ticks": 2070,
+            "groundDistance": 40.51313751690332,
+            "gaitPhase": 163.8700078753089,
+            "landings": 3,
+            "jumps": 3,
+            "impacts": 0,
+            "steps": 52
+          }
+        },
+        {
+          "at": 18015.9,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.666666666666668,
+            "fps": 59.99999999999999,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              8.027811516749061,
+              1.4996069159979628,
+              7.788237956733732
+            ],
+            "target": null,
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "first"
+          },
+          "player": {
+            "position": [
+              8.038346247797362,
+              -0.17419449790652486,
+              7.781132190919009
+            ],
+            "velocity": [
+              -3.730669076497687,
+              0,
+              2.516368065618361
+            ],
+            "yaw": 2.164208272472969,
+            "height": 1.82,
+            "grounded": true,
+            "crouched": false,
+            "gait": "walk",
+            "duration": 20.249999999999492,
+            "ticks": 2430,
+            "groundDistance": 47.8876175342575,
+            "gaitPhase": 193.70729198112522,
+            "landings": 4,
+            "jumps": 4,
+            "impacts": 0,
+            "steps": 61
+          }
+        },
+        {
+          "at": 21015.8,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.666666666666668,
+            "fps": 59.99999999999999,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              8.381518101425439,
+              1.4925650705022826,
+              6.41823513076365
+            ],
+            "target": null,
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "first"
+          },
+          "player": {
+            "position": [
+              8.381440091187686,
+              -0.19199274873065547,
+              6.418287749333414
+            ],
+            "velocity": [
+              2.516368065618361,
+              0,
+              3.730669076497687
+            ],
+            "yaw": -2.548180707911721,
+            "height": 1.82,
+            "grounded": true,
+            "crouched": false,
+            "gait": "walk",
+            "duration": 23.24999999999932,
+            "ticks": 2790,
+            "groundDistance": 57.678625117234816,
+            "gaitPhase": 233.33465358193376,
+            "landings": 4,
+            "jumps": 4,
+            "impacts": 0,
+            "steps": 74
+          }
+        },
+        {
+          "at": 24015.7,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.666666666666668,
+            "fps": 59.99999999999999,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              8.019686510331669,
+              1.5248203201416803,
+              6.146320577327113
+            ],
+            "target": null,
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "first"
+          },
+          "player": {
+            "position": [
+              8.021747058192565,
+              -0.15012790017512098,
+              6.144930720245576
+            ],
+            "velocity": [
+              2.0725939313876047,
+              0,
+              -1.397982258676867
+            ],
+            "yaw": -0.9773843811168247,
+            "height": 1.82,
+            "grounded": true,
+            "crouched": false,
+            "gait": "walk",
+            "duration": 26.24999999999915,
+            "ticks": 3150,
+            "groundDistance": 65.0113675355343,
+            "gaitPhase": 263.0014774425547,
+            "landings": 5,
+            "jumps": 5,
+            "impacts": 0,
+            "steps": 83
+          }
+        },
+        {
+          "at": 27015.5,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.665833333333314,
+            "fps": 60.00300015000757,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              5.833120191285524,
+              1.595170677214003,
+              7.742548260967409
+            ],
+            "target": null,
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "first"
+          },
+          "player": {
+            "position": [
+              5.833805598885882,
+              -0.08317563810527498,
+              7.742085947703459
+            ],
+            "velocity": [
+              0.9672105013142152,
+              0,
+              -0.6523917207158714
+            ],
+            "yaw": -0.9773843811168245,
+            "height": 1.82,
+            "grounded": true,
+            "crouched": false,
+            "gait": "walk",
+            "duration": 29.24999999999898,
+            "ticks": 3510,
+            "groundDistance": 74.10886048373736,
+            "gaitPhase": 299.79628100920377,
+            "landings": 5,
+            "jumps": 5,
+            "impacts": 0,
+            "steps": 95
+          }
+        },
+        {
+          "at": 30015.4,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.665833333333346,
+            "fps": 60.00300015000745,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              6.350693227344683,
+              1.5302844247736398,
+              8.456918099924104
+            ],
+            "target": null,
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "first"
+          },
+          "player": {
+            "position": [
+              6.347200797513433,
+              -0.14503721544377254,
+              8.459273773589757
+            ],
+            "velocity": [
+              -2.3486101945771387,
+              0,
+              -3.481957804731177
+            ],
+            "yaw": 0.5934119456780722,
+            "height": 1.82,
+            "grounded": true,
+            "crouched": false,
+            "gait": "walk",
+            "duration": 32.24999999999881,
+            "ticks": 3870,
+            "groundDistance": 81.18085160467928,
+            "gaitPhase": 328.42090035060573,
+            "landings": 6,
+            "jumps": 6,
+            "impacts": 0,
+            "steps": 104
+          }
+        },
+        {
+          "at": 33015.299999999996,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.665833333333346,
+            "fps": 60.00300015000745,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              7.868596321173168,
+              1.5211131129043092,
+              8.335475735854484
+            ],
+            "target": null,
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "first"
+          },
+          "player": {
+            "position": [
+              7.875714877047573,
+              -0.1640025103665125,
+              8.33067420928958
+            ],
+            "velocity": [
+              -3.730669076497687,
+              0,
+              2.516368065618361
+            ],
+            "yaw": 2.164208272472969,
+            "height": 1.82,
+            "grounded": true,
+            "crouched": false,
+            "gait": "walk",
+            "duration": 35.24999999999864,
+            "ticks": 4230,
+            "groundDistance": 91.04847504073658,
+            "gaitPhase": 368.3516664764832,
+            "landings": 6,
+            "jumps": 6,
+            "impacts": 0,
+            "steps": 117
+          }
+        },
+        {
+          "at": 36015.1,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.665833333333346,
+            "fps": 60.00300015000745,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              9.867766129281748,
+              1.3691384051879498,
+              8.331540574130303
+            ],
+            "target": null,
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "first"
+          },
+          "player": {
+            "position": [
+              9.86406013059374,
+              -0.30756185207500497,
+              8.33404030180877
+            ],
+            "velocity": [
+              2.1435727966378626,
+              0,
+              3.177977361460993
+            ],
+            "yaw": -2.548180707911721,
+            "height": 1.82,
+            "grounded": true,
+            "crouched": false,
+            "gait": "walk",
+            "duration": 38.24999999999847,
+            "ticks": 4590,
+            "groundDistance": 98.47324974274564,
+            "gaitPhase": 398.4013367536707,
+            "landings": 7,
+            "jumps": 7,
+            "impacts": 0,
+            "steps": 126
+          }
+        },
+        {
+          "at": 39015,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.665833333333346,
+            "fps": 60.00300015000745,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              8.475751240527138,
+              1.5783839302989933,
+              6.127777593265564
+            ],
+            "target": null,
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "first"
+          },
+          "player": {
+            "position": [
+              8.471137806263137,
+              -0.09953406101760846,
+              6.130889393968525
+            ],
+            "velocity": [
+              0.21827199419800375,
+              5.3533333333333335,
+              0.03559139004410922
+            ],
+            "yaw": -1.7324335914015974,
+            "height": 1.82,
+            "grounded": false,
+            "crouched": false,
+            "gait": "airborne",
+            "duration": 41.2499999999983,
+            "ticks": 4950,
+            "groundDistance": 107.7168806485585,
+            "gaitPhase": 435.80481108177696,
+            "landings": 7,
+            "jumps": 8,
+            "impacts": 0,
+            "steps": 138
+          }
+        },
+        {
+          "at": 42014.899999999994,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.665833333333286,
+            "fps": 60.00300015000767,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              5.543870065814954,
+              1.6642591650494258,
+              6.282928242641073
+            ],
+            "target": null,
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "first"
+          },
+          "player": {
+            "position": [
+              5.5402750792657285,
+              -0.0158191279641511,
+              6.285353091686459
+            ],
+            "velocity": [
+              2.5147473034169607,
+              0,
+              -1.6962184738612662
+            ],
+            "yaw": -0.9773843811168245,
+            "height": 1.82,
+            "grounded": true,
+            "crouched": false,
+            "gait": "walk",
+            "duration": 44.24999999999813,
+            "ticks": 5310,
+            "groundDistance": 114.43204136697386,
+            "gaitPhase": 462.9796515281698,
+            "landings": 8,
+            "jumps": 8,
+            "impacts": 0,
+            "steps": 147
+          }
+        },
+        {
+          "at": 45014.799999999996,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.666666666666668,
+            "fps": 59.99999999999999,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              6.674279636632452,
+              2.259800947119564,
+              8.530112878892224
+            ],
+            "target": null,
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "first"
+          },
+          "player": {
+            "position": [
+              6.674267464853493,
+              0.579793082238561,
+              8.530121088860797
+            ],
+            "velocity": [
+              -1.063398504766871,
+              -2.0633333333333366,
+              -1.5765531171421716
+            ],
+            "yaw": 0.5934119456780722,
+            "height": 1.82,
+            "grounded": false,
+            "crouched": false,
+            "gait": "airborne",
+            "duration": 47.24999999999796,
+            "ticks": 5670,
+            "groundDistance": 122.90647699134782,
+            "gaitPhase": 497.2713727028011,
+            "landings": 8,
+            "jumps": 9,
+            "impacts": 0,
+            "steps": 158
+          }
+        },
+        {
+          "at": 48014.7,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.665833333333346,
+            "fps": 60.00300015000745,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              8.397563199260247,
+              1.4941653270554194,
+              9.785568208421815
+            ],
+            "target": null,
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "first"
+          },
+          "player": {
+            "position": [
+              8.407899451816464,
+              -0.18029175365756359,
+              9.778596318040412
+            ],
+            "velocity": [
+              -3.730669076497687,
+              0,
+              2.516368065618361
+            ],
+            "yaw": 2.164208272472969,
+            "height": 1.82,
+            "grounded": true,
+            "crouched": false,
+            "gait": "walk",
+            "duration": 50.24999999999779,
+            "ticks": 6030,
+            "groundDistance": 131.67219225863553,
+            "gaitPhase": 532.7376992039638,
+            "landings": 9,
+            "jumps": 9,
+            "impacts": 0,
+            "steps": 169
+          }
+        },
+        {
+          "at": 51014.6,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.666666666666668,
+            "fps": 59.99999999999999,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              9.580363016771873,
+              1.3560916434902974,
+              7.402834864393257
+            ],
+            "target": null,
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "first"
+          },
+          "player": {
+            "position": [
+              9.575408352123489,
+              -0.31596124709359763,
+              7.406176827896689
+            ],
+            "velocity": [
+              0.46530884373019643,
+              0,
+              0.680200353593758
+            ],
+            "yaw": -2.541633969316861,
+            "height": 1.82,
+            "grounded": true,
+            "crouched": false,
+            "gait": "walk",
+            "duration": 53.24999999999762,
+            "ticks": 6390,
+            "groundDistance": 138.8040798571675,
+            "gaitPhase": 561.6044566372778,
+            "landings": 10,
+            "jumps": 10,
+            "impacts": 0,
+            "steps": 178
+          }
+        },
+        {
+          "at": 54014.399999999994,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.665833333333286,
+            "fps": 60.00300015000767,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              8.055735566043678,
+              1.5656897423726452,
+              5.110251178124049
+            ],
+            "target": null,
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "first"
+          },
+          "player": {
+            "position": [
+              8.051537515445116,
+              -0.11370976455491899,
+              5.113082799006914
+            ],
+            "velocity": [
+              1.2472369117583484,
+              0,
+              1.6900502067596577
+            ],
+            "yaw": -2.5058235995301943,
+            "height": 1.82,
+            "grounded": true,
+            "crouched": false,
+            "gait": "walk",
+            "duration": 56.24999999999745,
+            "ticks": 6750,
+            "groundDistance": 147.79968146744676,
+            "gaitPhase": 598.0096922430747,
+            "landings": 10,
+            "jumps": 10,
+            "impacts": 0,
+            "steps": 190
+          }
+        },
+        {
+          "at": 57014.299999999996,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.665833333333346,
+            "fps": 60.00300015000745,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              7.0660151987673006,
+              1.5766319818227768,
+              7.3194841397753745
+            ],
+            "target": null,
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "first"
+          },
+          "player": {
+            "position": [
+              7.062372532301623,
+              -0.09726675722467235,
+              7.32194114933049
+            ],
+            "velocity": [
+              3.730669076497687,
+              0,
+              -2.516368065618361
+            ],
+            "yaw": -0.9773843811168245,
+            "height": 1.82,
+            "grounded": true,
+            "crouched": false,
+            "gait": "walk",
+            "duration": 59.24999999999728,
+            "ticks": 7110,
+            "groundDistance": 155.01513330642322,
+            "gaitPhase": 627.1884620771664,
+            "landings": 11,
+            "jumps": 11,
+            "impacts": 0,
+            "steps": 199
+          }
+        },
+        {
+          "at": 60014.2,
+          "frame": {
+            "calls": 24,
+            "triangles": 110212,
+            "geometries": 24,
+            "textures": 3,
+            "submittedMeshes": 24,
+            "milliseconds": 16.665833333333346,
+            "fps": 60.00300015000745,
+            "buffer": [
+              1440,
+              900
+            ],
+            "camera": [
+              7.028241050105437,
+              1.5269222167550813,
+              8.778095222565128
+            ],
+            "target": null,
+            "profile": "balanced",
+            "light": "daylight",
+            "mode": "first"
+          },
+          "player": {
+            "position": [
+              7.027211554939626,
+              -0.15496639946528037,
+              8.778789625822515
+            ],
+            "velocity": [
+              -2.516368065618361,
+              0,
+              -3.730669076497687
+            ],
+            "yaw": 0.5934119456780722,
+            "height": 1.82,
+            "grounded": true,
+            "crouched": false,
+            "gait": "walk",
+            "duration": 62.24999999999711,
+            "ticks": 7470,
+            "groundDistance": 164.88547862609119,
+            "gaitPhase": 667.1276733445845,
+            "landings": 11,
+            "jumps": 11,
+            "impacts": 0,
+            "steps": 212
+          }
+        }
+      ],
+      "externalRequests": [],
+      "pageErrors": []
+    }
+  },
+  "errors": [],
+  "chrome": "158.0.8127.108",
+  "finished": "2026-12-07T06:03:07.455Z"
+}

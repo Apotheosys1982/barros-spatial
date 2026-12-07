@@ -1,10 +1,10 @@
-# WorldShell v0.1.0 · Frontier Ground
+# WorldShell · Frontier Ground
 
-WorldForge is the configuration-driven Three.js/WebGL2 runtime in BARROS Spatial. Frontier Ground is its first environment, with provisional procedural content and a replaceable survey specimen. The [commissioning SITREP](../../12_BlackBox/TS-WF-001-SITREP.md) links qualification evidence.
+WorldForge is the configuration-driven Three.js/WebGL2 runtime in BARROS Spatial. Frontier Ground is its first environment, with provisional procedural content and a replaceable survey specimen. The [original WorldShell SITREP](../../12_BlackBox/TS-WF-001-SITREP.md) records the v0.1.0 baseline. The current v0.2.0 artifact includes [MotionForge](../MotionForge/README.md).
 
 ## Open the artifact
 
-Open [dist/index.html](dist/index.html) directly in Google Chrome. The HTML includes the script, styling, scene configuration and both GLB fixtures. It uses no server, CDN, external assets or inference service. The verified reference is Chrome on ComputeNode-001 with hardware WebGL2. Inspect mode supports drag orbit, wheel zoom, right drag pan and OrbitControls touch gestures. Explore supports WASD or arrows and drag to look. Reset camera returns to the configured initial view. Import, placement, removal and fixture restoration are under **Manage asset**. The position inputs use meters relative to terrain for the default slot. **Stats** shows RAF-derived frame rates, framebuffer size and Three.js counters.
+Open [dist/index.html](dist/index.html) directly in Google Chrome. The HTML includes the script, styling, scene configuration and both GLB fixtures. It uses no server, CDN, external assets or inference service. The verified reference is Chrome on ComputeNode-001 with hardware WebGL2. Director supports drag orbit, wheel zoom, right-drag pan and OrbitControls touch gestures. Use First Person, Third Person or Flight for MotionForge controls. Reset returns to the configured spawn and current view defaults. Import, placement, removal and fixture restoration are under **Manage asset**. The position inputs use meters relative to terrain for the default slot. **Stats** shows RAF-derived frame rates, framebuffer size and Three.js counters.
 
 ## Editable source and reproducibility
 
@@ -15,11 +15,11 @@ npm ci --no-audit --no-fund
 node tools/make-fixtures.mjs
 npm run build
 node tools/spatial-checks.mjs
-node tools/qualify.mjs --smoke /tmp/worldshell-smoke
-npm test -- /tmp/worldshell-qualification
+node ../MotionForge/verify-physics.mjs
+node tools/motion-qa.mjs /tmp/worldshell-motion-qa
 ```
 
-The toolchain uses Node 22.22.3, npm 10.9.8, Three.js 0.187.0 (MIT), esbuild 0.28.2 (MIT), and playwright-core 1.65.2 (Apache-2.0). Three.js includes GLTFLoader, GLTFExporter, OrbitControls and geometry utilities. The generated HTML carries the Three.js license. The lockfile preserves npm registry URLs and integrity values. Playwright uses the installed Google Chrome binary. Set `WORLDSHELL_CHROME` to select a different local Chrome path or `WORLDSHELL_HTML` to qualify an extracted artifact.
+The toolchain uses Node 22.22.3, npm 10.9.8, Three.js 0.187.0 (MIT), esbuild 0.28.2 (MIT), and playwright-core 1.65.2 (Apache-2.0). Three.js includes GLTFLoader, GLTFExporter, OrbitControls and geometry utilities. The generated HTML carries the Three.js license. The lockfile preserves npm registry URLs and integrity values. Playwright uses the installed Google Chrome binary. The historic WorldShell-only qualification harness belongs to the original tagged executable. Set `WORLDSHELL_CHROME` to select a different local Chrome path or `WORLDSHELL_HTML` to qualify an extracted artifact.
 
 ## Coordinate and placement contract
 
@@ -40,12 +40,12 @@ The toolchain uses Node 22.22.3, npm 10.9.8, Three.js 0.187.0 (MIT), esbuild 0.2
 | `src/atmosphere.js` and `src/lighting.js` | Procedural sky/cloud shader, distant silhouettes, fog, illumination, shadow map setup, preset switching. |
 | `src/vegetation.js` | Replaceable environment definitions. Instanced fir, aspen, slate, granite, grass and wildflowers, seeded to terrain. |
 | `src/assets.js` and `src/station.js` | Pinned GLTFLoader, ground offsets, transform metadata, replacement and GPU resource disposal. |
-| `src/navigation.js` | Orbit/zoom/pan and canonical view reset, keyboard/drag exploration with terrain clearance and bounded positioning. |
+| `src/navigation.js` | Four camera modes, MotionForge keyboard and mouse input, terrain and solid collisions, saved Director viewpoints and opt-in audio. |
 | `src/interaction.js` | Pointer raycasts, physical selection, highlight, world metadata, mesh isolation/restoration, camera focus. Emits `worldshell:selectionchange` from the canvas. |
 | `src/config.js`, `src/main.js` | Validated scene ingestion and seed, quality profiles, user controls, diagnostic readout and integration-facing browser API. |
 | `tools/spatial-checks.mjs` and `tools/qualify.mjs` | Numeric geometry review and isolated offline Chrome integration, measurements and screenshots. |
 
-The [scene manifest](scenes/frontier-ground.json) owns the seed, dimensions, densities, camera positions, profile limits, light presets, palette, public placement contract and runtime dependency. The qualification harness changed the seed, dimensions, density, light and asset transforms using only configuration and asset interfaces, then restored the canonical state. It also configured a flat staging environment with no procedural vegetation or atmospheric objects, and retained the GLB path and navigation. Renderer, import and interaction do not depend on outdoor objects.
+The [scene manifest](scenes/frontier-ground.json) owns the seed, dimensions, densities, camera positions, profile limits, light presets, palette, public placement contract and runtime dependency. The original WorldShell qualification harness changed the seed, dimensions, density, light and asset transforms using only configuration and asset interfaces, then restored the canonical state. It also configured a flat staging environment with no procedural vegetation or atmospheric objects, and retained the GLB path and navigation. Renderer, import and interaction do not depend on outdoor objects.
 
 ## Integration API
 

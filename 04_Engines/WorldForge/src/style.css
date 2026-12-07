@@ -66,3 +66,13 @@ h1{font-size:20px}
 #placement label{display:grid;gap:2px;font-size:10px;color:var(--quiet)}
 #placement input{background:#212a21;color:#f4f1df;border:1px solid var(--line);border-radius:5px;padding:4px;width:100%;font:12px ui-monospace,monospace}
 #placement button{padding:3px;align-self:end;font-size:10px}
+
+#motion-controls{display:block;width:max-content;max-width:100%;padding:7px 9px;margin-bottom:6px;border:1px solid var(--line);border-radius:8px;background:var(--glass);pointer-events:auto}
+.motion-settings{display:grid;gap:5px;padding-top:8px;min-width:230px}
+.motion-settings label{display:grid;grid-template-columns:90px 1fr 52px;align-items:center;gap:4px;font-size:11px;color:var(--quiet)}
+.motion-settings label.check{display:flex}
+.motion-settings input{accent-color:var(--gold);min-width:0}
+.motion-settings output{text-align:right}
+#aim{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:8px;height:8px;border:1px solid #ffeed2;border-radius:50%;box-shadow:0 0 3px #151910;pointer-events:none}
+@media(max-width:900px){.navigation{flex-wrap:wrap}}
+@media(max-width:720px){.inspector{bottom:132px}.modes,.views{flex-wrap:wrap}.bottom{width:calc(100% - 20px)}.motion-settings{min-width:min(230px,82vw)}}

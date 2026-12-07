@@ -4,7 +4,7 @@ Local AI-assisted spatial engineering infrastructure on ComputeNode-001. Mission
 
 ## WorldShell · Frontier Ground
 
-[Open the offline Chrome artifact](04_Engines/WorldForge/dist/index.html). See the [WorldForge operating guide](04_Engines/WorldForge/README.md) and [commissioning SITREP](12_BlackBox/TS-WF-001-SITREP.md) for the receiving environment used by downstream asset work.
+[Open the offline Chrome artifact](04_Engines/WorldForge/dist/index.html) with [MotionForge four-camera locomotion](04_Engines/MotionForge/README.md). See the [WorldForge operating guide](04_Engines/WorldForge/README.md) and [commissioning SITREP](12_BlackBox/TS-WF-001-SITREP.md) for the original receiving environment and [the MotionForge SITREP](12_BlackBox/TS-MF-001-SITREP.md) for the current candidate.
 
 ## Start here
 
