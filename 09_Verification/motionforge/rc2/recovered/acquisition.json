@@ -1,0 +1,37 @@
+{
+  "acquired_at": "2026-12-07T10:11:01.521647+00:00",
+  "source": "/tmp/motion-click-qa.D4Kbqs",
+  "observed_execution_at": "2026-12-07T06:27:43.592Z",
+  "method": "Byte-preserving copy from the original local Chrome QA output; compared SHA-256 values",
+  "artifact_sha256": "f1a25f814705af26ec63ed35dd3566abbbaba53d12c583898d0e8f3fb0ded7c5",
+  "files": {
+    "browser-qa.json": {
+      "sha256": "cf781f148eb5547339c8096fa13fa5c30ac7e075bfab2d4cd54fa9e6a283162b",
+      "bytes": 3815
+    },
+    "director.png": {
+      "sha256": "955f9a428cfd8e2cfd0e681b3e527f7d63a7e1dbd50d95f258a31f5d3f4df33d",
+      "bytes": 801670
+    },
+    "first-person.png": {
+      "sha256": "60f090bb8a30c69db70dce19143300db5c8b7a89d187e0f23349124d6a693a0b",
+      "bytes": 667075
+    },
+    "flight.png": {
+      "sha256": "239c099c96a08f8a905c6aff8a52473f7ecde80fb99ebcdf6a6f43bd69ecb23c",
+      "bytes": 687631
+    },
+    "third-person.png": {
+      "sha256": "41e43e26400721f094398eb3e8ba0e047ab85913eb597fa4c9c4aa45c53befc0",
+      "bytes": 703913
+    },
+    "motion-trace.json": {
+      "sha256": "81fc599e3bb6537789126072b77c3e3a0064d340f891ebb5a1225902df7ca73c",
+      "bytes": 22712
+    },
+    "motionforge-worldshell.webm": {
+      "sha256": "adc3d02b3218ff626f2b71af896afc0f379ddeb0eac8d6d44269ce98b1044a48",
+      "bytes": 2332403
+    }
+  }
+}

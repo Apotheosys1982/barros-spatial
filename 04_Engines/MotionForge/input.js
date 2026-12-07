@@ -1,7 +1,7 @@
-const actionKeys=['cycle','flight','diagnostics','escape','reset'];
+const actionKeys=['cycle','flight','diagnostics','escape','reset','select'];
 const movementKeys=['forward','back','left','right','sprint','jump','crouch'];
 
-export function createMotionInput(canvas,config,{active,onLook,onAction,onCapture}) {
+export function createMotionInput(canvas,config,{clickCaptures,onLook,onAction,onCapture}) {
   const abort=new AbortController(),{signal}=abort;
   const down=new Set();
   const lookup=new Map();
@@ -13,26 +13,48 @@ export function createMotionInput(canvas,config,{active,onLook,onAction,onCaptur
       lookup.set(code,action);
     }
   }
-  let pointer=null, jumpEdge=false;
+  let pointer=null, jumpEdge=false, pending=false, generation=0;
   const locked=()=>document.pointerLockElement===canvas;
+  const captureState=()=>locked()?'locked':'released';
   const held=action=>config.bindings[action].some(code=>down.has(code));
   const clear=()=>{down.clear();jumpEdge=false;pointer=null;};
   function release(){
+    generation++;
+    pending=false;
     clear();
     if(locked()) document.exitPointerLock();
+  }
+  async function capture(){
+    if(captureState()!=='released'){release();return false;}
+    if(pending) return false;
+    canvas.focus({preventScroll:true});
+    const request=++generation;
+    pending=true;
+    try{
+      await canvas.requestPointerLock();
+      if(request!==generation&&locked()) document.exitPointerLock();
+      return request===generation;
+    } catch{
+      if(request!==generation) return false;
+      onCapture('unavailable');
+      return false;
+    } finally{
+      if(request===generation) pending=false;
+    }
   }
   window.addEventListener('keydown',event=>{
     const action=lookup.get(event.code);
     if(!action||event.metaKey||event.altKey) return;
-    if(action==='escape'&&(locked()||document.activeElement===canvas)){
+    const focused=document.activeElement===canvas||locked();
+    const movement=movementKeys.includes(action);
+    if(action==='escape'&&focused){
       event.preventDefault();
       release();
       return;
     }
-    if(document.activeElement!==canvas&&!locked()) return;
+    if(!focused&&!(movement&&document.activeElement===document.body)) return;
     if(action==='diagnostics'&&event.shiftKey) return;
-    if(movementKeys.includes(action)){
-      if(!active()) return;
+    if(movement){
       event.preventDefault();
       if(action==='jump'&&!held('jump')&&!event.repeat) jumpEdge=true;
       down.add(event.code);
@@ -44,27 +66,37 @@ export function createMotionInput(canvas,config,{active,onLook,onAction,onCaptur
   window.addEventListener('keyup',event=>down.delete(event.code),{signal});
   window.addEventListener('blur',release,{signal});
   document.addEventListener('visibilitychange',()=>{if(document.hidden) release();},{signal});
-  canvas.addEventListener('blur',()=>{if(!locked()) clear();},{signal});
+  canvas.addEventListener('blur',()=>{if(!locked()) release();},{signal});
   document.addEventListener('pointerlockchange',()=>{
     clear();
-    onCapture(locked()?'locked':'released');
+    onCapture(captureState());
   },{signal});
   canvas.addEventListener('pointerdown',event=>{
-    if(!active()||locked()||event.button!==0||!event.isPrimary) return;
+    if((!clickCaptures()&&captureState()==='released')||event.button!==0||!event.isPrimary) return;
     canvas.focus({preventScroll:true});
-    pointer={id:event.pointerId,x:event.clientX,y:event.clientY};
-    canvas.setPointerCapture(event.pointerId);
+    pointer={id:event.pointerId,x:event.clientX,y:event.clientY,travel:0};
+    if(!locked()) canvas.setPointerCapture(event.pointerId);
   },{signal});
   document.addEventListener('pointermove',event=>{
-    if(!active()) return;
     if(locked()){
+      if(pointer) pointer.travel+=Math.hypot(event.movementX,event.movementY);
       onLook(event.movementX,event.movementY);
-    } else if(pointer?.id===event.pointerId){
-      onLook(event.clientX-pointer.x,event.clientY-pointer.y);
-      pointer={id:event.pointerId,x:event.clientX,y:event.clientY};
+      return;
+    }
+    if(pointer?.id===event.pointerId){
+      const dx=event.clientX-pointer.x, dy=event.clientY-pointer.y;
+      pointer.x=event.clientX;
+      pointer.y=event.clientY;
+      pointer.travel+=Math.hypot(dx,dy);
+      if(pointer.travel>=5) onLook(dx,dy);
     }
   },{signal});
-  for(const name of ['pointerup','pointercancel','lostpointercapture']){
+  canvas.addEventListener('pointerup',event=>{
+    const click=pointer?.id===event.pointerId&&pointer.travel<5&&event.pointerType==='mouse';
+    pointer=null;
+    if(click) void capture();
+  },{signal});
+  for(const name of ['pointercancel','lostpointercapture']){
     canvas.addEventListener(name,()=>{pointer=null;},{signal});
   }
   return {
@@ -76,19 +108,7 @@ export function createMotionInput(canvas,config,{active,onLook,onAction,onCaptur
       jumpEdge=false;
       return result;
     },
-    locked,release,clear,
-    async capture(){
-      if(locked()){release();return false;}
-      if(!active()) return false;
-      canvas.focus({preventScroll:true});
-      try{
-        await canvas.requestPointerLock();
-        return true;
-      } catch{
-        onCapture('fallback');
-        return false;
-      }
-    },
+    locked,captureState,release,clear,capture,
     dispose(){release();abort.abort();}
   };
 }

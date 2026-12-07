@@ -1,0 +1,10 @@
+{
+  "work_order": "TS-MF-001-RQ-001",
+  "candidate": "motionforge-v0.1.0-rc.2",
+  "experience_acceptance": "pending",
+  "operator_decision": null,
+  "decision_at": null,
+  "authority": "BARROS Mission Control",
+  "html_sha256": "f1a25f814705af26ec63ed35dd3566abbbaba53d12c583898d0e8f3fb0ded7c5",
+  "public_release_authorized": false
+}

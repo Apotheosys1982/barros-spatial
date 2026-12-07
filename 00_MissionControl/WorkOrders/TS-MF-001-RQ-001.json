@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "TS-MF-001-RQ-001",
+  "revision": "1.0.0",
+  "issuing_authority": "BARROS Mission Control",
+  "assigned_engine": "MotionForge",
+  "objective": "Independently qualify and consolidate the center-lock and WASD revision into private RC.2",
+  "authorized_scope": [
+    "Preserve the current controls and recorded browser evidence",
+    "Requalify all applicable MotionForge and WorldShell behaviors and repeat sustained measurements",
+    "Stage and verify a private MotionForge RC.2 package, preserving earlier candidates"
+  ],
+  "required_inputs": [
+    "MotionForge RC.1 and WorldShell RC.1 rollback baselines",
+    "Uncommitted click-lock revision and temporary evidence"
+  ],
+  "source_authority": [
+    "Mission Control corrective release commission",
+    "Preserved prior camera and locomotion verification"
+  ],
+  "dependencies": [
+    "Existing pinned MotionForge and WorldShell toolchain"
+  ],
+  "implementation_stages": [
+    "Preserve evidence and identify exact source",
+    "Numeric and offline Chrome regression",
+    "Repeat sustained performance",
+    "Extracted-source rebuild and private packaging"
+  ],
+  "resource_constraints": [
+    "Run Chrome benchmarks serially",
+    "No new runtime features, AssetForge, external distribution or paid services"
+  ],
+  "acceptance_criteria": [
+    "Current HTML bound to verified editable source; historical evidence recovered",
+    "Full applicable suite and fresh sustained RC.2 runs pass",
+    "Private extracted-source rebuild byte-matches and executes offline"
+  ],
+  "deliverables": [
+    "Durable captures, checksums, receipts and updated checkpoint",
+    "Private RC.2 tag and source package",
+    "BLACKBOX SITREP"
+  ],
+  "verification_procedures": [
+    "Fixed-step simulation tests and real Chrome input",
+    "Match stable WorldShell Director workload and exercise moving player",
+    "Verify package SHA-256, extracted lock/build, and rebuilt offline browser behavior"
+  ],
+  "release_authorization": null,
+  "scope_approval": "00_MissionControl/Approvals/TS-MF-001-RQ-001-scope.json",
+  "state": "passed",
+  "history": [
+    {
+      "timestamp": "2026-12-07T10:11:01.650251+00:00",
+      "from": "draft",
+      "to": "authorized",
+      "reason": "Register Mission Control release consolidation commission",
+      "evidence": [
+        {
+          "path": "00_MissionControl/Approvals/TS-MF-001-RQ-001-scope.json",
+          "sha256": "ba2f0e64025e896591da0ece4624ee7912acbb3c1b3c2ee105ed35791fa233ad"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-07T10:11:01.736005+00:00",
+      "from": "authorized",
+      "to": "in_progress",
+      "reason": "Preserved original browser evidence and exact candidate inputs",
+      "evidence": [
+        {
+          "path": "09_Verification/motionforge/rc2/source-binding.json",
+          "sha256": "29784a602d795f9f6e154a426a8107f576589511b41c984d959c54134256f816"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-07T10:15:51.362565+00:00",
+      "from": "in_progress",
+      "to": "verification_pending",
+      "reason": "Closed the fresh numerical, sustained, and offline browser runs",
+      "evidence": [
+        {
+          "path": "09_Verification/motionforge/rc2/worldshell-regression.json",
+          "sha256": "3fff088f842ce3685b20b7e2b9bd8b50f7b30b259339d9e8a53b791545da999a"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-07T10:15:51.451298+00:00",
+      "from": "verification_pending",
+      "to": "passed",
+      "reason": "Requalified exact center-lock runtime and verified all preserved evidence bindings",
+      "evidence": [
+        {
+          "path": "09_Verification/receipts/motionforge-rc2-qualification.json",
+          "sha256": "594d7ae81629d6e9f889987f39ee03708210d4b0797ea21ab6c9b08604362406"
+        }
+      ]
+    }
+  ]
+}

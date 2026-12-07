@@ -68,14 +68,21 @@ async function start() {
     const {mode}=motion();
     for(const [label,id] of Object.entries(modeButtons)) find(id).setAttribute('aria-pressed',label===mode);
     find('view').hidden=find('save-view').hidden=mode!=='director';
-    find('capture').hidden=mode==='director';
-    find('aim').hidden=mode!=='first';
-    find('control-help').textContent={
-      director:'Drag to orbit · Scroll to zoom · Right-drag to pan · V to change mode',
-      first:'WASD move · Shift sprint · Space jump · Ctrl crouch · V mode · F fly',
-      third:'WASD move · Drag to orbit the controller · V mode · F fly',
-      flight:'WASD fly · Space ascend · Ctrl descend · Shift boost · F return',
-    }[mode];
+    const capture=motion().lookCapture;
+    const looking=capture!=='released';
+    find('capture').hidden=false;
+    find('capture').textContent=looking?'Release mouse':'Capture mouse';
+    find('aim').hidden=mode!=='first'&&!looking;
+    const keys={
+      director:'WASD pan · Drag orbit · Scroll zoom',
+      first:'WASD move · Shift sprint · Space jump',
+      third:'WASD move · Mouse orbits the player',
+      flight:'WASD fly · Space ascend · Ctrl descend',
+    };
+    const look=looking
+      ? 'Mouse locked to center · Click or Esc to release · E inspect'
+      : (mode==='director'?'Capture mouse for hands-free orbit':'Click the scene to look');
+    find('control-help').textContent=`${keys[mode]} · ${look}`;
   }
 
   function syncMotionSettings() {
@@ -113,14 +120,19 @@ async function start() {
   world.events.addEventListener('motion:mode',syncNav);
   world.events.addEventListener('motion:diagnostics',toggleDiagnostics);
   world.events.addEventListener('motion:capture',event=>{
-    find('capture').textContent=event.detail==='locked'?'Release mouse':'Capture mouse';
-    if(event.detail==='fallback') find('control-help').textContent='Mouse capture unavailable · Drag to look';
+    syncNav();
+    if(event.detail==='unavailable') find('control-help').textContent='Mouse lock unavailable · Click to retry';
   });
   find('quality').onchange=event=>action(()=>world.setProfile(event.target.value));
   find('light').onchange=event=>action(()=>world.setLight(event.target.value));
   find('view').onchange=event=>{world.current.navigation.preset(event.target.value);syncNav();};
   find('reset').onclick=()=>{motion().reset();find('view').value=world.current.config.camera.initial;syncNav();};
-  for(const [mode,id] of Object.entries(modeButtons)) find(id).onclick=()=>motion().setMode(mode);
+  for(const [mode,id] of Object.entries(modeButtons)){
+    find(id).onclick=()=>{
+      motion().setMode(mode);
+      canvas.focus({preventScroll:true});
+    };
+  }
   find('capture').onclick=()=>void motion().capture();
   find('save-view').onclick=()=>{
     const name='Saved viewpoint';

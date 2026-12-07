@@ -59,16 +59,15 @@ export function createInteraction(scene,camera,canvas,assets,navigation,config) 
     emit();
     return info();
   }
-  canvas.addEventListener('pointerdown',e=>{ if(e.isPrimary&&e.button===0) start=[e.clientX,e.clientY]; },{signal});
+  canvas.addEventListener('pointerdown',e=>{ if(navigation.mode==='director'&&navigation.lookCapture==='released'&&e.isPrimary&&e.button===0) start=[e.clientX,e.clientY]; },{signal});
   canvas.addEventListener('pointercancel',()=>{start=null;},{signal});
   canvas.addEventListener('pointerup',e=>{
-    if(start&&e.isPrimary&&e.button===0&&Math.hypot(e.clientX-start[0],e.clientY-start[1])<5) {
-      if(document.pointerLockElement===canvas){
-        const r=canvas.getBoundingClientRect();
-        pick(r.x+r.width/2,r.y+r.height/2);
-      } else pick(e.clientX,e.clientY);
-    }
+    if(start&&e.isPrimary&&e.button===0&&Math.hypot(e.clientX-start[0],e.clientY-start[1])<5) pick(e.clientX,e.clientY);
     start=null;
+  },{signal});
+  navigation.events.addEventListener('select',()=>{
+    const r=canvas.getBoundingClientRect();
+    pick(r.x+r.width/2,r.y+r.height/2);
   },{signal});
   assets.events.addEventListener('asset',e=>{
     if(e.detail.state==='detaching'&&selected?.record.group.name===e.detail.id) clear();

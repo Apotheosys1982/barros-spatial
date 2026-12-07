@@ -82,7 +82,15 @@ try {
   await drag(460,460,67,-23);
   assert.ok(distance((await snapshot()).camera,director.camera)>.6);
   await page.click('#reset');
-  check('Director orbit and saved world-space viewpoint',{saved:director.camera,restored:(await snapshot()).camera});
+  await page.locator('#scene').focus();
+  const directorStart=await page.evaluate(()=>worldShell.stats());
+  await hold('w',350);
+  const directorMoved=await page.evaluate(()=>worldShell.stats());
+  assert.ok(distance(directorStart.camera,directorMoved.camera)>1);
+  close(distance(directorStart.target,directorMoved.target),distance(directorStart.camera,directorMoved.camera),.01);
+  await page.click('#reset');
+  check('Director WASD, orbit and saved world-space viewpoint',{saved:director.camera,restored:(await snapshot()).camera,
+    pan:distance(directorStart.camera,directorMoved.camera)});
 
   await page.click('#explore');
   await page.keyboard.press('r');
@@ -129,10 +137,29 @@ try {
       sprintFov:sprint.fov,airRise:inAir.player.position[1]-preJump.player.position[1],
       crouchedHeight:crouched.player.height,yawChange:turned.yaw-look.yaw,pitchChange:turned.pitch-look.pitch});
 
-  await page.click('#capture');
+  await page.mouse.click(455,460);
   await page.waitForFunction(()=>document.pointerLockElement===document.getElementById('scene'));
   const captured=await snapshot();
   assert.equal(captured.captured,true);
+  const centered=await page.evaluate(()=>{
+    const viewport=document.querySelector('#scene').getBoundingClientRect(), aim=document.querySelector('#aim').getBoundingClientRect();
+    return {x:aim.left+aim.width/2-(viewport.left+viewport.width/2),
+      y:aim.top+aim.height/2-(viewport.top+viewport.height/2),visible:!document.querySelector('#aim').hidden};
+  });
+  assert.deepEqual(centered,{x:0,y:0,visible:true});
+  await page.evaluate(()=>{
+    window.lookButtons=null;
+    document.addEventListener('pointermove',event=>{window.lookButtons=event.buttons;},{once:true});
+  });
+  await page.mouse.move(518,426,{steps:4});
+  assert.equal(await page.evaluate(()=>window.lookButtons),0);
+  const unlockedHands=await snapshot();
+  assert.ok(Math.abs(unlockedHands.yaw-captured.yaw)>.08);
+  assert.ok(Math.abs(unlockedHands.pitch-captured.pitch)>.03);
+  await page.mouse.click(518,426);
+  await page.waitForFunction(()=>document.pointerLockElement===null);
+  await page.click('#capture');
+  await page.waitForFunction(()=>document.pointerLockElement===document.getElementById('scene'));
   await page.keyboard.down('w');
   await settle(200);
   await page.keyboard.press('Escape');
@@ -150,8 +177,8 @@ try {
   await settle(500);
   await page.keyboard.up('w');
   assert.ok(Math.hypot(...(await snapshot()).player.velocity)<.03);
-  check('Actual pointer lock, Escape release, scoped diagnostics and blur-state cleanup',
-    {locked:captured.captured,released:(await snapshot()).captured,blurTest:'Browser window blur handler triggered while W was down'});
+  check('Click-lock at the center reticle, buttonless mouse look, click/Escape release and blur cleanup',
+    {locked:captured.captured,reticle:centered,yawDelta:unlockedHands.yaw-captured.yaw,released:(await snapshot()).captured,blurTest:'Browser window blur handler triggered while W was down'});
 
   await page.locator('#motion-controls summary').click();
   await page.locator('#disable-effects').check();
@@ -223,6 +250,8 @@ try {
   const ascending=await hold('Space',650);
   assert.equal(ascending.mode,'flight');
   assert.ok(ascending.camera[1]-flightStart.camera[1]>2.5);
+  const flownForward=await hold('w',630);
+  assert.ok(Math.hypot(flownForward.camera[0]-ascending.camera[0],flownForward.camera[2]-ascending.camera[2])>1);
   const descending=await hold('Control',1000);
   assert.ok(descending.camera[1]<ascending.camera[1]-1.5);
   await page.keyboard.press('f');

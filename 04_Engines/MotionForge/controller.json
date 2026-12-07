@@ -24,6 +24,6 @@
   "bindings": {
     "forward": ["KeyW", "ArrowUp"], "back": ["KeyS", "ArrowDown"], "left": ["KeyA", "ArrowLeft"], "right": ["KeyD", "ArrowRight"],
     "sprint": ["ShiftLeft", "ShiftRight"], "jump": ["Space"], "crouch": ["ControlLeft", "ControlRight"],
-    "cycle": ["KeyV"], "flight": ["KeyF"], "diagnostics": ["Tab"], "escape": ["Escape"], "reset": ["KeyR"]
+    "cycle": ["KeyV"], "flight": ["KeyF"], "diagnostics": ["Tab"], "escape": ["Escape"], "reset": ["KeyR"], "select": ["KeyE"]
   }
 }

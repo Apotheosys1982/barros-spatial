@@ -1,0 +1,150 @@
+{
+  "started": "2026-12-07T10:14:18.099Z",
+  "status": "passed",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "offline": true,
+  "checks": [
+    {
+      "name": "Offline hardware render",
+      "detail": {
+        "title": "Frontier Ground · WorldShell",
+        "backend": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+        "samples": 25
+      }
+    },
+    {
+      "name": "Invalid motion configuration is rejected before replacing the live scene",
+      "detail": {
+        "badHz": 0
+      }
+    },
+    {
+      "name": "Director WASD, orbit and saved world-space viewpoint",
+      "detail": {
+        "saved": [
+          12.999999999999998,
+          7.5,
+          17
+        ],
+        "restored": [
+          12.999999999999998,
+          7.5,
+          17
+        ],
+        "pan": 1.6497000000000128
+      }
+    },
+    {
+      "name": "Grounded body walks, sprints, brakes, jumps, lands and crouches; mouse aim changes",
+      "detail": {
+        "spawn": [
+          6,
+          -0.22699462413787794,
+          9
+        ],
+        "walk": [
+          4.96805609605336,
+          -0.09561775412350632,
+          7.470080246314062
+        ],
+        "sprintSpeed": 7.2,
+        "sprintFov": 73.9929683966792,
+        "airRise": 0.7902916666666664,
+        "crouchedHeight": 1.16,
+        "yawChange": -0.13749999999999996,
+        "pitchChange": 0.07999999999999999
+      }
+    },
+    {
+      "name": "Click-lock at the center reticle, buttonless mouse look, click/Escape release and blur cleanup",
+      "detail": {
+        "locked": true,
+        "reticle": {
+          "x": 0,
+          "y": 0,
+          "visible": true
+        },
+        "yawDelta": -0.15749999999999992,
+        "released": false,
+        "blurTest": "Browser window blur handler triggered while W was down"
+      }
+    },
+    {
+      "name": "Reduced camera motion leaves locomotion and the user-enabled audio graph intact",
+      "detail": {
+        "bob": 0,
+        "distance": 2.0740569639867497,
+        "audio": {
+          "muted": false,
+          "volume": 0.21,
+          "played": 3,
+          "state": "running"
+        }
+      }
+    },
+    {
+      "name": "Capsule stops at an actual registered solid, third-person boom retracts, view changes preserve the body",
+      "detail": {
+        "wallClearance": 0.3000001000000001,
+        "afterRemoval": 6.892083433333353,
+        "thirdBoomFraction": 0.15458333333333313,
+        "body": [
+          0,
+          -0.5203198194503786,
+          12
+        ],
+        "firstTransitionDisplacement": 0.0009442927472315114
+      }
+    },
+    {
+      "name": "Free flight ascends, descends and returns without moving the physical player",
+      "detail": {
+        "initialFlight": [
+          -0.04106170078583151,
+          0.8400103649551391,
+          12.741915200980625
+        ],
+        "ascending": [
+          -0.04106170078583151,
+          5.24916605495514,
+          12.741915200980625
+        ],
+        "descending": [
+          0.31333254223628915,
+          1.5685639945363559,
+          6.338613072568588
+        ],
+        "body": [
+          0,
+          -0.5203198194503786,
+          12
+        ]
+      }
+    },
+    {
+      "name": "Recorded live WebGL camera movement in all four modes",
+      "detail": {
+        "durationMs": 7790.800000071526,
+        "bytes": 2348273,
+        "framesFrom": "canvas.captureStream(30)",
+        "telemetrySamples": 77
+      }
+    }
+  ],
+  "errors": [],
+  "consoleErrors": [],
+  "captureWarnings": [],
+  "externalRequests": [],
+  "screenshots": [
+    "first-person.png",
+    "third-person.png",
+    "flight.png",
+    "director.png"
+  ],
+  "sha256": "f1a25f814705af26ec63ed35dd3566abbbaba53d12c583898d0e8f3fb0ded7c5",
+  "chrome": "158.0.8127.108",
+  "finished": "2026-12-07T10:14:44.624Z"
+}

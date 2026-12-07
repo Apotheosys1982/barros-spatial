@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "kind": "scope",
+  "issuer": "BARROS Mission Control",
+  "subject": "TS-MF-001-RQ-001",
+  "revision": "1.0.0",
+  "timestamp": "2026-12-07T10:11:01.521647+00:00",
+  "channel_record": "Current commissioning session, corrective release work order sections 01\u201305",
+  "scope": [
+    "Preserve the current controls and recorded browser evidence",
+    "Requalify all applicable MotionForge and WorldShell behaviors and repeat sustained measurements",
+    "Stage and verify a private MotionForge RC.2 package, preserving earlier candidates"
+  ]
+}

@@ -42,12 +42,48 @@ try{
   const point=await page.evaluate(()=>worldShell.project(worldShell.asset().components.find(node=>node.name==='SurveyCore').position));
   await page.mouse.click(...point);
   assert.equal(await page.evaluate(()=>worldShell.selection()?.name),'SurveyCore');
+  assert.equal(await page.evaluate(()=>worldShell.selection().highlighted),true);
+  await page.click('#isolate');
+  assert.equal(await page.evaluate(()=>worldShell.asset().components.filter(node=>node.visible).length),1);
+  await page.click('#isolate');
+  assert.equal(await page.evaluate(()=>worldShell.asset().components.filter(node=>node.visible).length),8);
+  const cameraBeforeFocus=(await stats()).camera;
+  await page.click('#focus');
+  assert.ok(norm(cameraBeforeFocus,(await stats()).camera)>.2);
   await page.click('#clear');
-  await page.evaluate(()=>worldShell.alternate());
+  await page.locator('#asset-options summary').click();
+  await page.locator('#asset-file').setInputFiles(resolve('fixtures/survey-b.glb'));
+  await page.waitForFunction(()=>worldShell.asset()?.sourceName==='survey-b.glb');
   assert.ok(await page.evaluate(()=>worldShell.asset().components.some(node=>node.name==='Beacon')));
-  await page.evaluate(()=>worldShell.restore());
+  await page.click('#restore');
+  await page.waitForFunction(()=>worldShell.asset()?.sourceName==='Survey fixture A');
   assert.ok(await page.evaluate(()=>worldShell.asset().components.some(node=>node.name==='SurveyCore')));
-  receipt.checks.push({name:'Existing survey selection, GLB replacement and restoration'});
+  await page.locator('#asset-options summary').click();
+  receipt.checks.push({name:'Existing survey selection, highlight, isolation, focus and local GLB loading and restoration'});
+
+  await page.evaluate(async()=>{
+    const config=worldShell.config();
+    config.camera.presets.centerTest={
+      position:config.camera.presets.station.position,
+      target:worldShell.asset().components.find(node=>node.name==='SurveyCore').position,
+    };
+    await worldShell.configure(config);
+  });
+  await page.selectOption('#view','centerTest');
+  await page.click('#capture');
+  await page.waitForFunction(()=>document.pointerLockElement===document.querySelector('#scene'));
+  const centered=await page.evaluate(()=>{
+    const component=worldShell.asset().components.find(node=>node.name==='SurveyCore');
+    const [x,y]=worldShell.project(component.position);
+    return [x-innerWidth/2,y-innerHeight/2];
+  });
+  assert.ok(Math.hypot(...centered)<.1);
+  await page.keyboard.press('e');
+  assert.equal(await page.evaluate(()=>worldShell.selection()?.name),'SurveyCore');
+  await page.keyboard.press('Escape');
+  await page.waitForFunction(()=>document.pointerLockElement===null);
+  receipt.checks.push({name:'Locked E interaction raycasts at center and selects SurveyCore',
+    centerOffsetCssPixels:centered,expected:'SurveyCore'});
   await page.setViewportSize({width:390,height:844});
   await page.waitForTimeout(300);
   assert.deepEqual((await stats()).buffer,[390,844]);
@@ -86,6 +122,38 @@ try{
   assert.deepEqual(errors,[]);
   receipt.checks.push({name:'Remapped motion key and configured flight acceleration',configuredSpeed:flight.flightSpeed,
     boostedVerticalSpeed:rising.flightVelocity[1]});
+  await page.setViewportSize({width:1440,height:900});
+  const movement={};
+  for(const [mode,button] of [['first','explore'],['third','third'],['flight','flight'],['director','orbit']]){
+    await page.evaluate(()=>worldShell.restore());
+    await page.click('#'+button);
+    if(mode!=='director'){
+      await page.mouse.click(680,420);
+      await page.waitForFunction(()=>document.pointerLockElement===document.querySelector('#scene'));
+    }
+    await page.waitForTimeout(440);
+    movement[mode]={};
+    for(const key of ['w','s','a','d']){
+      const before=await snapshot();
+      const point=data=>mode==='first'||mode==='third'?data.player.position:data.camera;
+      await page.keyboard.down(key);
+      await page.waitForTimeout(320);
+      await page.keyboard.up(key);
+      const after=await snapshot();
+      assert.equal(after.mode,mode);
+      const delta=point(after).map((value,axis)=>value-point(before)[axis]);
+      assert.ok(Math.hypot(delta[0],delta[2])>.15,`${mode}: ${key} produced no movement`);
+      movement[mode][key]=delta;
+      await page.waitForTimeout(500);
+    }
+    const {w,s,a,d}=movement[mode];
+    const groundDot=(u,v)=>u[0]*v[0]+u[2]*v[2];
+    assert.ok(groundDot(w,s)<0&&groundDot(a,d)<0,`${mode}: opposite keys did not reverse movement`);
+    await page.keyboard.press('Escape');
+    await page.waitForFunction(()=>document.pointerLockElement===null);
+  }
+  assert.deepEqual(errors,[]);
+  receipt.checks.push({name:'Real WASD input moves in opposite directions in all four modes',movement});
   receipt.status='passed';
 } catch(error){
   receipt.errors.push(error.stack??error.message);

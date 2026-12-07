@@ -1,11 +1,12 @@
 # MotionForge v0.1.0
 
-MotionForge adds a fixed-step physical player and four camera modes to WorldShell v0.2.0. Open [the standalone browser artifact](../WorldForge/dist/index.html) in Chrome. It launches in Director, with the qualified Frontier Ground environment and survey fixture. Use **First person** to enter the controller at its ground-relative spawn. **Capture mouse** enters pointer lock from a user click, and **Esc** releases it. Drag to look remains available without lock.
+MotionForge adds a fixed-step physical player and four camera modes to WorldShell v0.2.0. Open [the standalone browser artifact](../WorldForge/dist/index.html) in Chrome. It launches in Director, with the qualified Frontier Ground environment and survey fixture. Use **First person** to enter the controller at its ground-relative spawn. Click the scene or **Capture mouse** to lock mouse look to the center circle. Click the scene again or press **Esc** to release it. In Director, use **Capture mouse** to lock the view, or use the normal viewport click to select an object.
 
 | Input | Action |
 | --- | --- |
-| WASD or arrows | Forward, backward and strafe in the grounded modes. Thrust in flight. |
-| Mouse or drag | Aim or rotate the trailing camera. In Director, drag orbits and right-drag pans. |
+| WASD or arrows | Walk and strafe in First or Third Person, fly in Flight, and pan the camera and orbit target together in Director. |
+| Mouse | Click to toggle centered mouse look in First, Third, and Flight. In Director, drag orbits and right-drag pans, or click **Capture mouse** for locked orbit. |
+| E | Inspect the object under the center circle. |
 | Shift | Sprint or boost flight. |
 | Space / Control | Jump / crouch on the ground. Ascend / descend in flight. |
 | V / F | Cycle First, Third, Flight and Director / toggle flight and return to the prior mode. |

@@ -54,8 +54,13 @@ export function createNavigation(camera,canvas,scene,config,heightAt) {
     },{signal:abort.signal});
   }
   const input=createMotionInput(canvas,settings,{
-    active:()=>mode!=='director',
+    clickCaptures:()=>mode!=='director',
     onLook(dx,dy){
+      if(mode==='director'){
+        orbit.rotateLeft(dx*settings.look.sensitivity);
+        orbit.rotateUp(dy*settings.look.sensitivity);
+        return;
+      }
       const limit=rad(settings.look.pitchLimitDegrees);
       yaw-=dx*settings.look.sensitivity;
       pitch=T.MathUtils.clamp(pitch-dy*settings.look.sensitivity,-limit,limit);
@@ -64,9 +69,12 @@ export function createNavigation(camera,canvas,scene,config,heightAt) {
       if(action==='cycle') setMode(modes[(modes.indexOf(mode)+1)%modes.length]);
       if(action==='flight') toggleFlight();
       if(action==='reset') reset();
-      if(action==='diagnostics') emit('diagnostics');
+      if(action==='diagnostics'||action==='select') emit(action);
     },
-    onCapture:state=>emit('capture',state),
+    onCapture:state=>{
+      orbit.enabled=mode==='director'&&state!=='locked';
+      emit('capture',state);
+    },
   });
 
   function readCameraAim() {
@@ -170,7 +178,20 @@ export function createNavigation(camera,canvas,scene,config,heightAt) {
     proxy.scale.y=body.height/settings.body.height;
     shot=effects.update(dt,controls);
     obstruction=1;
-    if(mode==='director'){orbit.update(dt);return;}
+    if(mode==='director'){
+      if(controls.forward||controls.strafe){
+        camera.getWorldDirection(direction);
+        direction.y=0;
+        direction.normalize();
+        right.crossVectors(direction,camera.up).normalize();
+        movement.copy(direction).multiplyScalar(controls.forward).addScaledVector(right,controls.strafe);
+        movement.normalize().multiplyScalar(dt*(controls.sprint?settings.body.sprintSpeed:settings.body.walkSpeed));
+        camera.position.add(movement);
+        orbit.target.add(movement);
+      }
+      orbit.update(dt);
+      return;
+    }
     aim();
     if(mode==='flight'){
       movement.copy(direction).multiplyScalar(controls.forward).addScaledVector(right,controls.strafe);
@@ -224,6 +245,7 @@ export function createNavigation(camera,canvas,scene,config,heightAt) {
     events, player, characterAttachment:attachment, solids:collision,
     capture:input.capture, setMode,preset,reset,saveView,update,
     get mode(){return mode;},
+    get lookCapture(){return input.captureState();},
     views:()=>[...saved.keys()],
     target:()=>mode==='director'?orbit.target.toArray():null,
     focus(object,offset) {
@@ -248,7 +270,7 @@ export function createNavigation(camera,canvas,scene,config,heightAt) {
     snapshot(){
       return {mode,player:player.snapshot(),camera:camera.position.toArray(),rotation:camera.quaternion.toArray(),
         yaw,pitch,fov:camera.fov,flightSpeed,flightVelocity:flightVelocity.toArray(),obstruction,transitioning:Boolean(transition),
-        cameraEffects:{...shot},settings:{...effects.settings},audio:audio.snapshot(),captured:input.locked(),
+        cameraEffects:{...shot},settings:{...effects.settings},audio:audio.snapshot(),captured:input.locked(),lookCapture:input.captureState(),
         solids:collision.ids().length,attachmentVisible:attachment.visible,proxyVisible:proxy.visible};
     },
     dispose() {
