@@ -1,0 +1,10 @@
+# TS-AF-001 · WorldShell handoff
+
+WorldShell's verified slot is frontier-fixture in Frontier Ground. Use [the WorldShell integration contract](../04_Engines/WorldForge/README.md) and the [TS-AF-001 draft](../00_MissionControl/WorkOrders/TS-AF-001.json).
+
+1. Receive a Mission Control-approved SpatialICS manifest, frozen original imagery, supplementary views, quantitative dimensions where required, and revisioned criteria. Confirm source and derivative authority with the existing lab intake and follow the draft work order's authorization gates.
+2. Execute the separately approved CPU-first TripoSR qualification. Keep the raw mesh, model and input hashes, and resource receipts. Inspect and refine topology and dimension fidelity. Retain editable geometry and identified components.
+3. Export Y-up, right-handed, meter-scale GLB with named components, deliberate part origins, standard PBR materials, embedded resources, and the authored scale. Record the expected bounds and a known orientation witness in the asset manifest.
+4. Import as a local file or register the GLB bytes through WorldShell. Initial placement is the station center, with the boot fixture's explicit 0.27 m deck offset. Change the offset to suit the newly authored asset pivot and clearances. Confirm the load state, bounds, basis, semantic IDs and relative dimensions. Record actual placement by revision.
+5. Compare under clear daylight and late afternoon via canonical station and overview cameras. Record actual framebuffer comparisons to the approved references. Select intended meshes with the existing raycast path, check displayed materials and dimensions, isolate and restore, then verify replacement without editing renderer or terrain.
+6. Measure the new asset's effect against the qualified fixture at the same viewport, camera, quality, engine revision and measurement interval. Record frame times, draw calls, triangles, observed memory and swap. Separate verified engineering behavior from Mission Control visual approval. Preserve the preceding asset/version for rollback.

@@ -193,7 +193,7 @@ def check_registries():
     engines=load(registry / "engines.json")["engines"]
     expected={"AssetForge","GeometryForge","MaterialForge","RigForge","RenderForge","SimulationForge",
               "VectorForge","BrowserForge","VerificationForge","BlackBox"}
-    require(set(engines)==expected,"Engine registry differs from the directive")
+    require(expected <= engines.keys(), "Engine registry lost an engine from the bootstrap directive")
     capabilities=load(registry / "capabilities.json")["capabilities"]
     for name, engine in engines.items():
         require(set(engine["qualified_capabilities"]) <= capabilities.keys(),f"Unknown capability for {name}")
@@ -246,10 +246,11 @@ def main():
         require(final["status"]=="passed" and final["checkpoint_command_observed"] and final["skill_read_observed"],
                 "Final Codex recovery was not verified")
         actual=final["recovered"]
-        active=state["active_work_orders"][0]
+        bootstrap=load(ROOT / "09_Verification/fixtures/bootstrap-checkpoint.json")
+        active=bootstrap["active_work_orders"][0]
         require(actual["active_order_id"]==active["id"] and actual["active_order_state"]==active["state"]
-                and actual["last_verified_execution"]==state["last_verified_execution"]
-                and actual["next_authorized_action"]==state["next_authorized_action"],
+                and actual["last_verified_execution"]==bootstrap["last_verified_execution"]
+                and actual["next_authorized_action"]==bootstrap["next_authorized_action"],
                 "Final Codex rehearsal differs from the bootstrap checkpoint")
         CHECKS.append("Hardware WebGL1/WebGL2 receipts and both passing clean-session skill invocations verified")
         receipt["status"]="passed"

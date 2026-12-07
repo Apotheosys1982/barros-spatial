@@ -2,6 +2,10 @@
 
 Local AI-assisted spatial engineering infrastructure on ComputeNode-001. Mission Control owns visual authority and approvals. Codex implements. BlackBox, contract validation, browser/mesh qualification and local transfers operate on the Mac without native ComputeBridge.
 
+## WorldShell · Frontier Ground
+
+[Open the offline Chrome artifact](04_Engines/WorldForge/dist/index.html). See the [WorldForge operating guide](04_Engines/WorldForge/README.md) and [commissioning SITREP](12_BlackBox/TS-WF-001-SITREP.md) for the receiving environment used by downstream asset work.
+
 ## Start here
 
 Open a fresh Codex session at this repository root and enter `@@Spatial;Activate` or explicitly invoke `$barros-spatial`. The [canonical operator guide](AGENTS.md) and [checkpoint](12_BlackBox/state.json) govern resumption. For a machine-readable report, run `python3 lab.py resume`. The [bootstrap SITREP](12_BlackBox/TS-BOOT-001-SITREP.md) covers commissioning evidence and open gates.

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "kind": "scope",
+  "issuer": "BARROS Mission Control",
+  "subject": "TS-WF-001",
+  "revision": "1.0.0",
+  "timestamp": "2026-12-07T05:22:44.084179+00:00",
+  "channel_record": "Commissioning-session TS-WF-001 directive, particularly Articles XXI and XXVIII",
+  "scope": [
+    "Implement and verify WorldShell Frontier Ground v0.1.0",
+    "Acquire pinned lightweight project-local development dependencies",
+    "Use procedural environment placeholders and a controlled programmatic GLB specimen",
+    "Stage a private local release candidate and the corresponding engineering records"
+  ]
+}

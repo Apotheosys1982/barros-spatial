@@ -1,0 +1,40 @@
+{
+  "timestamp": "2026-12-07T05:35:07.068642+00:00",
+  "stage": "WF-01",
+  "method": "npm view metadata and npm install --no-audit --no-fund with project-local cache",
+  "node": "v22.22.3",
+  "npm": "10.9.8",
+  "lockSHA256": "5bc2ad2b19890edd6620f90a11df53f496b7d609466e1b567583976d44f7cc1b",
+  "packages": {
+    "three": {
+      "version": "0.187.0",
+      "integrity": "sha512-Qiu7R+Cmh8CstZsY1uJOSWnVlfo7ZtNLV7mF8Jltk3LB3AtDu9cRZlcnRKkAk8Y4z6KKw35z7Y7Urd7jWY8etA==",
+      "license": "MIT",
+      "resolved": "https://registry.npmjs.org/three/-/three-0.187.0.tgz"
+    },
+    "esbuild": {
+      "version": "0.28.2",
+      "integrity": "sha512-HKVLS8dvII+xoKW9kmqxbRKrnWEXfJJr/FZhhJmiqIB0e053QNYFqOBouTMO/k5sID4MvCiUCvv8b9M4h32wIA==",
+      "license": "MIT",
+      "resolved": "https://registry.npmjs.org/esbuild/-/esbuild-0.28.2.tgz"
+    },
+    "@esbuild/darwin-arm64": {
+      "version": "0.28.2",
+      "integrity": "sha512-n4KqkOQrraxHJcgjM1RvwbigfQKIKJVpM7xp+KsxiyUSrRdIXnt73VhrPAx0fV44hgfmIVKjxMN9J1t5jySVkw==",
+      "license": "MIT",
+      "resolved": "https://registry.npmjs.org/@esbuild/darwin-arm64/-/darwin-arm64-0.28.2.tgz"
+    },
+    "playwright-core": {
+      "version": "1.65.2",
+      "integrity": "sha512-aHu9F46Mx5ha9iiB+VLZMUUtex3PBw4am9MHptc0IXaJhz++6YXsH96eEyThwCwMkIUiB8TdZcwXqnb3xKDzmA==",
+      "license": "Apache-2.0",
+      "resolved": "https://registry.npmjs.org/playwright-core/-/playwright-core-1.65.2.tgz"
+    }
+  },
+  "provenance": {
+    "three": "https://github.com/mrdoob/three.js",
+    "esbuild": "https://github.com/evanw/esbuild",
+    "playwright-core": "https://github.com/microsoft/playwright"
+  },
+  "scope": "Local node_modules was populated; four packages were installed; no browser binary or model acquired."
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-07T05:39:38.470Z",
+  "work_order_id": "TS-WF-001",
+  "work_order_revision": "1.0.0",
+  "environment": "ComputeNode-001, macOS arm64, Chrome 158.0.8127.108",
+  "operation": "Qualify the private WorldShell v0.1.0 release candidate",
+  "method": "Isolated Chrome and numerical terrain tests, artifact-hash verification and visual self-review",
+  "input_references": [
+    "00_MissionControl/Directives/TS-WF-001.md",
+    "04_Engines/WorldForge/scenes/frontier-ground.json",
+    "04_Engines/WorldForge/package-lock.json"
+  ],
+  "artifacts": [
+    "04_Engines/WorldForge/dist/index.html",
+    "09_Verification/worldforge/final/execution.json",
+    "09_Verification/worldforge/WF-02-04-spatial.json",
+    "09_Verification/worldforge/review-notes.md"
+  ],
+  "observed_results": [
+    "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+    "60.00 FPS average at 1440 \u00d7 900 Balanced for a 60-second run",
+    "HTML executed over file:// in an offline Chrome context with HTTP(S) requests intercepted",
+    "Physical picking, transforms, semantic components, restoration and resource disposal verified"
+  ],
+  "errors": [],
+  "corrective_actions": [
+    "Lowered provisional ridge crests and refreshed cached shadows when selection changes visibility"
+  ],
+  "status": "passed",
+  "checks": [
+    "Three.js WebGL2 / hardware framebuffer",
+    "Fixture dimensions, orientation, semantic hierarchy and PBR assignments",
+    "Orbit, zoom, pan, reset and exploration",
+    "User pointer selects actual geometry; highlight, metadata, isolation, restoration and focus",
+    "GLB replacement, nonuniform scale, rotation, ground offset, disposal, rejected input, file import and restoration",
+    "Seed, dimensions, density, lighting, asset placement and deterministic restoration through data",
+    "Sustained 60-second samples in all three profiles; Balanced approaches or exceeds 30 FPS",
+    "Responsive portrait buffer and diagnostics toggle",
+    "Offline file execution and clean application console",
+    "Actual WebGL context loss detected; renderer and runtime disposal called",
+    "Seed replay and difference",
+    "Terrain query agrees with actual triangle intersection",
+    "All instance heights match terrain",
+    "Independent scene bounds reject invalid dimensions",
+    "Geometry disposal called",
+    "HTML and lockfile digests match the tested versions"
+  ],
+  "next_authorized_action": "Validate an approved Visual Authority Package for the draft TS-AF-001 when supplied."
+}

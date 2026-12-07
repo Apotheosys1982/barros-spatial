@@ -16,9 +16,16 @@
     "geometry.obj-inspect",
     "operations.resume",
     "render.webgl",
-    "verification.contracts"
+    "verification.contracts",
+    "world.glb-placement",
+    "world.navigation",
+    "world.profile-diagnostics",
+    "world.runtime",
+    "world.semantic-picking",
+    "world.terrain-atmosphere"
   ],
   "pending_operations": [
+    "Mission Control visual acceptance of the provisional WorldShell environment",
     "Receive and validate the approved TS-AF-001 visual package and written scope when supplied",
     "Receive and register the authoritative FrontierLab plans when supplied"
   ],
@@ -36,18 +43,22 @@
     "git": "2.50.1 (Apple Git-155)",
     "node": "22.22.3",
     "npm": "10.9.8",
-    "mlx": "0.31.2"
+    "mlx": "0.31.2",
+    "worldshell": "0.1.0",
+    "three": "0.187.0",
+    "esbuild": "0.28.2",
+    "playwright-core": "1.65.2"
   },
-  "last_verified_execution": "09_Verification/receipts/bootstrap-verification.json",
-  "next_authorized_action": "Validate a Mission Control-approved Visual Authority Package for TS-AF-001 when supplied and record separate approval before dependencies, model weights or inference.",
+  "last_verified_execution": "09_Verification/receipts/worldshell-qualification.json",
+  "next_authorized_action": "Validate an approved Visual Authority Package for TS-AF-001 when supplied. Require separate authorization before model dependencies, weights or inference.",
   "outstanding_approval_requirements": [
     "TS-AF-001 scope, approved image package and derivative permissions",
     "Dependency and weight budget, substantive inference, and release by Mission Control"
   ],
-  "resume_check": "render-receipt-metal-a18p-256",
+  "resume_check": "worldshell-frontier-ground-rc1",
   "last_completed_work_order": {
-    "id": "TS-BOOT-001",
-    "file": "00_MissionControl/WorkOrders/TS-BOOT-001.json",
+    "id": "TS-WF-001",
+    "file": "00_MissionControl/WorkOrders/TS-WF-001.json",
     "state": "passed"
   }
 }

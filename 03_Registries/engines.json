@@ -71,6 +71,19 @@
       "qualified_capabilities": [
         "operations.resume"
       ]
+    },
+    "WorldForge": {
+      "status": "qualified_substrate",
+      "mission": "Configuration-driven browser-native spatial runtime",
+      "contract": "04_Engines/WorldForge/README.md",
+      "qualified_capabilities": [
+        "world.runtime",
+        "world.terrain-atmosphere",
+        "world.navigation",
+        "world.glb-placement",
+        "world.semantic-picking",
+        "world.profile-diagnostics"
+      ]
     }
   }
 }

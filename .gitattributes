@@ -1,0 +1,2 @@
+# Preserve the verified distribution bytes. Review editable WorldForge source under src/.
+04_Engines/WorldForge/dist/index.html -diff

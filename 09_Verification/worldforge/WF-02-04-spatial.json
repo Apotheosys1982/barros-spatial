@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-12-07T05:32:43.186Z",
+  "method": "node tools/spatial-checks.mjs",
+  "status": "passed",
+  "terrainIndependentRaySamples": 128,
+  "maximumHeightErrorMeters": 3.5598143077741895e-7,
+  "populationTransformCount": 7343,
+  "checks": [
+    "Seed replay and difference",
+    "Terrain query agrees with actual triangle intersection",
+    "All instance heights match terrain",
+    "Independent scene bounds reject invalid dimensions",
+    "Geometry disposal called"
+  ]
+}

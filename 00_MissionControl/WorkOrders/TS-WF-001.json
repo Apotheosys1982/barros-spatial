@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "id": "TS-WF-001",
+  "revision": "1.0.0",
+  "issuing_authority": "BARROS Mission Control",
+  "assigned_engine": "WorldForge",
+  "objective": "Qualify a reusable browser-native spatial environment for subsequent asset integration",
+  "authorized_scope": [
+    "Implement and verify WorldShell Frontier Ground v0.1.0",
+    "Acquire pinned lightweight project-local development dependencies",
+    "Use procedural environment placeholders and a controlled programmatic GLB specimen",
+    "Stage a private local release candidate and the corresponding engineering records"
+  ],
+  "required_inputs": [
+    "Verified lab baseline 49edbc27407f377b0578a48cdae502a17bedddb0",
+    "Provisional Frontier Ground configuration"
+  ],
+  "source_authority": [
+    "TS-WF-001 commissioning-session directive",
+    "No frozen SpatialICS visual authority package supplied for this provisional environment"
+  ],
+  "dependencies": [
+    "Pinned Three.js and bundled GLTFLoader",
+    "Chrome WebGL2 / ANGLE Metal",
+    "Pinned lightweight local bundler and QA library"
+  ],
+  "implementation_stages": [
+    "WF-00 Repository recovery",
+    "WF-01 Rendering substrate",
+    "WF-02 Spatial runtime",
+    "WF-03 Terrain and atmosphere",
+    "WF-04 Environmental population",
+    "WF-05 Navigation",
+    "WF-06 GLB integration",
+    "WF-07 Interaction",
+    "WF-08 Performance",
+    "WF-09 Integration and correction",
+    "WF-10 Packaging",
+    "WF-11 Capability extraction",
+    "WF-12 Release qualification"
+  ],
+  "resource_constraints": [
+    "8 GiB unified memory, serial sustained captures",
+    "Project-local lightweight dependencies; retain disk headroom",
+    "No neural dependencies or weights"
+  ],
+  "acceptance_criteria": [
+    "Actual Chrome Three.js/WebGL2 hardware framebuffer and backend",
+    "Coherent reproducible terrain, atmosphere, vegetation and shadows",
+    "Both navigation modes and verified ground clearance",
+    "Actual GLB material, dimensional and semantic identity preservation and reversible placement",
+    "Raycasting and selection interactions",
+    "Configuration replacement and restoration without code changes",
+    "Sustained profile comparison and approximately 30 FPS Balanced target",
+    "Controlled offline operation"
+  ],
+  "deliverables": [
+    "Executable offline artifact, editable engine and scene data",
+    "Versioned local source package with digests",
+    "GLB specimens, screenshots, measurements, QA and commissioning SITREP"
+  ],
+  "verification_procedures": [
+    "Execute real Chrome against standalone file with offline context",
+    "Assert known fixture properties and drive pointer, keyboard, camera and replacement actions",
+    "Compare profiles and record resource samples for at least 60 seconds",
+    "Inspect screenshots, retain failures, verify archive and baseline"
+  ],
+  "release_authorization": null,
+  "scope_approval": "00_MissionControl/Approvals/TS-WF-001-scope.json",
+  "state": "passed",
+  "history": [
+    {
+      "timestamp": "2026-12-07T05:22:44.192011+00:00",
+      "from": "draft",
+      "to": "authorized",
+      "reason": "Register Mission Control commission",
+      "evidence": [
+        {
+          "path": "00_MissionControl/Approvals/TS-WF-001-scope.json",
+          "sha256": "483e212c3aeca7ccbb60cf6f14ffde62fcb6c23ecf0ccf1ac4af64caaede2ce9"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-07T05:22:44.274339+00:00",
+      "from": "authorized",
+      "to": "in_progress",
+      "reason": "Resume verified bootstrap and begin WF-01",
+      "evidence": [
+        {
+          "path": "00_MissionControl/Directives/TS-WF-001.md",
+          "sha256": "685dba620cdc9ddf4675086af1fb042dcba3150b221db10289ccab80ac866a50"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-07T05:36:15.714796+00:00",
+      "from": "in_progress",
+      "to": "verification_pending",
+      "reason": "Finish implementation and review the revised environment and integration smoke run",
+      "evidence": [
+        {
+          "path": "09_Verification/worldforge/smoke-02/execution.json",
+          "sha256": "b5a66f1e76547da72beeb9a4d436e5b67587ef0730ac749e988b7508e50de3c3"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-07T05:40:20.094479+00:00",
+      "from": "verification_pending",
+      "to": "passed",
+      "reason": "Final tagged-artifact inputs meet the TS-WF-001 local engineering gates",
+      "evidence": [
+        {
+          "path": "09_Verification/receipts/worldshell-qualification.json",
+          "sha256": "9108188435a2cca3bb8a117d6cdeda5fb79eab04b12a246a055d688ac7a87422"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,450 @@
+{
+  "schemaVersion": 1,
+  "started": "2026-12-07T05:32:43.401Z",
+  "status": "passed",
+  "profileDurationSeconds": 0,
+  "artifact": "dist/index.html",
+  "command": "node tools/qualify.mjs",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "deviceScaleFactor": 1,
+  "chromeArgs": [
+    "--disable-software-rasterizer"
+  ],
+  "checks": [
+    {
+      "name": "Three.js WebGL2 / hardware framebuffer",
+      "detail": {
+        "size": [
+          1440,
+          900
+        ],
+        "glError": 0,
+        "samples": [
+          [
+            119,
+            144,
+            67,
+            255
+          ],
+          [
+            111,
+            136,
+            61,
+            255
+          ],
+          [
+            51,
+            84,
+            32,
+            255
+          ],
+          [
+            162,
+            189,
+            187,
+            255
+          ],
+          [
+            204,
+            212,
+            210,
+            255
+          ],
+          [
+            111,
+            136,
+            67,
+            255
+          ],
+          [
+            147,
+            147,
+            83,
+            255
+          ],
+          [
+            132,
+            154,
+            70,
+            255
+          ],
+          [
+            125,
+            163,
+            168,
+            255
+          ],
+          [
+            202,
+            211,
+            210,
+            255
+          ],
+          [
+            91,
+            117,
+            62,
+            255
+          ],
+          [
+            146,
+            145,
+            82,
+            255
+          ],
+          [
+            151,
+            147,
+            112,
+            255
+          ],
+          [
+            119,
+            159,
+            167,
+            255
+          ],
+          [
+            201,
+            210,
+            210,
+            255
+          ],
+          [
+            103,
+            130,
+            66,
+            255
+          ],
+          [
+            76,
+            99,
+            37,
+            255
+          ],
+          [
+            101,
+            127,
+            59,
+            255
+          ],
+          [
+            105,
+            144,
+            152,
+            255
+          ],
+          [
+            230,
+            231,
+            229,
+            255
+          ],
+          [
+            90,
+            118,
+            59,
+            255
+          ],
+          [
+            100,
+            126,
+            65,
+            255
+          ],
+          [
+            103,
+            129,
+            65,
+            255
+          ],
+          [
+            115,
+            155,
+            162,
+            255
+          ],
+          [
+            212,
+            217,
+            216,
+            255
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Fixture dimensions, orientation, semantic hierarchy and PBR assignments",
+      "detail": {
+        "bounds": {
+          "min": [
+            -1,
+            -8.940696655246327e-10,
+            -1
+          ],
+          "max": [
+            1,
+            2.5999999994039538,
+            1.4000000029802322
+          ],
+          "size": [
+            2,
+            2.6000000002980235,
+            2.4000000029802324
+          ]
+        },
+        "materials": {
+          "Footing": "Basalt",
+          "FoundationCap": "Brass",
+          "Mast": "Basalt",
+          "SurveyRing": "Brass",
+          "MeridianRing": "Ivory ceramic",
+          "SurveyCore": "Blue enamel",
+          "TopFiducial": "Ivory ceramic",
+          "OrientationVane": "Brass"
+        },
+        "orientationWitness": "OrientationVane projects along +Z",
+        "initialWorldPosition": [
+          0,
+          0.27,
+          0
+        ]
+      }
+    },
+    {
+      "name": "Orbit, zoom, pan, reset and exploration",
+      "detail": {
+        "initial": [
+          12.999999999999998,
+          7.5,
+          17
+        ],
+        "orbited": [
+          0.6597384838922896,
+          2.612737837361003,
+          21.80842353521053
+        ],
+        "zoomed": [
+          -1.057419177039248,
+          2.507626703306049,
+          18.516973591394475
+        ],
+        "pannedTarget": [
+          0.24243598828063112,
+          2.32615524344831,
+          -4.0035266619779515
+        ],
+        "walkStart": [
+          12.999999999999998,
+          2.761270775794983,
+          17
+        ],
+        "walking": [
+          10.919874264155384,
+          2.0574665225405155,
+          13.879811396233075
+        ],
+        "afterLook": [
+          10.041676804148759,
+          1.745040214931917,
+          12.176361522817974
+        ],
+        "eyeHeight": 1.7000000000000002
+      }
+    },
+    {
+      "name": "User pointer selects actual geometry; highlight, metadata, isolation, restoration and focus",
+      "detail": {
+        "component": {
+          "id": "frontier-fixture/SurveyCore@5",
+          "assetId": "frontier-fixture",
+          "name": "SurveyCore",
+          "materials": [
+            "Blue enamel"
+          ],
+          "position": [
+            0,
+            1.95,
+            0
+          ],
+          "size": [
+            0.6800000071525574,
+            0.6800000071525576,
+            0.6800000071525574
+          ],
+          "isolated": false,
+          "highlighted": true
+        },
+        "focus": [
+          0,
+          1.9500000000000002,
+          0
+        ]
+      }
+    },
+    {
+      "name": "GLB replacement, nonuniform scale, rotation, ground offset, disposal, rejected input, file import and restoration",
+      "detail": {
+        "worldBounds": {
+          "min": [
+            3.1420000314712526,
+            -0.010182623535394723,
+            -3.9359999656677247
+          ],
+          "max": [
+            5.143999994754791,
+            2.069817376703024,
+            -2.0640000343322753
+          ],
+          "size": [
+            2.001999963283539,
+            2.0800000002384187,
+            1.8719999313354494
+          ]
+        },
+        "orientationPosition": [
+          5.001,
+          0.221817377179861,
+          -2.9999999999999996
+        ],
+        "disposal": {
+          "geometries": 8,
+          "materials": 4,
+          "textures": 0
+        },
+        "removed": {
+          "disposed": {
+            "geometries": 8,
+            "materials": 4,
+            "textures": 0
+          },
+          "empty": true
+        }
+      }
+    },
+    {
+      "name": "Seed, dimensions, density, lighting, asset placement and deterministic restoration through data",
+      "detail": {
+        "canonical": {
+          "fir": 96,
+          "aspen": 38,
+          "slate": 115,
+          "granite": 74,
+          "grass": 6500,
+          "wildflower": 520
+        },
+        "revised": {
+          "fir": 53,
+          "aspen": 21,
+          "slate": 63,
+          "granite": 41,
+          "grass": 3575,
+          "wildflower": 286
+        },
+        "seed": 417239,
+        "revision": "0.1.1",
+        "heightAtWitness": [
+          0.8067015957832324,
+          0.7724632387575898,
+          0.8067015957832324
+        ],
+        "flatStaging": {
+          "population": {},
+          "height": 0,
+          "fixture": 8
+        },
+        "boundaryCamera": [
+          48.75,
+          1.7,
+          1.0632144008868509e-16
+        ]
+      }
+    },
+    {
+      "name": "Responsive portrait buffer and diagnostics toggle",
+      "detail": {
+        "portrait": {
+          "width": 390,
+          "viewport": 390,
+          "buffer": [
+            390,
+            844
+          ]
+        },
+        "diagnostics": true
+      }
+    },
+    {
+      "name": "Offline file execution and clean application console",
+      "detail": {
+        "blockedExternalAttempts": 0,
+        "offline": true
+      }
+    },
+    {
+      "name": "Actual WebGL context loss detected; renderer and runtime disposal called",
+      "detail": {
+        "context": "lost",
+        "fallback": "Visible renderer status and Reload control"
+      }
+    }
+  ],
+  "warnings": [
+    "THREE.WebGLRenderer: WEBGL_lose_context extension not supported."
+  ],
+  "errors": [],
+  "requests": [],
+  "captures": [
+    "framebuffer.png",
+    "frontier-ground-overview.png",
+    "survey-component-inspection.png",
+    "frontier-ground-afternoon.png",
+    "frontier-ground-portrait.png"
+  ],
+  "artifactSha256": "d1d33ebd2f1bde801d6994728f0bb86114319f3eb9665562bb05e391908f282e",
+  "storageBefore": "Filesystem      Size    Used   Avail Capacity iused ifree %iused  Mounted on\n/dev/disk3s5   228Gi   188Gi    16Gi    93%    1.8M  169M    1%   /System/Volumes/Data",
+  "memoryBefore": {
+    "timestamp": "2026-12-07T05:32:43.409Z",
+    "swap": "vm.swapusage: total = 2048.00M  used = 1097.62M  free = 950.38M  (encrypted)",
+    "pressure": "kern.memorystatus_vm_pressure_level: 1",
+    "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 63%",
+    "pages": [
+      "Mach Virtual Memory Statistics: (page size of 16384 bytes)",
+      "Pages free:                                    33828.",
+      "Pages active:                                 140850.",
+      "Pages wired down:                             108062.",
+      "Pages occupied by compressor:                  73313."
+    ]
+  },
+  "chrome": "158.0.8127.108",
+  "platform": {
+    "fileURL": true,
+    "title": "Frontier Ground · WorldShell",
+    "network": "offline",
+    "three": "187",
+    "api": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+    "maxTextureSize": 16384,
+    "maxSamples": 4
+  },
+  "pageErrors": [],
+  "consoleErrors": [],
+  "storageAfter": "Filesystem      Size    Used   Avail Capacity iused ifree %iused  Mounted on\n/dev/disk3s5   228Gi   188Gi    16Gi    93%    1.8M  169M    1%   /System/Volumes/Data",
+  "memoryAfter": {
+    "timestamp": "2026-12-07T05:32:50.651Z",
+    "swap": "vm.swapusage: total = 2048.00M  used = 1097.62M  free = 950.38M  (encrypted)",
+    "pressure": "kern.memorystatus_vm_pressure_level: 1",
+    "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 59%",
+    "pages": [
+      "Mach Virtual Memory Statistics: (page size of 16384 bytes)",
+      "Pages free:                                    41771.",
+      "Pages active:                                 128165.",
+      "Pages wired down:                             118158.",
+      "Pages occupied by compressor:                  78782."
+    ]
+  },
+  "finished": "2026-12-07T05:32:50.659Z"
+}

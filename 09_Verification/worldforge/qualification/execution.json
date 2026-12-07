@@ -1,0 +1,1905 @@
+{
+  "schemaVersion": 1,
+  "started": "2026-12-07T05:32:55.278Z",
+  "status": "passed",
+  "profileDurationSeconds": 60,
+  "artifact": "dist/index.html",
+  "command": "node tools/qualify.mjs",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "deviceScaleFactor": 1,
+  "chromeArgs": [
+    "--disable-software-rasterizer"
+  ],
+  "checks": [
+    {
+      "name": "Three.js WebGL2 / hardware framebuffer",
+      "detail": {
+        "size": [
+          1440,
+          900
+        ],
+        "glError": 0,
+        "samples": [
+          [
+            119,
+            144,
+            67,
+            255
+          ],
+          [
+            111,
+            136,
+            61,
+            255
+          ],
+          [
+            51,
+            84,
+            32,
+            255
+          ],
+          [
+            162,
+            189,
+            187,
+            255
+          ],
+          [
+            204,
+            212,
+            210,
+            255
+          ],
+          [
+            111,
+            136,
+            67,
+            255
+          ],
+          [
+            147,
+            147,
+            83,
+            255
+          ],
+          [
+            132,
+            154,
+            70,
+            255
+          ],
+          [
+            125,
+            163,
+            168,
+            255
+          ],
+          [
+            202,
+            211,
+            210,
+            255
+          ],
+          [
+            91,
+            117,
+            62,
+            255
+          ],
+          [
+            146,
+            145,
+            82,
+            255
+          ],
+          [
+            151,
+            147,
+            112,
+            255
+          ],
+          [
+            119,
+            159,
+            167,
+            255
+          ],
+          [
+            201,
+            210,
+            210,
+            255
+          ],
+          [
+            103,
+            130,
+            66,
+            255
+          ],
+          [
+            76,
+            99,
+            37,
+            255
+          ],
+          [
+            101,
+            127,
+            59,
+            255
+          ],
+          [
+            105,
+            144,
+            152,
+            255
+          ],
+          [
+            230,
+            231,
+            229,
+            255
+          ],
+          [
+            90,
+            118,
+            59,
+            255
+          ],
+          [
+            100,
+            126,
+            65,
+            255
+          ],
+          [
+            103,
+            129,
+            65,
+            255
+          ],
+          [
+            115,
+            155,
+            162,
+            255
+          ],
+          [
+            212,
+            217,
+            216,
+            255
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Fixture dimensions, orientation, semantic hierarchy and PBR assignments",
+      "detail": {
+        "bounds": {
+          "min": [
+            -1,
+            -8.940696655246327e-10,
+            -1
+          ],
+          "max": [
+            1,
+            2.5999999994039538,
+            1.4000000029802322
+          ],
+          "size": [
+            2,
+            2.6000000002980235,
+            2.4000000029802324
+          ]
+        },
+        "materials": {
+          "Footing": "Basalt",
+          "FoundationCap": "Brass",
+          "Mast": "Basalt",
+          "SurveyRing": "Brass",
+          "MeridianRing": "Ivory ceramic",
+          "SurveyCore": "Blue enamel",
+          "TopFiducial": "Ivory ceramic",
+          "OrientationVane": "Brass"
+        },
+        "orientationWitness": "OrientationVane projects along +Z",
+        "initialWorldPosition": [
+          0,
+          0.27,
+          0
+        ]
+      }
+    },
+    {
+      "name": "Orbit, zoom, pan, reset and exploration",
+      "detail": {
+        "initial": [
+          12.999999999999998,
+          7.5,
+          17
+        ],
+        "orbited": [
+          0.6597384838922896,
+          2.612737837361003,
+          21.80842353521053
+        ],
+        "zoomed": [
+          -1.057419177039248,
+          2.507626703306049,
+          18.516973591394475
+        ],
+        "pannedTarget": [
+          0.24243598828063112,
+          2.32615524344831,
+          -4.0035266619779515
+        ],
+        "walkStart": [
+          12.999999999999998,
+          2.761270775794983,
+          17
+        ],
+        "walking": [
+          10.91987426415538,
+          2.0574665225405155,
+          13.879811396233075
+        ],
+        "afterLook": [
+          10.041447689236152,
+          1.7449483717726584,
+          12.17591710594518
+        ],
+        "eyeHeight": 1.7000000000000002
+      }
+    },
+    {
+      "name": "User pointer selects actual geometry; highlight, metadata, isolation, restoration and focus",
+      "detail": {
+        "component": {
+          "id": "frontier-fixture/SurveyCore@5",
+          "assetId": "frontier-fixture",
+          "name": "SurveyCore",
+          "materials": [
+            "Blue enamel"
+          ],
+          "position": [
+            0,
+            1.95,
+            0
+          ],
+          "size": [
+            0.6800000071525574,
+            0.6800000071525576,
+            0.6800000071525574
+          ],
+          "isolated": false,
+          "highlighted": true
+        },
+        "focus": [
+          0,
+          1.9500000000000002,
+          0
+        ]
+      }
+    },
+    {
+      "name": "GLB replacement, nonuniform scale, rotation, ground offset, disposal, rejected input, file import and restoration",
+      "detail": {
+        "worldBounds": {
+          "min": [
+            3.1420000314712526,
+            -0.010182623535394723,
+            -3.9359999656677247
+          ],
+          "max": [
+            5.143999994754791,
+            2.069817376703024,
+            -2.0640000343322753
+          ],
+          "size": [
+            2.001999963283539,
+            2.0800000002384187,
+            1.8719999313354494
+          ]
+        },
+        "orientationPosition": [
+          5.001,
+          0.221817377179861,
+          -2.9999999999999996
+        ],
+        "disposal": {
+          "geometries": 8,
+          "materials": 4,
+          "textures": 0
+        },
+        "removed": {
+          "disposed": {
+            "geometries": 8,
+            "materials": 4,
+            "textures": 0
+          },
+          "empty": true
+        }
+      }
+    },
+    {
+      "name": "Seed, dimensions, density, lighting, asset placement and deterministic restoration through data",
+      "detail": {
+        "canonical": {
+          "fir": 96,
+          "aspen": 38,
+          "slate": 115,
+          "granite": 74,
+          "grass": 6500,
+          "wildflower": 520
+        },
+        "revised": {
+          "fir": 53,
+          "aspen": 21,
+          "slate": 63,
+          "granite": 41,
+          "grass": 3575,
+          "wildflower": 286
+        },
+        "seed": 417239,
+        "revision": "0.1.1",
+        "heightAtWitness": [
+          0.8067015957832324,
+          0.7724632387575898,
+          0.8067015957832324
+        ],
+        "flatStaging": {
+          "population": {},
+          "height": 0,
+          "fixture": 8
+        },
+        "boundaryCamera": [
+          48.75,
+          1.7,
+          1.0632144008868398e-16
+        ]
+      }
+    },
+    {
+      "name": "Sustained 60-second samples in all three profiles; Balanced approaches or exceeds 30 FPS",
+      "detail": {
+        "fps": 60.00236610274551,
+        "p95Ms": 16.70000000001164
+      }
+    },
+    {
+      "name": "Responsive portrait buffer and diagnostics toggle",
+      "detail": {
+        "portrait": {
+          "width": 390,
+          "viewport": 390,
+          "buffer": [
+            390,
+            844
+          ]
+        },
+        "diagnostics": true
+      }
+    },
+    {
+      "name": "Offline file execution and clean application console",
+      "detail": {
+        "blockedExternalAttempts": 0,
+        "offline": true
+      }
+    },
+    {
+      "name": "Actual WebGL context loss detected; renderer and runtime disposal called",
+      "detail": {
+        "context": "lost",
+        "fallback": "Visible renderer status and Reload control"
+      }
+    }
+  ],
+  "warnings": [
+    "THREE.WebGLRenderer: WEBGL_lose_context extension not supported."
+  ],
+  "errors": [],
+  "requests": [],
+  "captures": [
+    "framebuffer.png",
+    "frontier-ground-overview.png",
+    "survey-component-inspection.png",
+    "frontier-ground-afternoon.png",
+    "frontier-ground-portrait.png"
+  ],
+  "artifactSha256": "d1d33ebd2f1bde801d6994728f0bb86114319f3eb9665562bb05e391908f282e",
+  "storageBefore": "Filesystem      Size    Used   Avail Capacity iused ifree %iused  Mounted on\n/dev/disk3s5   228Gi   188Gi    16Gi    93%    1.8M  169M    1%   /System/Volumes/Data",
+  "memoryBefore": {
+    "timestamp": "2026-12-07T05:32:55.286Z",
+    "swap": "vm.swapusage: total = 2048.00M  used = 1097.62M  free = 950.38M  (encrypted)",
+    "pressure": "kern.memorystatus_vm_pressure_level: 1",
+    "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 60%",
+    "pages": [
+      "Mach Virtual Memory Statistics: (page size of 16384 bytes)",
+      "Pages free:                                    43174.",
+      "Pages active:                                 129445.",
+      "Pages wired down:                             115789.",
+      "Pages occupied by compressor:                  78671."
+    ]
+  },
+  "chrome": "158.0.8127.108",
+  "platform": {
+    "fileURL": true,
+    "title": "Frontier Ground · WorldShell",
+    "network": "offline",
+    "three": "187",
+    "api": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+    "maxTextureSize": 16384,
+    "maxSamples": 4
+  },
+  "performance": {
+    "performance": {
+      "seconds": 60.0005,
+      "frames": 3600,
+      "fps": 60.00240009600384,
+      "p50Ms": 16.69999999999709,
+      "p95Ms": 16.799999999995634,
+      "p99Ms": 16.80000000000291,
+      "maxMs": 16.80000000000291,
+      "intervalsOver33Ms": 0,
+      "stats": {
+        "calls": 24,
+        "triangles": 64327,
+        "geometries": 24,
+        "textures": 3,
+        "submittedMeshes": 24,
+        "milliseconds": 16.665833333333286,
+        "fps": 60.00300015000767,
+        "buffer": [
+          1080,
+          675
+        ],
+        "camera": [
+          12.999999999999998,
+          7.5,
+          17
+        ],
+        "target": [
+          -0.9999999999999999,
+          1.8,
+          -3.9999999999999996
+        ],
+        "profile": "performance",
+        "light": "daylight",
+        "mode": "inspection"
+      },
+      "snapshots": [
+        {
+          "calls": 24,
+          "triangles": 64327,
+          "geometries": 24,
+          "textures": 3,
+          "submittedMeshes": 24,
+          "milliseconds": 16.66583333333333,
+          "fps": 60.00300015000751,
+          "buffer": [
+            1080,
+            675
+          ],
+          "camera": [
+            12.999999999999998,
+            7.5,
+            17
+          ],
+          "target": [
+            -0.9999999999999999,
+            1.8,
+            -3.9999999999999996
+          ],
+          "profile": "performance",
+          "light": "daylight",
+          "mode": "inspection"
+        },
+        {
+          "calls": 24,
+          "triangles": 64327,
+          "geometries": 24,
+          "textures": 3,
+          "submittedMeshes": 24,
+          "milliseconds": 16.665833333333346,
+          "fps": 60.00300015000745,
+          "buffer": [
+            1080,
+            675
+          ],
+          "camera": [
+            12.999999999999998,
+            7.5,
+            17
+          ],
+          "target": [
+            -0.9999999999999999,
+            1.8,
+            -3.9999999999999996
+          ],
+          "profile": "performance",
+          "light": "daylight",
+          "mode": "inspection"
+        },
+        {
+          "calls": 24,
+          "triangles": 64327,
+          "geometries": 24,
+          "textures": 3,
+          "submittedMeshes": 24,
+          "milliseconds": 16.66583333333333,
+          "fps": 60.00300015000751,
+          "buffer": [
+            1080,
+            675
+          ],
+          "camera": [
+            12.999999999999998,
+            7.5,
+            17
+          ],
+          "target": [
+            -0.9999999999999999,
+            1.8,
+            -3.9999999999999996
+          ],
+          "profile": "performance",
+          "light": "daylight",
+          "mode": "inspection"
+        },
+        {
+          "calls": 24,
+          "triangles": 64327,
+          "geometries": 24,
+          "textures": 3,
+          "submittedMeshes": 24,
+          "milliseconds": 16.665833333333314,
+          "fps": 60.00300015000757,
+          "buffer": [
+            1080,
+            675
+          ],
+          "camera": [
+            12.999999999999998,
+            7.5,
+            17
+          ],
+          "target": [
+            -0.9999999999999999,
+            1.8,
+            -3.9999999999999996
+          ],
+          "profile": "performance",
+          "light": "daylight",
+          "mode": "inspection"
+        },
+        {
+          "calls": 24,
+          "triangles": 64327,
+          "geometries": 24,
+          "textures": 3,
+          "submittedMeshes": 24,
+          "milliseconds": 16.665833333333314,
+          "fps": 60.00300015000757,
+          "buffer": [
+            1080,
+            675
+          ],
+          "camera": [
+            12.999999999999998,
+            7.5,
+            17
+          ],
+          "target": [
+            -0.9999999999999999,
+            1.8,
+            -3.9999999999999996
+          ],
+          "profile": "performance",
+          "light": "daylight",
+          "mode": "inspection"
+        },
+        {
+          "calls": 24,
+          "triangles": 64327,
+          "geometries": 24,
+          "textures": 3,
+          "submittedMeshes": 24,
+          "milliseconds": 16.665833333333346,
+          "fps": 60.00300015000745,
+          "buffer": [
+            1080,
+            675
+          ],
+          "camera": [
+            12.999999999999998,
+            7.5,
+            17
+          ],
+          "target": [
+            -0.9999999999999999,
+            1.8,
+            -3.9999999999999996
+          ],
+          "profile": "performance",
+          "light": "daylight",
+          "mode": "inspection"
+        },
+        {
+          "calls": 24,
+          "triangles": 64327,
+          "geometries": 24,
+          "textures": 3,
+          "submittedMeshes": 24,
+          "milliseconds": 16.666666666666668,
+          "fps": 59.99999999999999,
+          "buffer": [
+            1080,
+            675
+          ],
+          "camera": [
+            12.999999999999998,
+            7.5,
+            17
+          ],
+          "target": [
+            -0.9999999999999999,
+            1.8,
+            -3.9999999999999996
+          ],
+          "profile": "performance",
+          "light": "daylight",
+          "mode": "inspection"
+        },
+        {
+          "calls": 24,
+          "triangles": 64327,
+          "geometries": 24,
+          "textures": 3,
+          "submittedMeshes": 24,
+          "milliseconds": 16.665833333333346,
+          "fps": 60.00300015000745,
+          "buffer": [
+            1080,
+            675
+          ],
+          "camera": [
+            12.999999999999998,
+            7.5,
+            17
+          ],
+          "target": [
+            -0.9999999999999999,
+            1.8,
+            -3.9999999999999996
+          ],
+          "profile": "performance",
+          "light": "daylight",
+          "mode": "inspection"
+        },
+        {
+          "calls": 24,
+          "triangles": 64327,
+          "geometries": 24,
+          "textures": 3,
+          "submittedMeshes": 24,
+          "milliseconds": 16.665833333333346,
+          "fps": 60.00300015000745,
+          "buffer": [
+            1080,
+            675
+          ],
+          "camera": [
+            12.999999999999998,
+            7.5,
+            17
+          ],
+          "target": [
+            -0.9999999999999999,
+            1.8,
+            -3.9999999999999996
+          ],
+          "profile": "performance",
+          "light": "daylight",
+          "mode": "inspection"
+        },
+        {
+          "calls": 24,
+          "triangles": 64327,
+          "geometries": 24,
+          "textures": 3,
+          "submittedMeshes": 24,
+          "milliseconds": 16.665833333333346,
+          "fps": 60.00300015000745,
+          "buffer": [
+            1080,
+            675
+          ],
+          "camera": [
+            12.999999999999998,
+            7.5,
+            17
+          ],
+          "target": [
+            -0.9999999999999999,
+            1.8,
+            -3.9999999999999996
+          ],
+          "profile": "performance",
+          "light": "daylight",
+          "mode": "inspection"
+        },
+        {
+          "calls": 24,
+          "triangles": 64327,
+          "geometries": 24,
+          "textures": 3,
+          "submittedMeshes": 24,
+          "milliseconds": 16.666666666666668,
+          "fps": 59.99999999999999,
+          "buffer": [
+            1080,
+            675
+          ],
+          "camera": [
+            12.999999999999998,
+            7.5,
+            17
+          ],
+          "target": [
+            -0.9999999999999999,
+            1.8,
+            -3.9999999999999996
+          ],
+          "profile": "performance",
+          "light": "daylight",
+          "mode": "inspection"
+        },
+        {
+          "calls": 24,
+          "triangles": 64327,
+          "geometries": 24,
+          "textures": 3,
+          "submittedMeshes": 24,
+          "milliseconds": 16.665833333333286,
+          "fps": 60.00300015000767,
+          "buffer": [
+            1080,
+            675
+          ],
+          "camera": [
+            12.999999999999998,
+            7.5,
+            17
+          ],
+          "target": [
+            -0.9999999999999999,
+            1.8,
+            -3.9999999999999996
+          ],
+          "profile": "performance",
+          "light": "daylight",
+          "mode": "inspection"
+        },
+        {
+          "calls": 24,
+          "triangles": 64327,
+          "geometries": 24,
+          "textures": 3,
+          "submittedMeshes": 24,
+          "milliseconds": 16.665833333333286,
+          "fps": 60.00300015000767,
+          "buffer": [
+            1080,
+            675
+          ],
+          "camera": [
+            12.999999999999998,
+            7.5,
+            17
+          ],
+          "target": [
+            -0.9999999999999999,
+            1.8,
+            -3.9999999999999996
+          ],
+          "profile": "performance",
+          "light": "daylight",
+          "mode": "inspection"
+        }
+      ],
+      "memory": [
+        {
+          "timestamp": "2026-12-07T05:33:03.464Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1097.62M  free = 950.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 62%",
+          "pages": [
+            "Mach Virtual Memory Statistics: (page size of 16384 bytes)",
+            "Pages free:                                    13275.",
+            "Pages active:                                 147026.",
+            "Pages wired down:                             107719.",
+            "Pages occupied by compressor:                  78600."
+          ]
+        },
+        {
+          "timestamp": "2026-12-07T05:33:13.489Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1097.62M  free = 950.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 59%",
+          "pages": [
+            "Mach Virtual Memory Statistics: (page size of 16384 bytes)",
+            "Pages free:                                    14732.",
+            "Pages active:                                 139180.",
+            "Pages wired down:                             123245.",
+            "Pages occupied by compressor:                  78587."
+          ]
+        },
+        {
+          "timestamp": "2026-12-07T05:33:23.491Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1097.62M  free = 950.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 60%",
+          "pages": [
+            "Mach Virtual Memory Statistics: (page size of 16384 bytes)",
+            "Pages free:                                    14864.",
+            "Pages active:                                 141926.",
+            "Pages wired down:                             114933.",
+            "Pages occupied by compressor:                  78583."
+          ]
+        },
+        {
+          "timestamp": "2026-12-07T05:33:33.494Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1097.62M  free = 950.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 59%",
+          "pages": [
+            "Mach Virtual Memory Statistics: (page size of 16384 bytes)",
+            "Pages free:                                    16761.",
+            "Pages active:                                 138084.",
+            "Pages wired down:                             123111.",
+            "Pages occupied by compressor:                  78581."
+          ]
+        },
+        {
+          "timestamp": "2026-12-07T05:33:43.495Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1097.62M  free = 950.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 59%",
+          "pages": [
+            "Mach Virtual Memory Statistics: (page size of 16384 bytes)",
+            "Pages free:                                    17431.",
+            "Pages active:                                 137839.",
+            "Pages wired down:                             121646.",
+            "Pages occupied by compressor:                  78444."
+          ]
+        },
+        {
+          "timestamp": "2026-12-07T05:33:53.497Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1097.62M  free = 950.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 59%",
+          "pages": [
+            "Mach Virtual Memory Statistics: (page size of 16384 bytes)",
+            "Pages free:                                    16745.",
+            "Pages active:                                 138081.",
+            "Pages wired down:                             123063.",
+            "Pages occupied by compressor:                  78427."
+          ]
+        },
+        {
+          "timestamp": "2026-12-07T05:34:03.512Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1097.62M  free = 950.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 59%",
+          "pages": [
+            "Mach Virtual Memory Statistics: (page size of 16384 bytes)",
+            "Pages free:                                    16821.",
+            "Pages active:                                 138853.",
+            "Pages wired down:                             121639.",
+            "Pages occupied by compressor:                  78407."
+          ]
+        },
+        {
+          "timestamp": "2026-12-07T05:34:03.532Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1097.62M  free = 950.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 59%",
+          "pages": [
+            "Mach Virtual Memory Statistics: (page size of 16384 bytes)",
+            "Pages free:                                    16652.",
+            "Pages active:                                 138979.",
+            "Pages wired down:                             121657.",
+            "Pages occupied by compressor:                  78407."
+          ]
+        }
+      ]
+    },
+    "balanced": {
+      "seconds": 60.014199999999995,
+      "frames": 3601,
+      "fps": 60.00236610274551,
+      "p50Ms": 16.69999999999709,
+      "p95Ms": 16.70000000001164,
+      "p99Ms": 16.80000000000291,
+      "maxMs": 16.80000000000291,
+      "intervalsOver33Ms": 0,
+      "stats": {
+        "calls": 24,
+        "triangles": 110212,
+        "geometries": 24,
+        "textures": 3,
+        "submittedMeshes": 24,
+        "milliseconds": 16.665833333333286,
+        "fps": 60.00300015000767,
+        "buffer": [
+          1440,
+          900
+        ],
+        "camera": [
+          12.999999999999998,
+          7.5,
+          17
+        ],
+        "target": [
+          -0.9999999999999999,
+          1.8,
+          -3.9999999999999996
+        ],
+        "profile": "balanced",
+        "light": "daylight",
+        "mode": "inspection"
+      },
+      "snapshots": [
+        {
+          "calls": 24,
+          "triangles": 110212,
+          "geometries": 24,
+          "textures": 3,
+          "submittedMeshes": 24,
+          "milliseconds": 16.665833333333286,
+          "fps": 60.00300015000767,
+          "buffer": [
+            1440,
+            900
+          ],
+          "camera": [
+            12.999999999999998,
+            7.5,
+            17
+          ],
+          "target": [
+            -0.9999999999999999,
+            1.8,
+            -3.9999999999999996
+          ],
+          "profile": "balanced",
+          "light": "daylight",
+          "mode": "inspection"
+        },
+        {
+          "calls": 24,
+          "triangles": 110212,
+          "geometries": 24,
+          "textures": 3,
+          "submittedMeshes": 24,
+          "milliseconds": 16.665833333333286,
+          "fps": 60.00300015000767,
+          "buffer": [
+            1440,
+            900
+          ],
+          "camera": [
+            12.999999999999998,
+            7.5,
+            17
+          ],
+          "target": [
+            -0.9999999999999999,
+            1.8,
+            -3.9999999999999996
+          ],
+          "profile": "balanced",
+          "light": "daylight",
+          "mode": "inspection"
+        },
+        {
+          "calls": 24,
+          "triangles": 110212,
+          "geometries": 24,
+          "textures": 3,
+          "submittedMeshes": 24,
+          "milliseconds": 16.665833333333286,
+          "fps": 60.00300015000767,
+          "buffer": [
+            1440,
+            900
+          ],
+          "camera": [
+            12.999999999999998,
+            7.5,
+            17
+          ],
+          "target": [
+            -0.9999999999999999,
+            1.8,
+            -3.9999999999999996
+          ],
+          "profile": "balanced",
+          "light": "daylight",
+          "mode": "inspection"
+        },
+        {
+          "calls": 24,
+          "triangles": 110212,
+          "geometries": 24,
+          "textures": 3,
+          "submittedMeshes": 24,
+          "milliseconds": 16.666666666666668,
+          "fps": 59.99999999999999,
+          "buffer": [
+            1440,
+            900
+          ],
+          "camera": [
+            12.999999999999998,
+            7.5,
+            17
+          ],
+          "target": [
+            -0.9999999999999999,
+            1.8,
+            -3.9999999999999996
+          ],
+          "profile": "balanced",
+          "light": "daylight",
+          "mode": "inspection"
+        },
+        {
+          "calls": 24,
+          "triangles": 110212,
+          "geometries": 24,
+          "textures": 3,
+          "submittedMeshes": 24,
+          "milliseconds": 16.665833333333406,
+          "fps": 60.00300015000724,
+          "buffer": [
+            1440,
+            900
+          ],
+          "camera": [
+            12.999999999999998,
+            7.5,
+            17
+          ],
+          "target": [
+            -0.9999999999999999,
+            1.8,
+            -3.9999999999999996
+          ],
+          "profile": "balanced",
+          "light": "daylight",
+          "mode": "inspection"
+        },
+        {
+          "calls": 24,
+          "triangles": 110212,
+          "geometries": 24,
+          "textures": 3,
+          "submittedMeshes": 24,
+          "milliseconds": 16.665833333333406,
+          "fps": 60.00300015000724,
+          "buffer": [
+            1440,
+            900
+          ],
+          "camera": [
+            12.999999999999998,
+            7.5,
+            17
+          ],
+          "target": [
+            -0.9999999999999999,
+            1.8,
+            -3.9999999999999996
+          ],
+          "profile": "balanced",
+          "light": "daylight",
+          "mode": "inspection"
+        },
+        {
+          "calls": 24,
+          "triangles": 110212,
+          "geometries": 24,
+          "textures": 3,
+          "submittedMeshes": 24,
+          "milliseconds": 16.665833333333286,
+          "fps": 60.00300015000767,
+          "buffer": [
+            1440,
+            900
+          ],
+          "camera": [
+            12.999999999999998,
+            7.5,
+            17
+          ],
+          "target": [
+            -0.9999999999999999,
+            1.8,
+            -3.9999999999999996
+          ],
+          "profile": "balanced",
+          "light": "daylight",
+          "mode": "inspection"
+        },
+        {
+          "calls": 24,
+          "triangles": 110212,
+          "geometries": 24,
+          "textures": 3,
+          "submittedMeshes": 24,
+          "milliseconds": 16.666666666666668,
+          "fps": 59.99999999999999,
+          "buffer": [
+            1440,
+            900
+          ],
+          "camera": [
+            12.999999999999998,
+            7.5,
+            17
+          ],
+          "target": [
+            -0.9999999999999999,
+            1.8,
+            -3.9999999999999996
+          ],
+          "profile": "balanced",
+          "light": "daylight",
+          "mode": "inspection"
+        },
+        {
+          "calls": 24,
+          "triangles": 110212,
+          "geometries": 24,
+          "textures": 3,
+          "submittedMeshes": 24,
+          "milliseconds": 16.666666666666668,
+          "fps": 59.99999999999999,
+          "buffer": [
+            1440,
+            900
+          ],
+          "camera": [
+            12.999999999999998,
+            7.5,
+            17
+          ],
+          "target": [
+            -0.9999999999999999,
+            1.8,
+            -3.9999999999999996
+          ],
+          "profile": "balanced",
+          "light": "daylight",
+          "mode": "inspection"
+        },
+        {
+          "calls": 24,
+          "triangles": 110212,
+          "geometries": 24,
+          "textures": 3,
+          "submittedMeshes": 24,
+          "milliseconds": 16.665833333333286,
+          "fps": 60.00300015000767,
+          "buffer": [
+            1440,
+            900
+          ],
+          "camera": [
+            12.999999999999998,
+            7.5,
+            17
+          ],
+          "target": [
+            -0.9999999999999999,
+            1.8,
+            -3.9999999999999996
+          ],
+          "profile": "balanced",
+          "light": "daylight",
+          "mode": "inspection"
+        },
+        {
+          "calls": 24,
+          "triangles": 110212,
+          "geometries": 24,
+          "textures": 3,
+          "submittedMeshes": 24,
+          "milliseconds": 16.666666666666668,
+          "fps": 59.99999999999999,
+          "buffer": [
+            1440,
+            900
+          ],
+          "camera": [
+            12.999999999999998,
+            7.5,
+            17
+          ],
+          "target": [
+            -0.9999999999999999,
+            1.8,
+            -3.9999999999999996
+          ],
+          "profile": "balanced",
+          "light": "daylight",
+          "mode": "inspection"
+        },
+        {
+          "calls": 24,
+          "triangles": 110212,
+          "geometries": 24,
+          "textures": 3,
+          "submittedMeshes": 24,
+          "milliseconds": 16.666666666666668,
+          "fps": 59.99999999999999,
+          "buffer": [
+            1440,
+            900
+          ],
+          "camera": [
+            12.999999999999998,
+            7.5,
+            17
+          ],
+          "target": [
+            -0.9999999999999999,
+            1.8,
+            -3.9999999999999996
+          ],
+          "profile": "balanced",
+          "light": "daylight",
+          "mode": "inspection"
+        },
+        {
+          "calls": 24,
+          "triangles": 110212,
+          "geometries": 24,
+          "textures": 3,
+          "submittedMeshes": 24,
+          "milliseconds": 16.665833333333286,
+          "fps": 60.00300015000767,
+          "buffer": [
+            1440,
+            900
+          ],
+          "camera": [
+            12.999999999999998,
+            7.5,
+            17
+          ],
+          "target": [
+            -0.9999999999999999,
+            1.8,
+            -3.9999999999999996
+          ],
+          "profile": "balanced",
+          "light": "daylight",
+          "mode": "inspection"
+        }
+      ],
+      "memory": [
+        {
+          "timestamp": "2026-12-07T05:34:05.667Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1097.62M  free = 950.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 58%",
+          "pages": [
+            "Mach Virtual Memory Statistics: (page size of 16384 bytes)",
+            "Pages free:                                    11556.",
+            "Pages active:                                 138762.",
+            "Pages wired down:                             126991.",
+            "Pages occupied by compressor:                  78407."
+          ]
+        },
+        {
+          "timestamp": "2026-12-07T05:34:15.690Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1097.62M  free = 950.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 58%",
+          "pages": [
+            "Mach Virtual Memory Statistics: (page size of 16384 bytes)",
+            "Pages free:                                    14269.",
+            "Pages active:                                 139149.",
+            "Pages wired down:                             124061.",
+            "Pages occupied by compressor:                  78323."
+          ]
+        },
+        {
+          "timestamp": "2026-12-07T05:34:25.692Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1097.62M  free = 950.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 58%",
+          "pages": [
+            "Mach Virtual Memory Statistics: (page size of 16384 bytes)",
+            "Pages free:                                    13234.",
+            "Pages active:                                 136618.",
+            "Pages wired down:                             126985.",
+            "Pages occupied by compressor:                  78318."
+          ]
+        },
+        {
+          "timestamp": "2026-12-07T05:34:35.694Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1097.62M  free = 950.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 61%",
+          "pages": [
+            "Mach Virtual Memory Statistics: (page size of 16384 bytes)",
+            "Pages free:                                    15219.",
+            "Pages active:                                 145901.",
+            "Pages wired down:                             109929.",
+            "Pages occupied by compressor:                  78317."
+          ]
+        },
+        {
+          "timestamp": "2026-12-07T05:34:45.696Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1097.62M  free = 950.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 58%",
+          "pages": [
+            "Mach Virtual Memory Statistics: (page size of 16384 bytes)",
+            "Pages free:                                    13085.",
+            "Pages active:                                 140032.",
+            "Pages wired down:                             124017.",
+            "Pages occupied by compressor:                  78314."
+          ]
+        },
+        {
+          "timestamp": "2026-12-07T05:34:55.698Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1097.62M  free = 950.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 61%",
+          "pages": [
+            "Mach Virtual Memory Statistics: (page size of 16384 bytes)",
+            "Pages free:                                    15440.",
+            "Pages active:                                 145313.",
+            "Pages wired down:                             109895.",
+            "Pages occupied by compressor:                  78310."
+          ]
+        },
+        {
+          "timestamp": "2026-12-07T05:35:05.700Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1097.62M  free = 950.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 58%",
+          "pages": [
+            "Mach Virtual Memory Statistics: (page size of 16384 bytes)",
+            "Pages free:                                    13892.",
+            "Pages active:                                 140034.",
+            "Pages wired down:                             123976.",
+            "Pages occupied by compressor:                  78305."
+          ]
+        },
+        {
+          "timestamp": "2026-12-07T05:35:05.740Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1097.62M  free = 950.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 58%",
+          "pages": [
+            "Mach Virtual Memory Statistics: (page size of 16384 bytes)",
+            "Pages free:                                    13492.",
+            "Pages active:                                 138908.",
+            "Pages wired down:                             125419.",
+            "Pages occupied by compressor:                  78305."
+          ]
+        }
+      ]
+    },
+    "fidelity": {
+      "seconds": 60.014699999976145,
+      "frames": 3601,
+      "fps": 60.00246608302704,
+      "p50Ms": 16.699999999982538,
+      "p95Ms": 16.70000000001164,
+      "p99Ms": 16.800000000017462,
+      "maxMs": 16.800000000017462,
+      "intervalsOver33Ms": 0,
+      "stats": {
+        "calls": 24,
+        "triangles": 141085,
+        "geometries": 24,
+        "textures": 3,
+        "submittedMeshes": 24,
+        "milliseconds": 16.665833333333286,
+        "fps": 60.00300015000767,
+        "buffer": [
+          1655,
+          1035
+        ],
+        "camera": [
+          12.999999999999998,
+          7.5,
+          17
+        ],
+        "target": [
+          -0.9999999999999999,
+          1.8,
+          -3.9999999999999996
+        ],
+        "profile": "fidelity",
+        "light": "daylight",
+        "mode": "inspection"
+      },
+      "snapshots": [
+        {
+          "calls": 24,
+          "triangles": 141085,
+          "geometries": 24,
+          "textures": 3,
+          "submittedMeshes": 24,
+          "milliseconds": 16.665833333333406,
+          "fps": 60.00300015000724,
+          "buffer": [
+            1655,
+            1035
+          ],
+          "camera": [
+            12.999999999999998,
+            7.5,
+            17
+          ],
+          "target": [
+            -0.9999999999999999,
+            1.8,
+            -3.9999999999999996
+          ],
+          "profile": "fidelity",
+          "light": "daylight",
+          "mode": "inspection"
+        },
+        {
+          "calls": 24,
+          "triangles": 141085,
+          "geometries": 24,
+          "textures": 3,
+          "submittedMeshes": 24,
+          "milliseconds": 16.666666666666668,
+          "fps": 59.99999999999999,
+          "buffer": [
+            1655,
+            1035
+          ],
+          "camera": [
+            12.999999999999998,
+            7.5,
+            17
+          ],
+          "target": [
+            -0.9999999999999999,
+            1.8,
+            -3.9999999999999996
+          ],
+          "profile": "fidelity",
+          "light": "daylight",
+          "mode": "inspection"
+        },
+        {
+          "calls": 24,
+          "triangles": 141085,
+          "geometries": 24,
+          "textures": 3,
+          "submittedMeshes": 24,
+          "milliseconds": 16.665833333333527,
+          "fps": 60.003000150006805,
+          "buffer": [
+            1655,
+            1035
+          ],
+          "camera": [
+            12.999999999999998,
+            7.5,
+            17
+          ],
+          "target": [
+            -0.9999999999999999,
+            1.8,
+            -3.9999999999999996
+          ],
+          "profile": "fidelity",
+          "light": "daylight",
+          "mode": "inspection"
+        },
+        {
+          "calls": 24,
+          "triangles": 141085,
+          "geometries": 24,
+          "textures": 3,
+          "submittedMeshes": 24,
+          "milliseconds": 16.665833333333527,
+          "fps": 60.003000150006805,
+          "buffer": [
+            1655,
+            1035
+          ],
+          "camera": [
+            12.999999999999998,
+            7.5,
+            17
+          ],
+          "target": [
+            -0.9999999999999999,
+            1.8,
+            -3.9999999999999996
+          ],
+          "profile": "fidelity",
+          "light": "daylight",
+          "mode": "inspection"
+        },
+        {
+          "calls": 24,
+          "triangles": 141085,
+          "geometries": 24,
+          "textures": 3,
+          "submittedMeshes": 24,
+          "milliseconds": 16.664999999999903,
+          "fps": 60.006000600060354,
+          "buffer": [
+            1655,
+            1035
+          ],
+          "camera": [
+            12.999999999999998,
+            7.5,
+            17
+          ],
+          "target": [
+            -0.9999999999999999,
+            1.8,
+            -3.9999999999999996
+          ],
+          "profile": "fidelity",
+          "light": "daylight",
+          "mode": "inspection"
+        },
+        {
+          "calls": 24,
+          "triangles": 141085,
+          "geometries": 24,
+          "textures": 3,
+          "submittedMeshes": 24,
+          "milliseconds": 16.665833333333527,
+          "fps": 60.003000150006805,
+          "buffer": [
+            1655,
+            1035
+          ],
+          "camera": [
+            12.999999999999998,
+            7.5,
+            17
+          ],
+          "target": [
+            -0.9999999999999999,
+            1.8,
+            -3.9999999999999996
+          ],
+          "profile": "fidelity",
+          "light": "daylight",
+          "mode": "inspection"
+        },
+        {
+          "calls": 24,
+          "triangles": 141085,
+          "geometries": 24,
+          "textures": 3,
+          "submittedMeshes": 24,
+          "milliseconds": 16.665833333333286,
+          "fps": 60.00300015000767,
+          "buffer": [
+            1655,
+            1035
+          ],
+          "camera": [
+            12.999999999999998,
+            7.5,
+            17
+          ],
+          "target": [
+            -0.9999999999999999,
+            1.8,
+            -3.9999999999999996
+          ],
+          "profile": "fidelity",
+          "light": "daylight",
+          "mode": "inspection"
+        },
+        {
+          "calls": 24,
+          "triangles": 141085,
+          "geometries": 24,
+          "textures": 3,
+          "submittedMeshes": 24,
+          "milliseconds": 16.666666666666668,
+          "fps": 59.99999999999999,
+          "buffer": [
+            1655,
+            1035
+          ],
+          "camera": [
+            12.999999999999998,
+            7.5,
+            17
+          ],
+          "target": [
+            -0.9999999999999999,
+            1.8,
+            -3.9999999999999996
+          ],
+          "profile": "fidelity",
+          "light": "daylight",
+          "mode": "inspection"
+        },
+        {
+          "calls": 24,
+          "triangles": 141085,
+          "geometries": 24,
+          "textures": 3,
+          "submittedMeshes": 24,
+          "milliseconds": 16.666666666666668,
+          "fps": 59.99999999999999,
+          "buffer": [
+            1655,
+            1035
+          ],
+          "camera": [
+            12.999999999999998,
+            7.5,
+            17
+          ],
+          "target": [
+            -0.9999999999999999,
+            1.8,
+            -3.9999999999999996
+          ],
+          "profile": "fidelity",
+          "light": "daylight",
+          "mode": "inspection"
+        },
+        {
+          "calls": 24,
+          "triangles": 141085,
+          "geometries": 24,
+          "textures": 3,
+          "submittedMeshes": 24,
+          "milliseconds": 16.665833333333286,
+          "fps": 60.00300015000767,
+          "buffer": [
+            1655,
+            1035
+          ],
+          "camera": [
+            12.999999999999998,
+            7.5,
+            17
+          ],
+          "target": [
+            -0.9999999999999999,
+            1.8,
+            -3.9999999999999996
+          ],
+          "profile": "fidelity",
+          "light": "daylight",
+          "mode": "inspection"
+        },
+        {
+          "calls": 24,
+          "triangles": 141085,
+          "geometries": 24,
+          "textures": 3,
+          "submittedMeshes": 24,
+          "milliseconds": 16.665000000000145,
+          "fps": 60.00600060005949,
+          "buffer": [
+            1655,
+            1035
+          ],
+          "camera": [
+            12.999999999999998,
+            7.5,
+            17
+          ],
+          "target": [
+            -0.9999999999999999,
+            1.8,
+            -3.9999999999999996
+          ],
+          "profile": "fidelity",
+          "light": "daylight",
+          "mode": "inspection"
+        },
+        {
+          "calls": 24,
+          "triangles": 141085,
+          "geometries": 24,
+          "textures": 3,
+          "submittedMeshes": 24,
+          "milliseconds": 16.664999999999903,
+          "fps": 60.006000600060354,
+          "buffer": [
+            1655,
+            1035
+          ],
+          "camera": [
+            12.999999999999998,
+            7.5,
+            17
+          ],
+          "target": [
+            -0.9999999999999999,
+            1.8,
+            -3.9999999999999996
+          ],
+          "profile": "fidelity",
+          "light": "daylight",
+          "mode": "inspection"
+        },
+        {
+          "calls": 24,
+          "triangles": 141085,
+          "geometries": 24,
+          "textures": 3,
+          "submittedMeshes": 24,
+          "milliseconds": 16.665833333333286,
+          "fps": 60.00300015000767,
+          "buffer": [
+            1655,
+            1035
+          ],
+          "camera": [
+            12.999999999999998,
+            7.5,
+            17
+          ],
+          "target": [
+            -0.9999999999999999,
+            1.8,
+            -3.9999999999999996
+          ],
+          "profile": "fidelity",
+          "light": "daylight",
+          "mode": "inspection"
+        }
+      ],
+      "memory": [
+        {
+          "timestamp": "2026-12-07T05:35:07.880Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1097.62M  free = 950.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 58%",
+          "pages": [
+            "Mach Virtual Memory Statistics: (page size of 16384 bytes)",
+            "Pages free:                                     8424.",
+            "Pages active:                                 141735.",
+            "Pages wired down:                             126035.",
+            "Pages occupied by compressor:                  78211."
+          ]
+        },
+        {
+          "timestamp": "2026-12-07T05:35:17.903Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1097.62M  free = 950.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 58%",
+          "pages": [
+            "Mach Virtual Memory Statistics: (page size of 16384 bytes)",
+            "Pages free:                                     6748.",
+            "Pages active:                                 139171.",
+            "Pages wired down:                             127619.",
+            "Pages occupied by compressor:                  78199."
+          ]
+        },
+        {
+          "timestamp": "2026-12-07T05:35:27.906Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1097.62M  free = 950.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 58%",
+          "pages": [
+            "Mach Virtual Memory Statistics: (page size of 16384 bytes)",
+            "Pages free:                                     6768.",
+            "Pages active:                                 142397.",
+            "Pages wired down:                             126113.",
+            "Pages occupied by compressor:                  78163."
+          ]
+        },
+        {
+          "timestamp": "2026-12-07T05:35:37.908Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1097.62M  free = 950.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 58%",
+          "pages": [
+            "Mach Virtual Memory Statistics: (page size of 16384 bytes)",
+            "Pages free:                                     9216.",
+            "Pages active:                                 139663.",
+            "Pages wired down:                             126354.",
+            "Pages occupied by compressor:                  78172."
+          ]
+        },
+        {
+          "timestamp": "2026-12-07T05:35:47.910Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1097.62M  free = 950.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 58%",
+          "pages": [
+            "Mach Virtual Memory Statistics: (page size of 16384 bytes)",
+            "Pages free:                                     9695.",
+            "Pages active:                                 140720.",
+            "Pages wired down:                             126241.",
+            "Pages occupied by compressor:                  78150."
+          ]
+        },
+        {
+          "timestamp": "2026-12-07T05:35:57.913Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1097.62M  free = 950.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 56%",
+          "pages": [
+            "Mach Virtual Memory Statistics: (page size of 16384 bytes)",
+            "Pages free:                                     4604.",
+            "Pages active:                                 138133.",
+            "Pages wired down:                             134282.",
+            "Pages occupied by compressor:                  80022."
+          ]
+        },
+        {
+          "timestamp": "2026-12-07T05:36:07.915Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1097.62M  free = 950.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 56%",
+          "pages": [
+            "Mach Virtual Memory Statistics: (page size of 16384 bytes)",
+            "Pages free:                                     4639.",
+            "Pages active:                                 138842.",
+            "Pages wired down:                             131407.",
+            "Pages occupied by compressor:                  80815."
+          ]
+        },
+        {
+          "timestamp": "2026-12-07T05:36:07.958Z",
+          "swap": "vm.swapusage: total = 2048.00M  used = 1097.62M  free = 950.38M  (encrypted)",
+          "pressure": "kern.memorystatus_vm_pressure_level: 1",
+          "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 56%",
+          "pages": [
+            "Mach Virtual Memory Statistics: (page size of 16384 bytes)",
+            "Pages free:                                     4730.",
+            "Pages active:                                 138915.",
+            "Pages wired down:                             131414.",
+            "Pages occupied by compressor:                  80815."
+          ]
+        }
+      ]
+    }
+  },
+  "pageErrors": [],
+  "consoleErrors": [],
+  "storageAfter": "Filesystem      Size    Used   Avail Capacity iused ifree %iused  Mounted on\n/dev/disk3s5   228Gi   188Gi    16Gi    93%    1.8M  169M    1%   /System/Volumes/Data",
+  "memoryAfter": {
+    "timestamp": "2026-12-07T05:36:08.529Z",
+    "swap": "vm.swapusage: total = 2048.00M  used = 1097.62M  free = 950.38M  (encrypted)",
+    "pressure": "kern.memorystatus_vm_pressure_level: 1",
+    "memory": "The system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 62%",
+    "pages": [
+      "Mach Virtual Memory Statistics: (page size of 16384 bytes)",
+      "Pages free:                                    39854.",
+      "Pages active:                                 135091.",
+      "Pages wired down:                             103910.",
+      "Pages occupied by compressor:                  81114."
+    ]
+  },
+  "finished": "2026-12-07T05:36:08.535Z"
+}

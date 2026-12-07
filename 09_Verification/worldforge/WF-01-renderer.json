@@ -1,0 +1,34 @@
+{
+  "started": "2026-12-07T05:23:25.002Z",
+  "command": "node tools/substrate.mjs RECEIPT PNG",
+  "status": "passed",
+  "errors": [],
+  "capability": {
+    "three": "187",
+    "api": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+    "maxTextureSize": 16384,
+    "maxSamples": 4
+  },
+  "pixels": [
+    [
+      233,
+      187,
+      81,
+      255
+    ],
+    [
+      24,
+      48,
+      74,
+      255
+    ]
+  ],
+  "glError": 0,
+  "calls": 1,
+  "triangles": 36,
+  "chrome": "158.0.8127.108",
+  "offline": true,
+  "finished": "2026-12-07T05:23:27.539Z",
+  "swap": "vm.swapusage: total = 2048.00M  used = 1105.62M  free = 942.38M  (encrypted)"
+}

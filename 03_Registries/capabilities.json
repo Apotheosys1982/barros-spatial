@@ -35,6 +35,48 @@
       "contract": "12_BlackBox/README.md",
       "receipt": "09_Verification/receipts/codex-recovery.json",
       "verified_scope": "Fresh Codex recovery and matching repository checkpoint"
+    },
+    "world.runtime": {
+      "engine": "WorldForge",
+      "version": "0.1.0",
+      "contract": "08_EngineeringKnowledge/worldforge-capability.md",
+      "receipt": "09_Verification/receipts/worldshell-qualification.json",
+      "verified_scope": "Hardware WebGL2, offline Three.js world/renderer lifecycle, configuration and portable local packaging"
+    },
+    "world.terrain-atmosphere": {
+      "engine": "WorldForge",
+      "version": "0.1.0",
+      "contract": "08_EngineeringKnowledge/worldforge-capability.md",
+      "receipt": "09_Verification/receipts/worldshell-qualification.json",
+      "verified_scope": "Seeded triangle terrain, exact height queries, instanced vegetation, fog, clouds, light and shadows"
+    },
+    "world.navigation": {
+      "engine": "WorldForge",
+      "version": "0.1.0",
+      "contract": "08_EngineeringKnowledge/worldforge-capability.md",
+      "receipt": "09_Verification/receipts/worldshell-qualification.json",
+      "verified_scope": "Orbit/zoom/pan, canonical presets and bounded terrain-relative keyboard exploration"
+    },
+    "world.glb-placement": {
+      "engine": "WorldForge",
+      "version": "0.1.0",
+      "contract": "08_EngineeringKnowledge/worldforge-capability.md",
+      "receipt": "09_Verification/receipts/worldshell-qualification.json",
+      "verified_scope": "Named PBR components, positive-Z witness, explicit transform and reversible loading/disposal"
+    },
+    "world.semantic-picking": {
+      "engine": "WorldForge",
+      "version": "0.1.0",
+      "contract": "08_EngineeringKnowledge/worldforge-capability.md",
+      "receipt": "09_Verification/receipts/worldshell-qualification.json",
+      "verified_scope": "Pointer raycasting, highlight, metadata, isolation/restoration, focus and event contract"
+    },
+    "world.profile-diagnostics": {
+      "engine": "WorldForge",
+      "version": "0.1.0",
+      "contract": "08_EngineeringKnowledge/worldforge-capability.md",
+      "receipt": "09_Verification/receipts/worldshell-qualification.json",
+      "verified_scope": "Measured profile buffers, triangle budgets, resource observations and diagnostics"
     }
   }
 }
