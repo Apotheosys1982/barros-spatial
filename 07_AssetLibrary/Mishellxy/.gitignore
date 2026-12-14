@@ -1,0 +1,4 @@
+/originals/
+/v0.1.0/*
+!/v0.1.0/asset.json
+!/v0.1.0/SHA256SUMS

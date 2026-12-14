@@ -1,0 +1,49 @@
+{
+  "asset": "SF-CHAR-001",
+  "archive_sha256": "cc91d9055387edc5fec52315e232a6c7fd03907171ed2226f0e926c5bb12ac5a",
+  "transport": [
+    {
+      "name": "SpatialForge-Mishellxy-Part-1.zip",
+      "sha256": "f6661092d49d671a81aed1bebe514ca9c31e7d91c9d84e3da92a5d920c2c93d1"
+    },
+    {
+      "name": "SpatialForge-Mishellxy-Part-2.zip",
+      "sha256": "647266f2d5a17b7a0dc84e121faa463b9231b21e8153b5fdafe03b1e55a42956"
+    },
+    {
+      "name": "SpatialForge-Mishellxy-Part-3.zip",
+      "sha256": "1c2c33a9984801087cdd95340dff3604ceb5750eeb8259d12b6c602549f6a287"
+    },
+    {
+      "name": "SpatialForge-Mishellxy-Part-4.zip",
+      "sha256": "75029c264b647361ad2c85a97e41e6d96f0eec296c6614143b3ebfc054c2de84"
+    }
+  ],
+  "originals": [
+    {
+      "name": "Mishellxy.glb",
+      "bytes": 39617644,
+      "sha256": "ef733f21e648a07ba271809799ec95b8b8cae9636c1c38f25e7d48055da29a1d"
+    },
+    {
+      "name": "Mishellxy.usdz",
+      "bytes": 5805514,
+      "sha256": "fc97fa31b9e1290a843524805dd84a17b9d06e643efcfbdf32c72b9456d8df54"
+    },
+    {
+      "name": "Mishellxy.fbx",
+      "bytes": 6101282,
+      "sha256": "450b76ea721f93a5bd5fa2b6587a9eed280de783daa2e79388083224cec5166f"
+    },
+    {
+      "name": "Mishellxy(1).glb",
+      "bytes": 9485184,
+      "sha256": "61821533afc53c21deb9e100149e7bee5e90187fbc825ab07183cac5aa12ca97"
+    },
+    {
+      "name": "Mishellxy(1).fbx",
+      "bytes": 9953350,
+      "sha256": "62fb8dbc529dcdee8ddc8d376b416e36f99feab8eab8e474da1b5006a4b67824"
+    }
+  ]
+}

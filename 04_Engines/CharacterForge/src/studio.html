@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mishellxy · CharacterForge</title>
+<style>/*CSS*/</style>
+</head>
+<body>
+<header>
+  <div class="brand"><span class="mark" aria-hidden="true">CF</span><div>CharacterForge<small>TERMINUS SPATIAL</small></div></div>
+  <div class="file">Mishellxy <span>SF-CHAR-001</span></div>
+  <div class="actions">
+    <button id="save">Save setup</button><label class="button">Load setup<input type="file" id="restore" accept=".json"></label>
+    <button class="accent" id="export">Export GLB</button>
+  </div>
+</header>
+<main>
+  <section class="viewport" id="viewport" aria-label="Character viewport">
+    <div class="views"><button id="front">Front</button><button id="side">Side</button><button id="back">Back</button></div>
+    <div class="readout"><b id="status" role="status">Loading character…</b><span id="metrics"></span></div>
+    <div class="gestures">Drag to orbit &nbsp; · &nbsp; Right-drag to pan &nbsp; · &nbsp; Scroll to zoom</div>
+  </section>
+  <aside aria-label="Character controls">
+    <div class="subject"><small>CHARACTER</small><h1>Mishellxy</h1><p>BARROS Original Ink</p></div>
+    <label class="field">Representation<select id="asset"><option value="parts">Segmented assembly</option><option value="rig">Seated rig</option></select></label>
+    <nav class="tabs" aria-label="Inspector"><button data-panel="assembly" aria-pressed="true">Assembly</button><button data-panel="surface" aria-pressed="false">Surface</button><button data-panel="pose" aria-pressed="false">Pose</button></nav>
+    <section id="assembly" class="panel">
+      <label class="field" id="explode-field">Explode <output id="spreadValue">0%</output><input id="spread" type="range" min="0" max="100" value="0"></label>
+      <div class="row"><label><input type="checkbox" id="wire"> Wireframe</label><button id="resetParts">Assemble all</button></div>
+      <div class="label">COMPONENTS</div><div id="parts" class="components"></div>
+      <div class="selection" id="selection">Click a mesh to inspect its geometry.</div>
+      <div class="row"><button id="isolate" disabled>Isolate mesh</button><button id="showAll">Show all</button></div>
+    </section>
+    <section id="surface" class="panel" hidden>
+      <label class="field">Material<select id="skin"><option value="ink">BARROS Original Ink</option><option value="clay">Sculpting clay</option><option value="slate">Slate inspection</option></select></label>
+      <label class="field">Original Ink color grade<select id="grade"><option value="#ffffff">Original</option><option value="#ffe1bd">Warm</option><option value="#dbe9ff">Cool</option></select></label>
+      <label class="field">UV overlay opacity <input id="opacity" type="range" min="0" max="100" value="50"></label>
+      <div class="row"><label class="button">Load UV overlay<input type="file" id="overlay" accept="image/png,image/jpeg,image/webp"></label><button id="clearOverlay">Clear</button></div>
+    </section>
+    <section id="pose" class="panel" hidden>
+      <p id="poseInfo">Choose the Seated rig to edit the pose and play the seated animation.</p>
+      <fieldset id="poseControls" disabled>
+        <label class="row"><input id="bones" type="checkbox"> Show skeleton</label>
+        <label class="field">Head turn <output id="HeadValue">0°</output><input id="Head" type="range" min="-12" max="12" value="0"></label>
+        <label class="field">Forearm lift <output id="ForearmValue">0°</output><input id="Forearm" type="range" min="-16" max="16" value="0"></label>
+        <div class="row"><button id="play">Play seated motion</button><button id="resetPose">Reset</button></div>
+      </fieldset>
+    </section>
+  </aside>
+</main>
+<script id="parts-model" type="application/octet-stream">BASE64_MODEL</script>
+<script id="rig-model" type="application/octet-stream">BASE64_RIG</script>
+<script>/*JS*/</script>
+</body></html>

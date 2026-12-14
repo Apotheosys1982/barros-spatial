@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "id": "CF-INIT-001",
+  "revision": "1.0.0",
+  "issuing_authority": "BARROS Mission Control",
+  "assigned_engine": "CharacterForge",
+  "objective": "Build a persistent engineering system for Mishellxy and qualify reusable local character processing",
+  "authorized_scope": [
+    "Preserve and evaluate the five Mission Control supplied Mishellxy exports",
+    "Engineer private editable and browser-ready derivatives, materials, pose experiments and a tool for inspecting, manipulating and exporting the asset",
+    "Use shared local Spatial Forge engineering infrastructure in a CharacterForge-only test scene",
+    "Exclude Mishellxy from Frontier Ground and preserve its playable application"
+  ],
+  "required_inputs": [
+    "07_AssetLibrary/Mishellxy/source-manifest.json"
+  ],
+  "source_authority": [
+    "Five approved engineering exports supplied by Mission Control"
+  ],
+  "dependencies": [
+    "Three.js r187 and existing WorldForge asset manager",
+    "Python standard library",
+    "Existing esbuild and Playwright lockfile"
+  ],
+  "implementation_stages": [
+    "Source intake, topology and visual comparisons",
+    "Editable master and semantic assembly",
+    "Materials and UV validation",
+    "Deformation comparison and seated GLB",
+    "Offline studio and loader validation",
+    "Versioned private handoff"
+  ],
+  "resource_constraints": [
+    "Run renderer probes serially on the 8 GiB node",
+    "No paid services, outside accounts or public deployment"
+  ],
+  "acceptance_criteria": [
+    "Verify original source bytes and counts",
+    "Build usable editable quad mesh and portable character derivatives",
+    "Execute browser inspection, material, pose, configuration and export controls",
+    "Demonstrate feasible poses and record unqualified deformation limits",
+    "Verify shared loader in a separate CharacterForge scene"
+  ],
+  "deliverables": [
+    "Immutable sources, versioned OBJ and GLB derivatives",
+    "Standalone CharacterForge Studio and editable engine",
+    "Comparative inspection, validation receipts, source and visual evidence"
+  ],
+  "verification_procedures": [
+    "SHA-256 original and derivative checks",
+    "Native FBX topology and Chrome source rendering",
+    "Offline Playwright interactions and GLB export",
+    "Bounded hard and soft deformation tests and shared placement probe"
+  ],
+  "scope_approval": "00_MissionControl/Approvals/CF-INIT-001-scope.json",
+  "release_authorization": null,
+  "state": "passed",
+  "history": [
+    {
+      "timestamp": "2026-12-14T13:37:35.805903+00:00",
+      "from": "draft",
+      "to": "authorized",
+      "reason": "Record Mission Control scope and project isolation",
+      "evidence": [
+        {
+          "path": "00_MissionControl/Approvals/CF-INIT-001-scope.json",
+          "sha256": "3caaee5ef54f3e1b3180a128a7bdb471e4213edebf4636c16882aa86437777f3"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-14T13:37:35.891378+00:00",
+      "from": "authorized",
+      "to": "in_progress",
+      "reason": "Record verified source intake for engineering",
+      "evidence": [
+        {
+          "path": "07_AssetLibrary/Mishellxy/source-manifest.json",
+          "sha256": "03e1299cf3c692dd6b196d4d90450416f2e2ca7bbca53d49554993916756c2b8"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-14T13:37:35.975213+00:00",
+      "from": "in_progress",
+      "to": "verification_pending",
+      "reason": "Submit bounded local candidate for technical verification",
+      "evidence": [
+        {
+          "path": "09_Verification/characterforge/studio-qa.json",
+          "sha256": "a3d632ab2823ca5007b575f91ad5098135ecc01fbd335d6fd32d4163bd8a13e9"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-14T13:37:36.059551+00:00",
+      "from": "verification_pending",
+      "to": "passed",
+      "reason": "Pass bounded technical scope and preserve Mission Control visual acceptance",
+      "evidence": [
+        {
+          "path": "09_Verification/receipts/characterforge-qualification.json",
+          "sha256": "c05a8eede7f64416806710839b21152a5b54e5787b1d8332d31353488a5adff0"
+        }
+      ]
+    }
+  ]
+}

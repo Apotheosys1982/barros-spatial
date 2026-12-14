@@ -95,6 +95,16 @@
         "motion.input-effects",
         "motion.character-attachment"
       ]
+    },
+    "CharacterForge": {
+      "status": "qualified_substrate",
+      "mission": "Preserve, compare, engineer and inspect editable character assets and bounded rig studies",
+      "contract": "04_Engines/CharacterForge/README.md",
+      "qualified_capabilities": [
+        "character.intake-native",
+        "character.inspection-studio",
+        "character.seated-retarget-probe"
+      ]
     }
   }
 }

@@ -1,0 +1,30 @@
+{
+  "id": "CF-INIT-001",
+  "timestamp": "2026-12-14T13:31:45.618Z",
+  "studio_sha256": "40159e12338fdb1f0405cc56bd7f56683e878fc4a139c895efeedbeb5d416df0",
+  "checks": [
+    {
+      "name": "Offline studio with all 185 meshes and 11 groups",
+      "detail": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)"
+    },
+    {
+      "name": "Orbit, pan, zoom, real face picking, isolation, explode, wireframe and setup round trip",
+      "detail": 12
+    },
+    {
+      "name": "Interchangeable materials and composited UV overlay",
+      "detail": true
+    },
+    {
+      "name": "Rig posing, skeletal overlay, playback and exported GLB",
+      "detail": {
+        "sha256": "ab94e05f32ba1fff32b3c0a52f137e18a743a352de2f6bda6fffb5569db4d7e8",
+        "bytes": 13811264
+      }
+    }
+  ],
+  "errors": [
+    "page.evaluate: Error: Unknown director view.\n    at Object.ae [as preset] (file:///Users/johnbarros/Documents/Codex/2026-12-06/exactly-we-don-t-need-to/BARROS-Spatial/04_Engines/WorldForge/dist/index.html?quickplay=1:4756:137396)\n    at Object.view (file:///Users/johnbarros/Documents/Codex/2026-12-06/exactly-we-don-t-need-to/BARROS-Spatial/04_Engines/WorldForge/dist/index.html?quickplay=1:4757:342)\n    at eval (eval at evaluate (:370:30), <anonymous>:6:23)\n    at async <anonymous>:381:23\n    at /Users/johnbarros/Documents/Codex/2026-12-06/exactly-we-don-t-need-to/BARROS-Spatial/04_Engines/CharacterForge/tools/studio-qa.mjs:129:26"
+  ],
+  "requests": []
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-14T13:37:35.444817+00:00",
+  "work_order_id": "CF-INIT-001",
+  "work_order_revision": "1.0.0",
+  "environment": "ComputeNode-001, Google Chrome WebGL2 ANGLE Metal",
+  "operation": "CharacterForge 0.1.0 bounded commissioning verification",
+  "method": "SHA-256 and native binary FBX parsing, Chrome source comparison and deformation measurements, automated offline studio and isolated shared loader",
+  "input_references": [
+    "07_AssetLibrary/Mishellxy/source-manifest.json"
+  ],
+  "artifacts": [
+    "09_Verification/characterforge/source-inventory.json",
+    "09_Verification/characterforge/browser-source-comparison.json",
+    "09_Verification/characterforge/studio-qa.json",
+    "07_AssetLibrary/Mishellxy/v0.1.0/Mishellxy-quad.obj",
+    "07_AssetLibrary/Mishellxy/v0.1.0/Mishellxy.mtl",
+    "07_AssetLibrary/Mishellxy/v0.1.0/Original-Ink.jpg",
+    "07_AssetLibrary/Mishellxy/v0.1.0/Original-Ink-4K.jpg",
+    "07_AssetLibrary/Mishellxy/v0.1.0/Mishellxy_metallic.jpg",
+    "07_AssetLibrary/Mishellxy/v0.1.0/Mishellxy_roughness.jpg",
+    "07_AssetLibrary/Mishellxy/v0.1.0/tripo_node_7d7b1237-3c26-471e-8086-107dcaa3a63a_Normal_Bake.jpg",
+    "07_AssetLibrary/Mishellxy/v0.1.0/Mishellxy-assembly.glb",
+    "07_AssetLibrary/Mishellxy/v0.1.0/Mishellxy-seated-rig.glb",
+    "04_Engines/CharacterForge/dist/index.html",
+    "09_Verification/characterforge/seated-motion.mp4"
+  ],
+  "observed_results": [
+    "Verified five preserved sources and selected FBX quad topology, USDZ albedo, and GLB assembly for distinct engineering roles.",
+    "Rendered the studio and the isolated placement fixture. Verified 11 groups, 185 mesh leaves, five bones, one clip and no HTTP requests.",
+    "The Frontier Ground application retained its existing SHA-256.",
+    "Full-body neutral rig, gait animation, and broad compatibility remain unqualified."
+  ],
+  "errors": [],
+  "corrective_actions": [
+    "Preserved the USD translation material failure and used the packaged color map on compatible UVs.",
+    "Compared hard and blended weights and shipped bounded blended motion. Cleared OrbitControls residual damping on preset changes.",
+    "Replaced the temporary compatibility view with a separate CharacterForge-only placement fixture."
+  ],
+  "status": "passed",
+  "checks": [
+    "Offline studio with all 185 meshes and 11 groups",
+    "Orbit, pan, zoom, real face picking, isolation, explode, wireframe and setup round trip",
+    "Interchangeable materials and composited UV overlay",
+    "Rig posing, skeletal overlay, playback and exported GLB",
+    "Shared WorldForge loader placed the rig in an isolated CharacterForge scene",
+    "Verified source and derivative hashes and native polygon accounting"
+  ],
+  "next_authorized_action": "Mission Control can review the private CharacterForge candidate and commission a separately scoped neutral-pose reconstruction. Keep Mishellxy isolated from Frontier Ground."
+}

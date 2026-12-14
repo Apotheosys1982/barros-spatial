@@ -1,0 +1,46 @@
+{
+  "id": "CF-INIT-001",
+  "timestamp": "2026-12-14T13:35:39.341Z",
+  "studio_sha256": "1ab49e6f924efcdb35061a17d9b6c93f8a39628c1da6e8433281a1fb3389d4b4",
+  "checks": [
+    {
+      "name": "Offline studio with all 185 meshes and 11 groups",
+      "detail": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)"
+    },
+    {
+      "name": "Orbit, pan, zoom, real face picking, isolation, explode, wireframe and setup round trip",
+      "detail": 12
+    },
+    {
+      "name": "Interchangeable materials and composited UV overlay",
+      "detail": true
+    },
+    {
+      "name": "Rig posing, skeletal overlay, playback and exported GLB",
+      "detail": {
+        "sha256": "375e1b8135c2ed4fa495c10d7dccda4bbbc7765ee01b61e0a0ab1d2f09f5ac4a",
+        "bytes": 7755692
+      }
+    },
+    {
+      "name": "Shared WorldForge loader placed the rig in an isolated CharacterForge scene",
+      "detail": {
+        "position": [
+          0.08,
+          0.12,
+          0
+        ],
+        "pixel": [
+          235,
+          152,
+          66,
+          255
+        ],
+        "triangles": 104835
+      }
+    }
+  ],
+  "errors": [],
+  "requests": [],
+  "passed": true
+}

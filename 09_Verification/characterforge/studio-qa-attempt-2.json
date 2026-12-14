@@ -1,0 +1,15 @@
+{
+  "id": "CF-INIT-001",
+  "timestamp": "2026-12-14T13:33:10.999Z",
+  "studio_sha256": "e090c7b5275b5aba482b066bfdf7045ee2a760ca434ceeca27c057521b2a23ac",
+  "checks": [
+    {
+      "name": "Offline studio with all 185 meshes and 11 groups",
+      "detail": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)"
+    }
+  ],
+  "errors": [
+    "AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\n\n  assert.ok((await snap()).selection)\n\n    at file:///Users/johnbarros/Documents/Codex/2026-12-06/exactly-we-don-t-need-to/BARROS-Spatial/04_Engines/CharacterForge/tools/studio-qa.mjs:60:10"
+  ],
+  "requests": []
+}

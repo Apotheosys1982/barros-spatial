@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "projects": [
+    {
+      "id": "TS-WF-001",
+      "name": "Frontier Ground",
+      "engine": "WorldForge",
+      "contract": "04_Engines/WorldForge/README.md"
+    },
+    {
+      "id": "CF-INIT-001",
+      "name": "Mishellxy",
+      "engine": "CharacterForge",
+      "contract": "04_Engines/CharacterForge/README.md",
+      "asset": "07_AssetLibrary/Mishellxy/v0.1.0/asset.json",
+      "knowledge": "08_EngineeringKnowledge/characterforge.md",
+      "dependency_graph": "07_AssetLibrary/Mishellxy/dependency-graph.json",
+      "receipt": "09_Verification/receipts/characterforge-qualification.json"
+    }
+  ]
+}

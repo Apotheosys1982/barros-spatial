@@ -105,6 +105,27 @@
       "contract": "04_Engines/MotionForge/README.md",
       "receipt": "09_Verification/receipts/motionforge-qualification.json",
       "verified_scope": "Foot-based visual attachment with explicit yaw, movement/gait events and visibility contract"
+    },
+    "character.intake-native": {
+      "engine": "CharacterForge",
+      "version": "0.1.0",
+      "contract": "04_Engines/CharacterForge/README.md",
+      "receipt": "09_Verification/receipts/characterforge-qualification.json",
+      "verified_scope": "Four-part source hash validation, wrapped binary FBX native loops and quad OBJ preservation"
+    },
+    "character.inspection-studio": {
+      "engine": "CharacterForge",
+      "version": "0.1.0",
+      "contract": "04_Engines/CharacterForge/README.md",
+      "receipt": "09_Verification/receipts/characterforge-qualification.json",
+      "verified_scope": "Offline Three.js component, material, UV overlay and configuration editing with downloadable GLB"
+    },
+    "character.seated-retarget-probe": {
+      "engine": "CharacterForge",
+      "version": "0.1.0",
+      "contract": "04_Engines/CharacterForge/README.md",
+      "receipt": "09_Verification/receipts/characterforge-qualification.json",
+      "verified_scope": "Comparative bounded hard and blended skinning with exportable seated clip and isolated loader placement"
     }
   }
 }

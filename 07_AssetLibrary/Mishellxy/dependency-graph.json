@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "asset": "SF-CHAR-001",
+  "revision": "0.1.0",
+  "source_inventory": "07_AssetLibrary/Mishellxy/source-manifest.json",
+  "edges": [
+    {
+      "from": "07_AssetLibrary/Mishellxy/originals/Mishellxy.fbx",
+      "to": "07_AssetLibrary/Mishellxy/v0.1.0/Mishellxy-quad.obj",
+      "role": "Native FBX polygons and UV loops"
+    },
+    {
+      "from": "07_AssetLibrary/Mishellxy/originals/Mishellxy.usdz",
+      "to": "07_AssetLibrary/Mishellxy/v0.1.0/Original-Ink-4K.jpg",
+      "role": "USDZ albedo extraction"
+    },
+    {
+      "from": "07_AssetLibrary/Mishellxy/originals/Mishellxy(1).glb",
+      "to": "07_AssetLibrary/Mishellxy/v0.1.0/Mishellxy-assembly.glb",
+      "role": "Group hierarchy applied to unchanged geometry buffers"
+    },
+    {
+      "from": "07_AssetLibrary/Mishellxy/v0.1.0/Mishellxy-quad.obj",
+      "to": "07_AssetLibrary/Mishellxy/v0.1.0/Mishellxy-seated-rig.glb",
+      "role": "Reoriented indexed topology and smooth seated weights"
+    },
+    {
+      "from": "07_AssetLibrary/Mishellxy/v0.1.0/Original-Ink-4K.jpg",
+      "to": "07_AssetLibrary/Mishellxy/v0.1.0/Mishellxy-seated-rig.glb",
+      "role": "Compatible albedo downsampled to 2048 pixels"
+    },
+    {
+      "from": "07_AssetLibrary/Mishellxy/originals/Mishellxy.glb",
+      "to": "09_Verification/characterforge/browser-source-comparison.json",
+      "role": "Rendered dense source and measured orientation"
+    },
+    {
+      "from": "07_AssetLibrary/Mishellxy/originals/Mishellxy(1).fbx",
+      "to": "09_Verification/characterforge/source-inventory.json",
+      "role": "Independently parsed matching segmentation"
+    },
+    {
+      "from": "07_AssetLibrary/Mishellxy/v0.1.0/Mishellxy-assembly.glb",
+      "to": "04_Engines/CharacterForge/dist/index.html",
+      "role": "Embedded editable viewport representation"
+    },
+    {
+      "from": "07_AssetLibrary/Mishellxy/v0.1.0/Mishellxy-seated-rig.glb",
+      "to": "04_Engines/CharacterForge/dist/index.html",
+      "role": "Embedded editable viewport representation"
+    },
+    {
+      "from": "04_Engines/WorldForge/src/assets.js",
+      "to": "04_Engines/CharacterForge/src/placement-probe.js",
+      "role": "Shared loader and placement contract"
+    }
+  ]
+}

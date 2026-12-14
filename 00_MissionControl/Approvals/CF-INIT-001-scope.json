@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "kind": "scope",
+  "issuer": "BARROS Mission Control",
+  "subject": "CF-INIT-001",
+  "revision": "1.0.0",
+  "timestamp": "2026-12-14T13:37:35.444817+00:00",
+  "channel_record": "In-thread CF-INIT-001 execution authorization and subsequent instruction to exclude Mishellxy from the cat game. Timestamp records local capture.",
+  "scope": [
+    "Preserve and evaluate the five Mission Control supplied Mishellxy exports",
+    "Engineer private editable and browser-ready derivatives, materials, pose experiments and a tool for inspecting, manipulating and exporting the asset",
+    "Use shared local Spatial Forge engineering infrastructure in a CharacterForge-only test scene",
+    "Exclude Mishellxy from Frontier Ground and preserve its playable application"
+  ]
+}

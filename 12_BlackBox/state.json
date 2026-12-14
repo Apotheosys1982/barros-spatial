@@ -13,6 +13,9 @@
   "available_engines": "03_Registries/engines.json",
   "verified_capabilities": [
     "browser.chrome-headless",
+    "character.inspection-studio",
+    "character.intake-native",
+    "character.seated-retarget-probe",
     "geometry.obj-inspect",
     "motion.character-attachment",
     "motion.fixed-step-player",
@@ -32,7 +35,8 @@
     "Mission Control experiential acceptance of the exact RC.2 HTML recorded in 00_MissionControl/Decisions/TS-MF-001-RQ-001-experiential.json",
     "Mission Control visual acceptance of the provisional WorldShell environment",
     "Receive and validate the approved TS-AF-001 visual package and written scope when supplied",
-    "Receive and register the authoritative FrontierLab plans when supplied"
+    "Receive and register the authoritative FrontierLab plans when supplied",
+    "Mission Control review of the Mishellxy CharacterForge 0.1.0 candidate"
   ],
   "blocked_operations": [
     "TS-AF-001 dependency installation, model download and inference await approval and reference package",
@@ -54,18 +58,19 @@
     "esbuild": "0.28.2",
     "playwright-core": "1.65.2",
     "motionforge": "0.1.0",
-    "motionforge_candidate": "motionforge-v0.1.0-rc.2"
+    "motionforge_candidate": "motionforge-v0.1.0-rc.2",
+    "characterforge": "0.1.0"
   },
-  "last_verified_execution": "09_Verification/receipts/motionforge-rc2-qualification.json",
-  "next_authorized_action": "Await the separately recorded Mission Control experiential decision for MotionForge RC.2 and approved TS-AF-001 inputs. Keep model and inference authorization gates.",
+  "last_verified_execution": "09_Verification/receipts/characterforge-qualification.json",
+  "next_authorized_action": "Review the separate private CharacterForge 0.1.0 candidate. Preserve Frontier Ground isolation and the earlier TS-AF-001 approval gates.",
   "outstanding_approval_requirements": [
     "TS-AF-001 scope, approved image package and derivative permissions",
     "Dependency and weight budget, substantive inference, and release by Mission Control"
   ],
   "resume_check": "motionforge-v0.1.0-rc2",
   "last_completed_work_order": {
-    "id": "TS-MF-001-RQ-001",
-    "file": "00_MissionControl/WorkOrders/TS-MF-001-RQ-001.json",
+    "id": "CF-INIT-001",
+    "file": "00_MissionControl/WorkOrders/CF-INIT-001.json",
     "state": "passed"
   }
 }

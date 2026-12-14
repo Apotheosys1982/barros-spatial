@@ -1,0 +1,3690 @@
+{
+  "Mishellxy.glb": {
+    "meshes": 1,
+    "nodes": 1,
+    "triangles": 4966484,
+    "skins": 0,
+    "animations": 0,
+    "materials": [
+      {
+        "name": "tripo_material_7d7b1237-3c26-471e-8086-107dcaa3a63a",
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 0
+          },
+          "metallicRoughnessTexture": {
+            "index": 1
+          }
+        },
+        "normalTexture": {
+          "index": 2
+        }
+      }
+    ],
+    "images": [
+      {
+        "name": "Color_7d7b1237-3c26-471e-8086-107dcaa3a63a",
+        "bufferView": 0,
+        "mimeType": "image/jpeg"
+      },
+      {
+        "name": "ORM_7d7b1237-3c26-471e-8086-107dcaa3a63a",
+        "bufferView": 1,
+        "mimeType": "image/jpeg"
+      },
+      {
+        "name": "NormalGL_7d7b1237-3c26-471e-8086-107dcaa3a63a",
+        "bufferView": 2,
+        "mimeType": "image/png"
+      }
+    ],
+    "extensions": [
+      "KHR_mesh_quantization",
+      "EXT_meshopt_compression"
+    ],
+    "uv_primitives": 1,
+    "authored_transform_nodes": 0,
+    "default_scene": 0
+  },
+  "Mishellxy.usdz": {
+    "members": {
+      "scene.usdc": 2525191,
+      "textures/Mishellxy_metallic.jpg": 512649,
+      "textures/Mishellxy_roughness.jpg": 267776,
+      "textures/tripo_node_7d7b1237-3c26-471e-8086-107dcaa3a63a_BaseColor.jpg": 1955503,
+      "textures/tripo_node_7d7b1237-3c26-471e-8086-107dcaa3a63a_Normal_Bake.jpg": 543139
+    },
+    "crate_signature": "PXR-USDC"
+  },
+  "Mishellxy.fbx": {
+    "members": {
+      "tripo_convert_df63806e-ffc0-48c9-a92a-c6c473aece1d.fbx": 3198028,
+      "tripo_convert_df63806e-ffc0-48c9-a92a-c6c473aece1d.fbm/tripo_image_df63806e-ffc0-48c9-a92a-c6c473aece1d_0_0.jpg": 1717944,
+      "tripo_convert_df63806e-ffc0-48c9-a92a-c6c473aece1d.fbm/Mishellxy_roughness.jpg": 267776,
+      "tripo_convert_df63806e-ffc0-48c9-a92a-c6c473aece1d.fbm/tripo_node_7d7b1237-3c26-471e-8086-107dcaa3a63a_Normal_Bake.jpg": 543139,
+      "tripo_convert_df63806e-ffc0-48c9-a92a-c6c473aece1d.fbm/Mishellxy_metallic.jpg": 512649
+    },
+    "version": 7400,
+    "objects": {
+      "Geometry": 1,
+      "Model": 1,
+      "Material": 1,
+      "Texture": 4,
+      "Video": 4
+    },
+    "faces": {
+      "4": 52094,
+      "3": 391
+    },
+    "transforms": [],
+    "topology": [
+      {
+        "native_vertex_islands": 158,
+        "largest_island_vertices": 50613,
+        "boundary_edges": 3623,
+        "nonmanifold_edges": 4,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.30853667855262756,
+            -0.31554025411605835,
+            0.0
+          ],
+          [
+            0.30853667855262756,
+            0.31554025411605835,
+            0.9774879217147827
+          ]
+        ]
+      }
+    ],
+    "uv_layers": 1,
+    "control_points": 53999
+  },
+  "Mishellxy(1).glb": {
+    "meshes": 185,
+    "nodes": 186,
+    "triangles": 137764,
+    "skins": 0,
+    "animations": 0,
+    "materials": [
+      {
+        "doubleSided": true,
+        "name": "Material",
+        "normalTexture": {
+          "index": 0
+        },
+        "pbrMetallicRoughness": {
+          "baseColorTexture": {
+            "index": 1
+          },
+          "metallicRoughnessTexture": {
+            "index": 2
+          }
+        }
+      }
+    ],
+    "images": [
+      {
+        "bufferView": 4,
+        "mimeType": "image/jpeg",
+        "name": "Mishellxy_normal"
+      },
+      {
+        "bufferView": 5,
+        "mimeType": "image/jpeg",
+        "name": "Mishellxy_basecolor"
+      },
+      {
+        "bufferView": 6,
+        "mimeType": "image/jpeg",
+        "name": "Mishellxy_rm"
+      }
+    ],
+    "extensions": [],
+    "uv_primitives": 185,
+    "authored_transform_nodes": 185,
+    "default_scene": 0
+  },
+  "Mishellxy(1).fbx": {
+    "members": {
+      "tripo_convert_9d975d73-8c70-4a91-aec6-b5cf6fb1f45a.fbx": 4958092,
+      "tripo_convert_9d975d73-8c70-4a91-aec6-b5cf6fb1f45a.fbm/Mishellxy_normal.jpg": 1563133,
+      "tripo_convert_9d975d73-8c70-4a91-aec6-b5cf6fb1f45a.fbm/Mishellxy_roughness.jpg": 882600,
+      "tripo_convert_9d975d73-8c70-4a91-aec6-b5cf6fb1f45a.fbm/Mishellxy_basecolor.jpg": 1822355,
+      "tripo_convert_9d975d73-8c70-4a91-aec6-b5cf6fb1f45a.fbm/Mishellxy_metallic.jpg": 1310583
+    },
+    "version": 7400,
+    "objects": {
+      "NodeAttribute": 1,
+      "Geometry": 185,
+      "Model": 186,
+      "Material": 1,
+      "Texture": 4,
+      "Video": 4
+    },
+    "faces": {
+      "3": 137764
+    },
+    "transforms": [],
+    "topology": [
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 26474,
+        "boundary_edges": 14,
+        "nonmanifold_edges": 25,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.11810943484306335,
+            -0.09139227867126465,
+            -0.2551270127296448
+          ],
+          [
+            0.1346295326948166,
+            0.1403505951166153,
+            0.21783441305160522
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 8774,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.16935648024082184,
+            -0.2014463245868683,
+            -0.23075580596923828
+          ],
+          [
+            0.17376795411109924,
+            0.2294313907623291,
+            0.2023039162158966
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 1326,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.055114634335041046,
+            -0.07870537042617798,
+            -0.06328552961349487
+          ],
+          [
+            0.07899487763643265,
+            0.05876108258962631,
+            0.09699279069900513
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 12,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.000376872718334198,
+            -0.00023537874221801758,
+            -0.0006812214851379395
+          ],
+          [
+            0.0001633092761039734,
+            0.00018534064292907715,
+            0.000736236572265625
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 5,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -8.23289155960083e-05,
+            -0.0007444173097610474,
+            -0.00046074390411376953
+          ],
+          [
+            7.195770740509033e-05,
+            0.0008513182401657104,
+            0.0007311105728149414
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 18,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0005038231611251831,
+            -0.0010048896074295044,
+            -0.0011034607887268066
+          ],
+          [
+            0.0004026144742965698,
+            0.0014473646879196167,
+            0.0011577010154724121
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 24,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0013539940118789673,
+            -0.000669822096824646,
+            -0.0015251636505126953
+          ],
+          [
+            0.0012760013341903687,
+            0.0007065087556838989,
+            0.0013630390167236328
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 7,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0013194084167480469,
+            -0.0003864765167236328,
+            -0.00240325927734375
+          ],
+          [
+            0.0014121681451797485,
+            0.0008462965488433838,
+            0.002096891403198242
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 19,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0004434864968061447,
+            -0.001251906156539917,
+            -0.001443624496459961
+          ],
+          [
+            0.00031894631683826447,
+            0.0012387335300445557,
+            0.0013452768325805664
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 15,
+        "boundary_edges": 15,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0009472945239394903,
+            -0.002723678946495056,
+            -0.006473124027252197
+          ],
+          [
+            0.001419308129698038,
+            0.001657143235206604,
+            0.005159318447113037
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 12,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0021448135375976562,
+            -0.0021049901843070984,
+            -0.002965211868286133
+          ],
+          [
+            0.003168821334838867,
+            0.0007273629307746887,
+            0.0030755996704101562
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 15,
+        "boundary_edges": 15,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.002956181764602661,
+            -0.0018278658390045166,
+            -0.003412783145904541
+          ],
+          [
+            0.0028080642223358154,
+            0.0021731555461883545,
+            0.002012193202972412
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 18,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0027310997247695923,
+            -0.0006321519613265991,
+            -0.004055678844451904
+          ],
+          [
+            0.0021447986364364624,
+            0.0005434304475784302,
+            0.0023532509803771973
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 213,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.002067089080810547,
+            -0.0063352882862091064,
+            -0.008790135383605957
+          ],
+          [
+            0.001816868782043457,
+            0.003784865140914917,
+            0.02181994915008545
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 21,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.000583946704864502,
+            -0.0004239380359649658,
+            -0.00048363208770751953
+          ],
+          [
+            0.00051116943359375,
+            0.000769197940826416,
+            0.00043463706970214844
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 14,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0019248723983764648,
+            -0.0022210776805877686,
+            -0.0035584568977355957
+          ],
+          [
+            0.0013469457626342773,
+            0.002453356981277466,
+            0.00274580717086792
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 12,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0001274608075618744,
+            -0.0009900480508804321,
+            -0.0013378262519836426
+          ],
+          [
+            0.00020914152264595032,
+            0.0011628717184066772,
+            0.0009033083915710449
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 14,
+        "boundary_edges": 1,
+        "nonmanifold_edges": 2,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0006634574383497238,
+            -0.001546412706375122,
+            -0.0010280013084411621
+          ],
+          [
+            0.00036278553307056427,
+            0.002030104398727417,
+            0.0011922717094421387
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 21,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.002373209223151207,
+            -0.0019100755453109741,
+            -0.002689152956008911
+          ],
+          [
+            0.0021944157779216766,
+            0.0018975883722305298,
+            0.002600163221359253
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 5,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.00045259855687618256,
+            -0.001011475920677185,
+            -0.0006025135517120361
+          ],
+          [
+            0.00045029260218143463,
+            0.0014972835779190063,
+            0.0006115138530731201
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 8,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0012172609567642212,
+            -0.0012265434488654137,
+            -0.0012958347797393799
+          ],
+          [
+            0.001513466238975525,
+            0.001009942963719368,
+            0.00207635760307312
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 21,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.001522757112979889,
+            -0.0008686184883117676,
+            -0.0010671615600585938
+          ],
+          [
+            0.0009069666266441345,
+            0.0013341903686523438,
+            0.001535654067993164
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 23,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0015416145324707031,
+            -0.0010432004928588867,
+            -0.0021905899047851562
+          ],
+          [
+            0.001745462417602539,
+            0.0011152029037475586,
+            0.0025670528411865234
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 22,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.002420663833618164,
+            -0.0007201284170150757,
+            -0.0013442039489746094
+          ],
+          [
+            0.001957416534423828,
+            0.0007664114236831665,
+            0.0020165443420410156
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 138,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.030635453760623932,
+            -0.01811598241329193,
+            -0.0035741329193115234
+          ],
+          [
+            0.025833509862422943,
+            0.018682509660720825,
+            0.0034177303314208984
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 11,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.00017233192920684814,
+            -0.0004427582025527954,
+            -0.0008075237274169922
+          ],
+          [
+            0.00016535818576812744,
+            0.0004554837942123413,
+            0.0009403228759765625
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 13,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0020384639501571655,
+            -0.001650586724281311,
+            -0.0023750662803649902
+          ],
+          [
+            0.001990094780921936,
+            0.0013261884450912476,
+            0.0024240612983703613
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 19,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0013904571533203125,
+            -0.0003296583890914917,
+            -0.0015554428100585938
+          ],
+          [
+            0.000622093677520752,
+            0.0005580335855484009,
+            0.0016297101974487305
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 24,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0012382306158542633,
+            -0.0003444850444793701,
+            -0.0012165307998657227
+          ],
+          [
+            0.0013017617166042328,
+            0.00027129054069519043,
+            0.0014003515243530273
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 22,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0006238780915737152,
+            -0.0019158124923706055,
+            -0.0011492371559143066
+          ],
+          [
+            0.000649280846118927,
+            0.0018407106399536133,
+            0.0009293556213378906
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 18,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0008289255201816559,
+            -0.0017964839935302734,
+            -0.0008546113967895508
+          ],
+          [
+            0.0007240176200866699,
+            0.0017436742782592773,
+            0.0006427764892578125
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 21,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0014741457998752594,
+            -0.0017544925212860107,
+            -0.000858008861541748
+          ],
+          [
+            0.0021154843270778656,
+            0.0021381676197052,
+            0.0004742145538330078
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 13,
+        "boundary_edges": 13,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0016721636056900024,
+            -0.0017686188220977783,
+            -0.00413849949836731
+          ],
+          [
+            0.0018453449010849,
+            0.002669781446456909,
+            0.0035142600536346436
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 13,
+        "boundary_edges": 13,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.000616714358329773,
+            -0.0001688450574874878,
+            -0.0016864538192749023
+          ],
+          [
+            0.0005194693803787231,
+            0.0003155171871185303,
+            0.0015319585800170898
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 7,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0003913789987564087,
+            -0.0008709430694580078,
+            -0.0006687641143798828
+          ],
+          [
+            0.00034956634044647217,
+            0.0006553530693054199,
+            0.0009866952896118164
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 103,
+        "boundary_edges": 2,
+        "nonmanifold_edges": 5,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.004209525883197784,
+            -0.0008933395147323608,
+            -0.005000591278076172
+          ],
+          [
+            0.004021160304546356,
+            0.0009763315320014954,
+            0.003931522369384766
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 10,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0005693435668945312,
+            -0.0007323622703552246,
+            -0.000596165657043457
+          ],
+          [
+            0.0004386603832244873,
+            0.0006301999092102051,
+            0.0006908774375915527
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 9,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0006518363952636719,
+            -0.0010112524032592773,
+            -0.001129150390625
+          ],
+          [
+            0.0011969804763793945,
+            0.0008420348167419434,
+            0.0010770559310913086
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 9,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0025212541222572327,
+            -0.0015591531991958618,
+            -0.0009735822677612305
+          ],
+          [
+            0.0018190369009971619,
+            0.0007466524839401245,
+            0.0006328821182250977
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 9,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0021603144705295563,
+            -0.0012118816375732422,
+            -0.0021736621856689453
+          ],
+          [
+            0.0017656059935688972,
+            0.001443624496459961,
+            0.002167940139770508
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 8,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0018675252795219421,
+            -0.0006067156791687012,
+            -0.0005005747079849243
+          ],
+          [
+            0.0014164522290229797,
+            0.000791013240814209,
+            0.0005913227796554565
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 10,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.00012495368719100952,
+            -0.0011941343545913696,
+            -0.0018847286701202393
+          ],
+          [
+            5.415081977844238e-05,
+            0.0014433711767196655,
+            0.0014292895793914795
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 10,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0007479339838027954,
+            -0.0007330179214477539,
+            -0.0013276338577270508
+          ],
+          [
+            0.0006839483976364136,
+            0.000732123851776123,
+            0.0017055273056030273
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 9,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -5.926191806793213e-05,
+            -0.0002471357583999634,
+            -0.00043129920959472656
+          ],
+          [
+            6.288290023803711e-05,
+            0.0003399401903152466,
+            0.0007435083389282227
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 9,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0012776926159858704,
+            -0.0033719390630722046,
+            -0.0027036666870117188
+          ],
+          [
+            0.0012097284197807312,
+            0.0030188709497451782,
+            0.0017211437225341797
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 8,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.00018400326371192932,
+            -0.00029736757278442383,
+            -0.0012360811233520508
+          ],
+          [
+            0.0003983043134212494,
+            0.000662386417388916,
+            0.0012049674987792969
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 117,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.011083617806434631,
+            -0.008835753425955772,
+            -0.010173827409744263
+          ],
+          [
+            0.009020790457725525,
+            0.014665648341178894,
+            0.016136139631271362
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 12,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0015718862414360046,
+            -0.0011821985244750977,
+            -0.0018326044082641602
+          ],
+          [
+            0.0023419950157403946,
+            0.0018585920333862305,
+            0.0013860464096069336
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 13,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0008001923561096191,
+            -0.0011616945266723633,
+            -0.0009562373161315918
+          ],
+          [
+            0.0008251667022705078,
+            0.000985264778137207,
+            0.0015601515769958496
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 6,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.003135189414024353,
+            -0.0015053823590278625,
+            -0.0018717050552368164
+          ],
+          [
+            0.00365997850894928,
+            0.0012782737612724304,
+            0.0012402534484863281
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 8,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0006586909294128418,
+            -0.0006993263959884644,
+            -0.0002719759941101074
+          ],
+          [
+            0.0005681514739990234,
+            0.0008291751146316528,
+            0.00016421079635620117
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 9,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.00080108642578125,
+            -0.0006563067436218262,
+            -0.000333249568939209
+          ],
+          [
+            0.000908970832824707,
+            0.0008493661880493164,
+            0.00046509504318237305
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 5,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0002686232328414917,
+            -0.0010970830917358398,
+            -0.0010403990745544434
+          ],
+          [
+            0.0005083233118057251,
+            0.0006494522094726562,
+            0.0006036162376403809
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 10,
+        "boundary_edges": 10,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0018845759332180023,
+            -0.0014117807149887085,
+            -0.0009681582450866699
+          ],
+          [
+            0.0017240047454833984,
+            0.001190081238746643,
+            0.0010805726051330566
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 7,
+        "boundary_edges": 7,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0004680752754211426,
+            -0.00026523321866989136,
+            -0.0012235045433044434
+          ],
+          [
+            0.0005891323089599609,
+            0.00015378743410110474,
+            0.0009171366691589355
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 9,
+        "boundary_edges": 9,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.000554993748664856,
+            -0.0005604028701782227,
+            -0.0006085634231567383
+          ],
+          [
+            0.00045065581798553467,
+            0.0007686614990234375,
+            0.00044280290603637695
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 9,
+        "boundary_edges": 9,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0010961443185806274,
+            -0.0011790916323661804,
+            -0.001954376697540283
+          ],
+          [
+            0.0014465898275375366,
+            0.000896163284778595,
+            0.0015407204627990723
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 111,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0007229149341583252,
+            -0.0007152855396270752,
+            -0.0009816884994506836
+          ],
+          [
+            0.0009166300296783447,
+            0.0010661184787750244,
+            0.0015255212783813477
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 8,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0006505176424980164,
+            -0.0010474920272827148,
+            -0.0016165375709533691
+          ],
+          [
+            0.000889308750629425,
+            0.0006815791130065918,
+            0.0012759566307067871
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 7,
+        "boundary_edges": 6,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0015767905861139297,
+            -0.0023245811462402344,
+            -0.000942230224609375
+          ],
+          [
+            0.0011435654014348984,
+            0.0014876127243041992,
+            0.000771641731262207
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 5,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.00012344121932983398,
+            -0.0011826753616333008,
+            -0.0006871819496154785
+          ],
+          [
+            0.00013697147369384766,
+            0.00098419189453125,
+            0.0009366869926452637
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 8,
+        "boundary_edges": 8,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0004155486822128296,
+            -0.0006721019744873047,
+            -0.0009177923202514648
+          ],
+          [
+            0.0006374269723892212,
+            0.0009245872497558594,
+            0.0006693601608276367
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 8,
+        "boundary_edges": 8,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0017181634902954102,
+            -0.0019276440143585205,
+            -0.0021195411682128906
+          ],
+          [
+            0.001643538475036621,
+            0.0015266835689544678,
+            0.0022263526916503906
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 7,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -6.521865725517273e-05,
+            -0.00025397539138793945,
+            -0.0021892189979553223
+          ],
+          [
+            4.314631223678589e-05,
+            0.0003444552421569824,
+            0.0015482306480407715
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 6,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0002837628126144409,
+            -0.0007554441690444946,
+            -0.0006188154220581055
+          ],
+          [
+            0.0005969852209091187,
+            0.0005163401365280151,
+            0.001249551773071289
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 9,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0003730654716491699,
+            -0.0008276551961898804,
+            -0.0008199214935302734
+          ],
+          [
+            0.0004742145538330078,
+            0.0008433610200881958,
+            0.0008786916732788086
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 3,
+        "boundary_edges": 3,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.00046887993812561035,
+            -0.0009947121143341064,
+            -0.0017618536949157715
+          ],
+          [
+            0.0007986724376678467,
+            0.0012581050395965576,
+            0.0024752020835876465
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 6,
+        "boundary_edges": 6,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.00043480098247528076,
+            -8.018314838409424e-05,
+            -0.0005347728729248047
+          ],
+          [
+            0.0004945844411849976,
+            8.519738912582397e-05,
+            0.000743567943572998
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 146,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 1,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0013845860958099365,
+            -0.0011010318994522095,
+            -0.002701282501220703
+          ],
+          [
+            0.0014734715223312378,
+            0.0015051215887069702,
+            0.002831697463989258
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 6,
+        "boundary_edges": 6,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0027823522686958313,
+            -0.0018914639949798584,
+            -0.0003923773765563965
+          ],
+          [
+            0.002938501536846161,
+            0.0023341476917266846,
+            0.0004081130027770996
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 6,
+        "boundary_edges": 6,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0032767951488494873,
+            -0.0005741715431213379,
+            -0.0016595721244812012
+          ],
+          [
+            0.0036104023456573486,
+            0.0009920597076416016,
+            0.0011292099952697754
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 5,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0005756616592407227,
+            -0.0006300956010818481,
+            -0.0006881952285766602
+          ],
+          [
+            0.0021550655364990234,
+            0.00038351118564605713,
+            0.0005928277969360352
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 5,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0012928247451782227,
+            -0.0008714646100997925,
+            -0.0009364485740661621
+          ],
+          [
+            0.0005826354026794434,
+            0.0003056079149246216,
+            0.0017500519752502441
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 2,
+        "largest_island_vertices": 5,
+        "boundary_edges": 9,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.00030767545104026794,
+            -0.0006514191627502441,
+            -0.000751197338104248
+          ],
+          [
+            0.000202154740691185,
+            0.0006711483001708984,
+            0.0007803440093994141
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 5,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -7.546693086624146e-05,
+            -0.0010106712579727173,
+            -0.00032198429107666016
+          ],
+          [
+            9.565800428390503e-05,
+            0.0005971640348434448,
+            0.00029855966567993164
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 5,
+        "boundary_edges": 5,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.000576898455619812,
+            -0.0005532503128051758,
+            -0.0021205544471740723
+          ],
+          [
+            0.00041125714778900146,
+            0.0008900761604309082,
+            0.0008186101913452148
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 4,
+        "boundary_edges": 3,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.001245155930519104,
+            -0.00048032402992248535,
+            -0.00035828351974487305
+          ],
+          [
+            0.002011045813560486,
+            0.00021466612815856934,
+            0.00047320127487182617
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 5,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0010396093130111694,
+            -0.0012515783309936523,
+            -0.000986635684967041
+          ],
+          [
+            0.0014373213052749634,
+            0.0010584592819213867,
+            0.0014014840126037598
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 5,
+        "boundary_edges": 5,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0004180818796157837,
+            -4.060566425323486e-05,
+            -0.00024271011352539062
+          ],
+          [
+            0.000249519944190979,
+            3.446638584136963e-05,
+            0.0004044771194458008
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 92,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0011324882507324219,
+            -0.0019686073064804077,
+            -0.002488851547241211
+          ],
+          [
+            0.0014946460723876953,
+            0.0013117939233779907,
+            0.0016551017761230469
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 5,
+        "boundary_edges": 5,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0007201284170150757,
+            -0.0009042471647262573,
+            -0.0005726218223571777
+          ],
+          [
+            0.00033773481845855713,
+            0.001207605004310608,
+            0.0006464123725891113
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 5,
+        "boundary_edges": 5,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0001284182071685791,
+            -0.00033618509769439697,
+            -0.00023871660232543945
+          ],
+          [
+            0.0002031773328781128,
+            0.00019012391567230225,
+            0.00027042627334594727
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 3,
+        "boundary_edges": 3,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0002977922558784485,
+            -0.0002126358449459076,
+            -0.0006121993064880371
+          ],
+          [
+            0.00028633326292037964,
+            0.00018528476357460022,
+            0.00041162967681884766
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 5,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.00032636523246765137,
+            -0.00024114549160003662,
+            -0.00026977062225341797
+          ],
+          [
+            0.00024266541004180908,
+            0.0002513378858566284,
+            0.00044405460357666016
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 5,
+        "boundary_edges": 5,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.00012705102562904358,
+            -7.289648056030273e-05,
+            -0.0001671910285949707
+          ],
+          [
+            0.00010109320282936096,
+            0.00017464160919189453,
+            0.00019997358322143555
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 5,
+        "boundary_edges": 5,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.00020365044474601746,
+            -0.0007320195436477661,
+            -0.0006568431854248047
+          ],
+          [
+            0.00014262273907661438,
+            0.0004226416349411011,
+            0.0010648369789123535
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 4,
+        "boundary_edges": 4,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0005495548248291016,
+            -0.00018548965454101562,
+            -0.00035059452056884766
+          ],
+          [
+            0.00036641955375671387,
+            0.00016632676124572754,
+            0.00020885467529296875
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 3,
+        "boundary_edges": 3,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0005421042442321777,
+            -0.00012906640768051147,
+            -0.0013144612312316895
+          ],
+          [
+            0.0008655190467834473,
+            0.0002268478274345398,
+            0.0017368197441101074
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 5,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0004415661096572876,
+            -0.000626787543296814,
+            -0.0006086230278015137
+          ],
+          [
+            0.00031729042530059814,
+            0.0006517916917800903,
+            0.0005924105644226074
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 4,
+        "boundary_edges": 4,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0001738220453262329,
+            -0.0003036782145500183,
+            -0.00027424097061157227
+          ],
+          [
+            0.00015345215797424316,
+            0.00032592564821243286,
+            0.00021970272064208984
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 49,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.001659005880355835,
+            -0.0014834553003311157,
+            -0.002385377883911133
+          ],
+          [
+            0.0013457834720611572,
+            0.0016257613897323608,
+            0.002508401870727539
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 4,
+        "boundary_edges": 4,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0002930760383605957,
+            -0.0001755356788635254,
+            -0.00047910213470458984
+          ],
+          [
+            0.00018894672393798828,
+            0.00014841556549072266,
+            0.00019252300262451172
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 3,
+        "boundary_edges": 3,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.00014469027519226074,
+            -0.00048048049211502075,
+            -0.0007940530776977539
+          ],
+          [
+            0.00025087594985961914,
+            0.0003382489085197449,
+            0.0005652904510498047
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 3,
+        "boundary_edges": 3,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0007782727479934692,
+            -0.00019723176956176758,
+            -3.534555435180664e-05
+          ],
+          [
+            0.0012875646352767944,
+            0.00036722421646118164,
+            2.9861927032470703e-05
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 3,
+        "boundary_edges": 3,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.00011989474296569824,
+            -0.0001630038022994995,
+            -5.08427619934082e-05
+          ],
+          [
+            0.00014105439186096191,
+            0.00012220442295074463,
+            6.276369094848633e-05
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 60,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0009366869926452637,
+            -0.0005561858415603638,
+            -0.001701056957244873
+          ],
+          [
+            0.0007430315017700195,
+            0.0006145089864730835,
+            0.0015010237693786621
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 3,
+        "boundary_edges": 3,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0002682507038116455,
+            -0.0002135634422302246,
+            -0.0003523826599121094
+          ],
+          [
+            0.0001570284366607666,
+            0.0003478527069091797,
+            0.00038510560989379883
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 7833,
+        "boundary_edges": 2,
+        "nonmanifold_edges": 4,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.13157662749290466,
+            -0.13755767047405243,
+            -0.17186224460601807
+          ],
+          [
+            0.14935296773910522,
+            0.12786899507045746,
+            0.11565911769866943
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 46,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0012591779232025146,
+            -0.0008995532989501953,
+            -0.0010242462158203125
+          ],
+          [
+            0.0013144314289093018,
+            0.0012569427490234375,
+            0.0012943744659423828
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 101,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0019507408142089844,
+            -0.0019263103604316711,
+            -0.0006729364395141602
+          ],
+          [
+            0.002139568328857422,
+            0.001663796603679657,
+            0.0005636215209960938
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 45,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.007070548832416534,
+            -0.011781677603721619,
+            -0.00911712646484375
+          ],
+          [
+            0.005012986250221729,
+            0.008865386247634888,
+            0.011042594909667969
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 86,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.000683903694152832,
+            -0.001407131552696228,
+            -0.0010881423950195312
+          ],
+          [
+            0.0007445812225341797,
+            0.0012297779321670532,
+            0.0007940530776977539
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 60,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.00033789873123168945,
+            -0.0012412071228027344,
+            -0.0022386908531188965
+          ],
+          [
+            0.0005064606666564941,
+            0.001192927360534668,
+            0.0010610222816467285
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 43,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0009265542030334473,
+            -0.001281142234802246,
+            -0.0013426542282104492
+          ],
+          [
+            0.0011137723922729492,
+            0.0010952949523925781,
+            0.0018640756607055664
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 69,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.000829160213470459,
+            -0.0008544176816940308,
+            -0.001065671443939209
+          ],
+          [
+            0.0008198022842407227,
+            0.0006758719682693481,
+            0.0015023350715637207
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 61,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.000521242618560791,
+            -0.0010441839694976807,
+            -0.0020520687103271484
+          ],
+          [
+            0.0007044076919555664,
+            0.0008966028690338135,
+            0.0010985136032104492
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 35,
+        "boundary_edges": 1,
+        "nonmanifold_edges": 2,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0027289390563964844,
+            -0.004505187273025513,
+            -0.00886547565460205
+          ],
+          [
+            0.0024404525756835938,
+            0.004997223615646362,
+            0.008495211601257324
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 56,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0008646175265312195,
+            -0.0007898788899183273,
+            -0.0010319352149963379
+          ],
+          [
+            0.0009871795773506165,
+            0.0008565206080675125,
+            0.0009466409683227539
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 6532,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.2158830314874649,
+            -0.15879878401756287,
+            -0.11591428518295288
+          ],
+          [
+            0.19506672024726868,
+            0.13995306193828583,
+            0.13477998971939087
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 49,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0021450668573379517,
+            -0.0009628087282180786,
+            -0.0031576156616210938
+          ],
+          [
+            0.0020096153020858765,
+            0.0007862299680709839,
+            0.0035398006439208984
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 41,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0016003884375095367,
+            -0.0007070451974868774,
+            -0.0009778141975402832
+          ],
+          [
+            0.0013786517083644867,
+            0.0006779283285140991,
+            0.0008991360664367676
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 61,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0013286024332046509,
+            -0.000528283417224884,
+            -0.0022263526916503906
+          ],
+          [
+            0.0015460103750228882,
+            0.0005039498209953308,
+            0.0016205310821533203
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 53,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0004767179489135742,
+            -0.0010150671005249023,
+            -0.00038623809814453125
+          ],
+          [
+            0.00036469101905822754,
+            0.0003918111324310303,
+            0.0004584193229675293
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 26,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0024655014276504517,
+            -0.0030222758650779724,
+            -0.00427931547164917
+          ],
+          [
+            0.0016838163137435913,
+            0.0022427216172218323,
+            0.005700409412384033
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 46,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0021054521203041077,
+            -0.0006689354777336121,
+            -0.0012118220329284668
+          ],
+          [
+            0.0017675384879112244,
+            0.000533469021320343,
+            0.0008102059364318848
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 29,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.000728219747543335,
+            -0.0013495683670043945,
+            -0.0008087158203125
+          ],
+          [
+            0.0005501806735992432,
+            0.0015053749084472656,
+            0.0007085800170898438
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 42,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0011360347270965576,
+            -0.00042816996574401855,
+            -0.0015804767608642578
+          ],
+          [
+            0.0006959736347198486,
+            0.00036770105361938477,
+            0.0018326044082641602
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 36,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0023222118616104126,
+            -0.004481777548789978,
+            -0.011769354343414307
+          ],
+          [
+            0.0018070787191390991,
+            0.0030460506677627563,
+            0.010451257228851318
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 35,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.00046861544251441956,
+            -0.0007851123809814453,
+            -0.0011804699897766113
+          ],
+          [
+            0.0005023442208766937,
+            0.0007299184799194336,
+            0.0013591647148132324
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 3091,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.17508020997047424,
+            -0.08929462730884552,
+            -0.1402885913848877
+          ],
+          [
+            0.14620888233184814,
+            0.08545669913291931,
+            0.15966862440109253
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 37,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.00034946203231811523,
+            -0.0017954260110855103,
+            -0.0013415813446044922
+          ],
+          [
+            0.0002592504024505615,
+            0.0014896243810653687,
+            0.0012584924697875977
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 29,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.004156127572059631,
+            -0.001767277717590332,
+            -0.009367823600769043
+          ],
+          [
+            0.0029506534337997437,
+            0.0022530555725097656,
+            0.004568696022033691
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 37,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0008111540228128433,
+            -0.004057899117469788,
+            -0.0023908615112304688
+          ],
+          [
+            0.0010697878897190094,
+            0.0035686343908309937,
+            0.002782106399536133
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 7,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0005217790603637695,
+            -0.0003666877746582031,
+            -0.00017374753952026367
+          ],
+          [
+            0.00023952126502990723,
+            0.00040990114212036133,
+            0.00023800134658813477
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 31,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0022361427545547485,
+            -0.000796779990196228,
+            -0.0037732720375061035
+          ],
+          [
+            0.0025212615728378296,
+            0.0006836205720901489,
+            0.0030254721641540527
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 21,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0013602972030639648,
+            -0.0016895681619644165,
+            -0.004354536533355713
+          ],
+          [
+            0.0015431642532348633,
+            0.0022225230932235718,
+            0.003933370113372803
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 19,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.00025528576225042343,
+            -0.0012412071228027344,
+            -0.0012617111206054688
+          ],
+          [
+            0.0006484407931566238,
+            0.0010112524032592773,
+            0.0010352134704589844
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 25,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.00045016221702098846,
+            -0.0013093799352645874,
+            -0.0013189315795898438
+          ],
+          [
+            0.0003022868186235428,
+            0.0011642128229141235,
+            0.0015807151794433594
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 27,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0029757022857666016,
+            -0.0012666210532188416,
+            -0.005533814430236816
+          ],
+          [
+            0.0033445358276367188,
+            0.0014097541570663452,
+            0.005729079246520996
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 28,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0014629364013671875,
+            -0.0010927021503448486,
+            -0.00604778528213501
+          ],
+          [
+            0.000672757625579834,
+            0.0007579624652862549,
+            0.0025672316551208496
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 3415,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.08352690935134888,
+            -0.06604059040546417,
+            -0.11250954866409302
+          ],
+          [
+            0.05529375374317169,
+            0.07297462224960327,
+            0.12786978483200073
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 28,
+        "boundary_edges": 28,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0070657879114151,
+            -0.0011960119009017944,
+            -0.004114627838134766
+          ],
+          [
+            0.0054678767919540405,
+            0.00178469717502594,
+            0.003025054931640625
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 21,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.001402735710144043,
+            -0.0017094463109970093,
+            -0.0020380020141601562
+          ],
+          [
+            0.0010856389999389648,
+            0.0012531429529190063,
+            0.001574397087097168
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 5,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0007509514689445496,
+            -0.0006676912307739258,
+            -0.00040203332901000977
+          ],
+          [
+            0.0007017925381660461,
+            0.0005197525024414062,
+            0.0005936026573181152
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 10,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0007719472050666809,
+            -0.0009403899312019348,
+            -0.0010485649108886719
+          ],
+          [
+            0.0009342953562736511,
+            0.0011845752596855164,
+            0.0014178752899169922
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 44,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.003256082534790039,
+            -0.00334881991147995,
+            -0.002131342887878418
+          ],
+          [
+            0.0033791065216064453,
+            0.003677377477288246,
+            0.0032116174697875977
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 48,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.001601099967956543,
+            -0.0010894238948822021,
+            -0.0032179951667785645
+          ],
+          [
+            0.0016578435897827148,
+            0.0012233555316925049,
+            0.003053605556488037
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 22,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.001002773642539978,
+            -0.0012141764163970947,
+            -0.004085958003997803
+          ],
+          [
+            0.0014610439538955688,
+            0.00246545672416687,
+            0.0036495327949523926
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 38,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.00034436583518981934,
+            -0.001844063401222229,
+            -0.0007091760635375977
+          ],
+          [
+            0.0006973156705498695,
+            0.0018813461065292358,
+            0.0012734532356262207
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 28,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.002723466604948044,
+            -0.002729862928390503,
+            -0.0011876821517944336
+          ],
+          [
+            0.0031928904354572296,
+            0.003318101167678833,
+            0.0019103288650512695
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 23,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0030126748606562614,
+            -0.0035638809204101562,
+            -0.0010221600532531738
+          ],
+          [
+            0.003554566763341427,
+            0.0029916763305664062,
+            0.0005438923835754395
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 2166,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.06534545868635178,
+            -0.06674931943416595,
+            -0.05839601159095764
+          ],
+          [
+            0.07613407075405121,
+            0.0813906341791153,
+            0.10047087073326111
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 27,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0005966946482658386,
+            -0.0020243972539901733,
+            -0.002281874418258667
+          ],
+          [
+            0.0008564665913581848,
+            0.002196565270423889,
+            0.0024044811725616455
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 21,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.001211274415254593,
+            -0.001255616545677185,
+            -0.002445697784423828
+          ],
+          [
+            0.0008695833384990692,
+            0.0014622360467910767,
+            0.002118349075317383
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 20,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0002733767032623291,
+            -0.001231074333190918,
+            -0.0012966394424438477
+          ],
+          [
+            0.0004343390464782715,
+            0.0011388063430786133,
+            0.0014846324920654297
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 5,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0003679976798593998,
+            -0.0003241598606109619,
+            -0.00043135881423950195
+          ],
+          [
+            0.00021641142666339874,
+            0.0006895661354064941,
+            0.000598609447479248
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 32,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0010423511266708374,
+            -0.000666692852973938,
+            -0.0021448731422424316
+          ],
+          [
+            0.001017346978187561,
+            0.0005203336477279663,
+            0.0011609196662902832
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 22,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0005255937576293945,
+            -0.0017613023519515991,
+            -0.002967536449432373
+          ],
+          [
+            0.000587165355682373,
+            0.0019970089197158813,
+            0.0029776692390441895
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 38,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0014153644442558289,
+            -0.0006514750421047211,
+            -0.0016155242919921875
+          ],
+          [
+            0.0013254955410957336,
+            0.0007676519453525543,
+            0.0015925168991088867
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 25,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0007480382919311523,
+            -0.0016006231307983398,
+            -0.0020937323570251465
+          ],
+          [
+            0.0007693767547607422,
+            0.0015289783477783203,
+            0.0021639466285705566
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 12,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0015342235565185547,
+            -0.003073945641517639,
+            -0.005456864833831787
+          ],
+          [
+            0.0011256933212280273,
+            0.00392816960811615,
+            0.0037134289741516113
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 12,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0017286986112594604,
+            -0.0006271004676818848,
+            -0.0035562515258789062
+          ],
+          [
+            0.001604035496711731,
+            0.00040262937545776367,
+            0.0036437511444091797
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 2865,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.09218515455722809,
+            -0.07220469415187836,
+            -0.21502596139907837
+          ],
+          [
+            0.1181267574429512,
+            0.07035820186138153,
+            0.18597501516342163
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 14,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0007898733019828796,
+            -0.0008442401885986328,
+            -0.0016693472862243652
+          ],
+          [
+            0.001095302402973175,
+            0.00103759765625,
+            0.0016930699348449707
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 5,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0006403308361768723,
+            -0.0005570948123931885,
+            -0.0004159212112426758
+          ],
+          [
+            0.0002936730161309242,
+            0.0005408823490142822,
+            0.0004655122756958008
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 15,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0008608065545558929,
+            -0.0013405084609985352,
+            -0.0011056065559387207
+          ],
+          [
+            0.0014410056173801422,
+            0.000961005687713623,
+            0.0017835497856140137
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 34,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0011136680841445923,
+            -0.0016007423400878906,
+            -0.00201261043548584
+          ],
+          [
+            0.0010279268026351929,
+            0.002109050750732422,
+            0.0019292831420898438
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 27,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0005183517932891846,
+            -0.002165764570236206,
+            -0.0021517276763916016
+          ],
+          [
+            0.0005726516246795654,
+            0.0016687214374542236,
+            0.002410888671875
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 31,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0016232728958129883,
+            -0.0021805614233016968,
+            -0.00048744678497314453
+          ],
+          [
+            0.0021431446075439453,
+            0.0014983564615249634,
+            0.0006256699562072754
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 28,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0025136545300483704,
+            -0.003966338932514191,
+            -0.0008145570755004883
+          ],
+          [
+            0.002236597239971161,
+            0.0021953508257865906,
+            0.0010457634925842285
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 17,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.001055687665939331,
+            -0.0005939602851867676,
+            -0.001056671142578125
+          ],
+          [
+            0.0015204250812530518,
+            0.0005270838737487793,
+            0.001479506492614746
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 25,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0003120601177215576,
+            -0.0009538382291793823,
+            -0.0010150671005249023
+          ],
+          [
+            0.0003967583179473877,
+            0.001448407769203186,
+            0.0014778375625610352
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 20,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0015435181558132172,
+            -0.0007937401533126831,
+            -0.00033038854598999023
+          ],
+          [
+            0.0016099270433187485,
+            0.0008230358362197876,
+            0.00024819374084472656
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 1773,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.05238330364227295,
+            -0.03433547168970108,
+            -0.05758899450302124
+          ],
+          [
+            0.04539120942354202,
+            0.0526358038187027,
+            0.06562191247940063
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 12,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0017247200012207031,
+            -0.002072349190711975,
+            -0.0018500089645385742
+          ],
+          [
+            0.001506209373474121,
+            0.0016778558492660522,
+            0.0016423463821411133
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 8,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0013359785079956055,
+            -0.0024830996990203857,
+            -0.005341053009033203
+          ],
+          [
+            0.0014932174235582352,
+            0.00291326642036438,
+            0.0037488937377929688
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 14,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0033081024885177612,
+            -0.002118811011314392,
+            -0.002429783344268799
+          ],
+          [
+            0.0013775378465652466,
+            0.0032661110162734985,
+            0.0017732977867126465
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 37,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0008714795112609863,
+            -0.001923888921737671,
+            -0.0008371323347091675
+          ],
+          [
+            0.000597536563873291,
+            0.0016430914402008057,
+            0.001090720295906067
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 16,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0018197447061538696,
+            -0.0010438039898872375,
+            -0.0016922354698181152
+          ],
+          [
+            0.002393946051597595,
+            0.0010175630450248718,
+            0.0019792914390563965
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 22,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0010766834020614624,
+            -0.0007015988230705261,
+            -0.00023442506790161133
+          ],
+          [
+            0.001089826226234436,
+            0.0006894543766975403,
+            0.000279843807220459
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 25,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0013439655303955078,
+            -0.00011259317398071289,
+            -0.0011449456214904785
+          ],
+          [
+            0.0016603469848632812,
+            9.691715240478516e-05,
+            0.0015894770622253418
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 28,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.002486675977706909,
+            -0.002813570201396942,
+            -0.002087712287902832
+          ],
+          [
+            0.002372056245803833,
+            0.002552993595600128,
+            0.0019840002059936523
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 17,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.00035774707794189453,
+            -0.0007020160555839539,
+            -0.0019002556800842285
+          ],
+          [
+            0.00043079257011413574,
+            0.0005943253636360168,
+            0.0017352700233459473
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 17,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0011022314429283142,
+            -0.0022303909063339233,
+            -0.0018689632415771484
+          ],
+          [
+            0.0014260783791542053,
+            0.0017436891794204712,
+            0.0014148950576782227
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 772,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.04064531624317169,
+            -0.043689705431461334,
+            -0.02074819803237915
+          ],
+          [
+            0.03839904069900513,
+            0.02503398060798645,
+            0.036125123500823975
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 25,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0010338947176933289,
+            -0.0015126317739486694,
+            -0.0006249547004699707
+          ],
+          [
+            0.001046307384967804,
+            0.0009422451257705688,
+            0.0004964470863342285
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 25,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.001445174217224121,
+            -0.0011968612670898438,
+            -0.0004571080207824707
+          ],
+          [
+            0.0013425350189208984,
+            0.001314997673034668,
+            0.000406801700592041
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 25,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0008397698402404785,
+            -0.0010459870100021362,
+            -0.0009691715240478516
+          ],
+          [
+            0.0011470317840576172,
+            0.0005965381860733032,
+            0.0008881092071533203
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 10,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0003319978713989258,
+            -0.00035944581031799316,
+            -0.00031501054763793945
+          ],
+          [
+            0.0002543032169342041,
+            0.0005074143409729004,
+            0.0005390644073486328
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 16,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0020656734704971313,
+            -0.0012304186820983887,
+            -0.004011213779449463
+          ],
+          [
+            0.003507837653160095,
+            0.0018059611320495605,
+            0.0025035738945007324
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 22,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0014153718948364258,
+            -0.0007463991641998291,
+            -0.0010207295417785645
+          ],
+          [
+            0.001348854973912239,
+            0.0010133087635040283,
+            0.0013284087181091309
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 26,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.002381563186645508,
+            -0.001899244263768196,
+            -0.0025644004344940186
+          ],
+          [
+            0.0028824806213378906,
+            0.0021848659962415695,
+            0.0020067989826202393
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 5,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0006856024265289307,
+            -0.0008669495582580566,
+            -0.00033402442932128906
+          ],
+          [
+            0.0006558001041412354,
+            0.0009489059448242188,
+            0.00042253732681274414
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 27,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0005775764584541321,
+            -0.001189589500427246,
+            -0.0004826784133911133
+          ],
+          [
+            0.0005770288407802582,
+            0.0010219812393188477,
+            0.00038933753967285156
+          ]
+        ]
+      },
+      {
+        "native_vertex_islands": 1,
+        "largest_island_vertices": 9,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "unused_control_points": 0,
+        "bounds": [
+          [
+            -0.0023779794573783875,
+            -0.00037726666778326035,
+            -0.0010448694229125977
+          ],
+          [
+            0.0015605762600898743,
+            0.00028526876121759415,
+            0.0011397600173950195
+          ]
+        ]
+      }
+    ],
+    "uv_layers": 185,
+    "control_points": 69241
+  }
+}
