@@ -5,15 +5,24 @@ import {spawnSync} from 'node:child_process';
 import {pathToFileURL} from 'node:url';
 import {engine,lab,shared} from './build.mjs';
 
+const advanced=process.argv.includes('--advanced');
 const frames=await mkdtemp(join(tmpdir(),'mishellxy-frames-'));
 const chrome=await shared('playwright-core').chromium.launch({channel:'chrome',args:['--disable-software-rasterizer']});
-const out=join(lab,'09_Verification/characterforge/seated-motion.mp4');
+const out=join(lab,advanced?'09_Verification/characterforge-advanced/advanced-motion.mp4':'09_Verification/characterforge/seated-motion.mp4');
 try{
   const page=await chrome.newPage({offline:true,viewport:{width:1200,height:840}});
-  await page.goto(pathToFileURL(join(engine,'dist/index.html')).href);
+  await page.goto(pathToFileURL(join(engine,advanced?'dist/v0.2.0/index.html':'dist/index.html')).href);
   await page.waitForFunction(()=>window.characterForge?.snapshot().ready);
   await page.selectOption('#asset','rig');
   await page.waitForFunction(()=>characterForge.snapshot().ready&&characterForge.snapshot().asset==='rig');
+  if(advanced){
+    await page.click('[data-panel=surface]');
+    await page.selectOption('#garment','jade');
+    await page.selectOption('#pattern','diamond');
+    await page.check('#wristlet');
+    await page.check('#pendant');
+    await page.waitForFunction(()=>characterForge.snapshot().customizedPixels>50000);
+  }
   await page.click('[data-panel=pose]');
   await page.click('#front');
   await page.screenshot({path:join(frames,'frame-000.jpg'),type:'jpeg',quality:86});

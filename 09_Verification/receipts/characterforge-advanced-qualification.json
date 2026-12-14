@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-14T13:53:47.030626+00:00",
+  "work_order_id": "CF-EXP-002",
+  "work_order_revision": "1.0.0",
+  "environment": "ComputeNode-001, Chrome ANGLE Metal Apple A18 Pro",
+  "operation": "CharacterForge v0.2.0 bounded local commissioning",
+  "method": "Source SHA-256, per-joint signed pose test and edge strain, offline Chrome interaction, GLB metadata and animation reimport",
+  "input_references": [
+    "07_AssetLibrary/Mishellxy/source-manifest.json",
+    "07_AssetLibrary/Mishellxy/v0.1.0/asset.json"
+  ],
+  "artifacts": [
+    "09_Verification/characterforge-advanced/browser-source-comparison.json",
+    "09_Verification/characterforge-advanced/studio-qa.json",
+    "07_AssetLibrary/Mishellxy/v0.2.0/Mishellxy-advanced-seated.glb",
+    "07_AssetLibrary/Mishellxy/v0.2.0/Mishellxy-customized-demo.glb",
+    "07_AssetLibrary/Mishellxy/v0.2.0/garment-mask.png",
+    "07_AssetLibrary/Mishellxy/v0.2.0/Mishellxy-demo-setup.json",
+    "04_Engines/CharacterForge/dist/v0.2.0/index.html",
+    "09_Verification/characterforge-advanced/advanced-motion.mp4"
+  ],
+  "observed_results": [
+    "Six controls on seven bones with bounded seated ranges",
+    "Combined p99 strain 0.107221 blended and 0.748020 rigid",
+    "Neutral experiment p99 strain 1.699820 and 2133 orientation changes. Rejected.",
+    "Exported six-track take was reimported and sampled at the expected interpolation positions.",
+    "Originals, v0.1.0 artifact, earlier derivatives and Frontier Ground build retained their hashes."
+  ],
+  "errors": [],
+  "corrective_actions": [
+    "Recalibrated joint limits after measuring local stretching.",
+    "Excluded hair geometry from the UV mask and corrected accessory attachment space before release."
+  ],
+  "status": "passed",
+  "checks": [
+    "Offline studio with all 185 meshes and 11 groups",
+    "Orbit, pan, zoom, real face picking, isolation, explode, wireframe and setup round trip",
+    "Interchangeable materials and composited UV overlay",
+    "Masked UV pattern, separate accessories, six joint controls, presets and timeline serialization",
+    "Rig posing, skeletal overlay, playback and exported GLB",
+    "Reimported animation clip and measured interpolated wrist motion",
+    "Shared WorldForge loader placed the rig in an isolated CharacterForge scene",
+    "Originals and both application baselines matched their SHA-256 checksums"
+  ],
+  "next_authorized_action": "Mission Control may review private CharacterForge v0.2.0. Commission neutral geometry reconstruction separately if a full-body rig is required."
+}

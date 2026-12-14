@@ -1,4 +1,5 @@
 import * as T from 'three';
+import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
 import {createAssets} from '../../WorldForge/src/assets.js';
 
 window.testPlacement=async encoded=>{
@@ -27,4 +28,18 @@ window.testPlacement=async encoded=>{
   const triangles=renderer.info.render.triangles;
   const disposal=assets.remove('SF-CHAR-001');
   return {mounted,moved,pixels:Array.from(pixels),triangles,disposal};
+};
+
+window.testClipReload=async encoded=>{
+  const data=Uint8Array.fromBase64(encoded);
+  const {scene,animations}=await new GLTFLoader().parseAsync(data.buffer,'');
+  const mixer=new T.AnimationMixer(scene);
+  const clip=animations.find(clip=>clip.name==='CharacterForge take');
+  mixer.clipAction(clip).play();
+  const sample=(time)=>{
+    mixer.setTime(time);
+    scene.updateMatrixWorld(true);
+    return T.MathUtils.radToDeg(scene.getObjectByName('Wrist').rotation.x);
+  };
+  return {start:sample(0),midpoint:sample(1),nearEnd:sample(1.99),duration:clip.duration,tracks:clip.tracks.length};
 };

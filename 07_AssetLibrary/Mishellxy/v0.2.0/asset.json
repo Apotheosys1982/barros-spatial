@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "id": "SF-CHAR-001",
+  "production_id": "CF-EXP-002",
+  "revision": "0.2.0",
+  "source_authority": [
+    {
+      "path": "07_AssetLibrary/Mishellxy/originals/Mishellxy.glb",
+      "sha256": "ef733f21e648a07ba271809799ec95b8b8cae9636c1c38f25e7d48055da29a1d"
+    },
+    {
+      "path": "07_AssetLibrary/Mishellxy/originals/Mishellxy.usdz",
+      "sha256": "fc97fa31b9e1290a843524805dd84a17b9d06e643efcfbdf32c72b9456d8df54"
+    },
+    {
+      "path": "07_AssetLibrary/Mishellxy/originals/Mishellxy.fbx",
+      "sha256": "450b76ea721f93a5bd5fa2b6587a9eed280de783daa2e79388083224cec5166f"
+    },
+    {
+      "path": "07_AssetLibrary/Mishellxy/originals/Mishellxy(1).glb",
+      "sha256": "61821533afc53c21deb9e100149e7bee5e90187fbc825ab07183cac5aa12ca97"
+    },
+    {
+      "path": "07_AssetLibrary/Mishellxy/originals/Mishellxy(1).fbx",
+      "sha256": "62fb8dbc529dcdee8ddc8d376b416e36f99feab8eab8e474da1b5006a4b67824"
+    }
+  ],
+  "geometry_sources": [
+    {
+      "path": "07_AssetLibrary/Mishellxy/originals/Mishellxy.fbx",
+      "sha256": "450b76ea721f93a5bd5fa2b6587a9eed280de783daa2e79388083224cec5166f"
+    },
+    {
+      "path": "07_AssetLibrary/Mishellxy/originals/Mishellxy(1).glb",
+      "sha256": "61821533afc53c21deb9e100149e7bee5e90187fbc825ab07183cac5aa12ca97"
+    }
+  ],
+  "derivative_sources": [
+    {
+      "path": "04_Engines/CharacterForge/src/advanced-rig.js",
+      "sha256": "9d50829175eff50c64482cf544da210b4c2bdeb236ff8f349e0d119d5dc3b4a3"
+    },
+    {
+      "path": "04_Engines/CharacterForge/src/pose.js",
+      "sha256": "a3b9821945ab5919bebbe975ef215aecbc3fe8fd0d0dffc65f03889a0a347129"
+    },
+    {
+      "path": "04_Engines/CharacterForge/src/timeline.js",
+      "sha256": "64b58c46bfd97f980b9b5a6e2a3ef77803aa15c18ea7146c0e9b4a354b069ec6"
+    },
+    {
+      "path": "04_Engines/CharacterForge/src/customize.js",
+      "sha256": "9daa636ee19485878326e7c2dcdd71866d755199844bbd6cf3ae7403d56a97ea"
+    }
+  ],
+  "coordinate_convention": "OBJ source Z-up with -Y forward. GLB Y-up with +Z forward and origin at support height.",
+  "units": "m on GLB interchange scale. No authoritative body height supplied.",
+  "scale": 1,
+  "components": [
+    {
+      "id": "SF-CHAR-001.assembly",
+      "name": "Segmented assembly",
+      "geometry_source": {
+        "path": "07_AssetLibrary/Mishellxy/v0.1.0/Mishellxy-assembly.glb",
+        "sha256": "0fffd4eb0c9c5463121e14504bd867bba11ba05471dc75ea83028088cff10c7f"
+      },
+      "transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "mesh_statistics": {
+        "triangles": 137764,
+        "meshes": 185,
+        "editor_groups": 11
+      },
+      "material_assignments": [
+        "BARROS Original Ink"
+      ],
+      "connection_points": [],
+      "animation_state": "Assembled rest"
+    },
+    {
+      "id": "SF-CHAR-001.seated",
+      "name": "Advanced seated rig",
+      "geometry_source": {
+        "path": "07_AssetLibrary/Mishellxy/v0.2.0/Mishellxy-advanced-seated.glb",
+        "sha256": "66e4128bdef3a6d8b3b68563db181d62f893b3fd6be7dc60094bf48f8c1aeeca"
+      },
+      "transform": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "mesh_statistics": {
+        "triangles": 104579,
+        "bones": 7,
+        "pose_controls": 6
+      },
+      "material_assignments": [
+        "BARROS Original Ink"
+      ],
+      "connection_points": [
+        {
+          "bone": "Wrist",
+          "role": "cuff"
+        },
+        {
+          "bone": "Torso",
+          "role": "pendant"
+        }
+      ],
+      "animation_state": "Seated portrait study and exportable custom take"
+    }
+  ],
+  "dependencies": [
+    "Three.js r187 standard glTF rendering"
+  ],
+  "verification_status": "passed",
+  "verification_receipts": [
+    {
+      "path": "09_Verification/receipts/characterforge-advanced-qualification.json",
+      "sha256": "4c9ee0f983ffa7013c8036d2e86a13b1cc5d1cc9b052ab4aef723fe725f749ce"
+    }
+  ],
+  "known_limitations": [
+    "Proximity-based fragment assignments",
+    "Source posed seated with crossed limbs. Full humanoid deformation and gait unqualified.",
+    "Original Ink preservation assessed from supplied meshes and textures. Original illustration was not in the input archive.",
+    "Controls are fixed to measured seated ranges",
+    "Garment changes are limited to inferred UV ink. Neutral-pose experiment failed."
+  ],
+  "editable_sources": [
+    {
+      "path": "07_AssetLibrary/Mishellxy/v0.1.0/Mishellxy-quad.obj",
+      "sha256": "ba39ad31b36e2ce677bd06c3f804ea47ca386856a868233a94e43c70fa04e51e"
+    },
+    {
+      "path": "07_AssetLibrary/Mishellxy/v0.1.0/Mishellxy.mtl",
+      "sha256": "47e88ecd8fa997c331ef44b056c96dd0cb5173ff0f543e257ab72850546fe1aa"
+    },
+    {
+      "path": "07_AssetLibrary/Mishellxy/v0.1.0/Original-Ink.jpg",
+      "sha256": "ea1d8c79db2f6faf0d6569cd3c83a6af3564f308fe9f17a774ae107bdd8e18d1"
+    },
+    {
+      "path": "07_AssetLibrary/Mishellxy/v0.1.0/Original-Ink-4K.jpg",
+      "sha256": "87de41349be9bfc27838fa7b3492e84c29a6290192cb2857bab87ddd1e790da3"
+    },
+    {
+      "path": "07_AssetLibrary/Mishellxy/v0.1.0/Mishellxy_metallic.jpg",
+      "sha256": "9979c7f2ff5853988f54fd36b20827ec77029f44c5d9458b6fc155e67ec1ef30"
+    },
+    {
+      "path": "07_AssetLibrary/Mishellxy/v0.1.0/Mishellxy_roughness.jpg",
+      "sha256": "a45fa02b6d2de7f1a48af0ce2ffd77a32566a76f6581a67bbeedd53851075a26"
+    },
+    {
+      "path": "07_AssetLibrary/Mishellxy/v0.1.0/tripo_node_7d7b1237-3c26-471e-8086-107dcaa3a63a_Normal_Bake.jpg",
+      "sha256": "1476efcd5f2eb115b705860c0289228417e3a67b90547889de59fbc069a2d4dd"
+    },
+    {
+      "path": "07_AssetLibrary/Mishellxy/v0.2.0/garment-mask.png",
+      "sha256": "fd4319ab799ce32389442621be3f403a0ccf59b5263aa2ca7f67b21bd7327d1f"
+    },
+    {
+      "path": "07_AssetLibrary/Mishellxy/v0.2.0/Mishellxy-demo-setup.json",
+      "sha256": "38042b838b0d43ea181af6e343ad7722b973a898085c7d181897d286fb4f70d5"
+    }
+  ],
+  "portable_exports": [
+    {
+      "path": "07_AssetLibrary/Mishellxy/v0.2.0/Mishellxy-advanced-seated.glb",
+      "sha256": "66e4128bdef3a6d8b3b68563db181d62f893b3fd6be7dc60094bf48f8c1aeeca"
+    },
+    {
+      "path": "07_AssetLibrary/Mishellxy/v0.2.0/Mishellxy-customized-demo.glb",
+      "sha256": "1e7dc287a2169eb3207d5a1b31ea7e6d2113b2a89cb2279c5b33f3fa27b8e765"
+    },
+    {
+      "path": "04_Engines/CharacterForge/dist/v0.2.0/index.html",
+      "sha256": "35006070e399e1b3b22a4cdb14708df43e1c3777ab2d2d8df0add1da73ce1ccb"
+    }
+  ]
+}

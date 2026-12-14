@@ -1,4 +1,8 @@
-# CharacterForge Studio 0.1.0
+# CharacterForge Studio
+
+[Version 0.2.0 and its controls](ADVANCED.md) extend the seated rig, wardrobe and timeline. The notes below document the preserved 0.1.0 baseline. Use Git tag `characterforge-v0.1.0` to reproduce that baseline from source.
+
+## Version 0.1.0
 
 CF-INIT-001 established a private character engineering project for Mishellxy (SF-CHAR-001). Open [Studio](dist/index.html) in Google Chrome. The standalone file embeds its renderer, both character representations and their textures. No server or network is required. Frontier Ground has a separate application and character roster.
 

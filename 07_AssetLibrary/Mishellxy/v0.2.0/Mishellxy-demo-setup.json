@@ -1,0 +1,74 @@
+{
+  "schema": 2,
+  "id": "SF-CHAR-001",
+  "asset": "rig",
+  "skin": "ink",
+  "grade": "#ffffff",
+  "spread": 0,
+  "wire": false,
+  "bones": true,
+  "hidden": [],
+  "pose": {
+    "Torso": 3.499799915909672,
+    "Neck": -2.624878078859506,
+    "Head": 6.1246501416962005,
+    "Shoulder": 0,
+    "Forearm": 6.1246501420431665,
+    "Wrist": 8.749500301933123
+  },
+  "overlay": null,
+  "opacity": 50,
+  "camera": [
+    1.734723475976807e-17,
+    0.74,
+    1.92
+  ],
+  "target": [
+    -0.022,
+    0.49,
+    0
+  ],
+  "wardrobe": {
+    "garment": "jade",
+    "pattern": "diamond",
+    "finish": "silver",
+    "enabled": [
+      "wristlet",
+      "pendant"
+    ]
+  },
+  "keys": [
+    {
+      "time": 0,
+      "pose": {
+        "Torso": 4,
+        "Neck": -3,
+        "Head": 7,
+        "Shoulder": 0,
+        "Forearm": 7,
+        "Wrist": 10
+      }
+    },
+    {
+      "time": 2,
+      "pose": {
+        "Torso": 0,
+        "Neck": 0,
+        "Head": 0,
+        "Shoulder": 0,
+        "Forearm": 0,
+        "Wrist": 0
+      }
+    }
+  ],
+  "presets": {
+    "Test pose": {
+      "Torso": 4,
+      "Neck": -3,
+      "Head": 7,
+      "Shoulder": 0,
+      "Forearm": 7,
+      "Wrist": 10
+    }
+  }
+}

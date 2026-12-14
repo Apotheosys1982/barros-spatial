@@ -8,7 +8,7 @@
 </head>
 <body>
 <header>
-  <div class="brand"><span class="mark" aria-hidden="true">CF</span><div>CharacterForge<small>TERMINUS SPATIAL</small></div></div>
+  <div class="brand"><span class="mark" aria-hidden="true">CF</span><div>CharacterForge<small>TERMINUS SPATIAL · 0.2.0</small></div></div>
   <div class="file">Mishellxy <span>SF-CHAR-001</span></div>
   <div class="actions">
     <button id="save">Save setup</button><label class="button">Load setup<input type="file" id="restore" accept=".json"></label>
@@ -23,8 +23,8 @@
   </section>
   <aside aria-label="Character controls">
     <div class="subject"><small>CHARACTER</small><h1>Mishellxy</h1><p>BARROS Original Ink</p></div>
-    <label class="field">Representation<select id="asset"><option value="parts">Segmented assembly</option><option value="rig">Seated rig</option></select></label>
-    <nav class="tabs" aria-label="Inspector"><button data-panel="assembly" aria-pressed="true">Assembly</button><button data-panel="surface" aria-pressed="false">Surface</button><button data-panel="pose" aria-pressed="false">Pose</button></nav>
+    <label class="field">Representation<select id="asset"><option value="parts">Segmented assembly</option><option value="rig">Advanced seated rig</option></select></label>
+    <nav class="tabs" aria-label="Inspector"><button data-panel="assembly" aria-pressed="true">Assembly</button><button data-panel="surface" aria-pressed="false">Surface</button><button data-panel="pose" aria-pressed="false">Pose</button><button data-panel="timeline" aria-pressed="false">Timeline</button></nav>
     <section id="assembly" class="panel">
       <label class="field" id="explode-field">Explode <output id="spreadValue">0%</output><input id="spread" type="range" min="0" max="100" value="0"></label>
       <div class="row"><label><input type="checkbox" id="wire"> Wireframe</label><button id="resetParts">Assemble all</button></div>
@@ -37,19 +37,37 @@
       <label class="field">Original Ink color grade<select id="grade"><option value="#ffffff">Original</option><option value="#ffe1bd">Warm</option><option value="#dbe9ff">Cool</option></select></label>
       <label class="field">UV overlay opacity <input id="opacity" type="range" min="0" max="100" value="50"></label>
       <div class="row"><label class="button">Load UV overlay<input type="file" id="overlay" accept="image/png,image/jpeg,image/webp"></label><button id="clearOverlay">Clear</button></div>
+      <fieldset id="wardrobe" disabled>
+        <div class="label">WARDROBE · SEATED RIG</div>
+        <label class="field">Garment color<select id="garment"><option value="ink">Original ink</option><option value="rose">Rose</option><option value="jade">Jade</option><option value="blue">Indigo</option></select></label>
+        <label class="field">Garment pattern<select id="pattern"><option value="solid">Solid tint</option><option value="pinstripe">Fine pinstripe</option><option value="diamond">Diamond weave</option></select></label>
+        <label class="field">Accessory finish<select id="finish"><option value="gold">Brass</option><option value="silver">Silver</option></select></label>
+        <div id="accessories" class="accessory-list"></div>
+      </fieldset>
     </section>
     <section id="pose" class="panel" hidden>
       <p id="poseInfo">Choose the Seated rig to edit the pose and play the seated animation.</p>
       <fieldset id="poseControls" disabled>
         <label class="row"><input id="bones" type="checkbox"> Show skeleton</label>
-        <label class="field">Head turn <output id="HeadValue">0°</output><input id="Head" type="range" min="-12" max="12" value="0"></label>
-        <label class="field">Forearm lift <output id="ForearmValue">0°</output><input id="Forearm" type="range" min="-16" max="16" value="0"></label>
+        <label class="field">Pose preset<select id="preset"></select></label>
+        <div class="row preset-row"><input type="text" id="presetName" maxlength="32" placeholder="Preset name" aria-label="Preset name"><button id="storePreset">Save pose</button></div>
+        <div id="joints"></div>
         <div class="row"><button id="play">Play seated motion</button><button id="resetPose">Reset</button></div>
+      </fieldset>
+    </section>
+    <section id="timeline" class="panel" hidden>
+      <fieldset id="timelineControls" disabled>
+        <label class="field">Playhead <output id="timeValue">0.0 s</output><input id="time" type="range" min="0" max="12" step=".1" value="0"></label>
+        <div class="row"><button id="keyPose">Set key at playhead</button><button id="playTake">Play take</button></div>
+        <div class="label">KEYFRAMES</div>
+        <div id="keys"></div>
+        <p>Set a pose, then key it at the playhead. GLB export includes the take when it has at least two keys.</p>
       </fieldset>
     </section>
   </aside>
 </main>
 <script id="parts-model" type="application/octet-stream">BASE64_MODEL</script>
 <script id="rig-model" type="application/octet-stream">BASE64_RIG</script>
+<script id="garment-mask" type="application/octet-stream">BASE64_MASK</script>
 <script>/*JS*/</script>
 </body></html>

@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "id": "CF-EXP-002",
+  "revision": "1.0.0",
+  "issuing_authority": "BARROS Mission Control",
+  "assigned_engine": "CharacterForge",
+  "objective": "Advance the private CharacterForge studio from bounded seated motion into persistent pose and character customization",
+  "authorized_scope": [
+    "Preserve the qualified private CharacterForge v0.1.0 and Frontier Ground build",
+    "Implement and validate expanded seated joint controls, pose presets, timeline, material variations and accessory management",
+    "Test neutral-pose and humanoid feasibility on local Mishellxy geometry",
+    "Produce versioned private assets, portable software, demonstrations and verification records",
+    "Keep Mishellxy in CharacterForge and separate from Frontier Ground"
+  ],
+  "required_inputs": [
+    "07_AssetLibrary/Mishellxy/source-manifest.json",
+    "07_AssetLibrary/Mishellxy/v0.1.0/asset.json",
+    "characterforge-v0.1.0"
+  ],
+  "source_authority": [
+    "Mission Control supplied Mishellxy exports and approved CF-EXP-002 work order"
+  ],
+  "dependencies": [
+    "Three.js r187",
+    "WorldForge asset-loading and rendering substrate",
+    "Playwright and local Chrome"
+  ],
+  "implementation_stages": [
+    "Recover and hash baselines",
+    "Compare expanded blended and rigid weighting and attempt neutral pose",
+    "Implement timeline, presets, garment mask and detachable accessories",
+    "Browser qualification and private package"
+  ],
+  "resource_constraints": [
+    "Use existing local tooling",
+    "No external accounts or public release"
+  ],
+  "acceptance_criteria": [
+    "Validate expanded bounded posing and export",
+    "Round-trip wardrobe, timeline and poses",
+    "Test neutral-pose and document its disposition",
+    "Preserve game and earlier candidate"
+  ],
+  "deliverables": [
+    "CharacterForge v0.2.0 offline Studio",
+    "Private advanced seated GLB, customized GLB and saved demo setup",
+    "Motion capture, execution receipts and versioned source package"
+  ],
+  "verification_procedures": [
+    "Source and baseline hash verification",
+    "Empirical edge and normal measurement",
+    "Offline Chrome interaction and GLB reimport",
+    "Isolated shared loader rendering"
+  ],
+  "scope_approval": "00_MissionControl/Approvals/CF-EXP-002-scope.json",
+  "release_authorization": null,
+  "state": "passed",
+  "history": [
+    {
+      "timestamp": "2026-12-14T13:53:47.469166+00:00",
+      "from": "draft",
+      "to": "authorized",
+      "reason": "Record Mission Control approval",
+      "evidence": [
+        {
+          "path": "00_MissionControl/Approvals/CF-EXP-002-scope.json",
+          "sha256": "6de0edc09810f1acf96b3642274be2e4c62d1e9c1a07536ecbaa7e7ca60e0758"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-14T13:53:47.561220+00:00",
+      "from": "authorized",
+      "to": "in_progress",
+      "reason": "Recover and verify CharacterForge baseline",
+      "evidence": [
+        {
+          "path": "07_AssetLibrary/Mishellxy/v0.1.0/asset.json",
+          "sha256": "d2f2c80846a3a578f50a976e540621ece6f8d5ffbb86b85bb849dc0969849d4a"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-14T13:53:47.658317+00:00",
+      "from": "in_progress",
+      "to": "verification_pending",
+      "reason": "Submit expanded seated candidate and negative neutral test evidence",
+      "evidence": [
+        {
+          "path": "09_Verification/characterforge-advanced/studio-qa.json",
+          "sha256": "297453076cd3de3fc3d954f3aaf10a8afa6b157a622cf8fb52cd0ada03551ea6"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-14T13:53:47.750366+00:00",
+      "from": "verification_pending",
+      "to": "passed",
+      "reason": "Bounded seated customization and animation authoring qualified",
+      "evidence": [
+        {
+          "path": "09_Verification/receipts/characterforge-advanced-qualification.json",
+          "sha256": "4c9ee0f983ffa7013c8036d2e86a13b1cc5d1cc9b052ab4aef723fe725f749ce"
+        }
+      ]
+    }
+  ]
+}

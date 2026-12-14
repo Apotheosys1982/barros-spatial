@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "asset": "SF-CHAR-001",
+  "revision": "0.2.0",
+  "predecessor": "07_AssetLibrary/Mishellxy/dependency-graph.json",
+  "edges": [
+    {
+      "from": "07_AssetLibrary/Mishellxy/v0.1.0/Mishellxy-quad.obj",
+      "to": "07_AssetLibrary/Mishellxy/v0.2.0/Mishellxy-advanced-seated.glb",
+      "role": "Shared seated source topology and UVs"
+    },
+    {
+      "from": "07_AssetLibrary/Mishellxy/v0.1.0/Original-Ink-4K.jpg",
+      "to": "07_AssetLibrary/Mishellxy/v0.2.0/Mishellxy-advanced-seated.glb",
+      "role": "Original Ink material"
+    },
+    {
+      "from": "07_AssetLibrary/Mishellxy/originals/Mishellxy(1).glb",
+      "to": "07_AssetLibrary/Mishellxy/v0.2.0/garment-mask.png",
+      "role": "Hair surface used for mask exclusion"
+    },
+    {
+      "from": "07_AssetLibrary/Mishellxy/v0.2.0/Mishellxy-advanced-seated.glb",
+      "to": "07_AssetLibrary/Mishellxy/v0.2.0/Mishellxy-customized-demo.glb",
+      "role": "Rig, material base and animation"
+    },
+    {
+      "from": "07_AssetLibrary/Mishellxy/v0.2.0/garment-mask.png",
+      "to": "07_AssetLibrary/Mishellxy/v0.2.0/Mishellxy-customized-demo.glb",
+      "role": "Tint and pattern atlas compositing"
+    },
+    {
+      "from": "07_AssetLibrary/Mishellxy/v0.2.0/Mishellxy-demo-setup.json",
+      "to": "07_AssetLibrary/Mishellxy/v0.2.0/Mishellxy-customized-demo.glb",
+      "role": "Customization, accessory state and keyframes"
+    },
+    {
+      "from": "07_AssetLibrary/Mishellxy/v0.2.0/Mishellxy-advanced-seated.glb",
+      "to": "04_Engines/CharacterForge/dist/v0.2.0/index.html",
+      "role": "Embedded portable rig"
+    }
+  ]
+}

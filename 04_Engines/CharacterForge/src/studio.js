@@ -2,6 +2,9 @@ import * as T from 'three';
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
 import {GLTFExporter} from 'three/addons/exporters/GLTFExporter.js';
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
+import {joints,posePresets,normalizedPose,setBonePose} from './pose.js';
+import {createTimeline} from './timeline.js';
+import {accessories as accessorySpec,garmentPalettes,patterns,mountAccessories,tintGarment} from './customize.js';
 import {disposeTree} from '../../WorldForge/src/resources.js';
 
 const byId=id=>document.getElementById(id);
@@ -36,7 +39,34 @@ const boxOf=node=>new T.Box3().setFromObject(node,true);
 let asset,model,meshes=[],groups=[],materials=[],mixer,action,helper,selected=null,overlay=null,composite=null;
 const labelOf=node=>node.userData.characterforgeGroup??node.name;
 let selectBox,baseline,playing=false,busy=false,loadRevision=0,overlayRevision=0,ready=false;
-const pose={Head:0,Forearm:0};
+let pose=normalizedPose(),userPresets={},attachments={},customizedPixels=0;
+const mask=new Image();
+mask.src='data:image/png;base64,'+byId('garment-mask').textContent.trim();
+const timeline=createTimeline({playhead:byId('time'),readout:byId('timeValue'),
+  list:byId('keys'),put:byId('keyPose'),play:byId('playTake'),readPose:()=>pose,
+  showPose:values=>{if(values)applyPose(values);else readJointPose();},notify:onError});
+byId('playTake').addEventListener('click',()=>{if(playing)playback(false);});
+byId('time').addEventListener('input',()=>{if(playing)playback(false);},true);
+for(const [id,{label,limit}] of Object.entries(joints)){
+  const row=document.createElement('label');row.className='field';row.textContent=label;
+  const value=document.createElement('output');value.id=id+'Value';value.value='0°';
+  const slider=document.createElement('input');
+  Object.assign(slider,{type:'range',min:-limit,max:limit,value:0,id});
+  row.append(value,slider);
+  byId('joints').append(row);
+  slider.oninput=()=>{
+    const v=Number(slider.value);
+    timeline.stop();
+    if(playing)playback(false);
+    applyPose({...pose,[id]:v});
+  };
+}
+for(const [id,{label}] of Object.entries(accessorySpec)){
+  const item=document.createElement('label'),input=document.createElement('input');
+  Object.assign(input,{id,type:'checkbox',checked:false});
+  item.append(input,' '+label);byId('accessories').append(item);
+  input.onchange=syncAccessories;
+}
 const skins={ink:null,clay:'#d0b297',slate:'#7eabae'};
 const alive=()=>model!=null;
 const show=(id,value)=>{byId(id).hidden=!value;};
@@ -112,15 +142,30 @@ function material(){
 async function applyOverlay(){
   const revision=++overlayRevision;
   const source=materials.find(m=>m.ink)?.ink;
-  if(!overlay||!source){composite?.dispose();composite=null;material();return;}
-  const image=new Image(); image.src=overlay;await image.decode();
+  const palette=asset==='rig'?garmentPalettes[byId('garment').value]:null;
+  if((!overlay&&!palette)||!source){
+    customizedPixels=0;composite?.dispose();composite=null;material();return;
+  }
+  const image=overlay?new Image():null;
+  if(image){image.src=overlay;await image.decode();}
+  if(palette)await mask.decode();
   if(revision!==overlayRevision)return;
   const canvas=document.createElement('canvas');
   canvas.width=source.image.width;canvas.height=source.image.height;
-  const ctx=canvas.getContext('2d');
+  const ctx=canvas.getContext('2d',{willReadFrequently:!!palette});
   ctx.drawImage(source.image,0,0);
-  ctx.globalAlpha=Number(byId('opacity').value)/100;
-  ctx.drawImage(image,0,0,canvas.width,canvas.height);
+  // The baked glTF image has been vertically flipped during export from OBJ.
+  // The alpha mask is authored in OBJ image coordinates.
+  if(palette){
+    const flipped=document.createElement('canvas');flipped.width=mask.width;flipped.height=mask.height;
+    const flip=flipped.getContext('2d');flip.translate(0,flipped.height);flip.scale(1,-1);
+    flip.drawImage(mask,0,0);
+    customizedPixels=tintGarment(ctx,flipped,palette,byId('pattern').value);
+  }else customizedPixels=0;
+  if(image){
+    ctx.globalAlpha=Number(byId('opacity').value)/100;
+    ctx.drawImage(image,0,0,canvas.width,canvas.height);
+  }
   composite?.dispose();
   composite=new T.CanvasTexture(canvas);
   composite.flipY=source.flipY;
@@ -129,24 +174,46 @@ async function applyOverlay(){
   composite.needsUpdate=true;
   material();
 }
-function setPose(){
+function updatePoseControls(){
+  for(const id of Object.keys(pose)){
+    byId(id).value=pose[id];
+    byId(id+'Value').value=Math.round(pose[id])+'°';
+  }
+}
+function applyPose(values){
+  pose=normalizedPose(values);
+  if(asset==='rig'&&model)setBonePose(model,pose);
+  updatePoseControls();
+}
+function readJointPose(){
   if(asset!=='rig'||!model)return;
-  for(const [name,axis] of [['Head','y'],['Forearm','z']]){
-    pose[name]=Number(byId(name).value);
-    byId(name+'Value').value=pose[name]+'°';
-    model.getObjectByName(name).rotation[axis]=T.MathUtils.degToRad(pose[name]);
+  pose=normalizedPose(Object.fromEntries(Object.entries(joints).map(([id,{axis}])=>
+    [id,T.MathUtils.radToDeg(model.getObjectByName(id).rotation[axis])])));
+  updatePoseControls();
+}
+function buildPresets(){
+  const select=byId('preset');select.replaceChildren(new Option('Choose a pose',''));
+  for(const name of [...Object.keys(posePresets),...Object.keys(userPresets)])select.append(new Option(name,name));
+}
+function syncAccessories(){
+  const color=byId('finish').value==='silver'?'#a9b8ca':'#c7a15b';
+  for(const [id,node] of Object.entries(attachments)){
+    node.visible=byId(id).checked;
+    const metal=node.isMesh?node.material:node.children[0].material;
+    metal.color.set(color);
   }
 }
 function playback(on){
   if(!action)return;
   playing=on;
-  if(on)action.reset().play();
-  else {action.stop();setPose();}
+  if(on){timeline.stop();action.reset().play();}
+  else {action.stop();applyPose(pose);}
   byId('play').textContent=on?'Stop playback':'Play seated motion';
 }
 function tearDown(){
   setSelection(null);
   playback(false);
+  timeline.detach();attachments={};
   mixer?.stopAllAction();mixer?.uncacheRoot(model);mixer=null;action=null;
   if(helper){helper.removeFromParent();helper.dispose();helper=null;}
   composite?.dispose();composite=null;overlayRevision++;
@@ -197,11 +264,15 @@ async function openAsset(name){
     helper.material.depthTest=false;helper.renderOrder=20;
     helper.visible=byId('bones').checked;
     scene.add(helper);
-    setPose();
+    attachments=mountAccessories(model);syncAccessories();
+    timeline.connect(model);
+    applyPose(pose);
   }
   byId('poseControls').disabled=name!=='rig';
+  byId('timelineControls').disabled=name!=='rig';
+  byId('wardrobe').disabled=name!=='rig';
   byId('poseInfo').textContent=name==='rig'
-    ?'Seated motion study. Pose controls are limited to the head and extended forearm.'
+    ?'Bounded seated controls for the torso, neck and extended arm.'
     :'Choose the Seated rig to edit the pose and play the seated animation.';
   byId('spread').disabled=name!=='parts';
   byId('resetParts').disabled=name!=='parts';
@@ -240,7 +311,23 @@ byId('resetParts').onclick=()=>{allVisible();byId('spread').value=0;explode();se
 byId('front').onclick=()=>preset(0);byId('side').onclick=()=>preset(Math.PI/2);byId('back').onclick=()=>preset(Math.PI);
 byId('spread').oninput=explode;
 for(const id of ['wire','skin','grade'])byId(id).onchange=material;
-byId('opacity').onchange=()=>applyOverlay().catch(onError);
+for(const id of ['opacity','garment','pattern'])byId(id).onchange=()=>applyOverlay().catch(onError);
+byId('finish').onchange=syncAccessories;
+buildPresets();
+byId('preset').onchange=()=>{
+  const name=byId('preset').value;
+  if(!name)return;
+  timeline.stop();if(playing)playback(false);
+  applyPose(userPresets[name]??posePresets[name]);
+};
+byId('storePreset').onclick=()=>{
+  const name=byId('presetName').value.trim();
+  if(!name||Object.hasOwn(posePresets,name)||['__proto__','constructor','prototype'].includes(name)){
+    status('Choose a new preset name.');return;
+  }
+  if(Object.keys(userPresets).length>=32&&!Object.hasOwn(userPresets,name)){status('Setup already has 32 custom presets.');return;}
+  userPresets[name]={...pose};buildPresets();byId('preset').value=name;byId('presetName').value='';
+};
 byId('clearOverlay').onclick=()=>{overlay=null;byId('overlay').value='';void applyOverlay();};
 function onError(error){status(error?.message??String(error));console.error(error);}
 byId('overlay').onchange=async event=>{
@@ -257,8 +344,7 @@ byId('overlay').onchange=async event=>{
   }catch(e){onError(e);}
 };
 byId('bones').onchange=()=>{if(helper)helper.visible=byId('bones').checked;};
-for(const id of Object.keys(pose))byId(id).oninput=()=>{if(playing)playback(false);setPose();};
-byId('resetPose').onclick=()=>{for(const id of Object.keys(pose))byId(id).value=0;playback(false);};
+byId('resetPose').onclick=()=>{timeline.stop();if(playing)playback(false);applyPose({});};
 byId('play').onclick=()=>playback(!playing);
 byId('asset').onchange=()=>openAsset(byId('asset').value).catch(onError);
 for(const button of document.querySelectorAll('[data-panel]')){
@@ -270,10 +356,13 @@ for(const button of document.querySelectorAll('[data-panel]')){
   };
 }
 function configuration(){
-  return {schema:1,id:'SF-CHAR-001',asset,skin:byId('skin').value,grade:byId('grade').value,
+  return {schema:2,id:'SF-CHAR-001',asset,skin:byId('skin').value,grade:byId('grade').value,
     spread:Number(byId('spread').value),wire:byId('wire').checked,bones:byId('bones').checked,
     hidden:meshes.filter(n=>!visible(n)).map(n=>n.name),pose:{...pose},overlay,opacity:Number(byId('opacity').value),
-    camera:camera.position.toArray(),target:orbit.target.toArray()};
+    camera:camera.position.toArray(),target:orbit.target.toArray(),
+    wardrobe:{garment:byId('garment').value,pattern:byId('pattern').value,finish:byId('finish').value,
+      enabled:Object.keys(accessorySpec).filter(id=>byId(id).checked)},
+    keys:structuredClone(timeline.frames),presets:structuredClone(userPresets)};
 }
 function download(data,filename,type){
   const url=URL.createObjectURL(new Blob([data],{type}));
@@ -283,14 +372,24 @@ function download(data,filename,type){
 byId('save').onclick=()=>{if(ready)download(JSON.stringify(configuration(),null,2),'Mishellxy-setup.json','application/json');};
 async function restore(data){
   const vec3=v=>Array.isArray(v)&&v.length===3&&v.every(n=>Number.isFinite(n)&&Math.abs(n)<100);
-  if(data?.id!=='SF-CHAR-001'||data.schema!==1||!['parts','rig'].includes(data.asset)||
+  if(data?.id!=='SF-CHAR-001'||![1,2].includes(data.schema)||!['parts','rig'].includes(data.asset)||
     !vec3(data.camera)||!vec3(data.target)||!Object.hasOwn(skins,data.skin)||!Array.isArray(data.hidden)||
     !['#ffffff','#ffe1bd','#dbe9ff'].includes(data.grade)||
     (data.overlay&&(!/^data:image\/png;base64,[\w+/=]+$/.test(data.overlay)||data.overlay.length>24_000_000)))
     throw new Error('Invalid Mishellxy setup.');
   for(const id of ['skin','grade','spread','opacity'])byId(id).value=data[id];
   for(const id of ['wire','bones'])byId(id).checked=data[id]===true;
-  for(const id of Object.keys(pose))byId(id).value=Number(data.pose?.[id])||0;
+  timeline.setFrames(data.keys??[]);
+  userPresets=Object.fromEntries(Object.entries(data.presets??{}).filter(([name])=>
+    name.length>0&&name.length<=32&&!Object.hasOwn(posePresets,name)&&!['__proto__','constructor','prototype'].includes(name))
+    .slice(0,32).map(([name,value])=>[name,normalizedPose(value)]));
+  buildPresets();
+  const wardrobe=data.wardrobe??{};
+  byId('garment').value=Object.hasOwn(garmentPalettes,wardrobe.garment)?wardrobe.garment:'ink';
+  byId('pattern').value=patterns.includes(wardrobe.pattern)?wardrobe.pattern:'solid';
+  byId('finish').value=wardrobe.finish==='silver'?'silver':'gold';
+  for(const id of Object.keys(accessorySpec))byId(id).checked=Array.isArray(wardrobe.enabled)&&wardrobe.enabled.includes(id);
+  pose=normalizedPose(data.pose);
   overlay=data.overlay??null;
   await openAsset(data.asset);
   for(const mesh of meshes)mesh.visible=!data.hidden.includes(mesh.name);
@@ -309,8 +408,10 @@ async function exportGLB(){
   if(!ready||busy)return;
   busy=true;byId('export').disabled=true;
   if(playing)playback(false);
+  timeline.stop();
   try {
-    const bytes=await new GLTFExporter().parseAsync(model,{binary:true,animations:model.animations,maxTextureSize:2048});
+    const animations=asset==='rig'&&timeline.clip?[...model.animations,timeline.clip]:model.animations;
+    const bytes=await new GLTFExporter().parseAsync(model,{binary:true,animations,maxTextureSize:2048});
     download(bytes,'Mishellxy-'+asset+'.glb','model/gltf-binary');
   }finally{busy=false;byId('export').disabled=!ready;}
 }
@@ -318,7 +419,8 @@ byId('export').onclick=()=>exportGLB().catch(onError);
 const gl=renderer.getContext(), gpu=gl.getExtension('WEBGL_debug_renderer_info');
 window.characterForge={
   snapshot:()=>({ready,asset,meshes:meshes.length,groups:groups.length,bones:helper?.bones.length??0,playing,
-    visible:meshes.filter(visible).length,selection:selected?.name??null,triangles:renderer.info.render.triangles,
+    visible:meshes.filter(visible).length,customizedPixels,enabledAccessories:Object.values(attachments).filter(n=>n.visible).length,
+    timelinePlaying:timeline.playing,activePose:{...pose},selection:selected?.name??null,triangles:renderer.info.render.triangles,
     renderer:gl.getParameter(gpu?.UNMASKED_RENDERER_WEBGL??gl.RENDERER),
     activeHead:model?.getObjectByName('Head')?.quaternion.toArray(),config:configuration()})
 };
@@ -329,7 +431,8 @@ new ResizeObserver(()=>{
 renderer.setAnimationLoop(time=>{
   const dt=Math.min(.05,(time-(baseline??time))/1000);
   baseline=time;
-  mixer?.update(dt);
+  if(playing){mixer?.update(dt);readJointPose();}
+  timeline.tick(dt);
   orbit.update(dt);
   if(selectBox){selectBox.visible=visible(selected);if(selectBox.visible)selectBox.update();}
   renderer.render(scene,camera);

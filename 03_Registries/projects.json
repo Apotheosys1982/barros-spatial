@@ -16,6 +16,16 @@
       "knowledge": "08_EngineeringKnowledge/characterforge.md",
       "dependency_graph": "07_AssetLibrary/Mishellxy/dependency-graph.json",
       "receipt": "09_Verification/receipts/characterforge-qualification.json"
+    },
+    {
+      "id": "CF-EXP-002",
+      "name": "Mishellxy deformation and customization",
+      "engine": "CharacterForge",
+      "contract": "04_Engines/CharacterForge/ADVANCED.md",
+      "asset": "07_AssetLibrary/Mishellxy/v0.2.0/asset.json",
+      "knowledge": "08_EngineeringKnowledge/characterforge-advanced.md",
+      "dependency_graph": "07_AssetLibrary/Mishellxy/dependency-graph-v0.2.0.json",
+      "receipt": "09_Verification/receipts/characterforge-advanced-qualification.json"
     }
   ]
 }

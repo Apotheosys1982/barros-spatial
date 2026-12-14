@@ -13,13 +13,14 @@ export async function bundle(entry){
     bundle:true,write:false,format:'iife',target:'chrome120',minify:true,legalComments:'inline',
     supported:{'inline-script':false}})).outputFiles[0].text;
 }
-export async function studio(dir=join(engine,'dist')){
-  const [html,css,js,model,rig]=await Promise.all([
+export async function studio(dir=join(engine,'dist/v0.2.0')){
+  const [html,css,js,model,rig,mask]=await Promise.all([
     readFile(join(engine,'src/studio.html'),'utf8'),readFile(join(engine,'src/studio.css'),'utf8'),
-    bundle('src/studio.js'),readFile(join(library,'v0.1.0/Mishellxy-assembly.glb')),readFile(join(library,'v0.1.0/Mishellxy-seated-rig.glb'))
+    bundle('src/studio.js'),readFile(join(library,'v0.1.0/Mishellxy-assembly.glb')),readFile(join(library,'v0.2.0/Mishellxy-advanced-seated.glb')),
+    readFile(join(library,'v0.2.0/garment-mask.png'))
   ]);
   await mkdir(dir,{recursive:true});
   await writeFile(join(dir,'index.html'),html.replace('/*CSS*/',()=>css).replace('/*JS*/',()=>js)
-    .replace('BASE64_MODEL',()=>model.toString('base64')).replace('BASE64_RIG',()=>rig.toString('base64')));
+    .replace('BASE64_MODEL',()=>model.toString('base64')).replace('BASE64_RIG',()=>rig.toString('base64')).replace('BASE64_MASK',()=>mask.toString('base64')));
 }
 if(process.argv[1]===fileURLToPath(import.meta.url))await studio(process.argv[2]);

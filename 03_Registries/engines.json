@@ -103,7 +103,10 @@
       "qualified_capabilities": [
         "character.intake-native",
         "character.inspection-studio",
-        "character.seated-retarget-probe"
+        "character.seated-retarget-probe",
+        "character.bounded-joint-controls",
+        "character.pose-timeline",
+        "character.masked-wardrobe"
       ]
     }
   }

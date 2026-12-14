@@ -1,0 +1,167 @@
+{
+  "rig": {
+    "perJoint": {
+      "Torso": [
+        {
+          "movingVertices": 61114,
+          "maxDisplacement": 0.028869853727255444,
+          "edges": 133739,
+          "p95": 0.0574427239480817,
+          "p99": 0.12305942447058782,
+          "max": 0.9064423091252092,
+          "normalSignChanges": 0
+        },
+        {
+          "movingVertices": 61114,
+          "maxDisplacement": 0.028869853727255455,
+          "edges": 133739,
+          "p95": 0.05921912074271529,
+          "p99": 0.12232460338443141,
+          "max": 0.8067386330769921,
+          "normalSignChanges": 0
+        }
+      ],
+      "Neck": [
+        {
+          "movingVertices": 25605,
+          "maxDisplacement": 0.017688744327140675,
+          "edges": 54478,
+          "p95": 0.07169236901349363,
+          "p99": 0.12279395167418872,
+          "max": 0.2535156149343958,
+          "normalSignChanges": 0
+        },
+        {
+          "movingVertices": 25605,
+          "maxDisplacement": 0.017688744327140613,
+          "edges": 54478,
+          "p95": 0.07402879670649787,
+          "p99": 0.1313210290322826,
+          "max": 0.27137145733839607,
+          "normalSignChanges": 0
+        }
+      ],
+      "Head": [
+        {
+          "movingVertices": 19555,
+          "maxDisplacement": 0.025541736420685805,
+          "edges": 38896,
+          "p95": 0.12058568924307633,
+          "p99": 0.1860016366446834,
+          "max": 0.33019943428483733,
+          "normalSignChanges": 0
+        },
+        {
+          "movingVertices": 19555,
+          "maxDisplacement": 0.025541737304572695,
+          "edges": 38896,
+          "p95": 0.11463974833230184,
+          "p99": 0.17978914220501507,
+          "max": 0.3564346426568792,
+          "normalSignChanges": 0
+        }
+      ],
+      "Shoulder": [
+        {
+          "movingVertices": 2377,
+          "maxDisplacement": 0.018945772048898028,
+          "edges": 7037,
+          "p95": 0.17513943091973494,
+          "p99": 0.38539018133960345,
+          "max": 0.6301453084298863,
+          "normalSignChanges": 0
+        },
+        {
+          "movingVertices": 2377,
+          "maxDisplacement": 0.01894576063724622,
+          "edges": 7037,
+          "p95": 0.08858793217523908,
+          "p99": 0.24408243041842503,
+          "max": 0.4969922871402287,
+          "normalSignChanges": 0
+        }
+      ],
+      "Forearm": [
+        {
+          "movingVertices": 1380,
+          "maxDisplacement": 0.025783945676395244,
+          "edges": 3805,
+          "p95": 0.43289015545766785,
+          "p99": 0.6261921719478831,
+          "max": 0.8385145188434933,
+          "normalSignChanges": 0
+        },
+        {
+          "movingVertices": 1380,
+          "maxDisplacement": 0.025783902490478204,
+          "edges": 3805,
+          "p95": 0.21350209911960294,
+          "p99": 0.3868636535389799,
+          "max": 0.6118880276131928,
+          "normalSignChanges": 0
+        }
+      ],
+      "Wrist": [
+        {
+          "movingVertices": 535,
+          "maxDisplacement": 0.007041342481444993,
+          "edges": 1681,
+          "p95": 0.08537463474828688,
+          "p99": 0.137926799923209,
+          "max": 0.1913998268155509,
+          "normalSignChanges": 0
+        },
+        {
+          "movingVertices": 535,
+          "maxDisplacement": 0.007041342481445053,
+          "edges": 1681,
+          "p95": 0.09790436361170007,
+          "p99": 0.17643010466632103,
+          "max": 0.23223437526730684,
+          "normalSignChanges": 0
+        }
+      ]
+    },
+    "combined": {
+      "movingVertices": 59799,
+      "maxDisplacement": 0.039291934850086495,
+      "edges": 132358,
+      "p95": 0.05885217791721542,
+      "p99": 0.10722142294296111,
+      "max": 1.3356250322965257,
+      "normalSignChanges": 0
+    },
+    "competingRigid": {
+      "movingVertices": 53133,
+      "maxDisplacement": 0.041178222782475585,
+      "edges": 110976,
+      "p95": 3.5083047578154947e-14,
+      "p99": 0.748019848216839,
+      "max": 13.412239768199472,
+      "normalSignChanges": 474
+    },
+    "baseline": {
+      "triangles": 104579,
+      "vertices": 83723,
+      "moved": 20603,
+      "maxDisplacement": 0.04097169890590419,
+      "affectedEdgeSamples": 66961,
+      "p95Strain": 0.11991588823548316,
+      "p99Strain": 0.4475478344944639,
+      "maxStrain": 1.3710698791887865
+    },
+    "neutralAttempt": {
+      "movingVertices": 8717,
+      "maxDisplacement": 0.23783751681334514,
+      "edges": 22013,
+      "p95": 1.3423730945325683,
+      "p99": 1.6998204745501884,
+      "max": 2.4953287479856323,
+      "normalSignChanges": 2133
+    },
+    "mask": {
+      "selected": 29933,
+      "total": 1048576
+    }
+  }
+}

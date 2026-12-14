@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "kind": "scope",
+  "issuer": "BARROS Mission Control",
+  "subject": "CF-EXP-002",
+  "revision": "1.0.0",
+  "timestamp": "2026-12-14T13:53:47.030626+00:00",
+  "channel_record": "In-thread @@TERMINUS;ActivateCharacterForge;Execute CF-EXP-002; authorization. Timestamp records local capture.",
+  "scope": [
+    "Preserve the qualified private CharacterForge v0.1.0 and Frontier Ground build",
+    "Implement and validate expanded seated joint controls, pose presets, timeline, material variations and accessory management",
+    "Test neutral-pose and humanoid feasibility on local Mishellxy geometry",
+    "Produce versioned private assets, portable software, demonstrations and verification records",
+    "Keep Mishellxy in CharacterForge and separate from Frontier Ground"
+  ]
+}

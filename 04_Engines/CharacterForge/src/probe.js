@@ -4,6 +4,8 @@ import {USDLoader} from 'three/addons/loaders/USDLoader.js';
 import {FBXLoader} from 'three/addons/loaders/FBXLoader.js';
 import {OBJLoader} from 'three/addons/loaders/OBJLoader.js';
 import {createSeatedRig,measureDeformation} from './rig.js';
+import {expandRig,runAudits} from './advanced-rig.js';
+import {garmentMask,mountAccessories,tintGarment,garmentPalettes} from './customize.js';
 import {GLTFExporter} from 'three/addons/exporters/GLTFExporter.js';
 import {MeshoptDecoder} from 'three/addons/libs/meshopt_decoder.module.js';
 
@@ -90,7 +92,7 @@ window.probe={
     this.view(0);
     return {bounds:bbox(current),rawBounds:{min:box.min.toArray(),max:box.max.toArray()},meshes,samples,renderer:renderer.getContext().getParameter(renderer.getContext().getExtension('WEBGL_debug_renderer_info')?.UNMASKED_RENDERER_WEBGL??renderer.getContext().RENDERER)};
   },
-  async rig(){
+  async rig(advanced=false){
     const obj=await read('v0.1.0/Mishellxy-quad.obj','obj');
     const load=async name=>new T.TextureLoader().loadAsync('v0.1.0/'+name);
     const [ink,ink2,normal,roughness,metallic]=await Promise.all([
@@ -102,8 +104,13 @@ window.probe={
     const packed=packSurface(roughness,metallic);
     const material=new T.MeshStandardMaterial({name:'BARROS Original Ink',map:ink,normalMap:normal,
       roughnessMap:packed,metalnessMap:packed,roughness:1,metalness:.31});
-    const soft=createSeatedRig(obj,material,'soft'), hard=createSeatedRig(obj,material,'hard');
-    const stats={soft:measureDeformation(soft),hard:measureDeformation(hard)};
+    const soft=advanced?expandRig(obj,material):createSeatedRig(obj,material,'soft');
+    const stats=advanced?runAudits(obj,material,soft):{
+      soft:measureDeformation(soft),hard:measureDeformation(createSeatedRig(obj,material,'hard'))
+    };
+    const parts=advanced?await read('originals/Mishellxy(1).glb','glb'):null;
+    const mask=parts?garmentMask(soft.mesh,ink.image,parts.getObjectByName('tripo_part_0')):null;
+    if(mask)stats.mask={selected:mask.selected,total:mask.total};
     root?.removeFromParent();
     root=new T.Group(); root.position.y=-.4887;scene.add(root);root.add(soft.group);
     current=soft.group;
@@ -111,13 +118,22 @@ window.probe={
     this.material=(version)=>{material.map=version==='2k'?ink2:ink;material.needsUpdate=true;this.view(0);};
     this.posed=()=>{
       soft.bones.find(b=>b.name==='Head').rotation.y=T.MathUtils.degToRad(12);
-      soft.bones.find(b=>b.name==='Forearm').rotation.z=T.MathUtils.degToRad(16);
+      soft.bones.find(b=>b.name==='Forearm').rotation.z=T.MathUtils.degToRad(advanced?9:16);
+      this.view(0);
+    };
+    this.wardrobe=()=>{
+      const canvas=document.createElement('canvas'); canvas.width=canvas.height=2048;
+      const ctx=canvas.getContext('2d');ctx.drawImage(ink.image,0,0,2048,2048);
+      tintGarment(ctx,mask.canvas,garmentPalettes.jade,'diamond');
+      material.map=new T.CanvasTexture(canvas);material.map.colorSpace=T.SRGBColorSpace;
+      material.needsUpdate=true;
+      for(const o of Object.values(mountAccessories(soft.group)))o.visible=true;
       this.view(0);
     };
     const buffer=await new GLTFExporter().parseAsync(soft.group,{binary:true,animations:[soft.clip],maxTextureSize:2048});
     const array=new Uint8Array(buffer), chunks=[];
     for(let i=0;i<array.length;i+=16384)chunks.push(String.fromCharCode(...array.subarray(i,i+16384)));
-    return {stats,bytes:btoa(chunks.join(''))};
+    return {stats,bytes:btoa(chunks.join('')),mask:mask?.canvas.toDataURL().split(',')[1]};
   },
   view(angle){camera.position.set(Math.sin(angle)*2.25,.16,Math.cos(angle)*2.25);camera.lookAt(0,0,0);renderer.render(scene,camera);},
 };

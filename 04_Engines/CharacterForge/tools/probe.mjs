@@ -3,7 +3,8 @@ import {join} from 'node:path';
 import {mkdir,readFile,writeFile} from 'node:fs/promises';
 import {bundle,lab,library,shared} from './build.mjs';
 
-const out=join(lab,'09_Verification/characterforge');
+const advanced=process.argv.includes('--advanced');
+const out=join(lab,advanced?'09_Verification/characterforge-advanced':'09_Verification/characterforge');
 const code=await bundle('src/probe.js');
 const server=createServer(async (req,res)=>{
   try{
@@ -48,7 +49,7 @@ const chrome=await chromium.launch({channel:'chrome',args:['--disable-software-r
 await mkdir(out,{recursive:true});
 const results={};
 try{
-  for(const [id,file,kind,map] of [
+  if(!advanced)for(const [id,file,kind,map] of [
     ['parts','originals/Mishellxy(1).glb','glb'],
     ['quad','v0.1.0/Mishellxy-quad.obj','obj','v0.1.0/Original-Ink.jpg'],
     ['usd','originals/Mishellxy.usdz','usd'],
@@ -84,9 +85,16 @@ try{
   try{
     await page.goto('http://127.0.0.1:'+server.address().port);
     await page.waitForFunction(()=>window.probe);
-    const rig=await page.evaluate(()=>probe.rig());
+    const rig=await page.evaluate(advanced=>probe.rig(advanced),advanced);
     results.rig=rig.stats;
-    await writeFile(join(library,'v0.1.0/Mishellxy-seated-rig.glb'),Buffer.from(rig.bytes,'base64'));
+        if(advanced){
+      await mkdir(join(library,'v0.2.0'),{recursive:true});
+      await writeFile(join(library,'v0.2.0/Mishellxy-advanced-seated.glb'),Buffer.from(rig.bytes,'base64'));
+      await writeFile(join(library,'v0.2.0/garment-mask.png'),Buffer.from(rig.mask,'base64'));
+      await page.evaluate(()=>probe.wardrobe());
+      await page.screenshot({path:join(out,'garment-probe.png')});
+    }else await writeFile(join(library,'v0.1.0/Mishellxy-seated-rig.glb'),Buffer.from(rig.bytes,'base64'));
+    await page.evaluate(()=>probe.material('4k'));
     await page.screenshot({path:join(out,'rig-4k.png')});
     await page.evaluate(()=>probe.material('2k'));
     await page.screenshot({path:join(out,'rig-2k.png')});

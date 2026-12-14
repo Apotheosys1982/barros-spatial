@@ -13,8 +13,11 @@
   "available_engines": "03_Registries/engines.json",
   "verified_capabilities": [
     "browser.chrome-headless",
+    "character.bounded-joint-controls",
     "character.inspection-studio",
     "character.intake-native",
+    "character.masked-wardrobe",
+    "character.pose-timeline",
     "character.seated-retarget-probe",
     "geometry.obj-inspect",
     "motion.character-attachment",
@@ -36,7 +39,8 @@
     "Mission Control visual acceptance of the provisional WorldShell environment",
     "Receive and validate the approved TS-AF-001 visual package and written scope when supplied",
     "Receive and register the authoritative FrontierLab plans when supplied",
-    "Mission Control review of the Mishellxy CharacterForge 0.1.0 candidate"
+    "Mission Control review of the Mishellxy CharacterForge 0.1.0 candidate",
+    "Mission Control visual acceptance of the private CharacterForge v0.2.0 candidate"
   ],
   "blocked_operations": [
     "TS-AF-001 dependency installation, model download and inference await approval and reference package",
@@ -59,18 +63,18 @@
     "playwright-core": "1.65.2",
     "motionforge": "0.1.0",
     "motionforge_candidate": "motionforge-v0.1.0-rc.2",
-    "characterforge": "0.1.0"
+    "characterforge": "0.2.0"
   },
-  "last_verified_execution": "09_Verification/receipts/characterforge-qualification.json",
-  "next_authorized_action": "Review the separate private CharacterForge 0.1.0 candidate. Preserve Frontier Ground isolation and the earlier TS-AF-001 approval gates.",
+  "last_verified_execution": "09_Verification/receipts/characterforge-advanced-qualification.json",
+  "next_authorized_action": "Mission Control may review private CharacterForge v0.2.0. Commission neutral geometry reconstruction separately if a full-body rig is required.",
   "outstanding_approval_requirements": [
     "TS-AF-001 scope, approved image package and derivative permissions",
     "Dependency and weight budget, substantive inference, and release by Mission Control"
   ],
   "resume_check": "motionforge-v0.1.0-rc2",
   "last_completed_work_order": {
-    "id": "CF-INIT-001",
-    "file": "00_MissionControl/WorkOrders/CF-INIT-001.json",
+    "id": "CF-EXP-002",
+    "file": "00_MissionControl/WorkOrders/CF-EXP-002.json",
     "state": "passed"
   }
 }

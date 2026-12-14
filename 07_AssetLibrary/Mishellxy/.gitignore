@@ -2,3 +2,7 @@
 /v0.1.0/*
 !/v0.1.0/asset.json
 !/v0.1.0/SHA256SUMS
+/v0.2.0/*
+!/v0.2.0/asset.json
+!/v0.2.0/SHA256SUMS
+!/v0.2.0/Mishellxy-demo-setup.json
