@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-21T05:37:29.147612+00:00",
+  "work_order_id": "BS-REPOSITORY-001",
+  "work_order_revision": "1.0.0",
+  "operation": "Private Spatial migration and authorized storage recovery",
+  "method": "Use existing Git history, content-addressed streamed parts, authenticated independent downloads, SHA-256 checks, isolated memory tests and explicit deletion lists.",
+  "input_references": [
+    "00_MissionControl/WorkOrders/BS-REPOSITORY-001.json",
+    "13_Archive/README.md",
+    "SECURITY.md"
+  ],
+  "artifacts": [
+    "13_Archive/clip-test.json",
+    "13_Archive/active-check.json",
+    "13_Archive/source-audit.json",
+    "13_Archive/continuity.json",
+    "13_Archive/manifest.json",
+    "13_Archive/retention.json",
+    "13_Archive/storage.json",
+    "13_Archive/full-recovery.json",
+    "13_Archive/release.json",
+    "13_Archive/smoke-results.json",
+    "13_Archive/heel-masters.json",
+    "13_Archive/limitations.json",
+    "13_Archive/scope.json"
+  ],
+  "observed_results": [
+    "Private snapshot spatial-2026-12-20 retrieved in 228 packages, 19467085937 compressed bytes. 14283 SHA-256 blobs for 28590 paths.",
+    "Four local in-memory suites ran against retrieved ALPINE modules and archived prior simulations. Four heel-grab masters decoded from retrieved original GLBs.",
+    "Removed 228 approved captures and verified duplicates. Free space moved from 113258496 to 9777823744 bytes before final ledger commit.",
+    "Existing recovery bundle verified and retained. No system swap edits or changes to public sites."
+  ],
+  "errors": [
+    "Original disk pressure interrupted local index persistence. Two incomplete starter objects were superseded. A changed root document triggered a hash failure. The affected pack was quarantined, reconstructed with the original bytes of both root documents and checked again. Clean independent machine build not performed."
+  ],
+  "corrective_actions": [
+    "Used bounded streaming, resumed parts and separate checkout index. Preserved existing Git history, assets and recovery bundle."
+  ],
+  "next_authorized_action": "Run the independent build drill in approved external storage when available. No further deletion without an operator decision.",
+  "status": "blocked",
+  "environment": "Local Apple Silicon macOS, gh authenticated private origin, Python 3.14, Node 22",
+  "checks": [
+    "File recovery passed. Independent clean build and billing capacity remain open. No approval for loss of any original source."
+  ]
+}

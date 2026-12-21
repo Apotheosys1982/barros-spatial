@@ -1,0 +1,11 @@
+{
+  "selected": "04_Engines/MotionForge/Inventory-001/local/MotionForge-Walk.mp4",
+  "mode": "post-release streamed verification",
+  "result": {
+    "files": 1,
+    "distinct": 1,
+    "assets": 1,
+    "downloaded": 35862665,
+    "logical_bytes": 9291825
+  }
+}

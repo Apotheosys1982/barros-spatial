@@ -1,0 +1,15 @@
+{
+  "private": true,
+  "draft": false,
+  "tag": "spatial-2026-12-20",
+  "head": "e57eb1e2dd0137e944d2b80c575d2d8bd3adffc2",
+  "url": "https://github.com/Apotheosys1982/barros-spatial/releases/tag/spatial-2026-12-20",
+  "published": "2026-12-21T05:36:59Z",
+  "id": 490720060,
+  "verified_assets": 228,
+  "unreferenced": {
+    "quarantine-219-incomplete.tar.zst": "uploaded",
+    "spatial-018.tar.zst": "starter",
+    "spatial-020.tar.zst": "starter"
+  }
+}

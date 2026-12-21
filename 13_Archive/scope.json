@@ -1,8 +1,35 @@
 {
   "order": "BS-REPOSITORY-001",
   "continues": "ALPINE-AIR-154",
-  "build": "barros",
-  "pinned": {},
+  "build": "../barros",
+  "pinned": {
+    "continuity.json": "256aabaac7d5aae46b4ec2450885d65a151374aecd2d8a93e452f3fdef987c5b",
+    "limitations.json": "fe8fa57f3f57288125190a6bcf4fd844cfd9141a440243fbff8ad525002351d0",
+    "source-audit.json": "e9faa2f907b118be6a881864b726fb80df756b3347096268b3176a98c7cd95bb",
+    "capabilities.json": "12c53a5585eb02073007c5cdfeaadd3e7aa997e5236434a268707eeb4801e1c3",
+    "productions.json": "ad651998c75028edbaeebcf0c0fbfaf9b67d92aa46d6de000c77fa5235e0fdd3",
+    "technologies.json": "f6d62c1d6bfac4d4b4f84b4ba0197639a4e1154c02ce1d0348e94986387da0cc",
+    "dependencies.json": "1a2ad49a892240abd3e63b88d77d94b161ded1f81f2f70c7094b801ba64adc61",
+    "licenses.json": "917311ae04a7d6b9cbee76172a49700c3081b9be15c3168b3e5324521b09ae4f",
+    "../AGENTS.md": "7e9d05bbc0a50e14896d79110bdaa062c868b1d7a632cc529590049c02300da0",
+    "manifest.json": "945f0716029c76ac4a344ce2e1a0568c570a2a9d66d8b9d1e1c07973cada3a46",
+    "research.json": "40e885a4f2108976512f6ac694559570759c6487498a5965618cc53be46bdd85",
+    "records.py": "de2da251bc2c2745a666b1454f21c8ca2c861b683f23c9efb9e6d074f91472b9",
+    "full-recovery.json": "2f7e63433b959e0e13f212de1707b343a708b117ea408d21cddbe8e09d574cb9",
+    "release.json": "3d88b6b9b442522101246490e920b1100a8a242f8d46eaba644666efd72b066c",
+    "restore.py": "27993d29bb48c7161a07937ef850c817cee6873270fc06e30e0f464300bc2b93",
+    "smoke-results.json": "d7d15a241b7f72d65b39e4e5d1584c03cf2ff9f97030da6066e1bada29bf72e6",
+    "qualify.sh": "58ec86fd193f3fdea7803af6accc39fbbbb629f171b72905ae94352222fd842e",
+    "heel-masters.json": "bbe4d7e636629552571d8ec5ff014d98840dc02caf9b9b654370cb0509e9493f",
+    "storage.json": "49f2c99a496eb9b4d0526c17341b1821c92f0a3c81f1814ac303c688fdf89e50",
+    "retention.json": "e38a621d790a839aaf933ac18e2480d65d9abf8cbc6ef2ee4e1216d09256f9c8",
+    "clip-test.json": "9d7ffb1b639d1acb50cf67d2e0051baa28cdcfb4bbd6238f96ca0c030e5a49ef",
+    "active-check.json": "41740af53a774fe4d1f683a543b51d9299058f992a152da09a5f8b1e185d1ce1",
+    "../barros": "a5618ba4b553a5a739de9ff05675e656468b2c1e2b89dc623364b4ff9fc7542f",
+    "check.py": "34cb25bb17bdcb947e0c7c50bd571f7761eabb6a53786926b970b2f593e3b013",
+    "../CONTRIBUTING.md": "7d0eff8e2bd841984b265569e0f1adaae5f56c081afa028627660953fcde38e3",
+    "../QUICKSTART.md": "a362d29a2f691cd7e92231b354234b1bf5a9d9a3d3d5e170c43460026f655fff"
+  },
   "inventory": [
     "Repository.1",
     "Repository.2",
@@ -18,11 +45,17 @@
       "Section": "BS-REPOSITORY-001",
       "OriginalInstruction": "Baseline, history and scope",
       "AssignedResponsibility": "BARROS Spatial",
-      "ImplementationLocation": [],
-      "ImplementationStatus": "In progress",
-      "VerificationStatus": "Pending",
-      "EvidencePath": [],
-      "OutstandingWork": "Baseline, history and scope",
+      "ImplementationLocation": [
+        "continuity.json",
+        "limitations.json"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "continuity.json",
+        "limitations.json"
+      ],
+      "OutstandingWork": "",
       "BlockerWhereApplicable": ""
     },
     {
@@ -30,11 +63,27 @@
       "Section": "BS-REPOSITORY-001",
       "OriginalInstruction": "Private source and agent knowledge",
       "AssignedResponsibility": "BARROS Spatial",
-      "ImplementationLocation": [],
-      "ImplementationStatus": "In progress",
-      "VerificationStatus": "Pending",
-      "EvidencePath": [],
-      "OutstandingWork": "Private source and agent knowledge",
+      "ImplementationLocation": [
+        "source-audit.json",
+        "capabilities.json",
+        "productions.json",
+        "technologies.json",
+        "dependencies.json",
+        "licenses.json",
+        "../AGENTS.md"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "source-audit.json",
+        "capabilities.json",
+        "productions.json",
+        "technologies.json",
+        "dependencies.json",
+        "licenses.json",
+        "../AGENTS.md"
+      ],
+      "OutstandingWork": "",
       "BlockerWhereApplicable": ""
     },
     {
@@ -42,11 +91,19 @@
       "Section": "BS-REPOSITORY-001",
       "OriginalInstruction": "Asset vault and research retrieval",
       "AssignedResponsibility": "BARROS Spatial",
-      "ImplementationLocation": [],
-      "ImplementationStatus": "In progress",
-      "VerificationStatus": "Pending",
-      "EvidencePath": [],
-      "OutstandingWork": "Asset vault and research retrieval",
+      "ImplementationLocation": [
+        "manifest.json",
+        "research.json",
+        "records.py"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "manifest.json",
+        "research.json",
+        "records.py"
+      ],
+      "OutstandingWork": "",
       "BlockerWhereApplicable": ""
     },
     {
@@ -54,11 +111,19 @@
       "Section": "BS-REPOSITORY-001",
       "OriginalInstruction": "Verified private release and SHA-256",
       "AssignedResponsibility": "BARROS Spatial",
-      "ImplementationLocation": [],
-      "ImplementationStatus": "In progress",
-      "VerificationStatus": "Pending",
-      "EvidencePath": [],
-      "OutstandingWork": "Verified private release and SHA-256",
+      "ImplementationLocation": [
+        "full-recovery.json",
+        "release.json",
+        "restore.py"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "full-recovery.json",
+        "release.json",
+        "restore.py"
+      ],
+      "OutstandingWork": "",
       "BlockerWhereApplicable": ""
     },
     {
@@ -66,23 +131,41 @@
       "Section": "BS-REPOSITORY-001",
       "OriginalInstruction": "Independent reconstruction and tests",
       "AssignedResponsibility": "BARROS Spatial",
-      "ImplementationLocation": [],
-      "ImplementationStatus": "In progress",
+      "ImplementationLocation": [
+        "smoke-results.json",
+        "qualify.sh",
+        "heel-masters.json"
+      ],
+      "ImplementationStatus": "Partial",
       "VerificationStatus": "Pending",
-      "EvidencePath": [],
-      "OutstandingWork": "Independent reconstruction and tests",
-      "BlockerWhereApplicable": ""
+      "EvidencePath": [
+        "smoke-results.json",
+        "qualify.sh",
+        "heel-masters.json"
+      ],
+      "OutstandingWork": "Rebuild and test on an authorized separate host using qualify.sh.",
+      "BlockerWhereApplicable": "No external build volume or verified no-cost remote runner available."
     },
     {
       "RequirementId": "Repository.6",
       "Section": "BS-REPOSITORY-001",
       "OriginalInstruction": "Gated local storage recovery",
       "AssignedResponsibility": "BARROS Spatial",
-      "ImplementationLocation": [],
-      "ImplementationStatus": "In progress",
-      "VerificationStatus": "Pending",
-      "EvidencePath": [],
-      "OutstandingWork": "Gated local storage recovery",
+      "ImplementationLocation": [
+        "storage.json",
+        "retention.json",
+        "clip-test.json",
+        "active-check.json"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "storage.json",
+        "retention.json",
+        "clip-test.json",
+        "active-check.json"
+      ],
+      "OutstandingWork": "",
       "BlockerWhereApplicable": ""
     },
     {
@@ -90,12 +173,22 @@
       "Section": "BS-REPOSITORY-001",
       "OriginalInstruction": "Maintenance and capacity reporting",
       "AssignedResponsibility": "BARROS Spatial",
-      "ImplementationLocation": [],
-      "ImplementationStatus": "In progress",
-      "VerificationStatus": "Pending",
-      "EvidencePath": [],
-      "OutstandingWork": "Maintenance and capacity reporting",
-      "BlockerWhereApplicable": ""
+      "ImplementationLocation": [
+        "../barros",
+        "check.py",
+        "../CONTRIBUTING.md",
+        "../QUICKSTART.md"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Partial",
+      "EvidencePath": [
+        "../barros",
+        "check.py",
+        "../CONTRIBUTING.md",
+        "../QUICKSTART.md"
+      ],
+      "OutstandingWork": "Confirm account-level capacity before any metered storage or CI use.",
+      "BlockerWhereApplicable": "Billing visibility unavailable for this identity. No metered operations requested."
     }
   ]
 }

@@ -47,7 +47,7 @@
   ],
   "scope_approval": "Direct user instruction and expanded capture removal authorization",
   "release_authorization": "Private GitHub only",
-  "state": "in_progress",
+  "state": "verification_pending",
   "history": [
     {
       "timestamp": "2026-12-21T05:28:12.586569+00:00",
@@ -70,6 +70,18 @@
         {
           "path": "13_Archive/continuity.json",
           "sha256": "256aabaac7d5aae46b4ec2450885d65a151374aecd2d8a93e452f3fdef987c5b"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-21T05:37:29.145780+00:00",
+      "from": "in_progress",
+      "to": "verification_pending",
+      "reason": "Private release and bytes checked. External rebuild remains pending.",
+      "evidence": [
+        {
+          "path": "13_Archive/full-recovery.json",
+          "sha256": "2f7e63433b959e0e13f212de1707b343a708b117ea408d21cddbe8e09d574cb9"
         }
       ]
     }
