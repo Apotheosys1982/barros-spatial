@@ -1,0 +1,18 @@
+{
+  "utc": "2026-12-21T05:29:11.597426+00:00",
+  "private": true,
+  "sha": "67e7c4e7133397d4c7ba6e971fb926a5bce31429",
+  "tree": "d4c4659942246090aee2e46bb5397c7fe816984b",
+  "matched_blob_paths_and_modes": 10603,
+  "refs": {
+    "refs/heads/dev/mf-alp-013-dual-athlete": "65a23448cdeed432fbdee1c3aa55229e200fef59",
+    "refs/heads/history/local-main": "65a23448cdeed432fbdee1c3aa55229e200fef59",
+    "refs/heads/main": "67e7c4e7133397d4c7ba6e971fb926a5bce31429",
+    "refs/tags/characterforge-v0.1.0": "b663f37ab4c26d8b6b00d01e1e4ef1521f0aa1e4",
+    "refs/tags/characterforge-v0.2.0": "65a23448cdeed432fbdee1c3aa55229e200fef59",
+    "refs/tags/motionforge-v0.1.0-rc.1": "c304fcf8a4404f1c50804b1a4440d1fc23544d59",
+    "refs/tags/motionforge-v0.1.0-rc.2": "bcc6924a835339114cc48832a37e82c04c044cf6",
+    "refs/tags/v1.0.0": "2b7f849c386e1b95d35f8718bacc9a8e6d3d18d9",
+    "refs/tags/worldshell-v0.1.0-rc.1": "a2b16e5f8ef7001d828fba54c666d330d53c54d0"
+  }
+}

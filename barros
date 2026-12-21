@@ -23,6 +23,7 @@ cli.add_argument('--profile',choices=['production','development','research','min
 cli.add_argument('--to',type=P,help='New destination on the recovery host')
 cli.add_argument('--workspace',type=P,help='Previously hydrated directory')
 cli.add_argument('--install',action='store_true',help='Allow npm ci in a hydrated build workspace')
+cli.add_argument('--recordings',action='store_true',help='Only offloaded captures, optionally under one prefix')
 cli.add_argument('--all',action='store_true',help='Explicit full archive selection')
 cli.add_argument('--plan',action='store_true',help='Show requirements without downloading')
 args=cli.parse_args()
@@ -44,7 +45,7 @@ if c=='archive':
  print('Private archive inventory • no upload or deletion')
  print(json.dumps(read('full-recovery'),indent=2) if (D/'full-recovery.json').exists() else 'Migration not yet sealed')
  print('See CONTRIBUTING.md for controlled archival.');sys.exit()
-if args.profile=='minimal':
+if c in ('hydrate','verify') and args.profile=='minimal':
  print('Minimal profile is the canonical Git checkout. No asset download.');sys.exit()
 m=manifest()
 cf='04_Engines/CapabilityForge/'
@@ -57,6 +58,11 @@ def subset(paths):
  def keep(k):return any(k==p or k.startswith(p+'/') for p in paths)
  return {**m,'files':{k:v for k,v in m['files'].items() if keep(k)},'dirs':[k for k in m['dirs'] if keep(k)],'links':{k:v for k,v in m['links'].items() if keep(k)}}
 def choose():
+ if args.recordings:
+  if key or args.all:fail('Use --recordings with an optional --prefix only')
+  paths={a['path'] for a in read('retention')['removed'] if a['path'].lower().endswith(('.mp4','.webm','.mov'))}
+  prefix=(args.prefix or '').rstrip('/')
+  return {**m,'files':{k:v for k,v in m['files'].items() if k in paths and (not prefix or k==prefix or k.startswith(prefix+'/'))},'links':{},'dirs':[]}
  if args.all and (key or args.prefix):fail('Choose one target')
  if args.all:return m
  if args.prefix:
@@ -69,7 +75,7 @@ def choose():
  if args.profile=='production':return subset([entry['production']])
  if key=='alpine':
   roots=[al+'/'+r for r in ('lab','src','assets','web','README.md')]+[cf+n+'/local/sim.mjs' for n in ('Heel-Grabs-153','Trick-Pad-151','Trick-Pad-152')]
-  roots += [runtime+'/package.json',runtime+'/package-lock.json','04_Engines/ReplayForge','04_Engines/MotionForge/FinishForge']
+  roots += [runtime+'/package.json',runtime+'/package-lock.json','04_Engines/ReplayForge','04_Engines/MotionForge/FinishForge','04_Engines/GameAudioForge/Alpine/chords.mp3','04_Engines/GameAudioForge/Alpine/pulse.mp3']
   roots += [k for k in m['files'] if k.startswith('04_Engines/MotionForge/') and k.count('/')==2]
   i=al+'/node_modules'
   while i in m['links']:
@@ -84,6 +90,7 @@ def build():
  if path==ROOT or path.is_relative_to(ROOT) or not (path/'.barros-recovered.json').is_file():fail('Require a separate recovered workspace')
  meta=json.loads((path/'.barros-recovered.json').read_text())
  if meta['project']!=key or meta['profile']!='development':fail('Wrong profile')
+ if meta.get('manifest_sha256')!=read('full-recovery')['manifest_sha256']:fail('Different snapshot')
  recipe={'alpine':(runtime,al,['src/sim.mjs','src/build.mjs','src/continuity.mjs','src/heels-test.mjs','src/pad-test.mjs','src/overlap.mjs']),'aether':(zen,zen,['compile.js']),'salt-hall':(world,light,['build.mjs']),'frontier-ground':(world,world,['tools/build.mjs']),'motionforge':(world,world,['tools/build.mjs','tools/motion-qa.mjs'])}
  if key not in recipe:fail('Manual project workflow. Read its preserved README before installing anything.')
  dep,work,steps=recipe[key]
@@ -98,6 +105,7 @@ def build():
  return
 if c=='build':build();sys.exit()
 if c=='asset':
+ if key or args.recordings:fail('Use asset with an optional exact --prefix')
  from records import records
  for item in records(m,args.prefix or ''):print(json.dumps(item,ensure_ascii=False))
  sys.exit()
@@ -125,5 +133,5 @@ else:path=None
 if sys.version_info<(3,14):fail('Python 3.14 or newer required for streamed Zstandard')
 import restore
 result=restore.restore(data,path)
-if path:(path/'.barros-recovered.json').write_text(json.dumps(dict(project=key,profile=args.profile,prefix=args.prefix,report=result)))
+if path:(path/'.barros-recovered.json').write_text(json.dumps(dict(project=key,profile=args.profile,prefix=args.prefix,report=result,manifest_sha256=read('full-recovery')['manifest_sha256'])))
 print(json.dumps(result))

@@ -33,7 +33,7 @@ def fetch(item):
             if attempt==5:raise RuntimeError('Cannot fetch '+item['name']+' ('+type(e).__name__+')') from None
             time.sleep(3+attempt*4)
 def safe(k):
-    if not k or k.startswith('/') or '..' in k.split('/') or '.git' in k.split('/'):raise ValueError('Unsafe name')
+    if not k or any(t.lower() in ('','.','..','.git') for t in k.split('/')):raise ValueError('Unsafe name')
     return Path(k)
 def restore(index,dest=None,prefix='',fetcher=fetch):
     files,links,dirs=index['files'],index['links'],index['dirs']

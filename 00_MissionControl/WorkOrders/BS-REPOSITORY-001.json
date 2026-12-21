@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "BS-REPOSITORY-001",
+  "revision": "1.0.0",
+  "issuing_authority": "John Barros, BS-REPOSITORY-001 and subsequent cleanup directions",
+  "assigned_engine": "CapabilityForge",
+  "objective": "Preserve private Spatial sources, history, operational knowledge and verified asset recovery while reducing local storage.",
+  "authorized_scope": [
+    "Recover existing sources before creating the private GitHub destination",
+    "Stream scoped, reviewed Spatial assets to private releases",
+    "Remove approved browser caches, Blender installer, redundant desktop exports and verified standalone captures"
+  ],
+  "required_inputs": [
+    "Existing engineering lab, project milestones, user work order and qualified development inventories"
+  ],
+  "source_authority": [
+    "13_Archive/continuity.json",
+    "AGENTS.md"
+  ],
+  "dependencies": [
+    "VerificationForge",
+    "BlackBox",
+    "AssetForge"
+  ],
+  "implementation_stages": [
+    "Inventory and review",
+    "Preserve Git history and assets",
+    "Compare remote bytes",
+    "Remove only approved outputs",
+    "Qualify recovery independently"
+  ],
+  "resource_constraints": [
+    "No purchased services, Git LFS, extra reconstruction credits, public disclosure, full local duplicate, system swap modification or recovery repository removal."
+  ],
+  "acceptance_criteria": [
+    "Source and history available in a private repository",
+    "Archived paths and digests agree after retrieval",
+    "Independent builds and regression checks",
+    "Measured storage delta and exact local receipts"
+  ],
+  "deliverables": [
+    "Private canonical repository, private vault, searchable catalogs, CLI, storage and verification receipts"
+  ],
+  "verification_procedures": [
+    "13_Archive/README.md",
+    "13_Archive/qualify.sh"
+  ],
+  "scope_approval": "Direct user instruction and expanded capture removal authorization",
+  "release_authorization": "Private GitHub only",
+  "state": "in_progress",
+  "history": [
+    {
+      "timestamp": "2026-12-21T05:28:12.586569+00:00",
+      "from": "draft",
+      "to": "authorized",
+      "reason": "Direct instructions recorded retrospectively",
+      "evidence": [
+        {
+          "path": "CONTRIBUTING.md",
+          "sha256": "7d0eff8e2bd841984b265569e0f1adaae5f56c081afa028627660953fcde38e3"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-21T05:28:12.587051+00:00",
+      "from": "authorized",
+      "to": "in_progress",
+      "reason": "Spatial source inventory recovered and private migration underway",
+      "evidence": [
+        {
+          "path": "13_Archive/continuity.json",
+          "sha256": "256aabaac7d5aae46b4ec2450885d65a151374aecd2d8a93e452f3fdef987c5b"
+        }
+      ]
+    }
+  ]
+}

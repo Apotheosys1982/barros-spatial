@@ -1,0 +1,3317 @@
+{
+  "authorization": "Operator authorized cache and installer removal, redundant desktop exports, then standalone recordings including prior walkthroughs. No other cleanup authorized.",
+  "recovery": "Use barros hydrate --prefix with the recorded path or --recordings. Look up each part in manifest.json for the exact release asset ID and compressed SHA-256. All project files compared to downloaded content before unlink. Workspace aliases are relative to the project parent.",
+  "removed": [
+    {
+      "path": "04_Engines/CapabilityForge/BlenderForge/local/blender-4.5.18-macos-arm64.dmg",
+      "size": 311549057,
+      "sha256": "b3d17097e7ae8550183897d4a7455cabb96cfb4dfe9c377d7a9085d23c6cf507",
+      "parts": [
+        "spatial-008.tar.zst",
+        "spatial-009.tar.zst",
+        "spatial-010.tar.zst",
+        "spatial-011.tar.zst"
+      ],
+      "category": "installer",
+      "impact": "Blender stays installed. Restore disk image for BlenderForge installer checksum qualification.",
+      "kept": null,
+      "verified": true,
+      "utc": "2026-12-21T05:17:18Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-002/local/A-matched.mp4",
+      "size": 5718979,
+      "sha256": "2c65de621be487f14a204e92dc1e5b7e91e3f2839a52016f575d2b74643b2247",
+      "parts": [
+        "spatial-027.tar.zst"
+      ],
+      "category": "render clip",
+      "impact": "Re-renderable gameplay capture intermediate. Restore before re-encoding historical comparisons. No app or proof directory modified.",
+      "kept": null,
+      "verified": true,
+      "utc": "2026-12-21T05:18:14Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-002/local/B-matched.mp4",
+      "size": 5645313,
+      "sha256": "7c680d8575922ec4dba23d7934e1e48dc71793d8a024f4640a57bc8c4f7dbda5",
+      "parts": [
+        "spatial-027.tar.zst",
+        "spatial-028.tar.zst"
+      ],
+      "category": "render clip",
+      "impact": "Re-renderable gameplay capture intermediate. Restore before re-encoding historical comparisons. No app or proof directory modified.",
+      "kept": null,
+      "verified": true,
+      "utc": "2026-12-21T05:18:14Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-002/local/C-matched.mp4",
+      "size": 5697543,
+      "sha256": "cb16178938d0ea7fec9e67bfa5e667b195227403746c90e5e63e35b5d1707666",
+      "parts": [
+        "spatial-028.tar.zst"
+      ],
+      "category": "render clip",
+      "impact": "Re-renderable gameplay capture intermediate. Restore before re-encoding historical comparisons. No app or proof directory modified.",
+      "kept": null,
+      "verified": true,
+      "utc": "2026-12-21T05:18:14Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-002/local/D-matched.mp4",
+      "size": 5662338,
+      "sha256": "569e1aac57def8f144dd4231576bc7941a4ca171e0a52a82ce7a40eeee08eab9",
+      "parts": [
+        "spatial-028.tar.zst"
+      ],
+      "category": "render clip",
+      "impact": "Re-renderable gameplay capture intermediate. Restore before re-encoding historical comparisons. No app or proof directory modified.",
+      "kept": null,
+      "verified": true,
+      "utc": "2026-12-21T05:18:14Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-003/local/ride.mp4",
+      "size": 86446341,
+      "sha256": "163c164463784226cc410dfc94cac103f18ef663fb820d8e422442b4183e8f56",
+      "parts": [
+        "spatial-031.tar.zst",
+        "spatial-032.tar.zst"
+      ],
+      "category": "render clip",
+      "impact": "Re-renderable gameplay capture intermediate. Restore before re-encoding historical comparisons. No app or proof directory modified.",
+      "kept": null,
+      "verified": true,
+      "utc": "2026-12-21T05:18:14Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-004/local/ride.mp4",
+      "size": 98438788,
+      "sha256": "5758b0950c37d36ad4f718ec9c83113c31d6a5c13b3d4ca5c8325b9a3ffeb590",
+      "parts": [
+        "spatial-041.tar.zst",
+        "spatial-042.tar.zst"
+      ],
+      "category": "render clip",
+      "impact": "Re-renderable gameplay capture intermediate. Restore before re-encoding historical comparisons. No app or proof directory modified.",
+      "kept": null,
+      "verified": true,
+      "utc": "2026-12-21T05:18:14Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-005/local/ride.mp4",
+      "size": 98266016,
+      "sha256": "e49fc4c86f3cb6b98d5a424953e57619bc4fc9ce0f34bd23b778c3fd4a7bba09",
+      "parts": [
+        "spatial-043.tar.zst",
+        "spatial-044.tar.zst"
+      ],
+      "category": "render clip",
+      "impact": "Re-renderable gameplay capture intermediate. Restore before re-encoding historical comparisons. No app or proof directory modified.",
+      "kept": null,
+      "verified": true,
+      "utc": "2026-12-21T05:18:15Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-006/local/first.mp4",
+      "size": 107886222,
+      "sha256": "f46593acdd96735fee62e07938a09edc1e7153bb2380f199e13eb5da2199470c",
+      "parts": [
+        "spatial-046.tar.zst",
+        "spatial-047.tar.zst"
+      ],
+      "category": "render clip",
+      "impact": "Re-renderable gameplay capture intermediate. Restore before re-encoding historical comparisons. No app or proof directory modified.",
+      "kept": null,
+      "verified": true,
+      "utc": "2026-12-21T05:18:15Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-006/local/ride.mp4",
+      "size": 109677202,
+      "sha256": "1f7826f0665fea15cc3e316927b5c6fcd2713b0086430b18e068379d04babb12",
+      "parts": [
+        "spatial-047.tar.zst",
+        "spatial-048.tar.zst"
+      ],
+      "category": "render clip",
+      "impact": "Re-renderable gameplay capture intermediate. Restore before re-encoding historical comparisons. No app or proof directory modified.",
+      "kept": null,
+      "verified": true,
+      "utc": "2026-12-21T05:18:15Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-007/local/rush.mp4",
+      "size": 19500392,
+      "sha256": "545a9190c85e726b0405a39eb33e4b8e3075c3cb1515ebab7f2c4cb3fa681d1d",
+      "parts": [
+        "spatial-051.tar.zst",
+        "spatial-052.tar.zst"
+      ],
+      "category": "render clip",
+      "impact": "Re-renderable gameplay capture intermediate. Restore before re-encoding historical comparisons. No app or proof directory modified.",
+      "kept": null,
+      "verified": true,
+      "utc": "2026-12-21T05:18:15Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-008/local/base.mp4",
+      "size": 30651979,
+      "sha256": "2a5a45723fd89a3184a94b6e35a5b1699038ee2f5860f12a2fdcd9755aa04b34",
+      "parts": [
+        "spatial-054.tar.zst",
+        "spatial-055.tar.zst"
+      ],
+      "category": "render clip",
+      "impact": "Re-renderable gameplay capture intermediate. Restore before re-encoding historical comparisons. No app or proof directory modified.",
+      "kept": null,
+      "verified": true,
+      "utc": "2026-12-21T05:18:15Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-008/local/triple.mp4",
+      "size": 30671094,
+      "sha256": "6dd1ea57ee6553b3f4d5d55a39b7a19e536340e70266fc322f78c4910b67a0a3",
+      "parts": [
+        "spatial-058.tar.zst"
+      ],
+      "category": "render clip",
+      "impact": "Re-renderable gameplay capture intermediate. Restore before re-encoding historical comparisons. No app or proof directory modified.",
+      "kept": null,
+      "verified": true,
+      "utc": "2026-12-21T05:18:15Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-008/local/volume.mp4",
+      "size": 30644980,
+      "sha256": "c28af0f0032ac12bd358fb4e2f6e9c31c039608aabafc7c1d6981b5b7eb8bff9",
+      "parts": [
+        "spatial-058.tar.zst",
+        "spatial-059.tar.zst"
+      ],
+      "category": "render clip",
+      "impact": "Re-renderable gameplay capture intermediate. Restore before re-encoding historical comparisons. No app or proof directory modified.",
+      "kept": null,
+      "verified": true,
+      "utc": "2026-12-21T05:18:16Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-010/local/After.mp4",
+      "size": 1501207,
+      "sha256": "0ede13adc09c1473b50fcdd180cf7667af744a838e1c0629d1331443310f8da7",
+      "parts": [
+        "spatial-067.tar.zst"
+      ],
+      "category": "render clip",
+      "impact": "Re-renderable gameplay capture intermediate. Restore before re-encoding historical comparisons. No app or proof directory modified.",
+      "kept": null,
+      "verified": true,
+      "utc": "2026-12-21T05:18:16Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-010/local/Before.mp4",
+      "size": 1490761,
+      "sha256": "0d0cce7d5dee5594aecdd2784aebaf3a87de57edba67c4ed23bed6748edc7b8f",
+      "parts": [
+        "spatial-067.tar.zst"
+      ],
+      "category": "render clip",
+      "impact": "Re-renderable gameplay capture intermediate. Restore before re-encoding historical comparisons. No app or proof directory modified.",
+      "kept": null,
+      "verified": true,
+      "utc": "2026-12-21T05:18:16Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-010/local/Run.mp4",
+      "size": 154204984,
+      "sha256": "1029eb5cdc83190d7940253ce9bb8284817ac7cc80a4f65ad30b205fe4d34c90",
+      "parts": [
+        "spatial-068.tar.zst",
+        "spatial-069.tar.zst"
+      ],
+      "category": "render clip",
+      "impact": "Re-renderable gameplay capture intermediate. Restore before re-encoding historical comparisons. No app or proof directory modified.",
+      "kept": null,
+      "verified": true,
+      "utc": "2026-12-21T05:18:16Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-011/local/Run.mp4",
+      "size": 154156814,
+      "sha256": "c86c7040dbf6bca7adc2bee37f35af5579a230ac3a35d57aed4d67e1a04f8acb",
+      "parts": [
+        "spatial-078.tar.zst",
+        "spatial-079.tar.zst"
+      ],
+      "category": "render clip",
+      "impact": "Re-renderable gameplay capture intermediate. Restore before re-encoding historical comparisons. No app or proof directory modified.",
+      "kept": null,
+      "verified": true,
+      "utc": "2026-12-21T05:18:16Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-013/local/female.mp4",
+      "size": 71140999,
+      "sha256": "7e6fc602ed9af6fc01da87a376933af9c814fcc243bc96a97706b8e9e246707a",
+      "parts": [
+        "spatial-091.tar.zst",
+        "spatial-092.tar.zst"
+      ],
+      "category": "render clip",
+      "impact": "Re-renderable gameplay capture intermediate. Restore before re-encoding historical comparisons. No app or proof directory modified.",
+      "kept": null,
+      "verified": true,
+      "utc": "2026-12-21T05:18:16Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-013/local/male.mp4",
+      "size": 69903835,
+      "sha256": "88abc0ef2ac303af7ab66319dd893d88b4c3544edce7fb8dd7a6f981dc9ba3d3",
+      "parts": [
+        "spatial-092.tar.zst",
+        "spatial-093.tar.zst"
+      ],
+      "category": "render clip",
+      "impact": "Re-renderable gameplay capture intermediate. Restore before re-encoding historical comparisons. No app or proof directory modified.",
+      "kept": null,
+      "verified": true,
+      "utc": "2026-12-21T05:18:17Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-013/local/run.mp4",
+      "size": 120937303,
+      "sha256": "4288dd0ce1250b87d84ae1d367c04dead671fa3f0155a0c316600af9a0459848",
+      "parts": [
+        "spatial-093.tar.zst",
+        "spatial-094.tar.zst"
+      ],
+      "category": "render clip",
+      "impact": "Re-renderable gameplay capture intermediate. Restore before re-encoding historical comparisons. No app or proof directory modified.",
+      "kept": null,
+      "verified": true,
+      "utc": "2026-12-21T05:18:17Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-014/local/Expert.mp4",
+      "size": 253035426,
+      "sha256": "3275879810e71946fe76e0d7b5ec6e42d3a7278531ef4673960bd06f163f3ba3",
+      "parts": [
+        "spatial-097.tar.zst",
+        "spatial-098.tar.zst",
+        "spatial-099.tar.zst",
+        "spatial-100.tar.zst"
+      ],
+      "category": "render clip",
+      "impact": "Re-renderable gameplay capture intermediate. Restore before re-encoding historical comparisons. No app or proof directory modified.",
+      "kept": null,
+      "verified": true,
+      "utc": "2026-12-21T05:18:17Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-021/local/Big-Air.mp4",
+      "size": 32578610,
+      "sha256": "b117eb6fb5ef2c077f30b011499e000c8dc1e3bbc26d9d461e77694cd201935c",
+      "parts": [
+        "spatial-109.tar.zst"
+      ],
+      "category": "render clip",
+      "impact": "Re-renderable gameplay capture intermediate. Restore before re-encoding historical comparisons. No app or proof directory modified.",
+      "kept": null,
+      "verified": true,
+      "utc": "2026-12-21T05:19:31Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Downloads/ALPINE-Big-Air.mp4",
+      "size": 32917481,
+      "sha256": "7a46db611da73e6bf1d77afe5509c1b3c566998ae6669202dd364883e3fa0231",
+      "parts": [
+        "spatial-109.tar.zst",
+        "spatial-110.tar.zst"
+      ],
+      "category": "download clip",
+      "impact": "Redundant standalone delivery. Identical project copy retained. Restore archived path for historical export comparisons.",
+      "verified": true,
+      "utc": "2026-12-21T05:19:31Z",
+      "action": "approved",
+      "kept_at_first_check": "04_Engines/CapabilityForge/MF-ALP-021/proof/ALPINE-Big-Air.mp4"
+    },
+    {
+      "path": "14_Recovery/Downloads/ALPINE-Expert.mp4",
+      "size": 47868596,
+      "sha256": "4a0fe1195dba4c7ebae24c3a66fca7114020be3c0a5fea96da0371036b8b0fbf",
+      "parts": [
+        "spatial-100.tar.zst"
+      ],
+      "category": "download clip",
+      "impact": "Redundant standalone delivery. Identical project copy retained. Restore archived path for historical export comparisons.",
+      "verified": true,
+      "utc": "2026-12-21T05:19:32Z",
+      "action": "approved",
+      "kept_at_first_check": "04_Engines/CapabilityForge/MF-ALP-014/local/share.mp4"
+    },
+    {
+      "path": "14_Recovery/Documents/ALPINE Archive/Desktop exports — 2026-12-20/ALPINE — Component Lab.html",
+      "size": 45474163,
+      "sha256": "6801e1b43688a2dd850a106fe497fd5e46b92c05135d20280c32bbcfee16fd85",
+      "parts": [
+        "spatial-026.tar.zst"
+      ],
+      "category": "desktop export",
+      "impact": "Redundant standalone delivery. Identical project copy retained. Restore archived path for historical export comparisons.",
+      "kept": "04_Engines/CapabilityForge/MF-ALP-002/lab/ALPINE.html",
+      "verified": true,
+      "utc": "2026-12-21T05:22:59Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Documents/ALPINE Archive/Desktop exports — 2026-12-20/ALPINE — MeshForge Test.html",
+      "size": 4356044,
+      "sha256": "8f7f42da5575b5557f21188feab3c56ef259bf6fd2d1d4b44017a96ce63346a8",
+      "parts": [
+        "spatial-131.tar.zst"
+      ],
+      "category": "desktop export",
+      "impact": "Redundant standalone delivery. Identical project copy retained. Restore archived path for historical export comparisons.",
+      "kept": "04_Engines/CapabilityForge/MeshForge/trial/ALPINE.html",
+      "verified": true,
+      "utc": "2026-12-21T05:22:59Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Documents/ALPINE Archive/Desktop exports — 2026-12-20/ALPINE — Movement Lab.html",
+      "size": 5070104,
+      "sha256": "a6fb1d2e856a760c7b5f258baf0560020d54ac826dce8e3a62f42ec5c1e15584",
+      "parts": [
+        "spatial-148.tar.zst"
+      ],
+      "category": "desktop export",
+      "impact": "Redundant standalone delivery. Identical project copy retained. Restore archived path for historical export comparisons.",
+      "kept": "04_Engines/PerceptualForge/ALPINE/ALPINE.html",
+      "verified": true,
+      "utc": "2026-12-21T05:22:59Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Documents/ALPINE Archive/Desktop exports — 2026-12-20/ALPINE — Timberline.html",
+      "size": 47990637,
+      "sha256": "940e56f84190963c52d0a806f836b7934998eff60fb19b5cc4f173bf95c2d56a",
+      "parts": [
+        "spatial-030.tar.zst"
+      ],
+      "category": "desktop export",
+      "impact": "Redundant standalone delivery. Identical project copy retained. Restore archived path for historical export comparisons.",
+      "kept": "04_Engines/CapabilityForge/MF-ALP-003/lab/ALPINE.html",
+      "verified": true,
+      "utc": "2026-12-21T05:22:59Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Documents/ALPINE Archive/Desktop exports — 2026-12-20/ALPINE-Cinema.html",
+      "size": 48703122,
+      "sha256": "62ff64cb21f6d60bfeb70c7d09b61bc762011aab47f8cc3ac7c8acb5244eb27b",
+      "parts": [
+        "spatial-050.tar.zst",
+        "spatial-051.tar.zst"
+      ],
+      "category": "desktop export",
+      "impact": "Redundant standalone delivery. Identical project copy retained. Restore archived path for historical export comparisons.",
+      "kept": "04_Engines/CapabilityForge/MF-ALP-007/lab/ALPINE.html",
+      "verified": true,
+      "utc": "2026-12-21T05:23:00Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Documents/ALPINE Archive/Desktop exports — 2026-12-20/ALPINE-Identity.html",
+      "size": 82231571,
+      "sha256": "6e89ce9f8c59950d38f83790dd0278d166807128db89893cf9ff0aafeb80f94e",
+      "parts": [
+        "spatial-076.tar.zst"
+      ],
+      "category": "desktop export",
+      "impact": "Redundant standalone delivery. Identical project copy retained. Restore archived path for historical export comparisons.",
+      "kept": "04_Engines/CapabilityForge/MF-ALP-011/lab/ALPINE.html",
+      "verified": true,
+      "utc": "2026-12-21T05:23:00Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Documents/ALPINE Archive/Desktop exports — 2026-12-20/ALPINE-Kestrel.html",
+      "size": 48035549,
+      "sha256": "9f40793faa8508a349492cdbc668d90d1e603722dfcacd398b1f88783584b1da",
+      "parts": [
+        "spatial-038.tar.zst"
+      ],
+      "category": "desktop export",
+      "impact": "Redundant standalone delivery. Identical project copy retained. Restore archived path for historical export comparisons.",
+      "kept": "04_Engines/CapabilityForge/MF-ALP-004/lab/ALPINE.html",
+      "verified": true,
+      "utc": "2026-12-21T05:23:00Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Documents/ALPINE Archive/Desktop exports — 2026-12-20/ALPINE-Kestrel05.html",
+      "size": 48036933,
+      "sha256": "e9f6d3c65421ce07711ca9c6268ba1563d1733f6b54568d628424983062b845a",
+      "parts": [
+        "spatial-042.tar.zst"
+      ],
+      "category": "desktop export",
+      "impact": "Redundant standalone delivery. Identical project copy retained. Restore archived path for historical export comparisons.",
+      "kept": "04_Engines/CapabilityForge/MF-ALP-005/lab/ALPINE.html",
+      "verified": true,
+      "utc": "2026-12-21T05:23:00Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Documents/ALPINE Archive/Desktop exports — 2026-12-20/ALPINE-PoseAtlas.html",
+      "size": 82225582,
+      "sha256": "2289e7137962ebb111bd735243ca4823b1691c876d1e26102c5af40023781342",
+      "parts": [
+        "spatial-066.tar.zst",
+        "spatial-067.tar.zst"
+      ],
+      "category": "desktop export",
+      "impact": "Redundant standalone delivery. Identical project copy retained. Restore archived path for historical export comparisons.",
+      "kept": "04_Engines/CapabilityForge/MF-ALP-010/lab/ALPINE.html",
+      "verified": true,
+      "utc": "2026-12-21T05:23:00Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Documents/ALPINE Archive/Desktop exports — 2026-12-20/ALPINE-Recovery.jpg",
+      "size": 211735,
+      "sha256": "f33ab34e6dc8468eff8326de369b7aa1390ef35bc35016a37c52445eed987d18",
+      "parts": [
+        "spatial-074.tar.zst"
+      ],
+      "category": "desktop export",
+      "impact": "Redundant standalone delivery. Identical project copy retained. Restore archived path for historical export comparisons.",
+      "kept": "04_Engines/CapabilityForge/MF-ALP-010/proof/Recovery.jpg",
+      "verified": true,
+      "utc": "2026-12-21T05:23:00Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Documents/ALPINE Archive/Desktop exports — 2026-12-20/ALPINE-Switchback.html",
+      "size": 48044944,
+      "sha256": "53dedc84e1d2f197e51b1d82a20b7d715380f52582fd171cbb68ab5f58587f30",
+      "parts": [
+        "spatial-044.tar.zst",
+        "spatial-045.tar.zst"
+      ],
+      "category": "desktop export",
+      "impact": "Redundant standalone delivery. Identical project copy retained. Restore archived path for historical export comparisons.",
+      "kept": "04_Engines/CapabilityForge/MF-ALP-006/lab/ALPINE.html",
+      "verified": true,
+      "utc": "2026-12-21T05:23:01Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Documents/ALPINE Archive/Desktop exports — 2026-12-20/ALPINE-Weddle-Lab.html",
+      "size": 87776101,
+      "sha256": "ac7669d53ab71fb5438622fbe7611ecc22aa242e2771df10c4be4a595f383ee5",
+      "parts": [
+        "spatial-053.tar.zst",
+        "spatial-054.tar.zst"
+      ],
+      "category": "desktop export",
+      "impact": "Redundant standalone delivery. Identical project copy retained. Restore archived path for historical export comparisons.",
+      "kept": "04_Engines/CapabilityForge/MF-ALP-008/lab/ALPINE.html",
+      "verified": true,
+      "utc": "2026-12-21T05:23:01Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Documents/ALPINE Archive/Desktop exports — 2026-12-20/ALPINE-Weddle-Three.glb",
+      "size": 7308476,
+      "sha256": "11d7272923e20336f091357edce8ff414d29d56ccc51367c8917d3e3a118c7e4",
+      "parts": [
+        "spatial-057.tar.zst"
+      ],
+      "category": "desktop export",
+      "impact": "Redundant standalone delivery. Identical project copy retained. Restore archived path for historical export comparisons.",
+      "kept": "04_Engines/CapabilityForge/MF-ALP-008/local/small/triple.glb",
+      "verified": true,
+      "utc": "2026-12-21T05:23:01Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Documents/ALPINE Archive/Desktop exports — 2026-12-20/ALPINE-Weddle.png",
+      "size": 1805971,
+      "sha256": "ccbec6d1314bd848bb0aba54f0ceb4852cb6a51553fa24413aacc34c7238b325",
+      "parts": [
+        "spatial-053.tar.zst"
+      ],
+      "category": "desktop export",
+      "impact": "Redundant standalone delivery. Identical project copy retained. Restore archived path for historical export comparisons.",
+      "kept": "04_Engines/CapabilityForge/MF-ALP-008/art/Weddle.png",
+      "verified": true,
+      "utc": "2026-12-21T05:23:01Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Documents/ALPINE Archive/Desktop exports — 2026-12-20/Supernova - Crops.zip",
+      "size": 1220905,
+      "sha256": "ae86525b2d6640ca6986df036d3532b09c24f73a5f06ee7fed5c07c06ffc5b0e",
+      "parts": [
+        "spatial-138.tar.zst"
+      ],
+      "category": "desktop export",
+      "impact": "Redundant standalone delivery. Identical project copy retained. Restore archived path for historical export comparisons.",
+      "kept": "04_Engines/CapabilityForge/MeshForge-V0.4/references/Supernova - Crops.zip",
+      "verified": true,
+      "utc": "2026-12-21T05:23:01Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Documents/ALPINE Archive/Desktop exports — 2026-12-20/Supernova — Compare Models.html",
+      "size": 6632394,
+      "sha256": "78c5fa44a8d10a28f001de4abd7d7d66924333ab1302c2dc8914f41187be0e43",
+      "parts": [
+        "spatial-113.tar.zst"
+      ],
+      "category": "desktop export",
+      "impact": "Redundant standalone delivery. Identical project copy retained. Restore archived path for historical export comparisons.",
+      "kept": "04_Engines/CapabilityForge/MeshForge/Supernova.html",
+      "verified": true,
+      "utc": "2026-12-21T05:23:01Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/Avalanche-Crown/proof/Avalanche-Crown.mp4",
+      "size": 249362271,
+      "sha256": "47539612c68047cd89c4eb4ce3d420823c4d8b482a756d3ed966c993249fac48",
+      "parts": [
+        "spatial-003.tar.zst",
+        "spatial-004.tar.zst",
+        "spatial-005.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:01Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/Avalanche-Crown/proof/Carve-female.mp4",
+      "size": 11497835,
+      "sha256": "a4180c6ceba3dc4dafc6994f332aed0c27e70d522f41122458705d870c615990",
+      "parts": [
+        "spatial-005.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:01Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/Avalanche-Crown/proof/Carve-male.mp4",
+      "size": 11150958,
+      "sha256": "66b8ec5181927e904b118f85ad89246571789ca55d4bcc1caf1a7a0293267e78",
+      "parts": [
+        "spatial-005.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:01Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/Avalanche-Crown/proof/Crown-Drop.mp4",
+      "size": 24990186,
+      "sha256": "8e678b3346f0c74b797e391771f55608e9bb249b870cb55137beab41e2956d0f",
+      "parts": [
+        "spatial-005.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:01Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/Avalanche-Crown/proof/Finish-Comparison.mp4",
+      "size": 19243310,
+      "sha256": "b4b0bedd10955e6476cb8fc93a12900708dc5bf275f9fdc2ccba04099da93ed1",
+      "parts": [
+        "spatial-005.tar.zst",
+        "spatial-006.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:01Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/EI/hyper/demo.mp4",
+      "size": 937355,
+      "sha256": "030bda01240d95c21b9b0ad4568aabc445380071a3b02893772c0297ceac14ca",
+      "parts": [
+        "spatial-014.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:01Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/Heel-Grabs-153/proof/ALPINE-153.mp4",
+      "size": 15853693,
+      "sha256": "73ccb681bc6f1b1912378c34461c6f7758c84358c77814d142562b79bd4d2beb",
+      "parts": [
+        "spatial-015.tar.zst",
+        "spatial-016.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:02Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-002/lab/proof/Four-riders.mp4",
+      "size": 19020838,
+      "sha256": "7dec2bd9278ba5f53a7c0626644c1aa84ac3104b018a2e4f131f3e609118fd97",
+      "parts": [
+        "spatial-027.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:02Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-002/lab/proof/Movement.mp4",
+      "size": 36436200,
+      "sha256": "c57a1b5519f5d25c341e5de4508cc20d6e276c029f95ee7a400766c1fc6f1e55",
+      "parts": [
+        "spatial-027.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:02Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-003/lab/proof/Movement.mp4",
+      "size": 87075474,
+      "sha256": "a163f3e9904b8f24c4d40dfbf99dfebe5e79189a0041fc7c325c88f7540ac14f",
+      "parts": [
+        "spatial-030.tar.zst",
+        "spatial-031.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:02Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-003/proof/Jump.mp4",
+      "size": 6272137,
+      "sha256": "e150cf26ce01730b5c53af59f11a74c29d36be6bfa73c6cdfba3882ac8f5c790",
+      "parts": [
+        "spatial-034.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:02Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-003/proof/Timberline.mp4",
+      "size": 35950066,
+      "sha256": "d75a3788a7483e909a7de838a47bda8cc14b0f03464d95d5e9072c27501e821c",
+      "parts": [
+        "spatial-034.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:02Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-004/lab/proof/Movement.mp4",
+      "size": 98975061,
+      "sha256": "96405888c8801f84e75540542ad57500d91f3d0b26e4a6acbc2a62b04e4e76a0",
+      "parts": [
+        "spatial-038.tar.zst",
+        "spatial-039.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:02Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-004/local/pre-crest-fix/Air.mp4",
+      "size": 9960400,
+      "sha256": "f8a30e1b1a8f31a09965fb0599639ccd0727d156d9f10e717d1fdc0f2d12f969",
+      "parts": [
+        "spatial-040.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:02Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-004/local/pre-crest-fix/Kestrel.mp4",
+      "size": 6727389,
+      "sha256": "87b236383d64887e33895db6e1ab443d6469e150c5dfecb901ddd0f2ec296ce9",
+      "parts": [
+        "spatial-040.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:03Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-004/local/pre-crest-fix/Movement.mp4",
+      "size": 98800963,
+      "sha256": "d7878770262917dfaec8f62c679addda25f50c8b6804295b3401d0a9e4938d3a",
+      "parts": [
+        "spatial-040.tar.zst",
+        "spatial-041.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:03Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-004/proof/Air.mp4",
+      "size": 5281956,
+      "sha256": "26bb30c60818039138a6cd330ad632122425a963e4eb6b14b4e3ee102c361a68",
+      "parts": [
+        "spatial-042.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:03Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-004/proof/Kestrel.mp4",
+      "size": 6751020,
+      "sha256": "c1aa594511831ca8a149a15f8e2a86125cc044c36cafc2b8fd9ae8dc6972d192",
+      "parts": [
+        "spatial-042.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:03Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-005/lab/proof/Movement.mp4",
+      "size": 98800960,
+      "sha256": "480dd0c26d9e7bfb805ba41343cc720cb703a68d46a93232bf46d1430008510f",
+      "parts": [
+        "spatial-042.tar.zst",
+        "spatial-043.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:03Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-005/proof/Air.mp4",
+      "size": 6760143,
+      "sha256": "95db1dec88d796cec427b762d6955b1db4180f4bbbbe64aceb6d940e952ce4e8",
+      "parts": [
+        "spatial-044.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:03Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-005/proof/Grabs.mp4",
+      "size": 5457544,
+      "sha256": "9992e0f9e4a1f959c3c64ed0ddfa272e24ba227f2fd21b4024117a81ea0ff1e9",
+      "parts": [
+        "spatial-044.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:03Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-005/proof/Kestrel.mp4",
+      "size": 6733952,
+      "sha256": "64abe4458f0baf97f33ec10ee8030c829f928913d74ce6022cfffe84219860bf",
+      "parts": [
+        "spatial-044.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:04Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-006/lab/proof/Movement.mp4",
+      "size": 110233593,
+      "sha256": "2a4dfdc265a52e62584b5a1c26ddc5a47047f81efdd8b3f46d8089e5e88999b0",
+      "parts": [
+        "spatial-045.tar.zst",
+        "spatial-046.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:04Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-006/proof/ALPINE-Grabs.mp4",
+      "size": 5457544,
+      "sha256": "9992e0f9e4a1f959c3c64ed0ddfa272e24ba227f2fd21b4024117a81ea0ff1e9",
+      "parts": [
+        "spatial-044.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:04Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-006/proof/Switchback.mp4",
+      "size": 8128211,
+      "sha256": "0ee1999732b1edc42f07f77b34b572da755ff2d56cd3695b7dd18c24485c1ddb",
+      "parts": [
+        "spatial-048.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:04Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-007/proof/ALPINE-Cinema-Phone.mp4",
+      "size": 7771664,
+      "sha256": "37a939aa5f47546051d28eca2c1dc180066778c05cd8a4303cd505dbcc16871a",
+      "parts": [
+        "spatial-052.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:04Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-007/proof/ALPINE-Cinema.mp4",
+      "size": 20104447,
+      "sha256": "005b253c004dc4240979318c8fbed924fd1783505fed6b53fe7d3af203c7e640",
+      "parts": [
+        "spatial-052.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:04Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-008/proof/Weddle-Comparison.mp4",
+      "size": 8224048,
+      "sha256": "f007dd57e3dbba101a3f93d01a534cec0ab19a07a144d3826c5d065489bdb427",
+      "parts": [
+        "spatial-060.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:04Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-008/proof/Weddle-Phone.mp4",
+      "size": 9767491,
+      "sha256": "eb4fc189f32f577465e0a0d60f3f5bfcfffc1c1c9b28459922884bbe1f84f008",
+      "parts": [
+        "spatial-060.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:04Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-010/proof/PoseAtlas-Phone.mp4",
+      "size": 25813791,
+      "sha256": "d1bc1b8bb745b78cbd864304434eb49c21147c1d5e3884d2392c57bc8864cd6d",
+      "parts": [
+        "spatial-073.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:05Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-010/proof/PoseAtlas.mp4",
+      "size": 155035168,
+      "sha256": "3377db6e4ec63dc536780ae7488b8f94f4b1c7b491c8edea85f7d715c629e3a0",
+      "parts": [
+        "spatial-073.tar.zst",
+        "spatial-074.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:05Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-010/proof/Recovery.mp4",
+      "size": 7628315,
+      "sha256": "664b1765e241aefde8b45b8a512b9d841bc428726dceceb03382aa4d3db3c6fe",
+      "parts": [
+        "spatial-074.tar.zst",
+        "spatial-075.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:05Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-010/proof/Right-Wrist.mp4",
+      "size": 2896030,
+      "sha256": "06ec0a709dfb49989cb029c6533544b799200b0808354323ea30733fa1f8d406",
+      "parts": [
+        "spatial-075.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:05Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-011/proof/Compare.mp4",
+      "size": 61854611,
+      "sha256": "ec59850500b99fd979a68a7f9f0cb3e3c6d6da4839dc3ed967befb83dd25e04c",
+      "parts": [
+        "spatial-081.tar.zst",
+        "spatial-082.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:05Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-011/proof/PoseAtlas-Phone.mp4",
+      "size": 25721064,
+      "sha256": "3f4c87cb2df2a2a70e1486cb8cad4c3c8160906b9796369083a1961b6ad92bea",
+      "parts": [
+        "spatial-082.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:05Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-011/proof/PoseAtlas.mp4",
+      "size": 154986912,
+      "sha256": "1b82b4a695dacbe3221760670b8d3baca82caa8e5898d3b2fbdfa9711a69d721",
+      "parts": [
+        "spatial-082.tar.zst",
+        "spatial-083.tar.zst",
+        "spatial-084.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:05Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-013/proof/ALPINE-Flips.mp4",
+      "size": 114543188,
+      "sha256": "76efb881b69508f4ece948a58f1e68d6a9274ebce2fcdefb10de73205e1bc7b8",
+      "parts": [
+        "spatial-094.tar.zst",
+        "spatial-095.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:06Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-013/proof/ALPINE-Versus.mp4",
+      "size": 121697349,
+      "sha256": "8aadc7b008439a33333da37383f0e097f59b2483ccf4cdbecc018f820d776c30",
+      "parts": [
+        "spatial-095.tar.zst",
+        "spatial-096.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:06Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-014/local/share.mp4",
+      "size": 47868596,
+      "sha256": "4a0fe1195dba4c7ebae24c3a66fca7114020be3c0a5fea96da0371036b8b0fbf",
+      "parts": [
+        "spatial-100.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:06Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-014/proof/ALPINE-Expert.mp4",
+      "size": 254517149,
+      "sha256": "b4c5c737118d0167e36a026ca88c734d978e44ac3addb069e7761b84290489a9",
+      "parts": [
+        "spatial-100.tar.zst",
+        "spatial-101.tar.zst",
+        "spatial-102.tar.zst",
+        "spatial-103.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:06Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-021/proof/ALPINE-Big-Air.mp4",
+      "size": 32917481,
+      "sha256": "7a46db611da73e6bf1d77afe5509c1b3c566998ae6669202dd364883e3fa0231",
+      "parts": [
+        "spatial-109.tar.zst",
+        "spatial-110.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:07Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MeshForge/trial/proof/Movement.mp4",
+      "size": 36133232,
+      "sha256": "fac678abb4f0530803b0f9154aab0bc7551770c197e7ccc28b57f964523d8ff7",
+      "parts": [
+        "spatial-131.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:07Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/Frontier-Performance/Frontier-15min.mp4",
+      "size": 76565126,
+      "sha256": "f7bdd98d99f22e0fbb10f1d7792ac369c55831899fc45b0b2ff33efb4a4b8b10",
+      "parts": [
+        "spatial-141.tar.zst",
+        "spatial-142.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:07Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/Frontier-Recreation/Frontier-Ground.mp4",
+      "size": 25796704,
+      "sha256": "829fd517f85be7261924b896c662496bf0a3b5d32799bcfcf54ee74291f77257",
+      "parts": [
+        "spatial-143.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:07Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/Frontier-Recreation/evidence/raw/first.mp4",
+      "size": 25492943,
+      "sha256": "6bcfb47bb94881b0bb818749aa4d25826cbc7b23070f14b4dfa16b08f4ab2c63",
+      "parts": [
+        "spatial-143.tar.zst",
+        "spatial-144.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:07Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/Frontier-Recreation/evidence/raw/page@17f0fcf7d902638e75fe14412578151a.webm",
+      "size": 18763428,
+      "sha256": "f3f1e08cc922b2be672807556dadd6a13c8d7c45fe3ef11c273e56d150e65134",
+      "parts": [
+        "spatial-144.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:07Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/Frontier-Recreation/evidence/raw/page@6afca1d5055473668c204bf9b6d612cc.webm",
+      "size": 18932138,
+      "sha256": "79cbc2e59258aebb6f54773d87d272bcf61c2457a99b7becab736c4edc09cd93",
+      "parts": [
+        "spatial-144.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:08Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/LightForge/ink/evidence/acceptance/walk.mp4",
+      "size": 7476379,
+      "sha256": "919eb5203df5b37c71a9c0c09f8fc442e174c21d1ec5e109a9f7f3fe97d91d16",
+      "parts": [
+        "spatial-146.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:08Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/LightForge/qa/walk.mp4",
+      "size": 3293449,
+      "sha256": "8dda0fccc609e6a9ebd7fbc3f57de645373bbeed15d131417c2bf0fcbaf70d8d",
+      "parts": [
+        "spatial-146.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:08Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/MotionForge/Inventory-001/local/MotionForge-Walk.mp4",
+      "size": 9291825,
+      "sha256": "8ade25726891642ba7ad060dd7a9e5f26c90ecbf1c2d1cfe2eb6351d988d3c0a",
+      "parts": [
+        "spatial-147.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:08Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/PerceptualForge/ALPINE/history/A-study/proof/Movement.mp4",
+      "size": 30562718,
+      "sha256": "f853578abdc9f5e6208c8acc41990f6c1e496387178482d60736d3402360e72d",
+      "parts": [
+        "spatial-148.tar.zst",
+        "spatial-149.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:08Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/PerceptualForge/ALPINE/history/skin-02/proof/Movement.mp4",
+      "size": 36498921,
+      "sha256": "94dd4ba3c6822b4d9760d5b1a876e980b1eaff0151aefa96602052cb5ec15342",
+      "parts": [
+        "spatial-149.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:08Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/PerceptualForge/ALPINE/proof/Movement.mp4",
+      "size": 36658500,
+      "sha256": "91cdb5d4bde08947111dfd1f8ddd67e681b688e80d186451f5dd7bfec13f476f",
+      "parts": [
+        "spatial-149.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:08Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/PocketForge/evidence/Journey.mp4",
+      "size": 77629086,
+      "sha256": "92d5297e09917442208381043fa7abaf13827edb1f5ce96d473088aa769b0292",
+      "parts": [
+        "spatial-151.tar.zst",
+        "spatial-152.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:08Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/PocketForge/evidence/Workshop.mp4",
+      "size": 8583897,
+      "sha256": "c0ed4d1ef06f259579cb71c741f2f1fef427252df590aa1e1eaec7a899d16799",
+      "parts": [
+        "spatial-152.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:09Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/PocketForge-Grove/evidence/Lanternwood-combos.mp4",
+      "size": 4572564,
+      "sha256": "7ee03c05610111c478018272eeeb9287fdc5263e872f0968a48e26207b0fd47d",
+      "parts": [
+        "spatial-153.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:09Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/RenderForge/Aether/Aether.mp4",
+      "size": 22578708,
+      "sha256": "387dd7595da090690de0344222e61ef617d154443741169541a7391f0a0f8f02",
+      "parts": [
+        "spatial-153.tar.zst",
+        "spatial-154.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:09Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/RenderForge/Aether/Walk.mp4",
+      "size": 12305095,
+      "sha256": "c778e0b4707480fd51bec8444f7187bf4be7f1b4bc2647ed3d561d7c1025473d",
+      "parts": [
+        "spatial-154.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:09Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/RenderForge/Ascendant/Walk.mp4",
+      "size": 40744412,
+      "sha256": "955f00c1f21d4487321b4e4cbcf9bdce8513a54966edeccf6bdbfcaf04df57f7",
+      "parts": [
+        "spatial-159.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:09Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Documents/ALPINE Archive/Desktop exports — 2026-12-20/ALPINE — Component Ride.mp4",
+      "size": 36436200,
+      "sha256": "c57a1b5519f5d25c341e5de4508cc20d6e276c029f95ee7a400766c1fc6f1e55",
+      "parts": [
+        "spatial-027.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:09Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Documents/ALPINE Archive/Desktop exports — 2026-12-20/ALPINE — Jump Slow Motion.mp4",
+      "size": 6272137,
+      "sha256": "e150cf26ce01730b5c53af59f11a74c29d36be6bfa73c6cdfba3882ac8f5c790",
+      "parts": [
+        "spatial-034.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:09Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Documents/ALPINE Archive/Desktop exports — 2026-12-20/ALPINE — Timberline.mp4",
+      "size": 35950066,
+      "sha256": "d75a3788a7483e909a7de838a47bda8cc14b0f03464d95d5e9072c27501e821c",
+      "parts": [
+        "spatial-034.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:09Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Documents/ALPINE Archive/Desktop exports — 2026-12-20/ALPINE-Air.mp4",
+      "size": 5281956,
+      "sha256": "26bb30c60818039138a6cd330ad632122425a963e4eb6b14b4e3ee102c361a68",
+      "parts": [
+        "spatial-042.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:10Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Documents/ALPINE Archive/Desktop exports — 2026-12-20/ALPINE-Cinema-Phone.mp4",
+      "size": 7771664,
+      "sha256": "37a939aa5f47546051d28eca2c1dc180066778c05cd8a4303cd505dbcc16871a",
+      "parts": [
+        "spatial-052.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:10Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Documents/ALPINE Archive/Desktop exports — 2026-12-20/ALPINE-Cinema.mp4",
+      "size": 20104447,
+      "sha256": "005b253c004dc4240979318c8fbed924fd1783505fed6b53fe7d3af203c7e640",
+      "parts": [
+        "spatial-052.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:10Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Documents/ALPINE Archive/Desktop exports — 2026-12-20/ALPINE-Grabs.mp4",
+      "size": 5457544,
+      "sha256": "9992e0f9e4a1f959c3c64ed0ddfa272e24ba227f2fd21b4024117a81ea0ff1e9",
+      "parts": [
+        "spatial-044.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:10Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Documents/ALPINE Archive/Desktop exports — 2026-12-20/ALPINE-Identity-Compare.mp4",
+      "size": 61854611,
+      "sha256": "ec59850500b99fd979a68a7f9f0cb3e3c6d6da4839dc3ed967befb83dd25e04c",
+      "parts": [
+        "spatial-081.tar.zst",
+        "spatial-082.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:10Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Documents/ALPINE Archive/Desktop exports — 2026-12-20/ALPINE-Identity.mp4",
+      "size": 25721064,
+      "sha256": "3f4c87cb2df2a2a70e1486cb8cad4c3c8160906b9796369083a1961b6ad92bea",
+      "parts": [
+        "spatial-082.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:10Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Documents/ALPINE Archive/Desktop exports — 2026-12-20/ALPINE-Kestrel.mp4",
+      "size": 6751020,
+      "sha256": "c1aa594511831ca8a149a15f8e2a86125cc044c36cafc2b8fd9ae8dc6972d192",
+      "parts": [
+        "spatial-042.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:10Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Documents/ALPINE Archive/Desktop exports — 2026-12-20/ALPINE-Kestrel05.mp4",
+      "size": 6733952,
+      "sha256": "64abe4458f0baf97f33ec10ee8030c829f928913d74ce6022cfffe84219860bf",
+      "parts": [
+        "spatial-044.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:10Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Documents/ALPINE Archive/Desktop exports — 2026-12-20/ALPINE-PoseAtlas-Phone.mp4",
+      "size": 25813791,
+      "sha256": "d1bc1b8bb745b78cbd864304434eb49c21147c1d5e3884d2392c57bc8864cd6d",
+      "parts": [
+        "spatial-073.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:11Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Documents/ALPINE Archive/Desktop exports — 2026-12-20/ALPINE-PoseAtlas.mp4",
+      "size": 155035168,
+      "sha256": "3377db6e4ec63dc536780ae7488b8f94f4b1c7b491c8edea85f7d715c629e3a0",
+      "parts": [
+        "spatial-073.tar.zst",
+        "spatial-074.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:11Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Documents/ALPINE Archive/Desktop exports — 2026-12-20/ALPINE-Recovery.mp4",
+      "size": 7628315,
+      "sha256": "664b1765e241aefde8b45b8a512b9d841bc428726dceceb03382aa4d3db3c6fe",
+      "parts": [
+        "spatial-074.tar.zst",
+        "spatial-075.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:11Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Documents/ALPINE Archive/Desktop exports — 2026-12-20/ALPINE-Right-Wrist.mp4",
+      "size": 2896030,
+      "sha256": "06ec0a709dfb49989cb029c6533544b799200b0808354323ea30733fa1f8d406",
+      "parts": [
+        "spatial-075.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:11Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Documents/ALPINE Archive/Desktop exports — 2026-12-20/ALPINE-Switchback.mp4",
+      "size": 8128211,
+      "sha256": "0ee1999732b1edc42f07f77b34b572da755ff2d56cd3695b7dd18c24485c1ddb",
+      "parts": [
+        "spatial-048.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:11Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Documents/ALPINE Archive/Desktop exports — 2026-12-20/ALPINE-Weddle-Comparison.mp4",
+      "size": 8224048,
+      "sha256": "f007dd57e3dbba101a3f93d01a534cec0ab19a07a144d3826c5d065489bdb427",
+      "parts": [
+        "spatial-060.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:11Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Documents/ALPINE Archive/Desktop exports — 2026-12-20/ALPINE-Weddle-Phone.mp4",
+      "size": 9767491,
+      "sha256": "eb4fc189f32f577465e0a0d60f3f5bfcfffc1c1c9b28459922884bbe1f84f008",
+      "parts": [
+        "spatial-060.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:11Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Downloads/ALPINE - Avalanche Crown 1.5.0/proof/Avalanche-Crown.mp4",
+      "size": 249362271,
+      "sha256": "47539612c68047cd89c4eb4ce3d420823c4d8b482a756d3ed966c993249fac48",
+      "parts": [
+        "spatial-003.tar.zst",
+        "spatial-004.tar.zst",
+        "spatial-005.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:12Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Downloads/ALPINE - Avalanche Crown 1.5.0/proof/Carve-female.mp4",
+      "size": 11497835,
+      "sha256": "a4180c6ceba3dc4dafc6994f332aed0c27e70d522f41122458705d870c615990",
+      "parts": [
+        "spatial-005.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:12Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Downloads/ALPINE - Avalanche Crown 1.5.0/proof/Carve-male.mp4",
+      "size": 11150958,
+      "sha256": "66b8ec5181927e904b118f85ad89246571789ca55d4bcc1caf1a7a0293267e78",
+      "parts": [
+        "spatial-005.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:12Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Downloads/ALPINE - Avalanche Crown 1.5.0/proof/Crown-Drop.mp4",
+      "size": 24990186,
+      "sha256": "8e678b3346f0c74b797e391771f55608e9bb249b870cb55137beab41e2956d0f",
+      "parts": [
+        "spatial-005.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:12Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Downloads/ALPINE - Avalanche Crown 1.5.0/proof/Finish-Comparison.mp4",
+      "size": 19243310,
+      "sha256": "b4b0bedd10955e6476cb8fc93a12900708dc5bf275f9fdc2ccba04099da93ed1",
+      "parts": [
+        "spatial-005.tar.zst",
+        "spatial-006.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:12Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Downloads/MotionForge-Walk.mp4",
+      "size": 9291825,
+      "sha256": "8ade25726891642ba7ad060dd7a9e5f26c90ecbf1c2d1cfe2eb6351d988d3c0a",
+      "parts": [
+        "spatial-147.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:25:12Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/RenderForge/Atelier/Walk.mp4",
+      "size": 31808410,
+      "sha256": "d5ce438a079b16c22d7cd674885f0ab4fd6d8dad96da5e372c270ca2eb18d289",
+      "parts": [
+        "spatial-163.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:31:01Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/RenderForge/AtelierStudy/Walk.mp4",
+      "size": 31804228,
+      "sha256": "ad6f000b589ac4e69f6caec37f488c1318322a02516f45f685272cd16e4bc87c",
+      "parts": [
+        "spatial-164.tar.zst",
+        "spatial-165.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:31:01Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/RenderForge/AtelierStudy/evidence/Glazing.mp4",
+      "size": 5897953,
+      "sha256": "2ede751c4714c15ba932c1c87b2b456f055a966c54e0d26a81f6174fcbb6d858",
+      "parts": [
+        "spatial-165.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:31:02Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/RenderForge/Ceiling/Walk.mp4",
+      "size": 35784819,
+      "sha256": "3f6a99ad761d6d8eef3451adaf3abced27dcf4090a6865469c07cab2376a0833",
+      "parts": [
+        "spatial-168.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:31:02Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/RenderForge/Ceiling/textile/solstice/approach.mp4",
+      "size": 2169127,
+      "sha256": "04276b23397e69c65697b4b3639e6587a98a2cb98d109207bfe0db3102fc1cb6",
+      "parts": [
+        "spatial-171.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:31:02Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/RenderForge/Meridian/Passage.mp4",
+      "size": 9113374,
+      "sha256": "1bdef09afdd8475bdb86b1f3b02d44e45037b438323ac0325a8fc7f85160f854",
+      "parts": [
+        "spatial-173.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:31:02Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/RenderForge/Meridian/Walk.mp4",
+      "size": 32032899,
+      "sha256": "6e2efe283be7ced7d1e09728667f55b9057db470d47941becb4ef32d8e88dd2d",
+      "parts": [
+        "spatial-173.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:31:02Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/RenderForge/Photo/Walk.mp4",
+      "size": 35987072,
+      "sha256": "53aed2ec5fe412c047a06bb1b20842bb3910fb3b72410b77825a11cfc025552b",
+      "parts": [
+        "spatial-176.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:31:02Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/RenderForge/Radiance/Walk.mp4",
+      "size": 25869834,
+      "sha256": "8cf3b1298ba94830ebbce2d44113de24d70470e0846fa2c977fca7c8b54b85a9",
+      "parts": [
+        "spatial-178.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:31:02Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/RenderForge/Solace/Walk.mp4",
+      "size": 65445087,
+      "sha256": "430ccb63d417749411f2476860f16a224d0131a4f46cec2cb81bbe580271e82e",
+      "parts": [
+        "spatial-181.tar.zst",
+        "spatial-182.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:31:03Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/RenderForge/Summit/Aether.mp4",
+      "size": 25567953,
+      "sha256": "c42fc4899158d3537e61cb8630402eaee7124d5bab4cdd5bba0187f48a2af0eb",
+      "parts": [
+        "spatial-182.tar.zst",
+        "spatial-183.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:31:03Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/RenderForge/Summit/Walk.mp4",
+      "size": 26882569,
+      "sha256": "27999409ceac20afc50ce2e6c2d701aff9d14dc6f9b45bedbd62ec1202af40fc",
+      "parts": [
+        "spatial-183.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:31:03Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/RenderForge/Summit/evidence/iteration/Walk.mp4",
+      "size": 14789593,
+      "sha256": "0be263046c0409a36d0113d7928e8b1e16d6e9462c5198d8f579663e264a69aa",
+      "parts": [
+        "spatial-183.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:31:03Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/RenderForge/V2/Walk.mp4",
+      "size": 35527612,
+      "sha256": "f78d248d7ff707540a7637e43258c7de5eba06329576eebd1b5d609e46c065b6",
+      "parts": [
+        "spatial-185.tar.zst",
+        "spatial-186.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:31:03Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/RenderForge/Whiteout/.tmp/route.mp4",
+      "size": 48728956,
+      "sha256": "c6de603ca884110b41c4b47140bfafb8a8662b4bff1c8219663deb0612014698",
+      "parts": [
+        "spatial-187.tar.zst",
+        "spatial-188.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:31:03Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/RenderForge/Whiteout/WHITEOUT.mp4",
+      "size": 49133337,
+      "sha256": "5035c09734e90767497382d8c3130a7d0097c796ce11e78b430b3ccdae7c367b",
+      "parts": [
+        "spatial-188.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:31:03Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/RenderForge/Whiteout-Arc/Motion.mp4",
+      "size": 7538312,
+      "sha256": "22baf6a3da2eddd38b462ae686f5c523a1bcdb22fe76979dabfa472af6d503c5",
+      "parts": [
+        "spatial-189.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:31:03Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/RenderForge/Whiteout-Arc/Slow.mp4",
+      "size": 12526917,
+      "sha256": "2b329cf55bd6cb8f98b2fbb74ee59a12a0cb8dd753169a6b2cd69a5eae40c9b2",
+      "parts": [
+        "spatial-189.tar.zst",
+        "spatial-190.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:31:04Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/RenderForge/Whiteout-Arc/Throw.mp4",
+      "size": 9502259,
+      "sha256": "9e67911fe8f353ba346b22e9f93c07b153556a0f81403762af38eaf737b18553",
+      "parts": [
+        "spatial-190.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:31:04Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/RenderForge/Whiteout-Ashera/Motion.mp4",
+      "size": 7562016,
+      "sha256": "e1e46157074d975ad97f8860075721ec584e86643306f34f55e30e8dc1c0e621",
+      "parts": [
+        "spatial-192.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:31:04Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/RenderForge/Whiteout-Ashera/Slow.mp4",
+      "size": 12554217,
+      "sha256": "1785778171bb88200ab1147aa40768e2952773c14711ea82af5469926c313780",
+      "parts": [
+        "spatial-192.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:31:04Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/RenderForge/Whiteout-Ashera/Throw.mp4",
+      "size": 3175793,
+      "sha256": "4b629dcc1b14fc0222c3ff0a2cf840dd5cc016c74a2100bf3f74473073532e80",
+      "parts": [
+        "spatial-192.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:31:04Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/RenderForge/Whiteout-Beyond/Campaign.mp4",
+      "size": 97772132,
+      "sha256": "e1b92e0d3095cbcd4935648fe3e850d25b89d77aca9ebfa58fadae71820d21b2",
+      "parts": [
+        "spatial-193.tar.zst",
+        "spatial-194.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:31:04Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/RenderForge/Whiteout-Flow/Motion.mp4",
+      "size": 7527677,
+      "sha256": "648967a2dfb1d878be9490ddd7dd3ca4f10e8a14b74d0ce840493d2e1e6e73c6",
+      "parts": [
+        "spatial-196.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:31:04Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/RenderForge/Whiteout-Flow/Slow.mp4",
+      "size": 12489079,
+      "sha256": "48f8539f343a2b1e36cdd9f2fbef0d2914f45267ae4cbd67118657e3ac54f154",
+      "parts": [
+        "spatial-196.tar.zst",
+        "spatial-197.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:31:05Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/RenderForge/Whiteout-Kinetic/.tmp/route.mp4",
+      "size": 49109413,
+      "sha256": "7e5ed99031755bcd6f61a69ddab0415b881d117b92d8b202095a79cd11c72af6",
+      "parts": [
+        "spatial-198.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:31:05Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/RenderForge/Whiteout-Kinetic/WHITEOUT.mp4",
+      "size": 49554745,
+      "sha256": "dab0848b7a43142675d2a40ce5c6411e5ddc16d1fa5407020474065b906c38a0",
+      "parts": [
+        "spatial-199.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:31:05Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/RenderForge/Whiteout-Kinetic/proof/Kinetic-cycle.mp4",
+      "size": 3397878,
+      "sha256": "d65b26073fe23476530ee96210c2e3e4a295f54c7104baf1197101bd1b276a8a",
+      "parts": [
+        "spatial-199.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:31:05Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/RenderForge/Whiteout-Ridge/proof/Ridge.mp4",
+      "size": 3547701,
+      "sha256": "d87759f3d97f329364d519f53bd0377d50c7c34d8784c1e39d994ae074af8efb",
+      "parts": [
+        "spatial-200.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:31:05Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/RenderForge/Whiteout-Windup/Motion.mp4",
+      "size": 7504740,
+      "sha256": "f467922d6ae656ecae01a396ee79e6787cbb0db7efaa33df03e815d8f46ae598",
+      "parts": [
+        "spatial-200.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:31:05Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/RenderForge/Whiteout-Windup/Slow.mp4",
+      "size": 12486109,
+      "sha256": "d512c020a96fe6dead1151c6f1a218c785d8a3816f150131e9144d76a95bea1f",
+      "parts": [
+        "spatial-200.tar.zst",
+        "spatial-201.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:31:05Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/RenderForge/Whiteout-Windup/Throw.mp4",
+      "size": 9605953,
+      "sha256": "dea9962f21702a8ca95a3f124c180f17d7ed65098cbf458af4a10dc612c782f6",
+      "parts": [
+        "spatial-201.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:31:05Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/RenderForge/Zenith/Walk.mp4",
+      "size": 33951075,
+      "sha256": "e0b0f3f8c81cdad29616a051fe9e7f513ebcc74667a993885b98cf63e789411e",
+      "parts": [
+        "spatial-202.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:31:06Z",
+      "action": "approved"
+    },
+    {
+      "path": "04_Engines/CapabilityForge/MF-ALP-012/local/master.mp4",
+      "size": 48712523,
+      "sha256": "c8ef4b3099afb131d0aeb6ee2bb41390c98d7d799c4935ae1483077a3073671e",
+      "parts": [
+        "spatial-085.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Generated gameplay capture from src/takes.mjs. Restore or regenerate before historic src/encode.sh. All shipped intros and posters retained.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:07Z",
+      "action": "approved"
+    },
+    {
+      "path": "09_Verification/characterforge/seated-motion.mp4",
+      "size": 356820,
+      "sha256": "8024f9a8c174739e9ae3cc4ecf8e6ddd2001bdafabd3f0ba4fb2de8cb5a3e719",
+      "parts": [
+        "spatial-208.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:07Z",
+      "action": "approved"
+    },
+    {
+      "path": "09_Verification/characterforge-advanced/advanced-motion.mp4",
+      "size": 677570,
+      "sha256": "f9dd9129b8385e65d3bcf8b59fa4cd8a2156620477d37aef90297946849ad05d",
+      "parts": [
+        "spatial-208.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:07Z",
+      "action": "approved"
+    },
+    {
+      "path": "09_Verification/motionforge/final/motionforge-worldshell.webm",
+      "size": 2346158,
+      "sha256": "4d318417dc17173c15ba1e68929dbe70150fb22fd75f241109f6000799608938",
+      "parts": [
+        "spatial-208.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:07Z",
+      "action": "approved"
+    },
+    {
+      "path": "09_Verification/motionforge/qa-01/motionforge-worldshell.webm",
+      "size": 2331866,
+      "sha256": "a0a40860d767a6e8da8598e8d9921bc9701b560202a7cbfb5569c68f8612ba94",
+      "parts": [
+        "spatial-208.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:07Z",
+      "action": "approved"
+    },
+    {
+      "path": "09_Verification/motionforge/rc2/qualification/motionforge-worldshell.webm",
+      "size": 2348273,
+      "sha256": "b89e89ae6f1d69c653dec6f9d549695ad54d6b578836c6959961be50d3504a3c",
+      "parts": [
+        "spatial-208.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:08Z",
+      "action": "approved"
+    },
+    {
+      "path": "09_Verification/motionforge/rc2/recovered/motionforge-worldshell.webm",
+      "size": 2332403,
+      "sha256": "adc3d02b3218ff626f2b71af896afc0f379ddeb0eac8d6d44269ce98b1044a48",
+      "parts": [
+        "spatial-208.tar.zst",
+        "spatial-209.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:08Z",
+      "action": "approved"
+    },
+    {
+      "path": "09_Verification/worldforge/BS-ARCH-001/walkthrough.mp4",
+      "size": 17386072,
+      "sha256": "abb1776c1caee4995f53173482651c61fc018c89ad601c49aeddadb5b0f9b97d",
+      "parts": [
+        "spatial-209.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:08Z",
+      "action": "approved"
+    },
+    {
+      "path": "09_Verification/worldforge/BS-ARCH-001/walkthrough.webm",
+      "size": 21354384,
+      "sha256": "f58fab77a4bad31900e1f834ef3ddbe88900f5c9fb6039a4da2fa7ab055c23fa",
+      "parts": [
+        "spatial-209.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:08Z",
+      "action": "approved"
+    },
+    {
+      "path": "09_Verification/worldforge/FG-FIDELITY-004/home/residence.mp4",
+      "size": 2696052,
+      "sha256": "b2a7819364c4f8b1677629db700cff5d14d8d47837a180d0b79ee8cdfaf29ff7",
+      "parts": [
+        "spatial-209.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:08Z",
+      "action": "approved"
+    },
+    {
+      "path": "09_Verification/worldforge/FG-FIDELITY-004/ride.mp4",
+      "size": 4130036,
+      "sha256": "827143384bd5e8c3f25863beb7a70690fcac3cc4e34601a1488e7cfb4356f10c",
+      "parts": [
+        "spatial-209.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:08Z",
+      "action": "approved"
+    },
+    {
+      "path": "09_Verification/worldforge/FG-FIDELITY-004/ride.webm",
+      "size": 4323327,
+      "sha256": "46be1edd5b88dad4fd7f25ad6091a083fe97d919f4df8faf610414a7ef66deae",
+      "parts": [
+        "spatial-209.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:08Z",
+      "action": "approved"
+    },
+    {
+      "path": "09_Verification/worldforge/FG-FIDELITY-004/tour/garden.mp4",
+      "size": 4074490,
+      "sha256": "bf318a2a2da58c5238a13ff11bc15927a205406ceec8b35161e0479aba2cdfd3",
+      "parts": [
+        "spatial-209.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:08Z",
+      "action": "approved"
+    },
+    {
+      "path": "09_Verification/worldforge/FG-RES-003/garden/garden.mp4",
+      "size": 4510807,
+      "sha256": "53e62dad24b3bc97c639ddf9efbd0a6feb0156960b6937a1896938ec449d6c4c",
+      "parts": [
+        "spatial-210.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:08Z",
+      "action": "approved"
+    },
+    {
+      "path": "09_Verification/worldforge/FG-RES-003/interior/walkthrough.mp4",
+      "size": 11352855,
+      "sha256": "a2ba47eaf6b1cea474c8a1db43eb575312e1e11b91ca8a92b6f83084b8705742",
+      "parts": [
+        "spatial-210.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:08Z",
+      "action": "approved"
+    },
+    {
+      "path": "09_Verification/worldforge/FG-RES-003/interior/walkthrough.webm",
+      "size": 12819450,
+      "sha256": "14cdbce566491cc32ff471ec13be857998d200fb7d3be42b3a86e9ba69a846cd",
+      "parts": [
+        "spatial-210.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:09Z",
+      "action": "approved"
+    },
+    {
+      "path": "09_Verification/worldforge/FG-RES-003/ride.mp4",
+      "size": 4753229,
+      "sha256": "bc7a5401f8d674047c363d99934d8a650f454def2338f19632aab4238bb52112",
+      "parts": [
+        "spatial-210.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:09Z",
+      "action": "approved"
+    },
+    {
+      "path": "09_Verification/worldforge/FG-RES-003/ride.webm",
+      "size": 4327176,
+      "sha256": "f74102fc6d24368d71fd661013ac3e20e4fbefc2b71e97bbce37bdfa4c5924f4",
+      "parts": [
+        "spatial-210.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:09Z",
+      "action": "approved"
+    },
+    {
+      "path": "09_Verification/worldforge/cabin/frontier-cabin-walkthrough.mp4",
+      "size": 17998942,
+      "sha256": "baef9469339e0bedb8b93189fa0fa7d72a45bee2f5c12813e6dc488f5c750e8b",
+      "parts": [
+        "spatial-210.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:09Z",
+      "action": "approved"
+    },
+    {
+      "path": "09_Verification/worldforge/cabin-and-stunts/frontier-cat-stunts.mp4",
+      "size": 5392256,
+      "sha256": "a618e922b4952512115886d9b6886d7d0b0e399edfc7fa28ded36f4002edb2d6",
+      "parts": [
+        "spatial-210.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:09Z",
+      "action": "approved"
+    },
+    {
+      "path": "09_Verification/worldforge/cat-v3/pounce.mp4",
+      "size": 2214711,
+      "sha256": "6656073224ec8baf1755ae135a42a1cb061f1aab65ec2d4f5196f7878ac5214c",
+      "parts": [
+        "spatial-210.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:09Z",
+      "action": "approved"
+    },
+    {
+      "path": "09_Verification/worldforge/game-audio/Sunpatch.mp4",
+      "size": 11570764,
+      "sha256": "eb799438a38ee56e499d1550e379b1a716addb5d490996e3d4cc9826698613aa",
+      "parts": [
+        "spatial-211.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:09Z",
+      "action": "approved"
+    },
+    {
+      "path": "09_Verification/worldforge/game-audio/gameplay.webm",
+      "size": 8566060,
+      "sha256": "1df51ba7b6f2f5b715f07340e96c57105c9a37d0f32f3a7faec3957c57ea5bb8",
+      "parts": [
+        "spatial-211.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:09Z",
+      "action": "approved"
+    },
+    {
+      "path": "09_Verification/worldforge/hunt/pounce.mp4",
+      "size": 2859203,
+      "sha256": "7c0ac8c639bc619658d4214e0649f698d8fdbef7691c2b604509e5694308efc7",
+      "parts": [
+        "spatial-211.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:09Z",
+      "action": "approved"
+    },
+    {
+      "path": "09_Verification/worldforge/modern-house/terrace-stunts.mp4",
+      "size": 5069579,
+      "sha256": "3204559d9c0581960fde848f054d0b2b0a1001e3b331e25ff1ef39a76d606810",
+      "parts": [
+        "spatial-211.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:10Z",
+      "action": "approved"
+    },
+    {
+      "path": "09_Verification/worldforge/title-drone/current-game.mp4",
+      "size": 74508424,
+      "sha256": "504d54a06d883ff9c69e359a65ced804fc42400f4961b30ec7027e2639b7cdb9",
+      "parts": [
+        "spatial-212.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:10Z",
+      "action": "approved"
+    },
+    {
+      "path": "09_Verification/worldforge/title-drone/drone-preview.mp4",
+      "size": 19137618,
+      "sha256": "f3857757c6ab84f5814132eaf51d267b7943c84a5eb58e1ead2b57937730edeb",
+      "parts": [
+        "spatial-212.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:10Z",
+      "action": "approved"
+    },
+    {
+      "path": "10_Releases/ALPINE-Supernova-1.0/04_Engines/CapabilityForge/MF-ALP-002/lab/proof/Four-riders.mp4",
+      "size": 19020838,
+      "sha256": "7dec2bd9278ba5f53a7c0626644c1aa84ac3104b018a2e4f131f3e609118fd97",
+      "parts": [
+        "spatial-027.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Offline release footage only. Restore before frozen manifest checks or playback in the historical review page.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:10Z",
+      "action": "approved"
+    },
+    {
+      "path": "10_Releases/ALPINE-Supernova-1.0/04_Engines/CapabilityForge/MF-ALP-002/lab/proof/Movement.mp4",
+      "size": 36436200,
+      "sha256": "c57a1b5519f5d25c341e5de4508cc20d6e276c029f95ee7a400766c1fc6f1e55",
+      "parts": [
+        "spatial-027.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Offline release footage only. Restore before frozen manifest checks or playback in the historical review page.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:10Z",
+      "action": "approved"
+    },
+    {
+      "path": "10_Releases/ALPINE-Supernova-1.0/04_Engines/CapabilityForge/MF-ALP-003/lab/proof/Movement.mp4",
+      "size": 87075474,
+      "sha256": "a163f3e9904b8f24c4d40dfbf99dfebe5e79189a0041fc7c325c88f7540ac14f",
+      "parts": [
+        "spatial-030.tar.zst",
+        "spatial-031.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Offline release footage only. Restore before frozen manifest checks or playback in the historical review page.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:10Z",
+      "action": "approved"
+    },
+    {
+      "path": "10_Releases/ALPINE-Supernova-1.0/04_Engines/CapabilityForge/MF-ALP-003/proof/Jump.mp4",
+      "size": 6272137,
+      "sha256": "e150cf26ce01730b5c53af59f11a74c29d36be6bfa73c6cdfba3882ac8f5c790",
+      "parts": [
+        "spatial-034.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Offline release footage only. Restore before frozen manifest checks or playback in the historical review page.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:10Z",
+      "action": "approved"
+    },
+    {
+      "path": "10_Releases/ALPINE-Supernova-1.0/04_Engines/CapabilityForge/MF-ALP-003/proof/Timberline.mp4",
+      "size": 35950066,
+      "sha256": "d75a3788a7483e909a7de838a47bda8cc14b0f03464d95d5e9072c27501e821c",
+      "parts": [
+        "spatial-034.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Offline release footage only. Restore before frozen manifest checks or playback in the historical review page.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:11Z",
+      "action": "approved"
+    },
+    {
+      "path": "10_Releases/ALPINE-Supernova-1.0/04_Engines/CapabilityForge/MF-ALP-004/lab/proof/Movement.mp4",
+      "size": 98975061,
+      "sha256": "96405888c8801f84e75540542ad57500d91f3d0b26e4a6acbc2a62b04e4e76a0",
+      "parts": [
+        "spatial-038.tar.zst",
+        "spatial-039.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Offline release footage only. Restore before frozen manifest checks or playback in the historical review page.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:11Z",
+      "action": "approved"
+    },
+    {
+      "path": "10_Releases/ALPINE-Supernova-1.0/04_Engines/CapabilityForge/MF-ALP-004/proof/Air.mp4",
+      "size": 5281956,
+      "sha256": "26bb30c60818039138a6cd330ad632122425a963e4eb6b14b4e3ee102c361a68",
+      "parts": [
+        "spatial-042.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Offline release footage only. Restore before frozen manifest checks or playback in the historical review page.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:11Z",
+      "action": "approved"
+    },
+    {
+      "path": "10_Releases/ALPINE-Supernova-1.0/04_Engines/CapabilityForge/MF-ALP-004/proof/Kestrel.mp4",
+      "size": 6751020,
+      "sha256": "c1aa594511831ca8a149a15f8e2a86125cc044c36cafc2b8fd9ae8dc6972d192",
+      "parts": [
+        "spatial-042.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Offline release footage only. Restore before frozen manifest checks or playback in the historical review page.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:11Z",
+      "action": "approved"
+    },
+    {
+      "path": "10_Releases/ALPINE-Supernova-1.0/04_Engines/CapabilityForge/MF-ALP-005/lab/proof/Movement.mp4",
+      "size": 98800960,
+      "sha256": "480dd0c26d9e7bfb805ba41343cc720cb703a68d46a93232bf46d1430008510f",
+      "parts": [
+        "spatial-042.tar.zst",
+        "spatial-043.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Offline release footage only. Restore before frozen manifest checks or playback in the historical review page.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:11Z",
+      "action": "approved"
+    },
+    {
+      "path": "10_Releases/ALPINE-Supernova-1.0/04_Engines/CapabilityForge/MF-ALP-005/proof/Air.mp4",
+      "size": 6760143,
+      "sha256": "95db1dec88d796cec427b762d6955b1db4180f4bbbbe64aceb6d940e952ce4e8",
+      "parts": [
+        "spatial-044.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Offline release footage only. Restore before frozen manifest checks or playback in the historical review page.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:11Z",
+      "action": "approved"
+    },
+    {
+      "path": "10_Releases/ALPINE-Supernova-1.0/04_Engines/CapabilityForge/MF-ALP-005/proof/Grabs.mp4",
+      "size": 5457544,
+      "sha256": "9992e0f9e4a1f959c3c64ed0ddfa272e24ba227f2fd21b4024117a81ea0ff1e9",
+      "parts": [
+        "spatial-044.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Offline release footage only. Restore before frozen manifest checks or playback in the historical review page.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:11Z",
+      "action": "approved"
+    },
+    {
+      "path": "10_Releases/ALPINE-Supernova-1.0/04_Engines/CapabilityForge/MF-ALP-005/proof/Kestrel.mp4",
+      "size": 6733952,
+      "sha256": "64abe4458f0baf97f33ec10ee8030c829f928913d74ce6022cfffe84219860bf",
+      "parts": [
+        "spatial-044.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Offline release footage only. Restore before frozen manifest checks or playback in the historical review page.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:11Z",
+      "action": "approved"
+    },
+    {
+      "path": "10_Releases/ALPINE-Supernova-1.0/04_Engines/CapabilityForge/MF-ALP-006/lab/proof/Movement.mp4",
+      "size": 110233593,
+      "sha256": "2a4dfdc265a52e62584b5a1c26ddc5a47047f81efdd8b3f46d8089e5e88999b0",
+      "parts": [
+        "spatial-045.tar.zst",
+        "spatial-046.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Offline release footage only. Restore before frozen manifest checks or playback in the historical review page.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:12Z",
+      "action": "approved"
+    },
+    {
+      "path": "10_Releases/ALPINE-Supernova-1.0/04_Engines/CapabilityForge/MF-ALP-006/proof/ALPINE-Grabs.mp4",
+      "size": 5457544,
+      "sha256": "9992e0f9e4a1f959c3c64ed0ddfa272e24ba227f2fd21b4024117a81ea0ff1e9",
+      "parts": [
+        "spatial-044.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Offline release footage only. Restore before frozen manifest checks or playback in the historical review page.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:12Z",
+      "action": "approved"
+    },
+    {
+      "path": "10_Releases/ALPINE-Supernova-1.0/04_Engines/CapabilityForge/MF-ALP-006/proof/Switchback.mp4",
+      "size": 8128211,
+      "sha256": "0ee1999732b1edc42f07f77b34b572da755ff2d56cd3695b7dd18c24485c1ddb",
+      "parts": [
+        "spatial-048.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Offline release footage only. Restore before frozen manifest checks or playback in the historical review page.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:12Z",
+      "action": "approved"
+    },
+    {
+      "path": "10_Releases/ALPINE-Supernova-1.0/04_Engines/CapabilityForge/MF-ALP-007/proof/ALPINE-Cinema-Phone.mp4",
+      "size": 7771664,
+      "sha256": "37a939aa5f47546051d28eca2c1dc180066778c05cd8a4303cd505dbcc16871a",
+      "parts": [
+        "spatial-052.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Offline release footage only. Restore before frozen manifest checks or playback in the historical review page.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:12Z",
+      "action": "approved"
+    },
+    {
+      "path": "10_Releases/ALPINE-Supernova-1.0/04_Engines/CapabilityForge/MF-ALP-007/proof/ALPINE-Cinema.mp4",
+      "size": 20104447,
+      "sha256": "005b253c004dc4240979318c8fbed924fd1783505fed6b53fe7d3af203c7e640",
+      "parts": [
+        "spatial-052.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Offline release footage only. Restore before frozen manifest checks or playback in the historical review page.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:12Z",
+      "action": "approved"
+    },
+    {
+      "path": "10_Releases/ALPINE-Supernova-1.0/04_Engines/CapabilityForge/MF-ALP-008/proof/Weddle-Comparison.mp4",
+      "size": 8224048,
+      "sha256": "f007dd57e3dbba101a3f93d01a534cec0ab19a07a144d3826c5d065489bdb427",
+      "parts": [
+        "spatial-060.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Offline release footage only. Restore before frozen manifest checks or playback in the historical review page.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:12Z",
+      "action": "approved"
+    },
+    {
+      "path": "10_Releases/ALPINE-Supernova-1.0/04_Engines/CapabilityForge/MF-ALP-008/proof/Weddle-Phone.mp4",
+      "size": 9767491,
+      "sha256": "eb4fc189f32f577465e0a0d60f3f5bfcfffc1c1c9b28459922884bbe1f84f008",
+      "parts": [
+        "spatial-060.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Offline release footage only. Restore before frozen manifest checks or playback in the historical review page.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:12Z",
+      "action": "approved"
+    },
+    {
+      "path": "10_Releases/ALPINE-Supernova-1.0/04_Engines/CapabilityForge/MF-ALP-010/proof/PoseAtlas-Phone.mp4",
+      "size": 25813791,
+      "sha256": "d1bc1b8bb745b78cbd864304434eb49c21147c1d5e3884d2392c57bc8864cd6d",
+      "parts": [
+        "spatial-073.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Offline release footage only. Restore before frozen manifest checks or playback in the historical review page.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:12Z",
+      "action": "approved"
+    },
+    {
+      "path": "10_Releases/ALPINE-Supernova-1.0/04_Engines/CapabilityForge/MF-ALP-010/proof/PoseAtlas.mp4",
+      "size": 155035168,
+      "sha256": "3377db6e4ec63dc536780ae7488b8f94f4b1c7b491c8edea85f7d715c629e3a0",
+      "parts": [
+        "spatial-073.tar.zst",
+        "spatial-074.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Offline release footage only. Restore before frozen manifest checks or playback in the historical review page.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:13Z",
+      "action": "approved"
+    },
+    {
+      "path": "10_Releases/ALPINE-Supernova-1.0/04_Engines/CapabilityForge/MF-ALP-010/proof/Recovery.mp4",
+      "size": 7628315,
+      "sha256": "664b1765e241aefde8b45b8a512b9d841bc428726dceceb03382aa4d3db3c6fe",
+      "parts": [
+        "spatial-074.tar.zst",
+        "spatial-075.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Offline release footage only. Restore before frozen manifest checks or playback in the historical review page.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:13Z",
+      "action": "approved"
+    },
+    {
+      "path": "10_Releases/ALPINE-Supernova-1.0/04_Engines/CapabilityForge/MF-ALP-010/proof/Right-Wrist.mp4",
+      "size": 2896030,
+      "sha256": "06ec0a709dfb49989cb029c6533544b799200b0808354323ea30733fa1f8d406",
+      "parts": [
+        "spatial-075.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Offline release footage only. Restore before frozen manifest checks or playback in the historical review page.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:13Z",
+      "action": "approved"
+    },
+    {
+      "path": "10_Releases/ALPINE-Supernova-1.0/04_Engines/CapabilityForge/MF-ALP-011/proof/Compare.mp4",
+      "size": 61854611,
+      "sha256": "ec59850500b99fd979a68a7f9f0cb3e3c6d6da4839dc3ed967befb83dd25e04c",
+      "parts": [
+        "spatial-081.tar.zst",
+        "spatial-082.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Offline release footage only. Restore before frozen manifest checks or playback in the historical review page.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:13Z",
+      "action": "approved"
+    },
+    {
+      "path": "10_Releases/ALPINE-Supernova-1.0/04_Engines/CapabilityForge/MF-ALP-011/proof/PoseAtlas-Phone.mp4",
+      "size": 25721064,
+      "sha256": "3f4c87cb2df2a2a70e1486cb8cad4c3c8160906b9796369083a1961b6ad92bea",
+      "parts": [
+        "spatial-082.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Offline release footage only. Restore before frozen manifest checks or playback in the historical review page.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:13Z",
+      "action": "approved"
+    },
+    {
+      "path": "10_Releases/ALPINE-Supernova-1.0/04_Engines/CapabilityForge/MF-ALP-011/proof/PoseAtlas.mp4",
+      "size": 154986912,
+      "sha256": "1b82b4a695dacbe3221760670b8d3baca82caa8e5898d3b2fbdfa9711a69d721",
+      "parts": [
+        "spatial-082.tar.zst",
+        "spatial-083.tar.zst",
+        "spatial-084.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Offline release footage only. Restore before frozen manifest checks or playback in the historical review page.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:13Z",
+      "action": "approved"
+    },
+    {
+      "path": "10_Releases/ALPINE-Supernova-1.0/04_Engines/CapabilityForge/MeshForge/trial/proof/Movement.mp4",
+      "size": 36133232,
+      "sha256": "fac678abb4f0530803b0f9154aab0bc7551770c197e7ccc28b57f964523d8ff7",
+      "parts": [
+        "spatial-131.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Offline release footage only. Restore before frozen manifest checks or playback in the historical review page.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:13Z",
+      "action": "approved"
+    },
+    {
+      "path": "10_Releases/ALPINE-Supernova-1.0/04_Engines/PerceptualForge/ALPINE/history/A-study/proof/Movement.mp4",
+      "size": 30562718,
+      "sha256": "f853578abdc9f5e6208c8acc41990f6c1e496387178482d60736d3402360e72d",
+      "parts": [
+        "spatial-148.tar.zst",
+        "spatial-149.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Offline release footage only. Restore before frozen manifest checks or playback in the historical review page.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:14Z",
+      "action": "approved"
+    },
+    {
+      "path": "10_Releases/ALPINE-Supernova-1.0/04_Engines/PerceptualForge/ALPINE/history/skin-02/proof/Movement.mp4",
+      "size": 36498921,
+      "sha256": "94dd4ba3c6822b4d9760d5b1a876e980b1eaff0151aefa96602052cb5ec15342",
+      "parts": [
+        "spatial-149.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Offline release footage only. Restore before frozen manifest checks or playback in the historical review page.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:14Z",
+      "action": "approved"
+    },
+    {
+      "path": "10_Releases/ALPINE-Supernova-1.0/04_Engines/PerceptualForge/ALPINE/proof/Movement.mp4",
+      "size": 36658500,
+      "sha256": "91cdb5d4bde08947111dfd1f8ddd67e681b688e80d186451f5dd7bfec13f476f",
+      "parts": [
+        "spatial-149.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Offline release footage only. Restore before frozen manifest checks or playback in the historical review page.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:14Z",
+      "action": "approved"
+    },
+    {
+      "path": "10_Releases/Whiteout-Kinetic/WHITEOUT.mp4",
+      "size": 49554745,
+      "sha256": "dab0848b7a43142675d2a40ce5c6411e5ddc16d1fa5407020474065b906c38a0",
+      "parts": [
+        "spatial-199.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Offline release footage only. Restore before frozen manifest checks or playback in the historical review page.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:14Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Workspace/LinkedIn-Walkthroughs/.tmp/route.mp4",
+      "size": 44576447,
+      "sha256": "c52a3ffc24c200ec37a101eac41644f28b66adb0c9b6e33ac568bd9c64e13161",
+      "parts": [
+        "supplement-001.tar.zst",
+        "supplement-002.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Spatial demonstration video. Restore for the showcase review page or timeline edit.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:14Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Workspace/LinkedIn-Walkthroughs/cinema/01-Frontier-Ground.mp4",
+      "size": 24072495,
+      "sha256": "3610ffe10234bdb15c38b4ccae22edb11267740e049a0f8b90d61310bdf4381c",
+      "parts": [
+        "supplement-002.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Spatial demonstration video. Restore for the showcase review page or timeline edit.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:14Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Workspace/LinkedIn-Walkthroughs/cinema/02-Aether-Observatory-Ascendant.mp4",
+      "size": 24604575,
+      "sha256": "4058291088915071c4e6fe2d72257290e378cd79d9225cff5c5dc81739c69054",
+      "parts": [
+        "supplement-002.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Spatial demonstration video. Restore for the showcase review page or timeline edit.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:14Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Workspace/LinkedIn-Walkthroughs/cinema/03-Solace-Arroyo.mp4",
+      "size": 31276425,
+      "sha256": "f51e9729a5717bebab5a7bc48fccc34483bb5b3de46740c55f9e65ed6e8fd5b7",
+      "parts": [
+        "supplement-002.tar.zst",
+        "supplement-003.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Spatial demonstration video. Restore for the showcase review page or timeline edit.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:14Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Workspace/LinkedIn-Walkthroughs/cinema/04-Whiteout-Beyond-the-Ridge.mp4",
+      "size": 33779080,
+      "sha256": "fcaa08bdb556ba1202f07f4b8ad6e3be6f191db774bb76bf24979da79413d519",
+      "parts": [
+        "supplement-003.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Spatial demonstration video. Restore for the showcase review page or timeline edit.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:15Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Workspace/LinkedIn-Walkthroughs/cinema/action.webm",
+      "size": 29540400,
+      "sha256": "1a5ee5d39ca38d9143f8ae37e6f5a0eb2446d3eddb005041bfa5bd807baf5334",
+      "parts": [
+        "supplement-003.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Spatial demonstration video. Restore for the showcase review page or timeline edit.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:15Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Workspace/LinkedIn-Walkthroughs/cinema/guided.mp4",
+      "size": 48845288,
+      "sha256": "b6a6b50413f181ebf966ea7f6c7fbade0585e37ecdac01c46f0150189df93e55",
+      "parts": [
+        "supplement-003.tar.zst",
+        "supplement-004.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Spatial demonstration video. Restore for the showcase review page or timeline edit.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:15Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Workspace/LinkedIn-Walkthroughs/cinema/menu0.mp4",
+      "size": 4577021,
+      "sha256": "c2f3c1129e3207f84154fbbf2f36f4c822b4f3bd69a512b34c11f4ee961207db",
+      "parts": [
+        "supplement-004.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Spatial demonstration video. Restore for the showcase review page or timeline edit.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:15Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Workspace/LinkedIn-Walkthroughs/cinema/menu1.mp4",
+      "size": 1986580,
+      "sha256": "3a813a0a7a51a3afd20038818e3ec1dbfdcaf748e6318115af93fcefd5360f77",
+      "parts": [
+        "supplement-004.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Spatial demonstration video. Restore for the showcase review page or timeline edit.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:15Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Workspace/LinkedIn-Walkthroughs/cinema/menu2.mp4",
+      "size": 784890,
+      "sha256": "92bb46591647d680c0ba94c2985774db8efb6c75568b67ce48b1532e9defe6a4",
+      "parts": [
+        "supplement-004.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Spatial demonstration video. Restore for the showcase review page or timeline edit.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:15Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Workspace/LinkedIn-Walkthroughs/cinema/menu3.mp4",
+      "size": 481865,
+      "sha256": "c5ecd63d0b942dba04e1f94847c07636431f2d24fc2b2992c398cf23b9b4e0d8",
+      "parts": [
+        "supplement-004.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Spatial demonstration video. Restore for the showcase review page or timeline edit.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:15Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Workspace/LinkedIn-Walkthroughs/cinema/portrait.webm",
+      "size": 23288764,
+      "sha256": "3830863df22515081ee0caf6fa3a2cb13124356d6df5b6634d174373f16c6ee7",
+      "parts": [
+        "supplement-004.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Spatial demonstration video. Restore for the showcase review page or timeline edit.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:15Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Workspace/LinkedIn-Walkthroughs/cinema/original/01-Frontier-Ground.mp4",
+      "size": 17480553,
+      "sha256": "057e9b8a3feba0e39bace8b7cc203856b2bbd8aa7fd0ef91bcdc1ea1d9f15805",
+      "parts": [
+        "supplement-004.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Spatial demonstration video. Restore for the showcase review page or timeline edit.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:15Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Workspace/LinkedIn-Walkthroughs/cinema/original/02-Aether-Observatory-Ascendant.mp4",
+      "size": 39729354,
+      "sha256": "f718bf215e8f9775ab1977af2d9b534a8470057df383470826628d99192a4113",
+      "parts": [
+        "supplement-004.tar.zst",
+        "supplement-005.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Spatial demonstration video. Restore for the showcase review page or timeline edit.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:16Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Workspace/LinkedIn-Walkthroughs/cinema/original/03-Solace-Arroyo.mp4",
+      "size": 79701790,
+      "sha256": "8a5ab05e16ec3892017b3685e283ccff3f54761443635a7943befa6ec5f71044",
+      "parts": [
+        "supplement-005.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Spatial demonstration video. Restore for the showcase review page or timeline edit.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:16Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Workspace/LinkedIn-Walkthroughs/cinema/original/04-Whiteout-Beyond-the-Ridge.mp4",
+      "size": 45406108,
+      "sha256": "2b4d7adfd724cf1f4683e2e15b09042f3e5c0c57d95ec1a785196d95b2d2a971",
+      "parts": [
+        "supplement-005.tar.zst",
+        "supplement-006.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Spatial demonstration video. Restore for the showcase review page or timeline edit.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:16Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Workspace/LinkedIn-Walkthroughs/review/Aether.mp4",
+      "size": 27229672,
+      "sha256": "940104377dd85d9c5af68d911a1769e0329e05cce2b6844c646794d319bc4e1c",
+      "parts": [
+        "supplement-006.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Spatial demonstration video. Restore for the showcase review page or timeline edit.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:16Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Workspace/LinkedIn-Walkthroughs/review/Walk.mp4",
+      "size": 40784785,
+      "sha256": "1d3ace4bc7f7147870f986522b3c8a18b778ed6f5e1ed85450f7aedabee91a9a",
+      "parts": [
+        "supplement-006.tar.zst",
+        "supplement-007.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Spatial demonstration video. Restore for the showcase review page or timeline edit.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:16Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Workspace/LinkedIn-Walkthroughs/review/gameplay.webm",
+      "size": 29136228,
+      "sha256": "cf1d58706f4878d5386c863b1aa23bf377589fee2ae769f75a6016ddb67ace4c",
+      "parts": [
+        "supplement-007.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Spatial demonstration video. Restore for the showcase review page or timeline edit.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:16Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Workspace/LinkedIn-Walkthroughs/review/unused/02-Solace-Solstice.mp4",
+      "size": 48144317,
+      "sha256": "f5c61da420d18c45efab9feb77fc6b1b6af0f8950a0c7ffb314025f8394e0bcb",
+      "parts": [
+        "supplement-007.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Spatial demonstration video. Restore for the showcase review page or timeline edit.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:16Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Workspace/LinkedIn-Walkthroughs/videos/01-Frontier-Ground.mp4",
+      "size": 24072495,
+      "sha256": "3610ffe10234bdb15c38b4ccae22edb11267740e049a0f8b90d61310bdf4381c",
+      "parts": [
+        "supplement-002.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Spatial demonstration video. Restore for the showcase review page or timeline edit.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:16Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Workspace/LinkedIn-Walkthroughs/videos/02-Aether-Observatory-Ascendant.mp4",
+      "size": 24604575,
+      "sha256": "4058291088915071c4e6fe2d72257290e378cd79d9225cff5c5dc81739c69054",
+      "parts": [
+        "supplement-002.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Spatial demonstration video. Restore for the showcase review page or timeline edit.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:17Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Workspace/LinkedIn-Walkthroughs/videos/03-Solace-Arroyo.mp4",
+      "size": 31276425,
+      "sha256": "f51e9729a5717bebab5a7bc48fccc34483bb5b3de46740c55f9e65ed6e8fd5b7",
+      "parts": [
+        "supplement-002.tar.zst",
+        "supplement-003.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Spatial demonstration video. Restore for the showcase review page or timeline edit.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:17Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Workspace/LinkedIn-Walkthroughs/videos/04-Whiteout-Beyond-the-Ridge.mp4",
+      "size": 33779080,
+      "sha256": "fcaa08bdb556ba1202f07f4b8ad6e3be6f191db774bb76bf24979da79413d519",
+      "parts": [
+        "supplement-003.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Spatial demonstration video. Restore for the showcase review page or timeline edit.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:17Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Documents/ALPINE Archive/Desktop exports — 2026-12-20/ALPINE-Daylight.mp4",
+      "size": 7122548,
+      "sha256": "a8eab730f8d7892d35bcd4667c957bd8e7716d7b301a85f40be7bf6d4213541d",
+      "parts": [
+        "supplement-007.tar.zst",
+        "supplement-008.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:17Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Downloads/ALPINE-Versus.mp4",
+      "size": 28237504,
+      "sha256": "361f7c6b058bb6a2c265ceed80f382f46b8a82dfaa39d02ca1290d909b0b1d99",
+      "parts": [
+        "supplement-008.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:17Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Downloads/ALPINE-Flips.mp4",
+      "size": 21209394,
+      "sha256": "bdceb209d661d8b4c81b6187827e5f8548cbad4c1ed1e5a7c8d3553719f34c4c",
+      "parts": [
+        "supplement-008.tar.zst",
+        "supplement-009.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:17Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Workspace/ALPINE-Video-WU08gX/Supernova-Gameplay-HD.mp4",
+      "size": 36436200,
+      "sha256": "c57a1b5519f5d25c341e5de4508cc20d6e276c029f95ee7a400766c1fc6f1e55",
+      "parts": [
+        "spatial-027.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:17Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Workspace/ALPINE-Video-WU08gX/Supernova-Gameplay.mp4",
+      "size": 2786075,
+      "sha256": "905ef4e3e27030a0d601bc8ec5cc3cf350fdeb151c70b36a7798bbd2f415c8b1",
+      "parts": [
+        "supplement-001.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:17Z",
+      "action": "approved"
+    },
+    {
+      "path": "14_Recovery/Workspace/Frontier Ground - Walkthrough.mp4",
+      "size": 13334789,
+      "sha256": "456d0bcdd1e2de783738c51d9c3c8ee61833dcacace181f2402881f36aec6019",
+      "parts": [
+        "supplement-001.tar.zst"
+      ],
+      "category": "recording",
+      "impact": "Capture or walkthrough. Restore for historical QA, review links or re-encoding. No game runtime reads this path.",
+      "verified": true,
+      "utc": "2026-12-21T05:36:17Z",
+      "action": "approved"
+    }
+  ]
+}

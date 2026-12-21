@@ -1,0 +1,10 @@
+{
+  "verified": "2026-12-21T05:36:32Z",
+  "sha256Compared": {
+    "otherIntros": 27,
+    "activeWeb": 14,
+    "ALPINE Avalanche Crown": 17,
+    "ALPINE": 16
+  },
+  "limit": "File-level check of both installed ALPINE applications, active web resources and archived intro videos. No live browser or OS signing claim."
+}

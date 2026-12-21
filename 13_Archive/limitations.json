@@ -1,0 +1,26 @@
+{
+  "scope": "BS-REPOSITORY-001. Original roots mapped without renaming. Separate product repositories stay at their own commits. The mixed recovery repository and its portable Git bundle remain local.",
+  "exclusions": [
+    "Unrelated personal records, non-Spatial recovery content and sessions",
+    "Installed dependencies, caches, virtual environments, installed Blender application and local preferences",
+    "Local authentication logs, signed metadata, telemetry and provider login helper files withheld from this snapshot. Consult pinned upstream sources for authorized dependencies.",
+    "No macOS filesystem metadata, credential storage, Netlify linkage or original home directory required for archive retrieval. Reconfiguration may be necessary to rebuild, sign or publish."
+  ],
+  "review": {
+    "core_archives_inspected": 79,
+    "supplemental_archives_inspected": 51,
+    "gzip_review": "Four initial .html.gz tar reader alerts checked with the gzip decoder. No token pattern match.",
+    "controls": "Path review, original Git history checks, token pattern checks, private repository confirmation, dependency and license references. Heuristics cannot certify all binary contents or grant redistribution rights."
+  },
+  "open": [
+    "No second independent vault for irreplaceable originals. Retain all source material and recovery history.",
+    "No approved external build volume was mounted. Private Actions billing and included quota could not be verified. No paid run, LFS transfer, license acquisition or storage purchase.",
+    "Full clean-host reconstruction, browser regressions, visual acceptance and local reproducibility of every historic environment remain open. Historical references to removed clips require hydration.",
+    "The current capability catalog includes proposed and partially implemented components. Check file counts, assessments and original receipts.",
+    "Working tree changes stay on the development branch. Remote private main is the canonical curation branch. Do not reset the original tree to match the remote."
+  ],
+  "recovery": [
+    "Git history and original tags on private remote. Independent bundle verified locally, no mixed history publication.",
+    "Selective recovery drills and direct hash verification summarized alongside this file. No active project has been globally uninstalled."
+  ]
+}

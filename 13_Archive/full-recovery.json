@@ -1,0 +1,30 @@
+{
+  "files": 28590,
+  "distinct": 14283,
+  "assets": 228,
+  "downloaded": 19467085937,
+  "logical_bytes": 38267536215,
+  "verification_passes": [
+    "Original streaming restore passed 13805 distinct hashes before the interrupted last core part. The two amended introductory documents failed the initial snapshot boundary check.",
+    "Rebuilt part 219 with the exact pre-edit README and AGENTS suffixes matched by size and SHA-256. Downloaded and verified all 478 distinct contents spanning corrected part 219 and supplemental parts, including the split WorldShell file in part 218. The rejected pack is not indexed."
+  ],
+  "tail_check": {
+    "files": 519,
+    "distinct": 478,
+    "assets": 11,
+    "downloaded": 979869375,
+    "logical_bytes": 1021877693
+  },
+  "totalFiles": 28590,
+  "totalDistinct": 14283,
+  "totalAssets": 228,
+  "totalBytes": 38267536215,
+  "totalDownloaded": 19467085937,
+  "manifest_sha256": "945f0716029c76ac4a344ce2e1a0568c570a2a9d66d8b9d1e1c07973cada3a46",
+  "method": "Fresh private GitHub API GET for each part. Reassembled SHA-256 plus size for every distinct file. No full disk extraction.",
+  "utc": "2026-12-21T05:36:01.592522+00:00",
+  "links": 51,
+  "repo": "Apotheosys1982/barros-spatial",
+  "release_id": 490720060,
+  "tag": "spatial-2026-12-20"
+}

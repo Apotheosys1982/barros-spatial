@@ -1,0 +1,40 @@
+{
+  "method": "Retrieved private release GLBs against heel-targets.json. Used archived decoder algorithm with stdin and SHA output substituted for file IO on local Node. No new Tripo requests. Decoded hashes are new reference values.",
+  "retrieval": {
+    "files": 4,
+    "distinct": 4,
+    "assets": 1,
+    "downloaded": 70606383,
+    "logical_bytes": 44902232
+  },
+  "decoded": {
+    "M01": {
+      "sha256": "3adbe3540004809ac103f74ea128413168ada41b35aa5bd5ddc1cfa8fad46fb7",
+      "bytes": 48967704,
+      "views": 5,
+      "meshes": 1,
+      "source": "2eceef30db98900843509c05047f7881b4b625bc3bf95b40f4e7f36811b13466"
+    },
+    "S01": {
+      "sha256": "66b65c76fb893942b26f15ac05895a328af0b74fa11926cfa6dd5a51b65bff29",
+      "bytes": 48484304,
+      "views": 5,
+      "meshes": 1,
+      "source": "4b432f11963a1a8dbf5a2d3f9e84e08ec79e1200e8edd6623e6d7c3355ef4806"
+    },
+    "M02": {
+      "sha256": "165298310c3597c39649a0968c942f2a1be20b9755c3ac41e4a7204e59aa92f9",
+      "bytes": 49342980,
+      "views": 5,
+      "meshes": 1,
+      "source": "a57d3b85e169b2fa4245e0d792d1f138e2924f209467c8dcf79cffedefafa8e4"
+    },
+    "S02": {
+      "sha256": "fddebc11aaee9c617fd91e3b6ebbfc009c0a959c09cfb38e631f2a2b44f37b94",
+      "bytes": 49217512,
+      "views": 5,
+      "meshes": 1,
+      "source": "8aaa450768ade0aeaa0ed7a638a8f3448c27c54bd837dd432f32ad3ee7fd7e86"
+    }
+  }
+}
