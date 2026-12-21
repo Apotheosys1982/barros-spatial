@@ -1,0 +1,504 @@
+{
+  "pads": [
+    {
+      "j": 0,
+      "dx": 0,
+      "height": 0,
+      "brake": 0,
+      "count": 1,
+      "v": 26.25
+    },
+    {
+      "j": 0,
+      "dx": 1.6,
+      "height": 0,
+      "brake": 0,
+      "count": 1,
+      "v": 26.25
+    },
+    {
+      "j": 0,
+      "dx": -1.6,
+      "height": 0,
+      "brake": 0,
+      "count": 1,
+      "v": 26.25
+    },
+    {
+      "j": 0,
+      "dx": 1.8,
+      "height": 0,
+      "brake": 0,
+      "count": 0,
+      "v": 20
+    },
+    {
+      "j": 0,
+      "dx": 0,
+      "height": 0.1,
+      "brake": 0,
+      "count": 0,
+      "v": 20
+    },
+    {
+      "j": 0,
+      "dx": 0,
+      "height": 0,
+      "brake": 1,
+      "count": 0,
+      "v": 20
+    },
+    {
+      "j": 1,
+      "dx": 0,
+      "height": 0,
+      "brake": 0,
+      "count": 1,
+      "v": 26.25
+    },
+    {
+      "j": 1,
+      "dx": 1.6,
+      "height": 0,
+      "brake": 0,
+      "count": 1,
+      "v": 26.25
+    },
+    {
+      "j": 1,
+      "dx": -1.6,
+      "height": 0,
+      "brake": 0,
+      "count": 1,
+      "v": 26.25
+    },
+    {
+      "j": 1,
+      "dx": 1.8,
+      "height": 0,
+      "brake": 0,
+      "count": 0,
+      "v": 20
+    },
+    {
+      "j": 1,
+      "dx": 0,
+      "height": 0.1,
+      "brake": 0,
+      "count": 0,
+      "v": 20
+    },
+    {
+      "j": 1,
+      "dx": 0,
+      "height": 0,
+      "brake": 1,
+      "count": 0,
+      "v": 20
+    },
+    {
+      "j": 2,
+      "dx": 0,
+      "height": 0,
+      "brake": 0,
+      "count": 1,
+      "v": 26.25
+    },
+    {
+      "j": 2,
+      "dx": 1.6,
+      "height": 0,
+      "brake": 0,
+      "count": 1,
+      "v": 26.25
+    },
+    {
+      "j": 2,
+      "dx": -1.6,
+      "height": 0,
+      "brake": 0,
+      "count": 1,
+      "v": 26.25
+    },
+    {
+      "j": 2,
+      "dx": 1.8,
+      "height": 0,
+      "brake": 0,
+      "count": 0,
+      "v": 20
+    },
+    {
+      "j": 2,
+      "dx": 0,
+      "height": 0.1,
+      "brake": 0,
+      "count": 0,
+      "v": 20
+    },
+    {
+      "j": 2,
+      "dx": 0,
+      "height": 0,
+      "brake": 1,
+      "count": 0,
+      "v": 20
+    },
+    {
+      "j": 3,
+      "dx": 0,
+      "height": 0,
+      "brake": 0,
+      "count": 1,
+      "v": 26.25
+    },
+    {
+      "j": 3,
+      "dx": 1.6,
+      "height": 0,
+      "brake": 0,
+      "count": 1,
+      "v": 26.25
+    },
+    {
+      "j": 3,
+      "dx": -1.6,
+      "height": 0,
+      "brake": 0,
+      "count": 1,
+      "v": 26.25
+    },
+    {
+      "j": 3,
+      "dx": 1.8,
+      "height": 0,
+      "brake": 0,
+      "count": 0,
+      "v": 20
+    },
+    {
+      "j": 3,
+      "dx": 0,
+      "height": 0.1,
+      "brake": 0,
+      "count": 0,
+      "v": 20
+    },
+    {
+      "j": 3,
+      "dx": 0,
+      "height": 0,
+      "brake": 1,
+      "count": 0,
+      "v": 20
+    },
+    {
+      "j": 4,
+      "dx": 0,
+      "height": 0,
+      "brake": 0,
+      "count": 1,
+      "v": 26.25
+    },
+    {
+      "j": 4,
+      "dx": 1.6,
+      "height": 0,
+      "brake": 0,
+      "count": 1,
+      "v": 26.25
+    },
+    {
+      "j": 4,
+      "dx": -1.6,
+      "height": 0,
+      "brake": 0,
+      "count": 1,
+      "v": 26.25
+    },
+    {
+      "j": 4,
+      "dx": 1.8,
+      "height": 0,
+      "brake": 0,
+      "count": 0,
+      "v": 20
+    },
+    {
+      "j": 4,
+      "dx": 0,
+      "height": 0.1,
+      "brake": 0,
+      "count": 0,
+      "v": 20
+    },
+    {
+      "j": 4,
+      "dx": 0,
+      "height": 0,
+      "brake": 1,
+      "count": 0,
+      "v": 20
+    },
+    {
+      "j": 5,
+      "dx": 0,
+      "height": 0,
+      "brake": 0,
+      "count": 1,
+      "v": 26.25
+    },
+    {
+      "j": 5,
+      "dx": 1.6,
+      "height": 0,
+      "brake": 0,
+      "count": 1,
+      "v": 26.25
+    },
+    {
+      "j": 5,
+      "dx": -1.6,
+      "height": 0,
+      "brake": 0,
+      "count": 1,
+      "v": 26.25
+    },
+    {
+      "j": 5,
+      "dx": 1.8,
+      "height": 0,
+      "brake": 0,
+      "count": 0,
+      "v": 20
+    },
+    {
+      "j": 5,
+      "dx": 0,
+      "height": 0.1,
+      "brake": 0,
+      "count": 0,
+      "v": 20
+    },
+    {
+      "j": 5,
+      "dx": 0,
+      "height": 0,
+      "brake": 1,
+      "count": 0,
+      "v": 20
+    },
+    {
+      "j": 6,
+      "dx": 0,
+      "height": 0,
+      "brake": 0,
+      "count": 1,
+      "v": 26.25
+    },
+    {
+      "j": 6,
+      "dx": 1.6,
+      "height": 0,
+      "brake": 0,
+      "count": 1,
+      "v": 26.25
+    },
+    {
+      "j": 6,
+      "dx": -1.6,
+      "height": 0,
+      "brake": 0,
+      "count": 1,
+      "v": 26.25
+    },
+    {
+      "j": 6,
+      "dx": 1.8,
+      "height": 0,
+      "brake": 0,
+      "count": 0,
+      "v": 20
+    },
+    {
+      "j": 6,
+      "dx": 0,
+      "height": 0.1,
+      "brake": 0,
+      "count": 0,
+      "v": 20
+    },
+    {
+      "j": 6,
+      "dx": 0,
+      "height": 0,
+      "brake": 1,
+      "count": 0,
+      "v": 20
+    }
+  ],
+  "speeds": [
+    {
+      "course": "ridge",
+      "tuck": false,
+      "classic": 10.466683370499041,
+      "cruise": 11.439468736530443,
+      "sport": 12.140302967242501,
+      "expert": 12.899885275536874
+    },
+    {
+      "course": "ridge",
+      "tuck": true,
+      "classic": 13.093323578619522,
+      "cruise": 14.225358563480748,
+      "sport": 15.017327546152677,
+      "expert": 15.892309619452552
+    },
+    {
+      "course": "kestrel",
+      "tuck": false,
+      "classic": 10.433560324261805,
+      "cruise": 11.388148226403345,
+      "sport": 12.075692726980241,
+      "expert": 12.820918888793617
+    },
+    {
+      "course": "kestrel",
+      "tuck": true,
+      "classic": 13.047302842191522,
+      "cruise": 14.16259393450316,
+      "sport": 14.94147998942375,
+      "expert": 15.80275649501466
+    },
+    {
+      "course": "basin",
+      "tuck": false,
+      "classic": 10.3752696353312,
+      "cruise": 11.33698417795892,
+      "sport": 12.044423023719057,
+      "expert": 12.74265960631651
+    },
+    {
+      "course": "basin",
+      "tuck": true,
+      "classic": 12.965030842479717,
+      "cruise": 14.056730315265536,
+      "sport": 14.868663290303708,
+      "expert": 15.716144638214853
+    },
+    {
+      "course": "park",
+      "tuck": false,
+      "classic": 10.38036216280474,
+      "cruise": 11.341715802703666,
+      "sport": 12.016191661775832,
+      "expert": 12.746907171203423
+    },
+    {
+      "course": "park",
+      "tuck": true,
+      "classic": 12.969267162754624,
+      "cruise": 14.060646454956247,
+      "sport": 14.821104142742053,
+      "expert": 15.662037486900694
+    }
+  ],
+  "jumps": [
+    {
+      "athlete": "male",
+      "flip": 1,
+      "grab": "",
+      "apex": 6.283185307179586,
+      "grip": false,
+      "points": 450
+    },
+    {
+      "athlete": "male",
+      "flip": 1,
+      "grab": "Indy",
+      "apex": 6.283185307179586,
+      "grip": true,
+      "points": 550
+    },
+    {
+      "athlete": "male",
+      "flip": 1,
+      "grab": "Weddle",
+      "apex": 6.283185307179586,
+      "grip": true,
+      "points": 550
+    },
+    {
+      "athlete": "male",
+      "flip": -1,
+      "grab": "",
+      "apex": -6.283185307179586,
+      "grip": false,
+      "points": 450
+    },
+    {
+      "athlete": "male",
+      "flip": -1,
+      "grab": "Indy",
+      "apex": -6.283185307179586,
+      "grip": true,
+      "points": 550
+    },
+    {
+      "athlete": "male",
+      "flip": -1,
+      "grab": "Weddle",
+      "apex": -6.283185307179586,
+      "grip": true,
+      "points": 550
+    },
+    {
+      "athlete": "female",
+      "flip": 1,
+      "grab": "",
+      "apex": 6.283185307179586,
+      "grip": false,
+      "points": 450
+    },
+    {
+      "athlete": "female",
+      "flip": 1,
+      "grab": "Indy",
+      "apex": 6.283185307179586,
+      "grip": true,
+      "points": 550
+    },
+    {
+      "athlete": "female",
+      "flip": 1,
+      "grab": "Weddle",
+      "apex": 6.283185307179586,
+      "grip": true,
+      "points": 550
+    },
+    {
+      "athlete": "female",
+      "flip": -1,
+      "grab": "",
+      "apex": -6.283185307179586,
+      "grip": false,
+      "points": 450
+    },
+    {
+      "athlete": "female",
+      "flip": -1,
+      "grab": "Indy",
+      "apex": -6.283185307179586,
+      "grip": true,
+      "points": 550
+    },
+    {
+      "athlete": "female",
+      "flip": -1,
+      "grab": "Weddle",
+      "apex": -6.283185307179586,
+      "grip": true,
+      "points": 550
+    }
+  ]
+}

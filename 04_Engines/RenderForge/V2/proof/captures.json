@@ -1,0 +1,130 @@
+{
+  "build": {
+    "file": "Solace-V2.html",
+    "hash": "bfe60ba73f8188ef46e8c5c5f24a5cb4970d59d7da0314159d09d95dda0c8dda",
+    "chrome": "159.0.8154.108"
+  },
+  "list": {
+    "rooms": [
+      "garden",
+      "living",
+      "bath",
+      "bedroom"
+    ],
+    "finishes": [
+      "travertine",
+      "plaster",
+      "oak",
+      "walnut",
+      "bronze",
+      "cedar",
+      "iron",
+      "linen",
+      "cane",
+      "clay",
+      "tile",
+      "boucle",
+      "gravel",
+      "meadow",
+      "bark"
+    ]
+  },
+  "steps": [
+    {
+      "stage": "cube-garden",
+      "key": "c4af624d6d1b2b4d6e54076711494c53ade123b72c8cc77a68fd172c865acd4d",
+      "hash": "74f7d9b42881b6c10047c1917feb76774d8b985ead1881214b85f802183b026f",
+      "hit": false,
+      "ms": 242.09,
+      "bytes": 2015533
+    },
+    {
+      "stage": "cube-garden",
+      "key": "c4af624d6d1b2b4d6e54076711494c53ade123b72c8cc77a68fd172c865acd4d",
+      "hash": "74f7d9b42881b6c10047c1917feb76774d8b985ead1881214b85f802183b026f",
+      "hit": true,
+      "ms": 1.66,
+      "bytes": 2015533
+    },
+    {
+      "stage": "cube-living",
+      "key": "fa53aa822594f1293034a95680d893e39f720472a2b2523476875a2c5a052094",
+      "hash": "888324413f801e3338ccf0a2fd59242551a43aff13f5931afc3e5b35da08ca6b",
+      "hit": false,
+      "ms": 217.71,
+      "bytes": 2022057
+    },
+    {
+      "stage": "cube-living",
+      "key": "fa53aa822594f1293034a95680d893e39f720472a2b2523476875a2c5a052094",
+      "hash": "888324413f801e3338ccf0a2fd59242551a43aff13f5931afc3e5b35da08ca6b",
+      "hit": true,
+      "ms": 1.53,
+      "bytes": 2022057
+    },
+    {
+      "stage": "cube-bath",
+      "key": "03a4d926300ce0595d550a4b52ed8ba31cfb6af66f83249fbbfdb25356a709e4",
+      "hash": "35276306727f3ac055326fb89ac6a32bd8cd35ea0e56eb464f533915d3c0df9b",
+      "hit": false,
+      "ms": 238.48,
+      "bytes": 2042502
+    },
+    {
+      "stage": "cube-bath",
+      "key": "03a4d926300ce0595d550a4b52ed8ba31cfb6af66f83249fbbfdb25356a709e4",
+      "hash": "35276306727f3ac055326fb89ac6a32bd8cd35ea0e56eb464f533915d3c0df9b",
+      "hit": true,
+      "ms": 1.5,
+      "bytes": 2042502
+    },
+    {
+      "stage": "cube-bedroom",
+      "key": "bc30fd16a83bd694165f8d9f18e067252376a5c3b36f94568cd15d05c5a1e7c1",
+      "hash": "e1ab719de5ffa1a1cf5f69a50623118ca492275cc9b716837af65c80fe6f6559",
+      "hit": false,
+      "ms": 207.13,
+      "bytes": 1985769
+    },
+    {
+      "stage": "cube-bedroom",
+      "key": "bc30fd16a83bd694165f8d9f18e067252376a5c3b36f94568cd15d05c5a1e7c1",
+      "hash": "e1ab719de5ffa1a1cf5f69a50623118ca492275cc9b716837af65c80fe6f6559",
+      "hit": true,
+      "ms": 1.51,
+      "bytes": 1985769
+    },
+    {
+      "stage": "hero-packed-oak",
+      "key": "da75fc121dabdf327c20a09e5f19a4fa3da5fe76b8f2ec90426afb7fa0742d57",
+      "hash": "789e79b7ebb52716ac1596d990c2be09d04df1de8998e7cb8460e427c5412add",
+      "hit": false,
+      "ms": 1044.08,
+      "bytes": 11578379
+    },
+    {
+      "stage": "hero-packed-oak",
+      "key": "da75fc121dabdf327c20a09e5f19a4fa3da5fe76b8f2ec90426afb7fa0742d57",
+      "hash": "789e79b7ebb52716ac1596d990c2be09d04df1de8998e7cb8460e427c5412add",
+      "hit": true,
+      "ms": 7.62,
+      "bytes": 11578379
+    },
+    {
+      "stage": "hero-packed-boucle",
+      "key": "d19e75a8638877026517f56ac8c87dc6186a000a9794c01abacd6d1bfa9ba68f",
+      "hash": "0a108d105c432de7ae6397998bb3b7ca2e452b01787944e651740f164f7f8979",
+      "hit": false,
+      "ms": 1123.03,
+      "bytes": 13426452
+    },
+    {
+      "stage": "hero-packed-boucle",
+      "key": "d19e75a8638877026517f56ac8c87dc6186a000a9794c01abacd6d1bfa9ba68f",
+      "hash": "0a108d105c432de7ae6397998bb3b7ca2e452b01787944e651740f164f7f8979",
+      "hit": true,
+      "ms": 10.65,
+      "bytes": 13426452
+    }
+  ]
+}

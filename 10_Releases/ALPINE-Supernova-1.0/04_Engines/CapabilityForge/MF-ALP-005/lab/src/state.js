@@ -1,0 +1,185 @@
+import {elevation,pitch,distanceFactor,sector,deposit,loose,lips,ramp,snowY,takeoffPitch,blend} from './route.js'
+// Local coordinates are metres across and down the snow plane. Positive heading points right.
+export const step=1/120,limit=(x,a,b)=>Math.max(a,Math.min(x,b))
+export const surfaces={
+ Groomed:{drag:1,grip:1,spray:.54},
+ Powder:{drag:1.35,grip:.82,spray:1.5},
+ Packed:{drag:.93,grip:.72,spray:.22},
+ Rippled:{drag:1.06,grip:.94,spray:.74}
+}
+export const gates=[0,-5,4,-4,4,6,-2,-6,3,0].map((x,i)=>({x,s:40+i*41,width:3.2}))
+export const finish=gates.at(-1).s+50
+export function start(mode='free',run=1,surface='Groomed'){
+ return {schema:3,run,mode,surface,ticks:0,seq:0,s:0,x:0,v:0,heading:0,edge:0,yaw:0,
+ camera:0,compress:0,height:0,vy:0,jumpTick:-1,initialFlex:0,dip:0,lift:0,flight:0,absorb:0,phase:"",transfer:0,rampId:-1,launchS:0,launchY:0,launchRate:0,launchV:0,hang:0,runIn:0,
+ turns:0,rotation:0,grabbing:'',grab:0,style:0,peak:0,airtime:0,tip:0,manual:false,fromStyle:false,grabAt:0,spinAt:0,pendingSpin:0,pendingGrab:'',impact:0,cool:0,brake:0,requested:0,
+ gate:0,score:0,complete:false,fromJump:false,boundary:false,segment:sector(0),drop:0,grade:-pitch(0),snow:surface}
+}
+const ease=(a,b,rate)=>a+(b-a)*(1-Math.exp(-rate*step))
+export function tick(q,u={},notify=()=>{}){
+ if(q.complete)return
+ const event=(name,data={})=>notify({name,id:q.run+'-'+(++q.seq),tick:q.ticks,...data})
+ q.snow=q.surface==='Mountain'?deposit(q.s,q.x):q.surface
+ const snow=surfaces[q.snow],air=q.height>0
+ const l=q.surface==='Mountain'?loose(q.s,q.x):0
+ const resistance=q.surface==='Mountain'?1+.17*l:snow.drag
+ q.ticks++
+ if(q.ticks===1){event('DescentStarted');event('RouteSelected',{mode:q.mode})}
+ q.requested=limit(u.steer||0,-1,1)
+ // Release the old edge before loading the new one. Knees lead the torso.
+ const edgeLimit=limit((11.3-Math.abs(q.x))/3.6,0,1)
+ const targetEdge=q.requested*q.x>0?q.requested*edgeLimit:q.requested
+ q.edge=ease(q.edge,targetEdge,air?4:10)
+ q.transfer=ease(q.transfer,q.edge,7)
+ q.brake=ease(q.brake,u.brake?1:0,9)
+ q.cool=Math.max(0,q.cool-step)
+ const rampAhead=lips.some(s=>s>q.s&&s-q.s<=Math.max(12,q.v*1.12))&&q.v>8
+ const choice=u.grab==='Indy'?'Indy':u.grab?'Weddle':''
+ const request=!rampAhead&&((u.jump&&!q.fromJump)||((u.spin||u.grab)&&!q.fromStyle))
+ if(rampAhead&&q.jumpTick<0){
+   if(u.spin)q.pendingSpin=u.spin
+   if(choice)q.pendingGrab=choice
+ }else if(!rampAhead){q.pendingSpin=0;q.pendingGrab=''}
+ q.fromJump=!!u.jump;q.fromStyle=!!(u.spin||u.grab)
+ const smooth=x=>{x=limit(x,0,1);return x*x*(3-2*x)}
+ const glide=u.tuck?.72:.09+.38*Math.abs(q.edge)+.11*q.brake
+ const i=lips.findIndex(s=>s>q.s&&s-q.s<=Math.max(1.2,.37*q.v*Math.cos(q.heading)/distanceFactor(q.s)))
+ if(q.jumpTick<0&&!air&&!q.cool&&(request||i>=0&&q.v>8)){
+   q.jumpTick=0;q.initialFlex=q.compress;q.peak=0;q.rampId=q.v>8?i:-1
+   q.runIn=i<0?0:lips[i]-q.s
+   q.turns=q.pendingSpin||u.spin||(u.assist!==false&&q.rampId>=0?[1,-1,2,1][i]:0)
+   q.grabbing=q.pendingGrab||choice||(u.assist!==false&&q.rampId>=0?['Weddle','','Weddle','Indy'][i]:'')
+   q.manual=!!(q.pendingSpin||u.spin);q.pendingSpin=0;q.pendingGrab='';q.grabAt=.13;q.spinAt=.055
+   event('JumpPreparation',{lip:q.rampId})
+ }
+ if(q.jumpTick>=0){
+   if(choice&&(!q.grabbing||q.flight<=q.grabAt)&&q.flight<.46){q.grabbing=choice;q.grabAt=Math.max(.13,q.flight)}
+   if(u.spin&&!q.manual&&q.rotation===0&&q.flight<.27){q.turns=u.spin;q.manual=true;q.spinAt=Math.max(.055,q.flight)}
+ }
+ q.phase='';q.dip=q.lift=q.flight=q.absorb=q.grab=q.rotation=0
+ q.tip=takeoffPitch(q.s)-pitch(q.s)
+ if(q.jumpTick>=0&&!air){
+   const gap=q.rampId<0?0:lips[q.rampId]-q.s
+   const t=q.rampId<0?q.jumpTick+1:(gap<=0||q.v<5?44:1+42*(1-gap/q.runIn))
+   q.jumpTick=t
+   const drive=smooth((t-28)/16)
+   q.dip=smooth(t/28)*(1-drive);q.lift=drive
+   q.compress=q.initialFlex+(1.05-q.initialFlex)*smooth(t/28)-1.17*drive
+   q.phase=t<=28?'Crouch':'Push off'
+   if(t>=44){
+    // Launch on the first tick over the crest. Even a few cm early can put
+    // a fast rider inside the last uphill face before the first airborne tick.
+    if(q.rampId>=0&&gap>0){q.rampId=-1;q.turns=0;q.grabbing=''}
+    q.launchS=q.s;q.launchY=snowY(q.s)
+    q.launchRate=q.v*Math.cos(q.heading)/distanceFactor(q.s)
+    if(q.rampId>=0){
+     const lip=lips[q.rampId]
+     const gradient=(snowY(lip)-snowY(lip-.65))/.65
+     q.launchV=limit(q.launchRate*gradient+1.4,.65,5.6)
+     // Find the first descending crossing of the actual landing surface, in simulation ticks.
+     let k=2
+     for(;k<420;k++){
+      const f=k*step
+      if(q.launchY+q.launchV*f-5.4*f*f<=snowY(q.launchS+q.launchRate*f))break
+     }
+     q.hang=k
+     if(k<156&&Math.abs(q.turns)>1)q.turns=Math.sign(q.turns)
+     if(k<95)q.turns=0
+    }else{q.hang=103;q.launchV=4.65}
+    q.vy=q.launchV;event('JumpStarted',{lip:q.rampId,turns:q.turns})
+   }
+ }else if(!air&&!q.cool)q.compress=ease(q.compress,glide,13)
+ const flying=q.vy||air
+ if(flying){
+   if(air)q.jumpTick++
+   const elapsed=q.jumpTick-43,t=elapsed*step
+   q.vy-=10.8*step
+   const f=q.flight=limit((elapsed-1)/(q.hang-1),0,1)
+   if(q.rampId>=0){
+    const next=q.launchS+q.launchRate*t
+    q.height=(q.launchY+q.launchV*t-5.4*t*t-snowY(next))*Math.cos(pitch(next))
+    q.tip=.41*(1-smooth(f/.37))-.09*Math.sin(f*Math.PI)
+    q.heading=ease(q.heading,.41*q.edge,3)
+   }else q.height+=q.vy*step
+   q.peak=Math.max(q.peak,q.height)
+   q.grab=q.grabbing?smooth((f-q.grabAt)/Math.min(.23,.62-q.grabAt))*(1-smooth((f-.63)/.22)):0
+   q.rotation=q.turns*2*Math.PI*smooth((f-q.spinAt)/(.945-q.spinAt))
+   q.phase=f<.15?'Takeoff':f>.84?'Reach':q.turns?(360*Math.abs(q.turns))+'°'+(q.grab>.48?' + '+q.grabbing:''):q.grab>.48?q.grabbing:'Flight'
+   q.lift=1-smooth(f/.42)
+   q.compress=-.12+.98*smooth(f/.44)-.69*smooth((f-.57)/.43)
+   if(q.height<=0||elapsed>=q.hang){
+     const points=(Math.abs(q.rotation-q.turns*2*Math.PI)<.001?Math.abs(q.turns)*360:0)+(q.grabbing&&f>=.85?100:0)
+     q.style+=points;q.airtime=t
+     event('LandingCompleted',{lip:q.rampId,turns:q.turns,grab:!!q.grabbing,grabName:q.grabbing,peak:q.peak,seconds:t,points})
+     q.vy=q.height=q.rotation=q.grab=q.flight=0;q.jumpTick=-1;q.cool=.46
+   }
+ }
+ q.impact=Math.max(0,1-(.46-q.cool)*4.5)
+ if(q.cool){
+   const t=.46-q.cool
+   q.absorb=smooth(t/.115)*(1-smooth((t-.115)/.345))
+   q.phase=t<.115?'Absorb':'Recover'
+   q.compress=.17+.84*q.absorb+(glide-.17)*smooth((t-.115)/.345)
+ }
+ if(!q.height){
+   const target=(17.7+(u.tuck?6:0)-3*Math.abs(q.edge))/resistance
+   const gravity=9.81*(Math.sin(q.grade)-.234)*Math.cos(q.heading)
+   q.v=limit(q.v+step*((target-q.v)*.50+gravity-q.brake*16),0,25)
+   q.heading=ease(q.heading,.54*q.edge,5*snow.grip)
+ }
+ q.yaw=ease(q.yaw,q.heading+q.edge*(1.1-snow.grip)*.29+q.brake*.42,14)
+ q.camera=ease(q.camera,.32*q.heading,3.8)
+ const x=q.x+Math.sin(q.heading)*q.v*step
+ q.x=limit(x,-11.85,11.85)
+ if(q.x!==x){q.heading*=.83;q.v*=.986}
+ if(q.x!==x&&!q.boundary)event('RecoveryInitiated')
+ q.boundary=q.x!==x
+ q.s+=flying&&q.rampId>=0?q.launchRate*step:Math.cos(q.heading)*q.v*step/distanceFactor(q.s)
+ if(q.mode==='gates'&&q.s>finish&&!q.height&&q.s-finish<.25)q.s=finish
+ q.drop=-snowY(q.s);q.grade=-takeoffPitch(q.s);q.segment=sector(q.s)
+ if(q.mode==='gates'){
+   const g=gates[q.gate]
+   if(g&&q.s>=g.s){
+    const hit=Math.abs(q.x-g.x)<g.width
+    if(hit){q.score++;event('ChallengeCompleted',{gate:q.gate})}else event('GateMissed',{gate:q.gate})
+    q.gate++
+   }
+   if(q.s>=finish&&!q.height){q.complete=true;event('RouteCompleted',{score:q.score})}
+ }
+}
+export function runner(initial=start()){
+ let q=initial,acc=0,suspended=false,queue=[]
+ return {
+  get state(){return {...q}},get paused(){return suspended},
+  advance(seconds,u,onStep){
+   if(suspended)return
+   acc+=limit(seconds,0,.15)
+   while(acc+1e-10>=step&&!q.complete){
+    tick(q,u,e=>queue.push(e));acc-=step;onStep?.({...q})
+   }
+  },
+  drain(){return queue.splice(0)}, suspend(){suspended=true},resume(){suspended=false},
+  serialize(){return JSON.stringify({q,acc})},
+  restore(str){
+    const f=JSON.parse(str),r=f?.q
+    if(!r||r.schema!==3||!(r.surface==='Mountain'||Object.hasOwn(surfaces,r.surface))||!['free','gates'].includes(r.mode)||
+       Object.entries(start()).some(([k,v])=>typeof r[k]!==typeof v||typeof v==='number'&&!Number.isFinite(r[k]))||
+       !Number.isFinite(f.acc)||f.acc< -1e-8||f.acc>.16||!Number.isInteger(r.gate)||r.gate<0||r.gate>gates.length||
+       r.v<0||r.v>25||r.s<0||r.height<0)throw Error('Invalid practice checkpoint')
+    q=r;acc=f.acc;queue=[];suspended=true
+  }
+ }
+}
+export function anchors(q){
+ const along=(d)=>[q.x+Math.sin(q.yaw)*d,q.height,q.s+Math.cos(q.yaw)*d]
+ return {root:along(0),nose:along(.79),tail:along(-.79),left:along(.27),right:along(-.27),
+ contact:q.height?null:along(0),body:[q.x+.15*q.edge,.93+q.height-.22*q.compress,q.s]}
+}
+export function reversal(t){
+ const p=[[0,0],[1,0],[1.6,-.44],[2.6,-1],[3.4,-1],[4.3,0],[4.9,0],[5.6,.45],[6.6,1],[7.5,1],[8.5,0],[10,0]]
+ t=t%10
+ for(let i=1;i<p.length;i++)if(t<=p[i][0]){
+   const [a,x]=p[i-1],[b,y]=p[i]
+   return x+(t-a)/(b-a)*(y-x)
+ }
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "swatch",
+    "cacheHit": false,
+    "key": "f7081e285823a7dc83c7fe09b9a5a398309931eef1826c6975cc36bbb92c7d61",
+    "build": "08b8267408ccf57b4e88ddd13572b7cc611c0df16821e89273afe12ffdd771dc",
+    "path_origin": "08b8267408ccf57b4e88ddd13572b7cc611c0df16821e89273afe12ffdd771dc",
+    "seconds": 10.577022916986607,
+    "tier": "preview",
+    "geometry": "209d21eb839652af44d7c2522344bc75bab2da8103ffb0f5020bc8340dbe1607",
+    "spp": 49,
+    "seed_convergence": {
+      "coarse": true,
+      "fine": true
+    },
+    "linear_delta": 0.007650766521692276,
+    "display_delta": {
+      "coarse": 2.8212954861111115,
+      "fine": 3.338328060763888
+    }
+  }
+]

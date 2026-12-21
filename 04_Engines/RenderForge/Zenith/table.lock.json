@@ -1,0 +1,129 @@
+[
+  {
+    "gate": 1,
+    "asset": "Zenith-table-01",
+    "decision": {
+      "status": "pass",
+      "brief": "design/lounge/candidates.prompt.txt",
+      "refinement": "design/lounge/refined.png",
+      "decision": "design/lounge/selection.md"
+    },
+    "files": {
+      "brief": "c070372296b0069502caa97ba7509a77f5b1384fb8a99007eef7ded656ff6125",
+      "refinement": "fcbbc05bbe6aee715771e2608dc8de9c539cb61b44052e6889ea9c5805753609",
+      "decision": "e6e4f66c5fdda8d344b9c35c207352ae6687acbe3e2c519feebbc36ef8724a6c",
+      "candidate/A": "3128186430f6235f43a8abed423c4957cfeec49d47a501f8ad53c3eebd828a54",
+      "candidate/B": "3128186430f6235f43a8abed423c4957cfeec49d47a501f8ad53c3eebd828a54",
+      "candidate/C": "3128186430f6235f43a8abed423c4957cfeec49d47a501f8ad53c3eebd828a54"
+    },
+    "parent": null,
+    "candidates": {
+      "A": [
+        "design/lounge/candidates.png",
+        "row 2 col A"
+      ],
+      "B": [
+        "design/lounge/candidates.png",
+        "row 2 col B"
+      ],
+      "C": [
+        "design/lounge/candidates.png",
+        "row 2 col C"
+      ]
+    },
+    "selected": "B",
+    "reviews": {
+      "peer": "design/lounge/review.md",
+      "coordinator": "design/lounge/selection.md"
+    },
+    "reviewHashes": {
+      "peer": "7a47e2557efe6357bc8d176fe0f7e4ff7a508131d324d6bcd5af191db5165e15",
+      "coordinator": "e6e4f66c5fdda8d344b9c35c207352ae6687acbe3e2c519feebbc36ef8724a6c"
+    },
+    "corrections": [],
+    "sha256": "bf07740ff365fc1af34adbeefca7c74b770fede45cffb1b58534608c978398cc"
+  },
+  {
+    "gate": 2,
+    "asset": "Zenith-table-01",
+    "decision": {
+      "status": "pass",
+      "front": "design/lounge/refined.png",
+      "side": "design/lounge/refined.png",
+      "threeQuarter": "design/lounge/refined.png",
+      "closeup": "design/lounge/refined.png",
+      "construction": "design/lounge/refined.png",
+      "specification": "design/lounge/spec.md"
+    },
+    "files": {
+      "front": "fcbbc05bbe6aee715771e2608dc8de9c539cb61b44052e6889ea9c5805753609",
+      "side": "fcbbc05bbe6aee715771e2608dc8de9c539cb61b44052e6889ea9c5805753609",
+      "threeQuarter": "fcbbc05bbe6aee715771e2608dc8de9c539cb61b44052e6889ea9c5805753609",
+      "closeup": "fcbbc05bbe6aee715771e2608dc8de9c539cb61b44052e6889ea9c5805753609",
+      "construction": "fcbbc05bbe6aee715771e2608dc8de9c539cb61b44052e6889ea9c5805753609",
+      "specification": "52578a456d008f11d04fbf38ba54c2fdb9a1e135853b25ffaf9e34b4dd9bec3f"
+    },
+    "parent": "bf07740ff365fc1af34adbeefca7c74b770fede45cffb1b58534608c978398cc",
+    "corrections": [],
+    "sha256": "e39c5742590332522b6b1bfdca04f4729c37c9af514c39d4e6150547ee05d8e8"
+  },
+  {
+    "gate": 3,
+    "asset": "Zenith-table-01",
+    "decision": {
+      "status": "pass",
+      "model": "salon.js",
+      "meshCheck": "evidence/mesh.json",
+      "comparison": "standalone.md"
+    },
+    "files": {
+      "model": "34a029dd45e1264ad90c0647e4da2a2412956a05d17d94a4752b0819d5bb3249",
+      "meshCheck": "48470b07484b60140e2b659355fc0112e98fc9bb5425a0d35bb880ea5be230e7",
+      "comparison": "d1438275cdecfb9e09defd456f76ecbcc408f1bfe034d264883554772c63420b"
+    },
+    "parent": "e39c5742590332522b6b1bfdca04f4729c37c9af514c39d4e6150547ee05d8e8",
+    "corrections": [],
+    "sha256": "2adbf91e7df563be98e35b1fc9d1114488513ce69b6d9b0c3c650937df9df7af"
+  },
+  {
+    "gate": 4,
+    "asset": "Zenith-table-01",
+    "decision": {
+      "status": "pass",
+      "texture": "design/lounge/stone.png",
+      "channels": "evidence/mesh.json",
+      "detailRender": "evidence/table-2.jpg",
+      "assessment": "standalone.md"
+    },
+    "files": {
+      "texture": "37cc3364f1a2cdb43b7fb392f52209d4c99221f1b81c18ec2dad040cbfed6678",
+      "channels": "48470b07484b60140e2b659355fc0112e98fc9bb5425a0d35bb880ea5be230e7",
+      "detailRender": "352de5dd574c8685cde327fc68c2437734092be6fd8cb8aef12dc6fed4ac25f0",
+      "assessment": "d1438275cdecfb9e09defd456f76ecbcc408f1bfe034d264883554772c63420b"
+    },
+    "parent": "2adbf91e7df563be98e35b1fc9d1114488513ce69b6d9b0c3c650937df9df7af",
+    "corrections": [],
+    "sha256": "5dfa892a12b1e619afd0d8506d9ab12a94dcd2197f5c23521ab48cc827c70b7e"
+  },
+  {
+    "gate": 5,
+    "asset": "Zenith-table-01",
+    "decision": {
+      "status": "pass",
+      "hero": "evidence/table-0.jpg",
+      "alternate": "evidence/table-1.jpg",
+      "comparison": "standalone.md",
+      "qa": "design/lounge/qa.md",
+      "qaReviewer": "library"
+    },
+    "files": {
+      "hero": "81c7920fa2fe18f9e9dce173bdb9fec2b3f8bd665560741cd31de04d17fd4f06",
+      "alternate": "91b62e65ded75722e3ef691cf3dd4ee84f9f7cc32b302fa2b12b5e45589efa48",
+      "comparison": "d1438275cdecfb9e09defd456f76ecbcc408f1bfe034d264883554772c63420b",
+      "qa": "f714e55bf168c7ff959231486d46c49a5b4f9dca029e3b1201814504f20e2cf3"
+    },
+    "parent": "5dfa892a12b1e619afd0d8506d9ab12a94dcd2197f5c23521ab48cc827c70b7e",
+    "corrections": [],
+    "sha256": "0e22845a83d3fb1c5d20c0531281a302ff28d575f507cfd72ffe4c4f5c2af4d6"
+  }
+]

@@ -1,0 +1,399 @@
+{
+ "auth": "oAuth",
+ "names": [
+  "tripo_get_model_task",
+  "tripo_list_image_assets",
+  "tripo_get_motion_asset",
+  "tripo_uv_unwrap",
+  "tripo_list_model_exports",
+  "tripo_generate_pbr",
+  "tripo_get_image_task",
+  "tripo_get_model_asset",
+  "tripo_copy_model",
+  "tripo_get_image_asset",
+  "tripo_list_model_assets",
+  "tripo_segment_model",
+  "tripo_texture_model",
+  "tripo_texture_upscale",
+  "tripo_create_image_upload_grant",
+  "tripo_get_model_export",
+  "tripo_get_model_task_by_idempotency_key",
+  "tripo_complete_model",
+  "tripo_rig_model",
+  "tripo_multiview_to_model",
+  "tripo_get_model_task_progress",
+  "tripo_retarget_model",
+  "tripo_text_to_model",
+  "tripo_upscale_image",
+  "tripo_cancel_model_task",
+  "tripo_text_to_motion",
+  "tripo_list_motion_assets",
+  "tripo_create_model_upload_grant",
+  "tripo_list_motion_presets",
+  "tripo_remesh_model",
+  "tripo_export_model",
+  "tripo_generate_multiview_images",
+  "tripo_smart_low_poly_model",
+  "tripo_image_to_model",
+  "tripo_list_model_tasks",
+  "tripo_list_active_model_tasks",
+  "tripo_split_image",
+  "tripo_upload_image",
+  "tripo_import_model",
+  "tripo_get_image_task_by_idempotency_key"
+ ],
+ "animation": {
+  "tripo_get_motion_asset": {
+   "description": "Read a personal motion asset summary by motion_id (the UUID from a succeeded motion task's task.motion_id, not task_id or a preset identifier). For platform presets such as preset:biped:walk, use tripo_list_motion_presets instead. Delivery URLs are short-lived; re-query after expiry.",
+   "inputs": {
+    "additionalProperties": false,
+    "properties": {
+     "motion_id": {
+      "description": "Personal motion asset UUID from a succeeded motion task's task.motion_id or tripo_list_motion_assets (not a task_id or preset:biped:* identifier).",
+      "format": "uuid",
+      "maxLength": 36,
+      "minLength": 36,
+      "type": "string"
+     }
+    },
+    "required": [
+     "motion_id"
+    ],
+    "type": "object"
+   }
+  },
+  "tripo_rig_model": {
+   "description": "Rig a successful owned whole model that is not already rigged. Choose the model topology and skeleton target spec. A target such as mixamo or unity selects the rig convention; it does not request export. Omit spec for the tripo default. Creates one asynchronous task for the current personal account with operation-specific entitlement rules. Plan concurrency slots are limited; wait for active tasks to finish rather than submitting large parallel batches. Supply a stable idempotency_key for this intent. Reusing the key returns its first task for valid replay arguments in the same model family; changed arguments never revise the original intent, and a changed family may conflict. Use a new key only for a new intent. The returned state is not a completion guarantee. On an unknown outcome recover by key, never automatically submit a replacement. This submits work. Credit usage and eligibility follow the documented operation rules; a non-credit operation may still require membership or quota. This tool does not verify account balance, remaining allowances or account-specific charges, and cannot guarantee a spending cap. Explain documented base-credit rules as reference information; if verified account cost or quota is a user precondition, pause until it is established.",
+   "inputs": {
+    "additionalProperties": false,
+    "properties": {
+     "idempotency_key": {
+      "description": "Stable client key for this operation intent (1-128 non-whitespace-padded characters).",
+      "maxLength": 128,
+      "minLength": 1,
+      "type": "string"
+     },
+     "source_model_id": {
+      "description": "Owned personal Studio model UUID from task.model_ids or tripo_list_model_assets (field name is source_model_id, not model_id; OpenAPI and other-account IDs are not accessible).",
+      "format": "uuid",
+      "maxLength": 36,
+      "minLength": 36,
+      "type": "string"
+     },
+     "spec": {
+      "description": "Optional target rig convention; omit for tripo default. Selecting a spec does not convert or export the file format.",
+      "enum": [
+       "tripo",
+       "mixamo",
+       "actorcore",
+       "unity",
+       "unreal",
+       "vrm"
+      ],
+      "type": "string"
+     },
+     "topology": {
+      "description": "Subject skeleton topology (field name is topology, not rig_type).",
+      "enum": [
+       "biped",
+       "quadruped",
+       "hexapod",
+       "octopod",
+       "avian",
+       "serpentine",
+       "aquatic",
+       "others"
+      ],
+      "type": "string"
+     }
+    },
+    "required": [
+     "idempotency_key",
+     "source_model_id",
+     "topology"
+    ],
+    "type": "object"
+   }
+  },
+  "tripo_retarget_model": {
+   "description": "Apply a preset or existing motion to an already rigged model. For a platform preset, set motion_source to preset and use the exact motion_id supplied by the user or returned by tripo_list_motion_presets. For an existing personal motion, use its delivered motion asset UUID as motion_id and set motion_source to user_generated. Plan concurrency slots are limited; wait for active tasks to finish rather than submitting parallel batches. Produces a standalone skeleton-only animation clip (without mesh geometry) attached to the rigged model; to bake retarget animations into an exported glb, fbx, or usdz file, pass their task_id values in tripo_export_model.animations. On success, download the clip via task.retarget_result.download_url (with animation_clip filename and expires_at), or list all attached clips on the model with tripo_get_model_asset. Recover uncertain submission by the original idempotency_key. This submits work. Credit usage and eligibility follow the documented operation rules; a non-credit operation may still require membership or quota. This tool does not verify account balance, remaining allowances or account-specific charges, and cannot guarantee a spending cap. Explain documented base-credit rules as reference information; if verified account cost or quota is a user precondition, pause until it is established.",
+   "inputs": {
+    "additionalProperties": false,
+    "properties": {
+     "idempotency_key": {
+      "description": "Stable client key for this operation intent.",
+      "maxLength": 128,
+      "minLength": 1,
+      "type": "string"
+     },
+     "motion_id": {
+      "description": "Exact preset motion_id (such as preset:biped:walk) when motion_source=preset, or personal motion asset UUID from task.motion_id when motion_source=user_generated.",
+      "maxLength": 128,
+      "minLength": 1,
+      "type": "string"
+     },
+     "motion_source": {
+      "description": "Set preset for a platform motion preset ID or user_generated for an owned motion asset UUID.",
+      "enum": [
+       "preset",
+       "user_generated"
+      ],
+      "type": "string"
+     },
+     "source_model_id": {
+      "description": "Owned personal Studio model UUID from task.model_ids or tripo_list_model_assets (field name is source_model_id, not model_id).",
+      "format": "uuid",
+      "maxLength": 36,
+      "minLength": 36,
+      "type": "string"
+     }
+    },
+    "required": [
+     "idempotency_key",
+     "source_model_id",
+     "motion_id",
+     "motion_source"
+    ],
+    "type": "object"
+   }
+  },
+  "tripo_text_to_motion": {
+   "description": "Create an independent motion task from 1-5 ordered text segments. Each segment prompt is 1-1000 Unicode code points and each duration is 1-10 seconds; optional paths are exactly two XY points with adjacent paths continuous. Plan concurrency slots are limited; wait for active tasks to finish rather than submitting parallel batches. After task success, pass task.motion_id (not task_id) to tripo_get_motion_asset. If submission is uncertain, look up the original idempotency_key instead of submitting with a new key. This submits work. Credit usage and eligibility follow the documented operation rules; a non-credit operation may still require membership or quota. This tool does not verify account balance, remaining allowances or account-specific charges, and cannot guarantee a spending cap. Explain documented base-credit rules as reference information; if verified account cost or quota is a user precondition, pause until it is established.",
+   "inputs": {
+    "additionalProperties": false,
+    "properties": {
+     "idempotency_key": {
+      "description": "Stable client key for this operation intent.",
+      "maxLength": 128,
+      "minLength": 1,
+      "type": "string"
+     },
+     "segments": {
+      "description": "1 to 5 ordered motion segments.",
+      "items": {
+       "additionalProperties": false,
+       "properties": {
+        "duration_seconds": {
+         "description": "Segment duration in seconds, from 1 to 10.",
+         "maximum": 10,
+         "minimum": 1,
+         "type": "number"
+        },
+        "prompt": {
+         "description": "Motion description for this segment, 1-1000 Unicode code points.",
+         "maxLength": 1000,
+         "minLength": 1,
+         "type": "string"
+        },
+        "waypoints": {
+         "additionalProperties": false,
+         "description": "Optional two-point XY path for this segment.",
+         "properties": {
+          "points": {
+           "description": "Exactly two XY points [start, end]; adjacent segment paths must meet continuously.",
+           "items": {
+            "additionalProperties": false,
+            "description": "One 2D XY waypoint.",
+            "properties": {
+             "coordinates": {
+              "description": "Two finite [x, y] coordinates.",
+              "items": {
+               "type": "number"
+              },
+              "maxItems": 2,
+              "minItems": 2,
+              "type": "array"
+             }
+            },
+            "required": [
+             "coordinates"
+            ],
+            "type": "object"
+           },
+           "maxItems": 2,
+           "minItems": 2,
+           "type": "array"
+          }
+         },
+         "required": [
+          "points"
+         ],
+         "type": "object"
+        }
+       },
+       "required": [
+        "prompt",
+        "duration_seconds"
+       ],
+       "type": "object"
+      },
+      "maxItems": 5,
+      "minItems": 1,
+      "type": "array"
+     }
+    },
+    "required": [
+     "idempotency_key",
+     "segments"
+    ],
+    "type": "object"
+   }
+  },
+  "tripo_list_motion_assets": {
+   "description": "List one page of personal motion assets. Omit action_type to disable filtering; an explicit empty string matches unclassified motions. Delivery URLs are short-lived; re-query after expiry.",
+   "inputs": {
+    "additionalProperties": false,
+    "properties": {
+     "action_type": {
+      "description": "Optional exact action_type filter; omit to list all.",
+      "maxLength": 128,
+      "type": "string"
+     },
+     "page_size": {
+      "default": 10,
+      "description": "Page size from 1 to 50 (default 10). Use page_size, not limit.",
+      "maximum": 50,
+      "minimum": 1,
+      "type": "integer"
+     },
+     "page_token": {
+      "description": "Opaque pagination cursor from a previous next_page_token.",
+      "maxLength": 256,
+      "type": "string"
+     }
+    },
+    "type": "object"
+   }
+  },
+  "tripo_list_motion_presets": {
+   "description": "List enabled platform motion presets in the current environment (up to 50 per page). Pick a motion by title, action_type, and topology, then pass its exact motion_id to tripo_retarget_model with motion_source=preset. Retarget validates rig compatibility. To fetch another page, pass next_page_token as page_token and keep the same topology filter.",
+   "inputs": {
+    "additionalProperties": false,
+    "properties": {
+     "page_size": {
+      "default": 10,
+      "description": "Page size from 1 to 50 (default 10). Use page_size, not limit.",
+      "maximum": 50,
+      "minimum": 1,
+      "type": "integer"
+     },
+     "page_token": {
+      "description": "Opaque pagination cursor from a previous next_page_token.",
+      "maxLength": 256,
+      "type": "string"
+     },
+     "topology": {
+      "description": "Optional exact match for the preset topology (such as biped or quadruped). Omit to search all topologies.",
+      "maxLength": 128,
+      "type": "string"
+     }
+    },
+    "type": "object"
+   }
+  },
+  "tripo_export_model": {
+   "description": "Export a model's geometry/rig into a downloadable file (glb, fbx, obj, usdz, stl, or 3mf), optionally baking attached retarget animations into glb, fbx, or usdz outputs (omit animations to export without animations, or download standalone clips from task.retarget_result.download_url / tripo_get_model_asset.animations). When passing animations, supply up to 100 unique retarget task_id values from tripo_get_model_asset.animations[].task_id on an owned rigged model; they are baked in order. Exported models place the pivot at bottom-center, and GLB outputs may use EXT_meshopt_compression. pack_uv is available for every format; export_vertex_colors applies only to obj. fbx and obj require texture_packaging (for obj, embedded requires export_vertex_colors=true; textured obj requires zip); other formats omit texture_packaging. fbx_preset applies only to fbx. Use a safe name up to 240 bytes, or omit name to use model. After task success, pass task.export_id (not task_id) to tripo_get_model_export for the download URL. Creates an asynchronous task for the current personal account with operation-specific entitlement rules. Plan concurrency slots are limited; wait for active tasks to finish rather than submitting large parallel batches. Reuse the same idempotency_key to recover the first request; changed arguments do not revise it. The returned task is not a completion guarantee. Recover unknown outcomes by the original key. This submits work. Credit usage and eligibility follow the documented operation rules; a non-credit operation may still require membership or quota. This tool does not verify account balance, remaining allowances or account-specific charges, and cannot guarantee a spending cap. Explain documented base-credit rules as reference information; if verified account cost or quota is a user precondition, pause until it is established.",
+   "inputs": {
+    "additionalProperties": false,
+    "properties": {
+     "animations": {
+      "description": "Optional ordered list of retarget task_id values from tripo_get_model_asset.animations[].task_id to bake into the export in order. Supported only for format=glb, fbx, or usdz on an owned rigged model; omit to export without animations.",
+      "items": {
+       "maxLength": 128,
+       "minLength": 1,
+       "type": "string"
+      },
+      "maxItems": 100,
+      "type": "array",
+      "uniqueItems": true
+     },
+     "export_orientation": {
+      "description": "Optional forward/up orientation override (+x, -x, +y, -y, +z, or -z); omit for default orientation.",
+      "enum": [
+       "+x",
+       "-x",
+       "+y",
+       "-y",
+       "+z",
+       "-z"
+      ],
+      "type": "string"
+     },
+     "export_vertex_colors": {
+      "description": "Include vertex colors (supported only when format=obj).",
+      "type": "boolean"
+     },
+     "fbx_preset": {
+      "description": "Optional target preset (supported only when format=fbx).",
+      "enum": [
+       "blender",
+       "3dsmax",
+       "mixamo"
+      ],
+      "type": "string"
+     },
+     "format": {
+      "description": "Lowercase target format: glb, fbx, obj, stl, usdz, or 3mf.",
+      "enum": [
+       "glb",
+       "fbx",
+       "obj",
+       "stl",
+       "usdz",
+       "3mf"
+      ],
+      "type": "string"
+     },
+     "idempotency_key": {
+      "description": "Stable client key for this operation intent (1-128 non-whitespace-padded characters).",
+      "maxLength": 128,
+      "minLength": 1,
+      "type": "string"
+     },
+     "name": {
+      "description": "Optional safe filename stem up to 240 bytes without path separators; omit to use model.",
+      "maxLength": 240,
+      "minLength": 1,
+      "type": "string"
+     },
+     "pack_uv": {
+      "description": "Repack UVs during export.",
+      "type": "boolean"
+     },
+     "source_model_id": {
+      "description": "Owned personal Studio model UUID from task.model_ids or tripo_list_model_assets (field name is source_model_id, not model_id; OpenAPI and other-account IDs are not accessible).",
+      "format": "uuid",
+      "maxLength": 36,
+      "minLength": 36,
+      "type": "string"
+     },
+     "texture_packaging": {
+      "description": "Required for fbx and obj; omit for glb, stl, usdz, and 3mf. For obj, embedded requires export_vertex_colors=true; textured obj requires zip.",
+      "enum": [
+       "zip",
+       "embedded"
+      ],
+      "type": "string"
+     },
+     "texture_size": {
+      "description": "Optional exported texture resolution.",
+      "enum": [
+       512,
+       1024,
+       2048,
+       4096,
+       8192
+      ],
+      "type": "integer"
+     }
+    },
+    "required": [
+     "idempotency_key",
+     "source_model_id",
+     "format"
+    ],
+    "type": "object"
+   }
+  }
+ }
+}

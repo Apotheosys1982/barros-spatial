@@ -1,0 +1,89 @@
+{
+ "valid": {
+  "world": "d67405e740a1f8f132df6ee3997d8320ea1b38e57ed36dae9d53c7f2a189d483",
+  "agent": "aa36fc2f1fa0035bcddeae5a299daf766ba6e5d1c8c3cf218895f8664f7b90dc",
+  "lab": "71497539da3fea2aac5a4e392d3bddb4a4ba21b31e06111e1ccfe8d7402d223a",
+  "edited": "e9dc2615be09aa28d51a47cc0fc0196a5886c8fe5c1bd85acf93b14741162f89"
+ },
+ "rejections": [
+  [
+   "version",
+   "World • version 1, id and maps required"
+  ],
+  [
+   "spawn",
+   "World • port blocked spawn"
+  ],
+  [
+   "exit",
+   "World • port/port-0 invalid exit or landing"
+  ],
+  [
+   "asset",
+   "World • port/port-1 missing/duplicate id or unknown asset"
+  ],
+  [
+   "duplicate",
+   "World • port duplicate/missing map"
+  ],
+  [
+   "invalidStart",
+   "World • unknown start map missing"
+  ],
+  [
+   "walk",
+   "World • port tile 0 material/height"
+  ],
+  [
+   "height",
+   "World • port tile 5 material/height"
+  ],
+  [
+   "route",
+   "World • port/innkeeper invalid route"
+  ],
+  [
+   "badLabel",
+   "World • port/port-1 action label"
+  ]
+ ],
+ "routes": {
+  "world/village/post": 1,
+  "world/village/river": 8,
+  "world/village/crown": 10,
+  "world/village/orchard": 10,
+  "world/village/west": 7,
+  "world/village/east": 5,
+  "world/oak/upstairs": 6,
+  "world/oak/home": 0,
+  "world/oak/stamp1": 10,
+  "world/oak/peach": 7,
+  "world/loft/brass": 6,
+  "world/loft/down": 0,
+  "world/mill/wheel": 6,
+  "world/mill/ford": 0,
+  "world/mill/stamp2": 9,
+  "world/garden/bell0": 6,
+  "world/garden/bell1": 4,
+  "world/garden/bell2": 6,
+  "world/garden/south": 0,
+  "world/garden/library": 11,
+  "world/garden/pond": 9,
+  "world/garden/linn": 4,
+  "world/secret/stamp3": 7,
+  "world/secret/rest": 10,
+  "world/secret/arch": 0,
+  "world/hill/lens": 7,
+  "world/hill/back": 0,
+  "world/seed/book": 7,
+  "world/seed/out": 0,
+  "agent/port/innkeeper": 6,
+  "agent/port/bell": 7,
+  "lab/brook/brook-16": 10,
+  "lab/brook/brook-17": 8,
+  "lab/brook/brook-18": 4,
+  "lab/loft/loft-0": 0,
+  "edited/meadow1/hare-6": 5,
+  "edited/meadow1/star-7": 6
+ }
+}

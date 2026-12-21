@@ -1,0 +1,522 @@
+{
+  "file": "../V2/Continuity.html",
+  "hash": "82a936417bf221c9b848f94762af53f319dc260267e4b8c3f0e7063843e72678",
+  "chrome": "159.0.8154.108",
+  "width": 640,
+  "height": 360,
+  "frames": [
+    {
+      "i": 0,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 0
+    },
+    {
+      "i": 1,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 1.2309027777777777
+    },
+    {
+      "i": 2,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 1.3706597222222223
+    },
+    {
+      "i": 3,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 1.5120081018518519
+    },
+    {
+      "i": 4,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 1.3791956018518519
+    },
+    {
+      "i": 5,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 1.4110243055555556
+    },
+    {
+      "i": 6,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 1.2359664351851851
+    },
+    {
+      "i": 7,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 1.23828125
+    },
+    {
+      "i": 8,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 1.4017650462962963
+    },
+    {
+      "i": 9,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 1.416087962962963
+    },
+    {
+      "i": 10,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 1.2552083333333333
+    },
+    {
+      "i": 11,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 1.0627893518518519
+    },
+    {
+      "i": 12,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 1.1452546296296295
+    },
+    {
+      "i": 13,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 1.0354456018518519
+    },
+    {
+      "i": 14,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 1.1656539351851851
+    },
+    {
+      "i": 15,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 1.0089699074074074
+    },
+    {
+      "i": 16,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 1.1248553240740742
+    },
+    {
+      "i": 17,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 1.0083912037037037
+    },
+    {
+      "i": 18,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 0.9798900462962963
+    },
+    {
+      "i": 19,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 0.9871238425925926
+    },
+    {
+      "i": 20,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 0.8855613425925926
+    },
+    {
+      "i": 21,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 0.7722800925925926
+    },
+    {
+      "i": 22,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 0.8414351851851852
+    },
+    {
+      "i": 23,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 0.7965856481481481
+    },
+    {
+      "i": 24,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 0.7839988425925926
+    },
+    {
+      "i": 25,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 0.7355324074074074
+    },
+    {
+      "i": 26,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 0.6119791666666666
+    },
+    {
+      "i": 27,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 0.6741898148148148
+    },
+    {
+      "i": 28,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 0.5866608796296297
+    },
+    {
+      "i": 29,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 0.5407986111111112
+    },
+    {
+      "i": 30,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 0.5536747685185185
+    },
+    {
+      "i": 31,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 0.44994212962962965
+    },
+    {
+      "i": 32,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 0.4505208333333333
+    },
+    {
+      "i": 33,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 0.39829282407407407
+    },
+    {
+      "i": 34,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 0.28978587962962965
+    },
+    {
+      "i": 35,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 0.34346064814814814
+    },
+    {
+      "i": 36,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 0.2638888888888889
+    },
+    {
+      "i": 37,
+      "active": false,
+      "clear": true,
+      "switch": true,
+      "mae": 0.17780671296296297
+    },
+    {
+      "i": 38,
+      "active": false,
+      "clear": true,
+      "switch": false,
+      "mae": 0.2076099537037037
+    },
+    {
+      "i": 39,
+      "active": false,
+      "clear": true,
+      "switch": false,
+      "mae": 0.20717592592592593
+    },
+    {
+      "i": 40,
+      "active": false,
+      "clear": true,
+      "switch": false,
+      "mae": 0.20833333333333334
+    },
+    {
+      "i": 41,
+      "active": false,
+      "clear": true,
+      "switch": false,
+      "mae": 0.19343171296296297
+    },
+    {
+      "i": 42,
+      "active": false,
+      "clear": true,
+      "switch": false,
+      "mae": 0.25
+    },
+    {
+      "i": 43,
+      "active": false,
+      "clear": true,
+      "switch": false,
+      "mae": 0.19429976851851852
+    },
+    {
+      "i": 44,
+      "active": false,
+      "clear": true,
+      "switch": false,
+      "mae": 0.21383101851851852
+    },
+    {
+      "i": 45,
+      "active": false,
+      "clear": true,
+      "switch": false,
+      "mae": 0.2332175925925926
+    },
+    {
+      "i": 46,
+      "active": false,
+      "clear": true,
+      "switch": false,
+      "mae": 0.19140625
+    },
+    {
+      "i": 47,
+      "active": false,
+      "clear": true,
+      "switch": false,
+      "mae": 0.19328703703703703
+    },
+    {
+      "i": 48,
+      "active": false,
+      "clear": true,
+      "switch": false,
+      "mae": 0.23046875
+    },
+    {
+      "i": 49,
+      "active": false,
+      "clear": true,
+      "switch": false,
+      "mae": 0.2058738425925926
+    },
+    {
+      "i": 50,
+      "active": false,
+      "clear": true,
+      "switch": false,
+      "mae": 0.22005208333333334
+    },
+    {
+      "i": 51,
+      "active": false,
+      "clear": true,
+      "switch": false,
+      "mae": 0.20225694444444445
+    },
+    {
+      "i": 52,
+      "active": false,
+      "clear": true,
+      "switch": false,
+      "mae": 0.2152777777777778
+    },
+    {
+      "i": 53,
+      "active": false,
+      "clear": true,
+      "switch": false,
+      "mae": 0.1847511574074074
+    },
+    {
+      "i": 54,
+      "active": false,
+      "clear": true,
+      "switch": false,
+      "mae": 0.24638310185185186
+    },
+    {
+      "i": 55,
+      "active": false,
+      "clear": true,
+      "switch": false,
+      "mae": 0.2433449074074074
+    },
+    {
+      "i": 56,
+      "active": false,
+      "clear": true,
+      "switch": false,
+      "mae": 0.19227430555555555
+    },
+    {
+      "i": 57,
+      "active": false,
+      "clear": true,
+      "switch": false,
+      "mae": 0.21498842592592593
+    },
+    {
+      "i": 58,
+      "active": false,
+      "clear": true,
+      "switch": false,
+      "mae": 0.29195601851851855
+    }
+  ],
+  "snap": {
+    "mirror": {
+      "luma": 149.1120989539071,
+      "clear": true,
+      "mirror": {},
+      "disabledLuma": 152.59260318311698,
+      "delta": 4.267248263888889,
+      "isolated": "planar"
+    },
+    "bath": {
+      "luma": 130.55323550513856,
+      "clear": true,
+      "mirror": {},
+      "disabledLuma": 90.43470620229411,
+      "delta": 37.80333767361111,
+      "isolated": "gi"
+    },
+    "shower": {
+      "luma": 134.5627054495931,
+      "clear": true,
+      "mirror": {},
+      "disabledLuma": 127.99300156162836,
+      "delta": 7.455794270833334,
+      "isolated": "glass"
+    },
+    "lounge": {
+      "luma": 74.7864115538698,
+      "clear": true,
+      "mirror": {},
+      "disabledLuma": 50.03824837844696,
+      "delta": 24.344166666666666,
+      "isolated": "gi"
+    },
+    "pane": {
+      "luma": 107.81515514149417,
+      "clear": true,
+      "mirror": {},
+      "disabledLuma": 95.7073994071721,
+      "delta": 14.107654803240742,
+      "isolated": "glass"
+    }
+  },
+  "costs": {
+    "enabled": [
+      20.600000023841858,
+      14.800000011920929,
+      17.100000023841858,
+      21,
+      24.80000001192093
+    ],
+    "disabled": [
+      6,
+      7.099999964237213,
+      6.800000011920929,
+      10.299999952316284,
+      8.199999988079071
+    ]
+  },
+  "seconds": 1.2986000000238418,
+  "panes": [
+    {
+      "name": "windows",
+      "side": 2
+    },
+    {
+      "name": "bath",
+      "side": 2
+    }
+  ],
+  "stats": [
+    {
+      "invalid": 15,
+      "blocked": 4198,
+      "filtered": 40502,
+      "nonfinite": 0
+    },
+    {
+      "invalid": 15,
+      "blocked": 4380,
+      "filtered": 40320,
+      "nonfinite": 0
+    }
+  ],
+  "glError": 0,
+  "lost": false,
+  "size": 768,
+  "transferMax": 1.5120081018518519,
+  "transfer": {
+    "i": 37,
+    "active": false,
+    "clear": true,
+    "switch": true,
+    "mae": 0.17780671296296297
+  },
+  "targetEstimateBytes": 21233664,
+  "medianMs": {
+    "enabled": 20.600000023841858,
+    "disabled": 7.099999964237213
+  },
+  "limits": "Estimated RGBA16F + depth32 target with 2x MSAA plus resolve, excluding alignment and driver decisions. Costs are synchronized end-to-end draws with one-pixel readback at an unchanged pose. Five pairs after warmup cannot establish sustained speed or isolate GPU time. Luma and MAE are display-referred code values."
+}

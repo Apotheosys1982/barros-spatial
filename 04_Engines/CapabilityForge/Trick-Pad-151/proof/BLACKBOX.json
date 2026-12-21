@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-21T03:42:53.987503+00:00",
+  "work_order_id": "ALPINE-PAD-151",
+  "operation": "ALPINE 1.5.1 mobile trick pad",
+  "method": "Simulate repeated commands and replay seeks, then use Chromium touch events on desktop resources and Netlify",
+  "input_references": [
+    "00_MissionControl/Approvals/ALPINE-Netlify-standing.md",
+    "04_Engines/CapabilityForge/Trick-Pad-151/brief.md"
+  ],
+  "artifacts": [
+    "04_Engines/CapabilityForge/Trick-Pad-151/brief.md",
+    "04_Engines/CapabilityForge/Trick-Pad-151/README.md",
+    "04_Engines/CapabilityForge/Trick-Pad-151/web/index.html",
+    "04_Engines/CapabilityForge/Trick-Pad-151/web/alpine-630d7d60d1e4.js",
+    "04_Engines/CapabilityForge/Trick-Pad-151/proof/deploy.json",
+    "04_Engines/CapabilityForge/Trick-Pad-151/proof/regression.json",
+    "04_Engines/CapabilityForge/Trick-Pad-151/proof/live-touch.json",
+    "04_Engines/CapabilityForge/Trick-Pad-151/proof/app-touch.json",
+    "04_Engines/CapabilityForge/Trick-Pad-151/proof/pad-trials.json",
+    "04_Engines/CapabilityForge/Trick-Pad-151/proof/live-chain.jpg"
+  ],
+  "observed_results": [
+    "14 first-step contacts, 28 air presses, 1710 approaches and 1854 replay seeks",
+    "Six expert films and four archive imports. Steering, tuck, taps and holds passed on live site.",
+    "Published 6b289fe6208716f825ac639d"
+  ],
+  "errors": [
+    "1.5.0 sent jump on every down and dropped subsequent actions."
+  ],
+  "corrective_actions": [
+    "Classify commands at consumption. Advance independent rotation and grip lanes based on airtime."
+  ],
+  "next_authorized_action": "Collect physical-device feedback.",
+  "status": "passed",
+  "environment": "Apple Silicon, Chrome 844 × 390 touch emulation on Netlify and offline",
+  "checks": [
+    "Physical iPhone latency unmeasured.",
+    "See README for duration and older reader limits."
+  ],
+  "work_order_revision": "1.5.1"
+}

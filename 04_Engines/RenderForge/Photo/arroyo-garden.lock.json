@@ -1,0 +1,129 @@
+[
+  {
+    "gate": 1,
+    "asset": "Arroyo-012-garden",
+    "decision": {
+      "status": "pass",
+      "brief": "art/garden/candidates.txt",
+      "refinement": "art/garden/refined.png",
+      "decision": "art/garden/decision.md"
+    },
+    "files": {
+      "brief": "12b37678c1bbfc5e2873591bc16bbcb2a4da51459f739a7fc2a340ea32a2c604",
+      "refinement": "58e9abff15eeec77f391a52adf7386050ce1dee27a93fa4be22fb330f87602e7",
+      "decision": "2084084521d2665ac598269a1b3ab231de901eb4666c1364e915636e1a6300a7",
+      "candidate/A": "e7a9e9bfc959fdd6c45def866a0344b001ac7375411a662c6c4990dbc075b55a",
+      "candidate/B": "e7a9e9bfc959fdd6c45def866a0344b001ac7375411a662c6c4990dbc075b55a",
+      "candidate/C": "e7a9e9bfc959fdd6c45def866a0344b001ac7375411a662c6c4990dbc075b55a"
+    },
+    "parent": null,
+    "candidates": {
+      "A": [
+        "art/garden/candidates.png",
+        "row A"
+      ],
+      "B": [
+        "art/garden/candidates.png",
+        "row B"
+      ],
+      "C": [
+        "art/garden/candidates.png",
+        "row C"
+      ]
+    },
+    "selected": "A",
+    "reviews": {
+      "Creative": "art/garden/decision.md",
+      "garden": "art/garden/review.md"
+    },
+    "reviewHashes": {
+      "Creative": "2084084521d2665ac598269a1b3ab231de901eb4666c1364e915636e1a6300a7",
+      "garden": "a41a929f9d1c622c478866ee2968283c4d00831ac396df67c6e889e07d3a6604"
+    },
+    "corrections": [],
+    "sha256": "0da5492696add48260cfc0a077af983db76920f1b8087d2291af6d9977902367"
+  },
+  {
+    "gate": 2,
+    "asset": "Arroyo-012-garden",
+    "decision": {
+      "status": "pass",
+      "front": "art/garden/refined.png",
+      "side": "art/garden/refined.png",
+      "threeQuarter": "art/garden/refined.png",
+      "closeup": "art/garden/refined.png",
+      "construction": "art/garden/refined.png",
+      "specification": "art/garden/spec.md"
+    },
+    "files": {
+      "front": "58e9abff15eeec77f391a52adf7386050ce1dee27a93fa4be22fb330f87602e7",
+      "side": "58e9abff15eeec77f391a52adf7386050ce1dee27a93fa4be22fb330f87602e7",
+      "threeQuarter": "58e9abff15eeec77f391a52adf7386050ce1dee27a93fa4be22fb330f87602e7",
+      "closeup": "58e9abff15eeec77f391a52adf7386050ce1dee27a93fa4be22fb330f87602e7",
+      "construction": "58e9abff15eeec77f391a52adf7386050ce1dee27a93fa4be22fb330f87602e7",
+      "specification": "d6686205d1e16974bffb7b57dfca14b7eba7c78c1661f756c87727eb33bb4050"
+    },
+    "parent": "0da5492696add48260cfc0a077af983db76920f1b8087d2291af6d9977902367",
+    "corrections": [],
+    "sha256": "5d1972db70a9e433a773449a3a7792f7945dfa45dac40b89a3d9905b1a3cdb46"
+  },
+  {
+    "gate": 3,
+    "asset": "Arroyo-012-garden",
+    "decision": {
+      "status": "pass",
+      "model": "src/garden.js",
+      "meshCheck": "proof/stage/checks.json",
+      "comparison": "proof/stage/compare.md"
+    },
+    "files": {
+      "model": "6ee371f849df3c5ad800331581143d6522a628021c5fcbad0320416ef849d7cc",
+      "meshCheck": "4ed54cccc626c9f30b1658511f0140c155cad2fc8cab0d2053126231acb9c24d",
+      "comparison": "3a23baaceeb42420119c6121709c5173d95e0d207e52303d9aa20de23bdb31b8"
+    },
+    "parent": "5d1972db70a9e433a773449a3a7792f7945dfa45dac40b89a3d9905b1a3cdb46",
+    "corrections": [],
+    "sha256": "251bb2e9a9b8eb7a13cc746b255f1842ff570a4922b51ec471d6110b33fbf1e6"
+  },
+  {
+    "gate": 4,
+    "asset": "Arroyo-012-garden",
+    "decision": {
+      "status": "pass",
+      "texture": "maps/garden.png",
+      "channels": "src/materials.js",
+      "detailRender": "proof/stage/garden-detail.jpg",
+      "assessment": "proof/stage/compare.md"
+    },
+    "files": {
+      "texture": "a7bf7ab6194fcbb71b1c239892e6fa12a0154c6447de0d34a2305511495cae4b",
+      "channels": "ac8c0ea1ce37ae866e53f84d3b3aef9babb16b395382009f442659aa220071a9",
+      "detailRender": "5c887ef06c60e69e71e029b6f79c0c209301f8c3f178e6043ffb26ed4ebb1ede",
+      "assessment": "3a23baaceeb42420119c6121709c5173d95e0d207e52303d9aa20de23bdb31b8"
+    },
+    "parent": "251bb2e9a9b8eb7a13cc746b255f1842ff570a4922b51ec471d6110b33fbf1e6",
+    "corrections": [],
+    "sha256": "9717b1989e6f46eff6b901d4e4aa3a0996fa44f04c0f3e3732fa774f8d664411"
+  },
+  {
+    "gate": 5,
+    "asset": "Arroyo-012-garden",
+    "decision": {
+      "status": "pass",
+      "hero": "proof/stage/garden-hero.jpg",
+      "alternate": "proof/stage/garden-alternate.jpg",
+      "comparison": "proof/stage/compare.md",
+      "qa": "proof/stage/independent.md",
+      "qaReviewer": "blind_final12"
+    },
+    "files": {
+      "hero": "0fbdb11f3d119ffa16d7d57d73f2ab6c87482f3cc8060e4408fb4f6ea5f844d1",
+      "alternate": "5b4e99831518a4f047d3692b8402e6099a735d3b979cf83a223aadec6a3db676",
+      "comparison": "3a23baaceeb42420119c6121709c5173d95e0d207e52303d9aa20de23bdb31b8",
+      "qa": "69b500c35119018de2ce04cad83c5c92b0d7a4e0cdfaa7d6484ab065142403ff"
+    },
+    "parent": "9717b1989e6f46eff6b901d4e4aa3a0996fa44f04c0f3e3732fa774f8d664411",
+    "corrections": [],
+    "sha256": "c81051a6edc2bdbe642fd9b006c585564d256673fb4b22dd5a2f690bd7301ab0"
+  }
+]

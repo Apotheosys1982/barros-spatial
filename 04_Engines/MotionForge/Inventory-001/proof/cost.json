@@ -1,0 +1,9 @@
+{
+ "asOf":"2026-12-20",
+ "studioBalanceDisplay":1500,
+ "source":"Signed-in Studio header, read visually. No MCP balance, price or quota endpoint in catalog.",
+ "reference":"~/.codex/skills/tripo-studio-mcp/references/credit-rules.md (skill 0.1.16)",
+ "credits":{"rigging/animation":"20 reference row","motion generation":"20 reference, unit unspecified","motion retarget":"10 per task","own export":"0 credits, plan quota may apply"},
+ "paidTasksSubmitted":0,
+ "scope":"Reference estimates only. Actual plan charges and remaining export allowances unverified."
+}

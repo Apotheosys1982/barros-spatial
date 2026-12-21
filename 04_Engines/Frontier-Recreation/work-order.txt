@@ -1,0 +1,1224 @@
+BARROSSpatial:
+
+  Production:
+    WorkOrder: FG-EXPANSION-RECREATION-001
+    Production: Frontier Ground
+    Edition: Recreation & Imagination
+    ExecutionMode: CompleteAuthorizedProduction
+    DevelopmentApproach: SystematicIncrementalImplementation
+    Baseline: LatestAcceptedFrontierGroundProduction
+    Authorization: ExecuteEntireWorkOrder
+    CreativeAuthority: BARROSSpatialArtisticDirection
+
+    PrimaryObjective:
+      Expand Frontier Ground from an interactive residential sandbox
+      into a living recreational environment in which animals independently
+      participate in activities, discover entertainment, socialize,
+      play sports, and inhabit customizable personal spaces.
+
+    GoverningPrinciple:
+      The world must remain alive and entertaining even when the
+      player is not directly participating in an activity.
+
+  ProductionInvariants:
+
+    Continuity:
+      PreserveExistingArtStyle: true
+      PreserveExistingArchitecture: true
+      PreserveExistingAnimalIdentities: true
+      PreserveExistingCharacterControls: true
+      PreserveExistingCreatorControls: true
+      PreserveExistingPoolSystems: true
+      PreserveExistingTraversalSystems: true
+      PreserveExistingTreehouseIdentities: true
+      PreserveAcceptedEnvironmentalDetails: true
+      PreserveDesktopAndMobileCompatibility: true
+      PreserveOfflineExecution: true
+      PreserveRollbackCapability: true
+
+    ArtisticDoctrine:
+      BARROSArtisticAuthorityFirst: true
+      ImageGenerationFirstForNewHeroAssets: true
+      OriginalAssetProduction: true
+      ReferenceDrivenAssetDevelopment: true
+      EnvironmentalCongruity: mandatory
+      UnnecessaryVisualRegression: prohibited
+      PlaceholderAssetsInFinalProduction: prohibited
+      GenericLowQualityProceduralSubstitutes: prohibited
+
+    ExecutionDoctrine:
+      CompleteAuthorizedExecutionScope: true
+      InspectExistingArchitectureBeforeModification: true
+      ReuseEstablishedEngineCapabilities: true
+      AvoidUnnecessaryDependencyExpansion: true
+      ResolveCrossSystemConflicts: true
+      RequireEvidenceForCompletionClaims: true
+      PreservePreviousAcceptedBuild: true
+      DevelopInIsolatedRevision: true
+      NoPrematureCompletion: true
+
+  ProductionAuthority:
+
+    ExecutiveProducer:
+      Responsibility:
+        - Maintain alignment with the complete work order.
+        - Prevent unauthorized changes to accepted features.
+        - Coordinate implementation dependencies.
+        - Resolve conflicts between production disciplines.
+
+    IndependentArtDirector:
+      Responsibility:
+        - Inspect the existing Frontier Ground visual identity.
+        - Establish cohesive artistic direction for all additions.
+        - Generate and evaluate original visual concepts.
+        - Approve materials, proportions, colors and environmental placement.
+        - Reject visually incongruous or unfinished assets.
+        - Inspect completed features in the actual game environment.
+
+      Authority:
+        RejectProductionAssets: true
+        RequireAssetReconstruction: true
+        RequireEnvironmentalCorrections: true
+        RequireIndependentVisualReview: true
+
+    GameplayDirector:
+      Responsibility:
+        - Design entertaining and discoverable activities.
+        - Maintain intuitive player interactions.
+        - Ensure activities remain enjoyable across animal species.
+        - Prevent repetitive or monotonous autonomous behavior.
+
+    AnimalBehaviorDirector:
+      Responsibility:
+        - Expand autonomous recreational intelligence.
+        - Maintain individual animal personalities.
+        - Balance activity preferences and social interactions.
+        - Validate player-to-NPC transitions.
+
+    PhysicsDirector:
+      Responsibility:
+        - Own recreational movement and object interactions.
+        - Validate trampoline physics.
+        - Validate sports-ball behavior.
+        - Prevent clipping, unstable collisions and unintended movement.
+
+    InteriorDesignDirector:
+      Responsibility:
+        - Design inhabitable treehouse interiors.
+        - Establish furniture collections.
+        - Ensure appropriate scale and spatial organization.
+        - Preserve coherent interior lighting and materials.
+
+    QualityAssuranceDirector:
+      Responsibility:
+        - Independently evaluate every production requirement.
+        - Maintain a requirement-level verification registry.
+        - Conduct regression testing against the accepted baseline.
+        - Prevent unsupported completion declarations.
+
+  Phase00_BaselineInspection:
+
+    RequiredActions:
+      - Locate and launch the latest accepted Frontier Ground build.
+      - Inspect the source architecture and production history.
+      - Inventory all playable animals and autonomous animal entities.
+      - Identify all animal-controller implementations.
+      - Identify existing physics, navigation and interaction systems.
+      - Identify every existing treehouse and its entrance.
+      - Inspect the human residence and kitten recreation area.
+      - Inspect existing furniture and environmental asset systems.
+      - Inspect current mobile and desktop controls.
+      - Record baseline screenshots and performance measurements.
+      - Establish available storage and memory budgets.
+      - Create a recoverable baseline checkpoint.
+
+    ArchitecturalRequirements:
+      DoNotAssumeExistingModuleNames: true
+      RecoverActualImplementation: true
+      IntegrateRatherThanBlindlyReplace: true
+
+  Phase01_TrampolineRecreation:
+
+    Objective:
+      Introduce a fully interactive outdoor trampoline accessible
+      to both player-controlled and autonomous animals.
+
+    EnvironmentalPlacement:
+      Location: ExistingOutdoorProperty
+
+      SelectionCriteria:
+        - Sufficient surrounding recreational space.
+        - No obstruction of existing walkways.
+        - No interference with pool access.
+        - No interference with treehouse entrances.
+        - Appropriate relationship to surrounding landscaping.
+        - Clear visibility during normal exploration.
+
+      PreserveExistingPropertyLayout: true
+
+    ArtDirection:
+
+      Trampoline:
+        Style: PremiumResidentialRecreationEquipment
+
+        Components:
+          - Circular or appropriately proportioned jumping surface.
+          - Detailed woven trampoline mat.
+          - Padded perimeter.
+          - Realistic structural supporting frame.
+          - Protective spring coverings.
+          - Appropriate access opening.
+          - Optional protective enclosure integrated with the design.
+
+        MaterialQuality:
+          Frame: CoatedMetal
+          JumpingSurface: WovenElasticFabric
+          Perimeter: PaddedWeatherResistantMaterial
+          Details: PhysicallyCoherentMaterialResponse
+
+    InteractivePhysics:
+
+      SurfaceBehavior:
+        ResponsiveElasticDeformation: true
+        VisibleSurfaceCompression: true
+        SmoothElasticRecovery: true
+        StableBounceBehavior: true
+        SpeciesAppropriateAnimation: true
+        RepeatedBounceSupport: true
+        SafeLandingTransitions: true
+
+      MultipleOccupants:
+        Enabled: true
+        IndependentCharacterMovement: true
+        StableSimultaneousUse: true
+        PreventCharacterInterpenetration: true
+
+    AnimalEligibility:
+
+      UniversalParticipation:
+        Enabled: true
+        ApplicableToAllExistingAnimalSpecies: true
+        DynamicallyDiscoverAnimalRoster: true
+
+      ParticipationModes:
+        - PlayerControlled
+        - AutonomousNPC
+        - SimultaneousSocialPlay
+
+      SpeciesAdaptation:
+        Cats: PlayfulJumpingAndLanding
+        Kittens: SmallerGentlerBounces
+        Birds: LandingAndPlayfulHopping
+        OtherAnimals: AppropriateExistingLocomotionAdaptations
+
+      MandatoryBehavior:
+        Animals must be capable of discovering, approaching,
+        entering, using and departing the trampoline independently.
+
+        Trampoline participation must never depend upon the player
+        currently occupying or activating the trampoline.
+
+    AutonomousActivities:
+
+      ActivityLifecycle:
+        - DiscoverRecreationOpportunity
+        - ApproachTrampoline
+        - EnterAvailablePlayArea
+        - ParticipateInRecreation
+        - InteractPlayfullyWithOtherParticipants
+        - CompleteActivity
+        - DepartNaturally
+        - SelectAnotherActivity
+
+      BehavioralVariation:
+        VariableParticipationDuration: true
+        IndividualActivityPreferences: true
+        VariablePlayfulness: true
+        VoluntaryParticipation: true
+        PreventPerpetualActivityLoops: true
+
+    AccessControls:
+      Player:
+        UseExistingInteractionArchitecture: true
+        ProvideContextualEntryPrompt: true
+        ProvideNaturalExitMethod: true
+
+      NPC:
+        RequirePlayerActivation: false
+        SupportIndependentNavigation: true
+        SupportActivityScheduling: true
+
+  Phase02_AnimalBehaviorRebalancing:
+
+    Objective:
+      Correct excessive pool-seeking behavior without removing
+      swimming or aquatic recreation from any animal.
+
+    DiagnosticTarget:
+      SuspectedCharacter: OrangeCat
+      ConfirmActualCharacterIdentity: true
+      InspectBeforeCorrection: true
+
+    RootCauseAnalysis:
+      Investigate:
+        - Pool activity selection probability.
+        - Activity utility scoring.
+        - Navigation destination weighting.
+        - Reentry cooldown behavior.
+        - Activity completion behavior.
+        - Repeated destination selection.
+        - Individual personality preferences.
+        - NPC state transition defects.
+
+    CorrectiveRequirements:
+
+      PreserveSwimmingCapability: true
+      PreserveOccasionalPoolVisits: true
+      ReduceExcessivePoolPreference: true
+
+      IntroduceActivityDiversity:
+        - GardenExploration
+        - TrampolineRecreation
+        - SocialInteraction
+        - TreehouseVisits
+        - Resting
+        - IndoorPlay
+        - OutdoorPlay
+        - ExistingWorldActivities
+
+      ActivitySelection:
+        WeightedPreferences: true
+        RecentActivityMemory: true
+        RepetitionPenalty: true
+        ActivitySpecificCooldowns: true
+        ContextualOpportunityEvaluation: true
+        IndividualPersonalityPreservation: true
+
+      ProhibitedSolutions:
+        - Completely disable swimming.
+        - Permanently exclude the orange cat from the pool.
+        - Replace all personality differences with identical behavior.
+        - Use arbitrary teleportation to interrupt activities.
+
+    Verification:
+      CompareBaselineAndRevisedBehavior: true
+      ConductExtendedAutonomousObservation: true
+      RecordActivityDistribution: true
+      ConfirmSwimmingRemainsFunctional: true
+      ConfirmMeaningfulActivityDiversity: true
+
+  Phase03_BirdWaterBalloonMinigame:
+
+    Objective:
+      Introduce an original third-person recreational water-balloon
+      minigame available to the player while controlling the bird.
+
+    ActivationContexts:
+      - RooftopPerches
+      - TreeBranches
+      - TreehousePlatforms
+      - OtherApprovedElevatedPerches
+
+    ActivationRequirements:
+      BirdMustBePerched: true
+      StableCameraPosition: true
+      ContextualInteractionPrompt: true
+      PreserveNormalFlightMode: true
+      PreserveNormalBirdMovement: true
+      AllowImmediateReturnToNormalMode: true
+
+    RecreationMode:
+
+      Name: Water Balloon Party
+      Perspective: ThirdPerson
+      Genre: PlayfulCartoonRecreation
+      Presentation: CongruentWithFrontierGround
+
+      Equipment:
+        Type: OriginalStylizedToySlingshot
+        ArtisticQuality: ProductionGrade
+        Appearance: ColorfulRecreationalToy
+        RealWorldWeaponSimulation: false
+
+      WaterBalloons:
+        ProceduralColorSelection: true
+
+        ColorPalette:
+          - Blue
+          - Red
+          - Yellow
+          - Green
+          - Purple
+          - Orange
+          - Pink
+          - Cyan
+
+        VisualProperties:
+          TranslucentWaterAppearance: true
+          ElasticBalloonAnimation: true
+          SurfaceHighlights: true
+          VisibleColorVariation: true
+          PlayfulSplashEffects: true
+
+      Gameplay:
+        - Discover playful splash opportunities from elevated perches.
+        - Participate in optional water-balloon challenges.
+        - Receive points for successful recreational interactions.
+        - Observe amusing reactions from participating animals.
+        - Return seamlessly to normal bird exploration.
+
+      ParticipatingAnimals:
+        Cats: true
+        OtherCompatibleAnimals: true
+        VoluntaryPlayParticipation: true
+        AllowAnimalsToDepartActivity: true
+
+      AnimalReactions:
+        - PlayfulSurprise
+        - BriefWaterSplashEffect
+        - ShakeWaterFromFur
+        - CuriousInvestigation
+        - PlayfulMovement
+        - ReturnToNormalBehavior
+
+      RecreationInvariants:
+        AnimalInjury: false
+        HealthDamage: false
+        DistressSimulations: false
+        PersistentNegativeEffects: false
+        EntirelyFictionalPlayMechanics: true
+
+    CameraSystem:
+      ThirdPersonRecreationCamera: true
+      PreserveExistingBirdVisualIdentity: true
+      SmoothModeTransitions: true
+      EnvironmentalOcclusionAwareness: true
+      PreventCameraClipping: true
+      MobileCompatibility: true
+
+    Interface:
+      MinimalHUD: true
+      ContextualInstructions: true
+      TemporaryScoreDisplay: true
+      ExistingControlArchitecturePreferred: true
+      UnnecessaryPermanentControls: prohibited
+
+  Phase04_IndoorKittenSports:
+
+    Objective:
+      Transform the existing kitten recreation area into an
+      interactive miniature indoor sports and social-play environment.
+
+    ExistingEnvironment:
+      PreserveHumanResidence: true
+      PreserveKittenRecreationArea: true
+      PreserveExistingInteriorDesignLanguage: true
+
+    SpatialRequirements:
+      OrganizeActivitiesWithinAvailableSpace: true
+      PreserveNavigableWalkways: true
+      PreventFurnitureObstruction: true
+      AppropriateKittenScale: true
+      AvoidExcessiveVisualClutter: true
+
+    SportsSystem:
+
+      Activity01_MiniSoccer:
+
+        ExistingBallReplacement:
+          ReplaceCurrentGenericBall: true
+          NewAsset: MiniatureSoccerBall
+          Scale: AppropriateToExistingKittens
+
+        ArtisticRequirements:
+          - Recognizable soccer-ball panel construction.
+          - Detailed surface material.
+          - Appropriate soft indoor recreational appearance.
+          - Visually convincing rolling and bouncing.
+
+        Environment:
+          - Miniature goals.
+          - Clearly identifiable play area.
+          - Optional subtle floor markings.
+          - Appropriate boundaries that preserve interior navigation.
+
+        InteractiveMechanics:
+          BallRolling: true
+          BallBouncing: true
+          PawBasedInteractionAnimations: true
+          PlayerControlledParticipation: true
+          AutonomousKittenParticipation: true
+          GoalRecognition: true
+          ScoreTracking: true
+          AutomaticRoundReset: true
+
+        SocialPlay:
+          OneVersusOne: true
+          MultipleKittenParticipation: true
+          CooperativeBallPlay: true
+          CasualUnscoredPlay: true
+
+        CriticalRequirement:
+          The soccer ball must remain physically interactive throughout
+          the entire usable recreation area rather than being restricted
+          to a small decorative animation loop.
+
+      Activity02_MiniBasketball:
+
+        Environment:
+          - Appropriately scaled miniature hoop.
+          - Backboard.
+          - Miniature basketball.
+          - Compact recreational playing surface.
+
+        Mechanics:
+          PlayfulBallInteraction: true
+          ScoringDetection: true
+          AutonomousParticipation: true
+          PlayerParticipation: true
+          SpeciesAppropriateAnimation: true
+          AutomaticBallRecovery: true
+
+      Activity03_RollingBallChallenge:
+
+        Environment:
+          - Small recreational targets.
+          - Interactive rolling balls.
+          - Reconfigurable challenge elements.
+
+        Mechanics:
+          TargetRecognition: true
+          Scoring: true
+          RandomizedChallengeVariation: true
+          AutonomousParticipation: true
+
+      Activity04_KittenAgility:
+
+        Environment:
+          - Soft miniature obstacles.
+          - Small tunnels.
+          - Cushioned platforms.
+          - Playful traversal elements.
+
+        Mechanics:
+          SequentialActivityObjectives: true
+          AutonomousExploration: true
+          PlayerControlledParticipation: true
+          OptionalTimedChallenges: true
+
+    AutonomousSportsIntelligence:
+
+      Capabilities:
+        - DiscoverAvailableSports.
+        - RecognizeOtherParticipatingKittens.
+        - InitiateCasualPlay.
+        - ParticipateInSharedActivities.
+        - RecognizeRoundCompletion.
+        - TransitionBetweenActivities.
+        - RecoverDisplacedSportsEquipment.
+        - ResumeNormalAutonomousBehavior.
+
+      PlayerPresenceRequired: false
+      BackgroundRecreationEnabled: true
+      SupportPlayerJoiningExistingActivity: true
+      PreventPermanentSportsParticipation: true
+
+    Presentation:
+      PremiumMiniatureSportsAssets: true
+      CohesiveColorPalette: true
+      AppropriateInteriorLighting: true
+      PlayfulAudioFeedback: true
+      OriginalSoundDesign: true
+
+  Phase05_ExpandedTreehouseInteriors:
+
+    Objective:
+      Transform every existing treehouse into a discoverable,
+      inhabitable miniature residence with an interior substantially
+      larger than its exterior dimensions suggest.
+
+    SpatialConcept:
+      Name: ExpandedInteriorSpaces
+      DesignPrinciple: InteriorSpatialExpansion
+      OriginalArchitecturalIdentity: true
+
+      Exterior:
+        PreserveExistingTreehouseAppearance: true
+        PreserveExteriorPhysicalDimensions: true
+        PreserveExistingTreePlacement: true
+        PreserveExistingEntranceLocations: true
+
+      Interior:
+        IndependentSpatialDimensions: true
+        LargerThanCorrespondingExterior: true
+        ArchitecturallyBelievableWithinInterior: true
+        FullyNavigable: true
+        FullyInteractive: true
+
+    ArchitecturalImplementation:
+
+      EvaluateExistingEngineCapabilities:
+        - Scene partitioning.
+        - Portal transitions.
+        - Independent interior coordinate spaces.
+        - Render-layer isolation.
+        - Spatial resource management.
+        - Camera transitions.
+        - NPC navigation across connected spaces.
+
+      SelectMostAppropriateArchitecture: true
+
+      TransitionRequirements:
+        SeamlessEntry: true
+        SeamlessExit: true
+        PreserveCharacterIdentity: true
+        PreserveCharacterState: true
+        PreserveCameraOrientationWhereAppropriate: true
+        CorrectInteriorSpawnPosition: true
+        CorrectExteriorReturnPosition: true
+        AvoidVisibleTeleportationArtifacts: true
+        AvoidUnnecessaryLoadingScreens: true
+
+      WindowSystem:
+        CoherentExteriorImpression: true
+        AppropriateDayNightSynchronization: true
+        BelievableEnvironmentalIllumination: true
+        PreventImpossibleGeometryExposure: true
+
+      SpatialIsolation:
+        PreventExteriorInteriorGeometryConflicts: true
+        PreventCrossInteriorVisibilityArtifacts: true
+        PreventIncorrectCollisionInteractions: true
+        MaintainIndependentNavigationSpaces: true
+
+    TreehouseInteriorDesign:
+
+      DesignLanguage:
+        MiniaturePremiumResidentialArchitecture
+
+      CoreMaterials:
+        - WarmNaturalWood
+        - WovenTextiles
+        - SoftUpholstery
+        - DetailedMiniatureFlooring
+        - AppropriatelyScaledDecorativeAccents
+        - WarmResidentialLighting
+
+      UniversalInteriorRequirements:
+        - Sufficient usable floor area.
+        - Clearly organized circulation space.
+        - Comfortable resting areas.
+        - Decorative furniture.
+        - Functional lighting.
+        - Opportunities for animal recreation.
+        - Multiple customization opportunities.
+
+      InteriorArchetypes:
+
+        CozyLodge:
+          Features:
+            - Miniature sofa.
+            - Cushioned sleeping nook.
+            - Small reading lamp.
+            - Wooden shelving.
+            - Decorative rugs.
+
+        WoodlandRetreat:
+          Features:
+            - Natural timber finishes.
+            - Indoor plants.
+            - Comfortable lounging area.
+            - Small decorative accessories.
+            - Warm ambient lighting.
+
+        RecreationLoft:
+          Features:
+            - Interactive toys.
+            - Recreational furniture.
+            - Social seating.
+            - Decorative lighting.
+            - Open play space.
+
+        ObservationSuite:
+          Features:
+            - Bird-friendly perching furniture.
+            - Lounge area.
+            - Scenic windows.
+            - Decorative tables.
+            - Adjustable lighting.
+
+      AssignmentRequirements:
+        InspectActualTreehouseCount: true
+        AssignAppropriateOriginalInteriorToEachTreehouse: true
+        AvoidIdenticalInteriorDuplication: true
+        MaintainSharedArtisticCongruity: true
+
+      InteriorScale:
+        SuitableForActualAnimalDimensions: true
+        ComfortableExploration: true
+        SufficientFurnitureClearance: true
+        AppropriateCameraHeight: true
+        PreventCrampedInteriorLayouts: true
+
+    AutonomousTreehouseUsage:
+
+      NPCNavigation:
+        DiscoverTreehouseEntrances: true
+        EnterExpandedInterior: true
+        NavigateInteriorFurniture: true
+        UseInteriorRecreationalObjects: true
+        RestInsideTreehouse: true
+        SocializeInsideTreehouse: true
+        ExitToCorrectExteriorLocation: true
+
+      PlayerPresenceRequired: false
+
+      StatePersistence:
+        IndependentTreehouseOccupancy: true
+        PersistentInteriorCustomization: true
+        PersistentAnimalActivities: true
+        PreserveOccupancyAcrossPlayerTransitions: true
+
+  Phase06_FurnitureAndInteriorCustomization:
+
+    Objective:
+      Establish a unified interior customization system supporting
+      both the primary human residence and every expanded treehouse.
+
+    ProposedReusableCapability:
+      Name: HabitatForge
+
+      Integration:
+        EvaluateExistingCreatorArchitecture: true
+        ExtendExistingSystemsWhereAppropriate: true
+        AvoidDuplicatedCreatorFrameworks: true
+
+    SupportedEnvironments:
+      HumanResidence: true
+      ExpandedTreehouseInteriors: true
+      FutureCompatibleResidentialInteriors: true
+
+    InteractionModes:
+
+      NormalExploration:
+        PreserveExistingControls: true
+        FurnitureEditingDisabledByDefault: true
+
+      InteriorCustomization:
+        ExplicitActivation: true
+        ContextualEntryMethod: true
+        ClearEditingFeedback: true
+        ImmediateReturnToNormalExploration: true
+
+    FurnitureOperations:
+      SelectExistingFurniture: true
+      MoveFurniture: true
+      RotateFurniture: true
+      RepositionFurniture: true
+      AddFurniture: true
+      RemoveEligibleFurniture: true
+      ReplaceFurniture: true
+      PreviewBeforePlacement: true
+      CancelUncommittedChanges: true
+      Undo: true
+      Redo: true
+      RestoreDefaultLayout: true
+
+    FurnitureCatalog:
+
+      Seating:
+        - Sofas
+        - Armchairs
+        - Ottomans
+        - Benches
+        - Cushions
+
+      Sleeping:
+        - Miniature beds
+        - Animal sleeping nests
+        - Cushioned resting platforms
+
+      Lighting:
+        - Table lamps
+        - Floor lamps
+        - Pendant lights
+        - Wall sconces
+        - Decorative lanterns
+
+      TablesAndStorage:
+        - Coffee tables
+        - Side tables
+        - Shelving
+        - Cabinets
+
+      Decoration:
+        - Rugs
+        - Decorative pillows
+        - Indoor plants
+        - Vases
+        - Original artwork
+        - Decorative accessories
+
+      Recreation:
+        - Compatible animal toys
+        - Recreational furniture
+        - Play structures
+
+    CatalogProduction:
+      OriginalVisualConcepts: true
+      IndependentArtDirection: true
+      ImageGenerationFirstForHeroFurniture: true
+      AppropriateMeshReconstruction: true
+      PhysicallyCoherentMaterials: true
+      MultipleDistinctDesignOptions: true
+      ReuseCompatibleExistingAssets: true
+      AvoidUnnecessaryAssetDuplication: true
+
+    FurnitureVariants:
+      MaterialSelection: true
+      ColorSelectionWhereAppropriate: true
+      EnvironmentAppropriateScale: true
+      ThumbnailPreviews: true
+
+    LightingCustomization:
+      FunctionalLampSwitches: true
+      AppropriateLightEmission: true
+      LocalIlluminationResponse: true
+      CoherentShadows: true
+      AdjustableBrightnessWhereAppropriate: true
+      PreserveDayNightBehavior: true
+      PerformanceAwareLightManagement: true
+
+    PlacementValidation:
+      FloorSurfaceDetection: true
+      AppropriateWallPlacement: true
+      FurnitureCollisionDetection: true
+      PreventInvalidOverlappingPlacement: true
+      PreserveDoorwayAccess: true
+      PreserveAnimalNavigation: true
+      PreserveRecreationAreaFunctionality: true
+      PreventOutOfBoundsPlacement: true
+      ProvideValidPlacementPreview: true
+      ProvideInvalidPlacementFeedback: true
+
+    NavigationIntegration:
+      FurnitureChangesUpdateNavigation: true
+      PreserveAnimalAccessToRestingAreas: true
+      PreserveAnimalAccessToInteractiveObjects: true
+      RecoverNPCsFromChangedLayouts: true
+
+    Persistence:
+
+      SaveCustomizedLayouts: true
+      IndependentLayoutForEveryInterior: true
+      PersistentFurnitureTransforms: true
+      PersistentFurnitureSelections: true
+      PersistentLightingSettings: true
+      PersistentMaterialSelections: true
+
+      Storage:
+        IntegrateExistingPersistenceArchitecture: true
+        VersionedDataSchema: true
+        BackwardCompatibleMigration: true
+        GracefulInvalidDataRecovery: true
+
+      AdvancedOperations:
+        ExportInteriorLayout: true
+        ImportInteriorLayout: true
+        ResetIndividualInterior: true
+        PreserveOtherCustomizedInteriorsDuringReset: true
+
+    UserInterface:
+
+      VisualStyle:
+        InheritExistingFrontierGroundDesignLanguage
+
+      Catalog:
+        CategoryNavigation: true
+        FurnitureThumbnails: true
+        SelectionPreview: true
+        ContextualEditingControls: true
+
+      Mobile:
+        TouchFriendlyControls: true
+        PreserveScreenRealEstate: true
+        IntuitiveObjectManipulation: true
+
+      Desktop:
+        MouseAndKeyboardCompatibility: true
+        AppropriateExistingShortcuts: true
+
+  Phase07_UnifiedAutonomousRecreationArchitecture:
+
+    Objective:
+      Ensure that newly introduced activities are integrated into
+      the living world rather than existing as isolated player-only
+      minigames or disconnected scripted demonstrations.
+
+    ProposedReusableCapability:
+      Name: RecreationForge
+
+    ActivityRegistry:
+
+      RegisteredActivities:
+        - ExistingSwimming
+        - ExistingExploration
+        - ExistingResting
+        - ExistingSocialInteraction
+        - TrampolineRecreation
+        - IndoorSoccer
+        - IndoorBasketball
+        - RollingBallChallenges
+        - KittenAgility
+        - TreehouseExploration
+        - TreehouseResting
+        - WaterBalloonPartyParticipation
+
+      ActivityMetadata:
+        - EligibleSpecies
+        - Location
+        - Availability
+        - Occupancy
+        - ActivityDuration
+        - IndividualPreference
+        - RecentParticipation
+        - SocialCompatibility
+        - NavigationAccessibility
+
+    AnimalDecisionSystem:
+
+      BehavioralInputs:
+        - IndividualPersonality
+        - CurrentLocation
+        - RecentActivityHistory
+        - AvailableRecreationalActivities
+        - OtherAnimalPresence
+        - RestPreferences
+        - EnvironmentalContext
+        - ActivityAvailability
+
+      DecisionRequirements:
+        AutonomousActivitySelection: true
+        ContextualDecisionMaking: true
+        ActivityDiversity: true
+        SocialRecreation: true
+        NonDeterministicBehaviorVariation: true
+        AvoidExcessiveRepeatedActivities: true
+        AvoidSynchronizedIdenticalBehavior: true
+
+    CharacterControlContinuity:
+
+      NPCToPlayer:
+        PreserveCurrentCharacterLocation: true
+        PreserveCurrentActivityState: true
+        AllowNaturalActivityContinuation: true
+
+      PlayerToNPC:
+        RestoreAutonomousIntelligence: true
+        PreserveCharacterLocation: true
+        RecoverAppropriateActivityState: true
+        PreventCharacterFreezing: true
+        PreventUnintendedReset: true
+
+    BackgroundSimulation:
+      ContinueActivitiesOutsidePlayerView: true
+      MaintainLogicalWorldState: true
+      SimplifyDistantSimulationWhenNecessary: true
+      RestoreDetailedSimulationOnApproach: true
+      AvoidUnnecessaryBackgroundRendering: true
+
+  Phase08_AudioAndEnvironmentalPolish:
+
+    Objective:
+      Make each new recreational feature feel integrated into
+      the sensory identity of Frontier Ground.
+
+    SoundDesign:
+      Trampoline:
+        - Soft elastic bounce.
+        - Landing feedback.
+        - Subtle material movement.
+
+      IndoorSports:
+        - Ball rolling.
+        - Ball bouncing.
+        - Playful scoring feedback.
+        - Appropriate surface interactions.
+
+      WaterBalloonParty:
+        - Playful cartoon sound effects.
+        - Water splashes.
+        - Positive scoring feedback.
+
+      Treehouses:
+        - Subtle timber ambience.
+        - Interior acoustic character.
+        - Appropriate environmental sound transmission.
+
+      FurnitureCustomization:
+        - Selection confirmation.
+        - Placement confirmation.
+        - Invalid placement feedback.
+
+    AudioInvariants:
+      OriginalOrProperlyLicensedAudio: true
+      SpatialAudioWhereAppropriate: true
+      DistanceAttenuation: true
+      AvoidRepetitiveAudioFatigue: true
+      PreserveExistingAudioSettings: true
+
+  Phase09_PerformanceEngineering:
+
+    HardwareBaseline:
+      TargetDevice: MacBookNeo
+      UnifiedMemoryBudget: 8GB
+      BrowserCompatibility: DesktopAndMobile
+      PreferredFrameRate: 60FPS
+
+    Optimization:
+      ReuseExistingMaterials: true
+      ReuseCompatibleGeometry: true
+      InstanceRepeatedAssets: true
+      PoolTemporaryVisualEffects: true
+      PoolRecreationalObjectsWhereAppropriate: true
+      SpatialCulling: true
+      InteriorSceneIsolation: true
+      SelectiveResourceLoading: true
+      InteriorResourceEvictionWhereAppropriate: true
+      PerformanceAwareNPCSimulation: true
+      PerformanceAwareDynamicLighting: true
+      PreserveCompactDistribution: true
+
+    Constraints:
+      DoNotSacrificeAcceptedVisualIdentity: true
+      DoNotIncreaseComplexityWithoutMeasuredBenefit: true
+      DoNotClaimUnmeasuredPerformance: true
+
+    RequiredMeasurements:
+      - Baseline and revised distribution size.
+      - Cold startup duration.
+      - Interior transition duration.
+      - Frame-time distribution.
+      - Peak observed memory consumption.
+      - Performance during simultaneous trampoline participation.
+      - Performance during autonomous indoor sports.
+      - Performance during expanded interior exploration.
+      - Performance during furniture customization.
+      - Sustained desktop gameplay.
+      - Mobile gameplay qualification.
+
+  Phase10_IndependentArtisticReview:
+
+    ReviewMode: MatchedBaselineAndRevisedInspection
+
+    RequiredReviewPanels:
+
+      Panel01:
+        Subject: OutdoorTrampoline
+        Evaluate:
+          - Asset quality.
+          - Property integration.
+          - Animal scale.
+          - Animation quality.
+          - Material response.
+
+      Panel02:
+        Subject: IndoorSports
+        Evaluate:
+          - Recreational asset quality.
+          - Spatial organization.
+          - Kitten animation.
+          - Interior consistency.
+          - Interactive readability.
+
+      Panel03:
+        Subject: ExpandedTreehouses
+        Evaluate:
+          - Architectural coherence.
+          - Interior spaciousness.
+          - Entry and exit continuity.
+          - Furniture craftsmanship.
+          - Lighting.
+          - Visual discovery.
+
+      Panel04:
+        Subject: FurnitureCustomization
+        Evaluate:
+          - Catalog quality.
+          - Furniture variety.
+          - Placement interaction.
+          - Material consistency.
+          - Interface usability.
+
+      Panel05:
+        Subject: LivingWorld
+        Evaluate:
+          - Autonomous activity diversity.
+          - Social recreation.
+          - NPC behavior credibility.
+          - World continuity.
+          - Overall entertainment value.
+
+    ArtisticAcceptance:
+      CompareAgainstExistingFrontierGround: true
+      RequireActualInGameScreenshots: true
+      RequireActualMotionInspection: true
+      CorrectMaterialDefectsBeforeDelivery: true
+      ExternalMockupsDoNotConstituteImplementation: true
+
+  Phase11_BLACKBOXVerification:
+
+    RequirementRegistry:
+      RegisterEveryAuthorizedRequirement: true
+      AssignUniqueRequirementIdentifiers: true
+      RecordImplementationLocations: true
+      RecordVerificationEvidence: true
+      RecordOutstandingQualifications: true
+      DetectMissingEvidence: true
+      DetectStaleEvidence: true
+
+    MandatoryTests:
+
+      Trampoline:
+        - Every existing animal species can participate.
+        - NPC animals use trampoline without player involvement.
+        - Multiple animals can participate simultaneously.
+        - Entry and exit remain functional.
+        - Elastic surface behavior remains stable.
+
+      AnimalBehavior:
+        - Identify and correct excessive pool preference.
+        - Confirm occasional swimming remains possible.
+        - Confirm increased autonomous activity diversity.
+        - Confirm extended NPC simulation remains stable.
+
+      BirdRecreation:
+        - Enter water-balloon mode from approved perches.
+        - Confirm randomized balloon colors.
+        - Confirm playful splash effects.
+        - Confirm appropriate animal reactions.
+        - Exit recreation mode into normal bird controls.
+
+      IndoorSports:
+        - Soccer ball remains interactive throughout recreation area.
+        - Soccer scoring functions.
+        - Basketball scoring functions.
+        - Additional minigames function.
+        - Kittens initiate recreation independently.
+        - Player can join existing autonomous activities.
+
+      Treehouses:
+        - Every existing treehouse has a functional expanded interior.
+        - Exterior appearance remains preserved.
+        - Interior dimensions exceed exterior dimensions.
+        - Entry and exit transitions function correctly.
+        - Animals navigate expanded spaces independently.
+        - Interior occupancy persists across transitions.
+
+      Customization:
+        - Furniture selection works.
+        - Furniture movement and rotation work.
+        - Furniture additions and removals work.
+        - Lamps produce coherent illumination.
+        - Invalid placements are rejected.
+        - Undo and redo work.
+        - Layouts persist after closing and reopening.
+        - Individual interior resets preserve other layouts.
+        - Existing animal navigation remains functional.
+
+      Regression:
+        - Existing residential architecture.
+        - Existing pool.
+        - Existing tube slide.
+        - Existing rooftop garden.
+        - Existing treehouse access.
+        - Existing animal controls.
+        - Existing bird flight.
+        - Existing day-night behavior.
+        - Existing Creator controls.
+        - Existing offline execution.
+        - Existing desktop and mobile interfaces.
+
+    CompletionInspection:
+      RunScopeVerification: true
+      ReviewAllOutstandingRequirements: true
+      RequireActualEvidence: true
+      CorrectMaterialDefects: true
+      ProhibitUnsupportedCertification: true
+
+  Phase12_ProductionDelivery:
+
+    RequiredDeliverables:
+
+      PlayableProduction:
+        - Complete standalone Frontier Ground application.
+        - Desktop-compatible build.
+        - Mobile-compatible build.
+        - Offline-compatible distribution.
+
+      EditableProduction:
+        - Complete editable source.
+        - New artistic assets.
+        - Dependency manifest.
+        - Build and reproduction instructions.
+        - Persistence schema documentation.
+
+      VisualEvidence:
+        - Outdoor trampoline screenshots.
+        - Multi-animal trampoline gameplay footage.
+        - Bird recreation screenshots and footage.
+        - Indoor kitten sports footage.
+        - Exterior-to-expanded-interior treehouse transitions.
+        - Screenshots of every unique treehouse interior.
+        - Furniture customization demonstration.
+        - Continuous integrated gameplay walkthrough.
+
+      EngineeringEvidence:
+        - Architecture change report.
+        - Animal behavior comparison.
+        - Performance comparison.
+        - Feature integration matrix.
+        - Known limitations.
+        - BLACKBOX verification receipt.
+        - Baseline preservation receipt.
+
+      ArchitectureDocumentation:
+        DocumentReusableCapabilities:
+          - RecreationForge
+          - HabitatForge
+          - ExpandedInteriorSpatialArchitecture
+          - AutonomousActivitySelection
+          - InteractiveSportsPhysics
+          - PersistentInteriorCustomization
+
+    ReleaseControls:
+      PreservePreviousProductions: true
+      AssignDistinctProductionRevision: true
+      MaintainRollbackCapability: true
+      MakeNewBuildAvailableForOperatorInspection: true
+      DoNotAutomaticallyPublishExternally: true
+
+  FinalExecutionDirective:
+
+    ExecuteAllAuthorizedPhases: true
+    CoordinateProductionDisciplines: true
+    IntegrateFeaturesIntoOneCoherentProduction: true
+    DoNotTreatFeaturesAsDisconnectedExperiments: true
+    DoNotReturnOnlyAProposal: true
+    DoNotReturnOnlyConceptArtwork: true
+    DoNotRequireRepeatedAuthorizationForSpecifiedFeatures: true
+
+    CompletionStandard:
+      Deliver a playable, visually coherent, extensively verified
+      Frontier Ground expansion in which animals autonomously
+      participate in recreation, indoor sports and social activities,
+      the bird possesses its own playful recreational minigame,
+      every treehouse contains an expanded inhabitable interior,
+      and players can meaningfully personalize their residential
+      spaces without compromising existing production capabilities.
+
+    FinalAuthority:
+      EngineeringVerification: required
+      IndependentArtisticReview: required
+      OperatorArtisticAcceptance: pending
+      UnsupportedCompletionClaims: prohibited

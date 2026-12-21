@@ -1,0 +1,31 @@
+{
+  "time": "2026-12-17T22:23:55.434041+00:00",
+  "Rapier": {
+    "latest": "0.21.0",
+    "decision": "unchanged"
+  },
+  "postprocessing": {
+    "latest": "6.39.6",
+    "decision": "unchanged"
+  },
+  "Three.js": {
+    "latest": "0.187.0",
+    "decision": "unchanged"
+  },
+  "three.quarks": {
+    "latest": "0.18.0",
+    "decision": "unchanged"
+  },
+  "Tone.js": {
+    "latest": "15.1.22",
+    "decision": "unchanged"
+  },
+  "HyperFrames": {
+    "latest": "0.10.46",
+    "decision": "unchanged"
+  },
+  "LYGIA": {
+    "latest": "1.4.1",
+    "decision": "unchanged"
+  }
+}

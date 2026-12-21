@@ -1,0 +1,19 @@
+{
+  "lab/control/D.glb": {
+    "equalGeometryCountsAndMaterials": true,
+    "exactBytes": true
+  },
+  "masters/Supernova-Motion.glb": {
+    "equalGeometryCountsAndMaterials": true,
+    "exactBytes": true
+  },
+  "masters/Snowboard.glb": {
+    "equalGeometryCountsAndMaterials": true,
+    "exactBytes": true
+  },
+  "skinError": 2.3370402120215588e-07,
+  "exchangeError": 2.743504525773077e-06,
+  "sourceMaps": 24,
+  "standaloneSize": 45474163,
+  "standaloneExact": true
+}

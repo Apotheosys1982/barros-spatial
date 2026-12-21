@@ -1,0 +1,129 @@
+[
+  {
+    "gate": 1,
+    "asset": "Solace-garden-01",
+    "decision": {
+      "status": "pass",
+      "brief": "art/garden/candidates.txt",
+      "refinement": "art/garden/refined.png",
+      "decision": "art/garden/decision.md"
+    },
+    "files": {
+      "brief": "12b37678c1bbfc5e2873591bc16bbcb2a4da51459f739a7fc2a340ea32a2c604",
+      "refinement": "58e9abff15eeec77f391a52adf7386050ce1dee27a93fa4be22fb330f87602e7",
+      "decision": "2084084521d2665ac598269a1b3ab231de901eb4666c1364e915636e1a6300a7",
+      "candidate/A": "e7a9e9bfc959fdd6c45def866a0344b001ac7375411a662c6c4990dbc075b55a",
+      "candidate/B": "e7a9e9bfc959fdd6c45def866a0344b001ac7375411a662c6c4990dbc075b55a",
+      "candidate/C": "e7a9e9bfc959fdd6c45def866a0344b001ac7375411a662c6c4990dbc075b55a"
+    },
+    "parent": null,
+    "candidates": {
+      "A": [
+        "art/garden/candidates.png",
+        "row A"
+      ],
+      "B": [
+        "art/garden/candidates.png",
+        "row B"
+      ],
+      "C": [
+        "art/garden/candidates.png",
+        "row C"
+      ]
+    },
+    "selected": "A",
+    "reviews": {
+      "Creative": "art/garden/decision.md",
+      "garden": "art/garden/review.md"
+    },
+    "reviewHashes": {
+      "Creative": "2084084521d2665ac598269a1b3ab231de901eb4666c1364e915636e1a6300a7",
+      "garden": "a41a929f9d1c622c478866ee2968283c4d00831ac396df67c6e889e07d3a6604"
+    },
+    "corrections": [],
+    "sha256": "285b2988e9190685075a60d1be1949c48813af5dedf8a1a7baadfc2c85591178"
+  },
+  {
+    "gate": 2,
+    "asset": "Solace-garden-01",
+    "decision": {
+      "status": "pass",
+      "front": "art/garden/refined.png",
+      "side": "art/garden/refined.png",
+      "threeQuarter": "art/garden/refined.png",
+      "closeup": "art/garden/refined.png",
+      "construction": "art/garden/refined.png",
+      "specification": "art/garden/spec.md"
+    },
+    "files": {
+      "front": "58e9abff15eeec77f391a52adf7386050ce1dee27a93fa4be22fb330f87602e7",
+      "side": "58e9abff15eeec77f391a52adf7386050ce1dee27a93fa4be22fb330f87602e7",
+      "threeQuarter": "58e9abff15eeec77f391a52adf7386050ce1dee27a93fa4be22fb330f87602e7",
+      "closeup": "58e9abff15eeec77f391a52adf7386050ce1dee27a93fa4be22fb330f87602e7",
+      "construction": "58e9abff15eeec77f391a52adf7386050ce1dee27a93fa4be22fb330f87602e7",
+      "specification": "d6686205d1e16974bffb7b57dfca14b7eba7c78c1661f756c87727eb33bb4050"
+    },
+    "parent": "285b2988e9190685075a60d1be1949c48813af5dedf8a1a7baadfc2c85591178",
+    "corrections": [],
+    "sha256": "b53a9257f80182e4469327e2f4170d1c661781b26efb470661463a181d679201"
+  },
+  {
+    "gate": 3,
+    "asset": "Solace-garden-01",
+    "decision": {
+      "status": "pass",
+      "model": "src/garden.js",
+      "meshCheck": "art/garden/mesh.json",
+      "comparison": "art/garden/comparison.md"
+    },
+    "files": {
+      "model": "ced477c76d9c9f7d2ac049d4ca97c153f3080d3d300282c322fb08a00cd439f7",
+      "meshCheck": "14515712b2312033319131a8d6ee36d3b31355d6696837b24db0c8e14d04d38f",
+      "comparison": "23ecb1548333b7fa1fcd6c0f10c72e1c31c9ef5ac45337fc8bb0104d15a8699a"
+    },
+    "parent": "b53a9257f80182e4469327e2f4170d1c661781b26efb470661463a181d679201",
+    "corrections": [],
+    "sha256": "f7fac69f6b459b8cd292e1094f8d2d83d1112c5ad7df8c6393c420b79932a211"
+  },
+  {
+    "gate": 4,
+    "asset": "Solace-garden-01",
+    "decision": {
+      "status": "pass",
+      "texture": "maps/garden.png",
+      "channels": "src/materials.js",
+      "detailRender": "art/garden/detail.jpg",
+      "assessment": "art/garden/comparison.md"
+    },
+    "files": {
+      "texture": "a7bf7ab6194fcbb71b1c239892e6fa12a0154c6447de0d34a2305511495cae4b",
+      "channels": "f6f361f809bcbe41b972021cbb371ef3f2c1768663657c17f796e75f1dd51cc5",
+      "detailRender": "b4491478124011abcfe208ecdd4e01bb8ffccbec3de964e8eaeedb1cae1da734",
+      "assessment": "23ecb1548333b7fa1fcd6c0f10c72e1c31c9ef5ac45337fc8bb0104d15a8699a"
+    },
+    "parent": "f7fac69f6b459b8cd292e1094f8d2d83d1112c5ad7df8c6393c420b79932a211",
+    "corrections": [],
+    "sha256": "12bfde4b3ad4c1b3e370c53ae324c786863c22aab161216d912e757a0d3a1ede"
+  },
+  {
+    "gate": 5,
+    "asset": "Solace-garden-01",
+    "decision": {
+      "status": "pass",
+      "hero": "art/garden/hero.jpg",
+      "alternate": "art/garden/alternate.jpg",
+      "comparison": "art/garden/comparison.md",
+      "qa": "art/garden/qa.md",
+      "qaReviewer": "rooms9"
+    },
+    "files": {
+      "hero": "144f82af567860a0eb61477a9bd88989a632a90b06d7bb0b899df260feea3c67",
+      "alternate": "70a42c8c2e1222cfd7a38b3cd0829f60953cc0a297316cc62fb03e182f9dea2f",
+      "comparison": "23ecb1548333b7fa1fcd6c0f10c72e1c31c9ef5ac45337fc8bb0104d15a8699a",
+      "qa": "aa5154e5959355cee8d01ae57820931e0b89ccf6bc328a3c014231f00fb9a533"
+    },
+    "parent": "12bfde4b3ad4c1b3e370c53ae324c786863c22aab161216d912e757a0d3a1ede",
+    "corrections": [],
+    "sha256": "0cce9bbb691d647d4e08d47af1691ff71fc223b17935a23f07098211a83741d0"
+  }
+]

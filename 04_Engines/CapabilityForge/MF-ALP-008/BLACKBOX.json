@@ -1,0 +1,185 @@
+{
+  "order": "MF-ALP-008",
+  "scope": "Replay comparison. No automatic live replacement.",
+  "inputs": {
+    "front": {
+      "file": "art/front.png",
+      "sha256": "63e282a4e13428a048d82115fbf1cdf81f9117896455eccf94259922952845e2"
+    },
+    "back": {
+      "file": "art/back.png",
+      "sha256": "8b58a9bf5fbd0857a689048bba6d3066fed2ed8963dbd1aec7c5a659310fdbde"
+    },
+    "right": {
+      "file": "art/side.png",
+      "sha256": "297804c9a1407af15c5087364510534f3bf54631568865a7cc0e95e862a61cc7"
+    }
+  },
+  "technical": "verified for isolated comparison",
+  "approval": "pending",
+  "recommendation": "B for continuity, C as held visual target. Reject hard cut.",
+  "credits": {
+    "provider": "Tripo Studio via MeshForge and OAuth",
+    "before": 2480,
+    "after": 2340,
+    "estimatedEach": 70,
+    "observedTotal": 140,
+    "purchases": 0,
+    "inputs": [
+      [
+        "front",
+        "back"
+      ],
+      [
+        "front",
+        "back",
+        "right"
+      ]
+    ],
+    "closeupSubmitted": false,
+    "artisticApproval": false
+  },
+  "models": {
+    "archive/triple.glb": "4b6f6fb8766f209daf460b37020793e75fa78ed340857e7ecd27e31de2c63497",
+    "archive/weddle.glb": "c3769dddd81b7fc85bc423d0a9146e2b47ef7ecf5819871fb057a5c617ea9721",
+    "masters/Three.glb": "11d7272923e20336f091357edce8ff414d29d56ccc51367c8917d3e3a118c7e4",
+    "lab/control/D.glb": "ad6e046ad9813e96b85ce8ebf78bd0ec9bc37687fa4ae8fc549285c4c24f8e4b",
+    "lab/ALPINE.html": "ac7669d53ab71fb5438622fbe7611ecc22aa242e2771df10c4be4a595f383ee5"
+  },
+  "continuous": [
+    {
+      "method": "base",
+      "frames": 155,
+      "heldSamples": 0
+    },
+    {
+      "method": "volume",
+      "frames": 155,
+      "heldSamples": 0
+    },
+    {
+      "method": "triple",
+      "frames": 155,
+      "heldSamples": 28
+    }
+  ],
+  "transitions": {
+    "scope": "Consecutive frame absolute mean luma change over centered 576 x 480 window reduced to 144 x 120. Before, at, after switch. Includes motion and scenery. No human threshold inferred.",
+    "samples": {
+      "base": {
+        "hero": {
+          "on": [
+            8.1,
+            7.95,
+            7.92
+          ],
+          "off": [
+            10.79,
+            10.68,
+            10.34
+          ]
+        },
+        "aerial": {
+          "on": [
+            7.38,
+            7.45,
+            7.55
+          ],
+          "off": [
+            6.74,
+            6.79,
+            6.79
+          ]
+        },
+        "chase": {
+          "on": [
+            5.01,
+            4.76,
+            4.68
+          ],
+          "off": [
+            4.63,
+            4.55,
+            4.55
+          ]
+        }
+      },
+      "volume": {
+        "hero": {
+          "on": [
+            8.3,
+            8.17,
+            8.14
+          ],
+          "off": [
+            10.81,
+            10.71,
+            10.41
+          ]
+        },
+        "aerial": {
+          "on": [
+            7.56,
+            7.59,
+            7.65
+          ],
+          "off": [
+            6.91,
+            7.01,
+            7.03
+          ]
+        },
+        "chase": {
+          "on": [
+            5.0,
+            4.72,
+            4.66
+          ],
+          "off": [
+            4.72,
+            4.62,
+            4.54
+          ]
+        }
+      },
+      "triple": {
+        "hero": {
+          "on": [
+            8.27,
+            19.82,
+            8.75
+          ],
+          "off": [
+            11.27,
+            20.78,
+            10.39
+          ]
+        },
+        "aerial": {
+          "on": [
+            7.56,
+            23.76,
+            7.55
+          ],
+          "off": [
+            6.7,
+            19.72,
+            7.05
+          ]
+        },
+        "chase": {
+          "on": [
+            5.0,
+            8.27,
+            4.79
+          ],
+          "off": [
+            4.52,
+            6.69,
+            4.55
+          ]
+        }
+      }
+    }
+  }
+}

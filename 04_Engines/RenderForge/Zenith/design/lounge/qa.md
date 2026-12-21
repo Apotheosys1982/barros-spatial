@@ -1,0 +1,9 @@
+# Independent asset review • lounge
+Library agent comparison of refined.png and evidence/chair-{0,1,2}.jpg plus table-{0,1,2}.jpg. Simulated visual review. Operator decision remains open.
+
+**Arc sling.** Both three-quarter views show the S-shaped sides, suspended sling, upper bolster on two hangers, four turned feet and brass end pins. These are convincing design matches. The rendered hide is lighter and more saturated than the cognac concept. The seat-edge double stitching resolves in the detail. I rejected the initial front loop transition. The dark horizontal welt cuts through both tabs as they fold over the rail. Lift the tabs over the cord or break the welt under each and resolve their anchoring stitches. Avoid adding a generic sheen to the entire hide.
+
+**Cairn.** Strong direction and silhouette. The overhead view shows a narrow, rounded triangular plan. A distinct white mineral vein and gold fissures continue down both visible edge steps. The rim has a plausible rounded highlight. The front photograph partly hides its rear support behind another, and the other two photographs obscure the brass collars. Require a lower view with the footprint and collar legible. The bright white vein is a stronger accent than the reference caramel threads. Check it in the lounge under window lighting.
+
+## Retest after corrections
+The new chair-2 shows both front bands passing cleanly over the piping. Bright sewn edges run continuously onto the sling. Chair-0 and chair-1 preserve the broad saddle and arm clearances. The new low table-0 angle separates all three supports and reveals a complete collar on the nearest wooden barrel. Table-1 now shows a broad, pale specular reflection and table-2 still resolves the edge return. The mineral image stretches at the extreme lower lip, most noticeably on the left of table-2. I recommend both assets for staged scene review. Verify surface response under room illumination before claiming parity with the concept.

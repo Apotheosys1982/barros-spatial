@@ -1,0 +1,234 @@
+{
+  "lab/control/A.glb": {
+    "sha256": "9fae35ebd288e0c9d54567852048b9a4f93a315a010e951c9268b5d694eefbb6",
+    "size": 2977056,
+    "triangles": 78452,
+    "skinCount": 1,
+    "skeletons": [
+      24
+    ],
+    "maps": 0,
+    "parts": [
+      "Tangerine",
+      "Sunlit",
+      "Burnt",
+      "Cobalt",
+      "Azure",
+      "Ink",
+      "Storm",
+      "Turquoise",
+      "DeepTeal",
+      "Graphite",
+      "Rubber",
+      "Metal",
+      "Lens",
+      "Shell",
+      "Piping"
+    ],
+    "animations": []
+  },
+  "lab/control/B.glb": {
+    "sha256": "b025522904aefae0962fb9bfc208d868eeb561b0d847493023352a4f2b9a274f",
+    "size": 2441520,
+    "triangles": 28596,
+    "skinCount": 1,
+    "skeletons": [
+      24
+    ],
+    "maps": 1,
+    "parts": [
+      "Tangerine",
+      "Sunlit",
+      "Cobalt",
+      "Ink",
+      "Storm",
+      "Turquoise",
+      "Graphite",
+      "Rubber",
+      "Metal",
+      "Shell",
+      "Piping",
+      "Supernova \u2022 reference transfer"
+    ],
+    "animations": []
+  },
+  "lab/control/C.glb": {
+    "sha256": "ef165bcecf0f35637ac948b70ed848baf83618286e3b8dec1322944e77d4ec3e",
+    "size": 13525036,
+    "triangles": 34312,
+    "skinCount": 1,
+    "skeletons": [
+      24
+    ],
+    "maps": 3,
+    "parts": [
+      "Tangerine",
+      "Sunlit",
+      "Cobalt",
+      "Ink",
+      "Storm",
+      "Turquoise",
+      "Graphite",
+      "Rubber",
+      "Metal",
+      "Shell",
+      "Piping",
+      "tripo_mat_01a292c8-620f-7df2-b77a-c10138105aa3"
+    ],
+    "animations": []
+  },
+  "lab/control/D.glb": {
+    "sha256": "2e356e7061226dfcde8628a395be2f2a15a63e8daa5239f148d790662b363201",
+    "size": 14334056,
+    "triangles": 110260,
+    "skinCount": 1,
+    "skeletons": [
+      24
+    ],
+    "maps": 19,
+    "parts": [
+      "Snowboard",
+      "Gaiter",
+      "Goggles",
+      "Helmet",
+      "Jacket",
+      "Binding",
+      "Boot",
+      "Glove",
+      "Pants"
+    ],
+    "animations": []
+  },
+  "masters/Snowboard.glb": {
+    "sha256": "6bee0ad1c3a31a2a19dd1c301d1e8417614d7a6c7309a2e37b37e6498b875c02",
+    "size": 149332,
+    "triangles": 1228,
+    "skinCount": 0,
+    "skeletons": [],
+    "maps": 1,
+    "parts": [
+      "Snowboard"
+    ],
+    "animations": []
+  },
+  "masters/Supernova-Motion.glb": {
+    "sha256": "c7c0155c5989caf83c99df7463e7597782ee250a1bdaad1e5e45bcc3ebdc87fe",
+    "size": 14525072,
+    "triangles": 110260,
+    "skinCount": 1,
+    "skeletons": [
+      24
+    ],
+    "maps": 19,
+    "parts": [
+      "Snowboard",
+      "Gaiter",
+      "Goggles",
+      "Helmet",
+      "Jacket",
+      "Binding",
+      "Boot",
+      "Glove",
+      "Pants"
+    ],
+    "animations": [
+      "ReversalCompressionJumpBrake"
+    ]
+  },
+  "archive/binding.glb": {
+    "sha256": "3f88c269abbdd2ff69866f519bae9b6ef425b36f6c3927515a7f459e4e9de6e2",
+    "size": 42561396,
+    "triangles": 4994396,
+    "skinCount": 0,
+    "skeletons": [],
+    "maps": 3,
+    "parts": [
+      "tripo_material_01a292d9-88b6-78dc-aef5-58bd4cd65080"
+    ],
+    "animations": []
+  },
+  "archive/body.glb": {
+    "sha256": "c256463e8fff2d2f4f883ba446523d96facf767e5384cddd7ba215209e5a47a2",
+    "size": 37666632,
+    "triangles": 4983828,
+    "skinCount": 0,
+    "skeletons": [],
+    "maps": 3,
+    "parts": [
+      "tripo_material_01a292d1-1271-7d95-858f-e28fc567fad3"
+    ],
+    "animations": []
+  },
+  "archive/boot.glb": {
+    "sha256": "6d1ce10fed57ea35d0d0a377a1fc7dd30e2be5ef40470064ea20bcd7489c7414",
+    "size": 47163444,
+    "triangles": 4999202,
+    "skinCount": 0,
+    "skeletons": [],
+    "maps": 3,
+    "parts": [
+      "tripo_material_01a292d5-3376-7d24-b9df-c8a15fd20292"
+    ],
+    "animations": []
+  },
+  "archive/glove.glb": {
+    "sha256": "e665e68a8693f68ee95c20cba0240dcd4386b014e42d7a97cb80c225378a455a",
+    "size": 40165472,
+    "triangles": 4965060,
+    "skinCount": 0,
+    "skeletons": [],
+    "maps": 3,
+    "parts": [
+      "tripo_material_01a292da-768b-7abf-8ac2-ec8e99379008"
+    ],
+    "animations": []
+  },
+  "archive/goggles.glb": {
+    "sha256": "990714ef5b4f37cb7706cc76076a7a2fd8747a4e16dca7add5370099ad3e7484",
+    "size": 39259676,
+    "triangles": 4880182,
+    "skinCount": 0,
+    "skeletons": [],
+    "maps": 3,
+    "parts": [
+      "tripo_material_01a292d5-2407-79d3-9f05-5c9013e24ef2"
+    ],
+    "animations": []
+  },
+  "archive/helmet.glb": {
+    "sha256": "71a5f29bf96fd72b140f811a2464854227f71746f5f098dc831e2701e3189cdf",
+    "size": 40886716,
+    "triangles": 4997376,
+    "skinCount": 0,
+    "skeletons": [],
+    "maps": 3,
+    "parts": [
+      "tripo_material_01a292d5-1110-79de-b50a-94fb5af1312a"
+    ],
+    "animations": []
+  },
+  "archive/jacket.glb": {
+    "sha256": "aed943c7c29471677b2f9b00399eb8f3e497d6c0fbc97e349079fffeb5f44c95",
+    "size": 39053184,
+    "triangles": 4848896,
+    "skinCount": 0,
+    "skeletons": [],
+    "maps": 3,
+    "parts": [
+      "tripo_material_01a292d1-1aa8-702a-891d-d69396680312"
+    ],
+    "animations": []
+  },
+  "archive/pants.glb": {
+    "sha256": "6fb9a555a6ec789e2c7f78ce1557daf966b3dc53c5eb1c3569d04191f05fc141",
+    "size": 40057788,
+    "triangles": 4998712,
+    "skinCount": 0,
+    "skeletons": [],
+    "maps": 3,
+    "parts": [
+      "tripo_material_01a292d1-23e2-74c2-84f3-71de4049841f"
+    ],
+    "animations": []
+  }
+}

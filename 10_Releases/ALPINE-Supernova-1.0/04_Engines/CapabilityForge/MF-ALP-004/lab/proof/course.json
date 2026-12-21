@@ -1,0 +1,3399 @@
+{
+  "finish": {
+    "active": false,
+    "demo": false,
+    "state": {
+      "schema": 3,
+      "run": 1797777707116,
+      "mode": "gates",
+      "surface": "Mountain",
+      "ticks": 3786,
+      "seq": 25,
+      "s": 459,
+      "x": 0.4011833539455012,
+      "v": 15.118752933574697,
+      "heading": -1.6983833632504939e-10,
+      "edge": -2.5066567427190843e-21,
+      "yaw": -2.2528182109204585e-10,
+      "camera": -8.303440656868181e-10,
+      "compress": 0.09000003267139053,
+      "height": 0,
+      "vy": 0,
+      "jumpTick": -1,
+      "initialFlex": 0.09000000000126665,
+      "dip": 0,
+      "lift": 0,
+      "flight": 0,
+      "absorb": 0,
+      "phase": "",
+      "transfer": -3.9537796873119134e-17,
+      "rampId": 3,
+      "launchS": 422.0734363949927,
+      "launchY": -121.31127414083996,
+      "launchRate": 15.562980899759346,
+      "launchV": 3.517901368308528,
+      "hang": 161,
+      "runIn": 5.914018818288184,
+      "turns": 1,
+      "rotation": 0,
+      "grabbing": true,
+      "grab": 0,
+      "style": 2100,
+      "peak": 3.817577280435655,
+      "airtime": 1.3416666666666666,
+      "tip": 0.000014540468296574648,
+      "manual": false,
+      "fromStyle": false,
+      "grabAt": 0.13,
+      "spinAt": 0.055,
+      "pendingSpin": 0,
+      "pendingGrab": false,
+      "impact": 0,
+      "cool": 0,
+      "brake": 0,
+      "requested": 0,
+      "gate": 10,
+      "score": 10,
+      "complete": true,
+      "fromJump": false,
+      "boundary": false,
+      "segment": "Kestrel Station",
+      "drop": 126.96926738820055,
+      "grade": 0.006829302593706835,
+      "snow": "Packed"
+    },
+    "seen": {
+      "riderHeight": 0,
+      "turnAngle": 0,
+      "bones": 24,
+      "triangles": 110260,
+      "phase": 2,
+      "heading": -8.303440656868181e-10,
+      "bounds": [
+        -0.2319111154483454,
+        -0.7794105944854764,
+        -0.09524879254469591,
+        0.16012465490626043
+      ],
+      "history": 2881,
+      "particles": 1,
+      "emitting": false,
+      "side": 1,
+      "emitted": 0,
+      "back": false,
+      "station": 54.738221172470965,
+      "shadow": true,
+      "calls": 60,
+      "textures": 29,
+      "geometry": 82
+    },
+    "events": [
+      {
+        "name": "DescentStarted",
+        "id": "1797777707116-1",
+        "tick": 1
+      },
+      {
+        "name": "RouteSelected",
+        "id": "1797777707116-2",
+        "tick": 1,
+        "mode": "gates"
+      },
+      {
+        "name": "ChallengeCompleted",
+        "id": "1797777707116-3",
+        "tick": 536,
+        "gate": 0
+      },
+      {
+        "name": "JumpPreparation",
+        "id": "1797777707116-4",
+        "tick": 674,
+        "lip": 0
+      },
+      {
+        "name": "JumpStarted",
+        "id": "1797777707116-5",
+        "tick": 719,
+        "lip": 0,
+        "turns": 1
+      },
+      {
+        "name": "ChallengeCompleted",
+        "id": "1797777707116-6",
+        "tick": 855,
+        "gate": 1
+      },
+      {
+        "name": "LandingCompleted",
+        "id": "1797777707116-7",
+        "tick": 901,
+        "lip": 0,
+        "turns": 1,
+        "grab": true,
+        "peak": 5.056671128105133,
+        "seconds": 1.525,
+        "points": 460
+      },
+      {
+        "name": "ChallengeCompleted",
+        "id": "1797777707116-8",
+        "tick": 1186,
+        "gate": 2
+      },
+      {
+        "name": "ChallengeCompleted",
+        "id": "1797777707116-9",
+        "tick": 1503,
+        "gate": 3
+      },
+      {
+        "name": "JumpPreparation",
+        "id": "1797777707116-10",
+        "tick": 1655,
+        "lip": 1
+      },
+      {
+        "name": "JumpStarted",
+        "id": "1797777707116-11",
+        "tick": 1700,
+        "lip": 1,
+        "turns": -1
+      },
+      {
+        "name": "ChallengeCompleted",
+        "id": "1797777707116-12",
+        "tick": 1812,
+        "gate": 4
+      },
+      {
+        "name": "LandingCompleted",
+        "id": "1797777707116-13",
+        "tick": 1905,
+        "lip": 1,
+        "turns": -1,
+        "grab": false,
+        "peak": 5.870503186554032,
+        "seconds": 1.7166666666666666,
+        "points": 360
+      },
+      {
+        "name": "ChallengeCompleted",
+        "id": "1797777707116-14",
+        "tick": 2118,
+        "gate": 5
+      },
+      {
+        "name": "ChallengeCompleted",
+        "id": "1797777707116-15",
+        "tick": 2423,
+        "gate": 6
+      },
+      {
+        "name": "JumpPreparation",
+        "id": "1797777707116-16",
+        "tick": 2580,
+        "lip": 2
+      },
+      {
+        "name": "JumpStarted",
+        "id": "1797777707116-17",
+        "tick": 2626,
+        "lip": 2,
+        "turns": 2
+      },
+      {
+        "name": "ChallengeCompleted",
+        "id": "1797777707116-18",
+        "tick": 2742,
+        "gate": 7
+      },
+      {
+        "name": "LandingCompleted",
+        "id": "1797777707116-19",
+        "tick": 2841,
+        "lip": 2,
+        "turns": 2,
+        "grab": true,
+        "peak": 5.895632571569107,
+        "seconds": 1.8,
+        "points": 820
+      },
+      {
+        "name": "ChallengeCompleted",
+        "id": "1797777707116-20",
+        "tick": 3094,
+        "gate": 8
+      },
+      {
+        "name": "ChallengeCompleted",
+        "id": "1797777707116-21",
+        "tick": 3404,
+        "gate": 9
+      },
+      {
+        "name": "JumpPreparation",
+        "id": "1797777707116-22",
+        "tick": 3456,
+        "lip": 3
+      },
+      {
+        "name": "JumpStarted",
+        "id": "1797777707116-23",
+        "tick": 3501,
+        "lip": 3,
+        "turns": 1
+      },
+      {
+        "name": "LandingCompleted",
+        "id": "1797777707116-24",
+        "tick": 3661,
+        "lip": 3,
+        "turns": 1,
+        "grab": true,
+        "peak": 3.817577280435655,
+        "seconds": 1.3416666666666666,
+        "points": 460
+      },
+      {
+        "name": "RouteCompleted",
+        "id": "1797777707116-25",
+        "tick": 3786,
+        "score": 10
+      }
+    ]
+  },
+  "run": [
+    {
+      "active": true,
+      "demo": false,
+      "state": {
+        "schema": 3,
+        "run": 1797777707116,
+        "mode": "gates",
+        "surface": "Mountain",
+        "ticks": 312,
+        "seq": 2,
+        "s": 16.131367538856058,
+        "x": 0,
+        "v": 10.997653381289961,
+        "heading": 0,
+        "edge": 0,
+        "yaw": 0,
+        "camera": 0,
+        "compress": 0.08999999999999982,
+        "height": 0,
+        "vy": 0,
+        "jumpTick": -1,
+        "initialFlex": 0,
+        "dip": 0,
+        "lift": 0,
+        "flight": 0,
+        "absorb": 0,
+        "phase": "",
+        "transfer": 0,
+        "rampId": -1,
+        "launchS": 0,
+        "launchY": 0,
+        "launchRate": 0,
+        "launchV": 0,
+        "hang": 0,
+        "runIn": 0,
+        "turns": 0,
+        "rotation": 0,
+        "grabbing": false,
+        "grab": 0,
+        "style": 0,
+        "peak": 0,
+        "airtime": 0,
+        "tip": 0.00003213670344651143,
+        "manual": false,
+        "fromStyle": false,
+        "grabAt": 0,
+        "spinAt": 0,
+        "pendingSpin": 0,
+        "pendingGrab": false,
+        "impact": 0,
+        "cool": 0,
+        "brake": 0,
+        "requested": 0,
+        "gate": 0,
+        "score": 0,
+        "complete": false,
+        "fromJump": false,
+        "boundary": false,
+        "segment": "Sun shelf",
+        "drop": 1.7394763782872371,
+        "grade": 0.17866212885726157,
+        "snow": "Groomed"
+      },
+      "seen": {
+        "riderHeight": 0,
+        "turnAngle": 0,
+        "bones": 24,
+        "triangles": 110260,
+        "phase": 2,
+        "heading": 0,
+        "bounds": [
+          -0.037578749177381736,
+          -0.6616131726252403,
+          0.09351230370808127,
+          0.25816020418850644
+        ],
+        "history": 123,
+        "particles": 2,
+        "emitting": false,
+        "side": 1,
+        "emitted": 0,
+        "back": false,
+        "station": 504.0885884458091,
+        "shadow": true,
+        "calls": 63,
+        "textures": 28,
+        "geometry": 35
+      },
+      "events": [
+        {
+          "name": "DescentStarted",
+          "id": "1797777707116-1",
+          "tick": 1
+        },
+        {
+          "name": "RouteSelected",
+          "id": "1797777707116-2",
+          "tick": 1,
+          "mode": "gates"
+        }
+      ]
+    },
+    {
+      "active": true,
+      "demo": false,
+      "state": {
+        "schema": 3,
+        "run": 1797777707116,
+        "mode": "gates",
+        "surface": "Mountain",
+        "ticks": 630,
+        "seq": 3,
+        "s": 51.39909360696812,
+        "x": -3.537156775667968,
+        "v": 17.234880498583387,
+        "heading": -0.17450384938995042,
+        "edge": -0.041747541240676554,
+        "yaw": -0.23743439998583732,
+        "camera": -0.08989067518833678,
+        "compress": 0.13645297690027586,
+        "height": 0,
+        "vy": 0,
+        "jumpTick": -1,
+        "initialFlex": 0,
+        "dip": 0,
+        "lift": 0,
+        "flight": 0,
+        "absorb": 0,
+        "phase": "",
+        "transfer": -0.24598733922634616,
+        "rampId": -1,
+        "launchS": 0,
+        "launchY": 0,
+        "launchRate": 0,
+        "launchV": 0,
+        "hang": 0,
+        "runIn": 0,
+        "turns": 0,
+        "rotation": 0,
+        "grabbing": false,
+        "grab": 0,
+        "style": 0,
+        "peak": 0,
+        "airtime": 0,
+        "tip": 0.0009390847189933993,
+        "manual": false,
+        "fromStyle": false,
+        "grabAt": 0,
+        "spinAt": 0,
+        "pendingSpin": 0,
+        "pendingGrab": false,
+        "impact": 0,
+        "cool": 0,
+        "brake": 0,
+        "requested": 0,
+        "gate": 1,
+        "score": 1,
+        "complete": false,
+        "fromJump": false,
+        "boundary": false,
+        "segment": "Sun shelf",
+        "drop": 15.085416022326841,
+        "grade": 0.42703288723880684,
+        "snow": "Groomed"
+      },
+      "seen": {
+        "riderHeight": 0,
+        "turnAngle": 0,
+        "bones": 24,
+        "triangles": 110260,
+        "phase": 1,
+        "heading": -0.08989067518833678,
+        "bounds": [
+          -0.061921498050710726,
+          -0.7115334630864859,
+          0.08857928852613321,
+          0.2038702177206318
+        ],
+        "history": 406,
+        "particles": 400,
+        "emitting": true,
+        "side": -1,
+        "emitted": 1,
+        "back": false,
+        "station": 466.6819764622247,
+        "shadow": true,
+        "calls": 59,
+        "textures": 28,
+        "geometry": 35
+      },
+      "events": [
+        {
+          "name": "DescentStarted",
+          "id": "1797777707116-1",
+          "tick": 1
+        },
+        {
+          "name": "RouteSelected",
+          "id": "1797777707116-2",
+          "tick": 1,
+          "mode": "gates"
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-3",
+          "tick": 536,
+          "gate": 0
+        }
+      ]
+    },
+    {
+      "active": true,
+      "demo": false,
+      "state": {
+        "schema": 3,
+        "run": 1797777707116,
+        "mode": "gates",
+        "surface": "Mountain",
+        "ticks": 760,
+        "seq": 5,
+        "s": 68.5804710737035,
+        "x": -4.488207314309535,
+        "v": 17.18697098029561,
+        "heading": -0.011750442995472532,
+        "edge": -0.0036230141920471186,
+        "yaw": -0.01463730788259594,
+        "camera": -0.009094051491310777,
+        "compress": 0.38761900088273027,
+        "height": 3.336186438320855,
+        "vy": -1.8914139972212363,
+        "jumpTick": 85,
+        "initialFlex": 0.1079796604374867,
+        "dip": 0,
+        "lift": 0.44554361577523605,
+        "flight": 0.22527472527472528,
+        "absorb": 0,
+        "phase": "360°",
+        "transfer": -0.009186498759358362,
+        "rampId": 0,
+        "launchS": 63.07241250813681,
+        "launchY": -18.112517656766855,
+        "launchRate": 15.737310187334115,
+        "launchV": 1.888586002778765,
+        "hang": 183,
+        "runIn": 5.9174803440904995,
+        "turns": 1,
+        "rotation": 0.6019545762256625,
+        "grabbing": true,
+        "grab": 0.3726184865043215,
+        "style": 0,
+        "peak": 3.336186438320855,
+        "airtime": 0,
+        "tip": 0.08060507059426189,
+        "manual": false,
+        "fromStyle": false,
+        "grabAt": 0.13,
+        "spinAt": 0.055,
+        "pendingSpin": 0,
+        "pendingGrab": false,
+        "impact": 0,
+        "cool": 0,
+        "brake": 0,
+        "requested": 0,
+        "gate": 1,
+        "score": 1,
+        "complete": false,
+        "fromJump": false,
+        "boundary": false,
+        "segment": "Sun shelf",
+        "drop": 21.65648842280979,
+        "grade": 0.6320990509609972,
+        "snow": "Powder"
+      },
+      "seen": {
+        "riderHeight": 3.336186438320855,
+        "turnAngle": 0.6019545762256625,
+        "bones": 24,
+        "triangles": 110260,
+        "phase": 2,
+        "heading": -0.009094051491310777,
+        "bounds": [
+          -0.11507022307258366,
+          -0.39382194045468844,
+          0.09156496341458666,
+          0.35800526106017916
+        ],
+        "history": 499,
+        "particles": 0,
+        "emitting": false,
+        "side": -1,
+        "emitted": 0,
+        "back": false,
+        "station": 448.5639428401917,
+        "shadow": false,
+        "calls": 68,
+        "textures": 28,
+        "geometry": 43
+      },
+      "events": [
+        {
+          "name": "DescentStarted",
+          "id": "1797777707116-1",
+          "tick": 1
+        },
+        {
+          "name": "RouteSelected",
+          "id": "1797777707116-2",
+          "tick": 1,
+          "mode": "gates"
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-3",
+          "tick": 536,
+          "gate": 0
+        },
+        {
+          "name": "JumpPreparation",
+          "id": "1797777707116-4",
+          "tick": 674,
+          "lip": 0
+        },
+        {
+          "name": "JumpStarted",
+          "id": "1797777707116-5",
+          "tick": 719,
+          "lip": 0,
+          "turns": 1
+        }
+      ]
+    },
+    {
+      "active": true,
+      "demo": false,
+      "state": {
+        "schema": 3,
+        "run": 1797777707116,
+        "mode": "gates",
+        "surface": "Mountain",
+        "ticks": 942,
+        "seq": 7,
+        "s": 92.31945758665871,
+        "x": -2.339901985272319,
+        "v": 16.444083599179482,
+        "heading": 0.4298516255757358,
+        "edge": 0.9926754165715116,
+        "yaw": 0.4710845996546246,
+        "camera": 0.08630869021710687,
+        "compress": 0.6149803336850584,
+        "height": 0,
+        "vy": 0,
+        "jumpTick": -1,
+        "initialFlex": 0.1079796604374867,
+        "dip": 0,
+        "lift": 0,
+        "flight": 0,
+        "absorb": 0.2722332541089384,
+        "phase": "Recover",
+        "transfer": 0.9324304738111456,
+        "rampId": 0,
+        "launchS": 63.07241250813681,
+        "launchY": -18.112517656766855,
+        "launchRate": 15.737310187334115,
+        "launchV": 1.888586002778765,
+        "hang": 183,
+        "runIn": 5.9174803440904995,
+        "turns": 1,
+        "rotation": 0,
+        "grabbing": true,
+        "grab": 0,
+        "style": 460,
+        "peak": 5.056671128105133,
+        "airtime": 1.525,
+        "tip": 0.00003278475132004188,
+        "manual": false,
+        "fromStyle": false,
+        "grabAt": 0.13,
+        "spinAt": 0.055,
+        "pendingSpin": 0,
+        "pendingGrab": false,
+        "impact": 0,
+        "cool": 0.11833333333333274,
+        "brake": 0,
+        "requested": 1,
+        "gate": 2,
+        "score": 2,
+        "complete": false,
+        "fromJump": false,
+        "boundary": false,
+        "segment": "The Narrows",
+        "drop": 28.84454342569368,
+        "grade": 0.20823725931233647,
+        "snow": "Powder"
+      },
+      "seen": {
+        "riderHeight": 0,
+        "turnAngle": 0,
+        "bones": 24,
+        "triangles": 110260,
+        "phase": 4,
+        "heading": 0.08630869021710687,
+        "bounds": [
+          -0.08488817550122764,
+          -0.6288333013569233,
+          0.1510131422929089,
+          0.15397664425836824
+        ],
+        "history": 541,
+        "particles": 1159,
+        "emitting": true,
+        "side": -1,
+        "emitted": 22,
+        "back": false,
+        "station": 423.9142596625012,
+        "shadow": true,
+        "calls": 63,
+        "textures": 28,
+        "geometry": 43
+      },
+      "events": [
+        {
+          "name": "DescentStarted",
+          "id": "1797777707116-1",
+          "tick": 1
+        },
+        {
+          "name": "RouteSelected",
+          "id": "1797777707116-2",
+          "tick": 1,
+          "mode": "gates"
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-3",
+          "tick": 536,
+          "gate": 0
+        },
+        {
+          "name": "JumpPreparation",
+          "id": "1797777707116-4",
+          "tick": 674,
+          "lip": 0
+        },
+        {
+          "name": "JumpStarted",
+          "id": "1797777707116-5",
+          "tick": 719,
+          "lip": 0,
+          "turns": 1
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-6",
+          "tick": 855,
+          "gate": 1
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1797777707116-7",
+          "tick": 901,
+          "lip": 0,
+          "turns": 1,
+          "grab": true,
+          "peak": 5.056671128105133,
+          "seconds": 1.525,
+          "points": 460
+        }
+      ]
+    },
+    {
+      "active": true,
+      "demo": false,
+      "state": {
+        "schema": 3,
+        "run": 1797777707116,
+        "mode": "gates",
+        "surface": "Mountain",
+        "ticks": 1158,
+        "seq": 7,
+        "s": 118.51701707815378,
+        "x": 3.4419968312376157,
+        "v": 15.822472091541178,
+        "heading": 0.007959983381677329,
+        "edge": 0.0007608279779335353,
+        "yaw": 0.011552736318427964,
+        "camera": 0.010061533673968876,
+        "compress": 0.09097241067173858,
+        "height": 0,
+        "vy": 0,
+        "jumpTick": -1,
+        "initialFlex": 0.1079796604374867,
+        "dip": 0,
+        "lift": 0,
+        "flight": 0,
+        "absorb": 0,
+        "phase": "",
+        "transfer": 0.007638787636299109,
+        "rampId": 0,
+        "launchS": 63.07241250813681,
+        "launchY": -18.112517656766855,
+        "launchRate": 15.737310187334115,
+        "launchV": 1.888586002778765,
+        "hang": 183,
+        "runIn": 5.9174803440904995,
+        "turns": 1,
+        "rotation": 0,
+        "grabbing": true,
+        "grab": 0,
+        "style": 460,
+        "peak": 5.056671128105133,
+        "airtime": 1.525,
+        "tip": -0.00002395310610120438,
+        "manual": false,
+        "fromStyle": false,
+        "grabAt": 0.13,
+        "spinAt": 0.055,
+        "pendingSpin": 0,
+        "pendingGrab": false,
+        "impact": 0,
+        "cool": 0,
+        "brake": 0,
+        "requested": 0,
+        "gate": 2,
+        "score": 2,
+        "complete": false,
+        "fromJump": false,
+        "boundary": false,
+        "segment": "The Narrows",
+        "drop": 34.68263952716937,
+        "grade": 0.2658588698127372,
+        "snow": "Groomed"
+      },
+      "seen": {
+        "riderHeight": 0,
+        "turnAngle": 0,
+        "bones": 24,
+        "triangles": 110260,
+        "phase": 2,
+        "heading": 0,
+        "bounds": [
+          -0.08106868750679143,
+          -0.6154429337336096,
+          0.0450273779281587,
+          0.21938055209044108
+        ],
+        "history": 750,
+        "particles": 0,
+        "emitting": false,
+        "side": 1,
+        "emitted": 0,
+        "back": true,
+        "station": 396.9944877715462,
+        "shadow": true,
+        "calls": 57,
+        "textures": 28,
+        "geometry": 43
+      },
+      "events": [
+        {
+          "name": "DescentStarted",
+          "id": "1797777707116-1",
+          "tick": 1
+        },
+        {
+          "name": "RouteSelected",
+          "id": "1797777707116-2",
+          "tick": 1,
+          "mode": "gates"
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-3",
+          "tick": 536,
+          "gate": 0
+        },
+        {
+          "name": "JumpPreparation",
+          "id": "1797777707116-4",
+          "tick": 674,
+          "lip": 0
+        },
+        {
+          "name": "JumpStarted",
+          "id": "1797777707116-5",
+          "tick": 719,
+          "lip": 0,
+          "turns": 1
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-6",
+          "tick": 855,
+          "gate": 1
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1797777707116-7",
+          "tick": 901,
+          "lip": 0,
+          "turns": 1,
+          "grab": true,
+          "peak": 5.056671128105133,
+          "seconds": 1.525,
+          "points": 460
+        }
+      ]
+    },
+    {
+      "active": true,
+      "demo": false,
+      "state": {
+        "schema": 3,
+        "run": 1797777707116,
+        "mode": "gates",
+        "surface": "Mountain",
+        "ticks": 1560,
+        "seq": 9,
+        "s": 170.77925968807955,
+        "x": -1.6423480150612175,
+        "v": 17.51973980297616,
+        "heading": 0.4324413150133977,
+        "edge": 0.9905945933477532,
+        "yaw": 0.4335152684989694,
+        "camera": 0.07926330199645817,
+        "compress": 0.4579220757603353,
+        "height": 0,
+        "vy": 0,
+        "jumpTick": -1,
+        "initialFlex": 0.1079796604374867,
+        "dip": 0,
+        "lift": 0,
+        "flight": 0,
+        "absorb": 0,
+        "phase": "",
+        "transfer": 0.8974320232368225,
+        "rampId": 0,
+        "launchS": 63.07241250813681,
+        "launchY": -18.112517656766855,
+        "launchRate": 15.737310187334115,
+        "launchV": 1.888586002778765,
+        "hang": 183,
+        "runIn": 5.9174803440904995,
+        "turns": 1,
+        "rotation": 0,
+        "grabbing": true,
+        "grab": 0,
+        "style": 460,
+        "peak": 5.056671128105133,
+        "airtime": 1.525,
+        "tip": -0.00003952532316719992,
+        "manual": false,
+        "fromStyle": false,
+        "grabAt": 0.13,
+        "spinAt": 0.055,
+        "pendingSpin": 0,
+        "pendingGrab": false,
+        "impact": 0,
+        "cool": 0,
+        "brake": 0,
+        "requested": 1,
+        "gate": 4,
+        "score": 4,
+        "complete": false,
+        "fromJump": false,
+        "boundary": false,
+        "segment": "The Narrows",
+        "drop": 50.9832600803791,
+        "grade": 0.3310595258945011,
+        "snow": "Rippled"
+      },
+      "seen": {
+        "riderHeight": 0,
+        "turnAngle": 0,
+        "bones": 24,
+        "triangles": 110260,
+        "phase": 4,
+        "heading": 0.07926330199645817,
+        "bounds": [
+          -0.07885485934362894,
+          -0.656885830618392,
+          0.15332199872315172,
+          0.15367437441892184
+        ],
+        "history": 1169,
+        "particles": 657,
+        "emitting": true,
+        "side": -1,
+        "emitted": 16,
+        "back": false,
+        "station": 343.05799038182266,
+        "shadow": true,
+        "calls": 63,
+        "textures": 28,
+        "geometry": 43
+      },
+      "events": [
+        {
+          "name": "DescentStarted",
+          "id": "1797777707116-1",
+          "tick": 1
+        },
+        {
+          "name": "RouteSelected",
+          "id": "1797777707116-2",
+          "tick": 1,
+          "mode": "gates"
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-3",
+          "tick": 536,
+          "gate": 0
+        },
+        {
+          "name": "JumpPreparation",
+          "id": "1797777707116-4",
+          "tick": 674,
+          "lip": 0
+        },
+        {
+          "name": "JumpStarted",
+          "id": "1797777707116-5",
+          "tick": 719,
+          "lip": 0,
+          "turns": 1
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-6",
+          "tick": 855,
+          "gate": 1
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1797777707116-7",
+          "tick": 901,
+          "lip": 0,
+          "turns": 1,
+          "grab": true,
+          "peak": 5.056671128105133,
+          "seconds": 1.525,
+          "points": 460
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-8",
+          "tick": 1186,
+          "gate": 2
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-9",
+          "tick": 1503,
+          "gate": 3
+        }
+      ]
+    },
+    {
+      "active": true,
+      "demo": false,
+      "state": {
+        "schema": 3,
+        "run": 1797777707116,
+        "mode": "gates",
+        "surface": "Mountain",
+        "ticks": 1818,
+        "seq": 12,
+        "s": 204.81783801558097,
+        "x": 3.4979388767142945,
+        "v": 16.5756267712135,
+        "heading": 0.010870666134873022,
+        "edge": 0.18271497243386164,
+        "yaw": 0.010021275432947438,
+        "camera": 0.003767225577776717,
+        "compress": 0.8596507570213654,
+        "height": 5.497066646913136,
+        "vy": -6.353727236578462,
+        "jumpTick": 162,
+        "initialFlex": 0.11908800350049188,
+        "dip": 0,
+        "lift": 0,
+        "flight": 0.5756097560975609,
+        "absorb": 0,
+        "phase": "360°",
+        "transfer": 0.03675456738386434,
+        "rampId": 1,
+        "launchS": 189.042801232445,
+        "launchY": -54.36781728332678,
+        "launchRate": 15.907600117449284,
+        "launchV": 4.356272763421529,
+        "hang": 206,
+        "runIn": 6.075764378216377,
+        "turns": -1,
+        "rotation": -3.934567599251708,
+        "grabbing": false,
+        "grab": 0,
+        "style": 460,
+        "peak": 5.870503186554032,
+        "airtime": 1.525,
+        "tip": -0.08747288526816235,
+        "manual": false,
+        "fromStyle": false,
+        "grabAt": 0.13,
+        "spinAt": 0.055,
+        "pendingSpin": 0,
+        "pendingGrab": false,
+        "impact": 0,
+        "cool": 0,
+        "brake": 0,
+        "requested": 1,
+        "gate": 5,
+        "score": 5,
+        "complete": false,
+        "fromJump": false,
+        "boundary": false,
+        "segment": "The Narrows",
+        "drop": 60.9972005811073,
+        "grade": 0.17707102898947058,
+        "snow": "Rippled"
+      },
+      "seen": {
+        "riderHeight": 5.497066646913136,
+        "turnAngle": -3.934567599251708,
+        "bones": 24,
+        "triangles": 110260,
+        "phase": 2,
+        "heading": 0.003767225577776717,
+        "bounds": [
+          -0.13594575240363901,
+          -0.1626028848132771,
+          0.1835839655314513,
+          0.4302223714233767
+        ],
+        "history": 1315,
+        "particles": 0,
+        "emitting": false,
+        "side": -1,
+        "emitted": 0,
+        "back": false,
+        "station": 307.45792324619634,
+        "shadow": false,
+        "calls": 62,
+        "textures": 28,
+        "geometry": 51
+      },
+      "events": [
+        {
+          "name": "DescentStarted",
+          "id": "1797777707116-1",
+          "tick": 1
+        },
+        {
+          "name": "RouteSelected",
+          "id": "1797777707116-2",
+          "tick": 1,
+          "mode": "gates"
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-3",
+          "tick": 536,
+          "gate": 0
+        },
+        {
+          "name": "JumpPreparation",
+          "id": "1797777707116-4",
+          "tick": 674,
+          "lip": 0
+        },
+        {
+          "name": "JumpStarted",
+          "id": "1797777707116-5",
+          "tick": 719,
+          "lip": 0,
+          "turns": 1
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-6",
+          "tick": 855,
+          "gate": 1
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1797777707116-7",
+          "tick": 901,
+          "lip": 0,
+          "turns": 1,
+          "grab": true,
+          "peak": 5.056671128105133,
+          "seconds": 1.525,
+          "points": 460
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-8",
+          "tick": 1186,
+          "gate": 2
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-9",
+          "tick": 1503,
+          "gate": 3
+        },
+        {
+          "name": "JumpPreparation",
+          "id": "1797777707116-10",
+          "tick": 1655,
+          "lip": 1
+        },
+        {
+          "name": "JumpStarted",
+          "id": "1797777707116-11",
+          "tick": 1700,
+          "lip": 1,
+          "turns": -1
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-12",
+          "tick": 1812,
+          "gate": 4
+        }
+      ]
+    },
+    {
+      "active": true,
+      "demo": false,
+      "state": {
+        "schema": 3,
+        "run": 1797777707116,
+        "mode": "gates",
+        "surface": "Mountain",
+        "ticks": 2086,
+        "seq": 13,
+        "s": 240.66113689542854,
+        "x": 6.136941195567798,
+        "v": 17.526403026664376,
+        "heading": 0.0001756289573634364,
+        "edge": 7.498605544496588e-8,
+        "yaw": 0.0002675929725257829,
+        "camera": 0.0009929304821996903,
+        "compress": 0.09000011471178236,
+        "height": 0,
+        "vy": 0,
+        "jumpTick": -1,
+        "initialFlex": 0.11908800350049188,
+        "dip": 0,
+        "lift": 0,
+        "flight": 0,
+        "absorb": 0,
+        "phase": "",
+        "transfer": 0.000026988689954086895,
+        "rampId": 1,
+        "launchS": 189.042801232445,
+        "launchY": -54.36781728332678,
+        "launchRate": 15.907600117449284,
+        "launchV": 4.356272763421529,
+        "hang": 206,
+        "runIn": 6.075764378216377,
+        "turns": -1,
+        "rotation": 0,
+        "grabbing": false,
+        "grab": 0,
+        "style": 820,
+        "peak": 5.870503186554032,
+        "airtime": 1.7166666666666666,
+        "tip": -0.00006503477505936939,
+        "manual": false,
+        "fromStyle": false,
+        "grabAt": 0.13,
+        "spinAt": 0.055,
+        "pendingSpin": 0,
+        "pendingGrab": false,
+        "impact": 0,
+        "cool": 0,
+        "brake": 0,
+        "requested": 0,
+        "gate": 5,
+        "score": 5,
+        "complete": false,
+        "fromJump": false,
+        "boundary": false,
+        "segment": "Blue Lake",
+        "drop": 69.54106377907115,
+        "grade": 0.3894152707701688,
+        "snow": "Groomed"
+      },
+      "seen": {
+        "riderHeight": 0,
+        "turnAngle": 0,
+        "bones": 24,
+        "triangles": 110260,
+        "phase": 2,
+        "heading": 0.0009929304821996903,
+        "bounds": [
+          -0.049369545017229545,
+          -0.7062068958691095,
+          0.08336914787832124,
+          0.21172524169394963
+        ],
+        "history": 1509,
+        "particles": 1,
+        "emitting": false,
+        "side": 1,
+        "emitted": 0,
+        "back": false,
+        "station": 270.5598761856361,
+        "shadow": true,
+        "calls": 90,
+        "textures": 29,
+        "geometry": 73
+      },
+      "events": [
+        {
+          "name": "DescentStarted",
+          "id": "1797777707116-1",
+          "tick": 1
+        },
+        {
+          "name": "RouteSelected",
+          "id": "1797777707116-2",
+          "tick": 1,
+          "mode": "gates"
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-3",
+          "tick": 536,
+          "gate": 0
+        },
+        {
+          "name": "JumpPreparation",
+          "id": "1797777707116-4",
+          "tick": 674,
+          "lip": 0
+        },
+        {
+          "name": "JumpStarted",
+          "id": "1797777707116-5",
+          "tick": 719,
+          "lip": 0,
+          "turns": 1
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-6",
+          "tick": 855,
+          "gate": 1
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1797777707116-7",
+          "tick": 901,
+          "lip": 0,
+          "turns": 1,
+          "grab": true,
+          "peak": 5.056671128105133,
+          "seconds": 1.525,
+          "points": 460
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-8",
+          "tick": 1186,
+          "gate": 2
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-9",
+          "tick": 1503,
+          "gate": 3
+        },
+        {
+          "name": "JumpPreparation",
+          "id": "1797777707116-10",
+          "tick": 1655,
+          "lip": 1
+        },
+        {
+          "name": "JumpStarted",
+          "id": "1797777707116-11",
+          "tick": 1700,
+          "lip": 1,
+          "turns": -1
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-12",
+          "tick": 1812,
+          "gate": 4
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1797777707116-13",
+          "tick": 1905,
+          "lip": 1,
+          "turns": -1,
+          "grab": false,
+          "peak": 5.870503186554032,
+          "seconds": 1.7166666666666666,
+          "points": 360
+        }
+      ]
+    },
+    {
+      "active": true,
+      "demo": false,
+      "state": {
+        "schema": 3,
+        "run": 1797777707116,
+        "mode": "gates",
+        "surface": "Mountain",
+        "ticks": 2248,
+        "seq": 14,
+        "s": 261.6969319071955,
+        "x": -0.22338873163806688,
+        "v": 17.92874080154425,
+        "heading": -0.1817294214645066,
+        "edge": -0.18917253772839437,
+        "yaw": -0.24589060481188416,
+        "camera": -0.10863117562255899,
+        "compress": 0.13937935470082397,
+        "height": 0,
+        "vy": 0,
+        "jumpTick": -1,
+        "initialFlex": 0.11908800350049188,
+        "dip": 0,
+        "lift": 0,
+        "flight": 0,
+        "absorb": 0,
+        "phase": "",
+        "transfer": -0.24554862276159414,
+        "rampId": 1,
+        "launchS": 189.042801232445,
+        "launchY": -54.36781728332678,
+        "launchRate": 15.907600117449284,
+        "launchV": 4.356272763421529,
+        "hang": 206,
+        "runIn": 6.075764378216377,
+        "turns": -1,
+        "rotation": 0,
+        "grabbing": false,
+        "grab": 0,
+        "style": 820,
+        "peak": 5.870503186554032,
+        "airtime": 1.7166666666666666,
+        "tip": -0.000015488322703649526,
+        "manual": false,
+        "fromStyle": false,
+        "grabAt": 0.13,
+        "spinAt": 0.055,
+        "pendingSpin": 0,
+        "pendingGrab": false,
+        "impact": 0,
+        "cool": 0,
+        "brake": 0,
+        "requested": -1,
+        "gate": 6,
+        "score": 6,
+        "complete": false,
+        "fromJump": false,
+        "boundary": false,
+        "segment": "Blue Lake",
+        "drop": 77.82054570726072,
+        "grade": 0.39219105714685903,
+        "snow": "Groomed"
+      },
+      "seen": {
+        "riderHeight": 0,
+        "turnAngle": 0,
+        "bones": 24,
+        "triangles": 110260,
+        "phase": 1,
+        "heading": -0.10863117562255899,
+        "bounds": [
+          -0.07753508113575842,
+          -0.7001187965652442,
+          0.08229642841943359,
+          0.20834576870516971
+        ],
+        "history": 1678,
+        "particles": 430,
+        "emitting": true,
+        "side": 1,
+        "emitted": 2,
+        "back": false,
+        "station": 248.80595931300482,
+        "shadow": true,
+        "calls": 84,
+        "textures": 29,
+        "geometry": 73
+      },
+      "events": [
+        {
+          "name": "DescentStarted",
+          "id": "1797777707116-1",
+          "tick": 1
+        },
+        {
+          "name": "RouteSelected",
+          "id": "1797777707116-2",
+          "tick": 1,
+          "mode": "gates"
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-3",
+          "tick": 536,
+          "gate": 0
+        },
+        {
+          "name": "JumpPreparation",
+          "id": "1797777707116-4",
+          "tick": 674,
+          "lip": 0
+        },
+        {
+          "name": "JumpStarted",
+          "id": "1797777707116-5",
+          "tick": 719,
+          "lip": 0,
+          "turns": 1
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-6",
+          "tick": 855,
+          "gate": 1
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1797777707116-7",
+          "tick": 901,
+          "lip": 0,
+          "turns": 1,
+          "grab": true,
+          "peak": 5.056671128105133,
+          "seconds": 1.525,
+          "points": 460
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-8",
+          "tick": 1186,
+          "gate": 2
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-9",
+          "tick": 1503,
+          "gate": 3
+        },
+        {
+          "name": "JumpPreparation",
+          "id": "1797777707116-10",
+          "tick": 1655,
+          "lip": 1
+        },
+        {
+          "name": "JumpStarted",
+          "id": "1797777707116-11",
+          "tick": 1700,
+          "lip": 1,
+          "turns": -1
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-12",
+          "tick": 1812,
+          "gate": 4
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1797777707116-13",
+          "tick": 1905,
+          "lip": 1,
+          "turns": -1,
+          "grab": false,
+          "peak": 5.870503186554032,
+          "seconds": 1.7166666666666666,
+          "points": 360
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-14",
+          "tick": 2118,
+          "gate": 5
+        }
+      ]
+    },
+    {
+      "active": true,
+      "demo": false,
+      "state": {
+        "schema": 3,
+        "run": 1797777707116,
+        "mode": "gates",
+        "surface": "Mountain",
+        "ticks": 2408,
+        "seq": 14,
+        "s": 283.8573263033669,
+        "x": -1.5133091003729222,
+        "v": 18.66693042936678,
+        "heading": -0.01049747692380132,
+        "edge": -0.0017119338404079207,
+        "yaw": -0.013968930658769169,
+        "camera": -0.007216326962855443,
+        "compress": 0.0920314292237893,
+        "height": 0,
+        "vy": 0,
+        "jumpTick": -1,
+        "initialFlex": 0.11908800350049188,
+        "dip": 0,
+        "lift": 0,
+        "flight": 0,
+        "absorb": 0,
+        "phase": "",
+        "transfer": -0.0118332371399071,
+        "rampId": 1,
+        "launchS": 189.042801232445,
+        "launchY": -54.36781728332678,
+        "launchRate": 15.907600117449284,
+        "launchV": 4.356272763421529,
+        "hang": 206,
+        "runIn": 6.075764378216377,
+        "turns": -1,
+        "rotation": 0,
+        "grabbing": false,
+        "grab": 0,
+        "style": 820,
+        "peak": 5.870503186554032,
+        "airtime": 1.7166666666666666,
+        "tip": -0.0000025913595597670813,
+        "manual": false,
+        "fromStyle": false,
+        "grabAt": 0.13,
+        "spinAt": 0.055,
+        "pendingSpin": 0,
+        "pendingGrab": false,
+        "impact": 0,
+        "cool": 0,
+        "brake": 0,
+        "requested": 0,
+        "gate": 6,
+        "score": 6,
+        "complete": false,
+        "fromJump": false,
+        "boundary": false,
+        "segment": "Blue Lake",
+        "drop": 87.61853248168407,
+        "grade": 0.3568044011030924,
+        "snow": "Powder"
+      },
+      "seen": {
+        "riderHeight": 0,
+        "turnAngle": 0,
+        "bones": 24,
+        "triangles": 110260,
+        "phase": 2,
+        "heading": -0.007216326962855443,
+        "bounds": [
+          -0.040343529681842946,
+          -0.6992537844036795,
+          0.09199184813333613,
+          0.22245355250617402
+        ],
+        "history": 1855,
+        "particles": 6,
+        "emitting": false,
+        "side": -1,
+        "emitted": 0,
+        "back": false,
+        "station": 225.0286996305371,
+        "shadow": true,
+        "calls": 90,
+        "textures": 29,
+        "geometry": 73
+      },
+      "events": [
+        {
+          "name": "DescentStarted",
+          "id": "1797777707116-1",
+          "tick": 1
+        },
+        {
+          "name": "RouteSelected",
+          "id": "1797777707116-2",
+          "tick": 1,
+          "mode": "gates"
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-3",
+          "tick": 536,
+          "gate": 0
+        },
+        {
+          "name": "JumpPreparation",
+          "id": "1797777707116-4",
+          "tick": 674,
+          "lip": 0
+        },
+        {
+          "name": "JumpStarted",
+          "id": "1797777707116-5",
+          "tick": 719,
+          "lip": 0,
+          "turns": 1
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-6",
+          "tick": 855,
+          "gate": 1
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1797777707116-7",
+          "tick": 901,
+          "lip": 0,
+          "turns": 1,
+          "grab": true,
+          "peak": 5.056671128105133,
+          "seconds": 1.525,
+          "points": 460
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-8",
+          "tick": 1186,
+          "gate": 2
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-9",
+          "tick": 1503,
+          "gate": 3
+        },
+        {
+          "name": "JumpPreparation",
+          "id": "1797777707116-10",
+          "tick": 1655,
+          "lip": 1
+        },
+        {
+          "name": "JumpStarted",
+          "id": "1797777707116-11",
+          "tick": 1700,
+          "lip": 1,
+          "turns": -1
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-12",
+          "tick": 1812,
+          "gate": 4
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1797777707116-13",
+          "tick": 1905,
+          "lip": 1,
+          "turns": -1,
+          "grab": false,
+          "peak": 5.870503186554032,
+          "seconds": 1.7166666666666666,
+          "points": 360
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-14",
+          "tick": 2118,
+          "gate": 5
+        }
+      ]
+    },
+    {
+      "active": true,
+      "demo": false,
+      "state": {
+        "schema": 3,
+        "run": 1797777707116,
+        "mode": "gates",
+        "surface": "Mountain",
+        "ticks": 2688,
+        "seq": 17,
+        "s": 320.57930857983143,
+        "x": -5.477086948842581,
+        "v": 14.841834445619407,
+        "heading": -0.000878036449562548,
+        "edge": -3.9319839833996193e-7,
+        "yaw": -0.0011042080348135843,
+        "camera": -0.0015048136749311021,
+        "compress": 0.5910707601862445,
+        "height": 5.128350078438523,
+        "vy": -0.06999999999999552,
+        "jumpTick": 106,
+        "initialFlex": 0.09023280389175678,
+        "dip": 0,
+        "lift": 0.2330943738379817,
+        "flight": 0.28837209302325584,
+        "absorb": 0,
+        "phase": "720° + grab",
+        "transfer": -0.000012132390417432617,
+        "rampId": 2,
+        "launchS": 313.0119980015252,
+        "launchY": -91.99192064194392,
+        "launchRate": 14.413924911056371,
+        "launchV": 5.6,
+        "hang": 216,
+        "runIn": 5.82017895064871,
+        "turns": 2,
+        "rotation": 2.138959745571809,
+        "grabbing": true,
+        "grab": 0.7694499677348701,
+        "style": 820,
+        "peak": 5.128350078438523,
+        "airtime": 1.7166666666666666,
+        "tip": -0.019769991509383703,
+        "manual": false,
+        "fromStyle": false,
+        "grabAt": 0.13,
+        "spinAt": 0.055,
+        "pendingSpin": 0,
+        "pendingGrab": false,
+        "impact": 0,
+        "cool": 0,
+        "brake": 0,
+        "requested": 0,
+        "gate": 7,
+        "score": 7,
+        "complete": false,
+        "fromJump": false,
+        "boundary": false,
+        "segment": "Spruce Hollow",
+        "drop": 95.72397468413799,
+        "grade": 0.4653707172138525,
+        "snow": "Powder"
+      },
+      "seen": {
+        "riderHeight": 5.128350078438523,
+        "turnAngle": 2.138959745571809,
+        "bones": 24,
+        "triangles": 110260,
+        "phase": 2,
+        "heading": 0,
+        "bounds": [
+          -0.13824691087343938,
+          -0.15427069276758762,
+          0.15232325250203135,
+          0.43830734244640396
+        ],
+        "history": 2088,
+        "particles": 0,
+        "emitting": false,
+        "side": 1,
+        "emitted": 0,
+        "back": true,
+        "station": 187.3659662083749,
+        "shadow": false,
+        "calls": 60,
+        "textures": 29,
+        "geometry": 82
+      },
+      "events": [
+        {
+          "name": "DescentStarted",
+          "id": "1797777707116-1",
+          "tick": 1
+        },
+        {
+          "name": "RouteSelected",
+          "id": "1797777707116-2",
+          "tick": 1,
+          "mode": "gates"
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-3",
+          "tick": 536,
+          "gate": 0
+        },
+        {
+          "name": "JumpPreparation",
+          "id": "1797777707116-4",
+          "tick": 674,
+          "lip": 0
+        },
+        {
+          "name": "JumpStarted",
+          "id": "1797777707116-5",
+          "tick": 719,
+          "lip": 0,
+          "turns": 1
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-6",
+          "tick": 855,
+          "gate": 1
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1797777707116-7",
+          "tick": 901,
+          "lip": 0,
+          "turns": 1,
+          "grab": true,
+          "peak": 5.056671128105133,
+          "seconds": 1.525,
+          "points": 460
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-8",
+          "tick": 1186,
+          "gate": 2
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-9",
+          "tick": 1503,
+          "gate": 3
+        },
+        {
+          "name": "JumpPreparation",
+          "id": "1797777707116-10",
+          "tick": 1655,
+          "lip": 1
+        },
+        {
+          "name": "JumpStarted",
+          "id": "1797777707116-11",
+          "tick": 1700,
+          "lip": 1,
+          "turns": -1
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-12",
+          "tick": 1812,
+          "gate": 4
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1797777707116-13",
+          "tick": 1905,
+          "lip": 1,
+          "turns": -1,
+          "grab": false,
+          "peak": 5.870503186554032,
+          "seconds": 1.7166666666666666,
+          "points": 360
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-14",
+          "tick": 2118,
+          "gate": 5
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-15",
+          "tick": 2423,
+          "gate": 6
+        },
+        {
+          "name": "JumpPreparation",
+          "id": "1797777707116-16",
+          "tick": 2580,
+          "lip": 2
+        },
+        {
+          "name": "JumpStarted",
+          "id": "1797777707116-17",
+          "tick": 2626,
+          "lip": 2,
+          "turns": 2
+        }
+      ]
+    },
+    {
+      "active": true,
+      "demo": false,
+      "state": {
+        "schema": 3,
+        "run": 1797777707116,
+        "mode": "gates",
+        "surface": "Mountain",
+        "ticks": 2966,
+        "seq": 19,
+        "s": 352.41701958911733,
+        "x": 1.9567529627671056,
+        "v": 15.314357790512627,
+        "heading": 0.09612702707816946,
+        "edge": 0.004826846099801054,
+        "yaw": 0.1317444965787419,
+        "camera": 0.0775551784069161,
+        "compress": 0.09645772815294218,
+        "height": 0,
+        "vy": 0,
+        "jumpTick": -1,
+        "initialFlex": 0.09023280389175678,
+        "dip": 0,
+        "lift": 0,
+        "flight": 0,
+        "absorb": 0,
+        "phase": "",
+        "transfer": 0.06652364776758103,
+        "rampId": 2,
+        "launchS": 313.0119980015252,
+        "launchY": -91.99192064194392,
+        "launchRate": 14.413924911056371,
+        "launchV": 5.6,
+        "hang": 216,
+        "runIn": 5.82017895064871,
+        "turns": 2,
+        "rotation": 0,
+        "grabbing": true,
+        "grab": 0,
+        "style": 1640,
+        "peak": 5.895632571569107,
+        "airtime": 1.8,
+        "tip": -0.00004244458907082249,
+        "manual": false,
+        "fromStyle": false,
+        "grabAt": 0.13,
+        "spinAt": 0.055,
+        "pendingSpin": 0,
+        "pendingGrab": false,
+        "impact": 0,
+        "cool": 0,
+        "brake": 0,
+        "requested": 0,
+        "gate": 8,
+        "score": 8,
+        "complete": false,
+        "fromJump": false,
+        "boundary": false,
+        "segment": "Spruce Hollow",
+        "drop": 104.12366210533352,
+        "grade": 0.3741560165690957,
+        "snow": "Powder"
+      },
+      "seen": {
+        "riderHeight": 0,
+        "turnAngle": 0,
+        "bones": 24,
+        "triangles": 110260,
+        "phase": 2,
+        "heading": 0.0775551784069161,
+        "bounds": [
+          -0.03237402698469179,
+          -0.7025315515297768,
+          0.09469702419213452,
+          0.21895207913411768
+        ],
+        "history": 2196,
+        "particles": 167,
+        "emitting": true,
+        "side": 1,
+        "emitted": 1,
+        "back": false,
+        "station": 154.01420946442926,
+        "shadow": true,
+        "calls": 79,
+        "textures": 29,
+        "geometry": 82
+      },
+      "events": [
+        {
+          "name": "DescentStarted",
+          "id": "1797777707116-1",
+          "tick": 1
+        },
+        {
+          "name": "RouteSelected",
+          "id": "1797777707116-2",
+          "tick": 1,
+          "mode": "gates"
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-3",
+          "tick": 536,
+          "gate": 0
+        },
+        {
+          "name": "JumpPreparation",
+          "id": "1797777707116-4",
+          "tick": 674,
+          "lip": 0
+        },
+        {
+          "name": "JumpStarted",
+          "id": "1797777707116-5",
+          "tick": 719,
+          "lip": 0,
+          "turns": 1
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-6",
+          "tick": 855,
+          "gate": 1
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1797777707116-7",
+          "tick": 901,
+          "lip": 0,
+          "turns": 1,
+          "grab": true,
+          "peak": 5.056671128105133,
+          "seconds": 1.525,
+          "points": 460
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-8",
+          "tick": 1186,
+          "gate": 2
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-9",
+          "tick": 1503,
+          "gate": 3
+        },
+        {
+          "name": "JumpPreparation",
+          "id": "1797777707116-10",
+          "tick": 1655,
+          "lip": 1
+        },
+        {
+          "name": "JumpStarted",
+          "id": "1797777707116-11",
+          "tick": 1700,
+          "lip": 1,
+          "turns": -1
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-12",
+          "tick": 1812,
+          "gate": 4
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1797777707116-13",
+          "tick": 1905,
+          "lip": 1,
+          "turns": -1,
+          "grab": false,
+          "peak": 5.870503186554032,
+          "seconds": 1.7166666666666666,
+          "points": 360
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-14",
+          "tick": 2118,
+          "gate": 5
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-15",
+          "tick": 2423,
+          "gate": 6
+        },
+        {
+          "name": "JumpPreparation",
+          "id": "1797777707116-16",
+          "tick": 2580,
+          "lip": 2
+        },
+        {
+          "name": "JumpStarted",
+          "id": "1797777707116-17",
+          "tick": 2626,
+          "lip": 2,
+          "turns": 2
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-18",
+          "tick": 2742,
+          "gate": 7
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1797777707116-19",
+          "tick": 2841,
+          "lip": 2,
+          "turns": 2,
+          "grab": true,
+          "peak": 5.895632571569107,
+          "seconds": 1.8,
+          "points": 820
+        }
+      ]
+    },
+    {
+      "active": true,
+      "demo": false,
+      "state": {
+        "schema": 3,
+        "run": 1797777707116,
+        "mode": "gates",
+        "surface": "Mountain",
+        "ticks": 3240,
+        "seq": 20,
+        "s": 386.59386023302403,
+        "x": 0.419250778594736,
+        "v": 17.21646818993747,
+        "heading": -0.00530439212600591,
+        "edge": -0.000048432617176496764,
+        "yaw": -0.008043133843560342,
+        "camera": -0.010415015983504068,
+        "compress": 0.09007332615056998,
+        "height": 0,
+        "vy": 0,
+        "jumpTick": -1,
+        "initialFlex": 0.09023280389175678,
+        "dip": 0,
+        "lift": 0,
+        "flight": 0,
+        "absorb": 0,
+        "phase": "",
+        "transfer": -0.0025618641083784612,
+        "rampId": 2,
+        "launchS": 313.0119980015252,
+        "launchY": -91.99192064194392,
+        "launchRate": 14.413924911056371,
+        "launchV": 5.6,
+        "hang": 216,
+        "runIn": 5.82017895064871,
+        "turns": 2,
+        "rotation": 0,
+        "grabbing": true,
+        "grab": 0,
+        "style": 1640,
+        "peak": 5.895632571569107,
+        "airtime": 1.8,
+        "tip": -0.000053120454448440935,
+        "manual": false,
+        "fromStyle": false,
+        "grabAt": 0.13,
+        "spinAt": 0.055,
+        "pendingSpin": 0,
+        "pendingGrab": false,
+        "impact": 0,
+        "cool": 0,
+        "brake": 0,
+        "requested": 0,
+        "gate": 9,
+        "score": 9,
+        "complete": false,
+        "fromJump": false,
+        "boundary": false,
+        "segment": "Spruce Hollow",
+        "drop": 115.90860826633991,
+        "grade": 0.30588187406784567,
+        "snow": "Groomed"
+      },
+      "seen": {
+        "riderHeight": 0,
+        "turnAngle": 0,
+        "bones": 24,
+        "triangles": 110260,
+        "phase": 2,
+        "heading": -0.010415015983504068,
+        "bounds": [
+          -0.15266474316507003,
+          -0.7788223480310911,
+          -0.019547420518774977,
+          0.15532007728236513
+        ],
+        "history": 2469,
+        "particles": 2,
+        "emitting": false,
+        "side": 1,
+        "emitted": 0,
+        "back": false,
+        "station": 120.32459152253819,
+        "shadow": true,
+        "calls": 75,
+        "textures": 29,
+        "geometry": 82
+      },
+      "events": [
+        {
+          "name": "DescentStarted",
+          "id": "1797777707116-1",
+          "tick": 1
+        },
+        {
+          "name": "RouteSelected",
+          "id": "1797777707116-2",
+          "tick": 1,
+          "mode": "gates"
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-3",
+          "tick": 536,
+          "gate": 0
+        },
+        {
+          "name": "JumpPreparation",
+          "id": "1797777707116-4",
+          "tick": 674,
+          "lip": 0
+        },
+        {
+          "name": "JumpStarted",
+          "id": "1797777707116-5",
+          "tick": 719,
+          "lip": 0,
+          "turns": 1
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-6",
+          "tick": 855,
+          "gate": 1
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1797777707116-7",
+          "tick": 901,
+          "lip": 0,
+          "turns": 1,
+          "grab": true,
+          "peak": 5.056671128105133,
+          "seconds": 1.525,
+          "points": 460
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-8",
+          "tick": 1186,
+          "gate": 2
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-9",
+          "tick": 1503,
+          "gate": 3
+        },
+        {
+          "name": "JumpPreparation",
+          "id": "1797777707116-10",
+          "tick": 1655,
+          "lip": 1
+        },
+        {
+          "name": "JumpStarted",
+          "id": "1797777707116-11",
+          "tick": 1700,
+          "lip": 1,
+          "turns": -1
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-12",
+          "tick": 1812,
+          "gate": 4
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1797777707116-13",
+          "tick": 1905,
+          "lip": 1,
+          "turns": -1,
+          "grab": false,
+          "peak": 5.870503186554032,
+          "seconds": 1.7166666666666666,
+          "points": 360
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-14",
+          "tick": 2118,
+          "gate": 5
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-15",
+          "tick": 2423,
+          "gate": 6
+        },
+        {
+          "name": "JumpPreparation",
+          "id": "1797777707116-16",
+          "tick": 2580,
+          "lip": 2
+        },
+        {
+          "name": "JumpStarted",
+          "id": "1797777707116-17",
+          "tick": 2626,
+          "lip": 2,
+          "turns": 2
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-18",
+          "tick": 2742,
+          "gate": 7
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1797777707116-19",
+          "tick": 2841,
+          "lip": 2,
+          "turns": 2,
+          "grab": true,
+          "peak": 5.895632571569107,
+          "seconds": 1.8,
+          "points": 820
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-20",
+          "tick": 3094,
+          "gate": 8
+        }
+      ]
+    },
+    {
+      "active": true,
+      "demo": false,
+      "state": {
+        "schema": 3,
+        "run": 1797777707116,
+        "mode": "gates",
+        "surface": "Mountain",
+        "ticks": 3438,
+        "seq": 21,
+        "s": 413.7634117879719,
+        "x": 0.4011958189483549,
+        "v": 16.88951115448823,
+        "heading": -0.0000026760346085073046,
+        "edge": -3.305818353246338e-12,
+        "yaw": -0.000003553747569653758,
+        "camera": -0.00002871647035818871,
+        "compress": 0.0900000000052223,
+        "height": 0,
+        "vy": 0,
+        "jumpTick": -1,
+        "initialFlex": 0.09023280389175678,
+        "dip": 0,
+        "lift": 0,
+        "flight": 0,
+        "absorb": 0,
+        "phase": "",
+        "transfer": -2.5723476864731738e-8,
+        "rampId": 2,
+        "launchS": 313.0119980015252,
+        "launchY": -91.99192064194392,
+        "launchRate": 14.413924911056371,
+        "launchV": 5.6,
+        "hang": 216,
+        "runIn": 5.82017895064871,
+        "turns": 2,
+        "rotation": 0,
+        "grabbing": true,
+        "grab": 0,
+        "style": 1640,
+        "peak": 5.895632571569107,
+        "airtime": 1.8,
+        "tip": 0.04742767162649009,
+        "manual": false,
+        "fromStyle": false,
+        "grabAt": 0.13,
+        "spinAt": 0.055,
+        "pendingSpin": 0,
+        "pendingGrab": false,
+        "impact": 0,
+        "cool": 0,
+        "brake": 0,
+        "requested": 0,
+        "gate": 10,
+        "score": 10,
+        "complete": false,
+        "fromJump": false,
+        "boundary": false,
+        "segment": "Kestrel Station",
+        "drop": 121.37095468270645,
+        "grade": 0.0939117370251482,
+        "snow": "Packed"
+      },
+      "seen": {
+        "riderHeight": 0,
+        "turnAngle": 0,
+        "bones": 24,
+        "triangles": 110260,
+        "phase": 2,
+        "heading": -0.00002871647035818871,
+        "bounds": [
+          -0.23810627740251195,
+          -0.823371843545227,
+          -0.09896840067313283,
+          0.13466443140033882
+        ],
+        "history": 2686,
+        "particles": 2,
+        "emitting": false,
+        "side": 1,
+        "emitted": 0,
+        "back": false,
+        "station": 95.33536451277985,
+        "shadow": true,
+        "calls": 64,
+        "textures": 29,
+        "geometry": 82
+      },
+      "events": [
+        {
+          "name": "DescentStarted",
+          "id": "1797777707116-1",
+          "tick": 1
+        },
+        {
+          "name": "RouteSelected",
+          "id": "1797777707116-2",
+          "tick": 1,
+          "mode": "gates"
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-3",
+          "tick": 536,
+          "gate": 0
+        },
+        {
+          "name": "JumpPreparation",
+          "id": "1797777707116-4",
+          "tick": 674,
+          "lip": 0
+        },
+        {
+          "name": "JumpStarted",
+          "id": "1797777707116-5",
+          "tick": 719,
+          "lip": 0,
+          "turns": 1
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-6",
+          "tick": 855,
+          "gate": 1
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1797777707116-7",
+          "tick": 901,
+          "lip": 0,
+          "turns": 1,
+          "grab": true,
+          "peak": 5.056671128105133,
+          "seconds": 1.525,
+          "points": 460
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-8",
+          "tick": 1186,
+          "gate": 2
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-9",
+          "tick": 1503,
+          "gate": 3
+        },
+        {
+          "name": "JumpPreparation",
+          "id": "1797777707116-10",
+          "tick": 1655,
+          "lip": 1
+        },
+        {
+          "name": "JumpStarted",
+          "id": "1797777707116-11",
+          "tick": 1700,
+          "lip": 1,
+          "turns": -1
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-12",
+          "tick": 1812,
+          "gate": 4
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1797777707116-13",
+          "tick": 1905,
+          "lip": 1,
+          "turns": -1,
+          "grab": false,
+          "peak": 5.870503186554032,
+          "seconds": 1.7166666666666666,
+          "points": 360
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-14",
+          "tick": 2118,
+          "gate": 5
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-15",
+          "tick": 2423,
+          "gate": 6
+        },
+        {
+          "name": "JumpPreparation",
+          "id": "1797777707116-16",
+          "tick": 2580,
+          "lip": 2
+        },
+        {
+          "name": "JumpStarted",
+          "id": "1797777707116-17",
+          "tick": 2626,
+          "lip": 2,
+          "turns": 2
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-18",
+          "tick": 2742,
+          "gate": 7
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1797777707116-19",
+          "tick": 2841,
+          "lip": 2,
+          "turns": 2,
+          "grab": true,
+          "peak": 5.895632571569107,
+          "seconds": 1.8,
+          "points": 820
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-20",
+          "tick": 3094,
+          "gate": 8
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-21",
+          "tick": 3404,
+          "gate": 9
+        }
+      ]
+    },
+    {
+      "active": true,
+      "demo": false,
+      "state": {
+        "schema": 3,
+        "run": 1797777707116,
+        "mode": "gates",
+        "surface": "Mountain",
+        "ticks": 3574,
+        "seq": 23,
+        "s": 431.67060794984224,
+        "x": 0.40118368972864693,
+        "v": 15.97876139513846,
+        "heading": -6.550272368587074e-8,
+        "edge": -1.5221228905211667e-15,
+        "yaw": -8.235450412258401e-8,
+        "camera": -4.4886206149860634e-7,
+        "compress": 0.86,
+        "height": 3.806463010042404,
+        "vy": -3.1420986316914696,
+        "jumpTick": 117,
+        "initialFlex": 0.09000000000126665,
+        "dip": 0,
+        "lift": 0,
+        "flight": 0.45625,
+        "absorb": 0,
+        "phase": "360° + grab",
+        "transfer": -9.229193256103728e-12,
+        "rampId": 3,
+        "launchS": 422.0734363949927,
+        "launchY": -121.31127414083996,
+        "launchRate": 15.562980899759346,
+        "launchV": 3.517901368308528,
+        "hang": 161,
+        "runIn": 5.914018818288184,
+        "turns": 1,
+        "rotation": 2.679788689268315,
+        "grabbing": true,
+        "grab": 1,
+        "style": 1640,
+        "peak": 3.806463010042404,
+        "airtime": 1.8,
+        "tip": -0.08915124063992196,
+        "manual": false,
+        "fromStyle": false,
+        "grabAt": 0.13,
+        "spinAt": 0.055,
+        "pendingSpin": 0,
+        "pendingGrab": false,
+        "impact": 0,
+        "cool": 0,
+        "brake": 0,
+        "requested": 0,
+        "gate": 10,
+        "score": 10,
+        "complete": false,
+        "fromJump": false,
+        "boundary": false,
+        "segment": "Kestrel Station",
+        "drop": 125.05168401857387,
+        "grade": 0.25077650637883886,
+        "snow": "Packed"
+      },
+      "seen": {
+        "riderHeight": 3.806463010042404,
+        "turnAngle": 2.679788689268315,
+        "bones": 24,
+        "triangles": 110260,
+        "phase": 2,
+        "heading": -4.4886206149860634e-7,
+        "bounds": [
+          -0.2795714105784265,
+          -0.393132465517553,
+          -0.08846511481901963,
+          0.0955417302674133
+        ],
+        "history": 2753,
+        "particles": 0,
+        "emitting": false,
+        "side": 1,
+        "emitted": 0,
+        "back": false,
+        "station": 79.21950554944202,
+        "shadow": false,
+        "calls": 61,
+        "textures": 29,
+        "geometry": 82
+      },
+      "events": [
+        {
+          "name": "DescentStarted",
+          "id": "1797777707116-1",
+          "tick": 1
+        },
+        {
+          "name": "RouteSelected",
+          "id": "1797777707116-2",
+          "tick": 1,
+          "mode": "gates"
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-3",
+          "tick": 536,
+          "gate": 0
+        },
+        {
+          "name": "JumpPreparation",
+          "id": "1797777707116-4",
+          "tick": 674,
+          "lip": 0
+        },
+        {
+          "name": "JumpStarted",
+          "id": "1797777707116-5",
+          "tick": 719,
+          "lip": 0,
+          "turns": 1
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-6",
+          "tick": 855,
+          "gate": 1
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1797777707116-7",
+          "tick": 901,
+          "lip": 0,
+          "turns": 1,
+          "grab": true,
+          "peak": 5.056671128105133,
+          "seconds": 1.525,
+          "points": 460
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-8",
+          "tick": 1186,
+          "gate": 2
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-9",
+          "tick": 1503,
+          "gate": 3
+        },
+        {
+          "name": "JumpPreparation",
+          "id": "1797777707116-10",
+          "tick": 1655,
+          "lip": 1
+        },
+        {
+          "name": "JumpStarted",
+          "id": "1797777707116-11",
+          "tick": 1700,
+          "lip": 1,
+          "turns": -1
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-12",
+          "tick": 1812,
+          "gate": 4
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1797777707116-13",
+          "tick": 1905,
+          "lip": 1,
+          "turns": -1,
+          "grab": false,
+          "peak": 5.870503186554032,
+          "seconds": 1.7166666666666666,
+          "points": 360
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-14",
+          "tick": 2118,
+          "gate": 5
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-15",
+          "tick": 2423,
+          "gate": 6
+        },
+        {
+          "name": "JumpPreparation",
+          "id": "1797777707116-16",
+          "tick": 2580,
+          "lip": 2
+        },
+        {
+          "name": "JumpStarted",
+          "id": "1797777707116-17",
+          "tick": 2626,
+          "lip": 2,
+          "turns": 2
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-18",
+          "tick": 2742,
+          "gate": 7
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1797777707116-19",
+          "tick": 2841,
+          "lip": 2,
+          "turns": 2,
+          "grab": true,
+          "peak": 5.895632571569107,
+          "seconds": 1.8,
+          "points": 820
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-20",
+          "tick": 3094,
+          "gate": 8
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-21",
+          "tick": 3404,
+          "gate": 9
+        },
+        {
+          "name": "JumpPreparation",
+          "id": "1797777707116-22",
+          "tick": 3456,
+          "lip": 3
+        },
+        {
+          "name": "JumpStarted",
+          "id": "1797777707116-23",
+          "tick": 3501,
+          "lip": 3,
+          "turns": 1
+        }
+      ]
+    },
+    {
+      "active": true,
+      "demo": false,
+      "state": {
+        "schema": 3,
+        "run": 1797777707116,
+        "mode": "gates",
+        "surface": "Mountain",
+        "ticks": 3734,
+        "seq": 24,
+        "s": 452.482259645701,
+        "x": 0.4011833566282892,
+        "v": 15.499498589311083,
+        "heading": -8.082302830903445e-10,
+        "edge": -1.91001870959378e-19,
+        "yaw": -1.0720268594071544e-9,
+        "camera": -3.87091870685761e-9,
+        "compress": 0.09000913467710248,
+        "height": 0,
+        "vy": 0,
+        "jumpTick": -1,
+        "initialFlex": 0.09000000000126665,
+        "dip": 0,
+        "lift": 0,
+        "flight": 0,
+        "absorb": 0,
+        "phase": "",
+        "transfer": -8.207442562561092e-16,
+        "rampId": 3,
+        "launchS": 422.0734363949927,
+        "launchY": -121.31127414083996,
+        "launchRate": 15.562980899759346,
+        "launchV": 3.517901368308528,
+        "hang": 161,
+        "runIn": 5.914018818288184,
+        "turns": 1,
+        "rotation": 0,
+        "grabbing": true,
+        "grab": 0,
+        "style": 2100,
+        "peak": 3.817577280435655,
+        "airtime": 1.3416666666666666,
+        "tip": -0.0000035867149336538118,
+        "manual": false,
+        "fromStyle": false,
+        "grabAt": 0.13,
+        "spinAt": 0.055,
+        "pendingSpin": 0,
+        "pendingGrab": false,
+        "impact": 0,
+        "cool": 0,
+        "brake": 0,
+        "requested": 0,
+        "gate": 10,
+        "score": 10,
+        "complete": false,
+        "fromJump": false,
+        "boundary": false,
+        "segment": "Kestrel Station",
+        "drop": 126.81875783123638,
+        "grade": 0.03923314062862794,
+        "snow": "Packed"
+      },
+      "seen": {
+        "riderHeight": 0,
+        "turnAngle": 0,
+        "bones": 24,
+        "triangles": 110260,
+        "phase": 2,
+        "heading": -3.87091870685761e-9,
+        "bounds": [
+          -0.2320578363979965,
+          -0.7864533748114564,
+          -0.09537219774880251,
+          0.15378931717376249
+        ],
+        "history": 2829,
+        "particles": 34,
+        "emitting": false,
+        "side": 1,
+        "emitted": 0,
+        "back": false,
+        "station": 60.55222813345929,
+        "shadow": true,
+        "calls": 61,
+        "textures": 29,
+        "geometry": 82
+      },
+      "events": [
+        {
+          "name": "DescentStarted",
+          "id": "1797777707116-1",
+          "tick": 1
+        },
+        {
+          "name": "RouteSelected",
+          "id": "1797777707116-2",
+          "tick": 1,
+          "mode": "gates"
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-3",
+          "tick": 536,
+          "gate": 0
+        },
+        {
+          "name": "JumpPreparation",
+          "id": "1797777707116-4",
+          "tick": 674,
+          "lip": 0
+        },
+        {
+          "name": "JumpStarted",
+          "id": "1797777707116-5",
+          "tick": 719,
+          "lip": 0,
+          "turns": 1
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-6",
+          "tick": 855,
+          "gate": 1
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1797777707116-7",
+          "tick": 901,
+          "lip": 0,
+          "turns": 1,
+          "grab": true,
+          "peak": 5.056671128105133,
+          "seconds": 1.525,
+          "points": 460
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-8",
+          "tick": 1186,
+          "gate": 2
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-9",
+          "tick": 1503,
+          "gate": 3
+        },
+        {
+          "name": "JumpPreparation",
+          "id": "1797777707116-10",
+          "tick": 1655,
+          "lip": 1
+        },
+        {
+          "name": "JumpStarted",
+          "id": "1797777707116-11",
+          "tick": 1700,
+          "lip": 1,
+          "turns": -1
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-12",
+          "tick": 1812,
+          "gate": 4
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1797777707116-13",
+          "tick": 1905,
+          "lip": 1,
+          "turns": -1,
+          "grab": false,
+          "peak": 5.870503186554032,
+          "seconds": 1.7166666666666666,
+          "points": 360
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-14",
+          "tick": 2118,
+          "gate": 5
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-15",
+          "tick": 2423,
+          "gate": 6
+        },
+        {
+          "name": "JumpPreparation",
+          "id": "1797777707116-16",
+          "tick": 2580,
+          "lip": 2
+        },
+        {
+          "name": "JumpStarted",
+          "id": "1797777707116-17",
+          "tick": 2626,
+          "lip": 2,
+          "turns": 2
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-18",
+          "tick": 2742,
+          "gate": 7
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1797777707116-19",
+          "tick": 2841,
+          "lip": 2,
+          "turns": 2,
+          "grab": true,
+          "peak": 5.895632571569107,
+          "seconds": 1.8,
+          "points": 820
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-20",
+          "tick": 3094,
+          "gate": 8
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-21",
+          "tick": 3404,
+          "gate": 9
+        },
+        {
+          "name": "JumpPreparation",
+          "id": "1797777707116-22",
+          "tick": 3456,
+          "lip": 3
+        },
+        {
+          "name": "JumpStarted",
+          "id": "1797777707116-23",
+          "tick": 3501,
+          "lip": 3,
+          "turns": 1
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1797777707116-24",
+          "tick": 3661,
+          "lip": 3,
+          "turns": 1,
+          "grab": true,
+          "peak": 3.817577280435655,
+          "seconds": 1.3416666666666666,
+          "points": 460
+        }
+      ]
+    },
+    {
+      "active": true,
+      "demo": false,
+      "state": {
+        "schema": 3,
+        "run": 1797777707116,
+        "mode": "gates",
+        "surface": "Mountain",
+        "ticks": 3780,
+        "seq": 24,
+        "s": 458.32933451576395,
+        "x": 0.40118335408425476,
+        "v": 15.165541209850085,
+        "heading": -2.0333340517174108e-10,
+        "edge": -4.132778290064853e-21,
+        "yaw": -2.697112138829982e-10,
+        "camera": -9.918530059535396e-10,
+        "compress": 0.0900000625833825,
+        "height": 0,
+        "vy": 0,
+        "jumpTick": -1,
+        "initialFlex": 0.09000000000126665,
+        "dip": 0,
+        "lift": 0,
+        "flight": 0,
+        "absorb": 0,
+        "phase": "",
+        "transfer": -5.610551593988985e-17,
+        "rampId": 3,
+        "launchS": 422.0734363949927,
+        "launchY": -121.31127414083996,
+        "launchRate": 15.562980899759346,
+        "launchV": 3.517901368308528,
+        "hang": 161,
+        "runIn": 5.914018818288184,
+        "turns": 1,
+        "rotation": 0,
+        "grabbing": true,
+        "grab": 0,
+        "style": 2100,
+        "peak": 3.817577280435655,
+        "airtime": 1.3416666666666666,
+        "tip": 0.000010750869549887299,
+        "manual": false,
+        "fromStyle": false,
+        "grabAt": 0.13,
+        "spinAt": 0.055,
+        "pendingSpin": 0,
+        "pendingGrab": false,
+        "impact": 0,
+        "cool": 0,
+        "brake": 0,
+        "requested": 0,
+        "gate": 10,
+        "score": 10,
+        "complete": false,
+        "fromJump": false,
+        "boundary": false,
+        "segment": "Kestrel Station",
+        "drop": 126.96364238906311,
+        "grade": 0.009889571444533106,
+        "snow": "Packed"
+      },
+      "seen": {
+        "riderHeight": 0,
+        "turnAngle": 0,
+        "bones": 24,
+        "triangles": 110260,
+        "phase": 2,
+        "heading": -9.918530059535396e-10,
+        "bounds": [
+          -0.23127300922022193,
+          -0.7800739813797188,
+          -0.09475152680833548,
+          0.15979383878792996
+        ],
+        "history": 2876,
+        "particles": 1,
+        "emitting": false,
+        "side": 1,
+        "emitted": 0,
+        "back": false,
+        "station": 55.33386506268026,
+        "shadow": true,
+        "calls": 60,
+        "textures": 29,
+        "geometry": 82
+      },
+      "events": [
+        {
+          "name": "DescentStarted",
+          "id": "1797777707116-1",
+          "tick": 1
+        },
+        {
+          "name": "RouteSelected",
+          "id": "1797777707116-2",
+          "tick": 1,
+          "mode": "gates"
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-3",
+          "tick": 536,
+          "gate": 0
+        },
+        {
+          "name": "JumpPreparation",
+          "id": "1797777707116-4",
+          "tick": 674,
+          "lip": 0
+        },
+        {
+          "name": "JumpStarted",
+          "id": "1797777707116-5",
+          "tick": 719,
+          "lip": 0,
+          "turns": 1
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-6",
+          "tick": 855,
+          "gate": 1
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1797777707116-7",
+          "tick": 901,
+          "lip": 0,
+          "turns": 1,
+          "grab": true,
+          "peak": 5.056671128105133,
+          "seconds": 1.525,
+          "points": 460
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-8",
+          "tick": 1186,
+          "gate": 2
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-9",
+          "tick": 1503,
+          "gate": 3
+        },
+        {
+          "name": "JumpPreparation",
+          "id": "1797777707116-10",
+          "tick": 1655,
+          "lip": 1
+        },
+        {
+          "name": "JumpStarted",
+          "id": "1797777707116-11",
+          "tick": 1700,
+          "lip": 1,
+          "turns": -1
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-12",
+          "tick": 1812,
+          "gate": 4
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1797777707116-13",
+          "tick": 1905,
+          "lip": 1,
+          "turns": -1,
+          "grab": false,
+          "peak": 5.870503186554032,
+          "seconds": 1.7166666666666666,
+          "points": 360
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-14",
+          "tick": 2118,
+          "gate": 5
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-15",
+          "tick": 2423,
+          "gate": 6
+        },
+        {
+          "name": "JumpPreparation",
+          "id": "1797777707116-16",
+          "tick": 2580,
+          "lip": 2
+        },
+        {
+          "name": "JumpStarted",
+          "id": "1797777707116-17",
+          "tick": 2626,
+          "lip": 2,
+          "turns": 2
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-18",
+          "tick": 2742,
+          "gate": 7
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1797777707116-19",
+          "tick": 2841,
+          "lip": 2,
+          "turns": 2,
+          "grab": true,
+          "peak": 5.895632571569107,
+          "seconds": 1.8,
+          "points": 820
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-20",
+          "tick": 3094,
+          "gate": 8
+        },
+        {
+          "name": "ChallengeCompleted",
+          "id": "1797777707116-21",
+          "tick": 3404,
+          "gate": 9
+        },
+        {
+          "name": "JumpPreparation",
+          "id": "1797777707116-22",
+          "tick": 3456,
+          "lip": 3
+        },
+        {
+          "name": "JumpStarted",
+          "id": "1797777707116-23",
+          "tick": 3501,
+          "lip": 3,
+          "turns": 1
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1797777707116-24",
+          "tick": 3661,
+          "lip": 3,
+          "turns": 1,
+          "grab": true,
+          "peak": 3.817577280435655,
+          "seconds": 1.3416666666666666,
+          "points": 460
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

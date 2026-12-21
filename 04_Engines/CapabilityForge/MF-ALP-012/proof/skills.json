@@ -1,0 +1,162 @@
+[
+  {
+    "name": "barros-v1-architecture",
+    "title": "SpatialArchitecture",
+    "refs": [
+      "03_Registries/engines.json",
+      "04_Engines/CapabilityForge/MF-ALP-012/README.md",
+      "04_Engines/CapabilityForge/MF-ALP-011/lab/src/state.js",
+      "04_Engines/CapabilityForge/MF-ALP-007/lab/proof/reuse.json"
+    ],
+    "validator": "Skill is valid!",
+    "sha256": "d1d5cb73a182ab51c9f3b723e4557438d62562945d80696ca4add422c2445d44"
+  },
+  {
+    "name": "barros-v1-art",
+    "title": "ArtisticAuthority",
+    "refs": [
+      "01_Protocols/art-authority.md",
+      "04_Engines/CapabilityForge/MF-ALP-008/art.json",
+      "04_Engines/CapabilityForge/MF-ALP-010/manifest.json",
+      "04_Engines/CapabilityForge/MF-ALP-011/proof/Compare-54.jpg"
+    ],
+    "validator": "Skill is valid!",
+    "sha256": "066b34e63db6ced3bb6ac3f376d54f1129cb3c86ff024704608c608b6c991d06"
+  },
+  {
+    "name": "barros-v1-render",
+    "title": "RenderForge",
+    "refs": [
+      "04_Engines/CapabilityForge/MF-ALP-012/lab/src/renderforge.js",
+      "04_Engines/CapabilityForge/MF-ALP-012/lab/src/view.js",
+      "04_Engines/CapabilityForge/MF-ALP-012/src/boot.js",
+      "04_Engines/CapabilityForge/MF-ALP-012/proof/live.json"
+    ],
+    "validator": "Skill is valid!",
+    "sha256": "3f3da30e62fbf852d74d0390f00660cb450cb23cb404800f088883ec2449f0b3"
+  },
+  {
+    "name": "barros-v1-blender",
+    "title": "BlenderForge",
+    "refs": [
+      "04_Engines/CapabilityForge/MF-ALP-011/src/lock.py",
+      "04_Engines/CapabilityForge/MF-ALP-011/src/blend_lock.py",
+      "04_Engines/CapabilityForge/MF-ALP-011/src/export.py",
+      "04_Engines/CapabilityForge/MF-ALP-011/proof/blender.log"
+    ],
+    "validator": "Skill is valid!",
+    "sha256": "58f4d84f180773c7358530b46c17f1ef6858cff0618b821eb72f492fd8ea01c8"
+  },
+  {
+    "name": "barros-v1-mesh",
+    "title": "MeshForge",
+    "refs": [
+      "04_Engines/CapabilityForge/MF-ALP-010/src/crop.cjs",
+      "04_Engines/CapabilityForge/MF-ALP-010/src/connected.py",
+      "04_Engines/CapabilityForge/MF-ALP-010/src/reduce.mjs",
+      "04_Engines/CapabilityForge/MF-ALP-010/manifest.json",
+      "04_Engines/CapabilityForge/MF-ALP-011/lab/tools/check.mjs"
+    ],
+    "validator": "Skill is valid!",
+    "sha256": "7e55e0fa80b15eb1ef6e492ba887ce4c8c441da5c135b608788c56a90af8f126"
+  },
+  {
+    "name": "barros-v1-tripo",
+    "title": "TripoProduction",
+    "refs": [
+      "04_Engines/CapabilityForge/MF-ALP-010/src/jobs.py",
+      "04_Engines/CapabilityForge/MF-ALP-010/src/queue.py",
+      "04_Engines/CapabilityForge/MF-ALP-010/proof/P01.json",
+      "04_Engines/CapabilityForge/MF-ALP-010/BLACKBOX.json"
+    ],
+    "validator": "Skill is valid!",
+    "sha256": "15048ea1cfeb4e92d24bc32700fc332dda27aa5a4c0bb54c8b478dd94a6403a4"
+  },
+  {
+    "name": "barros-v1-motion",
+    "title": "MotionForge",
+    "refs": [
+      "04_Engines/MotionForge/attachments.mjs",
+      "04_Engines/MotionForge/two-bone.mjs",
+      "04_Engines/CapabilityForge/MF-ALP-007/lab/proof/reuse.json",
+      "04_Engines/CapabilityForge/MF-ALP-011/lab/src/cuff.js"
+    ],
+    "validator": "Skill is valid!",
+    "sha256": "c4abada2ebf7dac31fcbec205f82689918a67288ba41ea0da857a8b752907a8e"
+  },
+  {
+    "name": "barros-v1-atlas",
+    "title": "PoseAtlas",
+    "refs": [
+      "04_Engines/CapabilityForge/MF-ALP-011/lab/src/flow.js",
+      "04_Engines/CapabilityForge/MF-ALP-011/lab/src/poses.js",
+      "04_Engines/CapabilityForge/MF-ALP-011/src/bridge.py",
+      "04_Engines/CapabilityForge/MF-ALP-011/proof/switches.json"
+    ],
+    "validator": "Skill is valid!",
+    "sha256": "b80fdbdf510bb782857a997819a901dd663a0738897ce6a397c22122fc3750ab"
+  },
+  {
+    "name": "barros-v1-identity",
+    "title": "CharacterIdentityLock",
+    "refs": [
+      "04_Engines/MotionForge/identity_lock.py",
+      "04_Engines/MotionForge/identity_lock.md",
+      "04_Engines/CapabilityForge/MF-ALP-011/src/check_solver.py",
+      "04_Engines/CapabilityForge/MF-ALP-011/proof/measurements.json",
+      "04_Engines/CapabilityForge/MF-ALP-011/BLACKBOX.json"
+    ],
+    "validator": "Skill is valid!",
+    "sha256": "ad22ae09a815c2523dfd3d5ddd553269ff1d5dcbbb2bd8a61687d5788de9483c"
+  },
+  {
+    "name": "barros-v1-perceptual",
+    "title": "PerceptualForge",
+    "refs": [
+      "04_Engines/PerceptualForge/ALPINE/representations.json",
+      "04_Engines/CapabilityForge/MF-ALP-011/lab/src/ground.glsl",
+      "04_Engines/CapabilityForge/MF-ALP-011/lab/src/forest.js",
+      "04_Engines/CapabilityForge/MF-ALP-011/lab/src/snow.js"
+    ],
+    "validator": "Skill is valid!",
+    "sha256": "729e67f3b5771b04b2f5772fb4fd030d9c23ff1394cb4b31901c88fc7a150df8"
+  },
+  {
+    "name": "barros-v1-cinema",
+    "title": "CinematicDirection",
+    "refs": [
+      "04_Engines/CapabilityForge/MF-ALP-012/src/takes.mjs",
+      "04_Engines/CapabilityForge/MF-ALP-012/src/takes.json",
+      "04_Engines/CapabilityForge/MF-ALP-012/src/boot.js",
+      "04_Engines/CapabilityForge/MF-ALP-011/src/landing.mjs",
+      "04_Engines/CapabilityForge/MF-ALP-011/lab/src/lenses.js"
+    ],
+    "validator": "Skill is valid!",
+    "sha256": "d3233865b23ee38902c0e4553ed9d41955ab837b994ed34db05575c9224c2bb3"
+  },
+  {
+    "name": "barros-v1-performance",
+    "title": "PerformanceQualification",
+    "refs": [
+      "04_Engines/CapabilityForge/MF-ALP-011/src/qa.mjs",
+      "04_Engines/CapabilityForge/MF-ALP-011/proof/qa.json",
+      "04_Engines/CapabilityForge/MF-ALP-011/proof/blender.log",
+      "04_Engines/CapabilityForge/MF-ALP-012/proof/live.json",
+      "04_Engines/CapabilityForge/MF-ALP-012/proof/touch.json"
+    ],
+    "validator": "Skill is valid!",
+    "sha256": "56907aa16124a1b488f87fc65d08431f410530c2231d1e406b083a7b93152fc0"
+  },
+  {
+    "name": "barros-v1-archive",
+    "title": "ProductionArchival",
+    "refs": [
+      "04_Engines/CapabilityForge/MF-ALP-012/src/archive.py",
+      "04_Engines/CapabilityForge/MF-ALP-012/src/publish.sh",
+      "04_Engines/CapabilityForge/MF-ALP-012/src/cards.py",
+      "04_Engines/CapabilityForge/MF-ALP-012/proof/deploy.json"
+    ],
+    "validator": "Skill is valid!",
+    "sha256": "792a10d1552efb313c6797e86538d658923c773a3ac201622f985b7becc6549a"
+  }
+]

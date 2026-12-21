@@ -1,0 +1,923 @@
+{
+  "results": [
+    {
+      "athlete": "male",
+      "course": "ridge",
+      "pace": "cruise",
+      "ticks": 5216,
+      "score": 7,
+      "cpu": 17,
+      "cpuTime": 51.291666666666664,
+      "gates": 22,
+      "peak": 24.711342802396164,
+      "hits": 3,
+      "flips": [
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "air": [
+        1.4416666666666667,
+        1.6583333333333332,
+        1.8,
+        1.4916666666666667,
+        1.525,
+        1.675
+      ],
+      "held": [
+        "1Weddle",
+        "-1Weddle",
+        "1Indy",
+        "-1Indy"
+      ],
+      "grip": 0,
+      "stretch": 0,
+      "result": "First ghost saved"
+    },
+    {
+      "athlete": "female",
+      "course": "ridge",
+      "pace": "cruise",
+      "ticks": 5216,
+      "score": 7,
+      "cpu": 17,
+      "cpuTime": 51.291666666666664,
+      "gates": 22,
+      "peak": 24.711342802396164,
+      "hits": 3,
+      "flips": [
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "air": [
+        1.4416666666666667,
+        1.6583333333333332,
+        1.8,
+        1.4916666666666667,
+        1.525,
+        1.675
+      ],
+      "held": [
+        "1Weddle",
+        "-1Weddle",
+        "1Indy",
+        "-1Indy"
+      ],
+      "grip": 8.883952336713031e-16,
+      "stretch": 0,
+      "result": "Matched best"
+    },
+    {
+      "athlete": "male",
+      "course": "ridge",
+      "pace": "sport",
+      "ticks": 4907,
+      "score": 8,
+      "cpu": 19,
+      "cpuTime": 44.775,
+      "gates": 22,
+      "peak": 25.313193729560098,
+      "hits": 1,
+      "flips": [
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "air": [
+        1.475,
+        1.8499999999999999,
+        1.8666666666666667,
+        1.4166666666666667,
+        1.6166666666666667,
+        1.6416666666666666
+      ],
+      "held": [
+        "1Weddle",
+        "-1Weddle",
+        "1Indy",
+        "-1Indy"
+      ],
+      "grip": 0,
+      "stretch": 0,
+      "result": "First ghost saved"
+    },
+    {
+      "athlete": "female",
+      "course": "ridge",
+      "pace": "sport",
+      "ticks": 4907,
+      "score": 8,
+      "cpu": 19,
+      "cpuTime": 44.775,
+      "gates": 22,
+      "peak": 25.313193729560098,
+      "hits": 1,
+      "flips": [
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "air": [
+        1.475,
+        1.8499999999999999,
+        1.8666666666666667,
+        1.4166666666666667,
+        1.6166666666666667,
+        1.6416666666666666
+      ],
+      "held": [
+        "1Weddle",
+        "-1Weddle",
+        "1Indy",
+        "-1Indy"
+      ],
+      "grip": 8.887203554511428e-16,
+      "stretch": 0,
+      "result": "Matched best"
+    },
+    {
+      "athlete": "male",
+      "course": "ridge",
+      "pace": "expert",
+      "ticks": 4674,
+      "score": 7,
+      "cpu": 21,
+      "cpuTime": 38.6,
+      "gates": 22,
+      "peak": 28.24591869692222,
+      "hits": 1,
+      "flips": [
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "air": [
+        1.5,
+        1.9166666666666667,
+        2.0833333333333335,
+        1.575,
+        1.5083333333333333,
+        1.6416666666666666
+      ],
+      "held": [
+        "1Weddle",
+        "-1Weddle",
+        "1Indy",
+        "-1Indy"
+      ],
+      "grip": 0,
+      "stretch": 0,
+      "result": "First ghost saved"
+    },
+    {
+      "athlete": "female",
+      "course": "ridge",
+      "pace": "expert",
+      "ticks": 4674,
+      "score": 7,
+      "cpu": 21,
+      "cpuTime": 38.6,
+      "gates": 22,
+      "peak": 28.24591869692222,
+      "hits": 1,
+      "flips": [
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "air": [
+        1.5,
+        1.9166666666666667,
+        2.0833333333333335,
+        1.575,
+        1.5083333333333333,
+        1.6416666666666666
+      ],
+      "held": [
+        "1Weddle",
+        "-1Weddle",
+        "1Indy",
+        "-1Indy"
+      ],
+      "grip": 8.886119947416683e-16,
+      "stretch": 0,
+      "result": "Matched best"
+    },
+    {
+      "athlete": "male",
+      "course": "kestrel",
+      "pace": "cruise",
+      "ticks": 5267,
+      "score": 8,
+      "cpu": 13,
+      "cpuTime": 46.78333333333333,
+      "gates": 17,
+      "peak": 21.17060586427801,
+      "hits": 0,
+      "flips": [
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "air": [
+        1.575,
+        1.8499999999999999,
+        1.9166666666666667,
+        1.4,
+        1.4833333333333334,
+        1.6
+      ],
+      "held": [
+        "1Weddle",
+        "-1Weddle",
+        "1Indy",
+        "-1Indy"
+      ],
+      "grip": 0,
+      "stretch": 0,
+      "result": "First ghost saved"
+    },
+    {
+      "athlete": "female",
+      "course": "kestrel",
+      "pace": "cruise",
+      "ticks": 5267,
+      "score": 8,
+      "cpu": 13,
+      "cpuTime": 46.78333333333333,
+      "gates": 17,
+      "peak": 21.17060586427801,
+      "hits": 0,
+      "flips": [
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "air": [
+        1.575,
+        1.8499999999999999,
+        1.9166666666666667,
+        1.4,
+        1.4833333333333334,
+        1.6
+      ],
+      "held": [
+        "1Weddle",
+        "-1Weddle",
+        "1Indy",
+        "-1Indy"
+      ],
+      "grip": 8.882868333007365e-16,
+      "stretch": 0,
+      "result": "Matched best"
+    },
+    {
+      "athlete": "male",
+      "course": "kestrel",
+      "pace": "sport",
+      "ticks": 4245,
+      "score": 5,
+      "cpu": 15,
+      "cpuTime": 35.80833333333334,
+      "gates": 17,
+      "peak": 30.851744323352342,
+      "hits": 1,
+      "flips": [
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "air": [
+        1.7083333333333333,
+        2.341666666666667,
+        2.6333333333333333,
+        1.525,
+        1.5083333333333333,
+        1.6083333333333334
+      ],
+      "held": [
+        "1Weddle",
+        "-1Weddle",
+        "1Indy",
+        "-1Indy"
+      ],
+      "grip": 0,
+      "stretch": 0,
+      "result": "First ghost saved"
+    },
+    {
+      "athlete": "female",
+      "course": "kestrel",
+      "pace": "sport",
+      "ticks": 4245,
+      "score": 5,
+      "cpu": 15,
+      "cpuTime": 35.80833333333334,
+      "gates": 17,
+      "peak": 30.851744323352342,
+      "hits": 1,
+      "flips": [
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "air": [
+        1.7083333333333333,
+        2.341666666666667,
+        2.6333333333333333,
+        1.525,
+        1.5083333333333333,
+        1.6083333333333334
+      ],
+      "held": [
+        "1Weddle",
+        "-1Weddle",
+        "1Indy",
+        "-1Indy"
+      ],
+      "grip": 8.892619609346838e-16,
+      "stretch": 0,
+      "result": "Matched best"
+    },
+    {
+      "athlete": "male",
+      "course": "kestrel",
+      "pace": "expert",
+      "ticks": 3836,
+      "score": 7,
+      "cpu": 16,
+      "cpuTime": 34.825,
+      "gates": 17,
+      "peak": 29.239686040891705,
+      "hits": 2,
+      "flips": [
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "air": [
+        1.7583333333333333,
+        2.525,
+        2.4916666666666667,
+        1.4916666666666667,
+        1.625,
+        1.7166666666666666
+      ],
+      "held": [
+        "1Weddle",
+        "-1Weddle",
+        "1Indy",
+        "-1Indy"
+      ],
+      "grip": 0,
+      "stretch": 0,
+      "result": "First ghost saved"
+    },
+    {
+      "athlete": "female",
+      "course": "kestrel",
+      "pace": "expert",
+      "ticks": 3836,
+      "score": 7,
+      "cpu": 16,
+      "cpuTime": 34.825,
+      "gates": 17,
+      "peak": 29.239686040891705,
+      "hits": 2,
+      "flips": [
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "air": [
+        1.7583333333333333,
+        2.525,
+        2.4916666666666667,
+        1.4916666666666667,
+        1.625,
+        1.7166666666666666
+      ],
+      "held": [
+        "1Weddle",
+        "-1Weddle",
+        "1Indy",
+        "-1Indy"
+      ],
+      "grip": 8.886119947416683e-16,
+      "stretch": 0,
+      "result": "Matched best"
+    },
+    {
+      "athlete": "male",
+      "course": "basin",
+      "pace": "cruise",
+      "ticks": 5552,
+      "score": 9,
+      "cpu": 13,
+      "cpuTime": 51.55833333333333,
+      "gates": 17,
+      "peak": 22.03316687612102,
+      "hits": 2,
+      "flips": [
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "air": [
+        1.5166666666666666,
+        1.7416666666666667,
+        1.875,
+        1.3583333333333334,
+        1.4916666666666667,
+        1.5583333333333333
+      ],
+      "held": [
+        "1Weddle",
+        "-1Weddle",
+        "1Indy",
+        "-1Indy"
+      ],
+      "grip": 0,
+      "stretch": 0,
+      "result": "First ghost saved"
+    },
+    {
+      "athlete": "female",
+      "course": "basin",
+      "pace": "cruise",
+      "ticks": 5552,
+      "score": 9,
+      "cpu": 13,
+      "cpuTime": 51.55833333333333,
+      "gates": 17,
+      "peak": 22.03316687612102,
+      "hits": 2,
+      "flips": [
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "air": [
+        1.5166666666666666,
+        1.7416666666666667,
+        1.875,
+        1.3583333333333334,
+        1.4916666666666667,
+        1.5583333333333333
+      ],
+      "held": [
+        "1Weddle",
+        "-1Weddle",
+        "1Indy",
+        "-1Indy"
+      ],
+      "grip": 8.891536662303994e-16,
+      "stretch": 0,
+      "result": "Matched best"
+    },
+    {
+      "athlete": "male",
+      "course": "basin",
+      "pace": "sport",
+      "ticks": 4790,
+      "score": 6,
+      "cpu": 15,
+      "cpuTime": 39.2,
+      "gates": 17,
+      "peak": 27.998049417275897,
+      "hits": 1,
+      "flips": [
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "air": [
+        1.65,
+        2.0833333333333335,
+        1.9833333333333334,
+        1.5,
+        1.4916666666666667,
+        1.625
+      ],
+      "held": [
+        "1Weddle",
+        "-1Weddle",
+        "1Indy",
+        "-1Indy"
+      ],
+      "grip": 0,
+      "stretch": 0,
+      "result": "First ghost saved"
+    },
+    {
+      "athlete": "female",
+      "course": "basin",
+      "pace": "sport",
+      "ticks": 4790,
+      "score": 6,
+      "cpu": 15,
+      "cpuTime": 39.2,
+      "gates": 17,
+      "peak": 27.998049417275897,
+      "hits": 1,
+      "flips": [
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "air": [
+        1.65,
+        2.0833333333333335,
+        1.9833333333333334,
+        1.5,
+        1.4916666666666667,
+        1.625
+      ],
+      "held": [
+        "1Weddle",
+        "-1Weddle",
+        "1Indy",
+        "-1Indy"
+      ],
+      "grip": 6.546139416680338e-17,
+      "stretch": 0,
+      "result": "Matched best"
+    },
+    {
+      "athlete": "male",
+      "course": "basin",
+      "pace": "expert",
+      "ticks": 4402,
+      "score": 5,
+      "cpu": 16,
+      "cpuTime": 36.575,
+      "gates": 17,
+      "peak": 30.474984313980706,
+      "hits": 1,
+      "flips": [
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "air": [
+        1.6833333333333333,
+        2.275,
+        2.525,
+        1.5333333333333332,
+        1.4916666666666667,
+        1.6
+      ],
+      "held": [
+        "1Weddle",
+        "-1Weddle",
+        "1Indy",
+        "-1Indy"
+      ],
+      "grip": 0,
+      "stretch": 0,
+      "result": "First ghost saved"
+    },
+    {
+      "athlete": "female",
+      "course": "basin",
+      "pace": "expert",
+      "ticks": 4402,
+      "score": 5,
+      "cpu": 16,
+      "cpuTime": 36.575,
+      "gates": 17,
+      "peak": 30.474984313980706,
+      "hits": 1,
+      "flips": [
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "air": [
+        1.6833333333333333,
+        2.275,
+        2.525,
+        1.5333333333333332,
+        1.4916666666666667,
+        1.6
+      ],
+      "held": [
+        "1Weddle",
+        "-1Weddle",
+        "1Indy",
+        "-1Indy"
+      ],
+      "grip": 8.89045358334726e-16,
+      "stretch": 0,
+      "result": "Matched best"
+    },
+    {
+      "athlete": "male",
+      "course": "park",
+      "pace": "cruise",
+      "ticks": 4844,
+      "score": 9,
+      "cpu": 13,
+      "cpuTime": 46.125,
+      "gates": 17,
+      "peak": 24.124864128431078,
+      "hits": 2,
+      "flips": [
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "air": [
+        1.575,
+        1.8416666666666666,
+        2.0666666666666664,
+        1.4083333333333332,
+        1.525,
+        1.6166666666666667
+      ],
+      "held": [
+        "1Weddle",
+        "-1Weddle",
+        "1Indy",
+        "-1Indy"
+      ],
+      "grip": 0,
+      "stretch": 0,
+      "result": "First ghost saved"
+    },
+    {
+      "athlete": "female",
+      "course": "park",
+      "pace": "cruise",
+      "ticks": 4844,
+      "score": 9,
+      "cpu": 13,
+      "cpuTime": 46.125,
+      "gates": 17,
+      "peak": 24.124864128431078,
+      "hits": 2,
+      "flips": [
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "air": [
+        1.575,
+        1.8416666666666666,
+        2.0666666666666664,
+        1.4083333333333332,
+        1.525,
+        1.6166666666666667
+      ],
+      "held": [
+        "1Weddle",
+        "-1Weddle",
+        "1Indy",
+        "-1Indy"
+      ],
+      "grip": 8.89938504269054e-16,
+      "stretch": 0,
+      "result": "Matched best"
+    },
+    {
+      "athlete": "male",
+      "course": "park",
+      "pace": "sport",
+      "ticks": 4068,
+      "score": 5,
+      "cpu": 15,
+      "cpuTime": 35.20833333333333,
+      "gates": 17,
+      "peak": 31.181562019004406,
+      "hits": 1,
+      "flips": [
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "air": [
+        1.7166666666666666,
+        2.3833333333333333,
+        2.7583333333333333,
+        1.5666666666666667,
+        1.5083333333333333,
+        1.6083333333333334
+      ],
+      "held": [
+        "1Weddle",
+        "-1Weddle",
+        "1Indy",
+        "-1Indy"
+      ],
+      "grip": 0,
+      "stretch": 0,
+      "result": "First ghost saved"
+    },
+    {
+      "athlete": "female",
+      "course": "park",
+      "pace": "sport",
+      "ticks": 4068,
+      "score": 5,
+      "cpu": 15,
+      "cpuTime": 35.20833333333333,
+      "gates": 17,
+      "peak": 31.181562019004406,
+      "hits": 1,
+      "flips": [
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "air": [
+        1.7166666666666666,
+        2.3833333333333333,
+        2.7583333333333333,
+        1.5666666666666667,
+        1.5083333333333333,
+        1.6083333333333334
+      ],
+      "held": [
+        "1Weddle",
+        "-1Weddle",
+        "1Indy",
+        "-1Indy"
+      ],
+      "grip": 8.89586765947378e-16,
+      "stretch": 0,
+      "result": "Matched best"
+    },
+    {
+      "athlete": "male",
+      "course": "park",
+      "pace": "expert",
+      "ticks": 3741,
+      "score": 6,
+      "cpu": 16,
+      "cpuTime": 34.233333333333334,
+      "gates": 17,
+      "peak": 29.542069536114955,
+      "hits": 1,
+      "flips": [
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "air": [
+        1.7666666666666666,
+        2.5083333333333333,
+        2.6333333333333333,
+        1.525,
+        1.65,
+        1.7916666666666667
+      ],
+      "held": [
+        "1Weddle",
+        "-1Weddle",
+        "1Indy",
+        "-1Indy"
+      ],
+      "grip": 0,
+      "stretch": 0,
+      "result": "First ghost saved"
+    },
+    {
+      "athlete": "female",
+      "course": "park",
+      "pace": "expert",
+      "ticks": 3741,
+      "score": 6,
+      "cpu": 16,
+      "cpuTime": 34.233333333333334,
+      "gates": 17,
+      "peak": 29.542069536114955,
+      "hits": 1,
+      "flips": [
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "air": [
+        1.7666666666666666,
+        2.5083333333333333,
+        2.6333333333333333,
+        1.525,
+        1.65,
+        1.7916666666666667
+      ],
+      "held": [
+        "1Weddle",
+        "-1Weddle",
+        "1Indy",
+        "-1Indy"
+      ],
+      "grip": 8.903441835098303e-16,
+      "stretch": 0,
+      "result": "Matched best"
+    }
+  ],
+  "probe": [
+    {
+      "yaw": 0,
+      "width": 0.2680377960205078,
+      "start": 9.25,
+      "end": 20.625
+    },
+    {
+      "yaw": 0.5,
+      "width": 1.1054739952087402,
+      "start": 9.375,
+      "end": 20.5
+    },
+    {
+      "yaw": -0.5,
+      "width": 1.070976972579956,
+      "start": 9.25,
+      "end": 20.625
+    },
+    {
+      "yaw": 1.1,
+      "width": 1.7753522396087646,
+      "start": 9.625,
+      "end": 20.25
+    }
+  ],
+  "legacy": {
+    "ticks": 3932,
+    "s": 459,
+    "score": 15
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "timestamp": "2026-12-07T04:59:26.504812+00:00",
+  "work_order_id": "TS-BOOT-001",
+  "environment": "ComputeNode-001",
+  "operation": "Verify local initialization tag and reproducible source distribution",
+  "method": [
+    "git fsck --no-dangling",
+    "lab.py export-source",
+    "lab.py verify-zip",
+    "shasum -a 256 -c",
+    "repeat source package build, extract validated archive, rerun ten acceptance checks"
+  ],
+  "input_references": [
+    "v1.0.0"
+  ],
+  "artifacts": [
+    "10_Releases/BARROS-Spatial-v1.0.0.zip",
+    "10_Releases/BARROS-Spatial-v1.0.0.zip.sha256"
+  ],
+  "source_ref": "v1.0.0",
+  "commit": "49edbc27407f377b0578a48cdae502a17bedddb0",
+  "zip_sha256": "190e37c8970931582f30aa97ab7335cb51236049b2c80d662933ee58c9639d9e",
+  "integrity_manifest_files_verified": 64,
+  "zip_size_bytes": 91246,
+  "observed_results": [
+    "ZIP digest and entry digests passed",
+    "Repeated source ZIP is byte-identical",
+    "Extracted package acceptance passed",
+    "Git working tree is clean"
+  ],
+  "errors": [],
+  "corrective_actions": [],
+  "status": "passed",
+  "extracted_acceptance": {
+    "schema_version": 1,
+    "timestamp": "2026-12-07T04:59:24.343261+00:00",
+    "work_order_id": "TS-BOOT-001",
+    "work_order_revision": "1.0.0",
+    "environment": "ComputeNode-001",
+    "operation": "Bootstrap contract and evidence verification",
+    "method": "python3 09_Verification/acceptance.py",
+    "input_references": [
+      "01_Protocols/schemas",
+      "09_Verification/fixtures",
+      "12_BlackBox/state.json"
+    ],
+    "artifacts": [],
+    "observed_results": [
+      "Controlled fixtures and independent recorded execution checks"
+    ],
+    "errors": [],
+    "corrective_actions": [],
+    "status": "passed",
+    "checks": [
+      "8 JSON Schemas conform to Draft 2020-12",
+      "Checkpoint, work orders, referenced digests, receipts and BlackBox journal validate",
+      "SpatialICS YAML, declared image, digests, component ID and synthetic approval verified",
+      "SpatialICS rejects a corrupted file, invalid image, duplicate YAML key, mismatched revision and nonlocal path",
+      "Work-order state machine accepts scoped approval and matching receipts, rejects skipped gates and wrong approvals",
+      "BlackBox accepts a validated record, rejects out-of-order timestamp and preserves journal bytes",
+      "Analytic 1\u00d72\u00d73 cuboid measures 6 m\u00b3, missing face has three boundary edges, invalid OBJ index is rejected",
+      "ZIP manifest verifies controlled bytes and rejects a tampered entry",
+      "All engine, capability and experiment identities reconcile with the directive and evidence references",
+      "Hardware WebGL1/WebGL2 receipts and both passing clean-session skill invocations verified"
+    ],
+    "next_authorized_action": "Review verification and create the local initialization tag."
+  },
+  "next_authorized_action": "Validate an approved TS-AF-001 Visual Authority Package when supplied."
+}

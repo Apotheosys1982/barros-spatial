@@ -1,0 +1,138 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>ALPINE • Supernova – Identity</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#061323;color:#fff;font:15px -apple-system,BlinkMacSystemFont,Arial,sans-serif;overflow:hidden;touch-action:none;user-select:none}
+body,canvas,#menu,#ride{position:absolute;inset:0;width:100%;height:100%}
+[hidden]{display:none!important}button,select{font:inherit;cursor:pointer;color:inherit;background:#192e47;border:0;border-radius:10px;padding:13px 18px;font-weight:650}button:hover,button:focus-visible{background:#245381;outline:2px solid #78e0fe}button:active,.on{background:#137ba3}
+#menu{display:flex;flex-direction:column;justify-content:center;align-items:start;background:linear-gradient(90deg,#061426fa,#061426db 31%,#06142611 82%),linear-gradient(0deg,#061426a6,transparent 50%);padding:5vw;overflow:auto;touch-action:pan-y;z-index:2}
+#menu.title{background-color:#0d2037}
+#cover{position:fixed;inset:0;z-index:-2;overflow:hidden}#cover img{position:absolute;width:204%;height:224%;object-fit:cover;object-position:100% 50%;right:-1%;top:-10%}
+#menu.title:before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(90deg,#061423fa,#091933b8 32%,transparent 75%),linear-gradient(0deg,#04112cb3,transparent 45%)}
+#menu:not(.title) #cover{display:none}
+#panel{max-width:min(435px,95%);margin:auto 0}
+small,.tag{font:700 11px ui-monospace,Menlo,monospace;letter-spacing:2px;text-transform:uppercase;color:#93e4fc}
+#brand{display:flex;align-items:center;gap:14px}.mark{display:inline-block;background:#ff752e;clip-path:polygon(0 100%,34% 7%,54% 59%,66% 26%,100% 100%,84% 100%,67% 60%,54% 94%,34% 42%,14% 100%);width:45px;height:31px}
+h1{font:italic 1000 clamp(64px,9vw,150px)/.91 Arial,sans-serif;letter-spacing:-.074em;margin:22px 0 8px -4px}
+h2{margin:10px 0;color:#ff8b4a;letter-spacing:.23em;font-size:clamp(16px,1.8vw,26px);text-transform:uppercase}
+p{color:#dfebf5;line-height:1.5;margin:22px 0}button.primary{background:#ff752e;color:#081729}
+.actions{display:flex;flex-wrap:wrap;gap:9px}#summary{font-weight:700}
+.mini{font-size:13px;padding:12px 0;background:none;color:#abdef2;margin-right:22px}
+#options{padding:10px 0;font-size:14px;line-height:2}label{display:inline-flex;align-items:center;gap:6px;margin-right:12px}select{padding:5px}input{accent-color:#ff752e}
+
+.glass{background:rgba(4,19,39,.84);border:1px solid #d4fcff40;color:white;backdrop-filter:blur(10px);border-radius:12px}
+.glass{padding:13px 18px}
+
+@media(pointer:coarse),(max-width:760px){.glass{padding:10px}small,.tag{font-size:10px;letter-spacing:1px}#panel{max-width:100%}#menu.title:before{background:linear-gradient(0deg,#041125fa,#061426a3 65%,#07122555)}#cover img{width:204%;height:224%;object-position:76% center}#panel{margin:auto 0 0}#menu{padding:28px 6vw}p{margin:16px 0}}
+@media(max-height:520px){#menu{padding:14px 4vw;justify-content:flex-start}#panel{margin:0;max-width:470px}h1{font-size:49px;margin:5px 0}h2{font-size:14px}p{font-size:13px;margin:9px 0}}
+@media(min-width:761px){#cover{left:25%}#cover img{object-position:84% 50%}#menu.title:before{background:linear-gradient(90deg,#061423 0%,#061423 25%,#091933ab 45%,transparent 85%),linear-gradient(0deg,#04112ca1,transparent 50%)}}
+
+#studio{position:absolute;inset:0;pointer-events:none;display:flex;justify-content:space-between;align-items:center;flex-direction:column;padding:3vh 4vw}
+#studio .glass{pointer-events:auto;display:flex;gap:16px;align-items:center;justify-content:center;flex-wrap:wrap}
+#studio button{pointer-events:auto;padding:9px 14px}
+#studio #exitStudio{background:#f96b2a;color:#08172b}
+@media(max-width:720px),(max-height:510px){
+#studio .glass{gap:6px;font-size:12px;padding:6px 10px}#studio input{width:65px}#studio label{margin-right:3px}
+#studio small{font-size:9px}#studio button{font-size:12px}
+}
+
+.pick{display:flex;gap:12px;align-items:center;margin:20px 0 10px;flex-wrap:wrap}.pick label,#modelStats{font-size:11px;letter-spacing:.08em;font-weight:700;color:#add5e6}.pick select,#samplePose,#part{background:#153146;color:#fff;border:1px solid #5b8499;padding:9px 11px;font-size:14px}#studio .glass{flex-wrap:wrap;justify-content:center}#part{pointer-events:auto}#studio .glass small{white-space:normal}#menu{overflow-y:auto}#panel{max-height:95vh}#menu.title{padding-top:2vh;padding-bottom:2vh}
+@media(max-width:600px){#panel h1{font-size:54px}#panel p{font-size:13px;margin:8px 0}#menu{justify-content:safe center}.pick{margin:7px 0}.pick select{padding:6px}#part{max-width:42vw}.pick label{display:none}}
+
+#trails{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+#trails button{padding:11px 13px;text-align:left;font-size:16px;background:#102336c9;color:white;border:1px solid #ffffff40}
+#trails svg{display:block;width:87px;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;margin-bottom:7px;color:#9ceaff}
+#trails small{display:block;font-size:10px;letter-spacing:1px;margin-top:5px}
+#trails [aria-pressed=true]{background:#113952e8;border-color:#79e9ff;box-shadow:inset 0 -3px 0 #79e9ff}
+#bestrow{display:flex;justify-content:space-between;align-items:center;font:600 13px Arial;color:#bdf3ff;margin:13px 0}
+
+#note{font-size:14px;margin:12px 0}#guide p{font-size:13px;margin:6px 0}
+#panel{width:min(435px,94vw)}h1{font-size:clamp(58px,9vh,108px);margin-top:10px}
+@media(max-width:610px),(max-height:530px){#trails button{padding:9px;font-size:14px}#trails small{letter-spacing:.3px}#menu{padding:14px 3vw;justify-content:flex-start}#panel{max-width:94vw}}
+#panel{margin:auto 0;max-height:none;width:min(455px,94vw)}
+#menu{padding-block:16px;justify-content:flex-start}
+#trails button{display:grid;grid-template-columns:1fr auto;align-items:center;padding:10px 12px;font-size:15px}
+#trails svg{width:45px;grid-column:2;grid-row:1/3;margin:0}
+#trails small{font-size:9px}
+.actions button{padding:12px 16px}
+#film{display:flex;gap:10px;margin-top:12px;align-items:center;flex-wrap:wrap}
+#film button{font-size:14px;background:#0b3949;color:#9cf3ff;border:1px solid #5b98a8;padding:10px 14px}
+#film button:hover{background:#1b5065}
+#cinema{position:fixed;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:2vh 2vw;touch-action:none;overflow:hidden}
+#cinema .cutbar{transition:transform 230ms cubic-bezier(.22,.75,.22,1)}
+#cinema.unobstructed .cutbar{pointer-events:none}
+#cinema.unobstructed .cutbar:first-child{transform:translateY(calc(-100% - 2vh - 8px))}
+#cinema.unobstructed .cutbar:last-child{transform:translateY(calc(100% + 2vh + 8px))}
+#cinema.steady .cutbar{transition:none}
+@media(prefers-reduced-motion:reduce){#cinema .cutbar{transition:none}}
+.cutbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;pointer-events:auto;align-self:center;font-variant-numeric:tabular-nums}
+.cutbar button,.cutbar select{padding:8px 11px;font-size:14px}
+.cutbar button:hover{background:#26668a}
+#scrub{width:min(41vw,640px);accent-color:#f68136}
+#stamp{font-size:13px}#move{font-weight:700;color:#adefff}
+#roll{min-width:66px;background:#f4762c;color:#07192b}
+#options select{padding:5px 9px}
+@media(max-height:750px){.pick{margin:8px 0}#panel h1{font-size:53px;margin:7px 0}#guide p{font-size:12px}#guide small{display:none}}
+@media(max-width:660px){.cutbar{gap:4px;padding:6px;justify-content:center}.cutbar button,.cutbar select{font-size:12px;padding:7px}#move,#exportLap{display:none}#scrub{width:100%;order:-1}#trails svg{display:none}#trails button{display:block;font-size:13px}.actions button,#film button{font-size:13px;padding:10px}.mini{margin-right:12px}}
+#studio .glass{flex-wrap:wrap;max-width:95vw;justify-content:center}#samplePose{pointer-events:auto}#studio [hidden]{display:none!important}#move{min-width:8em}
+@media(max-width:700px){.cutbar{max-width:96vw;gap:4px}.cutbar select{max-width:40vw}#studio .glass{padding:7px;gap:5px}#studio input[type=range]{width:86px}}
+</style></head><body>
+<section id="menu" class="title"><div id="cover"><img src="__BOARD__" alt=""></div><div id="panel">
+<div id="brand"><span class="mark"></span><small>BARROS Spatial &nbsp; / &nbsp; Identity / 11</small></div>
+<h1>ALPINE</h1><h2>Supernova</h2>
+<div id="trails" role="region" aria-roledescription="carousel" aria-label="Choose a trail" tabindex="0">
+<img id="hero" draggable="false" alt="">
+<div id="slideInfo" aria-live="polite"><small id="trailCount"></small><strong id="trailName"></strong><span id="trailDetails"></span></div>
+<i id="marks"></i>
+<button id="prevTrail" aria-label="Previous trail">‹</button>
+<button id="nextTrail" aria-label="Next trail">›</button>
+</div>
+<div id="raceSetup"><label for="paceMode">Pace</label><select id="paceMode"><option value="cruise">Cruise</option><option selected value="sport">Sport</option><option value="expert">Expert</option></select><small>21 boosts</small></div>
+<div id="bestrow"><label><input type="checkbox" id="raceGhost" checked> Race my ghost</label><span id="pb"></span></div>
+<div class="pick"><label for="variant">RIDER</label><select id="variant"><option selected value="atlas">Identity · Blended</option><option value="cut">Identity · Direct</option><option value="base">Previous rig</option></select><span id="modelStats"></span></div>
+<p id="note">Choose a run or inspect each posture in 3D.</p>
+<div class="actions"><button id="resume" hidden class="primary">Resume</button><button class="primary" id="gates">Start race</button><button id="versus">Versus</button><button id="freestyle">Freestyle</button><button id="free">Free descent</button></div>
+<div id="film"><button id="lastRun" hidden>▶ Replay last run</button><button id="cinemaDemo">▶ Expert film</button><button id="loadLap">Open run</button><input id="fileLap" type="file" accept=".json" hidden></div>
+<button class="mini" id="reversal">Ride with autopilot</button><button class="mini" id="inspect">Inspect 3D rider</button><button class="mini" id="prefs">Ride settings</button>
+<div id="options" hidden><label><input type="checkbox" id="assist" checked>Auto tricks on jumps</label><br><label>Surface <select id="surface"><option>Mountain</option><option>Groomed</option><option>Powder</option><option>Packed</option><option>Rippled</option></select></label>
+<label>Sensitivity <input id="sensitivity" type="range" min=".5" max="1.5" step=".05" value="1"></label><br>
+<label><input type="checkbox" id="steady">Reduced motion</label><label><input type="checkbox" id="warm">Warm light</label>
+<label><input type="checkbox" id="sound" checked>Sound</label><label><input type="checkbox" id="speedOn" checked>Speed</label>
+<label><input type="checkbox" id="music" checked>Music</label><br>
+<label>Camera <select id="lensLive"><option value="chase">Chase</option><option value="low">Low pursuit</option></select></label>
+<label>Distance <input id="distance" type="range" min=".95" max="1.27" value="1" step=".04"></label><br>
+<label><input type="checkbox" id="diag">Telemetry</label></div>
+<details id="guide"><summary>Controls</summary><p>Expert film and replays · Swipe up on the picture to hide controls. Swipe down to bring them back. The ↑ and ↓ keys work too.</p><p>Ride over turquoise arrows for a boost. Versus adds the other rider and keeps your best ghost. Missed gates cost two seconds. Tap Z for a front flip or X for a back flip before takeoff. Tap G or F to add a grab. W or ↑ toggles tuck. Hold S or ↓ to brake.</p><p class="swipeHelp">Tap and release on the left to toggle tuck. It stays on until your next tap. Hold or drag sideways to steer without changing tuck. Pull down and hold to brake, then slide back up or lift to release. Touch anywhere on the trick pad to start a jump, then slide without lifting. Swipe up or down for front or back flips, sideways to spin, diagonally left for Weddle or diagonally right for Indy. Link directions without lifting, or use quick swipes. Repeat a spin for 720° on big ramps. Start on approach or at takeoff.</p><p class="keyboardHelp">A / D or ← → steer &nbsp; · &nbsp; W toggle tuck &nbsp; · &nbsp; S brake<br>Space jump &nbsp; · &nbsp; G Weddle · F Indy &nbsp; · &nbsp; Q / E spin left or right<br>Esc pause &nbsp; · &nbsp; R restart &nbsp; · &nbsp; Hold V to look back<br>Link clean landings for freestyle bonuses. Brake on landing or hit the boundary and the chain resets.</p></details>
+</div></section>
+<section id="cinema" hidden>
+<div class="glass cutbar"><select aria-label="Pose study" id="method"><option selected value="atlas">Atlas · Blended</option><option value="cut">Atlas · Direct</option><option value="base">Previous rig</option></select><select aria-label="Replay camera"  id="lens"><option value="director">Auto director</option><option value="reverse">Reverse</option><option value="chase">Signature chase</option><option value="low">Low pursuit</option><option value="aerial">Aerial tracking</option><option value="hero">Hero</option><option value="reveal">Geographic reveal</option><option id="duel" value="duel">Competitive</option></select>
+<span id="move"></span><button id="apex">Freeze grab</button><button title="Replay top trick" id="bestAir"></button><button id="exportLap">Save run</button><button id="closeCut">Exit</button></div>
+<div class="glass cutbar"><button id="roll">Pause</button><input id="scrub" type="range" aria-label="Replay position" min="0" step="1"><span id="stamp"></span><select aria-label="Playback speed" id="rate"><option value=".2">0.2×</option><option value=".35">0.35×</option><option value=".5">0.5×</option><option value="1">1×</option><option value="2">2×</option></select></div></section>
+<section id="ride" hidden>
+ <div id="telemetry">
+  <div id="stats"><div id="dial"><span id="speed"></span> <small>km/h</small></div><small id="stance" hidden></small></div>
+  <div id="goal"></div>
+  <div id="pace" hidden><b id="time"></b><span id="split"></span><span id="vsGap" hidden></span></div>
+  <div id="lean"><small id="phase">Neutral</small><div id="meter"><b></b></div></div>
+  <div id="debug" hidden></div>
+ </div>
+ <div id="actions"><button id="pause"><svg width="11" height="13" viewBox="0 0 11 13" aria-hidden="true"><path d="M1 0h3v13H1zm6 0h3v13H7z" fill="currentColor"/></svg>Pause</button><button id="look">Look back</button></div>
+ <div id="results">
+  <div id="air" hidden></div><div id="feedback" hidden></div>
+  <div id="route"><small id="sector"></small><b id="height"></b><span id="points"></span><div id="profile"><i id="progress"></i></div></div>
+ </div>
+ <div id="moves">
+  <div id="combo" hidden></div>
+  <div id="swipe" aria-label="Trick pad. Touch anywhere to jump, then slide to link tricks.">
+   <span>↖︎ Weddle</span><span>↑ Flip</span><span>Indy ↗︎</span>
+   <span>← 360</span><b>Jump</b><span>360 →</span>
+   <span></span><span>↓ Backflip</span><span></span>
+  </div>
+ </div>
+ <div id="hints">← → Steer　 W Tuck　 Space Jump　 G Weddle　 F Indy　 Q / E Spin　 Z / X Flips　 Esc Pause</div>
+</section>
+<section id="studio" hidden><div class="glass"><small><span id="variantName">Supernova</span> · DRAG TO ROTATE</small><select id="samplePose" aria-label="Full athlete posture"></select><select aria-label="Component" id="part"><option value="">Whole rider</option></select><button id="exitStudio">Back</button></div>
+<div class="glass"><label>Angle<input id="az" type="range" min="-180" max="180" value="-36"></label>
+<label>Turn<input id="bank" type="range" min="-100" max="100" value="0"></label>
+<label>Tuck<input id="load" type="range" min="0" max="100" value="12"></label>
+<button id="wrist">Right wrist</button><button id="deck">Deck view</button></div></section>
+<div id="watermark" aria-hidden="true"><span class="mark"></span><strong>BARROS</strong> <span>Spatial</span></div>
+<script>__GAME__</script></body></html>

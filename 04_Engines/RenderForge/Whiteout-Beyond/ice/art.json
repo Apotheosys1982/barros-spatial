@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "asset": "beyond-custodian-01",
+  "selected": "B",
+  "candidates": {
+    "A": [
+      "concept.png",
+      "top"
+    ],
+    "B": [
+      "concept.png",
+      "middle"
+    ],
+    "C": [
+      "concept.png",
+      "base"
+    ]
+  },
+  "reviews": {
+    "flow_tone": "tone.md",
+    "flow_read": "read.md"
+  },
+  "gates": [
+    {
+      "status": "pass",
+      "brief": "brief.md",
+      "decision": "decision.md",
+      "refinement": "design.png"
+    },
+    {
+      "status": "pass",
+      "specification": "spec.md",
+      "front": "design.png",
+      "side": "design.png",
+      "threeQuarter": "design.png",
+      "closeup": "design.png",
+      "construction": "design.png"
+    },
+    {
+      "status": "pass",
+      "model": "custodian.js",
+      "meshCheck": "mesh.json",
+      "comparison": "review.md"
+    },
+    {
+      "status": "pass",
+      "texture": "design.png",
+      "detailRender": "detail.jpg",
+      "channels": "custodian.js",
+      "assessment": "review.md"
+    },
+    {
+      "status": "pass",
+      "hero": "hero.jpg",
+      "alternate": "angle.jpg",
+      "comparison": "review.md",
+      "qa": "qa.md",
+      "qaReviewer": "flow_qa"
+    },
+    {
+      "status": "pending"
+    }
+  ],
+  "corrections": [
+    {
+      "gate": 4,
+      "failure": "v1/detail.jpg",
+      "action": "review.md",
+      "recheck": "detail.jpg"
+    }
+  ]
+}

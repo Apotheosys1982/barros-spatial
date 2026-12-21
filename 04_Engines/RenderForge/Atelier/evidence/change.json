@@ -1,0 +1,22 @@
+{
+  "no-bounce vs bounce": {
+    "fractionChanged5": 0.5707200038580247,
+    "meanLumaChange": 3.352491182774113,
+    "meanAbsChannelChange": 3.609818672839506
+  },
+  "seat-off vs seat-on": {
+    "fractionChanged5": 0.5219536072530864,
+    "meanLumaChange": 2.9850974132922943,
+    "meanAbsChannelChange": 3.3964121977880657
+  },
+  "bounce vs offline": {
+    "fractionChanged5": 0.05342062114197531,
+    "meanLumaChange": 0.09540755102236509,
+    "meanAbsChannelChange": 0.9296016589506173
+  },
+  "bounce vs radiance1920": {
+    "fractionChanged5": 0,
+    "meanLumaChange": 0,
+    "meanAbsChannelChange": 0
+  }
+}

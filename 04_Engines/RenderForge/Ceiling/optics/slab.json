@@ -1,0 +1,43 @@
+{
+  "tracer": "2c633cdfe4d43df710942b370fb8c2b484724425a13136ae58f0346e51ae0ebb",
+  "source": "31a8b4d2a89b690f27b3c1fa63b2241ab166359adb1fc5a0a9e27d082243a6fc",
+  "axis": "X",
+  "thicknessM": 0.012,
+  "spp": 2,
+  "bounces": 1,
+  "results": {
+    "open": {
+      "n": 3960,
+      "sky": 1,
+      "bounce": 0
+    },
+    "opaque": {
+      "n": 3960,
+      "sky": 0,
+      "bounce": 0
+    },
+    "legacy": {
+      "n": 3960,
+      "sky": 0,
+      "bounce": 0.10000000149011612
+    },
+    "white": {
+      "n": 3960,
+      "sky": 0,
+      "bounce": 0.7300000149342749
+    },
+    "glass": {
+      "n": 3960,
+      "sky": 0.8441763189630677,
+      "bounce": 0
+    },
+    "fraction": {
+      "exit": 6
+    },
+    "overflow": {
+      "exit": 6
+    }
+  },
+  "ms": 109.71966599999999,
+  "limit": "White sky, black light sources. Open control moves the opaque plane behind the measured lobe rather than through it."
+}

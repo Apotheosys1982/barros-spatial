@@ -1,0 +1,776 @@
+{
+  "build": "82cf3cf8f4b94f33207400ab1efcdaf9cef374172c1f17d687b84b984da029b6",
+  "parts": {
+    "shell/1": {
+      "name": "shell · travertine",
+      "vertices": 36,
+      "max": 0
+    },
+    "shell/2": {
+      "name": "shell · plaster",
+      "vertices": 552,
+      "max": 0.07087940223652756
+    },
+    "shell/3": {
+      "name": "shell · oak",
+      "vertices": 1264,
+      "max": 0.051804358463592666
+    },
+    "shell/4": {
+      "name": "shell · walnut",
+      "vertices": 120,
+      "max": 0.07016644012436325
+    },
+    "shell/5": {
+      "name": "shell · bronze",
+      "vertices": 36,
+      "max": 0
+    },
+    "shell/6": {
+      "name": "shell · cedar",
+      "vertices": 8512,
+      "max": 0.08156854179152537
+    },
+    "shell/7": {
+      "name": "shell · iron",
+      "vertices": 36,
+      "max": 0
+    },
+    "floor/9": {
+      "name": "floor · walnut",
+      "vertices": 36,
+      "max": 0
+    },
+    "floor/10": {
+      "name": "floor · oak",
+      "vertices": 744,
+      "max": 0.07112539489444245
+    },
+    "floor/11": {
+      "name": "floor · oak",
+      "vertices": 696,
+      "max": 0.07207843949108243
+    },
+    "floor/12": {
+      "name": "floor · oak",
+      "vertices": 696,
+      "max": 0.07211574967493936
+    },
+    "floor/13": {
+      "name": "floor · oak",
+      "vertices": 576,
+      "max": 0.069880975850477
+    },
+    "floor/14": {
+      "name": "floor · travertine",
+      "vertices": 576,
+      "max": 0.02499284455571575
+    },
+    "windows/16": {
+      "name": "windows · iron",
+      "vertices": 456,
+      "max": 0.06727531902813892
+    },
+    "windows/17": {
+      "name": "windows · bronze",
+      "vertices": 192,
+      "max": 0.07161264452247428
+    },
+    "windows/18": {
+      "name": "windows · glass",
+      "vertices": 168,
+      "max": 0.07298710379826634
+    },
+    "windows/19": {
+      "name": "windows · EPDM",
+      "vertices": 672,
+      "max": 0.07338960102438594
+    },
+    "windows/20": {
+      "name": "windows · travertine",
+      "vertices": 72,
+      "max": 0.050083870199578884
+    },
+    "windows/21": {
+      "name": "windows · linen",
+      "vertices": 915,
+      "max": 0.01928860399563484
+    },
+    "windows/22": {
+      "name": "windows · linen",
+      "vertices": 915,
+      "max": 0.01926951549144241
+    },
+    "windows/23": {
+      "name": "windows · linen",
+      "vertices": 915,
+      "max": 0.015750638482887543
+    },
+    "windows/24": {
+      "name": "windows · linen",
+      "vertices": 915,
+      "max": 0.01560856196234589
+    },
+    "fins/26": {
+      "name": "fins · cedar",
+      "vertices": 3496,
+      "max": 0.033328757341338035
+    },
+    "fins/27": {
+      "name": "fins · cedar",
+      "vertices": 3344,
+      "max": 0.031828432787185244
+    },
+    "fins/28": {
+      "name": "fins · cedar",
+      "vertices": 3344,
+      "max": 0.03179564796643646
+    },
+    "fins/29": {
+      "name": "fins · walnut",
+      "vertices": 96,
+      "max": 0.024521299028264297
+    },
+    "fins/30": {
+      "name": "fins · iron",
+      "vertices": 608,
+      "max": 0.02180707393077508
+    },
+    "screen/32": {
+      "name": "screen · travertine",
+      "vertices": 47364,
+      "max": 0.022375763491151796
+    },
+    "screen/33": {
+      "name": "screen · iron",
+      "vertices": 48,
+      "max": 0.027248214927944048
+    },
+    "portal/35": {
+      "name": "portal · plaster",
+      "vertices": 328,
+      "max": 0.02500223468919403
+    },
+    "portal/36": {
+      "name": "portal · oak",
+      "vertices": 72,
+      "max": 0.009037783239778295
+    },
+    "portal/37": {
+      "name": "portal · iron",
+      "vertices": 180,
+      "max": 0.014216490470571767
+    },
+    "portal/38": {
+      "name": "portal · bronze",
+      "vertices": 264,
+      "max": 0.013921376414237385
+    },
+    "portal/39": {
+      "name": "portal · ",
+      "vertices": 660,
+      "max": 0.014696429278653266
+    },
+    "portal/40": {
+      "name": "portal · walnut",
+      "vertices": 328,
+      "max": 0.01829138891628379
+    },
+    "portal/41": {
+      "name": "portal · cane",
+      "vertices": 152,
+      "max": 0.007869242256876083
+    },
+    "portal/43": {
+      "name": "Opening · walnut",
+      "vertices": 152,
+      "max": 0.01886445103805001
+    },
+    "portal/44": {
+      "name": "Opening · oak",
+      "vertices": 2736,
+      "max": 0.01865720292842501
+    },
+    "portal/45": {
+      "name": "Opening · iron",
+      "vertices": 360,
+      "max": 0.0033798038082129456
+    },
+    "roof/47": {
+      "name": "roof · plaster",
+      "vertices": 36,
+      "max": 0
+    },
+    "roof/48": {
+      "name": "roof · iron",
+      "vertices": 1772,
+      "max": 0.09608673034004221
+    },
+    "roof/49": {
+      "name": "roof · walnut",
+      "vertices": 36,
+      "max": 0
+    },
+    "roof/50": {
+      "name": "roof · cedar",
+      "vertices": 6624,
+      "max": 0.09536308942636372
+    },
+    "roof/51": {
+      "name": "roof · ",
+      "vertices": 924,
+      "max": 0.05652119911366251
+    },
+    "deck/53": {
+      "name": "deck · walnut",
+      "vertices": 36,
+      "max": 0
+    },
+    "deck/54": {
+      "name": "deck · cedar",
+      "vertices": 3648,
+      "max": 0.07166602760154195
+    },
+    "deck/55": {
+      "name": "deck · cedar",
+      "vertices": 3192,
+      "max": 0.07146903004368721
+    },
+    "deck/56": {
+      "name": "deck · travertine",
+      "vertices": 568,
+      "max": 0.03369040433659968
+    },
+    "deck/57": {
+      "name": "deck · iron",
+      "vertices": 36,
+      "max": 0
+    },
+    "deck/58": {
+      "name": "deck · clay",
+      "vertices": 132,
+      "max": 0.0015580321068757873
+    },
+    "deck/59": {
+      "name": "deck · iron",
+      "vertices": 528,
+      "max": 0.0027254428577853968
+    },
+    "deck/60": {
+      "name": "deck · clay",
+      "vertices": 684,
+      "max": 0.003145865712069982
+    },
+    "deck/61": {
+      "name": "deck · cane",
+      "vertices": 2464,
+      "max": 0.015738405493097504
+    },
+    "deck/62": {
+      "name": "deck · oak",
+      "vertices": 2440,
+      "max": 0.015949441969467987
+    },
+    "kitchen/1": {
+      "name": "kitchen · walnut",
+      "vertices": 888,
+      "max": 0.04027612119340013
+    },
+    "kitchen/2": {
+      "name": "kitchen · oak",
+      "vertices": 4200,
+      "max": 0.04153807222494487
+    },
+    "kitchen/3": {
+      "name": "kitchen · oak",
+      "vertices": 23524,
+      "max": 0.042378579493546856
+    },
+    "kitchen/4": {
+      "name": "kitchen · oak",
+      "vertices": 17172,
+      "max": 0.042148586974878215
+    },
+    "kitchen/5": {
+      "name": "kitchen · oak",
+      "vertices": 12960,
+      "max": 0.041298769952297025
+    },
+    "kitchen/6": {
+      "name": "kitchen · Satin steel",
+      "vertices": 2280,
+      "max": 0.035474558970552385
+    },
+    "kitchen/7": {
+      "name": "kitchen · iron",
+      "vertices": 1716,
+      "max": 0.031434469307747966
+    },
+    "kitchen/8": {
+      "name": "kitchen · bronze",
+      "vertices": 6176,
+      "max": 0.032658410394728936
+    },
+    "kitchen/9": {
+      "name": "kitchen · plaster",
+      "vertices": 24,
+      "max": 0
+    },
+    "kitchen/10": {
+      "name": "kitchen · travertine",
+      "vertices": 1424,
+      "max": 0.03297331988461171
+    },
+    "kitchen/11": {
+      "name": "kitchen · ceramic",
+      "vertices": 420,
+      "max": 0.0035261513763310687
+    },
+    "kitchen/12": {
+      "name": "kitchen · Opal",
+      "vertices": 24,
+      "max": 0
+    },
+    "kitchen/13": {
+      "name": "kitchen · tile",
+      "vertices": 2952,
+      "max": 0.03236374329608298
+    },
+    "kitchen/14": {
+      "name": "kitchen · clay",
+      "vertices": 407,
+      "max": 0.0015465303556336902
+    },
+    "kitchen/15": {
+      "name": "kitchen · tile",
+      "vertices": 1200,
+      "max": 0.0031771501057945425
+    },
+    "kitchen/16": {
+      "name": "kitchen · linen",
+      "vertices": 240,
+      "max": 0.0017924102162336637
+    },
+    "living/18": {
+      "name": "living · travertine",
+      "vertices": 2338,
+      "max": 0.025247132317064575
+    },
+    "living/19": {
+      "name": "living · bronze",
+      "vertices": 1560,
+      "max": 0.024290733561120634
+    },
+    "living/20": {
+      "name": "living · Opal",
+      "vertices": 315,
+      "max": 0.00312960709795091
+    },
+    "living/21": {
+      "name": "living · walnut",
+      "vertices": 1344,
+      "max": 0.05065897742079232
+    },
+    "living/22": {
+      "name": "living · tile",
+      "vertices": 2568,
+      "max": 0.03331610434646117
+    },
+    "living/23": {
+      "name": "living · linen",
+      "vertices": 2616,
+      "max": 0.023026353825400716
+    },
+    "living/24": {
+      "name": "living · oak",
+      "vertices": 4908,
+      "max": 0.03447918271090192
+    },
+    "living/25": {
+      "name": "living · oak",
+      "vertices": 1104,
+      "max": 0.046309285111636005
+    },
+    "living/26": {
+      "name": "living · cane",
+      "vertices": 672,
+      "max": 0.033531027497167555
+    },
+    "living/27": {
+      "name": "living · boucle",
+      "vertices": 13772,
+      "max": 0.018804247072262203
+    },
+    "living/28": {
+      "name": "living · linen",
+      "vertices": 2136,
+      "max": 0.005554010997328068
+    },
+    "living/29": {
+      "name": "living · plaster",
+      "vertices": 48,
+      "max": 0.03287859839521118
+    },
+    "living/30": {
+      "name": "living · clay",
+      "vertices": 268,
+      "max": 0.0032382133967589696
+    },
+    "bedroom/32": {
+      "name": "bedroom · cane",
+      "vertices": 24,
+      "max": 0
+    },
+    "bedroom/33": {
+      "name": "bedroom · walnut",
+      "vertices": 720,
+      "max": 0.02268619304602072
+    },
+    "bedroom/34": {
+      "name": "bedroom · oak",
+      "vertices": 11532,
+      "max": 0.023265851289345475
+    },
+    "bedroom/35": {
+      "name": "bedroom · bronze",
+      "vertices": 1526,
+      "max": 0.020570529323488986
+    },
+    "bedroom/36": {
+      "name": "bedroom · Opal",
+      "vertices": 630,
+      "max": 0.019063978829591082
+    },
+    "bedroom/37": {
+      "name": "bedroom · travertine",
+      "vertices": 703,
+      "max": 0.018735561654191914
+    },
+    "bedroom/38": {
+      "name": "bedroom · tile",
+      "vertices": 1200,
+      "max": 0.003535728064797706
+    },
+    "bedroom/39": {
+      "name": "bedroom · linen",
+      "vertices": 2376,
+      "max": 0.01330826765705281
+    },
+    "bedroom/40": {
+      "name": "bedroom · plaster",
+      "vertices": 48,
+      "max": 0.0017984920916794568
+    },
+    "bedroom/41": {
+      "name": "bedroom · oak",
+      "vertices": 324,
+      "max": 0.01630622975122362
+    },
+    "bedroom/42": {
+      "name": "bedroom · linen",
+      "vertices": 10812,
+      "max": 0.022407769741380538
+    },
+    "bedroom/43": {
+      "name": "bedroom · linen",
+      "vertices": 5893,
+      "max": 0.021523609107877248
+    },
+    "bedroom/44": {
+      "name": "bedroom · linen",
+      "vertices": 11739,
+      "max": 0.01745729571105258
+    },
+    "bedroom/45": {
+      "name": "bedroom · linen",
+      "vertices": 1944,
+      "max": 0.017147762320232688
+    },
+    "bath/47": {
+      "name": "bath · oak",
+      "vertices": 396,
+      "max": 0.006257848181235172
+    },
+    "bath/48": {
+      "name": "bath · oak",
+      "vertices": 5508,
+      "max": 0.009037493371044581
+    },
+    "bath/49": {
+      "name": "bath · oak",
+      "vertices": 2916,
+      "max": 0.008939723911334197
+    },
+    "bath/50": {
+      "name": "bath · oak",
+      "vertices": 324,
+      "max": 0.0031666581351011388
+    },
+    "bath/51": {
+      "name": "bath · travertine",
+      "vertices": 503,
+      "max": 0.010136777448223432
+    },
+    "bath/52": {
+      "name": "bath · ceramic",
+      "vertices": 2350,
+      "max": 0.013444112237663034
+    },
+    "bath/53": {
+      "name": "bath · iron",
+      "vertices": 612,
+      "max": 0.01913590956701394
+    },
+    "bath/54": {
+      "name": "bath · bronze",
+      "vertices": 2152,
+      "max": 0.029502808287274074
+    },
+    "bath/55": {
+      "name": "bath · Vanity mirror",
+      "vertices": 388,
+      "max": 0.009215561563789084
+    },
+    "bath/56": {
+      "name": "bath · Opal",
+      "vertices": 315,
+      "max": 0.002108533970790257
+    },
+    "bath/57": {
+      "name": "bath · walnut",
+      "vertices": 204,
+      "max": 0.0025656200259673912
+    },
+    "bath/58": {
+      "name": "bath · tile",
+      "vertices": 1200,
+      "max": 0.002831151258381059
+    },
+    "bath/59": {
+      "name": "bath · linen",
+      "vertices": 240,
+      "max": 0.001555271219705146
+    },
+    "bath/60": {
+      "name": "bath · clay",
+      "vertices": 196,
+      "max": 0.0010705010118556878
+    },
+    "bath/61": {
+      "name": "bath · Satin steel",
+      "vertices": 220,
+      "max": 0.010962443871124135
+    },
+    "bath/62": {
+      "name": "bath · plaster",
+      "vertices": 48,
+      "max": 0.017038490639905396
+    },
+    "bath/63": {
+      "name": "bath · tile",
+      "vertices": 7872,
+      "max": 0.024093947021868487
+    },
+    "bath/64": {
+      "name": "bath · glass",
+      "vertices": 24,
+      "max": 0
+    },
+    "terrain/1": {
+      "name": "Decomposed granite",
+      "vertices": 4,
+      "max": 0
+    },
+    "terrain/2": {
+      "name": "Western red cedar battens",
+      "vertices": 24,
+      "max": 0
+    },
+    "terrain/3": {
+      "name": "Fence rails",
+      "vertices": 192,
+      "max": 0.13660789610853313
+    },
+    "terrain/4": {
+      "name": "Court surround",
+      "vertices": 984,
+      "max": 0.15068776312604376
+    },
+    "terrain/5": {
+      "name": "Walnut gate • closed",
+      "vertices": 336,
+      "max": 0.010804151225118908
+    },
+    "terrain/6": {
+      "name": "Bronze pull",
+      "vertices": 456,
+      "max": 0.0033525187277536395
+    },
+    "terrain/7": {
+      "name": "Chaparral ridges",
+      "vertices": 20205,
+      "max": 1.853249729383241
+    },
+    "terrain/8": {
+      "name": "Scree",
+      "vertices": 24,
+      "max": 0.021579515714856033
+    },
+    "path/10": {
+      "name": "Honed limestone • 9 courses",
+      "vertices": 1368,
+      "max": 0.04782247314196292
+    },
+    "path/11": {
+      "name": "Cast seat • asymmetrical arcs",
+      "vertices": 768,
+      "max": 0.06825673607577966
+    },
+    "planting/13": {
+      "name": "Olea • shoots",
+      "vertices": 276,
+      "max": 0.006093905075567909
+    },
+    "planting/14": {
+      "name": "Olea • shoots",
+      "vertices": 276,
+      "max": 0.006093905075567909
+    },
+    "planting/15": {
+      "name": "Olea • shoots",
+      "vertices": 276,
+      "max": 0.006093905075567909
+    },
+    "planting/16": {
+      "name": "Olea • shoots",
+      "vertices": 276,
+      "max": 0.006093905075567909
+    },
+    "planting/17": {
+      "name": "Olea • shoots",
+      "vertices": 276,
+      "max": 0.006093905075567909
+    },
+    "planting/18": {
+      "name": "Olea • shoots",
+      "vertices": 276,
+      "max": 0.006093905075567909
+    },
+    "planting/19": {
+      "name": "Olea • forks",
+      "vertices": 20338,
+      "max": 0.21205703202767537
+    },
+    "planting/20": {
+      "name": "Agave • folded blades",
+      "vertices": 672,
+      "max": 0.017471959088130633
+    },
+    "planting/21": {
+      "name": "Sage • companion planting",
+      "vertices": 276,
+      "max": 0.006093905075567909
+    },
+    "planting/22": {
+      "name": "Stipa • panicles",
+      "vertices": 1428,
+      "max": 0.014139330520656879
+    },
+    "planting/23": {
+      "name": "Meadow • drift 0",
+      "vertices": 310,
+      "max": 0.005871488023847579
+    },
+    "planting/24": {
+      "name": "Meadow • drift 1",
+      "vertices": 310,
+      "max": 0.005871488023847579
+    },
+    "planting/25": {
+      "name": "Meadow • drift 2",
+      "vertices": 310,
+      "max": 0.005871488023847579
+    }
+  },
+  "materials": {
+    "iron": {
+      "span": 0.5,
+      "triangles": 2376,
+      "sharedVQuarter": 1056,
+      "sharedUQuarter": 1496,
+      "uvWrap": 656
+    },
+    "bronze": {
+      "span": 0.5,
+      "triangles": 352,
+      "sharedVQuarter": 120,
+      "sharedUQuarter": 200,
+      "uvWrap": 64
+    },
+    "travertine": {
+      "span": 1.8,
+      "triangles": 892,
+      "sharedVQuarter": 664,
+      "sharedUQuarter": 528,
+      "uvWrap": 96
+    },
+    "linen": {
+      "span": 0.38,
+      "triangles": 6720,
+      "sharedVQuarter": 0,
+      "sharedUQuarter": 6720,
+      "uvWrap": 0
+    },
+    "cedar": {
+      "span": 1.6,
+      "triangles": 33600,
+      "sharedVQuarter": 33600,
+      "sharedUQuarter": 25328,
+      "uvWrap": 4300
+    },
+    "walnut": {
+      "span": 1.3,
+      "triangles": 972,
+      "sharedVQuarter": 820,
+      "sharedUQuarter": 548,
+      "uvWrap": 164
+    },
+    "plaster": {
+      "span": 2,
+      "triangles": 612,
+      "sharedVQuarter": 320,
+      "sharedUQuarter": 472,
+      "uvWrap": 80
+    },
+    "oak": {
+      "span": 1.4,
+      "triangles": 9340,
+      "sharedVQuarter": 9008,
+      "sharedUQuarter": 6912,
+      "uvWrap": 736
+    },
+    "cane": {
+      "span": 0.48,
+      "triangles": 2556,
+      "sharedVQuarter": 228,
+      "sharedUQuarter": 1316,
+      "uvWrap": 114
+    },
+    "clay": {
+      "span": 0.65,
+      "triangles": 1088,
+      "sharedVQuarter": 976,
+      "sharedUQuarter": 1040,
+      "uvWrap": 0
+    }
+  },
+  "baselineBytes": 4075296,
+  "bytes16": 2040960,
+  "maxPositionErrorMM": 1.853249729383241,
+  "spreadMM": 0.07509287675386275,
+  "shared": 154168,
+  "crossPart": 326,
+  "nearPairs": 0,
+  "gapChangeMM": 0,
+  "interpretation": "Raw local positions before meshopt, plus 24 bytes of decode bounds per part. Compare paired copies across uninstanced parts and check architectural near-pairs in 0.1 mm world-grid bins. Compare paired copies under independently normalized local positions. Trim counts are optimistic upper bounds for a common 1/4 tile band without chart splits, gutters, scale changes or rotation. A global substitution is rejected if some faces cannot fit. This is a geometric screen only."
+}

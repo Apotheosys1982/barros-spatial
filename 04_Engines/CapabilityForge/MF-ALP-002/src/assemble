@@ -1,0 +1,5 @@
+#!/bin/bash
+set -eu
+src/blender assemble "$@" >local/logs/assembly 2>&1 || { tail -45 local/logs/assembly;exit 1; }
+grep -E '^bounds|^source|ERROR|RuntimeWarning' local/logs/assembly|cut -c1-150 |tail -24
+(cd lab && node tools/build.mjs)

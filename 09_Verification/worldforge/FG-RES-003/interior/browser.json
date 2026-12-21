@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "routeSamples": 947,
+  "renderedViews": [
+    "ground",
+    "upper",
+    "powder",
+    "bath"
+  ],
+  "errors": []
+}

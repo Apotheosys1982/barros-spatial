@@ -41,7 +41,7 @@ async function run(label,artifact,active,browserSession){
   const page=await context.newPage();
   const errors=[];
   page.on('pageerror',error=>errors.push(error.message));
-  await page.goto(pathToFileURL(artifact).href);
+  await page.goto(pathToFileURL(artifact).href+'?quickplay=1');
   await page.waitForFunction(()=>window.worldShell);
   const cdp=await context.newCDPSession(page);
   await cdp.send('Performance.enable');

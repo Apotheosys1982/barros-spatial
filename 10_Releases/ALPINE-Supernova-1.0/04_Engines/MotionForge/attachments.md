@@ -1,0 +1,5 @@
+# MotionForge • equipment contacts 0.1
+
+attachment(stance, role, edge, width, stanceWidth, offset, clearance) resolves a hand, a counterbalance hand and a target in the equipment frame. All distances are metres. Across points toward the regular rider's toes, forward toward the nose and up away from the deck. Width describes the contact line on the chosen equipment. Offset lies strictly between the binding centres. The caller transforms local through the moving board, blends the arms and solves two-bone reach in that frame. A target does not stretch the segment lengths.
+
+ALPINE uses lead / toe for Weddle and trail / toe for Indy. The default athlete is regular. Mirrored labels and target signs pass the independent fixture. A playable mirrored rig, finger articulation, and other sports still require separate qualification. See MF-ALP-007 lab/tools/independent.mjs, ik.mjs, park.mjs, palm.mjs, roll.mjs and contact.mjs. A nearest glove point is a geometric proxy. It cannot establish finger enclosure or freedom from penetration.

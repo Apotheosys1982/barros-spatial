@@ -1,0 +1,369 @@
+{
+  "order": "RF-GAME-014D-Windup",
+  "continues": [
+    "RF-GAME-014D-Arc"
+  ],
+  "build": "WHITEOUT.html",
+  "inventory": [
+    "original",
+    "cube",
+    "response",
+    "motion",
+    "continuity",
+    "gesture",
+    "offline",
+    "review",
+    "handoff",
+    "art",
+    "real",
+    "follow",
+    "grips",
+    "release",
+    "magic",
+    "black",
+    "anatomy",
+    "fingers",
+    "field",
+    "balance",
+    "clean",
+    "arc",
+    "hybrid",
+    "return",
+    "backswing"
+  ],
+  "requirements": [
+    {
+      "RequirementId": "original",
+      "OriginalInstruction": "Preserve Ridge and Kinetic art, game and publication",
+      "AssignedResponsibility": "WHITEOUT",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/preserve.log"
+      ]
+    },
+    {
+      "RequirementId": "cube",
+      "OriginalInstruction": "Remove amber block and disk",
+      "AssignedResponsibility": "WHITEOUT",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "flow.js",
+        "proof/contact.jpg"
+      ]
+    },
+    {
+      "RequirementId": "response",
+      "OriginalInstruction": "Fictional light response",
+      "AssignedResponsibility": "WHITEOUT",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/flow.json",
+        "proof/response.jpg"
+      ]
+    },
+    {
+      "RequirementId": "motion",
+      "OriginalInstruction": "Character anticipation, independent wrist, follow through",
+      "AssignedResponsibility": "WHITEOUT",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/pulse.jpg",
+        "proof/flow.json"
+      ]
+    },
+    {
+      "RequirementId": "continuity",
+      "OriginalInstruction": "Continuous projected pulse handoff",
+      "AssignedResponsibility": "WHITEOUT",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "nova.js",
+        "proof/flow.json"
+      ]
+    },
+    {
+      "RequirementId": "gesture",
+      "OriginalInstruction": "Thumb controls and zoom",
+      "AssignedResponsibility": "WHITEOUT",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/phone/gestures.json"
+      ]
+    },
+    {
+      "RequirementId": "offline",
+      "OriginalInstruction": "Standalone play through, desktop and phone",
+      "AssignedResponsibility": "WHITEOUT",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/loop.json",
+        "proof/phone/mission.json"
+      ]
+    },
+    {
+      "RequirementId": "review",
+      "OriginalInstruction": "Animation review clip",
+      "AssignedResponsibility": "WHITEOUT",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "Motion.mp4"
+      ]
+    },
+    {
+      "RequirementId": "handoff",
+      "OriginalInstruction": "Source and checks",
+      "AssignedResponsibility": "WHITEOUT",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "WHITEOUT-source.zip",
+        "REVIEW.md"
+      ]
+    },
+    {
+      "RequirementId": "art",
+      "OriginalInstruction": "Operator artistic decision",
+      "AssignedResponsibility": "WHITEOUT",
+      "ImplementationStatus": "Pending",
+      "VerificationStatus": "Pending",
+      "OutstandingWork": "Operator review",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "Motion.mp4"
+      ]
+    },
+    {
+      "RequirementId": "real",
+      "OriginalInstruction": "Real weapon operating research and procedure",
+      "AssignedResponsibility": "WHITEOUT",
+      "ImplementationStatus": "Excluded",
+      "VerificationStatus": "Excluded",
+      "OutstandingWork": "Real weapon use is outside the fictional animation scope",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "REVIEW.md"
+      ]
+    },
+    {
+      "RequirementId": "follow",
+      "OriginalInstruction": "Drop the claw, restore human taper and return to base",
+      "AssignedResponsibility": "WHITEOUT",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "follow/art.lock.json",
+        "proof/throw-strip.jpg",
+        "proof/grip.json"
+      ]
+    },
+    {
+      "RequirementId": "grips",
+      "OriginalInstruction": "Integrated gloved reference poses for orb and black bank",
+      "AssignedResponsibility": "WHITEOUT",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "grip/hold.png",
+        "grip/art.lock.json",
+        "proof/overview.jpg"
+      ]
+    },
+    {
+      "RequirementId": "release",
+      "OriginalInstruction": "Separate follow through and controlled handoff",
+      "AssignedResponsibility": "WHITEOUT",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "grip/release.png",
+        "proof/grip.json"
+      ]
+    },
+    {
+      "RequirementId": "magic",
+      "OriginalInstruction": "Palm receives a fictional crystal that extinguishes as the fingers close",
+      "AssignedResponsibility": "WHITEOUT",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/palm-strip.jpg",
+        "proof/grip.json"
+      ]
+    },
+    {
+      "RequirementId": "black",
+      "OriginalInstruction": "Black sleeve, glove, and slim black pack",
+      "AssignedResponsibility": "WHITEOUT",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "motion/black.png",
+        "proof/overview.jpg",
+        "power/art.lock.json"
+      ]
+    },
+    {
+      "RequirementId": "anatomy",
+      "OriginalInstruction": "Keep source left-palm orientation and interpolate the fist",
+      "AssignedResponsibility": "WHITEOUT",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/hand.json",
+        "proof/palm-strip.jpg",
+        "proof/glove-review.jpg",
+        "motion/landmarks.js"
+      ]
+    },
+    {
+      "RequirementId": "fingers",
+      "OriginalInstruction": "Finger and wrist variation",
+      "AssignedResponsibility": "WHITEOUT",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/flow.json",
+        "fingers.js"
+      ]
+    },
+    {
+      "RequirementId": "field",
+      "OriginalInstruction": "Glowing ball and area response",
+      "AssignedResponsibility": "WHITEOUT",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/orb.json",
+        "proof/field.jpg"
+      ]
+    },
+    {
+      "RequirementId": "balance",
+      "OriginalInstruction": "Recovery window at empty",
+      "AssignedResponsibility": "WHITEOUT",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/flow.json"
+      ]
+    },
+    {
+      "RequirementId": "clean",
+      "OriginalInstruction": "Independent rebuild from archive",
+      "AssignedResponsibility": "WHITEOUT",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/clean.log"
+      ]
+    },
+    {
+      "RequirementId": "arc",
+      "OriginalInstruction": "Use operator arm crops for artwork and throw rhythm",
+      "AssignedResponsibility": "WHITEOUT",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "arc/spec.md",
+        "arc/art.lock.json",
+        "proof/arc.json"
+      ]
+    },
+    {
+      "RequirementId": "hybrid",
+      "OriginalInstruction": "All three black forearm poses from approved strip and short moving exposure",
+      "AssignedResponsibility": "WHITEOUT",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "arc/pose.js",
+        "proof/arc.jpg",
+        "Throw.mp4"
+      ]
+    },
+    {
+      "RequirementId": "return",
+      "OriginalInstruction": "No lingering claw, clean base recovery",
+      "AssignedResponsibility": "WHITEOUT",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/grip.json"
+      ]
+    },
+    {
+      "RequirementId": "backswing",
+      "OriginalInstruction": "Angle back, fully exit left and return to the approved forward throw",
+      "AssignedResponsibility": "WHITEOUT",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "arc/take.js",
+        "proof/visibility.json",
+        "proof/windup.jpg",
+        "Throw.mp4"
+      ]
+    }
+  ],
+  "pinned": {
+    "WHITEOUT.html": "af8dfb65085d62c821b5ec1b348daecd2fadeb9b24f8cd65d738cc616b91c7db",
+    "WHITEOUT-source.zip": "18d4f1e99f9ff5719e498155430a5d010af732adcdcec71d130f06bca7233e70",
+    "Motion.mp4": "f467922d6ae656ecae01a396ee79e6787cbb0db7efaa33df03e815d8f46ae598",
+    "Throw.mp4": "dea9962f21702a8ca95a3f124c180f17d7ed65098cbf458af4a10dc612c782f6",
+    "REVIEW.md": "939a497ce250fc59233dbc5252e81555cc29581d39a7c3c51b20ea9857786739"
+  }
+}

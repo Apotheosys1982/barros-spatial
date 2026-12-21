@@ -1,0 +1,84 @@
+#version 300 es
+precision highp float;
+in vec3 p,n;
+in float m;
+uniform vec3 eye;
+uniform vec2 res;
+uniform float flip;uniform float clock,bounce;
+uniform sampler2D reflection;
+layout(location=0)out vec4 color;layout(location=1)out vec4 field;uniform vec4 style;uniform vec2 accents;uniform sampler2D art;
+float hash(vec2 a){
+ vec3 v=fract(a.xyx*.1031);v+=dot(v,v.yzx+33.33);return fract((v.x+v.y)*v.z);
+}
+float noise(vec2 a){
+ vec2 i=floor(a),f=smoothstep(0.,1.,fract(a));
+ return mix(mix(hash(i),hash(i+vec2(1,0)),f.x),mix(hash(i+vec2(0,1)),hash(i+1.),f.x),f.y);
+}
+float edge(float a,float w){return smoothstep(w,w+.045,abs(fract(a+.5)-.5));}
+void main(){
+ if(flip>.5&&p.y<-.11)discard;
+ vec3 N=normalize(n),V=normalize(eye-p),L=normalize(SUN);
+ float d=length(eye-p),dx=WIDTH-.25-p.x,h=p.y+dx*L.y/L.x,s=p.z+dx*L.z/L.x;
+ vec2 uv=abs(N.y)>.5?p.xz:abs(N.x)>.5?p.zy:p.xy;
+ float sun=step(2.,h)*step(h,5.94)*edge(s,.032)*edge(h*.5,.024)*edge(s/3.,.078);
+ float grain=noise(uv*3.5),wear=noise(uv*vec2(1.7,.48))+.21*grain;
+ vec3 ink=vec3(.034,.055,.134),gold=vec3(1.,.73,.26),cream=vec3(1.,.93,.72);
+ vec3 base=vec3(.81,.735,.59);
+ float mask=0.,gloss=.08;
+ if(m<.5||abs(m-7.)<.5){
+ vec2 grid=uv*(m<.5?2.:3.);
+ vec2 width=max(vec2(.0001),fwidth(grid));
+ vec2 join=1.-smoothstep(vec2(.0),width*1.08,abs(fract(grid+.5)-.5));
+ mask=max(join.x,join.y)*.63*(1.-smoothstep(5.,19.,d));
+ base=m<.5?vec3(.55,.73,.73):vec3(.03,.59,.59);
+ if(m<.5&&abs(abs(p.x)-4.)<.5)base=vec3(.03,.39,.5);
+ if(m>6.5&&p.y>1.49&&p.y<1.65)base=gold;
+ if(hash(floor(grid))>.89)base*=.84;
+ gloss=.36;
+ }
+ if(m>1.5&&m<3.5)base=m<2.5?vec3(.78,.27,.095):vec3(.112,.18,.26);
+ if(abs(m-6.)<.5||abs(m-9.)<.5)base=cream;
+ if(abs(m-8.)<.5)base=vec3(1.,.235,.065);
+ if(m>7.5||abs(m-3.)<.5)gloss=.88;
+ if(m>0.5&&m<3.5){
+ float chip=step(.845+.12*accents.y,wear);
+ base=mix(base,base*vec3(.76,.52,.38),chip);
+ mask+=chip*step(.965,wear)*.56;
+ }
+ //DECALS
+ float lit=dot(N,L)*sun;
+ float value=step(.38+(style.w-.5)*.32,lit);
+ vec3 dark=mix(ink,base*vec3(.4,.61,.83),.43+.34*bounce);
+ vec3 mid=base*vec3(.69,.79,.89)+bounce*vec3(.01,.045,.04);
+ vec3 rgb=mix(dark,mid,step(.5,N.y)*bounce);
+ rgb=mix(rgb,min(vec3(1),base*vec3(1.42,1.16,.89)+vec3(.14,.06,.01)),value);
+ if(m<.5 && abs(N.y)>.8){
+ float pool=step(.76,wear)*step(.35,abs(p.x)-4.);
+ rgb=mix(rgb,rgb*vec3(.52,.82,.97),pool);
+ mask+=pool*step(.92,grain);
+ }
+ float rim=step(abs(dot(N,V)),.22)*step(.08,dot(N,L));
+ float glint=step(.945,dot(reflect(-L,N),V))*sun;
+ rgb=mix(rgb,cream,min(1.,(rim*.7+glint)*gloss*accents.x*1.65));
+ if(abs(m-4.)<.5||m>9.5)rgb=mix(cream,vec3(1.,.995,.89),step(3.9,p.y));
+ rgb=mix(rgb,ink,clamp(mask*style.y,0.,1.));
+ rgb=mix(rgb,vec3(.4,.66,.73),.13*step(11.,d)+.10*step(21.,d));
+ if(abs(m-5.)<.5){
+ vec2 wave=vec2(noise(uv*vec2(1.6,5.)+clock*.39),noise(uv*vec2(2.,9.)-clock*.28))-.5;
+ vec3 mirror=texture(reflection,gl_FragCoord.xy/res+wave*vec2(.016,.059)).rgb;
+ rgb=mix(vec3(.015,.34,.43)+sun*vec3(.06,.36,.22),mirror,.32+.58*pow(1.-abs(V.y),2.));
+ rgb=mix(rgb,cream,step(.402,wave.y)*step(.08,wave.x)*accents.x);
+ }
+ float shaft=0.;
+ for(int i=0;i<SAMPLES;i++){
+ vec3 q=mix(eye,p,(float(i)+.5)/float(SAMPLES));
+ float k=WIDTH-.25-q.x,j=q.y+k*L.y/L.x,t=q.z+k*L.z/L.x;
+ shaft+=step(2.,j)*step(j,5.95)*edge(t/3.,.09);
+ }
+ float beam=shaft/float(SAMPLES);
+ rgb=mix(rgb,gold,(.08*step(.26,beam)+.09*step(.56,beam))*min(1.,d*.24));
+ float luma=dot(rgb,vec3(.24,.68,.08));
+ rgb=mix(vec3(luma),rgb,style.z);
+ color=vec4(mix(rgb,rgb*vec3(1.05,.94,1.07),style.x),1);
+ field=vec4(N*.5+.5,log2(1.+d)/6.);
+}

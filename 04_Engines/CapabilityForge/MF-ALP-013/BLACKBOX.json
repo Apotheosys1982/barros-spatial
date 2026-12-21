@@ -1,0 +1,166 @@
+{
+  "id": "MF-ALP-013",
+  "time": "2026-12-20T20:33:04.773317+00:00",
+  "deployment": {
+    "site_id": "d0a41123-cd35-45d2-9eee-6a830257bb1f",
+    "site_name": "alpine-supernova",
+    "deploy_id": "6b283a389ebf63b38e65e06d",
+    "deploy_url": "https://6b283a389ebf63b38e65e06d--alpine-supernova.netlify.app",
+    "logs": "https://app.netlify.com/projects/alpine-supernova/deploys/6b283a389ebf63b38e65e06d",
+    "function_logs": "https://app.netlify.com/projects/alpine-supernova/logs/functions",
+    "edge_function_logs": "https://app.netlify.com/projects/alpine-supernova/logs/edge-functions",
+    "url": "https://alpine-supernova.netlify.app"
+  },
+  "preservation": {
+    "archiveCount": 2532,
+    "baseline": "6b281161aa169bc0906066a1",
+    "previousFiles": 8,
+    "backup": "/Users/johnbarros/Library/Application Support/BARROS/ALPINE-frozen-MF-ALP-012/ALPINE.app",
+    "release": {
+      "THREE-LICENSE.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+      "_headers": "2ade9b54ebb44c086487f9a3a83b3d4725f07e76f13f415835a778755f1cc165",
+      "alpine-6a511b8451ab.js": "6a511b8451ab5e444d50acb8b806e0471cd57c097a8073106daf6876b5ff09da",
+      "alpine-card.jpg": "947f14733d9c8f2c9a7953e2e1216369e4afda2fd0dda4787111319424ac63c5",
+      "alpine.png": "0389ceda6cc4471c0b0b6b4ffc2d4a114d0a389088c2e3262c3df1eb22636936",
+      "descent.mp4": "6fdec337be1e57573794e661bc75b0d71e7a0eee3880af9dc995ef8f528d779f",
+      "index.html": "1d545140a8698ecaa4034aca60b2b40650d2e0ba83953b616238eec1eb635aea",
+      "summit.jpg": "14b8e4449f79af670357c43255f66a9e7df9167022ab490b871686f08fd88dcf"
+    },
+    "bytes": 105788441
+  },
+  "creditLedger": {
+    "source": "Tripo Studio signed-in account header, direct observations on December 20 2026 Pacific time",
+    "before": 1500,
+    "after": 1360,
+    "netDecrease": 140,
+    "scope": "Two H3.5 jobs and GLB exports for the female rider and binding. No individual invoice split inferred. No new purchases.",
+    "jobs": [
+      "rider.json",
+      "binding.json"
+    ]
+  },
+  "athlete": {
+    "duration": 10,
+    "joints": 25,
+    "triangles": 147855,
+    "animated": {
+      "sampleFrames": 300,
+      "tipLateralRange": 0.08277551591592135,
+      "parts": [
+        {
+          "material": "Switch • ratchet",
+          "vertices": 9608,
+          "driftMM": 0.0008674504295946726
+        },
+        {
+          "material": "Comet • laminated deck",
+          "vertices": 644,
+          "driftMM": 5.557081804659037e-13
+        },
+        {
+          "material": "Supernova • Technical shell",
+          "vertices": 4578,
+          "driftMM": 0.0011331711906556225
+        },
+        {
+          "material": "Switch • ratchet",
+          "vertices": 9608,
+          "driftMM": 0.0011772143828149284
+        }
+      ]
+    },
+    "runtime": {
+      "sampleFrames": 300,
+      "tipLateralRange": 0.1584308119554484,
+      "parts": [
+        {
+          "material": "Switch • ratchet",
+          "vertices": 9608,
+          "driftMM": 0.0004586605209165563
+        },
+        {
+          "material": "Comet • laminated deck",
+          "vertices": 644,
+          "driftMM": 8.881784197001252e-13
+        },
+        {
+          "material": "Supernova • Technical shell",
+          "vertices": 4578,
+          "driftMM": 0.000460133425368877
+        },
+        {
+          "material": "Switch • ratchet",
+          "vertices": 9608,
+          "driftMM": 0.00046480294944578284
+        }
+      ]
+    }
+  },
+  "performance": {
+    "frozen": {
+      "viewport": [
+        960,
+        720
+      ],
+      "duration": 900.014,
+      "counter": {
+        "male": 53893
+      },
+      "mem": 342000000,
+      "frames": 53893,
+      "fps": 59.88017964165002,
+      "ms": [
+        16.699999999953434,
+        16.70000000006985,
+        16.800000000046566
+      ],
+      "over33": 31,
+      "load": 698.0999999642372,
+      "ticks": 3932
+    },
+    "singleFemale": {
+      "viewport": [
+        960,
+        720
+      ],
+      "duration": 900.014,
+      "counter": {
+        "female": 53817
+      },
+      "mem": 410000000,
+      "frames": 53817,
+      "fps": 59.79573651076539,
+      "ms": [
+        16.699999999953434,
+        16.79999999993015,
+        16.800000000046566
+      ],
+      "over33": 45,
+      "load": 633.6999999880791,
+      "ticks": 3932
+    },
+    "versus": {
+      "elapsed": 120.0118,
+      "frames": 7192,
+      "viewport": [
+        960,
+        720
+      ],
+      "hz": 59.92744046835395,
+      "p50p95p99": [
+        16.69999999999709,
+        16.70000000001164,
+        16.80000000000291
+      ],
+      "jsHeap": 410000000,
+      "peakCalls": 103,
+      "rival": 7192,
+      "ghost": 6334,
+      "both": 6334,
+      "hits": 4,
+      "flips": 1126,
+      "load": 664
+    }
+  },
+  "decision": "Published on explicit user instruction. Artistic review remains open."
+}

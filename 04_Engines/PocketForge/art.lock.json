@@ -1,0 +1,169 @@
+[
+  {
+    "gate": 1,
+    "asset": "Lanternwood-ensemble-r1",
+    "decision": {
+      "status": "pass",
+      "brief": "art/brief.md",
+      "refinement": "art/refined.png",
+      "decision": "art/decision.md"
+    },
+    "files": {
+      "brief": "d12936881843ee28eeb09d2e88a7bc0352c398d88c318f2aa6064491b7de362c",
+      "refinement": "0bb1b6a36f323cc51bbadd33cd74d3164dffe189839556b6f40fa3049d1247e8",
+      "decision": "2fa97b447a2c580849467234ff16f7239f400083633c6865acd7d8a456774c42",
+      "candidate/A": "e4312f4e9bd7f4931e613d5d701248fd91806a50adb5ecd0af10141403d7de28",
+      "candidate/B": "e4312f4e9bd7f4931e613d5d701248fd91806a50adb5ecd0af10141403d7de28",
+      "candidate/C": "e4312f4e9bd7f4931e613d5d701248fd91806a50adb5ecd0af10141403d7de28"
+    },
+    "parent": null,
+    "candidates": {
+      "A": [
+        "art/concepts.png",
+        "left"
+      ],
+      "B": [
+        "art/concepts.png",
+        "middle"
+      ],
+      "C": [
+        "art/concepts.png",
+        "right"
+      ]
+    },
+    "selected": "C",
+    "reviews": {
+      "concept_direction": "art/direction.md",
+      "concept_pixels": "art/pixels.md"
+    },
+    "reviewHashes": {
+      "concept_direction": "c8e3e0d3eafc0e43d4bbd6bcaa458efbef13ab5e710e150170b102759aa98279",
+      "concept_pixels": "47be7be5e73a408ae3fdcda3a93ba83ba27949edc5f34d525745bcc5929c6b7b"
+    },
+    "corrections": [],
+    "sha256": "79bcc85a84e9f12095f27b6fda9210db2561a55ac300a8619092cc4f05836edd"
+  },
+  {
+    "gate": 2,
+    "asset": "Lanternwood-ensemble-r1",
+    "decision": {
+      "status": "pass",
+      "specification": "art/spec.md",
+      "front": "art/refined.png",
+      "side": "art/refined.png",
+      "threeQuarter": "art/refined.png",
+      "closeup": "art/refined.png",
+      "construction": "art/refined.png"
+    },
+    "files": {
+      "front": "0bb1b6a36f323cc51bbadd33cd74d3164dffe189839556b6f40fa3049d1247e8",
+      "side": "0bb1b6a36f323cc51bbadd33cd74d3164dffe189839556b6f40fa3049d1247e8",
+      "threeQuarter": "0bb1b6a36f323cc51bbadd33cd74d3164dffe189839556b6f40fa3049d1247e8",
+      "closeup": "0bb1b6a36f323cc51bbadd33cd74d3164dffe189839556b6f40fa3049d1247e8",
+      "construction": "0bb1b6a36f323cc51bbadd33cd74d3164dffe189839556b6f40fa3049d1247e8",
+      "specification": "46a4487bfc301cb1233db3248184f89c94be021c1b5a60fcf5ea2f2f373bbcd1"
+    },
+    "parent": "79bcc85a84e9f12095f27b6fda9210db2561a55ac300a8619092cc4f05836edd",
+    "corrections": [],
+    "sha256": "b468ea5cc06c21d3dfd7bb2873d280662dc43d83fa490b1ad38a96a92e208114"
+  },
+  {
+    "gate": 3,
+    "asset": "Lanternwood-ensemble-r1",
+    "decision": {
+      "status": "pass",
+      "model": "src/art.js",
+      "meshCheck": "study/mesh.json",
+      "comparison": "study/model.md"
+    },
+    "files": {
+      "model": "0d35f98d29cd00b9caec2288c4795ddfef7e725f68bd1d644f16f3a744e970f7",
+      "meshCheck": "51e9a3139f30b2984c5c98ce182762dd4f0325c7a1fef38bcd2c21e577ed7955",
+      "comparison": "b1f0347ca1681b342e32e4800685900f28e919409703251d31665b70b3732d0e"
+    },
+    "parent": "b468ea5cc06c21d3dfd7bb2873d280662dc43d83fa490b1ad38a96a92e208114",
+    "corrections": [],
+    "sha256": "839a77015f6487fc22ee7b54f84a2966c291e26194a283426822618eee296e75"
+  },
+  {
+    "gate": 4,
+    "asset": "Lanternwood-ensemble-r1",
+    "decision": {
+      "status": "pass",
+      "texture": "study/textures.png",
+      "channels": "src/art.js",
+      "detailRender": "study/detail.jpg",
+      "assessment": "study/materials.md"
+    },
+    "files": {
+      "texture": "b1149d72861586d78d71d5ae3ee914a96cd5ecab8f4a5f61139c3d561fa9a29d",
+      "channels": "0d35f98d29cd00b9caec2288c4795ddfef7e725f68bd1d644f16f3a744e970f7",
+      "detailRender": "84d2b30e888420d9ff94c1591767f00d91f9e03a5156c7d400d273cdf5799a73",
+      "assessment": "eaf114d44308a0a80cb0c3171d055e6dcdf3a06e873b5d1cc4caae8301f2564a"
+    },
+    "parent": "839a77015f6487fc22ee7b54f84a2966c291e26194a283426822618eee296e75",
+    "corrections": [],
+    "sha256": "c8e549075eb57003a1a3e3906253bb68281c2b76a0b35cad9e0b39c52404d171"
+  },
+  {
+    "gate": 5,
+    "asset": "Lanternwood-ensemble-r1",
+    "decision": {
+      "status": "pass",
+      "hero": "study/hero.jpg",
+      "alternate": "study/alt.jpg",
+      "comparison": "study/match.md",
+      "qaReviewer": "independent_qa",
+      "qa": "study/qa.md"
+    },
+    "files": {
+      "hero": "39aac11f971637f146bdd7664c7040f7aba0c82f92611c1c4975bbba477304d9",
+      "alternate": "8b1c5909ab19df239f1b34892be79791d6822172020600bf106a017400514b03",
+      "comparison": "fe228568fd08f13821db6f8ec525a702c1c35c048a0390fd84d2fa139f49d281",
+      "qa": "a8248141636487d4cbecf6faa16912dc9f27d9d0a520208da8a14e07277c106a"
+    },
+    "parent": "c8e549075eb57003a1a3e3906253bb68281c2b76a0b35cad9e0b39c52404d171",
+    "corrections": [
+      {
+        "record": {
+          "gate": 5,
+          "failure": "study/rejected-01.jpg",
+          "action": "study/model.md",
+          "recheck": "study/hero.jpg"
+        },
+        "files": {
+          "failure": "9ecb1a2208c857e0f4b5d0be1defef6ee4da66f7e2fd6a1730c6d69a96671255",
+          "action": "b1f0347ca1681b342e32e4800685900f28e919409703251d31665b70b3732d0e",
+          "recheck": "39aac11f971637f146bdd7664c7040f7aba0c82f92611c1c4975bbba477304d9"
+        }
+      },
+      {
+        "record": {
+          "gate": 5,
+          "failure": "study/rejected-bridge.jpg",
+          "action": "study/model.md",
+          "recheck": "study/n-48.jpg"
+        },
+        "files": {
+          "failure": "b8468a325ce3cbf9493747d13c044173815a51517493ed0ee0ed33ee6e994292",
+          "action": "b1f0347ca1681b342e32e4800685900f28e919409703251d31665b70b3732d0e",
+          "recheck": "9b7ab70607b9e3c9a7845875baa93efb5944ccb47549f3ea6b994875a2b561b3"
+        }
+      },
+      {
+        "record": {
+          "gate": 5,
+          "failure": "study/rejected-door.jpg",
+          "action": "study/model.md",
+          "recheck": "study/glass.jpg"
+        },
+        "files": {
+          "failure": "0d02c728566314a6ed7c7783e65cb13d7ef9e91262f63a7e1299a630550692b9",
+          "action": "b1f0347ca1681b342e32e4800685900f28e919409703251d31665b70b3732d0e",
+          "recheck": "6fadd18d2337f62fa75f2902e4ad8fc233b24e65471f97657c75232256165701"
+        }
+      }
+    ],
+    "sha256": "a91bdd331a13daf0b0cd8524714aa23a30e6f562147419b942edbdb3a4365797"
+  }
+]

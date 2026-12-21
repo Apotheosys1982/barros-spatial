@@ -1,0 +1,1 @@
+A clearly signals the door, and its asymmetrical olive and agave massing brackets the building. Borrow purple flowering plants from B, but avoid its winding entry and C’s extra steps. Preserve a clear accessible line for the camera down the centre and a path around the rear.

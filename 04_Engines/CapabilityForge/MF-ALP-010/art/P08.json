@@ -1,0 +1,19 @@
+{
+  "id": "P08",
+  "src": "art/P08.png",
+  "sha256": "c09c2a5f42aba384a4da4a1faf5b148a838fa883fbb9d78699746c7ec38d7cf1",
+  "assets": {
+    "front": {
+      "file": "art/P08-front.png",
+      "sha256": "80140fa010c77952a9ac52bb93d8e27868cebdf2be81df0008db9f6cefb92388"
+    },
+    "back": {
+      "file": "art/P08-back.png",
+      "sha256": "914cfa3dcfe29e7b85a643a85dce858c8d9d7e218555f8a3d696d83c4f4f41fe"
+    },
+    "right": {
+      "file": "art/P08-right.png",
+      "sha256": "8a3f52eeb85b67964714322394675d3ac2b4fe52f49c45c8f5df67ba0e3d226d"
+    }
+  }
+}

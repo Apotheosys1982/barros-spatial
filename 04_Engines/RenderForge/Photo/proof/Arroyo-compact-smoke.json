@@ -1,0 +1,121 @@
+{
+  "file": "Arroyo-compact.html",
+  "hash": "4bf40cf79ce623fcff5b538f28a06626c9d601795fd01b37ffd07b2537fece42",
+  "chrome": "159.0.8154.108",
+  "bad": [],
+  "poses": [
+    [
+      "street",
+      0
+    ],
+    [
+      "living",
+      0
+    ],
+    [
+      "kitchen",
+      0
+    ],
+    [
+      "bedroom",
+      0
+    ],
+    [
+      "bath",
+      0
+    ],
+    [
+      "porch",
+      0
+    ],
+    [
+      "east",
+      0
+    ],
+    [
+      "rear",
+      0
+    ],
+    [
+      "detail",
+      0
+    ],
+    [
+      "garden",
+      0
+    ],
+    [
+      "listing",
+      0
+    ],
+    [
+      "lawn",
+      0
+    ],
+    [
+      "threshold",
+      0
+    ],
+    [
+      "glass",
+      0
+    ],
+    [
+      "stucco",
+      0
+    ]
+  ],
+  "params": {
+    "length": 9,
+    "terrace": 1.93,
+    "windowWidth": 2.2,
+    "frame": "iron",
+    "sofaOffset": 0
+  },
+  "width": 2.2,
+  "barrier": false,
+  "shell": {
+    "isBox3": true,
+    "min": {
+      "x": -4.502999782562256,
+      "y": -0.4320000112056732,
+      "z": -2.8559999465942383
+    },
+    "max": {
+      "x": 4.55049991607666,
+      "y": 2.7799999713897705,
+      "z": 2.799999952316284
+    }
+  },
+  "glazing": [
+    "iron",
+    "bronze",
+    "glass",
+    "EPDM",
+    "travertine",
+    "linen"
+  ],
+  "mirrors": 1,
+  "probes": [
+    {
+      "invalid": 15,
+      "blocked": 4388,
+      "filtered": 40312,
+      "nonfinite": 0,
+      "edges": 4197,
+      "repaired": 12,
+      "unresolved": 3
+    },
+    {
+      "invalid": 15,
+      "blocked": 4570,
+      "filtered": 40130,
+      "nonfinite": 0,
+      "edges": 4261,
+      "repaired": 12,
+      "unresolved": 3
+    }
+  ],
+  "hdr": 960,
+  "assemblies": 15
+}

@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "laboratory_version": "1.0.0",
+  "node": "ComputeNode-001",
+  "active_work_orders": [
+    {
+      "id": "TS-AF-001",
+      "file": "00_MissionControl/WorkOrders/TS-AF-001.json",
+      "state": "draft"
+    }
+  ],
+  "experiment_registry": "03_Registries/experiments.json",
+  "available_engines": "03_Registries/engines.json",
+  "verified_capabilities": [
+    "browser.chrome-headless",
+    "character.bounded-joint-controls",
+    "character.inspection-studio",
+    "character.intake-native",
+    "character.masked-wardrobe",
+    "character.pose-timeline",
+    "character.seated-retarget-probe",
+    "game.audio",
+    "geometry.obj-inspect",
+    "motion.character-attachment",
+    "motion.fixed-step-player",
+    "motion.input-effects",
+    "motion.multimode-camera",
+    "operations.resume",
+    "render.webgl",
+    "verification.contracts",
+    "world.glb-placement",
+    "world.navigation",
+    "world.profile-diagnostics",
+    "world.runtime",
+    "world.semantic-picking",
+    "world.terrain-atmosphere"
+  ],
+  "pending_operations": [
+    "Mission Control experiential acceptance of the exact RC.2 HTML recorded in 00_MissionControl/Decisions/TS-MF-001-RQ-001-experiential.json",
+    "Mission Control visual acceptance of the provisional WorldShell environment",
+    "Receive and validate the approved TS-AF-001 visual package and written scope when supplied",
+    "Receive and register the authoritative FrontierLab plans when supplied",
+    "Mission Control review of the Mishellxy CharacterForge 0.1.0 candidate",
+    "Mission Control visual acceptance of the private CharacterForge v0.2.0 candidate"
+  ],
+  "blocked_operations": [
+    "TS-AF-001 dependency installation, model download and inference await approval and reference package",
+    "FrontierLab EXP-005 awaits source plan, frozen imagery and a separate work order"
+  ],
+  "dependency_versions": {
+    "python": "3.14.6",
+    "jsonschema": "4.26.0",
+    "ruby": "2.6.10",
+    "psych": "3.1.0",
+    "codex": "0.144.4",
+    "chrome": "158.0.8127.108",
+    "git": "2.50.1 (Apple Git-155)",
+    "node": "22.22.3",
+    "npm": "10.9.8",
+    "mlx": "0.31.2",
+    "worldshell": "0.2.0",
+    "three": "0.187.0",
+    "esbuild": "0.28.2",
+    "playwright-core": "1.65.2",
+    "motionforge": "0.1.0",
+    "motionforge_candidate": "motionforge-v0.1.0-rc.2",
+    "characterforge": "0.2.0"
+  },
+  "last_verified_execution": "09_Verification/receipts/BS-ARCH-001.json",
+  "next_authorized_action": "Review the rebuilt playable residence and BS-ARCH-001 evidence.",
+  "outstanding_approval_requirements": [
+    "TS-AF-001 scope, approved image package and derivative permissions",
+    "Dependency and weight budget, substantive inference, and release by Mission Control"
+  ],
+  "resume_check": "motionforge-v0.1.0-rc2",
+  "last_completed_work_order": {
+    "id": "CF-EXP-002",
+    "file": "00_MissionControl/WorkOrders/CF-EXP-002.json",
+    "state": "passed"
+  }
+}

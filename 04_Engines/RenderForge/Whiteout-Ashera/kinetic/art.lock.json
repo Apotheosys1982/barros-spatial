@@ -1,0 +1,129 @@
+[
+  {
+    "gate": 1,
+    "asset": "whiteout-kinetic-01",
+    "decision": {
+      "brief": "brief.md",
+      "decision": "decision.md",
+      "refinement": "pair.png",
+      "status": "pass"
+    },
+    "files": {
+      "brief": "d539128601d6b7ed0f077ce58d5fe5fb58df8a151730a920fe5533255f0a28c1",
+      "refinement": "71a8cc0b17129d4cca6c90df25cc9e410acedeae278c0e3196d90025e2051102",
+      "decision": "8d29c80fa59535e6aa026608e4956840fc5f952999acb90f33319fb9a29228b0",
+      "candidate/A": "c7e4a0d0c0f12bd80d3aec85c732044065143527a9f82afe8938bb2261967ecf",
+      "candidate/B": "c7e4a0d0c0f12bd80d3aec85c732044065143527a9f82afe8938bb2261967ecf",
+      "candidate/C": "c7e4a0d0c0f12bd80d3aec85c732044065143527a9f82afe8938bb2261967ecf"
+    },
+    "parent": null,
+    "candidates": {
+      "A": [
+        "concepts.png",
+        "top"
+      ],
+      "B": [
+        "concepts.png",
+        "middle"
+      ],
+      "C": [
+        "concepts.png",
+        "bottom"
+      ]
+    },
+    "selected": "A",
+    "reviews": {
+      "color": "color.md",
+      "shape": "shape.md"
+    },
+    "reviewHashes": {
+      "color": "cf9b72ee31ab43d161e3634cae092affa9d0720e775f6831be6a59472ec0b616",
+      "shape": "7c7f05a06ff7ebc2669288815e2f38d15fd7c1cd1d38b2077f109a81328d8e6d"
+    },
+    "corrections": [],
+    "sha256": "c97a7dd61b96d08a842ed4c3e8f5e7524f6b9082ec2aa0763ad1c66e60c50c9c"
+  },
+  {
+    "gate": 2,
+    "asset": "whiteout-kinetic-01",
+    "decision": {
+      "front": "pair.png",
+      "side": "pair.png",
+      "threeQuarter": "pair.png",
+      "closeup": "fracture.png",
+      "construction": "pair.png",
+      "specification": "spec.md",
+      "status": "pass"
+    },
+    "files": {
+      "front": "71a8cc0b17129d4cca6c90df25cc9e410acedeae278c0e3196d90025e2051102",
+      "side": "71a8cc0b17129d4cca6c90df25cc9e410acedeae278c0e3196d90025e2051102",
+      "threeQuarter": "71a8cc0b17129d4cca6c90df25cc9e410acedeae278c0e3196d90025e2051102",
+      "closeup": "80e1d007b24848e3fe3cc39a714aa2b0e32be74560dcf39a461d73153ddf341e",
+      "construction": "71a8cc0b17129d4cca6c90df25cc9e410acedeae278c0e3196d90025e2051102",
+      "specification": "8456b9e2bf8c5d235d4e1caae9a9432e678957d952187feb113e4a100700d0fb"
+    },
+    "parent": "c97a7dd61b96d08a842ed4c3e8f5e7524f6b9082ec2aa0763ad1c66e60c50c9c",
+    "corrections": [],
+    "sha256": "ca1aa9cb9d6d17f031f952afeae95e0fab539c799c37aa6e26164e6a6cff15a5"
+  },
+  {
+    "gate": 3,
+    "asset": "whiteout-kinetic-01",
+    "decision": {
+      "model": "pose.js",
+      "meshCheck": "mesh.json",
+      "comparison": "review.md",
+      "status": "pass"
+    },
+    "files": {
+      "model": "83460f4c483d4b42fc7540c9c76b06fa9b38c041d0a99abf4eacad1cf11aeb3f",
+      "meshCheck": "98fb8660d60f6fdb3bfd6eff44ee90d6968085312d026adbab2ae89157989e63",
+      "comparison": "862b91cb8e9c236fe29d8fd12e6184359f7d47078058221dc6002bdb77aab734"
+    },
+    "parent": "ca1aa9cb9d6d17f031f952afeae95e0fab539c799c37aa6e26164e6a6cff15a5",
+    "corrections": [],
+    "sha256": "5f98c3c63d41ad4e2b81bb1200edc8d33f212f87b1521bf0754058d1fc70113c"
+  },
+  {
+    "gate": 4,
+    "asset": "whiteout-kinetic-01",
+    "decision": {
+      "texture": "pair.webp",
+      "channels": "pose.js",
+      "detailRender": "cell.jpg",
+      "assessment": "review.md",
+      "status": "pass"
+    },
+    "files": {
+      "texture": "85e4fb417bf371ddc874820af756c7a3ab3d2265b11fca01564ef45e236c059c",
+      "channels": "83460f4c483d4b42fc7540c9c76b06fa9b38c041d0a99abf4eacad1cf11aeb3f",
+      "detailRender": "33ce05874fffcdcb5a5f6a44980c3496a66c381172989395b436f8dca537aab9",
+      "assessment": "862b91cb8e9c236fe29d8fd12e6184359f7d47078058221dc6002bdb77aab734"
+    },
+    "parent": "5f98c3c63d41ad4e2b81bb1200edc8d33f212f87b1521bf0754058d1fc70113c",
+    "corrections": [],
+    "sha256": "326e0507847a2aeb650bcaf0590c8a135c32531842badca49d5c43726e6c972a"
+  },
+  {
+    "gate": 5,
+    "asset": "whiteout-kinetic-01",
+    "decision": {
+      "hero": "cell.jpg",
+      "alternate": "pulse.jpg",
+      "comparison": "review.md",
+      "qa": "qa.md",
+      "qaReviewer": "kineticqa",
+      "status": "pass"
+    },
+    "files": {
+      "hero": "33ce05874fffcdcb5a5f6a44980c3496a66c381172989395b436f8dca537aab9",
+      "alternate": "9b962d876068fe1805363ae198feef4e5cb90ef4077b7acfec97d9d66bdfecf4",
+      "comparison": "862b91cb8e9c236fe29d8fd12e6184359f7d47078058221dc6002bdb77aab734",
+      "qa": "0d53e2906e84fe53713a4a0d5eec2f79c8cd148e19ffb01f9d35103958c7e16e"
+    },
+    "parent": "326e0507847a2aeb650bcaf0590c8a135c32531842badca49d5c43726e6c972a",
+    "corrections": [],
+    "sha256": "ae5d181904e10c6fdb05306b247d4e2b4bc6ece069f0db0d5c6ef4d19f3faa5a"
+  }
+]

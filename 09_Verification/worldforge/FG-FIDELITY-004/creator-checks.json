@@ -1,0 +1,31 @@
+{
+  "stats": {
+    "uvErrors": 0,
+    "models": [
+      "Sculta • Apricot planter",
+      "Sculta • Apricot planter",
+      "Sculta • Opal bedside lamp",
+      "Sculta • Opal bedside lamp"
+    ],
+    "materials": [
+      "Ivory architectural concrete",
+      "Warm limestone plaster",
+      "Graphite window frames",
+      "Rift-sawn oak door",
+      "Golden oak",
+      "Ivory linen",
+      "Wool upholstery",
+      "Ivory quartz",
+      "Brushed stainless",
+      "Interior walnut",
+      "Sage ceramic",
+      "Garden loam",
+      "Terrace canvas",
+      "Deck oak",
+      "Limestone pavers"
+    ],
+    "estimatedBaseRGBABytes": 4456448
+  },
+  "errors": [],
+  "passed": true
+}

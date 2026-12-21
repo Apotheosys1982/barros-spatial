@@ -1,0 +1,34 @@
+{
+  "workOrder": "MeshForgeLocalDeployment V0.1",
+  "production": "ALPINE • Descent — Supernova",
+  "scope": "Local development only",
+  "primary": {
+    "url": "https://github.com/bahaehmimdi/stable-fast-3d-mlx",
+    "commit": "ac426cda2f50f5b31ed3818670ee2d426decee22",
+    "license": "Stability AI Community License",
+    "model": "https://huggingface.co/stabilityai/stable-fast-3d",
+    "revision": "f0c9a8ffd62cb1bbc8a7a53c9f87a0be1b6be778",
+    "file": "model.safetensors",
+    "sha256": "a3416e1cf654e7d4f5e75f116cec2c3f0a14501a77d30c2f6068bbda178de388",
+    "bytes": 4024289892,
+    "status": "Code installed. HTTP 401 for gated checkpoint. Inference and memory unmeasured."
+  },
+  "fallback": {
+    "url": "https://github.com/VAST-AI-Research/TripoSR",
+    "commit": "107cefdc244c39106fa830359024f6a2f1c78871",
+    "license": "MIT",
+    "model": "https://huggingface.co/stabilityai/TripoSR",
+    "revision": "5b521936b01fbe1890f6f9baed0254ab6351c04a",
+    "checksums": "fallback.sha256",
+    "status": "Local CPU textured single-view inference tested on the operator crops. Unqualified for final art."
+  },
+  "inspector": {
+    "package": "mcp-for-blender==2.6.7",
+    "license": "GPL-3.0-or-later",
+    "entry": "blender-meshforge",
+    "scope": "Local read-only inspection of named scenes in isolated Blender 4.5.18 LTS"
+  },
+  "runtime": "Original ALPINE RenderForge adapter and motion code with a separate test launcher and save namespace",
+  "art": "Pending independent review and operator acceptance",
+  "productionPromotion": false
+}

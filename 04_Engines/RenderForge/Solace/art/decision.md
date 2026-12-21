@@ -1,0 +1,1 @@
+A gives a distinct quiet profile with a single inexpensive roof volume. Preserve the rhythm of circular openwork against perpendicular cedar fins and the living window as the principal opening. B would demand a different roof and conceal the link from the soffit to the interior. C gains a dramatic skyline at the cost of complicated glazing and extra exposed joints.

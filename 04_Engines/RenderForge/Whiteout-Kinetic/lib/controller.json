@@ -1,0 +1,29 @@
+{
+  "version": "0.1.0",
+  "spawn": {"position": [6.0, 0, 9.0], "yawDegrees": 34, "pitchDegrees": -5},
+  "simulation": {"hz": 120, "maxFrameSeconds": 0.1},
+  "body": {
+    "radius": 0.30, "height": 1.82, "crouchHeight": 1.16, "stanceRate": 3.6,
+    "eyeHeight": 1.68, "crouchEyeHeight": 1.02,
+    "walkSpeed": 4.5, "sprintSpeed": 7.2, "crouchSpeed": 2.15,
+    "acceleration": 14, "deceleration": 20, "airControl": 0.30,
+    "gravity": 17.8, "jumpSpeed": 5.65, "terminalSpeed": 32,
+    "maxSlopeDegrees": 46, "stepHeight": 0.32, "groundSnap": 0.19,
+    "edgeInset": 0.50, "ceilingSkin": 0.001
+  },
+  "look": {"sensitivity": 0.0025, "pitchLimitDegrees": 85, "fov": 68, "sprintFov": 74},
+  "effects": {
+    "intensity": 0.58, "walkingBob": 0.034, "runningBob": 0.061, "sway": 0.028, "rollDegrees": 1.2,
+    "walkStride": 1.55, "sprintStride": 2.15, "crouchStride": 1.22,
+    "landingCompression": 0.115, "recovery": 12, "sprintFovEnabled": true
+  },
+  "thirdPerson": {"distance": 4.8, "shoulder": 0.48, "targetHeight": 1.38, "smoothing": 11, "obstructionRadius": 0.21},
+  "flight": {"speed": 10, "minSpeed": 2, "maxSpeed": 55, "boost": 2.2, "acceleration": 23, "deceleration": 18},
+  "transitionSeconds": 0.34,
+  "audio": {"muted": true, "volume": 0.34},
+  "bindings": {
+    "forward": ["KeyW", "ArrowUp"], "back": ["KeyS", "ArrowDown"], "left": ["KeyA", "ArrowLeft"], "right": ["KeyD", "ArrowRight"],
+    "sprint": ["ShiftLeft", "ShiftRight"], "jump": ["Space"], "crouch": ["ControlLeft", "ControlRight"],
+    "cycle": ["KeyV"], "flight": ["KeyF"], "diagnostics": ["Tab"], "escape": ["Escape"], "reset": ["KeyR"], "select": ["KeyE"]
+  }
+}

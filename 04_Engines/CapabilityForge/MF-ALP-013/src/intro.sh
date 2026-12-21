@@ -1,0 +1,2 @@
+set -eu
+ffmpeg -loglevel error -y -i proof/ALPINE-Versus.mp4 -filter_complex "[0:v]trim=0:4,setpts=PTS-STARTPTS[a];[0:v]trim=10.6:13.4,setpts=(PTS-STARTPTS)*1.5[b];[0:v]trim=21.9:24.4,setpts=(PTS-STARTPTS)*1.5[c];[0:v]trim=32.95:35.7,setpts=PTS-STARTPTS[d];[a][b][c][d]concat=n=4:v=1:a=0,fps=30,fade=in:d=0.3,fade=out:st=14.35:d=0.35[v]" -map '[v]' -an -c:v libx264 -crf 23 -maxrate 5M -bufsize 8M -preset fast -threads 2 -pix_fmt yuv420p -movflags +faststart web/descent.mp4

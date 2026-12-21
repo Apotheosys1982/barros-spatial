@@ -1,0 +1,21 @@
+{
+  "id":"BF-QUAL-001",
+  "engine":"CapabilityForge",
+  "name":"BlenderForge",
+  "version":"0.1.0",
+  "production":false,
+  "role":"Offline asset preparation candidate",
+  "tool":"Blender 4.5.18 arm64",
+  "entry":"./blend.sh recipes/qualify.py OUTPUT_DIRECTORY FIXTURE",
+  "requires":"Create OUTPUT_DIRECTORY first. Inputs are named base/FIXTURE.glb. Rerun comparisons when topology, units, glTF samplers or tool versions change.",
+  "outputs":["FIXTURE.blend","FIXTURE.glb","FIXTURE.json"],
+  "recipes":[
+    {"fixture":"sofa","name":"CreateSculpturalFurniture","scope":"Aether 14-panel frame in original part order. Rebuild and join four finishes.","decision":"candidate for offline export","evidence":"proof/sofa-front.jpg"},
+    {"fixture":"cat","name":"GenerateSkeletalAnimation","scope":"Frontier silver tabby named node hierarchy at 30 Hz. One walk, rigid weights.","decision":"preview only, omits procedural tail and torso","evidence":"proof/tabby-motion.json"},
+    {"fixture":"quilt","name":"SimulateResidentialTextiles","scope":"Arroyo six-piece pre-shaped quilt in original order. Fixed local mattress and 10 solver frames.","decision":"drape study only","evidence":"trial/quilt.json"},
+    {"fixture":"house","name":"BatchCottageModule","scope":"One static Lanternwood module with uniform nearest magnification sampler and ten materials.","decision":"portable interchange only, retain native instancing","evidence":"proof/house-front.jpg"}
+  ],
+  "deferred":["ReconstructAnimalCharacter","BakeOptimizedMaterials","GenerateDirectionalSprites","CaptureDepthAwareEnvironment"],
+  "evidence":"proof/summary.json",
+  "rollback":"Keep existing authoring and runtime routes. No game imports this folder."
+}

@@ -1,0 +1,150 @@
+ M ../../03_Registries/capabilities.json
+ M ../../03_Registries/engines.json
+ M ../../03_Registries/projects.json
+ M ../MotionForge/collision.js
+ M ../MotionForge/input.js
+ M ../MotionForge/player.js
+ M README.md
+ M dist/index.html
+ M index.template.html
+ M package.json
+ M scenes/frontier-ground.json
+ M src/assets.js
+ M src/atmosphere.js
+ M src/config.js
+ M src/interaction.js
+ M src/lighting.js
+ M src/main.js
+ M src/navigation.js
+ M src/style.css
+ M src/terrain.js
+ M src/vegetation.js
+ M src/world.js
+ M tools/motion-benchmark.mjs
+ M tools/motion-qa.mjs
+ M tools/motion-regression.mjs
+ M tools/qualify.mjs
+ M tools/spatial-checks.mjs
+ M tools/substrate.mjs
+ M ../../12_BlackBox/events.jsonl
+ M ../../12_BlackBox/state.json
+?? ../../00_MissionControl/WorkOrders/LF-AI-003.json
+?? ../../00_MissionControl/WorkOrders/LF-INIT-001.json
+?? ../GameAudioForge/
+?? ../LightForge/
+?? ../MotionForge/cat-traversal.js
+?? ../MotionForge/swim-stroke.js
+?? ../MotionForge/waterline.js
+?? fixtures/survey-scene.json
+?? launcher/
+?? src/bird-player.js
+?? src/cabin.js
+?? src/cat-behavior.js
+?? src/cat-camera-clearance.js
+?? src/cat-chase.js
+?? src/cat-park.js
+?? src/cat-rig.js
+?? src/cat-yarn.js
+?? src/chute-collision.js
+?? src/confetti.js
+?? src/critter-escape.js
+?? src/critters-habitat.js
+?? src/feline-face.js
+?? src/ground-critter.js
+?? src/house-detail.js
+?? src/house-interior.js
+?? src/house-layout.js
+?? src/hunter-waypoints.js
+?? src/park-sand.js
+?? src/park-tower.js
+?? src/pause-menu.js
+?? src/pool-site.js
+?? src/pool-stunts.js
+?? src/pool-water.js
+?? src/pool.js
+?? src/roof-garden.js
+?? src/silver-tabby.js
+?? src/spiral-stair.js
+?? src/tag-hud.js
+?? src/tag-score.js
+?? src/title-camera.js
+?? src/title-cats.js
+?? src/title-screen.js
+?? src/versus.js
+?? src/weather.js
+?? src/wildlife.js
+?? tools/audio-perf.mjs
+?? tools/cabin-and-stunts-qa.mjs
+?? tools/cabin-qa.mjs
+?? tools/cabin-traversal.mjs
+?? tools/cat-behavior-checks.mjs
+?? tools/cat-idle-qa.mjs
+?? tools/cat-qa.mjs
+?? tools/cat-v3-qa.mjs
+?? tools/chase-camera-qa.mjs
+?? tools/climb-and-ramp-checks.mjs
+?? tools/console-hud-qa.mjs
+?? tools/current-game-record.mjs
+?? tools/export-frontier-cat.mjs
+?? tools/game-audio-qa.mjs
+?? tools/game-modes-qa.mjs
+?? tools/house-and-ride-checks.mjs
+?? tools/house-renovation-qa.mjs
+?? tools/hunter-waypoints-qa.mjs
+?? tools/lifelike-cat-qa.mjs
+?? tools/park-checks.mjs
+?? tools/pool-upgrade-qa.mjs
+?? tools/pounce-qa.mjs
+?? tools/residence-review-view.js
+?? tools/residence-review.mjs
+?? tools/ride-surface-checks.mjs
+?? tools/tag-score-checks.mjs
+?? tools/title-drone-qa.mjs
+?? tools/title-qa.mjs
+?? tools/tower-qa.mjs
+?? tools/versus-checks.mjs
+?? tools/wildwood-browser.mjs
+?? tools/wildwood-checks.mjs
+?? tools/yard-qa.mjs
+?? ../../06_ReferenceLibrary/LightForge/
+?? ../../07_AssetLibrary/FrontierCat/
+?? ../../08_EngineeringKnowledge/LightForge/
+?? ../../09_Verification/receipts/BS-ARCH-001.json
+?? ../../09_Verification/receipts/LF-AI-003.json
+?? ../../09_Verification/receipts/LF-INIT-001.json
+?? ../../09_Verification/receipts/frontier-house-renovation.json
+?? ../../09_Verification/receipts/frontier-ride-seams.json
+?? ../../09_Verification/receipts/frontier-spiral-stair.json
+?? ../../09_Verification/receipts/frontier-swim-stroke.json
+?? ../../09_Verification/receipts/frontier-title-waterline.json
+?? ../../09_Verification/receipts/game-audio-001.json
+?? ../../09_Verification/worldforge/BS-ARCH-001/
+?? ../../09_Verification/worldforge/cabin-access/
+?? ../../09_Verification/worldforge/cabin-and-stunts/
+?? ../../09_Verification/worldforge/cabin/
+?? ../../09_Verification/worldforge/cat-physics/
+?? ../../09_Verification/worldforge/cat-v3/
+?? ../../09_Verification/worldforge/cat/
+?? ../../09_Verification/worldforge/console-hud/
+?? ../../09_Verification/worldforge/game-audio/
+?? ../../09_Verification/worldforge/game-modes/
+?? ../../09_Verification/worldforge/house-renovation/
+?? ../../09_Verification/worldforge/hunt/
+?? ../../09_Verification/worldforge/hunter-waypoints/
+?? ../../09_Verification/worldforge/modern-house/
+?? ../../09_Verification/worldforge/pool-upgrade/
+?? ../../09_Verification/worldforge/pool-waterline/
+?? ../../09_Verification/worldforge/ride-seams/
+?? ../../09_Verification/worldforge/spiral-stair/
+?? ../../09_Verification/worldforge/swim-stroke/
+?? ../../09_Verification/worldforge/title-drone/
+?? ../../09_Verification/worldforge/title-waterline/
+?? ../../09_Verification/worldforge/tower-course/
+?? ../../09_Verification/worldforge/wildwood-refuges/
+?? ../../09_Verification/worldforge/wildwood/
+?? ../../09_Verification/worldforge/yard/
+?? ../../10_Releases/BS-ARCH-001-baseline/
+?? ../../10_Releases/FG-RES-003/
+?? ../../10_Releases/LF-AI-003/
+?? ../../10_Releases/LF-INIT-001/
+?? ../../10_Releases/frontier-before-GAME-AUDIO-001.html

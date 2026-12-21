@@ -1,0 +1,17 @@
+Latest authorized order: MF-ALP-007 • ALPINE / Freestyle Cinema continues MF-ALP-006
+Inspect the latest playable at /Users/johnbarros/Documents/Codex/2026-12-06/exactly-we-don-t-need-to/BARROS-Spatial/04_Engines/CapabilityForge/MF-ALP-007/lab/ALPINE.html
+MF07.01 Preserve Switchback Ridge and recover test race commands | ALPINE Implemented Verified | archive/Switchback-006.zip archive/Recovered-006.json BLACKBOX.json
+MF07.02 Pressure, shoulder and hip posture, rig and semantic grab targets | ALPINE Implemented Verified | lab/proof/ik.json lab/proof/skin.json lab/proof/park.json lab/proof/contact.json lab/proof/palm.json lab/proof/roll.json
+MF07.03 Six cameras with two live choices, independent replay and 720 highlight | ALPINE Implemented Verified | lab/proof/framing.json lab/proof/cut.json proof/ALPINE-Cinema.mp4
+MF07.04 Extract deterministic recording, ghost, seeking, scoring, import and export | ALPINE Implemented Verified | lab/proof/ghost.json lab/proof/reuse.json lab/proof/playback.json lab/proof/modes.json
+MF07.05 Terrain variation, tree tiers, station and trail identities | ALPINE Implemented Verified | lab/proof/forest.json lab/proof/modes.json lab/proof/trail-basin.jpg lab/proof/trail-park.jpg
+MF07.06 Adaptive score, ambient wind, contact, carving, powder and landing | ALPINE Implemented Verified | proof/media.json ../../GameAudioForge/Alpine/README.md proof/ALPINE-Cinema-Phone.mp4
+MF07.07 Desktop and touch controls, independent regression and endurance test | ALPINE Implemented Verified | lab/proof/browser.json lab/proof/run-1280-900.json lab/proof/host-900.jsonl BLACKBOX.json README.md
+MF07.08 Artistic acceptance | Operator Partial Pending | lab/proof/hero.jpg proof/ALPINE-Cinema.mp4
+Outstanding
+1
+MF07.08 Partial Pending Review the shoulder correction and continuity in MF-ALP-008 Operator reported sleeve pinch in close shots
+Missing or stale
+0
+Artistic authority requires an explicit operator decision. Measurements cannot provide it.
+ALERT. Review these items before reporting. Repeat with --review 2e57d6314f7b0609f512f95322d88e32115ba1875a1c620150bec9d9f5c25298

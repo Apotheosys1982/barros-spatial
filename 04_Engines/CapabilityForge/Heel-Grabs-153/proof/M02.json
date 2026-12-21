@@ -1,0 +1,12 @@
+{
+  "task_id": "01a296d5-8a54-7206-a991-a398ada59fa8",
+  "task_type": "image_to_model",
+  "status": "success",
+  "model_version": "v3.5-20261108",
+  "model_ids": [
+    "01a296d7-3cef-7302-a4a6-9fe9112b17e9"
+  ],
+  "create_time": "2026-12-21T04:21:47.141Z",
+  "finish_time": "2026-12-21T04:23:37.968Z",
+  "update_time": "2026-12-21T04:23:37.968Z"
+}

@@ -1,0 +1,1 @@
+Use A. Independent critiques agree on the square and sphere shapes. Retain graphite edges from B. The disc loses its profile and the infinity sign would misrepresent the counter. Yellow from C competes with station trim. Keep a broad amber surface and a blue sphere with an ivory arc. The transparent pair and fracture are ImageGen masters. Prompts are adjacent.

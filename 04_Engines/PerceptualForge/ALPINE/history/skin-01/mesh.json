@@ -1,0 +1,36 @@
+{
+  "sourceVertices": 19548,
+  "polygons": 12914,
+  "sections": {
+    "Deck": 0,
+    "LeftBoot": 7722,
+    "RightBoot": 9096,
+    "LeftHip": 10470,
+    "LeftShoulder": 11220,
+    "RightHip": 12630,
+    "RightShoulder": 13380,
+    "Shell": 14790,
+    "Helmet": 16592
+  },
+  "materials": [
+    "Tangerine",
+    "Sunlit",
+    "Burnt",
+    "Cobalt",
+    "Azure",
+    "Ink",
+    "Storm",
+    "Turquoise",
+    "DeepTeal",
+    "Graphite",
+    "Rubber",
+    "Metal",
+    "Lens",
+    "Shell",
+    "Ice",
+    "Piping"
+  ],
+  "bones": 24,
+  "minWeightSum": 1,
+  "maxWeightSum": 1
+}

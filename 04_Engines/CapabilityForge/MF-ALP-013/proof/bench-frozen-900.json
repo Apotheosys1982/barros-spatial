@@ -1,0 +1,31 @@
+{
+  "before": [
+    "Now drawing from 'Battery Power'\n -InternalBattery-0 (id=22610019)\t69%; discharging; 8:03 remaining present: true\n",
+    "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\n"
+  ],
+  "data": {
+    "viewport": [
+      960,
+      720
+    ],
+    "duration": 900.014,
+    "counter": {
+      "male": 53893
+    },
+    "mem": 342000000,
+    "frames": 53893,
+    "fps": 59.88017964165002,
+    "ms": [
+      16.699999999953434,
+      16.70000000006985,
+      16.800000000046566
+    ],
+    "over33": 31,
+    "load": 698.0999999642372,
+    "ticks": 3932
+  },
+  "after": [
+    "Now drawing from 'Battery Power'\n -InternalBattery-0 (id=22610019)\t66%; discharging; 6:58 remaining present: true\n",
+    "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\n"
+  ]
+}

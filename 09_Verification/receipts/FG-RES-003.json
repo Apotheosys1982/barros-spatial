@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-16T19:41:40.246071+00:00",
+  "work_order_id": "FG-RES-003",
+  "operation": "Rooftop recreation and residential clearance upgrade",
+  "method": "Functional fixture proxies, controller routes, swept mesh tests, Chrome offline playback and recorded audio",
+  "input_references": [
+    "10_Releases/FG-RES-003/before.html"
+  ],
+  "artifacts": [
+    "09_Verification/worldforge/FG-RES-003/Review.md",
+    "09_Verification/worldforge/FG-RES-003/ride.mp4",
+    "09_Verification/worldforge/FG-RES-003/garden/garden.mp4",
+    "09_Verification/worldforge/FG-RES-003/interior/walkthrough.mp4",
+    "09_Verification/worldforge/FG-RES-003/changes.json",
+    "09_Verification/worldforge/FG-RES-003/rides.json",
+    "09_Verification/worldforge/FG-RES-003/motion.json",
+    "09_Verification/worldforge/FG-RES-003/tube.json",
+    "09_Verification/worldforge/FG-RES-003/interior/placement.json",
+    "09_Verification/worldforge/FG-RES-003/modes/browser.json",
+    "09_Verification/worldforge/FG-RES-003/house/browser.json",
+    "10_Releases/FG-RES-003/source.tgz",
+    "04_Engines/WorldForge/dist/index.html"
+  ],
+  "observed_results": [
+    "10 consecutive tube runs passed",
+    "21 fixture proxies and 14 sampled swings checked",
+    "60 FPS rooftop sample"
+  ],
+  "errors": [
+    "Hidden prompt in repeat test",
+    "Legacy front door test position",
+    "Repositioned faucet beyond reach"
+  ],
+  "corrective_actions": [
+    "Check prompt visibility",
+    "Use current facade location",
+    "Recalibrate faucet reach"
+  ],
+  "next_authorized_action": "Frontier Ground active. Review Seaglass garden and residential changes. LightForge suspended.",
+  "work_order_revision": "1.0.0",
+  "environment": "Chrome Apple Metal",
+  "checks": [
+    "Offline",
+    "Route",
+    "Swim",
+    "Reset",
+    "Fixture clearances",
+    "Gameplay regressions"
+  ],
+  "status": "passed"
+}

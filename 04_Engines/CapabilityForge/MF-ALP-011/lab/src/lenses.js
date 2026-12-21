@@ -1,0 +1,36 @@
+// Camera choices have no route or input authority. World units are metres.
+export function frame(cam,q,opt,a,dist,arrive,tilt,back,rampAir,rise){
+ const h=q.height,wide=cam.aspect,portrait=Math.max(1,.95/wide)
+ const lens=back||opt.inspector?'chase':opt.lens
+ const near=+opt.distance||1
+ const speed=opt.steady?0:Math.min(1,q.v/24)
+ let fov=49
+ function aim(x,y,z,degrees,focus=.78,offset=0){
+  const k=portrait
+  cam.position.set(x*k+offset,h+focus+(y-focus)*k,z*k)
+  cam.lookAt(offset,h+focus,0)
+  fov=degrees
+ }
+ if(lens==='hero'){
+  // Long lens, near the board plane. The loaded athlete stays inside the frame.
+  aim(5.32,1.59-1.04*Math.min(1,h/2),4.45,22,.69)
+ }else if(lens==='aerial'){
+  aim(3.43,3.22,2.19,35,.66)
+ }else if(lens==='reveal'){
+  aim(-3.3,9.8,12,63,3.3)
+ }else if(lens==='duel'){
+  const g=opt.ghost,dx=g?g.x-q.x:0,d=g?Math.hypot(dx,g.s-q.s):0
+  const shift=g?dx*.5*Math.max(0,1-d/23):0
+  aim(0,3.1+.32*Math.min(d,10),5+1.14*Math.min(d,10),56,1.35,shift)
+ }else if(lens==='low'){
+  const z=4.07*near
+  aim(-Math.sin(a)*z-.44,1.36,Math.cos(a)*z,50+speed*3,.87)
+ }else{
+  const r=back?dist:dist*near
+  cam.position.set(-Math.sin(a)*r,(back?2.87:2.27+.94*(near-1))+h*(rampAir?.8:.49)-.11*rise,(back?-1:1)*Math.cos(a)*r)
+  cam.rotation.order='YXZ'
+  cam.rotation.set((back?-.371:-.236)+(wide<.75?.06:0)+h*.016+tilt*.088+arrive*.058,back?Math.PI:-a-arrive*.159,0)
+  if(!back&&!opt.inspector)fov+=2.5*speed
+ }
+ if(cam.fov!==fov){cam.fov=fov;cam.updateProjectionMatrix()}
+}

@@ -1,0 +1,19 @@
+{
+  "url": "https://barros-whiteout.netlify.app",
+  "deploy": "6b2571a4cf15f248a6326c92",
+  "sameGame": true,
+  "assets": [
+    "manifest.webmanifest",
+    "mark-180.png",
+    "mark-192.png",
+    "mark-512.png"
+  ],
+  "viewport": "844x390 emulated",
+  "state": {
+    "mode": "play",
+    "fullscreen": true,
+    "lost": false,
+    "objective": -1
+  },
+  "errors": []
+}

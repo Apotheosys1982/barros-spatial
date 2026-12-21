@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Ash",
+    "id": "ash",
+    "headY": 0.18592232362323002,
+    "footY": -0.345,
+    "surface": -0.11
+  },
+  {
+    "name": "Rusty",
+    "id": "rusty",
+    "headY": 0.1376204744333267,
+    "footY": -0.345,
+    "surface": -0.11
+  }
+]

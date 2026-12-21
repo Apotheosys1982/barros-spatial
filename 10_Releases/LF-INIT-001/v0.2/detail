@@ -1,0 +1,9 @@
+ float stain=noise(uv*vec2(4.,.57))+patina*.33+grain*.24;
+ base*=.78+.29*grain+.16*patina;
+ if(m>0.5&&m<3.5)base=mix(base,vec3(.22,.09,.033),smoothstep(1.,1.34,stain)*.81);
+ if(m<.5){
+ float wet=smoothstep(.57,.85,noise(uv*.86)+grain*.18);
+ base*=1.-wet*.47;
+ base+=vec3(.4,.33,.19)*wet*pow(1.-abs(V.y),2.);
+ }
+ base*=1.-.26*(1.-smoothstep(.0,.025,abs(noise(uv*2.+patina*.15)-.5)))*smoothstep(.6,.9,patina);

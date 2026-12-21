@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "asset": "Zenith-glazing-01",
+  "selected": "B",
+  "candidates": {
+    "A": [
+      "design/envelope/candidates.png",
+      "row 1 col A"
+    ],
+    "B": [
+      "design/envelope/candidates.png",
+      "row 1 col B"
+    ],
+    "C": [
+      "design/envelope/candidates.png",
+      "row 1 col C"
+    ]
+  },
+  "reviews": {
+    "peer": "design/envelope/review.md",
+    "coordinator": "design/envelope/selection.md"
+  },
+  "gates": [
+    {
+      "status": "pass",
+      "brief": "design/envelope/candidates.txt",
+      "refinement": "design/envelope/refined.png",
+      "decision": "design/envelope/selection.md"
+    },
+    {
+      "status": "pass",
+      "front": "design/envelope/refined.png",
+      "side": "design/envelope/refined.png",
+      "threeQuarter": "design/envelope/refined.png",
+      "closeup": "design/envelope/refined.png",
+      "construction": "design/envelope/refined.png",
+      "specification": "design/envelope/spec.md"
+    },
+    {
+      "status": "pass",
+      "model": "envelope.js",
+      "meshCheck": "evidence/mesh.json",
+      "comparison": "standalone.md"
+    },
+    {
+      "status": "pass",
+      "texture": "textures/study.png",
+      "channels": "evidence/mesh.json",
+      "detailRender": "evidence/glazing-2.jpg",
+      "assessment": "standalone.md"
+    },
+    {
+      "status": "pass",
+      "hero": "evidence/glazing-0.jpg",
+      "alternate": "evidence/glazing-1.jpg",
+      "comparison": "standalone.md",
+      "qa": "design/envelope/qa.md",
+      "qaReviewer": "library"
+    },
+    {
+      "status": "pending",
+      "playable": "Aether.html",
+      "room": "evidence/key9.jpg",
+      "performance": "evidence/route.json",
+      "assessment": "REPORT.md",
+      "operatorApproval": "operator.md"
+    }
+  ]
+}

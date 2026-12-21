@@ -1,0 +1,24 @@
+# Production selections and reference register
+
+The parent capabilities register and CapabilityForge/EI/registry.json remain historical records. This production uses its own lockfile. A name in the investigation list does not imply installation or license clearance.
+
+* [Samara](https://www.samara.com/adus/), [SnapADU](https://snapadu.com/projects/semi-custom-one-bedroom-adu-for-dad-in-san-diego/) and the [Modern Palm Blend](https://finecraftsmanshipinc.com/500sqft-modern-palm-blend-style) served as scale and typology benchmarks. Interior composition uses the operator's earlier lounge and furniture studies as qualitative reference. Independent design authority comes from the three original, selected concept studies. No external image assets were needed.
+* [Three.js](https://github.com/mrdoob/three.js) 0.187.0, MIT, is the shipped renderer. THREE-LICENSE.txt is also embedded. The [clearcoat example](https://threejs.org/examples/webgl_materials_physical_clearcoat.html) and [Khronos material test collection](https://github.com/KhronosGroup/glTF-Sample-Assets) are optics and interchange reference points, not sources of scene assets. Our empirical controls are a Three teapot and instanced geometry under matched lighting. See reference/calibration-* for the shadow comparison and reference/README.md for licensing and material translation. The pre-existing RenderForge renderer, native tracer and SurfaceInk authoring methods were adapted in place within this edition. No game asset is used as a quantitative standard.
+* [Mitsuba 3](https://github.com/mitsuba-renderer/mitsuba3) 3.9.1, BSD-3-Clause, qualified as a local offline comparator on ARM CPU. The isolated test used the pins in reference/req.txt and the production scene. The renderer and Python dependencies are excluded from playback and distribution. The bootstrap can restore them. See reference/snapshot.json and rechecked.json. Independent transport revealed failure modes hidden by using the bake twice.
+* [FFmpeg](https://ffmpeg.org/) with libx264 and FFprobe are local production tools. They are not bundled. The existing esbuild and Playwright Core pins are development-only. No paid services, remote geometry upload or local large model installation.
+
+## Shortlist screened for this property
+
+These are decision notes and links to the engineering sources. The following alternatives have not passed a production test or redistribution review for Solace and are not included.
+
+| Candidates | Decision and trigger to reconsider |
+|---|---|
+| [Blender](https://www.blender.org/), [Sculta](https://github.com/wrong-nebula/sculta), [Open3D](https://github.com/isl-org/Open3D), [CGAL](https://github.com/CGAL/cgal) | The custom editable builders retained the major silhouettes and tested assemblies. Evaluate cloth tooling first if a subsequent brief requires close bedding inspection. No second DCC or boolean kernel was needed. |
+| [glTF](https://github.com/KhronosGroup/glTF), [OpenUSD](https://github.com/PixarAnimationStudios/OpenUSD), [MaterialX](https://github.com/AcademySoftwareFoundation/MaterialX) | Retain typed streams and explicit material descriptors for the two local targets. Use a standards exporter when another authoring application must round-trip the assets. Current streams are local formats. |
+| [Material Maker](https://github.com/RodZill4/material-maker), [OpenImageIO](https://github.com/AcademySoftwareFoundation/OpenImageIO), [OpenCV](https://github.com/opencv/opencv) | Existing authored maps, browser unpacking, Pillow and NumPy meet the channel and difference tests. Revisit for EXR or alignment workflows. |
+| [meshoptimizer](https://github.com/zeux/meshoptimizer), [KTX2 tools](https://github.com/KhronosGroup/KTX-Software), [Basis](https://github.com/BinomialLLC/basis_universal) | The measured route clears 30 FPS. Keep original detail, channel packing, mips and instancing for this bounded lot. Test thin bronze normals and tile roughness for compression errors before mobile deployment. |
+| [xatlas](https://github.com/jpcy/xatlas), [Embree](https://github.com/RenderKit/embree) | The tracer uses a dense directional volume and native BVH. Consider per-surface charts for small occluders if adding rooms. A single complete bake takes about two minutes. |
+| [COLMAP](https://github.com/colmap/colmap), [TRELLIS.2](https://github.com/microsoft/TRELLIS.2) | No calibrated multi-view property photography or authorized remote compute. No generative reconstruction dependency. |
+| [Three WebGPU and TSL](https://threejs.org/docs/pages/WebGPURenderer.html) | No translation of the GLSL probe hooks was necessary. Direct Chrome WebGL2 meets the minimum on this Mac. WebGPU remains unbenchmarked. No LYGIA code used. |
+
+Observation and inference are separate. The benchmark set focuses on house design, product detail, planting and light transport. There is no new audited AAA game benchmark or evidence for an equivalence claim.

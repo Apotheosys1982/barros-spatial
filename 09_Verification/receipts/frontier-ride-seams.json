@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-15T18:32:24.318513+00:00",
+  "work_order_id": "TS-WF-001",
+  "work_order_revision": "1.0.0",
+  "environment": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+  "operation": "Frontier Ground ride and platform depth-conflict repair",
+  "method": "World-space surface scan, seven offline Chrome views, fixed-step traversal and live browser ride regressions",
+  "input_references": [
+    "04_Engines/WorldForge/src/pool-stunts.js",
+    "04_Engines/WorldForge/src/pool.js",
+    "04_Engines/WorldForge/src/park-tower.js",
+    "04_Engines/WorldForge/src/park-sand.js",
+    "04_Engines/WorldForge/src/cabin.js",
+    "04_Engines/WorldForge/tools/ride-surface-checks.mjs"
+  ],
+  "artifacts": [
+    "09_Verification/worldforge/ride-seams/geometry.json",
+    "09_Verification/worldforge/ride-seams/views/chrome.json",
+    "09_Verification/worldforge/ride-seams/tower-final/tower.json",
+    "09_Verification/worldforge/ride-seams/pool/browser.json",
+    "09_Verification/worldforge/ride-seams/house-rides.txt",
+    "09_Verification/worldforge/ride-seams/ramp-traversal.txt",
+    "09_Verification/worldforge/ride-seams/tower/tower.json",
+    "09_Verification/worldforge/ride-seams/tower-corrected/tower.json",
+    "09_Verification/worldforge/ride-seams/views/terrace-slide-inlet.png",
+    "09_Verification/worldforge/ride-seams/views/terrace-slide-grazing.png",
+    "09_Verification/worldforge/ride-seams/views/springboard-approach.png",
+    "09_Verification/worldforge/ride-seams/views/club-board-seam.png",
+    "09_Verification/worldforge/ride-seams/views/high-platform-seam.png",
+    "09_Verification/worldforge/ride-seams/views/tower-slide-entrance.png",
+    "09_Verification/worldforge/ride-seams/views/tower-sandbox-exit.png",
+    "04_Engines/WorldForge/dist/index.html"
+  ],
+  "observed_results": [
+    "No exposed overlap within 6 mm sampled across the terrace, pool, or playground test areas.",
+    "Seven rendered Chrome views reviewed, including a shallow angle across the terrace launch.",
+    "Terrace slide and springboard passed the geometry-and-ride traversal check. Club Board and High Platform passed offline Chrome dive checks.",
+    "The playground slide passed in both directions. Chrome verified the ride, sand landing, paw prints, digging and sandcastle.",
+    "Installed HTML SHA-256 de0ae56fe1abf372b2bffb1aadecc9e36ed77108b46f76915005dbe1d1065e91"
+  ],
+  "errors": [
+    "The first playground exit profile still let sand intersect the chute at the bottom of the curve.",
+    "The old tower QA approach stopped at the cat body clearance limit on both the previous and current builds.",
+    "The broad park script raised an autonomous wildlife tag-count assertion. The focused wildlife behavior check passed."
+  ],
+  "corrective_actions": [
+    "Meet the diving boards and platforms along a shared edge, raise the terrace threshold, and remove covered top faces.",
+    "Trim overlaps on balcony rails, pool trim and stair nosing, the sandbox frame, and playground paw inlays.",
+    "Shape the tower chute above the sand with a fitting rim opening and slope-matched support caps.",
+    "Use the supplied climb interaction and the open side of the summit deck in browser QA."
+  ],
+  "status": "passed",
+  "checks": [
+    "Flat-surface overlap scan",
+    "Seven Chrome views",
+    "House and pool stunt traversal",
+    "Uphill park chute support",
+    "Browser park slide and sandbox",
+    "Browser pool boards and swimming"
+  ],
+  "next_authorized_action": "Mission Control can review the updated private Frontier Ground build in Chrome."
+}

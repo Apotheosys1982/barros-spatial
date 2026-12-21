@@ -1,0 +1,4 @@
+interface:
+  display_name: "BARROS · RenderForge"
+  short_description: "Integrate a WebGL rider, environment and replay into a BARROS "
+  default_prompt: "Use $barros-v1-render to review the current work and apply the verified RenderForge procedure."

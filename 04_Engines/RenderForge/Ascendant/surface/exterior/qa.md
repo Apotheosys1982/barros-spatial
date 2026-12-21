@@ -1,0 +1,10 @@
+# Independent pavilion review • interior artist
+
+Compared the twilight angle, rear elevation and rail study in refined.png with two iterations of studio8.js output. The studio excludes the interior fitout, terrain and floor pad.
+
+* First review. The petrol skin, narrow meridional seams and telescope slot are distinct across opposite elevations. I flagged an apparent open upper rail and an ambiguous blue sliver above the race in the angled view. The crown artist confirmed open rail ends, closed the upper and lower ends and back surfaces, added a keyed stop and reran the sightline sweep. The terrace originally lacked the paired fluted corner accents that identify the concept.
+* Corrected hero. With the aperture facing the gallery, the gold returns now terminate against the crown. The added fluted corner setbacks and pierced solar discs transfer the stepped ivory-and-gold vocabulary from the rear drum to the front glazing. The aperture still clears the roof in projection. The lounge fascia is more rectilinear and much quieter than the rounded illuminated wrap in the concept.
+* Rear and side. The relief dial, dark ventilator recesses and narrow ring of rollers have distinct depths. Rear shadows merge some of the fine markings around the dial. The corrected 0.32 rad detail shows the bronze rail returning snugly to the shoe, with slotted fasteners and no free end at the lower right. It resolves brushing and panel joints, with more horizontal striation and less patina than the reference metal. Check sunlight response in the final environment.
+* Terrace underside. The low view reveals paired spreading rib fans, a colored inset, stepped collars and contrasting ledgers. The stone feet and drum base depend on surrounding rock and the finished floor pad for grounding. The high hero view foreshortens the fans, so retain a low view in the environmental set.
+
+The isolated pavilion can proceed to environmental inspection. This review covers visual construction only. The director should verify sightlines, navigation, occupied room lighting and mountain contact in the playable build. Operator acceptance remains open.

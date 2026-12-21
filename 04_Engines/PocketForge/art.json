@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "asset": "Lanternwood-ensemble-r1",
+  "selected": "C",
+  "candidates": {
+    "A": [
+      "art/concepts.png",
+      "left"
+    ],
+    "B": [
+      "art/concepts.png",
+      "middle"
+    ],
+    "C": [
+      "art/concepts.png",
+      "right"
+    ]
+  },
+  "reviews": {
+    "concept_direction": "art/direction.md",
+    "concept_pixels": "art/pixels.md"
+  },
+  "gates": [
+    {
+      "status": "pass",
+      "brief": "art/brief.md",
+      "refinement": "art/refined.png",
+      "decision": "art/decision.md"
+    },
+    {
+      "status": "pass",
+      "specification": "art/spec.md",
+      "front": "art/refined.png",
+      "side": "art/refined.png",
+      "threeQuarter": "art/refined.png",
+      "closeup": "art/refined.png",
+      "construction": "art/refined.png"
+    },
+    {
+      "status": "pass",
+      "model": "src/art.js",
+      "meshCheck": "study/mesh.json",
+      "comparison": "study/model.md"
+    },
+    {
+      "status": "pass",
+      "texture": "study/textures.png",
+      "channels": "src/art.js",
+      "detailRender": "study/detail.jpg",
+      "assessment": "study/materials.md"
+    },
+    {
+      "status": "pass",
+      "hero": "study/hero.jpg",
+      "alternate": "study/alt.jpg",
+      "comparison": "study/match.md",
+      "qaReviewer": "independent_qa",
+      "qa": "study/qa.md"
+    },
+    {
+      "status": "pending",
+      "playable": "dist/Lanternwood.html",
+      "room": "evidence/village.jpg",
+      "performance": "evidence/sustained.json",
+      "assessment": "Measurements.md",
+      "operatorApproval": "operator.md"
+    }
+  ],
+  "corrections": [
+    {
+      "gate": 5,
+      "failure": "study/rejected-01.jpg",
+      "action": "study/model.md",
+      "recheck": "study/hero.jpg"
+    },
+    {
+      "gate": 5,
+      "failure": "study/rejected-bridge.jpg",
+      "action": "study/model.md",
+      "recheck": "study/n-48.jpg"
+    },
+    {
+      "gate": 5,
+      "failure": "study/rejected-door.jpg",
+      "action": "study/model.md",
+      "recheck": "study/glass.jpg"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-20T22:36:40.046032+00:00",
+  "work_order_id": "MF-ALP-020",
+  "operation": "ALPINE 1.2.6 Speed, watermark and trick control",
+  "method": "Physics simulation, Chrome input, layout and replay checks on desktop, offline web and Netlify",
+  "input_references": [
+    "04_Engines/CapabilityForge/MF-ALP-019/README.md"
+  ],
+  "artifacts": [
+    "09_Verification/receipts/MF-ALP-020.json",
+    "04_Engines/CapabilityForge/MF-ALP-020/README.md",
+    "04_Engines/CapabilityForge/MF-ALP-020/web/index.html",
+    "04_Engines/CapabilityForge/MF-ALP-020/proof/web.json",
+    "04_Engines/CapabilityForge/MF-ALP-020/proof/app.json",
+    "04_Engines/CapabilityForge/MF-ALP-020/proof/app-views.json",
+    "04_Engines/CapabilityForge/MF-ALP-020/proof/app-clean.jpg",
+    "04_Engines/CapabilityForge/MF-ALP-020/proof/app-chain.jpg",
+    "04_Engines/CapabilityForge/MF-ALP-020/proof/app-pad.json",
+    "04_Engines/CapabilityForge/MF-ALP-020/proof/live-pad.json",
+    "04_Engines/CapabilityForge/MF-ALP-020/proof/live.json",
+    "04_Engines/CapabilityForge/MF-ALP-020/proof/deploy.json"
+  ],
+  "observed_results": [
+    "Minimum 86.16 mph in the unboosted 5-10 second straight tuck test",
+    "All four expert runs completed all gates and 18 landings each",
+    "100 ms simulated flat takeoff. Separate airborne retouch added a grab at all three phone sizes.",
+    "Topmost overlay across 22 view checks per target plus nine alternate desktop checks",
+    "Jump preparation on all nine contacts before release. Three linked tricks and independent two-finger steering.",
+    "Published 6b285849d1bec588df1fe50f"
+  ],
+  "errors": [],
+  "corrective_actions": [],
+  "next_authorized_action": "Retain previous build and await operator feedback.",
+  "execution_environment": "macOS Apple Silicon, headless Chrome and Playwright touch emulation",
+  "verification_status": "passed"
+}

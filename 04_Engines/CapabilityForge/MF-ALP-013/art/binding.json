@@ -1,0 +1,15 @@
+{
+  "id": "binding",
+  "src": "art/Equipment.png",
+  "sha256": "eaabb25286db0d04a014ebc4376e5046c2b202e4306f7edd3629b8fa966c2b37",
+  "assets": {
+    "image_key": {
+      "file": "art/binding-image_key.png",
+      "left": 343,
+      "top": 339,
+      "width": 809,
+      "height": 685,
+      "sha256": "7e30208ebd721187ebf3c2bc6c464ebbf955ed3a4c45c02076ac2c9193b5ccbd"
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "project": "whiteout",
+  "status": "passed",
+  "checked_at": "2026-12-21T01:48:33.469095+00:00",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "node": "v22.22.3",
+  "npm": "10.9.8",
+  "lock_sha256": "12e5bcbbbd5a7edc9bb0622d8b0785008ea94b7c0b6301125bf5833bec5e0d09",
+  "input_manifest": "d6efcdcc24b2cec2b32377790338857d7447b6db4f39d5edae590bfc028499de",
+  "offline_install": true,
+  "used_saved_lighting": false,
+  "checks": "Offline interaction, checkpoint, touch priority and packaged web icons",
+  "matched_outputs": {
+    "WHITEOUT.html": "7fcbdc7c0f1e4a55d9364e4ceb0daa508b94534c3996bca7aca15c4c6fa404c1",
+    "web-dist/index.html": "386dee7a315a9b3a02e057787c184d5c4379611e4a367eb735576fda1cdc6ca6",
+    "web-dist/manifest.webmanifest": "b85ebf444c118d674c57fc220326620188a03ab53f04a305d35d5a55bd534c9f",
+    "web-dist/mark-180.png": "c050ae06c2e0e9890f5296ff4ec00176dae69823cbac302c4e24276287daa852",
+    "web-dist/mark-192.png": "234a63c5422eabef4565d26b117fa62b6a5740cbf89211ce5bd17ee8ad908424",
+    "web-dist/mark-512.png": "036ceb15fe783446c6c57d52ef30f2b86a678c5e23e2181bbe904eeef6d089eb"
+  },
+  "elapsed_seconds": 20.01,
+  "max_child_rss_native_units": 1188511744,
+  "limit": "Peak is the largest child reported by getrusage, bytes on macOS. No visual approval, external deployment or sustained performance test.",
+  "source_commit": "852d5de4185f347c00057c23616e0eafebc33655",
+  "method": "Git archive into a fresh directory, isolated npm cache, build, project checks, SHA-256 comparison",
+  "reference": "Preserved local product",
+  "artistic_approval": "not assessed",
+  "history": {
+    "time": "2026-12-21T01:51:10.825657+00:00",
+    "scope": "Archived output hashes only, using the current family toolchain",
+    "editions": {
+      "Whiteout": {
+        "manifest": "84a99b44c01c322fa8ff4daa1b14f2ae9765c980e037065d59e6bc6a36ad401f",
+        "outputs": {
+          "WHITEOUT.html": "344adde5c13466a7a5b158308e7d1a61785d43fe548da818d891aad4d0811bee"
+        }
+      },
+      "Whiteout-Arc": {
+        "manifest": "5337d06894eba1ed7e24d26b814e9dc9e05f1627654f6d8e5755e998876b3181",
+        "outputs": {
+          "WHITEOUT.html": "1cd29e66ab44d42886e094c94038ca29f9c0caaf2a6c555e9f4817b58e578480"
+        }
+      },
+      "Whiteout-Ashera": {
+        "manifest": "214bb47a2e960a229d2965978e022e8a5675b5ac90457b6a8f33fe7de4d5b1f4",
+        "outputs": {
+          "WHITEOUT.html": "4f8bbc2cea64fca5cce87adffc0f20126d57dff6d14acece40381b14396e15da"
+        }
+      },
+      "Whiteout-Burst": {
+        "manifest": "694657564ee46ac57090d15df9c15611ee3be9339cc497c33c6665d4a92d7e52",
+        "outputs": {
+          "WHITEOUT.html": "7a8de0f022707aa789e3234ce399b2ef5074b0b686736e74afa7bedff5c68d4f"
+        }
+      },
+      "Whiteout-Flow": {
+        "manifest": "49d87450fe8f7c0db113ad200de8142e73b7123f13eb28c4505c14efb81ff8ef",
+        "outputs": {
+          "WHITEOUT.html": "b483acadb08e54bcb58ea2d1b056d8768d6abb7ec882bb85204112178a3d7c58"
+        }
+      },
+      "Whiteout-Kinetic": {
+        "manifest": "dfd206ab14ce5b68f9558aa3d643dff5650705aa7dc23aefb5a488b8ed729d42",
+        "outputs": {
+          "WHITEOUT.html": "fd714ae64df880f0fe26e0152b579af1416bc134a1e1c7a89e70830e419f16be"
+        }
+      },
+      "Whiteout-Ridge": {
+        "manifest": "4220355d1be0ea756175aabf22728b6467c5cc38a8c9262fedbe381f1315c062",
+        "outputs": {
+          "WHITEOUT.html": "ffaf3ad66d83ff9f95303b61a19512ed48cff24b31faf0daad3fb4c58ee9d8cc"
+        }
+      },
+      "Whiteout-Windup": {
+        "manifest": "d51ab10e7b24cc9a5a90969ac3018e4d3458a39ea43631e133e90f5c9d5743d5",
+        "outputs": {
+          "WHITEOUT.html": "af8dfb65085d62c821b5ec1b348daecd2fadeb9b24f8cd65d738cc616b91c7db"
+        }
+      }
+    }
+  }
+}

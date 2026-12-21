@@ -1,0 +1,22 @@
+{
+  "sha256": "e3778683fa810171445010df6ef22b084964fbd2d4a6d45cf2f99f4eb19245b5",
+  "vertices": 12491,
+  "polygons": 16472,
+  "materials": [
+    "Supernova \u2022 reference transfer"
+  ],
+  "textures": [
+    [
+      1024,
+      1024
+    ]
+  ],
+  "rig": "MotionTargets",
+  "bones": 24,
+  "fps": 30.0,
+  "start": 1,
+  "end": 481,
+  "framesMovingOver1cm": 479,
+  "finite": true,
+  "unchanged": true
+}

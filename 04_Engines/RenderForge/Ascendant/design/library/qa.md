@@ -1,0 +1,17 @@
+# Independent visual inspection • first review
+Compared the actual numbered images in evidence against the three rows of design/library/refined.png and the dimensional exceptions in spec.md. Judgments cover the delivered camera angles. Full-room response and operator approval remain separate.
+
+## Hearth • return for corrections
+Views 0 and 1 establish the side returns, the polished bookmatch converging above the opening and the offset brass bar. The recessed plinth and stepped trim clearly carry the selected design. In 2, the strong white area between the charred logs obscures their central support, and the coals in front and on the right are conspicuously flat red and orange polygons. The upper flame islands look cut out against black. Tuck smaller darker, mottled coals into the bed. Let the charred logs overlap at their meeting point. Suppress the large clipped white patch, let the coal cores escape through cracks and review the flame silhouettes in motion.
+
+## Shelves • return for close-range correction
+In 0 and 1 the case has the specified narrow proportions, paired brass uprights and six map drawers. Five book openings are allowed by the brief. In 2 the armillary display reads clearly, even the collar studs and gilded spine impressions remain visible. The repeated central piles above and below the display and uninterrupted cream-white blocks make the arrangement look artificial. Move one pile hard to a side, vary its footprint or angle, and give exposed paper restrained edge striation and warm colour variation. The saturated brass also reads lighter than the reference under the flat studio environment. Check in-room.
+
+## Pendant • return for finish and coverage
+0 and 1 show a well-formed twisted drop and paired copper shades. Both angles show nearly the same underside because of rotational symmetry. Capture one from above the shade equator to expose the ferrule and crown geometry. In 2 the continuous straight bands read more like turned wood than worked copper. Moderate the streaks and introduce irregular roughness so the edge highlight breaks up in places. The lower diffuser appears as an almost solid white ellipse against the rim. Retain the lip, add a subtle warmer edge to the opal cup and confirm an actual on/off pair in the room.
+
+## Recheck • archive and pendant
+Latest shelves-0 through 2 resolve the most visible repetition by staggering the horizontal piles across the middle and the base. The edges are now warm and show fine page striations. The balance of brass against walnut is still brighter than in the concepts. Pendant-1 from above now shows a properly supported ferrule and a spun copper sheen across the upper faces. Pendant-2 verifies a warmer peripheral gradient in the lens and greatly reduced banding. Subtle metal mottling remains less pronounced than the reference. Both pass standalone visual inspection for integration review. Check switched emission separately in the room.
+
+## Hearth recheck and Gate 5 decision
+In the revised 0, 1 and 2, smaller dark clinker covers most of the previously exposed red polygons. The angled logs now overlap at the apex and meet the tray at the sides. The isolated central flame is still bright in the recess. Some detached flame shapes remain softer than the crisp marble and would benefit from motion review. Gate 5 passes for the hearth, shelves and pendant as candidates for in-room evaluation. Final artistic approval remains with the operator.

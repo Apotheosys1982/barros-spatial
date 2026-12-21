@@ -1,0 +1,51 @@
+{
+  "archive": "e237a94643143cbd6ebbd283990b1c0c95268c144adfe7d8f4ada0d5ba66f54d",
+  "app": "82a936417bf221c9b848f94762af53f319dc260267e4b8c3f0e7063843e72678",
+  "measurement": "Lower-priority two-thread clean restore on the same host during the 1080p endurance test. Offline packages already present. Timings apply to this run only.",
+  "cold": {
+    "shellSeconds": 641.26,
+    "compilerMilliseconds": 640945.5871669999,
+    "hits": 0,
+    "steps": 26,
+    "closedAndOpenStageMS": [
+      460088.4,
+      169116.99
+    ]
+  },
+  "warm": {
+    "shellSeconds": 0.97,
+    "compilerMilliseconds": 690.1804999999999,
+    "hits": 26,
+    "steps": 26,
+    "closedAndOpenStageMS": [
+      2.99,
+      2.23
+    ]
+  },
+  "Continuity": {
+    "hash": "82a936417bf221c9b848f94762af53f319dc260267e4b8c3f0e7063843e72678",
+    "params": {
+      "length": 9,
+      "terrace": 1.93,
+      "windowWidth": 2.2,
+      "frame": "iron",
+      "sofaOffset": 0
+    },
+    "poses": 10,
+    "blocked": [],
+    "assemblies": 15
+  },
+  "Juniper-preview": {
+    "hash": "cf4472722614a4f03610ddb3f96632888257222ea9d0070de4eedf02fac72c3e",
+    "params": {
+      "length": 9.21,
+      "terrace": 2.07,
+      "windowWidth": 1.97,
+      "frame": "bronze",
+      "sofaOffset": 0.06
+    },
+    "poses": 10,
+    "blocked": [],
+    "assemblies": 15
+  }
+}

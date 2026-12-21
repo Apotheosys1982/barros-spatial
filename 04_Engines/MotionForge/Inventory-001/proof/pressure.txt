@@ -1,0 +1,12 @@
+Sun Dec 20 11:42:22 PST 2026
+vm.swapusage: total = 3072.00M  used = 2127.81M  free = 944.19M  (encrypted)
+The system has 8589934592 (524288 pages with a page size of 16384).
+System-wide memory free percentage: 48%
+Sun Dec 20 11:42:23 PST 2026
+vm.swapusage: total = 3072.00M  used = 2127.81M  free = 944.19M  (encrypted)
+The system has 8589934592 (524288 pages with a page size of 16384).
+System-wide memory free percentage: 48%
+Sun Dec 20 11:42:25 PST 2026
+vm.swapusage: total = 3072.00M  used = 2127.81M  free = 944.19M  (encrypted)
+The system has 8589934592 (524288 pages with a page size of 16384).
+System-wide memory free percentage: 47%

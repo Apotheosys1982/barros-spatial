@@ -1,0 +1,101 @@
+{
+  "geo": {
+    "sofa": 2786,
+    "chair": 2186,
+    "ottoman": 602,
+    "bench": 986,
+    "pad": 602,
+    "bed": 2186,
+    "nest": 2842,
+    "rest": 1286,
+    "lamp": 3094,
+    "floor": 2410,
+    "pendant": 2312,
+    "wall": 2516,
+    "lantern": 2410,
+    "coffee": 1166,
+    "side": 686,
+    "shelf": 9098,
+    "cabinet": 3078,
+    "rug": 7480,
+    "pillow": 602,
+    "plant": 5954,
+    "vase": 1058,
+    "print": 504,
+    "basket": 2842,
+    "toy": 1362,
+    "perch": 1362,
+    "tower": 770,
+    "arch": 1310
+  },
+  "rooms": [
+    [
+      "Cedar Lodge",
+      4,
+      13
+    ],
+    [
+      "Fern Retreat",
+      4,
+      13
+    ],
+    [
+      "Sunrise Loft",
+      5,
+      13
+    ],
+    [
+      "Bluebird Lookout",
+      5,
+      13
+    ],
+    [
+      "Maple Lodge",
+      5,
+      14
+    ],
+    [
+      "Willow Retreat",
+      5,
+      14
+    ],
+    [
+      "Clover Loft",
+      6,
+      14
+    ],
+    [
+      "Cloud Lookout",
+      6,
+      14
+    ],
+    [
+      "Birch Lodge",
+      5,
+      14
+    ],
+    [
+      "Laurel Retreat",
+      5,
+      14
+    ],
+    [
+      "Honey Loft",
+      6,
+      14
+    ],
+    [
+      "Starling Lookout",
+      6,
+      14
+    ]
+  ],
+  "x": false,
+  "bad": false,
+  "v": true,
+  "add": true,
+  "u": true,
+  "r": true,
+  "reset": true,
+  "loaded": true
+}

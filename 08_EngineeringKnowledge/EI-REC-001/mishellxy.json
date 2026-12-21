@@ -1,0 +1,24 @@
+{
+  "project": "mishellxy",
+  "status": "passed",
+  "checked_at": "2026-12-21T01:52:18.549520+00:00",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "node": "v22.22.3",
+  "npm": "10.9.8",
+  "lock_sha256": "d49c1a8c74fa6dec27144cb88922bd59af1da9d5fcf9e7305ed2a6ac473732b1",
+  "input_manifest": "a60fb066029c7d6e4949dfa39013b3037d348c555553e3ddee25e87d47c391b7",
+  "offline_install": true,
+  "used_saved_lighting": false,
+  "checks": "Advanced studio assembly, editing, export and loader",
+  "matched_outputs": {
+    "04_Engines/CharacterForge/dist/v0.2.0/index.html": "35006070e399e1b3b22a4cdb14708df43e1c3777ab2d2d8df0add1da73ce1ccb"
+  },
+  "elapsed_seconds": 9.2,
+  "max_child_rss_native_units": 511721472,
+  "limit": "Peak is the largest child reported by getrusage, bytes on macOS. No visual approval, external deployment or sustained performance test.",
+  "source_commit": "9795ff39180ac02f993e8e5c84049cfcba679b64",
+  "method": "Git archive into a fresh directory, isolated npm cache, build, project checks, SHA-256 comparison",
+  "reference": "Preserved local product",
+  "artistic_approval": "not assessed",
+  "history": null
+}

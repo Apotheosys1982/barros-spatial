@@ -1,0 +1,52 @@
+{
+  "file": "Supernova.glb",
+  "sha256": "9fae35ebd288e0c9d54567852048b9a4f93a315a010e951c9268b5d694eefbb6",
+  "bytes": 2977056,
+  "images": 0,
+  "animations": 0,
+  "skins": 1,
+  "meshes": [
+    {
+      "name": "Supernova",
+      "vertices": 47699,
+      "triangles": 78452,
+      "materials": [
+        "Tangerine",
+        "Sunlit",
+        "Burnt",
+        "Cobalt",
+        "Azure",
+        "Ink",
+        "Storm",
+        "Turquoise",
+        "DeepTeal",
+        "Graphite",
+        "Rubber",
+        "Metal",
+        "Lens",
+        "Shell",
+        "Piping"
+      ],
+      "uvLayers": 0,
+      "dimensions": [
+        0.7303000092506409,
+        1.5795998573303223,
+        1.6656477451324463
+      ],
+      "hasRig": true
+    },
+    {
+      "name": "Icosphere",
+      "vertices": 42,
+      "triangles": 80,
+      "materials": [],
+      "uvLayers": 1,
+      "dimensions": [
+        1.9021157026290894,
+        1.9999998807907104,
+        2.0
+      ],
+      "hasRig": false
+    }
+  ]
+}

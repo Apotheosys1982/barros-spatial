@@ -1,0 +1,52 @@
+{
+  "shades": [
+    {
+      "nearWhite": 0,
+      "pixels": 1109760
+    },
+    {
+      "nearWhite": 0,
+      "pixels": 1109760
+    }
+  ],
+  "reverse": [
+    {
+      "nearWhite": 1475,
+      "pixels": 1109760
+    },
+    {
+      "nearWhite": 0,
+      "pixels": 1109760
+    }
+  ],
+  "front": [
+    {
+      "nearWhite": 77,
+      "pixels": 1109760
+    },
+    {
+      "nearWhite": 0,
+      "pixels": 1109760
+    }
+  ],
+  "fire": [
+    {
+      "nearWhite": 0,
+      "pixels": 1109760
+    },
+    {
+      "nearWhite": 0,
+      "pixels": 1109760
+    }
+  ],
+  "console": [
+    {
+      "nearWhite": 0,
+      "pixels": 1109760
+    },
+    {
+      "nearWhite": 0,
+      "pixels": 1109760
+    }
+  ]
+}

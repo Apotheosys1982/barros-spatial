@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-18T07:38:02.705Z",
+  "hash": "bfe60ba73f8188ef46e8c5c5f24a5cb4970d59d7da0314159d09d95dda0c8dda",
+  "hardware": "8589934592\nApple A18 Pro\n",
+  "startup": [
+    6603.7201669999995,
+    2741.3171669999992,
+    3152.8634999999995
+  ],
+  "samples": [
+    {
+      "seconds": 0.01669999999999982,
+      "heap": 273139897,
+      "gl": 0,
+      "resource": {
+        "geometries": 141,
+        "textures": 62
+      },
+      "timings": {
+        "linkProgram": {
+          "count": 43,
+          "max": 0,
+          "total": 0
+        },
+        "compileShader": {
+          "count": 86,
+          "max": 0,
+          "total": 0
+        },
+        "getProgramParameter": {
+          "count": 129,
+          "max": 0.3999999761581421,
+          "total": 5.400000035762787
+        }
+      },
+      "system": "total = 2048.00M  used = 574.62M  free = 1473.38M  (encrypted)\nThe system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 27%\n"
+    },
+    {
+      "seconds": 15.0327,
+      "heap": 196379741,
+      "gl": 0,
+      "resource": {
+        "geometries": 141,
+        "textures": 62
+      },
+      "timings": {
+        "linkProgram": {
+          "count": 43,
+          "max": 0,
+          "total": 0
+        },
+        "compileShader": {
+          "count": 86,
+          "max": 0,
+          "total": 0
+        },
+        "getProgramParameter": {
+          "count": 129,
+          "max": 0.3999999761581421,
+          "total": 5.400000035762787
+        }
+      },
+      "system": "total = 2048.00M  used = 663.56M  free = 1384.44M  (encrypted)\nThe system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 46%\n"
+    },
+    {
+      "seconds": 60.014300000000006,
+      "heap": 201704691,
+      "gl": 0,
+      "resource": {
+        "geometries": 141,
+        "textures": 63
+      },
+      "mirror": 533,
+      "timings": {
+        "linkProgram": {
+          "count": 43,
+          "max": 0,
+          "total": 0
+        },
+        "compileShader": {
+          "count": 86,
+          "max": 0,
+          "total": 0
+        },
+        "getProgramParameter": {
+          "count": 129,
+          "max": 0.3999999761581421,
+          "total": 5.400000035762787
+        }
+      },
+      "system": "total = 2048.00M  used = 663.56M  free = 1384.44M  (encrypted)\nThe system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 40%\n"
+    }
+  ],
+  "errors": [],
+  "tiers": {
+    "15": {
+      "n": 835,
+      "fps": 55.5455773081349,
+      "median": 16.699999999999818,
+      "p95": 33.30000000000018,
+      "p99": 33.40000000000009,
+      "max": 49.900000000001455,
+      "over50": 0,
+      "over100": 0
+    },
+    "60": {
+      "n": 2605,
+      "fps": 43.40632149337711,
+      "median": 16.700000000000728,
+      "p95": 33.400000000001455,
+      "p99": 33.400000000001455,
+      "max": 1449.8999999999978,
+      "over50": 2,
+      "over100": 1
+    }
+  },
+  "browser": "159.0.8154.108",
+  "environment": [
+    1920,
+    1080,
+    1,
+    4,
+    "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+    [
+      {
+        "invalid": 15,
+        "blocked": 4198,
+        "filtered": 40502,
+        "nonfinite": 0
+      },
+      {
+        "invalid": 15,
+        "blocked": 4380,
+        "filtered": 40320,
+        "nonfinite": 0
+      }
+    ],
+    [
+      [
+        9491712,
+        5365875
+      ],
+      [
+        6626952,
+        3568075
+      ],
+      [
+        2202484,
+        1280293
+      ]
+    ]
+  ]
+}

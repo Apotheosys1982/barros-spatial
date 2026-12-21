@@ -1,0 +1,129 @@
+[
+  {
+    "gate": 1,
+    "asset": "Ascendant-exterior-01",
+    "decision": {
+      "status": "pass",
+      "brief": "surface/exterior/candidates.txt",
+      "refinement": "surface/exterior/refined.png",
+      "decision": "surface/exterior/selection.md"
+    },
+    "files": {
+      "brief": "5ced6f68886b144fc0485368a3f29cead04d9d105a83adebd949f874add8c063",
+      "refinement": "ddda6b833daa76b0a1978527c9a23396107af4ebe87702228d58c60d8bb20619",
+      "decision": "429759560c82d86fda3b3647b38d618f77d50f294e4f448902753b2c7f5ae49d",
+      "candidate/A": "076f83067b703e7fafc321367c40e2ba95702f63be379ce88723cc081173ef75",
+      "candidate/B": "076f83067b703e7fafc321367c40e2ba95702f63be379ce88723cc081173ef75",
+      "candidate/C": "076f83067b703e7fafc321367c40e2ba95702f63be379ce88723cc081173ef75"
+    },
+    "parent": null,
+    "candidates": {
+      "A": [
+        "surface/exterior/candidates.png",
+        "column A"
+      ],
+      "B": [
+        "surface/exterior/candidates.png",
+        "column B"
+      ],
+      "C": [
+        "surface/exterior/candidates.png",
+        "column C"
+      ]
+    },
+    "selected": "B",
+    "reviews": {
+      "ArtLead": "surface/exterior/review.md",
+      "Director": "surface/exterior/selection.md"
+    },
+    "reviewHashes": {
+      "ArtLead": "87bfc4df09f85068f37379dc603bb4c5865c87cfac87b3fb445c93bd22005749",
+      "Director": "429759560c82d86fda3b3647b38d618f77d50f294e4f448902753b2c7f5ae49d"
+    },
+    "corrections": [],
+    "sha256": "490a6e7ccedbdc2b829b0ecb827ada6ce0b86d2f21e7818020272e38481f5a53"
+  },
+  {
+    "gate": 2,
+    "asset": "Ascendant-exterior-01",
+    "decision": {
+      "status": "pass",
+      "front": "surface/exterior/refined.png",
+      "side": "surface/exterior/refined.png",
+      "threeQuarter": "surface/exterior/refined.png",
+      "closeup": "surface/exterior/refined.png",
+      "construction": "surface/exterior/refined.png",
+      "specification": "surface/exterior/spec.md"
+    },
+    "files": {
+      "front": "ddda6b833daa76b0a1978527c9a23396107af4ebe87702228d58c60d8bb20619",
+      "side": "ddda6b833daa76b0a1978527c9a23396107af4ebe87702228d58c60d8bb20619",
+      "threeQuarter": "ddda6b833daa76b0a1978527c9a23396107af4ebe87702228d58c60d8bb20619",
+      "closeup": "ddda6b833daa76b0a1978527c9a23396107af4ebe87702228d58c60d8bb20619",
+      "construction": "ddda6b833daa76b0a1978527c9a23396107af4ebe87702228d58c60d8bb20619",
+      "specification": "a857cd2ff036288ac25032e156aeecca95008f4327699d890aaabe42ecf0c055"
+    },
+    "parent": "490a6e7ccedbdc2b829b0ecb827ada6ce0b86d2f21e7818020272e38481f5a53",
+    "corrections": [],
+    "sha256": "6db48ee8994aee058d81da3b5805da618bf87ad1833bd70c21a12f9804c74c71"
+  },
+  {
+    "gate": 3,
+    "asset": "Ascendant-exterior-01",
+    "decision": {
+      "status": "pass",
+      "model": "crown.js",
+      "meshCheck": "surface/exterior/mesh.json",
+      "comparison": "surface/exterior/comparison.md"
+    },
+    "files": {
+      "model": "a66c6fc505750b85488bd89bb1db0908f7c5b1fe19bd156f2cd0c7f8980ceb9c",
+      "meshCheck": "b883100717f8071fd43dd65dd6c7cb602ad220c057fc09f37f9096bb871b3776",
+      "comparison": "d83f498327ce2be79a21970588c218cf71a80f2d8e5cc4db78acacbaf8ae1865"
+    },
+    "parent": "6db48ee8994aee058d81da3b5805da618bf87ad1833bd70c21a12f9804c74c71",
+    "corrections": [],
+    "sha256": "be05f2f20989e7b4f3ae89642325d78f1e228b29cb23b120c9b7db48845458c7"
+  },
+  {
+    "gate": 4,
+    "asset": "Ascendant-exterior-01",
+    "decision": {
+      "status": "pass",
+      "texture": "surface/maps/metal.png",
+      "channels": "surface.js",
+      "detailRender": "surface/exterior/detail.jpg",
+      "assessment": "surface/exterior/comparison.md"
+    },
+    "files": {
+      "texture": "295778fd31a0d1bc7c60bd13f58e6a97b6c07201ca421e899789600f716a38f2",
+      "channels": "477e84e3850b1ba81b0572701c48d41d0157b2b3ca186d3afe1b642f568e9ad4",
+      "detailRender": "4496ced01dae35359099fdcd67641b716f0e12e88fb57915696974eca824d472",
+      "assessment": "d83f498327ce2be79a21970588c218cf71a80f2d8e5cc4db78acacbaf8ae1865"
+    },
+    "parent": "be05f2f20989e7b4f3ae89642325d78f1e228b29cb23b120c9b7db48845458c7",
+    "corrections": [],
+    "sha256": "64a17a9c056ec8e21efbd09f92577b38e537dfe73174472c2418b30a874823c2"
+  },
+  {
+    "gate": 5,
+    "asset": "Ascendant-exterior-01",
+    "decision": {
+      "status": "pass",
+      "hero": "surface/exterior/hero.jpg",
+      "alternate": "surface/exterior/alternate.jpg",
+      "comparison": "surface/exterior/comparison.md",
+      "qa": "surface/exterior/qa.md",
+      "qaReviewer": "Suite reviewer"
+    },
+    "files": {
+      "hero": "63d298260332527cc1f69be47b18fb0c21024a94ca4ead9406a7909a4fc47b49",
+      "alternate": "f4c760205d0a69e26b4ed4ef026958036325899ce6ac3c570ac64c26c7963712",
+      "comparison": "d83f498327ce2be79a21970588c218cf71a80f2d8e5cc4db78acacbaf8ae1865",
+      "qa": "4b7ed8324b49f039495c47077b5fe5a6a951f8d7412edae0be9aff5c038dfdb3"
+    },
+    "parent": "64a17a9c056ec8e21efbd09f92577b38e537dfe73174472c2418b30a874823c2",
+    "corrections": [],
+    "sha256": "c9af61f3a3418539ebb31d65e1bcd8d029206586177799dbd4442dd72b33953e"
+  }
+]

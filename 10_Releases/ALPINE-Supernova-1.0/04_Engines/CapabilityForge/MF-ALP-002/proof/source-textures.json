@@ -1,0 +1,122 @@
+[
+  {
+    "name": "Source_binding_Color",
+    "size": 2183653,
+    "sha256": "84c33ee84d4533bae8d8681d106defbb4a8a2618f1213f91c1094b6f91003a7e"
+  },
+  {
+    "name": "Source_binding_ORM",
+    "size": 1311049,
+    "sha256": "f99e7e2dd8a35d7d2d3ac51f37157ad21e67c29b9015691cd1b78db0bca1b436"
+  },
+  {
+    "name": "Source_binding_NormalGL",
+    "size": 8805993,
+    "sha256": "4ee4a06fc093ba0c1fbf28a4710eceb27ed77f04b733c36ae0bf01aa09280cf7"
+  },
+  {
+    "name": "Source_body_Color",
+    "size": 1467193,
+    "sha256": "9d691055b8fd82bb68c19ffe3e6227ba29f2a872b2e98d720122c5fd3868cb97"
+  },
+  {
+    "name": "Source_body_ORM",
+    "size": 1328314,
+    "sha256": "97f9bf1360b7d40d8749458292c9851e458b0c9de63bee67c8e4637f27e3db53"
+  },
+  {
+    "name": "Source_body_NormalGL",
+    "size": 6693923,
+    "sha256": "2e4bc6b590aa59be51f9d1b85cee059337466542c9fc7f69a23d5300502af25b"
+  },
+  {
+    "name": "Source_boot_Color",
+    "size": 2683840,
+    "sha256": "3bfc1402d0d3709288638d4551650df52c515f0b40958a015ec768d87d2fcf91"
+  },
+  {
+    "name": "Source_boot_ORM",
+    "size": 1526712,
+    "sha256": "0a0facfec89c789c112a1e8094307b63eaecee58f172fe44bed69e0dc652d40e"
+  },
+  {
+    "name": "Source_boot_NormalGL",
+    "size": 11669044,
+    "sha256": "aa1287ba3f56b04cce83a41d202dd7433bcf498680cc3f59a3ef4893b304b71e"
+  },
+  {
+    "name": "Source_glove_Color",
+    "size": 1902336,
+    "sha256": "016866c5f2c576b1acc6afc755cf481da7d22f7325b0ded8b624deee50f1895a"
+  },
+  {
+    "name": "Source_glove_ORM",
+    "size": 1153532,
+    "sha256": "4317dd9a79851e387ad9d6990c85de25bea5679439bd4f2febd3dcbab7fb5067"
+  },
+  {
+    "name": "Source_glove_NormalGL",
+    "size": 7560329,
+    "sha256": "e5e1d02d7ff6fd0137ce6dbb4effe0f56bada94ddf7bbfd0dedc6885710e43fa"
+  },
+  {
+    "name": "Source_goggles_Color",
+    "size": 2196863,
+    "sha256": "c831d18ae0a1c27fb9d9e9fa088d113980316ce8f16bfb7f49a826c0ce8db4b9"
+  },
+  {
+    "name": "Source_goggles_ORM",
+    "size": 2313678,
+    "sha256": "aca43ec016b727822cf2a0cef379d08621ac70912a91ce154a79da6412937785"
+  },
+  {
+    "name": "Source_goggles_NormalGL",
+    "size": 6577839,
+    "sha256": "b4f7ac5e3763caf298dfb24549499b4c6d55caba14d85727cb816a6a78e19b20"
+  },
+  {
+    "name": "Source_helmet_Color",
+    "size": 2045353,
+    "sha256": "2f42d1a71202fda8c0fe185eabeda254e3ec3141f0ef61d2c643b97cd5f9952d"
+  },
+  {
+    "name": "Source_helmet_ORM",
+    "size": 2054534,
+    "sha256": "6d6bec1b33d6f86f373c50eb60c9b064884f10bc2dd2e7297ac1ba5ea2776ea6"
+  },
+  {
+    "name": "Source_helmet_NormalGL",
+    "size": 7264813,
+    "sha256": "dc9f06c2e25bb80d98df27feb9e0f10b6c407d754ae2b8607167704177a97ec3"
+  },
+  {
+    "name": "Source_jacket_Color",
+    "size": 1898771,
+    "sha256": "4681e34c470006a51704415e33158191aaa8708cd5c72029aa00244ba596eb0d"
+  },
+  {
+    "name": "Source_jacket_ORM",
+    "size": 1183401,
+    "sha256": "6f11710361e1752772045d8f62091c00aa290bd00512ee93b858505a2858ad85"
+  },
+  {
+    "name": "Source_jacket_NormalGL",
+    "size": 6879067,
+    "sha256": "76b163ddf33f572ed154a2401fc9a3f366ea44989bb26dd34cd9df083494760e"
+  },
+  {
+    "name": "Source_pants_Color",
+    "size": 1623421,
+    "sha256": "f4ddf562aa1970ef5665cd910b2baa7ed558aa80186da7bfa09d27f0661c3c90"
+  },
+  {
+    "name": "Source_pants_ORM",
+    "size": 1193245,
+    "sha256": "8ea350a0635f7d5a93021e29c870e1c7df80c116103e2c0d5ad96804888ab9e7"
+  },
+  {
+    "name": "Source_pants_NormalGL",
+    "size": 7731734,
+    "sha256": "b6df2807686e6e0798075593072b501de4cca4eef32c57b9f1bfd6e40ca80c00"
+  }
+]

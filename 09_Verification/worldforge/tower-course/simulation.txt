@@ -1,0 +1,3 @@
+PASS steps, rope bridge, lookout and swatting the ball from below
+PASS seven jumps to the summit
+PASS 3600 autonomous frames, three species, escape, simultaneous pounce, confetti, hidden bodies and shadows, safe respawn and repeat catch

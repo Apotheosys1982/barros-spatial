@@ -1,0 +1,39 @@
+{
+  "sha256": "fa640133712778bdbf0d32d35d12ef61367398d8276ac86c5dc578fcec162a9e",
+  "checks": [
+    "Pinwheel and bounce mushroom operate individually with E"
+  ],
+  "errors": [
+    "page.waitForFunction: Timeout 6200ms exceeded."
+  ],
+  "last": {
+    "position": [
+      -15.34,
+      0,
+      1.7500001
+    ],
+    "velocity": [
+      0,
+      0,
+      0
+    ],
+    "yaw": 0,
+    "height": 0.59,
+    "grounded": true,
+    "crouched": false,
+    "gait": "idle",
+    "duration": 6.85000000000013,
+    "ticks": 822,
+    "groundDistance": 1.2299999000000001,
+    "gaitPhase": 12.07549578048806,
+    "landings": 0,
+    "jumps": 0,
+    "impacts": 694,
+    "steps": 3,
+    "climbYaw": null,
+    "swimEffort": 0,
+    "swimPhase": 0,
+    "climbMantle": 0,
+    "pouncing": false
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "asset": "supernova-r1",
+  "selected": null,
+  "candidates": {},
+  "reviews": {},
+  "gates": [
+    {
+      "status": "pending",
+      "brief": "brief.md"
+    },
+    {
+      "status": "pending"
+    },
+    {
+      "status": "pending"
+    },
+    {
+      "status": "pending"
+    },
+    {
+      "status": "pending"
+    },
+    {
+      "status": "pending"
+    }
+  ],
+  "corrections": []
+}

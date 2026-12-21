@@ -1,0 +1,426 @@
+{
+  "timestamp": "2026-12-07T05:42:05.143003+00:00",
+  "environment": "ComputeNode-001",
+  "work_order_id": "TS-WF-001",
+  "operation": "Package and recheck the private release candidate",
+  "source_ref": "worldshell-v0.1.0-rc.1",
+  "commit": "105e8728be68bd2bc28e8ef02e870cf263f14bac",
+  "zip_sha256": "fe0f9c0208a7569b462427fb152c2d1459a38f4d94cc5160a0d03dc814aab52d",
+  "zip_size_bytes": 15570411,
+  "integrity_manifest_files_verified": 130,
+  "artifacts": [
+    "10_Releases/WorldShell-v0.1.0-rc.1.zip",
+    "10_Releases/WorldShell-v0.1.0-rc.1.zip.sha256",
+    "10_Releases/WorldShell-v0.1.0-rc.1-contents.zip.sha256"
+  ],
+  "method": [
+    "lab.py export-source and verify-zip",
+    "shasum -a 256 -c",
+    "byte-identical archive replay",
+    "extract build and verify evidence",
+    "npm ci --offline against project cache",
+    "regenerate both GLBs and rebuild HTML",
+    "fresh offline installed Chrome smoke",
+    "git status --porcelain"
+  ],
+  "observed_results": [
+    "ZIP and contents matched their SHA-256 values",
+    "Fresh archive reproduced exact HTML and GLB bytes",
+    "WorldShell verification and preserved bootstrap contract checks passed from extracted source",
+    "Offline Chrome smoke passed on the rebuilt HTML",
+    "Git working tree is clean"
+  ],
+  "previous_packaging_attempt": {
+    "status": "failed",
+    "observed": "Archive integrity, extracted rebuild and Chrome checks passed. Git clean assertion failed because the detached integrity manifest had an unignored filename.",
+    "correction": "Moved the identical detached manifest to a release-sidecar filename covered by the existing ignore rule, then repeated package verification."
+  },
+  "rebuilt_artifact_sha256": {
+    "dist/index.html": "f317f16407d148486e647c4473f68aadb15b7ad2938f813c0ec299667045f7f9",
+    "fixtures/survey-a.glb": "78cce7562b04f7449489e0a5e76fa18fb404c5f988a6e6007a695a23b6f1ea02",
+    "fixtures/survey-b.glb": "496f9bb5f32a75fb20e4262f370d4e1d8465cd9ebdc17573e1bb1bef7a18b6af"
+  },
+  "extracted_browser_smoke": [
+    {
+      "name": "Three.js WebGL2 / hardware framebuffer",
+      "detail": {
+        "size": [
+          1440,
+          900
+        ],
+        "glError": 0,
+        "samples": [
+          [
+            119,
+            144,
+            67,
+            255
+          ],
+          [
+            111,
+            136,
+            61,
+            255
+          ],
+          [
+            51,
+            84,
+            32,
+            255
+          ],
+          [
+            162,
+            189,
+            187,
+            255
+          ],
+          [
+            204,
+            212,
+            210,
+            255
+          ],
+          [
+            111,
+            136,
+            67,
+            255
+          ],
+          [
+            147,
+            147,
+            83,
+            255
+          ],
+          [
+            132,
+            154,
+            70,
+            255
+          ],
+          [
+            125,
+            163,
+            168,
+            255
+          ],
+          [
+            202,
+            211,
+            210,
+            255
+          ],
+          [
+            91,
+            117,
+            62,
+            255
+          ],
+          [
+            146,
+            145,
+            82,
+            255
+          ],
+          [
+            151,
+            147,
+            112,
+            255
+          ],
+          [
+            119,
+            159,
+            167,
+            255
+          ],
+          [
+            201,
+            210,
+            210,
+            255
+          ],
+          [
+            103,
+            130,
+            66,
+            255
+          ],
+          [
+            76,
+            99,
+            37,
+            255
+          ],
+          [
+            101,
+            127,
+            59,
+            255
+          ],
+          [
+            105,
+            144,
+            152,
+            255
+          ],
+          [
+            230,
+            231,
+            229,
+            255
+          ],
+          [
+            90,
+            118,
+            59,
+            255
+          ],
+          [
+            100,
+            126,
+            65,
+            255
+          ],
+          [
+            103,
+            129,
+            65,
+            255
+          ],
+          [
+            115,
+            155,
+            162,
+            255
+          ],
+          [
+            212,
+            217,
+            216,
+            255
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Fixture dimensions, orientation, semantic hierarchy and PBR assignments",
+      "detail": {
+        "bounds": {
+          "min": [
+            -1,
+            -8.940696655246327e-10,
+            -1
+          ],
+          "max": [
+            1,
+            2.5999999994039538,
+            1.4000000029802322
+          ],
+          "size": [
+            2,
+            2.6000000002980235,
+            2.4000000029802324
+          ]
+        },
+        "materials": {
+          "Footing": "Basalt",
+          "FoundationCap": "Brass",
+          "Mast": "Basalt",
+          "SurveyRing": "Brass",
+          "MeridianRing": "Ivory ceramic",
+          "SurveyCore": "Blue enamel",
+          "TopFiducial": "Ivory ceramic",
+          "OrientationVane": "Brass"
+        },
+        "orientationWitness": "OrientationVane projects along +Z",
+        "initialWorldPosition": [
+          0,
+          0.27,
+          0
+        ]
+      }
+    },
+    {
+      "name": "Orbit, zoom, pan, reset and exploration",
+      "detail": {
+        "initial": [
+          12.999999999999998,
+          7.5,
+          17
+        ],
+        "orbited": [
+          0.6597384838922896,
+          2.612737837361003,
+          21.80842353521053
+        ],
+        "zoomed": [
+          -1.057419177039248,
+          2.507626703306049,
+          18.516973591394475
+        ],
+        "pannedTarget": [
+          0.24243598828063112,
+          2.32615524344831,
+          -4.0035266619779515
+        ],
+        "walkStart": [
+          12.999999999999998,
+          2.761270775794983,
+          17
+        ],
+        "walking": [
+          10.919874264155379,
+          2.0574665225405155,
+          13.879811396233075
+        ],
+        "afterLook": [
+          10.003414613744084,
+          1.7304185066900455,
+          12.102143905061558
+        ],
+        "eyeHeight": 1.7000000000000002
+      }
+    },
+    {
+      "name": "User pointer selects actual geometry; highlight, metadata, isolation, restoration and focus",
+      "detail": {
+        "component": {
+          "id": "frontier-fixture/SurveyCore@5",
+          "assetId": "frontier-fixture",
+          "name": "SurveyCore",
+          "materials": [
+            "Blue enamel"
+          ],
+          "position": [
+            0,
+            1.95,
+            0
+          ],
+          "size": [
+            0.6800000071525574,
+            0.6800000071525576,
+            0.6800000071525574
+          ],
+          "isolated": false,
+          "highlighted": true
+        },
+        "focus": [
+          0,
+          1.9500000000000002,
+          0
+        ]
+      }
+    },
+    {
+      "name": "GLB replacement, nonuniform scale, rotation, ground offset, disposal, rejected input, file import and restoration",
+      "detail": {
+        "worldBounds": {
+          "min": [
+            3.1420000314712526,
+            -0.010182623535394723,
+            -3.9359999656677247
+          ],
+          "max": [
+            5.143999994754791,
+            2.069817376703024,
+            -2.0640000343322753
+          ],
+          "size": [
+            2.001999963283539,
+            2.0800000002384187,
+            1.8719999313354494
+          ]
+        },
+        "orientationPosition": [
+          5.001,
+          0.221817377179861,
+          -2.9999999999999996
+        ],
+        "disposal": {
+          "geometries": 8,
+          "materials": 4,
+          "textures": 0
+        },
+        "removed": {
+          "disposed": {
+            "geometries": 8,
+            "materials": 4,
+            "textures": 0
+          },
+          "empty": true
+        }
+      }
+    },
+    {
+      "name": "Seed, dimensions, density, lighting, asset placement and deterministic restoration through data",
+      "detail": {
+        "canonical": {
+          "fir": 96,
+          "aspen": 38,
+          "slate": 115,
+          "granite": 74,
+          "grass": 6500,
+          "wildflower": 520
+        },
+        "revised": {
+          "fir": 53,
+          "aspen": 21,
+          "slate": 63,
+          "granite": 41,
+          "grass": 3575,
+          "wildflower": 286
+        },
+        "seed": 417239,
+        "revision": "0.1.1",
+        "heightAtWitness": [
+          0.8067015957832324,
+          0.7724632387575898,
+          0.8067015957832324
+        ],
+        "flatStaging": {
+          "population": {},
+          "height": 0,
+          "fixture": 8
+        },
+        "boundaryCamera": [
+          48.75,
+          1.7,
+          1.0643251720099772e-16
+        ]
+      }
+    },
+    {
+      "name": "Responsive portrait buffer and diagnostics toggle",
+      "detail": {
+        "portrait": {
+          "width": 390,
+          "viewport": 390,
+          "buffer": [
+            390,
+            844
+          ]
+        },
+        "diagnostics": true
+      }
+    },
+    {
+      "name": "Offline file execution and clean application console",
+      "detail": {
+        "blockedExternalAttempts": 0,
+        "offline": true
+      }
+    },
+    {
+      "name": "Actual WebGL context loss detected; renderer and runtime disposal called",
+      "detail": {
+        "context": "lost",
+        "fallback": "Visible renderer status and Reload control"
+      }
+    }
+  ],
+  "errors": [],
+  "corrective_actions": [],
+  "status": "passed",
+  "next_authorized_action": "Validate the approved TS-AF-001 Visual Authority Package when supplied."
+}

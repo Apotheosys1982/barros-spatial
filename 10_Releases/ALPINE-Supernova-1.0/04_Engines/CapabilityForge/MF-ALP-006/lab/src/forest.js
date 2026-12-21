@@ -1,0 +1,155 @@
+import * as T from 'three'
+const tau=2*Math.PI,rng=s=>()=>((s=Math.imul(s,1664525)+1013904223>>>0)/4294967296)
+import url from '../references/fir.webp'
+// Two tiers of trees. Bent sprays share a cutout atlas and retain their trunk proxy.
+async function sprays(){
+ const batches=[]
+ const tex=await new T.TextureLoader().loadAsync(url)
+ tex.colorSpace=T.SRGBColorSpace;tex.anisotropy=4
+ for(const near of [true,false]){
+ const rows=near?18:10,arms=near?11:7
+ const r=rng(5042),pos=[],uv=[],color=[],idx=[]
+ for(let ring=0;ring<rows;ring++){
+ const h=.106+.88*ring/rows,radius=.222*(1-ring/(rows+2))
+ for(let j=0;j<arms;j++){
+ const phi=j*tau/arms+ring*2.13+r()*.26,d=radius*(.67+.48*r()),roll=.5-r(),sag=.19+r()*.51
+ const base=pos.length/3,y=h+r()*.038
+ for(let i=0;i<4;i++)for(let k=0;k<3;k++){
+ const u=i/3,v=k-1,w=v*d*.53,x=u*d
+ const l=(.57+u*.47+.23*r())*(.66+h*.35)
+ color.push(1.08*l,1.12*l,1.16*l)
+ pos.push(Math.sin(phi)*x+Math.cos(phi)*w,y-x*sag-w*roll-Math.abs(w)*.46+.16*d*u**5,Math.cos(phi)*x-Math.sin(phi)*w)
+ uv.push(u,k*.5)
+ const a=base+i*3+k
+ if(k*i)idx.push(a-4,a-1,a,a-4,a,a-3)
+ }
+ }
+ }
+ const g=new T.BufferGeometry()
+ for(const [k,arr,n] of [['position',pos,3],['uv',uv,2],['color',color,3]])g.setAttribute(k,new T.Float32BufferAttribute(arr,n))
+ g.setIndex(idx);g.computeVertexNormals()
+ const mat=new T.MeshLambertMaterial({vertexColors:true,map:tex,alphaTest:.32,alphaToCoverage:true,side:T.DoubleSide})
+ batches.push(new T.InstancedMesh(g,mat,330))
+ }
+ return batches
+}
+import day from '../references/daylight.jpg'
+import rockURL from '../references/mineral.webp'
+import {center,pitch,bearing,snowY as elevation,woods,shelf,blend} from './route.js'
+import {destination} from './destination.js'
+const {sin,cos,abs,max,min}=Math
+const seed=(n,k)=>rng(Math.imul(n,1168771)+k*19729+297427)
+export async function timberline(scene,snow){
+ const world=new T.Group()
+ scene.add(world);world.add(snow)
+ const station=destination(world)
+ const shade=Array.from({length:24},()=>new T.Vector3())
+ snow.material.uniforms.crown={value:shade}
+ const trees=await sprays(),rock=await new T.TextureLoader().loadAsync(rockURL)
+ rock.colorSpace=T.SRGBColorSpace
+ const trunk=new T.InstancedMesh(new T.CylinderGeometry(.004,.022,.94,7),new T.MeshLambertMaterial({color:0x4b3727}),460)
+ const rocks=new T.InstancedMesh(new T.DodecahedronGeometry(1,0),new T.MeshLambertMaterial({color:0x857e79,map:rock}),200)
+ const cap=new T.InstancedMesh(new T.IcosahedronGeometry(1,1),new T.MeshLambertMaterial({color:0xeaf5ff}),200)
+ const poles=new T.InstancedMesh(new T.CylinderGeometry(.037,.045,1.6,8),new T.MeshLambertMaterial({color:0xff4a00}),60)
+ const tape=new T.InstancedMesh(new T.CylinderGeometry(.04,.04,.24,8),new T.MeshLambertMaterial({color:0xffffff}),60)
+ const all=[...trees,trunk,rocks,cap,poles,tape]
+ for(const mesh of all){mesh.frustumCulled=false;mesh.instanceMatrix.setUsage(T.DynamicDrawUsage);world.add(mesh)}
+ const image=await new T.TextureLoader().loadAsync(day)
+ image.colorSpace=T.SRGBColorSpace
+ const pano=new T.Mesh(new T.SphereGeometry(240,40,24),new T.ShaderMaterial({
+  side:T.BackSide,depthWrite:false,uniforms:{day:{value:image},grade:{value:0},turn:{value:0}},
+  vertexShader:'varying vec3 ray;void main(){ray=position;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
+  fragmentShader:`varying vec3 ray; uniform sampler2D day;uniform float grade,turn;
+  void main(){
+    vec3 v=normalize(ray);
+    float az=atan(v.x,-v.z)+turn;
+    vec2 uv=vec2(.53+az*.318,.559+asin(v.y)*1.41-grade*.50);
+    vec3 c=texture2D(day,clamp(uv,0.,1.)).rgb;
+    gl_FragColor=vec4(mix(c*(.57+.78*c),vec3(dot(c,vec3(.21,.72,.07))),.16)+vec3(.023,.026,.035),1.);
+  }`}))
+ scene.add(pano);pano.renderOrder=-5
+ // Fine longitudinal sampling about the board, wider steps near the distant tree line.
+ const cols=113,rows=213,nearRow=152
+ const grid=new T.PlaneGeometry(144,212,112,212).rotateX(-Math.PI/2)
+ const st=new T.BufferAttribute(new Float32Array(cols*rows*2),2)
+ grid.setAttribute('course',st)
+ snow.geometry.dispose();snow.geometry=grid;snow.rotation.x=0;snow.frustumCulled=false
+ const pos=grid.attributes.position,mat=new T.Matrix4(),size=new T.Vector3()
+ function put(o,x,y,z,a,h,b,r){
+  if(o.count>=o.instanceMatrix.count)return
+  o.setMatrixAt(o.count++,mat.makeRotationY(r).scale(size.set(a,h,b)).setPosition(x,y,z))
+ }
+ let course
+ const at=(s,x=0)=>new T.Vector3(center(s,course)+x,elevation(s),-s)
+ let origin=new T.Vector3()
+ const place=(o,s,x)=>o.position.copy(at(s,x)).sub(origin)
+ function render(q,cam,inspect,back){
+  course=q.course
+  const yaw=bearing(q.s,course),tilt=-pitch(q.s,course)
+  origin=at(q.s,q.x)
+  world.rotation.set(inspect?0:tilt,inspect?0:yaw,0,'XYZ')
+  pano.visible=!inspect;pano.position.copy(cam.position)
+  pano.rotation.y=back?Math.PI:0
+  pano.material.uniforms.grade.value=(back?-tilt:tilt)-.236
+  pano.material.uniforms.turn.value=course==="ridge"?yaw*.77:yaw
+  scene.fog=inspect?null:fog
+  for(const m of all){m.visible=!inspect;m.count=0}
+
+  for(let j=0;j<rows;j++){
+    const k=nearRow-j
+    const d=k>75?75+(k-75)*1.92:k< -15?-15+(k+15)*2.3:k
+    const s=q.s+d,offset=inspect?0:center(s,course)-origin.x
+    const y=inspect?0:elevation(s)-origin.y
+    for(let i=0;i<cols;i++){
+      const h=j*cols+i
+      const x=(i-56)*1.285714
+      pos.setXYZ(h,x+offset,y+(inspect?0:shelf(x,s)),-d)
+      st.setXY(h,x,s)
+    }
+  }
+  pos.needsUpdate=st.needsUpdate=true
+  for(const v of shade)v.set(120,200,0)
+  let slot=0
+  const distance=station(q,origin,inspect)
+  world.userData.distance=distance
+  if(inspect)return
+  // Jittered stands organised by a repeating seed, with a protected sightline at the approach.
+  for(let n=Math.floor(q.s/4)-(back?28:3);n<=q.s/4+(back?3:38);n++)for(const side of [-1,1]){
+    const r=seed(n,course==="ridge"?side*23:side),s=4*n+3.9*r(),d=s-q.s,z=-d
+    const baseX=center(s,course)-origin.x,baseY=elevation(s)-origin.y
+    const thick=woods(course==="ridge"?s+32:s),clearing=side>0&&s>376&&s<541
+    const rim=13.4+1.8*sin(s*.081+side)+.9*sin(s*.18)+4*(1-thick)
+    const gap=blend(126,151,abs(d))
+    function fir(x,h,a,front){
+     const X=baseX+x,y=baseY+shelf(x,s)-.46
+     if(abs(X)>(abs(d)+8)*1.96+11)return
+     if(slot<shade.length&&d> -6&&d<35)shade[slot++].set(x,s,h)
+     h*=1-gap
+     put(trees[front?0:1],X,y,z,h,h,h,a)
+     put(trunk,X,y+h*.45,z,h,h,h,a)
+    }
+    if(!clearing){
+     if(r()<.62+.38*thick)fir(side*max(14.8,rim+4*r()),6+6*r()+thick*5,r()*tau,true)
+     if(r()<thick*.87)fir(side*(13.8+r()*2.8),2+4*r(),r()*tau,false)
+     for(let j=0;j<3;j++){
+       if(j===2&&r()>.48+thick*.5)continue
+       const x=side*(20+10*j+r()*9)
+       fir(x,7+9*r()+thick*4,r()*tau,false)
+     }
+     if(r()>.48){
+      const b=side*(13.8+r()*7),k=.43+1.42*r(),Y=baseY+shelf(b,s)-k*.41,a=r()*tau
+      put(rocks,baseX+b,Y,z,k,k*.96,k*1.34,a)
+      put(cap,baseX+b,Y+k*.48,z,k*.95,k*.61,k*1.21,a)
+     }
+    }
+    if(n%4===0){
+     const A=n*4,B=side*12.73,H=elevation(A)-origin.y+shelf(B,A),X=B+center(A,course)-origin.x
+     put(poles,X,H+.73,q.s-A,1,1,1,0)
+     put(tape,X,H+1.25,q.s-A,1,1,1,0)
+    }
+  }
+  for(const o of all)o.instanceMatrix.needsUpdate=true
+ }
+ const fog=new T.FogExp2(0xb7cfe6,.0061)
+ return {render,world,place,dispose:()=>image.dispose()}
+}

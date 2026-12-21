@@ -1,0 +1,95 @@
+{
+  "server": "MCP for Blender",
+  "protocol": "2025-11-25",
+  "scene": {
+    "name": "Scene",
+    "object_count": 1,
+    "objects": [
+      {
+        "name": "Supernova",
+        "type": "MESH",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "materials_count": 1
+  },
+  "rider": {
+    "name": "Supernova",
+    "type": "MESH",
+    "location": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "visible": true,
+    "materials": [
+      "TripoSR"
+    ],
+    "world_bounding_box": [
+      [
+        -0.21338903903961182,
+        -0.13544225692749023,
+        -0.4760001301765442
+      ],
+      [
+        0.21133065223693848,
+        0.13481813669204712,
+        0.4972904920578003
+      ]
+    ],
+    "mesh": {
+      "vertices": 14029,
+      "edges": 32212,
+      "polygons": 18540
+    }
+  },
+  "repeat": true,
+  "importCheck": {
+    "sha256": "fe5465ad29c71e095fffaeaa5063cc8d895541d36cbca4aee08ede456bcd4cce",
+    "blender": "4.5.18 LTS",
+    "vertices": 14029,
+    "polygons": 18540,
+    "triangles": 18540,
+    "materials": [
+      "TripoSR"
+    ],
+    "uv": 1,
+    "dimensions": [
+      0.4247196912765503,
+      0.27026039361953735,
+      0.9732906222343445
+    ],
+    "rig": false,
+    "splitEdges": 8804,
+    "virtualWeldVertices": 9272,
+    "nonmanifoldAfterVirtualWeld": 0,
+    "looseVertices": 0,
+    "textures": [
+      [
+        768,
+        768
+      ]
+    ]
+  },
+  "rig": null,
+  "sha256": "483907df4a490598c72d94a26eef5fd194301a788b1a6465e2dc9c2aa2b746a0",
+  "unchanged": true,
+  "listenerClosed": true,
+  "seconds": 2.4518254169961438,
+  "package": "2.6.7",
+  "addon": "d3af9b040e480123739e98208411fe4e1f172a8b567f409fbb3b017f002616ad"
+}

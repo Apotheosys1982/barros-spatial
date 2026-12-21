@@ -1,0 +1,108 @@
+Latest authorized order: PERCEPTUALFORGE-ALPINE-002 continues PERCEPTUALFORGE-001 + 001-A
+Inspect the latest playable at /Users/johnbarros/Documents/Codex/2026-12-06/exactly-we-don-t-need-to/BARROS-Spatial/04_Engines/PerceptualForge/ALPINE/ALPINE.html
+ALP.00.01 Recover parent, amendment, doctrine, prior comparative research and runtime contracts | Production Implemented Verified | RECOVERY.md proof/baseline.sha256
+ALP.00.02 Archive both artistic authorities and graph, preserve provenance and reject nine-pose authority | Art Implemented Verified | references/SHA256SUMS references/brief.md
+ALP.00.03 Protect accepted productions and existing Gaussian, hybrid and RenderForge paths | Production Implemented Verified | proof/baseline.sha256 proof/preservation.log
+ALP.01.01 Adult regular left lead, exact wardrobe, proportions, helmet, lens, graphics, gloves, boots and no extra logos | Art Partial Pending | references/turnaround.jpg references/equipment.jpg proof/skin.json
+ALP.01.02 One coherent rider and single board, fixed boot and binding contact and unchanged dimensions | Art Partial Pending | proof/kinematics.json proof/exchange.json
+ALP.02.01 Elevated trailing camera, travel independent of torso, controlled smooth heading, vertical response and horizon | RenderForge Implemented Verified | proof/state.json proof/browser.json
+ALP.02.02 Inspect neutral long axis, downhill nose, correct left and right movement, full helmet, bindings and board in lower center | Art Partial Pending | proof/browser.json references/anchors.json
+ALP.02.03 Reduced motion, adjustable motion, optional shake and blur | Access Partial Pending | proof/browser.json
+ALP.03.01 Fixed-step continuous position, segment, progress, velocity, heading, angle, steering, compression, ground and flight | Motion Implemented Verified | proof/state.json proof/kinematics.json
+ALP.03.02 Start, select, jump, land, challenge, recovery and completion events, idempotent scoring and serializable snapshots | Simulation Partial Pending | proof/state.json proof/browser.json proof/faults.json
+ALP.03.03 Continuous control with momentum, surface response, acceleration, deceleration, reversal and no animation lock | Motion Implemented Verified | proof/state.json proof/browser.json
+ALP.04.01 Isolated neutral snow, minimal horizon, controlled light and playable free ride and gate drill | Lab Implemented Verified | proof/browser.json proof/state.json
+ALP.04.02 A • Image references only. Operator superseded image-based play, pre-rendered player B and hybrid player D | Character Implemented Verified | references/revision.md references/SHA256SUMS
+ALP.04.03 C • Blender-built 3D skinned rider with live articulation, bindings, board and turntable | Character Implemented Verified | proof/skin.json proof/browser.json proof/repeat.log
+ALP.04.04 Reference correspondence, continuous garment deformation and anatomical plausibility | Art Partial Pending | proof/Movement.mp4 proof/visual-review.md references/turnaround.jpg references/equipment.jpg
+ALP.04.05 Neutral, initial, moderate, sustained, recover in both directions and recenter. Interrupt either direction and during compression | Motion Partial Pending | proof/state.json proof/browser.json
+ALP.04.06 Idle breathing, observation and weight shift. Preparation, launch, acceleration, glide and speed compression | Animation Partial Pending | proof/state.json
+ALP.04.07 Partial and deep crouch, extension, jump anticipation through landing and recovery, progressive braking, balance corrections and restart | Animation Partial Pending | proof/kinematics.json proof/browser.json
+ALP.04.08 Bind root, nose, tail, left and right bindings, body and surface references to pose metadata and controller | Motion Partial Pending | proof/exchange.json references/anchors.json
+ALP.04.09 Qualify actual uninterrupted movement, stance, gear, contact, camera and stable identity before expansion | Review Pending Pending | RECOVERY.md references/brief.md
+ALP.05.01 Macro elevation and slope, authored grooming and deposits, fine normal, roughness and illumination in groomed, powder, packed, uneven variants | Surface Partial Pending | proof/state.json
+ALP.05.02 Shadow alignment, continuous board traces, spray and local disturbance, suspend in air and resume on landing | FX Partial Pending | proof/browser.json
+ALP.05.03 Inspect no floating, no scrolling illusion, no disconnected effects in matched continuous light studies | Review Pending Pending | RECOVERY.md references/brief.md
+ALP.06.01 Summit Crown start, Powder Reach snowfield, Timberline forest fork, Sapphire Basin lake and rejoin, Ember Lodge arrival | World Pending Pending | RECOVERY.md references/brief.md
+ALP.06.02 Segment metadata for direction, elevation, width, boundaries, identity, links and representation, consistent landmarks | World Pending Pending | RECOVERY.md references/brief.md
+ALP.06.03 Free descent, timed runs, optional challenge scoring, progression and replayable choices | Gameplay Partial Pending | proof/state.json
+ALP.07.01 Sky panorama, atmosphere, clouds, distant and intermediate mountains with depth, simplified mesh and Gaussian candidates | Rendering Pending Pending | RECOVERY.md references/brief.md
+ALP.07.02 Distant forest clusters, instancing, splats and hybrids, near forest spatial assets, active snow and interactive geometry | Rendering Pending Pending | RECOVERY.md references/brief.md
+ALP.07.03 Contracts for access now and later, translation and direction, depth, lighting, occlusion, interaction, cost, failures and resource ownership | Architecture Partial Pending | representations.json
+ALP.08.01 Optional headless development backend, scriptable skeleton exchange into Three, player has no Blender dependency | BlenderForge Implemented Verified | proof/blender.json proof/exchange.json proof/browser.json
+ALP.08.02 Human rigging, clothing and cloth, equipment, environment, baking, synthetic depth, color and multi-view capture | Production Partial Pending | proof/blender.json proof/skin.json proof/repeat.log
+ALP.08.03 Compare procedural BARROS, ScultaForge, BlenderForge and hybrid authoring quality, cost, first and repeat usage, agent and runtime costs | Economics Pending Pending | RECOVERY.md references/brief.md
+ALP.08.04 Preserve Gaussian and hybrid code. Compare synthetic capture and vegetation against instanced mesh | Rendering Partial Pending | proof/baseline.sha256
+ALP.09.01 A • Competent spatial baseline with culling, batching, instancing and continuous spatial travel | Presentation Pending Pending | RECOVERY.md references/brief.md
+ALP.09.02 B • Relative frame with same geometry, then isolate recycling and reuse | Presentation Pending Pending | RECOVERY.md references/brief.md
+ALP.09.03 C • Panorama, depth, selective geometry, common rider, Gaussian only when beneficial | Presentation Pending Pending | RECOVERY.md references/brief.md
+ALP.09.04 D • Predetermined journey plus limited interactive variant, expose unsupported capabilities | Presentation Pending Pending | RECOVERY.md references/brief.md
+ALP.09.05 Match route, state, art, rider, audio and benchmark conditions. Record failures and capability differences without full factorial testing | QA Pending Pending | RECOVERY.md references/brief.md
+ALP.10.01 Wind, snow, direction, woodland, airborne and landing sounds, smooth region transitions driven by state | Sonic Partial Pending | src/audio.js
+ALP.10.02 Original recurring theme in summit, descent, forest, valley and arrival arrangements shared across specimens | Sonic Pending Pending | RECOVERY.md references/brief.md
+ALP.11.01 Minimal optional speed, guidance, challenge feedback, completion, scenic mode | UX Partial Pending | proof/browser.json
+ALP.11.02 Continuous keyboard, touch drag, alternative buttons, sensitivity, demo override and orientation option | Input Partial Pending | proof/browser.json
+ALP.12.01 A18 Pro 8 GB, 60 fps objective, 15 minutes or more with average, median, p95 and p99, memory and release behavior | Performance Partial Pending | proof/run-1280-901.json proof/browser.json
+ALP.12.02 CPU, GPU when available, decode when relevant, activation overhead, input receipt to logic, presentation and submission | Performance Partial Pending | proof/run-1280-901.json proof/inputs.json
+ALP.12.03 Crop, atlases, bounded residency and eviction, download vs observed and estimated runtime memory | Performance Partial Pending | proof/run-1280-901.json
+ALP.12.04 Asset, integration and repeat time, agent usage where available, package bytes, failure registry and tradeoffs | Economics Partial Pending | proof/sustained-active.log
+ALP.13.01 Persistent requirement inventory, scope inspection with stale evidence and review alerts | QA Implemented Verified | proof/preservation.log
+ALP.13.02 Identity, rear perspective, board orientation, reversal, crouch, flight, landing, bindings and effect contact checks | QA Partial Pending | proof/browser.json proof/state.json proof/kinematics.json
+ALP.13.03 Verify connections, landmarks, camera limits, representation transitions and applicable splats, meaningful decisions and complete descent | QA Pending Pending | RECOVERY.md references/brief.md
+ALP.13.04 Interrupt, duplicate notification, suspend, delayed loading, restore route and repeated disposal | QA Partial Pending | proof/state.json proof/browser.json
+ALP.13.05 Common art and feature comparisons, sustained and offline testing, regression and reproduction | QA Partial Pending | proof/preservation.log proof/rebuild.log
+ALP.14.01 Movement, snow, representation labs, four ALPINE specimens, browser launcher | Production Partial Pending | proof/browser.json
+ALP.14.02 Character and movement authorities, continuous footage, snow study, matched gameplay stills and full walkthrough | Art Partial Pending | references/SHA256SUMS proof/Movement.mp4
+ALP.14.03 Editable source, Blender scripts, manifests, route graph, anchors, comparisons, limitations, receipt, ledger and reproduction instructions | Engineering Partial Pending | README.md representations.json
+ALP.14.04 Preserve prior titles, keep publication deferred and record operator approval separately | Operator Partial Pending | proof/preservation.log
+Outstanding
+44
+ALP.01.01 Partial Pending Review the 3D study for exact correspondence to the supplied views Operator acceptance and independent review pending
+ALP.01.02 Partial Pending Review deformation, clearances and binding details at all angles Operator acceptance and independent review pending
+ALP.02.02 Partial Pending Review full-resolution perspective and near occlusion independently Independent 3D athlete review open
+ALP.02.03 Partial Pending Reduced heading implemented. Continuous camera slider and optional shake and blur remain open 
+ALP.03.02 Partial Pending Verify persistence with actual fork selection Requires motion and snow passage
+ALP.04.04 Partial Pending Independent visual acceptance and corrections Operator acceptance and independent review pending
+ALP.04.05 Partial Pending Controller and live motion tested. Independent review of weighting and arm transitions open Independent 3D athlete review open
+ALP.04.06 Partial Pending Finish distinct poses and continuous animation Independent 3D athlete review open
+ALP.04.07 Partial Pending Check body mechanics. Extend recovery gestures and distinct launch / rest actions Independent 3D athlete review open
+ALP.04.08 Partial Pending Retain estimated metres until dimensional authority supplied Operator acceptance and independent review pending
+ALP.04.09 Pending Pending Independent review and correction loop Independent 3D athlete review open
+ALP.05.01 Partial Pending Early procedural response only. Need detailed slope, material, relief and lighting studies Motion acceptance precedes snow qualification
+ALP.05.02 Partial Pending Current marks reset at takeoff. Review registration and maintain past tracks across landings Motion acceptance precedes snow qualification
+ALP.05.03 Pending Pending Independent matched snow inspection Motion acceptance precedes snow qualification
+ALP.06.01 Pending Pending Build connected five-district course Requires motion and snow passage
+ALP.06.02 Pending Pending Author and verify connections and approach Requires motion and snow passage
+ALP.06.03 Partial Pending Free and timed practice gates only. Add integrated route modes Requires motion and snow passage
+ALP.07.01 Pending Pending Test camera envelopes and visual continuity Requires motion and snow passage
+ALP.07.02 Pending Pending Use same approach trajectory and illumination Requires motion and snow passage
+ALP.07.03 Partial Pending Lab manifest only. Quantify approach, translation, transition and landmark boundaries Requires motion and snow passage
+ALP.08.02 Partial Pending Real skinned rider built. Cloth dynamics, baking, environments and synthetic capture unqualified Operator acceptance and independent review pending
+ALP.08.03 Pending Pending Record matched asset decisions and actual separate costs Operator acceptance and independent review pending
+ALP.08.04 Partial Pending No alpine capture trial or measured advantage Requires motion and snow passage
+ALP.09.01 Pending Pending Preserve as distinct standalone specimen Requires qualified route and presentations
+ALP.09.02 Pending Pending Preserve as distinct standalone specimen Requires qualified route and presentations
+ALP.09.03 Pending Pending Preserve as distinct standalone specimen Requires qualified route and presentations
+ALP.09.04 Pending Pending Preserve as distinct standalone specimen Requires qualified route and presentations
+ALP.09.05 Pending Pending Compare qualified components and integrated experiences Requires qualified route and presentations
+ALP.10.01 Partial Pending Prototype synthesis only. Verify sound output, direction, forest and transitions Requires motion and snow passage
+ALP.10.02 Pending Pending Compose and qualify original shared arrangements Requires qualified route and presentations
+ALP.11.01 Partial Pending Add scenic view and route guidance control to production UI Requires motion and snow passage
+ALP.11.02 Partial Pending Physical touch and tilt remain untested. Tilt input not implemented 
+ALP.12.01 Partial Pending Movement study only. Integrated repeated trials and additional resolutions outstanding Requires qualified route and presentations
+ALP.12.02 Partial Pending Browser timing proxy only. Complete profile comparisons Requires qualified route and presentations
+ALP.12.03 Partial Pending 3D skin replaces player atlas. Re-evaluate environment texture residency at world stage Independent 3D athlete review open
+ALP.12.04 Partial Pending No asset comparison or agent billing evidence Requires qualified route and presentations
+ALP.13.02 Partial Pending Repeat on final rider and snow, independent visual inspection Independent 3D athlete review open
+ALP.13.03 Pending Pending Run both branches and replay descent under each representation Requires qualified route and presentations
+ALP.13.04 Partial Pending Test delayed representation fallback and post-fork restore in production Requires qualified route and presentations
+ALP.13.05 Partial Pending Rerun with all four integrated specimens Requires qualified route and presentations
+ALP.14.01 Partial Pending Only movement lab available. Deliver remaining labs and launcher after gates Independent 3D athlete review open
+ALP.14.02 Partial Pending Lab footage only. Mission Control owns imagery. Full walkthrough after gates Independent 3D athlete review open
+ALP.14.03 Partial Pending Checkpoint source and receipt only. Full research package pending Requires qualified route and presentations
+ALP.14.04 Partial Pending Operator visual and gameplay acceptance pending 
+Missing or stale
+0
+Artistic authority requires an explicit operator decision. Measurements cannot provide it.
+ALERT. Review these items before reporting. Repeat with --review 106c17c47a6696b205964967d4a9d224e736a1aedfebd8c89023a9ca35e5cf84
+Alerts acknowledged. Outstanding scope remains open.

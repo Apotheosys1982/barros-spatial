@@ -1,0 +1,126 @@
+Latest authorized order: RF-SCOPE-007 continues ['RF-ART-005', 'RF-VIS-004', 'RF-GI-003']
+Inspect the latest playable at /Users/johnbarros/Documents/Codex/2026-12-06/exactly-we-don-t-need-to/BARROS-Spatial/04_Engines/RenderForge/Zenith/Aether.html
+sofa.1 Develop three original concept candidates — Meridian sofa | Meridian Implemented Verified | art/A.png art/B.png art/C.png art/brief.md
+sofa.2 Evaluate independently and refine the selected design — Meridian sofa | Meridian Implemented Verified | art/refined.png art/decision.md art/review-1.md art/review-2.md
+sofa.3 Lock reconciled elevations, dimensions and construction details — Meridian sofa | Meridian Implemented Verified | art/views.png art/details.png art/spec.md authority.lock.json
+sofa.4 Reconstruct actual custom geometry and verify mesh — Meridian sofa | Meridian Implemented Verified | sofa.js mesh.json geometry.md
+sofa.5 Develop and inspect mapped material channels — Meridian sofa | Meridian Implemented Verified | detail.jpg cloth.js material.md art/textures.png
+sofa.6 Inspect standalone from multiple angles — Meridian sofa | Meridian Implemented Verified | hero.jpg alternate.jpg detail.jpg
+sofa.7 Compare with visual reference and obtain independent review — Meridian sofa | Meridian Implemented Verified | match.md qa.md art/refined.png
+sofa.8 Integrate and verify in the playable environment — Meridian sofa | Meridian Implemented Verified | Aether.html evidence/stations.json evidence/key1.jpg evidence/route.json
+sofa.9 Obtain operator artistic acceptance — Meridian sofa | Meridian PendingArtisticAcceptance PendingArtisticAcceptance | authority.json evidence/key1.jpg hero.jpg
+chair.1 Develop three original concept candidates — Lounge chairs | lounge Implemented Verified | design/lounge/candidates.png design/lounge/candidates.prompt.txt
+chair.2 Evaluate independently and refine the selected design — Lounge chairs | lounge Implemented Verified | design/lounge/refined.png design/lounge/selection.md design/lounge/review.md
+chair.3 Lock reconciled elevations, dimensions and construction details — Lounge chairs | lounge Implemented Verified | design/lounge/refined.png design/lounge/spec.md chair.lock.json
+chair.4 Reconstruct actual custom geometry and verify mesh — Lounge chairs | lounge Implemented Verified | salon.js evidence/mesh.json standalone.md
+chair.5 Develop and inspect mapped material channels — Lounge chairs | lounge Implemented Verified | evidence/chair-2.jpg evidence/mesh.json standalone.md design/lounge/hide.png
+chair.6 Inspect standalone from multiple angles — Lounge chairs | lounge Implemented Verified | evidence/chair-0.jpg evidence/chair-1.jpg evidence/chair-2.jpg
+chair.7 Compare with visual reference and obtain independent review — Lounge chairs | lounge Implemented Verified | standalone.md design/lounge/qa.md design/lounge/refined.png
+chair.8 Integrate and verify in the playable environment — Lounge chairs | lounge Implemented Verified | Aether.html evidence/stations.json evidence/key2.jpg evidence/route.json
+chair.9 Obtain operator artistic acceptance — Lounge chairs | lounge PendingArtisticAcceptance PendingArtisticAcceptance | chair.json evidence/key2.jpg evidence/chair-0.jpg
+table.1 Develop three original concept candidates — Coffee table | lounge Implemented Verified | design/lounge/candidates.png design/lounge/candidates.prompt.txt
+table.2 Evaluate independently and refine the selected design — Coffee table | lounge Implemented Verified | design/lounge/refined.png design/lounge/selection.md design/lounge/review.md
+table.3 Lock reconciled elevations, dimensions and construction details — Coffee table | lounge Implemented Verified | design/lounge/refined.png design/lounge/spec.md table.lock.json
+table.4 Reconstruct actual custom geometry and verify mesh — Coffee table | lounge Implemented Verified | salon.js evidence/mesh.json standalone.md
+table.5 Develop and inspect mapped material channels — Coffee table | lounge Implemented Verified | evidence/table-2.jpg evidence/mesh.json standalone.md design/lounge/stone.png
+table.6 Inspect standalone from multiple angles — Coffee table | lounge Implemented Verified | evidence/table-0.jpg evidence/table-1.jpg evidence/table-2.jpg
+table.7 Compare with visual reference and obtain independent review — Coffee table | lounge Implemented Verified | standalone.md design/lounge/qa.md design/lounge/refined.png
+table.8 Integrate and verify in the playable environment — Coffee table | lounge Implemented Verified | Aether.html evidence/stations.json evidence/key3.jpg evidence/route.json
+table.9 Obtain operator artistic acceptance — Coffee table | lounge PendingArtisticAcceptance PendingArtisticAcceptance | table.json evidence/key3.jpg evidence/table-0.jpg
+hearth.1 Develop three original concept candidates — Fireplace | library Implemented Verified | design/library/candidates.png design/library/candidates.prompt.txt
+hearth.2 Evaluate independently and refine the selected design — Fireplace | library Implemented Verified | design/library/refined.png design/library/selection.md design/library/review.md
+hearth.3 Lock reconciled elevations, dimensions and construction details — Fireplace | library Implemented Verified | design/library/refined.png design/library/spec.md hearth.lock.json
+hearth.4 Reconstruct actual custom geometry and verify mesh — Fireplace | library Implemented Verified | library.js evidence/mesh.json standalone.md
+hearth.5 Develop and inspect mapped material channels — Fireplace | library Implemented Verified | evidence/hearth-2.jpg evidence/mesh.json standalone.md design/library/stone.png
+hearth.6 Inspect standalone from multiple angles — Fireplace | library Implemented Verified | evidence/hearth-0.jpg evidence/hearth-1.jpg evidence/hearth-2.jpg
+hearth.7 Compare with visual reference and obtain independent review — Fireplace | library Implemented Verified | standalone.md design/library/qa.md design/library/refined.png
+hearth.8 Integrate and verify in the playable environment — Fireplace | library Implemented Verified | Aether.html evidence/stations.json evidence/key4.jpg evidence/route.json
+hearth.9 Obtain operator artistic acceptance — Fireplace | library PendingArtisticAcceptance PendingArtisticAcceptance | hearth.json evidence/key4.jpg evidence/hearth-0.jpg
+shelves.1 Develop three original concept candidates — Bookshelves | library Implemented Verified | design/library/candidates.png design/library/candidates.prompt.txt
+shelves.2 Evaluate independently and refine the selected design — Bookshelves | library Implemented Verified | design/library/refined.png design/library/selection.md design/library/review.md
+shelves.3 Lock reconciled elevations, dimensions and construction details — Bookshelves | library Implemented Verified | design/library/refined.png design/library/spec.md shelves.lock.json
+shelves.4 Reconstruct actual custom geometry and verify mesh — Bookshelves | library Implemented Verified | library.js evidence/mesh.json standalone.md
+shelves.5 Develop and inspect mapped material channels — Bookshelves | library Implemented Verified | evidence/shelves-2.jpg evidence/mesh.json standalone.md evidence/shelves-maps.png
+shelves.6 Inspect standalone from multiple angles — Bookshelves | library Implemented Verified | evidence/shelves-0.jpg evidence/shelves-1.jpg evidence/shelves-2.jpg
+shelves.7 Compare with visual reference and obtain independent review — Bookshelves | library Implemented Verified | standalone.md design/library/qa.md design/library/refined.png
+shelves.8 Integrate and verify in the playable environment — Bookshelves | library Implemented Verified | Aether.html evidence/stations.json evidence/key5.jpg evidence/route.json
+shelves.9 Obtain operator artistic acceptance — Bookshelves | library PendingArtisticAcceptance PendingArtisticAcceptance | shelves.json evidence/key5.jpg evidence/shelves-0.jpg
+pendant.1 Develop three original concept candidates — Pendant lighting | library Implemented Verified | design/library/candidates.png design/library/candidates.prompt.txt
+pendant.2 Evaluate independently and refine the selected design — Pendant lighting | library Implemented Verified | design/library/refined.png design/library/selection.md design/library/review.md
+pendant.3 Lock reconciled elevations, dimensions and construction details — Pendant lighting | library Implemented Verified | design/library/refined.png design/library/spec.md pendant.lock.json
+pendant.4 Reconstruct actual custom geometry and verify mesh — Pendant lighting | library Implemented Verified | library.js evidence/mesh.json standalone.md
+pendant.5 Develop and inspect mapped material channels — Pendant lighting | library Implemented Verified | evidence/pendant-2.jpg evidence/mesh.json standalone.md evidence/pendant-maps.png
+pendant.6 Inspect standalone from multiple angles — Pendant lighting | library Implemented Verified | evidence/pendant-0.jpg evidence/pendant-1.jpg evidence/pendant-2.jpg
+pendant.7 Compare with visual reference and obtain independent review — Pendant lighting | library Implemented Verified | standalone.md design/library/qa.md design/library/refined.png
+pendant.8 Integrate and verify in the playable environment — Pendant lighting | library Implemented Verified | Aether.html evidence/stations.json evidence/key8.jpg evidence/route.json
+pendant.9 Obtain operator artistic acceptance — Pendant lighting | library PendingArtisticAcceptance PendingArtisticAcceptance | pendant.json evidence/key8.jpg evidence/pendant-0.jpg
+telescope.1 Develop three original concept candidates — Telescope | instruments Implemented Verified | design/instruments/candidates.png design/instruments/candidates.txt
+telescope.2 Evaluate independently and refine the selected design — Telescope | instruments Implemented Verified | design/instruments/refined.png design/instruments/selection.md design/instruments/review.md
+telescope.3 Lock reconciled elevations, dimensions and construction details — Telescope | instruments Implemented Verified | design/instruments/refined.png design/instruments/spec.md telescope.lock.json
+telescope.4 Reconstruct actual custom geometry and verify mesh — Telescope | instruments Implemented Verified | dome.js evidence/mesh.json standalone.md
+telescope.5 Develop and inspect mapped material channels — Telescope | instruments Implemented Verified | evidence/telescope-2.jpg evidence/mesh.json standalone.md evidence/telescope-maps.png
+telescope.6 Inspect standalone from multiple angles — Telescope | instruments Implemented Verified | evidence/telescope-0.jpg evidence/telescope-1.jpg evidence/telescope-2.jpg
+telescope.7 Compare with visual reference and obtain independent review — Telescope | instruments Implemented Verified | standalone.md design/instruments/qa.md design/instruments/refined.png
+telescope.8 Integrate and verify in the playable environment — Telescope | instruments Implemented Verified | Aether.html evidence/stations.json evidence/key6.jpg evidence/route.json
+telescope.9 Obtain operator artistic acceptance — Telescope | instruments PendingArtisticAcceptance PendingArtisticAcceptance | telescope.json evidence/key6.jpg evidence/telescope-0.jpg
+console.1 Develop three original concept candidates — Observatory console | instruments Implemented Verified | design/instruments/candidates.png design/instruments/candidates.txt
+console.2 Evaluate independently and refine the selected design — Observatory console | instruments Implemented Verified | design/instruments/refined.png design/instruments/selection.md design/instruments/review.md
+console.3 Lock reconciled elevations, dimensions and construction details — Observatory console | instruments Implemented Verified | design/instruments/refined.png design/instruments/spec.md console.lock.json
+console.4 Reconstruct actual custom geometry and verify mesh — Observatory console | instruments Implemented Verified | dome.js evidence/mesh.json standalone.md
+console.5 Develop and inspect mapped material channels — Observatory console | instruments Implemented Verified | evidence/console-2.jpg evidence/mesh.json standalone.md evidence/console-maps.png
+console.6 Inspect standalone from multiple angles — Observatory console | instruments Implemented Verified | evidence/console-0.jpg evidence/console-1.jpg evidence/console-2.jpg
+console.7 Compare with visual reference and obtain independent review — Observatory console | instruments Implemented Verified | standalone.md design/instruments/qa.md design/instruments/refined.png
+console.8 Integrate and verify in the playable environment — Observatory console | instruments Implemented Verified | Aether.html evidence/stations.json evidence/key7.jpg evidence/route.json
+console.9 Obtain operator artistic acceptance — Observatory console | instruments PendingArtisticAcceptance PendingArtisticAcceptance | console.json evidence/key7.jpg evidence/console-0.jpg
+glazing.1 Develop three original concept candidates — Architectural glazing | envelope Implemented Verified | design/envelope/candidates.png design/envelope/candidates.txt
+glazing.2 Evaluate independently and refine the selected design — Architectural glazing | envelope Implemented Verified | design/envelope/refined.png design/envelope/selection.md design/envelope/review.md
+glazing.3 Lock reconciled elevations, dimensions and construction details — Architectural glazing | envelope Implemented Verified | design/envelope/refined.png design/envelope/spec.md glazing.lock.json
+glazing.4 Reconstruct actual custom geometry and verify mesh — Architectural glazing | envelope Implemented Verified | envelope.js evidence/mesh.json standalone.md
+glazing.5 Develop and inspect mapped material channels — Architectural glazing | envelope Implemented Verified | evidence/glazing-2.jpg evidence/mesh.json standalone.md evidence/glazing-maps.png
+glazing.6 Inspect standalone from multiple angles — Architectural glazing | envelope Implemented Verified | evidence/glazing-0.jpg evidence/glazing-1.jpg evidence/glazing-2.jpg
+glazing.7 Compare with visual reference and obtain independent review — Architectural glazing | envelope Implemented Verified | standalone.md design/envelope/qa.md design/envelope/refined.png
+glazing.8 Integrate and verify in the playable environment — Architectural glazing | envelope Implemented Verified | Aether.html evidence/stations.json evidence/key9.jpg evidence/route.json
+glazing.9 Obtain operator artistic acceptance — Architectural glazing | envelope PendingArtisticAcceptance PendingArtisticAcceptance | glazing.json evidence/key9.jpg evidence/glazing-0.jpg
+wall.1 Develop three original concept candidates — Interior wall assemblies | envelope Implemented Verified | design/envelope/candidates.png design/envelope/candidates.txt
+wall.2 Evaluate independently and refine the selected design — Interior wall assemblies | envelope Implemented Verified | design/envelope/refined.png design/envelope/selection.md design/envelope/review.md
+wall.3 Lock reconciled elevations, dimensions and construction details — Interior wall assemblies | envelope Implemented Verified | design/envelope/refined.png design/envelope/spec.md wall.lock.json
+wall.4 Reconstruct actual custom geometry and verify mesh — Interior wall assemblies | envelope Implemented Verified | envelope.js evidence/mesh.json standalone.md
+wall.5 Develop and inspect mapped material channels — Interior wall assemblies | envelope Implemented Verified | evidence/wall-2.jpg evidence/mesh.json standalone.md textures/study.png
+wall.6 Inspect standalone from multiple angles — Interior wall assemblies | envelope Implemented Verified | evidence/wall-0.jpg evidence/wall-1.jpg evidence/wall-2.jpg
+wall.7 Compare with visual reference and obtain independent review — Interior wall assemblies | envelope Implemented Verified | standalone.md design/envelope/qa.md design/envelope/refined.png
+wall.8 Integrate and verify in the playable environment — Interior wall assemblies | envelope Implemented Verified | Aether.html evidence/stations.json evidence/key0.jpg evidence/route.json
+wall.9 Obtain operator artistic acceptance — Interior wall assemblies | envelope PendingArtisticAcceptance PendingArtisticAcceptance | wall.json evidence/key0.jpg evidence/wall-0.jpg
+system.1 Production global illumination | coordinator Implemented Verified | bake.cpp export.js scene.json lighting.f32 evidence/input.sha evidence/rebake.log evidence/orders.json transport.glsl transport.js evidence/change.json evidence/bounce.png evidence/no-bounce.png evidence/probes.png
+system.2 Physically based material response | coordinator Implemented Verified | finish.js evidence/mesh.json standalone.md evidence/stone.jpg evidence/chair.jpg evidence/fire.jpg
+system.3 Texture fidelity | coordinator Implemented Verified | evidence/notes.txt evidence/glazing-maps.png evidence/console-maps.png evidence/telescope-maps.png evidence/shelves-maps.png evidence/pendant-maps.png textures/study.png design/lounge/hide.png design/lounge/stone.png design/library/stone.png
+system.4 Reflection quality | coordinator Implemented Verified | engine.js localReflection.glsl evidence/window.jpg evidence/reverse.jpg evidence/deck.jpg evidence/reflections.json
+system.5 HDR color management | coordinator Implemented Verified | hdr.js evidence/radiance.json evidence/offline.png reference.js
+system.6 Image clarity | coordinator Implemented Verified | evidence/run.log evidence/radiance3840.png evidence/change.json evidence/radiance.json
+system.7 Environmental composition | coordinator Implemented Verified | evidence/independent.md evidence/old-front.jpg evidence/front.jpg evidence/east.jpg evidence/unlit.jpg evidence/shades.jpg Review.html evidence/review.log
+system.8 Atmosphere and photographic presentation | coordinator Implemented Verified | hdr.js evidence/ridge.jpg evidence/old-summit.jpg evidence/summit.jpg sky.glsl
+system.9 Navigation and machinery interactions | coordinator Implemented Verified | evidence/movement.json evidence/stations.json evidence/results.json evidence/walk.txt Walk.mp4
+system.10 Performance measurement | coordinator Implemented Verified | evidence/tour-previous.json evidence/tour-current.json evidence/meter.json REPORT.md
+system.11 Preserve original playable builds | coordinator Implemented Verified | evidence/preserved.log parts.sha
+system.12 Standalone source reproducibility | coordinator Implemented Verified | compile.js evidence/verify.log evidence/clean.log package-lock.json
+system.13 Review complete execution scope with CLI | coordinator Implemented Verified | scope.py scope-tests.py evidence/scope-tests.log
+system.14 Multi-agent production and independent review | coordinator Implemented Verified | design/library/qa.md design/lounge/qa.md design/instruments/qa.md design/envelope/qa.md evidence/independent.md
+system.15 Universal completion rule and executable deployment | coordinator Implemented Verified | scope.py evidence/rule.txt evidence/scope-tests.log
+system.16 Compare offline and interactive output at matched exposure | coordinator Implemented Verified | reference.js evidence/bounce.png evidence/offline.png evidence/change.json
+system.17 Inspect controlled material and illumination changes | coordinator Implemented Verified | evidence/reflections.json evidence/material-on.jpg evidence/material-off.jpg evidence/no-bounce.png evidence/bounce.png
+system.18 Verify latest build, preserve evidence and report limitations | coordinator Implemented Verified | evidence/clean.log REPORT.md Review.html Aether.html
+Outstanding
+10
+sofa.9 PendingArtisticAcceptance PendingArtisticAcceptance Operator decision open for Meridian sofa 
+chair.9 PendingArtisticAcceptance PendingArtisticAcceptance Operator decision open for Lounge chairs 
+table.9 PendingArtisticAcceptance PendingArtisticAcceptance Operator decision open for Coffee table 
+hearth.9 PendingArtisticAcceptance PendingArtisticAcceptance Operator decision open for Fireplace 
+shelves.9 PendingArtisticAcceptance PendingArtisticAcceptance Operator decision open for Bookshelves 
+pendant.9 PendingArtisticAcceptance PendingArtisticAcceptance Operator decision open for Pendant lighting 
+telescope.9 PendingArtisticAcceptance PendingArtisticAcceptance Operator decision open for Telescope 
+console.9 PendingArtisticAcceptance PendingArtisticAcceptance Operator decision open for Observatory console 
+glazing.9 PendingArtisticAcceptance PendingArtisticAcceptance Operator decision open for Architectural glazing 
+wall.9 PendingArtisticAcceptance PendingArtisticAcceptance Operator decision open for Interior wall assemblies 
+Missing or stale
+0
+Artistic authority requires an explicit operator decision. Measurements cannot provide it.
+ALERT. Review these items before reporting. Repeat with --review d45d8001294cbc972864e9a73a22914e993719646333cfcd5ac16c96209702dc

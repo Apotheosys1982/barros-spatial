@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "asset": "example-sofa-r1",
+  "selected": "A",
+  "candidates": {
+    "A": ["art/candidates.png", "top"],
+    "B": ["art/candidates.png", "middle"],
+    "C": ["art/candidates.png", "bottom"]
+  },
+  "reviews": {
+    "art-director": "art/review-1.md",
+    "industrial-designer": "art/review-2.md"
+  },
+  "gates": [
+    {"status":"pass","brief":"art/brief.md","refinement":"art/refined.png","decision":"art/decision.md"},
+    {"status":"pass","front":"art/views.png","side":"art/views.png","threeQuarter":"art/refined.png","closeup":"art/details.png","construction":"art/details.png","specification":"art/spec.md"},
+    {"status":"pending","model":"sofa.js","meshCheck":"mesh.json","comparison":"geometry.md"},
+    {"status":"pending","texture":"art/textures.png","channels":"finish.js","detailRender":"detail.jpg","assessment":"material.md"},
+    {"status":"pending","hero":"hero.jpg","alternate":"alternate.jpg","comparison":"match.md","qaReviewer":"independent-qa","qa":"qa.md"},
+    {"status":"pending","playable":"Aether.html","room":"room.jpg","performance":"performance.json","assessment":"environment.md","operatorApproval":"operator.md"}
+  ],
+  "corrections": []
+}

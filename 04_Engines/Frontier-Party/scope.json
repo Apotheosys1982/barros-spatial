@@ -1,0 +1,234 @@
+{
+  "order": "FG-PARTY-003",
+  "continues": "FG-PERF-002 + PF-PIXELDIORAMA-001 desktop access",
+  "build": "dist/index.html",
+  "inventory": [
+    "FG.Party.01",
+    "FG.Party.02",
+    "FG.Party.03",
+    "FG.Party.04",
+    "FG.Party.05",
+    "FG.Party.06",
+    "FG.Party.07",
+    "FG.Party.08",
+    "FG.Party.09",
+    "FG.Party.10"
+  ],
+  "requirements": [
+    {
+      "RequirementId": "FG.Party.01",
+      "OriginalInstruction": "Select and lock on by moving the mouse without pressing Next",
+      "Section": "Camera",
+      "AssignedResponsibility": "Camera",
+      "ImplementationLocation": [
+        "src/party.js"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/browser.json",
+        "evidence/controls.json",
+        "evidence/retarget.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "FG.Party.02",
+      "OriginalInstruction": "Mounted on the rail corner with a wider sweep",
+      "Section": "Rooftop",
+      "AssignedResponsibility": "Rooftop",
+      "ImplementationLocation": [
+        "src/party.js",
+        "src/recreation.js"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/perch.jpg",
+        "evidence/aim.jpg",
+        "evidence/controls.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "FG.Party.03",
+      "OriginalInstruction": "Interrupt activities on a hit, startle and run away",
+      "Section": "Animals",
+      "AssignedResponsibility": "Animals",
+      "ImplementationLocation": [
+        "src/recreation-forge.js",
+        "src/wildlife.js"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/browser.json",
+        "evidence/result.jpg",
+        "evidence/sprint.jpg",
+        "evidence/second-run.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "FG.Party.04",
+      "OriginalInstruction": "Award points on impact even while turning",
+      "Section": "Scoring",
+      "AssignedResponsibility": "Scoring",
+      "ImplementationLocation": [
+        "src/party.js"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/browser.json",
+        "evidence/party-bounce.json",
+        "evidence/controls.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "FG.Party.05",
+      "OriginalInstruction": "Draw and release with front to back motion",
+      "Section": "Animation",
+      "AssignedResponsibility": "Animation",
+      "ImplementationLocation": [
+        "src/party-art.js",
+        "src/party.js"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/draw.jpg",
+        "evidence/controls.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "FG.Party.06",
+      "OriginalInstruction": "Keyboard or click to play, Escape leaves immediately",
+      "Section": "Controls",
+      "AssignedResponsibility": "Controls",
+      "ImplementationLocation": [
+        "src/party.js"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/browser.json",
+        "evidence/leave.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "FG.Party.07",
+      "OriginalInstruction": "Retain touch access",
+      "Section": "Touch",
+      "AssignedResponsibility": "Touch",
+      "ImplementationLocation": [
+        "src/party.js"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/touch-browser.json",
+        "evidence/touch-result.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "FG.Party.08",
+      "OriginalInstruction": "Keep original Frontier Ground launcher current",
+      "Section": "Local access",
+      "AssignedResponsibility": "Local access",
+      "ImplementationLocation": [
+        "dist/index.html"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/launchers.log",
+        "evidence/launcher-backup.txt",
+        "evidence/baseline.sha"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "FG.Party.09",
+      "OriginalInstruction": "Lanternwood desktop launcher opens the browser game",
+      "Section": "Local access",
+      "AssignedResponsibility": "Local access",
+      "ImplementationLocation": [
+        "lantern-launcher/build.zsh",
+        "lantern-launcher/Lanternwood.swift",
+        "lantern-launcher/make-icon.mjs"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/launchers.log",
+        "evidence/lantern.json",
+        "evidence/lanternwood.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "FG.Party.10",
+      "OriginalInstruction": "Operator feel review and physical device qualification",
+      "Section": "Review",
+      "AssignedResponsibility": "Review",
+      "ImplementationLocation": [
+        "README.md"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "evidence/browser.json",
+        "evidence/touch-browser.json"
+      ],
+      "OutstandingWork": "Operator feedback and physical touchscreen testing are outstanding. Tested Chrome desktop automation and touch emulation.",
+      "BlockerWhereApplicable": ""
+    }
+  ],
+  "pinned": {
+    "dist/index.html": "9b9c42f06c0e82b1e7d5f21267dcd5b75c3a0fdd443ff2b5eca5ecfdda608c00",
+    "tools/check-party.mjs": "56b98a717ecaad4b91e0536b9ce4c651aeed0d0459e2dbca5ed68e0fd25936fe",
+    "tools/party-controls.mjs": "29db16052050d2ed53db7c5cda9e79e178903c6576a80f9a34dcc177eca6c0e2",
+    "tools/lantern-check.mjs": "b50b8ddc2a54deac6d9b00c2b8566c95b6759ad1c27472bcc2641aa638cfcec4",
+    "src/party.js": "5774529d536227ebbf5841e64e9e001fcaf7c60753a3d055e32f0fda520180e2",
+    "evidence/browser.json": "c9d4f8cd3b69158627bd984e33c11a6f45bc1988c8bd60cf023261ddde076390",
+    "evidence/controls.json": "aff2291aa87db0ea89c05373275df18fc64fe07f01ec29192d54aaef99629776",
+    "evidence/retarget.jpg": "03f8d1d02a25f42ef3762481477c2b2c1ee1b69448ca05fe080f4c8628376719",
+    "src/recreation.js": "e9771fed87893981cd2295b6c8dfa0b1aa43473d92e4700cfd2dc751586a9f97",
+    "evidence/perch.jpg": "30bad96a775df7bdf29f14ce0301f4b31e5b971a1b7d34a3858b5a4d041efcd3",
+    "evidence/aim.jpg": "baaf193f86497d9849e0e2644cbab566f045abe886659ed19b0590ff2dfdf3b0",
+    "src/recreation-forge.js": "89b49cdefe07cfbae07989965e646854727581cea99a495859534daebdead61d",
+    "src/wildlife.js": "67bd2b2fb7987f213046803ca7a45b56023cb12aed3609cbb8d46c028ce87cf3",
+    "evidence/result.jpg": "bf3c91b0bf331bbc60861a49257c823c6df613b893dee4058507bf616ebb0f4a",
+    "evidence/sprint.jpg": "18d4c05a29a6332a78afa3f2356eac04ecc8434fbde00ea824c4b25a5e7d35f2",
+    "evidence/second-run.jpg": "0e6760b25108d9758675079d4fedd80054ff620bbc0e1bf2fc62aca65afa4241",
+    "evidence/party-bounce.json": "493ea369462ace74cd1980f41fd241cea47319508ca93f7dbf10c298c584a04f",
+    "src/party-art.js": "6a1267dce1086ba25871bdeec1c437198502e35c96eb1da3566f2cfa135aee8f",
+    "evidence/draw.jpg": "099e3f9898c9f236ded79ae10076534be2a07de917abfd398fbbce76baa0718b",
+    "evidence/leave.jpg": "a970b7b8625c165e1a157a1cde4f0e51b7a58a8439e98d3c63b67cc42d4abc56",
+    "evidence/touch-browser.json": "e3b23bb97a6b211207a008750fb4f4d4fe4593e93d0199971613411647b63287",
+    "evidence/touch-result.jpg": "74c36276fe32b90ddd0e81040cb683307a3543640e73e002b544fab6e25e7fef",
+    "evidence/launchers.log": "c0b69d6adfa89403656580b4b1bc4cc9715328015c8dfc0bb5769153b6e5ca3a",
+    "evidence/launcher-backup.txt": "a2502aa96450388ce245943bc793baded94f7c0fb73e1c1cbda9c81c9733d7cf",
+    "evidence/baseline.sha": "98666c470db19499f722d942f342e8fb44f49d701fd7be8f1c23d12f348bdad6",
+    "lantern-launcher/build.zsh": "4a968c8d1c28cc641bd8cefff11167097d28fa6c25ed3d28c12591877a04cbab",
+    "lantern-launcher/Lanternwood.swift": "009571ec8114b71fc67ddf983db3abd494344fef50baf703776f610ead735377",
+    "lantern-launcher/make-icon.mjs": "8019fe8fc40ee40e46c802c32bed7be0321741237b5a7dc650d3ce432563164d",
+    "evidence/lantern.json": "15b8203df713719972f8bb86ef950d654d170d3dbca941af86b115d55da5d580",
+    "evidence/lanternwood.jpg": "600e4fc9e4db73f349aef2c52e7ce9705a06e070b2a1ad8e4c7fe506e137079b",
+    "README.md": "813f67e241327f424b9be4b2757a23189d519448e6a09d7323700c13c6da5e9c"
+  }
+}

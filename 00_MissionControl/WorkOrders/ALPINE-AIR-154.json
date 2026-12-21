@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "ALPINE-AIR-154",
+  "revision": "1.5.4",
+  "issuing_authority": "John Barros · direct operator instructions",
+  "assigned_engine": "MotionForge",
+  "objective": "Carry spin momentum through touchdown and revise the female Melon pose.",
+  "authorized_scope": [
+    "Continuous spin through landing",
+    "Manual tricks and ghost compatibility",
+    "Female lead hand heel grab",
+    "Desktop and Netlify release"
+  ],
+  "required_inputs": [
+    "ALPINE 1.5.3"
+  ],
+  "source_authority": [
+    "04_Engines/CapabilityForge/Continuous-Air-154/brief.md",
+    "00_MissionControl/Approvals/ALPINE-Netlify-standing.md"
+  ],
+  "dependencies": [
+    "RenderForge",
+    "ReplayForge"
+  ],
+  "implementation_stages": [
+    "Inspect storage and simulation",
+    "Integrate air controller",
+    "Test, install and publish"
+  ],
+  "resource_constraints": [
+    "No new models or credits. Storage cleanup requires separate consent."
+  ],
+  "acceptance_criteria": [
+    "Touch triggers takeoff on the first consumed step",
+    "Repeated gestures chain within the current flight"
+  ],
+  "deliverables": [
+    "Desktop app and Netlify site"
+  ],
+  "verification_procedures": [
+    "04_Engines/CapabilityForge/Continuous-Air-154/README.md"
+  ],
+  "scope_approval": "Direct instructions for continuous spins and female Melon grab",
+  "release_authorization": "00_MissionControl/Approvals/ALPINE-Netlify-standing.md",
+  "state": "verification_pending",
+  "history": [
+    {
+      "timestamp": "2026-12-21T04:49:36.626055+00:00",
+      "from": "draft",
+      "to": "authorized",
+      "reason": "Direct user instructions documented retrospectively",
+      "evidence": [
+        {
+          "path": "04_Engines/CapabilityForge/Continuous-Air-154/brief.md",
+          "sha256": "3232761fac66f5c0e2467bca3eece10fe9d5c81745091f1145417a8f1d89701c"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-21T04:49:36.626490+00:00",
+      "from": "authorized",
+      "to": "in_progress",
+      "reason": "Continuous spin controller and lead heel geometry",
+      "evidence": [
+        {
+          "path": "04_Engines/CapabilityForge/Continuous-Air-154/lab/src/air-chain.js",
+          "sha256": "15394ed662605c7fa4f0b05736b2ef7197e14f1429ddd5904886429a16808610"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-21T04:49:36.626680+00:00",
+      "from": "in_progress",
+      "to": "verification_pending",
+      "reason": "Production URL checked. Physical phone experience remains for operator assessment.",
+      "evidence": [
+        {
+          "path": "04_Engines/CapabilityForge/Continuous-Air-154/proof/live-touch.json",
+          "sha256": "966a2f60bba8821c11682af560b3fd0441dc5c03b1f7c0a3a7129f960b76c3b9"
+        }
+      ]
+    }
+  ]
+}

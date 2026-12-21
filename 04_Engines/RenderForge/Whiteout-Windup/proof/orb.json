@@ -1,0 +1,1 @@
+{"result":{"affected":[0,1],"bridge":false,"grenades":1,"grenadeReady":false,"burst":false},"events":["throw","nova"],"excluded":["far","occluded","inactive","hidden"],"reset":true}

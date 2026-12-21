@@ -1,0 +1,25 @@
+{
+  "project": "solstice",
+  "status": "passed",
+  "checked_at": "2026-12-21T01:50:49.101202+00:00",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "node": "v22.22.3",
+  "npm": "10.9.8",
+  "lock_sha256": "23eca3e33fbb4b4495e9f6966191720e2f4cce3c1c8668bcf974112b89df4ce2",
+  "input_manifest": "423ab1bc2e9a0ac1926f1ca56c117499d8b72ee8f0364702b4220ceaf7e77d08",
+  "offline_install": true,
+  "used_saved_lighting": true,
+  "checks": "House walkthrough, geometry clearance, probes and WebGL state",
+  "matched_outputs": {
+    "Solstice.html": "82cf3cf8f4b94f33207400ab1efcdaf9cef374172c1f17d687b84b984da029b6",
+    "Solstice-compact.html": "554607c22563e3a602bffeaa9c68ae7c878c1df7746275cbda9bc1b4791d45b6"
+  },
+  "elapsed_seconds": 11.87,
+  "max_child_rss_native_units": 551993344,
+  "limit": "Peak is the largest child reported by getrusage, bytes on macOS. No visual approval, external deployment or sustained performance test.",
+  "source_commit": "b61a6ac82edcc5e1a3be63fdedef1b0306253b97",
+  "method": "Git archive into a fresh directory, isolated npm cache, build, project checks, SHA-256 comparison",
+  "reference": "Preserved local product",
+  "artistic_approval": "not assessed",
+  "history": null
+}

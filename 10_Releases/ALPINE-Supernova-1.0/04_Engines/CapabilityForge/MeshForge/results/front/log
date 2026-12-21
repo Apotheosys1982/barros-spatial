@@ -1,0 +1,23 @@
+imports {'elapsed': 1.2400738339638337, 'peakRSS': 268320768}
+load {'elapsed': 4.414516208984423, 'peakRSS': 856834048}
+triplanes {'elapsed': 11.441909916989971, 'peakRSS': 2072870912}
+mesh {'elapsed': 14.743896959000267, 'peakRSS': 2363392000}
+export {'elapsed': 17.354342959006317, 'peakRSS': 2363392000}
+       17.75 real        20.37 user         2.42 sys
+          2363392000  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              303203  page reclaims
+               98705  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                3811  voluntary context switches
+              194678  involuntary context switches
+        245267503495  instructions retired
+         68140197372  cycles elapsed
+          1928726640  peak memory footprint

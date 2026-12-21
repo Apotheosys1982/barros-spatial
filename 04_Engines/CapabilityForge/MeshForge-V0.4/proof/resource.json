@@ -1,0 +1,1 @@
+{"authorization_servers":["https://oauth.tripo3d.ai"],"resource":"https://msapi.tripo3d.ai/mcp","scopes_supported":["asset:read","asset:download","asset:upload","asset:create","asset:edit","task:read","task:cancel","canvas:read","canvas:edit","canvas:run","canvas:delete","billing:read","offline_access"]}

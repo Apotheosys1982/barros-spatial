@@ -1,3 +1,24 @@
+# BARROS Spatial
+
+**Private engineering repository** · Spatial production, motion research and recovery
+
+[Quickstart](QUICKSTART.md) · [Architecture](ARCHITECTURE.md) · [Agent instructions](AGENTS.md) · [Recovery evidence](13_Archive/README.md) · [Private releases](https://github.com/Apotheosys1982/barros-spatial/releases)
+
+![ALPINE • Avalanche Crown](04_Engines/CapabilityForge/Continuous-Air-154/web/trail-crown.jpg)
+
+The main branch carries source, operational skills, tests, dependency pins and project records. Retrieve models, media and frozen builds by original path using the release manifest. Check the recovery receipt before relying on any snapshot.
+
+| Start with | Implementation | Evidence |
+| --- | --- | --- |
+| ALPINE 1.5.4 | [Continuous air](04_Engines/CapabilityForge/Continuous-Air-154/README.md) | [Motion receipt](09_Verification/receipts/ALPINE-AIR-154.json) |
+| MotionForge | [Movement](04_Engines/MotionForge/README.md) · [FinishForge](04_Engines/MotionForge/FinishForge/README.md) | [Animation inventory](04_Engines/MotionForge/Inventory-001/README.md) |
+| Rendering | [Zenith](04_Engines/RenderForge/Zenith/README.md) · [LightForge](04_Engines/LightForge/README.md) | [Research](13_Archive/research.json) |
+| Spatial production | [Production catalog](13_Archive/productions.json) · [Skills](.agents/skills) | [Capabilities](13_Archive/capabilities.json) · [Continuity](13_Archive/continuity.json) |
+
+The original lab instructions follow. References to large files require hydration.
+
+---
+
 # BARROS Spatial · TERMINUS Spatial
 
 Local AI-assisted spatial engineering infrastructure on ComputeNode-001. Mission Control owns visual authority and approvals. Codex implements. BlackBox, contract validation, browser/mesh qualification and local transfers operate on the Mac without native ComputeBridge.

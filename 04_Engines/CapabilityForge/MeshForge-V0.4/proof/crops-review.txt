@@ -1,0 +1,28 @@
+Latest authorized order: MeshForge V0.4 continues MeshForge V0.2
+Inspect the latest playable at /Users/johnbarros/Documents/Codex/2026-12-06/exactly-we-don-t-need-to/BARROS-Spatial/04_Engines/CapabilityForge/MeshForge-V0.4/README.md
+MF04.01 Install official Tripo Studio MCP and skill | MeshForge Implemented Verified | proof/skill.txt proof/resource.json proof/registered.txt
+MF04.02 Authorize existing personal account | MeshForge Implemented Verified | proof/inventory.json proof/reads.json
+MF04.03 Verify live MCP schema for H3.5 and P2.0 retopology | MeshForge Implemented Verified | proof/versions.json proof/inventory.json
+MF04.04 Read balance and check account quote before generation | MeshForge Partial Pending | proof/studio.json
+MF04.05 Estimate base and optional processing costs | MeshForge Implemented Verified | README.md
+MF04.06 Verify HD art and submit isolated views for H3.5 only | MeshForge Pending Pending | BLACKBOX.json
+MF04.07 Archive verified master and inspect anatomy, helmet, gloves and garments | MeshForge Pending Pending | BLACKBOX.json
+MF04.08 Evaluate P2 retopology and export optimized asset with detail and normal bakes | MeshForge Pending Pending | BLACKBOX.json
+MF04.09 Refine in BlenderForge and qualify continuous reversal and trailing view | MeshForge Pending Pending | BLACKBOX.json
+MF04.10 Integrate and benchmark offline RenderForge playback | MeshForge Pending Pending | BLACKBOX.json
+MF04.11 Keep legacy archived, preserve builds and avoid unauthorized charges | MeshForge Implemented Verified | BLACKBOX.json
+MF04.12 Obtain operator artistic acceptance and full BLACKBOX evidence before recording a qualified skill | MeshForge Partial Pending | BLACKBOX.json
+Outstanding
+7
+MF04.04 Partial Pending Read balance and check account quote before generation Confirm paid plan, allowances and final price before submission.
+MF04.06 Pending Pending Verify HD art and submit isolated views for H3.5 only Original HD Mission Control views required.
+MF04.07 Pending Pending Archive verified master and inspect anatomy, helmet, gloves and garments No eligible master or runtime asset yet.
+MF04.08 Pending Pending Evaluate P2 retopology and export optimized asset with detail and normal bakes No eligible master or runtime asset yet.
+MF04.09 Pending Pending Refine in BlenderForge and qualify continuous reversal and trailing view No eligible master or runtime asset yet.
+MF04.10 Pending Pending Integrate and benchmark offline RenderForge playback No eligible master or runtime asset yet.
+MF04.12 Partial Pending Obtain operator artistic acceptance and full BLACKBOX evidence before recording a qualified skill No eligible master or runtime asset yet.
+Missing or stale
+0
+Artistic authority requires an explicit operator decision. Measurements cannot provide it.
+ALERT. Review these items before reporting. Repeat with --review 427626424132083916adddd0bc1dc5de1b7f71ab20ff777fda39f87000608a90
+Alerts acknowledged. Outstanding scope remains open.

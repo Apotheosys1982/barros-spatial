@@ -1,0 +1,134 @@
+[
+  {
+    "gate": 1,
+    "asset": "whiteout-frost-03",
+    "decision": {
+      "status": "pass",
+      "brief": "art/brief.md",
+      "refinement": "art/hip.png",
+      "decision": "art/decision.md"
+    },
+    "files": {
+      "brief": "4bcbeeef84cb18c82bfdcd39fbefc170b98b089f0b5356efc79faf861963771d",
+      "refinement": "0030e50bbcd5be9ce25128fb684daf2661208213b40172d7674816742838d792",
+      "decision": "3c0c79541947bcc2d4b4fce8e8a9ae5da8d53d0022b3464fe06661e9b11ec640",
+      "candidate/A": "ac408adc9a985a9c72eefa0ff1b49e8bcf90d987a3763927a6c5d91fdb89d0ff",
+      "candidate/B": "ac408adc9a985a9c72eefa0ff1b49e8bcf90d987a3763927a6c5d91fdb89d0ff",
+      "candidate/C": "ac408adc9a985a9c72eefa0ff1b49e8bcf90d987a3763927a6c5d91fdb89d0ff",
+      "candidate/D": "4e7145844645a6db0d522c941ba22bdbe393917fde774444494f2dcf4d6917ce"
+    },
+    "parent": null,
+    "candidates": {
+      "A": [
+        "art/candidates.png",
+        "top"
+      ],
+      "B": [
+        "art/candidates.png",
+        "middle"
+      ],
+      "C": [
+        "art/candidates.png",
+        "bottom"
+      ],
+      "D": [
+        "art/2-Photo-2.jpg",
+        "supplied framing, screen right"
+      ]
+    },
+    "selected": "D",
+    "reviews": {
+      "art-director": "art/review-1.md",
+      "industrial-designer": "art/review-2.md"
+    },
+    "reviewHashes": {
+      "art-director": "87d4aca4e7ae4891ca07ded252a9d44779d0c03cb47765490694172affe72243",
+      "industrial-designer": "ad6d565735429a942b8b4d31ef15d2eee0ffbf15016176af7b177632badbe691"
+    },
+    "corrections": [],
+    "sha256": "5ecc0df9f347ed3b412d4f7c31b3d150ef166e63a422a2eaf88f17f5ed80654f"
+  },
+  {
+    "gate": 2,
+    "asset": "whiteout-frost-03",
+    "decision": {
+      "status": "pass",
+      "front": "art/focus.png",
+      "side": "art/hip.png",
+      "threeQuarter": "art/hip.png",
+      "closeup": "art/hip.png",
+      "construction": "art/focus.png",
+      "specification": "art/spec.md"
+    },
+    "files": {
+      "front": "f8c1889572e6ac0cc9b896d7d4a482924e1189b7580b3081936b4dd73728d867",
+      "side": "0030e50bbcd5be9ce25128fb684daf2661208213b40172d7674816742838d792",
+      "threeQuarter": "0030e50bbcd5be9ce25128fb684daf2661208213b40172d7674816742838d792",
+      "closeup": "0030e50bbcd5be9ce25128fb684daf2661208213b40172d7674816742838d792",
+      "construction": "f8c1889572e6ac0cc9b896d7d4a482924e1189b7580b3081936b4dd73728d867",
+      "specification": "455ef028ede494ce9602a9495a5f5aae69030192b311ef5103ae174e60666ca9"
+    },
+    "parent": "5ecc0df9f347ed3b412d4f7c31b3d150ef166e63a422a2eaf88f17f5ed80654f",
+    "corrections": [],
+    "sha256": "977a2312039fca55e9a6de85aacd9d2070662f2de79e0d68011c9059ff2e227c"
+  },
+  {
+    "gate": 3,
+    "asset": "whiteout-frost-03",
+    "decision": {
+      "status": "pass",
+      "model": "view.js",
+      "meshCheck": "mesh.json",
+      "comparison": "geometry.md"
+    },
+    "files": {
+      "model": "2433ab7e83d3af0916063a2dbf369f1ff05c5d71a7261d4223567a2b551b75f4",
+      "meshCheck": "79edf24e7a11b3df3265e75ae70aa44ebaf0981f16d54bfc3491db808c938ed6",
+      "comparison": "efd0dfeeba28e67c19238938c5661067eb2198c9e38c14c23bc47dcfff512ca3"
+    },
+    "parent": "977a2312039fca55e9a6de85aacd9d2070662f2de79e0d68011c9059ff2e227c",
+    "corrections": [],
+    "sha256": "8d97a6546d42b510e5febb99794096cd26299a31338ccf582994e2bb7ab82eef"
+  },
+  {
+    "gate": 4,
+    "asset": "whiteout-frost-03",
+    "decision": {
+      "status": "pass",
+      "texture": "art/hip.png",
+      "channels": "view.js",
+      "detailRender": "detail.jpg",
+      "assessment": "material.md"
+    },
+    "files": {
+      "texture": "0030e50bbcd5be9ce25128fb684daf2661208213b40172d7674816742838d792",
+      "channels": "2433ab7e83d3af0916063a2dbf369f1ff05c5d71a7261d4223567a2b551b75f4",
+      "detailRender": "7c63464ab565f4f8790175512e7b5321bfae838c9ed89956da1abe1033fd0bc5",
+      "assessment": "d8c3fb6bd27cacbc07f7eea335e8803810aee0df9d0b240eecbcbc2601e20d24"
+    },
+    "parent": "8d97a6546d42b510e5febb99794096cd26299a31338ccf582994e2bb7ab82eef",
+    "corrections": [],
+    "sha256": "081007d07a8592a95ac307c0a392f16b0a8f87fa5fdc053f7448ca1634090b0b"
+  },
+  {
+    "gate": 5,
+    "asset": "whiteout-frost-03",
+    "decision": {
+      "status": "pass",
+      "hero": "hero.jpg",
+      "alternate": "alternate.jpg",
+      "comparison": "match.md",
+      "qaReviewer": "studioCritic",
+      "qa": "qa.md"
+    },
+    "files": {
+      "hero": "a4f737b9a28facc8a8749191e8f61a3ab7d98273e15a8824f25b65ddb5e7b00b",
+      "alternate": "d4d25a3a42c8b91cdd0dc75c845ef941789ee5464d897af5ceafca9e4029c9e4",
+      "comparison": "7c21fbd897dbc3fbb87d24607da1cebfcc0bbbf59899923fa1e9ab6c05d1c5c2",
+      "qa": "1aa7e0c62d2b82416ebbcf6c5b4277e8e6ec31ecb061473485733b040e6ac5a5"
+    },
+    "parent": "081007d07a8592a95ac307c0a392f16b0a8f87fa5fdc053f7448ca1634090b0b",
+    "corrections": [],
+    "sha256": "608045e550077630bad0c2f8627cf99a9d2b505d7eb9773537c4de95320c1270"
+  }
+]

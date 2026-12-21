@@ -1,0 +1,11 @@
+{
+  "task_id": "01a29456-7d98-775a-93db-96bb3e53cbea",
+  "task_type": "export_model",
+  "status": "success",
+  "model_version": "default",
+  "model_ids": [],
+  "export_id": "01a29456-7db2-7515-9a65-0267e8d9d942",
+  "create_time": "2026-12-20T16:43:46.056Z",
+  "finish_time": "2026-12-20T16:43:46.056Z",
+  "update_time": "2026-12-20T16:43:46.056Z"
+}

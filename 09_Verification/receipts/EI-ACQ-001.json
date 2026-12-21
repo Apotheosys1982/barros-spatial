@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-17T22:24:28.067Z",
+  "work_order_id": "EI-ACQ-001",
+  "work_order_revision": "1.0.0",
+  "environment": "Apple A18 Pro arm64, 8 GiB, macOS 26.5.2",
+  "operation": "Isolated creative technology qualification",
+  "method": "Chrome offline, interaction assertions, clean reinstall, HyperFrames and FFmpeg frame decoding",
+  "input_references": [
+    "04_Engines/CapabilityForge/EI/manifest.json"
+  ],
+  "artifacts": [
+    "04_Engines/CapabilityForge/EI/lab/index.html",
+    "04_Engines/CapabilityForge/EI/lab/demo.js",
+    "04_Engines/CapabilityForge/EI/lab/test.js",
+    "04_Engines/CapabilityForge/EI/hyper/demo/index.html",
+    "04_Engines/CapabilityForge/EI/hyper/demo.mp4",
+    "04_Engines/CapabilityForge/EI/evidence/run.json",
+    "04_Engines/CapabilityForge/EI/evidence/bloom.png",
+    "04_Engines/CapabilityForge/EI/evidence/direct.png",
+    "04_Engines/CapabilityForge/EI/registry.json",
+    "04_Engines/CapabilityForge/EI/manifest.json",
+    "04_Engines/CapabilityForge/EI/graph.json",
+    "04_Engines/CapabilityForge/EI/acquire.py"
+  ],
+  "observed_results": [
+    "41 impacts after clean restore",
+    "72 distinct decoded motion frames twice",
+    "Four new discovery records"
+  ],
+  "errors": [
+    "Initial discovery lacked registry.json"
+  ],
+  "corrective_actions": [
+    "Initialized registry before retry"
+  ],
+  "status": "passed",
+  "checks": [
+    "Smoke specimens only",
+    "Dependency drift rejection"
+  ],
+  "next_authorized_action": "Repeat isolated probes before adoption"
+}

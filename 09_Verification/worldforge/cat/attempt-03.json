@@ -1,0 +1,60 @@
+{
+  "passed": [
+    {
+      "name": "3D model and first/third-person controls",
+      "detail": 62
+    },
+    {
+      "name": "Cat uses E and walks into the cabin",
+      "detail": [
+        0,
+        0.14,
+        1.3604166666666622
+      ]
+    },
+    {
+      "name": "Cabin climb and walkable actual roof slope",
+      "detail": {
+        "eave": [
+          2.2914999999999917,
+          3.6718478944010995,
+          1.5
+        ],
+        "slope": [
+          0.978999999999994,
+          4.359916076219281,
+          1.5
+        ]
+      }
+    },
+    {
+      "name": "Swimming, diving, surfacing and climbing out onto patio",
+      "detail": {
+        "surface": [
+          1.4320069444444492,
+          -0.45999999999999996,
+          -8.25
+        ],
+        "patio": [
+          -4.65991666666665,
+          0.11699999999999999,
+          -8.25
+        ]
+      }
+    },
+    {
+      "name": "Climb a tree trunk",
+      "detail": [
+        -26.29636132242778,
+        1.2141745494237093,
+        -22.441128722392023
+      ]
+    }
+  ],
+  "errors": [
+    "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\ntrue !== false\n\n    at file:///private/tmp/frontier-cat.lbEK9y/cat-qa.mjs:141:10"
+  ],
+  "chrome": "158.0.8127.108",
+  "offline": true,
+  "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)"
+}

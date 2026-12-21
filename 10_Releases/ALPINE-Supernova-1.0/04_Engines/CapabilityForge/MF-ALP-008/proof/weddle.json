@@ -1,0 +1,12 @@
+{
+  "task_id": "01a29424-3123-7aab-8c72-6341f0759d21",
+  "task_type": "multiview_to_model",
+  "status": "success",
+  "model_version": "v3.5-20261108",
+  "model_ids": [
+    "01a29428-8597-7e76-8e7a-2bd12166a340"
+  ],
+  "create_time": "2026-12-20T15:48:51.31Z",
+  "finish_time": "2026-12-20T15:53:33.338Z",
+  "update_time": "2026-12-20T15:53:33.338Z"
+}

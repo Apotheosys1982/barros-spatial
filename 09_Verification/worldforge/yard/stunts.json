@@ -1,0 +1,90 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "name": "Blue-hour lighting, illuminated patio and daylight restore",
+      "value": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)"
+    },
+    {
+      "name": "Cabin light switch changes rendered interior pixels",
+      "value": {
+        "lit": 13707,
+        "dark": 6243
+      }
+    },
+    {
+      "name": "human uses back door in both directions",
+      "value": {
+        "deck": [
+          -1.25,
+          0.075,
+          -5.062916666666666
+        ],
+        "inside": [
+          -1.25,
+          0.14,
+          -1.3799999999999966
+        ]
+      }
+    },
+    {
+      "name": "cat uses back door in both directions",
+      "value": {
+        "deck": [
+          -1.25,
+          0.075,
+          -4.889583333333342
+        ],
+        "inside": [
+          -1.25,
+          0.14,
+          -1.5516666666666654
+        ]
+      }
+    },
+    {
+      "name": "Terrace slide starts automatically, plays stunt and splash, then restores control",
+      "value": {
+        "terrace": [
+          1.3762500000000006,
+          3.14,
+          -3.1083333333333303
+        ],
+        "after": [
+          -0.588150260799834,
+          -0.45999999999999996,
+          -8.699082573225029
+        ]
+      }
+    },
+    {
+      "name": "Springboard rolls and splashes in cinematic, then restores first-person swimming",
+      "value": {
+        "apex": [
+          -1.3969489600000018,
+          1.408138175104002,
+          -9.4276744
+        ],
+        "after": [
+          -0.1726302492530859,
+          -0.45999999999999996,
+          -9.324950331665113
+        ]
+      }
+    },
+    {
+      "name": "Escape skips the cinematic and hands back control in the water",
+      "value": {
+        "id": "springboard",
+        "landed": true,
+        "splash": true,
+        "skipped": true
+      }
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "offline": true,
+  "sha256": "cb9319aa7ccbbcd1c69f0b4c91c973a5b15e67e8dd90a40ebb33606de8ac5c7d",
+  "backend": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)"
+}

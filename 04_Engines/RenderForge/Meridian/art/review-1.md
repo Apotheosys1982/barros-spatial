@@ -1,0 +1,9 @@
+# Independent environment art direction • concept gate
+
+Reviewed each original candidate against the AtelierStudy hearth and passage views. **Ranking A, C, B. Advance A to refinement. Hold modeling until the refined elevations resolve construction.**
+
+1. **A, walnut cradle.** The walnut lip sweeps from the seat rail into a rising shell and leaves daylight between the tapered feet. Two generous pale seats return window light to the dark center of the room. The low padded arm caps and single dark bolster provide hierarchy without obscuring construction. The exposed wrap gives the rear passage a strong object to look at. Both pillow troughs look nearly identical. The broad thin span has no visible intermediate support. Refine with unequal loaded wrinkles, a concealed stiffening rail and a rear view that resolves veneer direction, foot junctions and the cheek return. Keep two seats, two backs, one bolster, four visible feet and clear air below. Omit throws.
+2. **C, woven sling.** The side weave, folded attachment loops and bolted collars establish the clearest joint language. The dark body would lose separation against walnut and the lattice would compete with the repeated mullions and shelf bays. Three nearly cloned back cushions and a very straight unsupported bench edge flatten the silhouette. Reserve for a brighter space after demonstrating sag, under-seat structure and distinct cushion loading.
+3. **B, leather chaise.** A striking taper and light-catching channel seams make this a credible daybed. The right end provides little back support for a seated conversation group. The leather repeats both existing chairs, and the low dark plinth makes an already dense foreground heavier. Reject for this role. A separate reading niche would warrant another review.
+
+The supplied images are single oblique views. Rear appearance and structure are design hypotheses until the matching reference package exists. No modeling or operator approval is implied.

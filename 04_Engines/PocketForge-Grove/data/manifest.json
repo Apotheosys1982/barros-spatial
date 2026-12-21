@@ -1,0 +1,155 @@
+{
+  "profile": "PixelDiorama",
+  "surfaces": [
+    "grass",
+    "path",
+    "stone",
+    "wood",
+    "water",
+    "bridge",
+    "brick"
+  ],
+  "catalog": {
+    "oak": {
+      "category": "Landmarks",
+      "radius": 1.56,
+      "source": "src/art.js"
+    },
+    "glasshouse": {
+      "category": "Landmarks",
+      "radius": 2.06,
+      "source": "src/art.js"
+    },
+    "mill": {
+      "category": "Landmarks",
+      "radius": 1.85,
+      "source": "src/art.js"
+    },
+    "dome": {
+      "category": "Landmarks",
+      "radius": 2,
+      "source": "src/art.js"
+    },
+    "house": {
+      "category": "Landmarks",
+      "radius": 1.46,
+      "source": "src/art.js"
+    },
+    "lamp": {
+      "category": "Lighting",
+      "radius": 0.17,
+      "source": "src/art.js"
+    },
+    "tree": {
+      "category": "Garden",
+      "radius": 0.56,
+      "source": "src/art.js"
+    },
+    "blossom": {
+      "category": "Garden",
+      "radius": 0.45,
+      "source": "src/art.js"
+    },
+    "flower": {
+      "category": "Garden",
+      "radius": 0,
+      "source": "src/art.js"
+    },
+    "rock": {
+      "category": "Garden",
+      "radius": 0.32,
+      "source": "src/art.js"
+    },
+    "lily": {
+      "category": "Garden",
+      "radius": 0,
+      "source": "src/art.js"
+    },
+    "hedge": {
+      "category": "Garden",
+      "radius": 0.55,
+      "source": "src/art.js"
+    },
+    "bench": {
+      "category": "Craft",
+      "radius": 0.61,
+      "source": "src/art.js"
+    },
+    "sign": {
+      "category": "Craft",
+      "radius": 0.23,
+      "source": "src/art.js"
+    },
+    "chest": {
+      "category": "Craft",
+      "radius": 0.36,
+      "source": "src/art.js"
+    },
+    "pot": {
+      "category": "Craft",
+      "radius": 0.29,
+      "source": "src/art.js"
+    },
+    "table": {
+      "category": "Craft",
+      "radius": 0.65,
+      "source": "src/art.js"
+    },
+    "bookcase": {
+      "category": "Craft",
+      "radius": 0.6,
+      "source": "src/art.js"
+    },
+    "rug": {
+      "category": "Craft",
+      "radius": 0,
+      "source": "src/art.js"
+    },
+    "gate": {
+      "category": "Craft",
+      "radius": 0,
+      "source": "src/art.js"
+    },
+    "star": {
+      "category": "Discovery",
+      "radius": 0,
+      "source": "src/art.js"
+    },
+    "dial": {
+      "category": "Discovery",
+      "radius": 0.3,
+      "source": "src/art.js"
+    },
+    "tabby": {
+      "category": "Characters",
+      "radius": 0,
+      "source": "src/sprites.js"
+    },
+    "hare": {
+      "category": "Characters",
+      "radius": 0,
+      "source": "src/sprites.js"
+    },
+    "otter": {
+      "category": "Characters",
+      "radius": 0,
+      "source": "src/sprites.js"
+    },
+    "point": {
+      "category": "Lighting",
+      "radius": 0,
+      "source": "src/art.js"
+    }
+  },
+  "inputs": {
+    "art/concepts.png": "e4312f4e9bd7f4931e613d5d701248fd91806a50adb5ecd0af10141403d7de28",
+    "art/refined.png": "0bb1b6a36f323cc51bbadd33cd74d3164dffe189839556b6f40fa3049d1247e8",
+    "data/characters.json": "0324bc69815c0509458a10fd2e6ea4f1d0cbaab151e31607b0dd980acdb8e03f",
+    "src/art.js": "0d35f98d29cd00b9caec2288c4795ddfef7e725f68bd1d644f16f3a744e970f7",
+    "src/audio.js": "4add776b1c842278be32a7b07f8eeab59f4fed3e4fa02aace221e3fee5e4bd64",
+    "src/sprites.js": "5f18b0f3ac688a4ee1d656d14679a7b6b37d4b601d444da30d1e709dbe29a0f8",
+    "inherited/ir.js": "ecf66d658830520fd8ff5dc111bc67a23c11636063e3e8a52d765407a2ef2845",
+    "inherited/simulation-forge.js": "91a0d60d18ce08969e22cae6e1e1d55f5dfd52fd9161330fad498c4f7ef1a924",
+    "node_modules/three/LICENSE": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+  }
+}

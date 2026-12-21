@@ -1,0 +1,152 @@
+{
+  "sha256": "737bde39a4c67ee6e905129fe58d82790d57e07cca66c64f7da2cde96a2ba589",
+  "errors": [],
+  "climb": {
+    "position": [
+      -15.34,
+      3.85,
+      1.2995000000000003
+    ],
+    "velocity": [
+      0,
+      0,
+      -2.091999999999999
+    ],
+    "yaw": 0,
+    "height": 0.59,
+    "grounded": true,
+    "crouched": false,
+    "gait": "walk",
+    "duration": 2.3749999999999942,
+    "ticks": 285,
+    "groundDistance": 0,
+    "gaitPhase": 0,
+    "landings": 1,
+    "jumps": 0,
+    "impacts": 0,
+    "steps": 0,
+    "climbYaw": null,
+    "pouncing": false,
+    "climbMantle": 0,
+    "climbDistance": 3.9050000000000002
+  },
+  "groom": {
+    "mode": "third",
+    "avatar": "cat",
+    "coat": "lynx",
+    "titleAnimals": [],
+    "following": false,
+    "targetAnimal": null,
+    "pounce": null,
+    "behavior": {
+      "action": "groom",
+      "idleTime": 8.549700000000032,
+      "phase": 0.0687125,
+      "sit": 1,
+      "groom": 1,
+      "lick": 0.7385157499999999,
+      "wipe": 0,
+      "inspect": 0,
+      "look": 0,
+      "sniff": 0,
+      "yarn": 0,
+      "nap": 0,
+      "load": 0,
+      "reach": 0,
+      "catchWeight": 0,
+      "settle": 0,
+      "dig": 0
+    },
+    "climbTarget": null,
+    "closeUp": true,
+    "player": {
+      "position": [
+        7.2,
+        -0.11315895442971269,
+        8
+      ],
+      "velocity": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "height": 0.59,
+      "grounded": true,
+      "crouched": false,
+      "gait": "idle",
+      "duration": 9.741666666666754,
+      "ticks": 1169,
+      "groundDistance": 0,
+      "gaitPhase": 0,
+      "landings": 0,
+      "jumps": 0,
+      "impacts": 0,
+      "steps": 0,
+      "climbYaw": null,
+      "pouncing": false,
+      "climbMantle": 0
+    },
+    "camera": [
+      8.627347799980228,
+      1.0595511685599381,
+      7.880667660067054
+    ],
+    "rotation": [
+      -0.16311231729745324,
+      0.7082445077800661,
+      0.17385012229044916,
+      0.6644999805303403
+    ],
+    "yaw": 1.5,
+    "pitch": -0.29670597283903605,
+    "fov": 68,
+    "flightSpeed": 10,
+    "flightVelocity": [
+      0,
+      0,
+      0
+    ],
+    "obstruction": 1,
+    "transitioning": false,
+    "cameraEffects": {
+      "eye": 0.47,
+      "bob": 0,
+      "lateral": 0,
+      "roll": 0,
+      "landing": 0,
+      "fov": 68
+    },
+    "settings": {
+      "intensity": 0.58,
+      "fov": 68,
+      "reducedMotion": false,
+      "enabled": true,
+      "sprintFov": true
+    },
+    "audio": {
+      "muted": true,
+      "volume": 0.34,
+      "played": 0,
+      "state": "inactive"
+    },
+    "captured": false,
+    "lookCapture": "released",
+    "solids": 575,
+    "attachmentVisible": true,
+    "proxyVisible": false,
+    "catVisible": true,
+    "stunt": null,
+    "lastStunt": null
+  },
+  "sand": {
+    "prints": 0,
+    "digs": 3,
+    "builds": 0,
+    "grains": 79,
+    "low": 0.026098234578967094,
+    "high": 0.214291512966156,
+    "volumeChange": 2.1752104701766043e-11
+  },
+  "passed": true
+}

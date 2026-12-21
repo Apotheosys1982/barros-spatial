@@ -1,0 +1,171 @@
+{
+  "order": "RF-GAME-014D-Flow",
+  "release": "local only",
+  "operator": "pending",
+  "physicalPhone": "untested",
+  "hashes": {
+    "WHITEOUT.html": {
+      "bytes": 6722137,
+      "sha256": "b483acadb08e54bcb58ea2d1b056d8768d6abb7ec882bb85204112178a3d7c58"
+    },
+    "WHITEOUT-source.zip": {
+      "bytes": 55311895,
+      "sha256": "0dce596e7ecad3cbb718a188605bd2c87a14ff3d0b9d4d1271cfec33e247a821"
+    },
+    "Motion.mp4": {
+      "bytes": 7527677,
+      "sha256": "648967a2dfb1d878be9490ddd7dd3ca4f10e8a14b74d0ce840493d2e1e6e73c6"
+    },
+    "REVIEW.md": {
+      "bytes": 3932,
+      "sha256": "f6f371120b0ebdc2fe5da13264558964daa6080ee833c7197f7f6973f73079d2"
+    },
+    "Slow.mp4": {
+      "bytes": 12489079,
+      "sha256": "48f8539f343a2b1e36cdd9f2fbef0d2914f45267ae4cbd67118657e3ac54f154"
+    },
+    "proof/palm-strip.jpg": {
+      "bytes": 126698,
+      "sha256": "de3a80838bf55ac128d2d0e1eac6f2d9ea2c4e0b952ec6485105ed4c473d66f1"
+    },
+    "proof/glove-review.jpg": {
+      "bytes": 443603,
+      "sha256": "f73a91608ed7191e1e763fbb5944eca009b6edf51ea9a35c33b1f27c755a055a"
+    },
+    "proof/overview.jpg": {
+      "bytes": 359947,
+      "sha256": "27bc3d0275770c6c466f7ba913a8a2a2fc1e594bf09c2cd54b75d1447664ba72"
+    }
+  },
+  "mobileBytes": 6828628,
+  "offlineRoutes": {
+    "loop": {
+      "info": {
+        "chrome": "159.0.8154.108",
+        "startup": 971,
+        "w": 960,
+        "h": 540
+      },
+      "frames": 1092,
+      "results": {
+        "mode": "win",
+        "jumps": 2,
+        "repairs": 7,
+        "lost": 0,
+        "wrecks": 7
+      }
+    },
+    "phone/mission": {
+      "info": {
+        "chrome": "159.0.8154.108",
+        "startup": 986,
+        "w": 844,
+        "h": 390
+      },
+      "frames": 1815,
+      "results": {
+        "mode": "win",
+        "jumps": 2,
+        "repairs": 7,
+        "lost": 0,
+        "wrecks": 7
+      }
+    }
+  },
+  "mesh": {
+    "orientation": "source",
+    "triangles": 8704,
+    "steps": 101,
+    "minSignedAreaRatio": 0.16613908434283076
+  },
+  "field": {
+    "result": {
+      "affected": [
+        0,
+        1
+      ],
+      "bridge": false,
+      "grenades": 1,
+      "grenadeReady": false,
+      "burst": false
+    },
+    "events": [
+      "throw",
+      "nova"
+    ],
+    "excluded": [
+      "far",
+      "occluded",
+      "inactive",
+      "hidden"
+    ],
+    "reset": true
+  },
+  "animation": {
+    "jointRanges": [
+      0.32,
+      0.40499999999999997,
+      0.23399999999999999,
+      0.40800000000000003,
+      0.35800000000000004,
+      0.241,
+      0.424,
+      0.372,
+      0.249,
+      0.441,
+      0.386,
+      0.257,
+      0.458,
+      0.401
+    ],
+    "elbowSwing": 0.7898953515440145,
+    "release": 189,
+    "affected": [
+      0
+    ],
+    "info": {
+      "chrome": "159.0.8154.108",
+      "startup": 991,
+      "w": 1152,
+      "h": 540
+    },
+    "palm": {
+      "open": 78,
+      "fist": 98,
+      "curl": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0.01831441045544491,
+        0.07486151954433083,
+        0.16180519556112724,
+        0.2711623082064563,
+        0.39494972718094024,
+        0.5251843221852012,
+        0.6538829629198611,
+        0.7730625190855426,
+        0.8747398603828673,
+        0.9509318565124576,
+        0.9936553771749359,
+        1
+      ],
+      "return": 0.4983388731481072
+    },
+    "lockout": {
+      "start": 293,
+      "refill": 374,
+      "finish": 397,
+      "early": false,
+      "shots": 37,
+      "interval": 1.7333333333333334,
+      "error": 0
+    }
+  },
+  "clean": true
+}

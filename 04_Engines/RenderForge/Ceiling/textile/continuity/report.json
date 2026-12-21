@@ -1,0 +1,281 @@
+{
+  "build": {
+    "file": "../V2/Continuity.html",
+    "hash": "82a936417bf221c9b848f94762af53f319dc260267e4b8c3f0e7063843e72678",
+    "chrome": "159.0.8154.108"
+  },
+  "cloth": {
+    "linen": {
+      "triangles": 60632,
+      "geometryBytes": 1932240
+    },
+    "cane": {
+      "triangles": 2796,
+      "geometryBytes": 269088
+    },
+    "boucle": {
+      "triangles": 8544,
+      "geometryBytes": 693760
+    }
+  },
+  "maps": {
+    "SurfaceInk/linen/color": {
+      "w": 615,
+      "h": 615,
+      "nominalRGBA8mips": 2014264,
+      "anisotropy": 8,
+      "span": 0.38
+    },
+    "SurfaceInk/linen/normal": {
+      "w": 615,
+      "h": 615,
+      "nominalRGBA8mips": 2014264,
+      "anisotropy": 8,
+      "span": 0.38
+    },
+    "SurfaceInk/linen/ORMH": {
+      "w": 615,
+      "h": 615,
+      "nominalRGBA8mips": 2014264,
+      "anisotropy": 8,
+      "span": 0.38
+    },
+    "SurfaceInk/cane/color": {
+      "w": 512,
+      "h": 512,
+      "nominalRGBA8mips": 1398100,
+      "anisotropy": 8,
+      "span": 0.48
+    },
+    "SurfaceInk/cane/normal": {
+      "w": 512,
+      "h": 512,
+      "nominalRGBA8mips": 1398100,
+      "anisotropy": 8,
+      "span": 0.48
+    },
+    "SurfaceInk/cane/ORMH": {
+      "w": 512,
+      "h": 512,
+      "nominalRGBA8mips": 1398100,
+      "anisotropy": 8,
+      "span": 0.48
+    },
+    "SurfaceInk/boucle/color": {
+      "w": 1254,
+      "h": 1254,
+      "nominalRGBA8mips": 8384072,
+      "anisotropy": 8,
+      "span": 0.32
+    },
+    "SurfaceInk/boucle/normal": {
+      "w": 1254,
+      "h": 1254,
+      "nominalRGBA8mips": 8384072,
+      "anisotropy": 8,
+      "span": 0.32
+    },
+    "SurfaceInk/boucle/ORMH": {
+      "w": 1254,
+      "h": 1254,
+      "nominalRGBA8mips": 8384072,
+      "anisotropy": 8,
+      "span": 0.32
+    }
+  },
+  "frameSize": [
+    640,
+    360
+  ],
+  "costs": [
+    [
+      0.30000001192092896,
+      0.19999998807907104,
+      0.19999998807907104,
+      0.30000001192092896,
+      0.19999998807907104,
+      0.30000001192092896,
+      0.19999998807907104,
+      0.19999998807907104
+    ],
+    [
+      0.19999998807907104,
+      0.30000001192092896,
+      0.2999999523162842,
+      0.20000004768371582,
+      0.19999998807907104,
+      0.19999998807907104,
+      0.30000001192092896,
+      0.19999998807907104
+    ],
+    [
+      0.19999998807907104,
+      0.30000001192092896,
+      0.19999998807907104,
+      0.19999998807907104,
+      0.30000001192092896,
+      0.6000000238418579,
+      0.699999988079071,
+      0.8999999761581421
+    ],
+    [
+      0.8999999761581421,
+      0.8999999761581421,
+      0.7000000476837158,
+      1,
+      1.0999999642372131,
+      1.4000000357627869,
+      1,
+      0.3999999761581421
+    ]
+  ],
+  "hits": {
+    "bedroom": {
+      "object": "bedroom · linen",
+      "ink": "linen",
+      "tint": "c06840",
+      "distance": 1.8702609540929145,
+      "world": [
+        2.967078828194151,
+        0.6498179010359783,
+        1.2091531854560602
+      ],
+      "sheen": 0
+    },
+    "hem": {
+      "object": "bedroom · linen",
+      "ink": "linen",
+      "tint": "c06840",
+      "distance": 0.7161777634317423,
+      "world": [
+        2.1556472139520673,
+        0.4987525147870266,
+        1.0990576799915328
+      ],
+      "sheen": 0
+    },
+    "room": {
+      "object": "living · boucle",
+      "ink": "boucle",
+      "tint": "ffffff",
+      "distance": 3.548917268979215,
+      "world": [
+        -3.8619345639037532,
+        0.5736230780060078,
+        1.00947920356268
+      ],
+      "sheen": 0
+    },
+    "pad": {
+      "object": "living · linen",
+      "ink": "linen",
+      "tint": "80804a",
+      "distance": 0.7926941635013063,
+      "world": [
+        -3.6543427943142177,
+        0.5647137406890539,
+        0.7305344701902525
+      ],
+      "sheen": 0
+    },
+    "linen": {
+      "object": "living · linen",
+      "ink": "linen",
+      "tint": "80804a",
+      "distance": 0.21258202582067917,
+      "world": [
+        -3.653720511655566,
+        0.6856745302251823,
+        0.6128372651125911
+      ],
+      "sheen": 0
+    },
+    "grazing": {
+      "object": "living · boucle",
+      "ink": "boucle",
+      "tint": "ffffff",
+      "distance": 0.7660238581154412,
+      "world": [
+        -3.7153758643415618,
+        0.6653872406975312,
+        0.22772206123869065
+      ],
+      "sheen": 0
+    },
+    "boucle": {
+      "object": "living · boucle",
+      "ink": "boucle",
+      "tint": "ffffff",
+      "distance": 0.14188296965674865,
+      "world": [
+        -3.524737240776612,
+        0.48533517371191215,
+        1.0567571034204588
+      ],
+      "sheen": 0
+    },
+    "key-68": {
+      "object": "living · linen",
+      "ink": "linen",
+      "tint": "80804a",
+      "distance": 0.21258202582067917,
+      "world": [
+        -3.653720511655566,
+        0.6856745302251823,
+        0.6128372651125911
+      ],
+      "sheen": 0
+    },
+    "key0": {
+      "object": "living · linen",
+      "ink": "linen",
+      "tint": "80804a",
+      "distance": 0.21258202582067917,
+      "world": [
+        -3.653720511655566,
+        0.6856745302251823,
+        0.6128372651125911
+      ],
+      "sheen": 0
+    },
+    "key68": {
+      "object": "living · linen",
+      "ink": "linen",
+      "tint": "80804a",
+      "distance": 0.21258202582067917,
+      "world": [
+        -3.653720511655566,
+        0.6856745302251823,
+        0.6128372651125911
+      ],
+      "sheen": 0
+    }
+  },
+  "motion": [
+    {
+      "label": "olive",
+      "step": 0.00008,
+      "mean": 29.503905320962996,
+      "MAD": 0.521726838126173,
+      "secondDifference": 0.4434107334640101,
+      "eventsOver10": 0
+    },
+    {
+      "label": "wool",
+      "step": 0.00008,
+      "mean": 82.86277246158937,
+      "MAD": 1.6457973570075217,
+      "secondDifference": 0.9049219860752834,
+      "eventsOver10": 0.000055338541666666664
+    },
+    {
+      "label": "olive-far",
+      "step": 0.0004,
+      "mean": 19.360707394531207,
+      "MAD": 0.7408663824799958,
+      "secondDifference": 0.7296995124749885,
+      "eventsOver10": 0.0009733072916666667
+    }
+  ],
+  "error": 0
+}

@@ -12,6 +12,186 @@
       "independently_verified_capability": "Transcript-free recovery using persisted checkpoint; fresh bounded Codex turn",
       "evidence": "09_Verification/receipts/codex-recovery.json",
       "final_checkpoint_evidence": "09_Verification/receipts/codex-recovery-final.json"
+    },
+    {
+      "name": "engineering-intelligence",
+      "version": "1.0.0",
+      "path": ".agents/skills/engineering-intelligence/SKILL.md",
+      "authored": true,
+      "registered": "repository-native",
+      "discoverable": true,
+      "invoked": false,
+      "evidence": "09_Verification/receipts/EI-ACQ-001.json"
+    },
+    {
+      "name": "renderforge-aether",
+      "version": "0.1.0",
+      "path": ".agents/skills/renderforge-aether/SKILL.md",
+      "authored": true,
+      "registered": "repository-native",
+      "discoverable": true,
+      "invoked": false,
+      "evidence": "09_Verification/receipts/RF-INIT-001.json"
+    },
+    {
+      "name": "artistic-authority",
+      "version": "1.0.0",
+      "path": ".agents/skills/artistic-authority/SKILL.md",
+      "authored": true,
+      "registered": "repository-native",
+      "discoverable": false,
+      "invoked": false,
+      "evidence": "09_Verification/art-gate-tests.log"
+    },
+    {
+      "name": "surface-ink",
+      "version": "1.0.0",
+      "path": ".agents/skills/surface-ink/SKILL.md",
+      "authored": true,
+      "registered": "repository-native",
+      "discoverable": false,
+      "invoked": false,
+      "evidence": "09_Verification/receipts/RF-SURFACE-008.json"
+    },
+    {
+      "name": "meshforge-athlete",
+      "version": "0.2.0",
+      "path": ".agents/skills/meshforge-athlete/SKILL.md",
+      "authored": true,
+      "registered": "repository-native",
+      "discoverable": false,
+      "invoked": false,
+      "evidence": "04_Engines/CapabilityForge/MF-ALP-002/proof/skill.txt"
+    },
+    {
+      "name": "barros-v1-architecture",
+      "version": "1.0.0",
+      "path": ".agents/skills/barros-v1-architecture/SKILL.md",
+      "authored": true,
+      "registered": "repository-native",
+      "discoverable": false,
+      "invoked": false,
+      "evidence": "04_Engines/CapabilityForge/MF-ALP-012/proof/skills.json"
+    },
+    {
+      "name": "barros-v1-art",
+      "version": "1.0.0",
+      "path": ".agents/skills/barros-v1-art/SKILL.md",
+      "authored": true,
+      "registered": "repository-native",
+      "discoverable": false,
+      "invoked": false,
+      "evidence": "04_Engines/CapabilityForge/MF-ALP-012/proof/skills.json"
+    },
+    {
+      "name": "barros-v1-render",
+      "version": "1.0.0",
+      "path": ".agents/skills/barros-v1-render/SKILL.md",
+      "authored": true,
+      "registered": "repository-native",
+      "discoverable": false,
+      "invoked": false,
+      "evidence": "04_Engines/CapabilityForge/MF-ALP-012/proof/skills.json"
+    },
+    {
+      "name": "barros-v1-blender",
+      "version": "1.0.0",
+      "path": ".agents/skills/barros-v1-blender/SKILL.md",
+      "authored": true,
+      "registered": "repository-native",
+      "discoverable": false,
+      "invoked": false,
+      "evidence": "04_Engines/CapabilityForge/MF-ALP-012/proof/skills.json"
+    },
+    {
+      "name": "barros-v1-mesh",
+      "version": "1.0.0",
+      "path": ".agents/skills/barros-v1-mesh/SKILL.md",
+      "authored": true,
+      "registered": "repository-native",
+      "discoverable": false,
+      "invoked": false,
+      "evidence": "04_Engines/CapabilityForge/MF-ALP-012/proof/skills.json"
+    },
+    {
+      "name": "barros-v1-tripo",
+      "version": "1.0.0",
+      "path": ".agents/skills/barros-v1-tripo/SKILL.md",
+      "authored": true,
+      "registered": "repository-native",
+      "discoverable": false,
+      "invoked": false,
+      "evidence": "04_Engines/CapabilityForge/MF-ALP-012/proof/skills.json"
+    },
+    {
+      "name": "barros-v1-motion",
+      "version": "1.1.0",
+      "path": ".agents/skills/barros-v1-motion/SKILL.md",
+      "authored": true,
+      "registered": "repository-native",
+      "discoverable": false,
+      "invoked": false,
+      "evidence": "09_Verification/receipts/MF-ALP-013.json"
+    },
+    {
+      "name": "barros-v1-atlas",
+      "version": "1.0.0",
+      "path": ".agents/skills/barros-v1-atlas/SKILL.md",
+      "authored": true,
+      "registered": "repository-native",
+      "discoverable": false,
+      "invoked": false,
+      "evidence": "04_Engines/CapabilityForge/MF-ALP-012/proof/skills.json"
+    },
+    {
+      "name": "barros-v1-identity",
+      "version": "1.0.0",
+      "path": ".agents/skills/barros-v1-identity/SKILL.md",
+      "authored": true,
+      "registered": "repository-native",
+      "discoverable": false,
+      "invoked": false,
+      "evidence": "04_Engines/CapabilityForge/MF-ALP-012/proof/skills.json"
+    },
+    {
+      "name": "barros-v1-perceptual",
+      "version": "1.0.0",
+      "path": ".agents/skills/barros-v1-perceptual/SKILL.md",
+      "authored": true,
+      "registered": "repository-native",
+      "discoverable": false,
+      "invoked": false,
+      "evidence": "04_Engines/CapabilityForge/MF-ALP-012/proof/skills.json"
+    },
+    {
+      "name": "barros-v1-cinema",
+      "version": "1.0.0",
+      "path": ".agents/skills/barros-v1-cinema/SKILL.md",
+      "authored": true,
+      "registered": "repository-native",
+      "discoverable": false,
+      "invoked": false,
+      "evidence": "04_Engines/CapabilityForge/MF-ALP-012/proof/skills.json"
+    },
+    {
+      "name": "barros-v1-performance",
+      "version": "1.0.0",
+      "path": ".agents/skills/barros-v1-performance/SKILL.md",
+      "authored": true,
+      "registered": "repository-native",
+      "discoverable": false,
+      "invoked": false,
+      "evidence": "04_Engines/CapabilityForge/MF-ALP-012/proof/skills.json"
+    },
+    {
+      "name": "barros-v1-archive",
+      "version": "1.0.0",
+      "path": ".agents/skills/barros-v1-archive/SKILL.md",
+      "authored": true,
+      "registered": "repository-native",
+      "discoverable": false,
+      "invoked": false,
+      "evidence": "04_Engines/CapabilityForge/MF-ALP-012/proof/skills.json"
     }
   ]
 }

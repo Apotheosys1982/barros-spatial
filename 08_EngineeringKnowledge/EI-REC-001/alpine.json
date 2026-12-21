@@ -1,0 +1,222 @@
+{
+  "project": "alpine",
+  "status": "passed",
+  "checked_at": "2026-12-21T01:47:54.496197+00:00",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "node": "v22.22.3",
+  "npm": "10.9.8",
+  "lock_sha256": "b504ed327cd14b9d640d0a3492b3f6d9cba064f4a7e2bf060900bf7567ef5fcf",
+  "input_manifest": "793c33552d8d0598e63158e6fdfafd32f2cc5c2c8759c8c75954abbb708a78b0",
+  "offline_install": true,
+  "used_saved_lighting": false,
+  "checks": "Hurdles, expert completions, playback across revisions, release tree",
+  "matched_outputs": {
+    "game/run/web/THREE-LICENSE.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+    "game/run/web/_headers": "d7887254b5acae52b699fe91224778e21f9ee22fef18ba6ffef7d69329915164",
+    "game/run/web/alpine-card.jpg": "947f14733d9c8f2c9a7953e2e1216369e4afda2fd0dda4787111319424ac63c5",
+    "game/run/web/alpine-d5b5f4b4b324.js": "d5b5f4b4b324c4e4d3c41c2e0861f31e728bfe0c3432d330d35d0667608aeec6",
+    "game/run/web/alpine.png": "0389ceda6cc4471c0b0b6b4ffc2d4a114d0a389088c2e3262c3df1eb22636936",
+    "game/run/web/descent.mp4": "6fdec337be1e57573794e661bc75b0d71e7a0eee3880af9dc995ef8f528d779f",
+    "game/run/web/index.html": "6578fe0e3447e53fec580fa77ba308d156a44d163e0b62320aeabc26c172d564",
+    "game/run/web/summit.jpg": "14b8e4449f79af670357c43255f66a9e7df9167022ab490b871686f08fd88dcf",
+    "game/run/web/trail-air.jpg": "b0448ffc659526fba6b51b6ddb5d3b0a0a51e916d9bd655b44a966fb632f37b0",
+    "game/run/web/trail-basin.jpg": "ba39d240111abb8474677b1dad7ce514431534e657b5d1609756c8cf4a031ecc",
+    "game/run/web/trail-kestrel.jpg": "9b666fe14996c4240111ea76a250756f00c3621b1089e8e118004861bdc17084",
+    "game/run/web/trail-park.jpg": "0a636844884f32cdf4431d5f7b29bf19dd1165c387f1bbe695f5ac71938734f5",
+    "game/run/web/trail-ridge.jpg": "d1a36b423a1d74d230b811124a069be772a33f17f8c1d2492f850ba8b4f823aa"
+  },
+  "elapsed_seconds": 4.67,
+  "max_child_rss_native_units": 401817600,
+  "limit": "Peak is the largest child reported by getrusage, bytes on macOS. No visual approval, external deployment or sustained performance test.",
+  "source_commit": "852d5de4185f347c00057c23616e0eafebc33655",
+  "method": "Git archive into a fresh directory, isolated npm cache, build, project checks, SHA-256 comparison",
+  "reference": "Preserved local product",
+  "artistic_approval": "not assessed",
+  "history": {
+    "time": "2026-12-21T01:51:03.388724+00:00",
+    "scope": "Archived output hashes only, using the current family toolchain",
+    "editions": {
+      "MF-ALP-012": {
+        "manifest": "ed41714bfc50a4f6806e1faf72f007a79c44f39c46b991c7e4bb81200f48df5e",
+        "outputs": {
+          "web/THREE-LICENSE.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+          "web/_headers": "280ea13587f93fd9ce2bede98cf4893b6e46f582eff31308c696c7fcbbfc76aa",
+          "web/alpine-card.jpg": "947f14733d9c8f2c9a7953e2e1216369e4afda2fd0dda4787111319424ac63c5",
+          "web/alpine-ef47cf7bb99d.js": "ef47cf7bb99d7a5df159f8fc7501e7e73a1cd151fde0bb6e11fd581229f6ce96",
+          "web/alpine.png": "0389ceda6cc4471c0b0b6b4ffc2d4a114d0a389088c2e3262c3df1eb22636936",
+          "web/descent.mp4": "0b90d41eff766a5fb781997fdd7fd8c0f91d75070e84ef03b7bc09a0143d7423",
+          "web/index.html": "5bd5443c3584d8dafbd37f1098c1db16e4172e1127517ab1c545b225063bf84b",
+          "web/summit.jpg": "14b8e4449f79af670357c43255f66a9e7df9167022ab490b871686f08fd88dcf"
+        }
+      },
+      "MF-ALP-013": {
+        "manifest": "0e44db242984f2d00816a6809c3ecfb3d98518e51e3e0f26822c6a8467d5451d",
+        "outputs": {
+          "web/THREE-LICENSE.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+          "web/_headers": "2ade9b54ebb44c086487f9a3a83b3d4725f07e76f13f415835a778755f1cc165",
+          "web/alpine-6a511b8451ab.js": "6a511b8451ab5e444d50acb8b806e0471cd57c097a8073106daf6876b5ff09da",
+          "web/alpine-card.jpg": "947f14733d9c8f2c9a7953e2e1216369e4afda2fd0dda4787111319424ac63c5",
+          "web/alpine.png": "0389ceda6cc4471c0b0b6b4ffc2d4a114d0a389088c2e3262c3df1eb22636936",
+          "web/descent.mp4": "6fdec337be1e57573794e661bc75b0d71e7a0eee3880af9dc995ef8f528d779f",
+          "web/index.html": "1d545140a8698ecaa4034aca60b2b40650d2e0ba83953b616238eec1eb635aea",
+          "web/summit.jpg": "14b8e4449f79af670357c43255f66a9e7df9167022ab490b871686f08fd88dcf"
+        }
+      },
+      "MF-ALP-014": {
+        "manifest": "8388c5190170d79017707879ab5e9fc0cd606072a9285173a8fb4689640d72bc",
+        "outputs": {
+          "web/THREE-LICENSE.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+          "web/_headers": "1e4fe2c76d17c9e6e78489f45558478d505e5a75114efe07085426dc4dd3477e",
+          "web/alpine-745542c26581.js": "745542c26581285dad2d4aac569b4c451542b0d4fcf5c0d3ba5dae9a14601ce3",
+          "web/alpine-card.jpg": "947f14733d9c8f2c9a7953e2e1216369e4afda2fd0dda4787111319424ac63c5",
+          "web/alpine.png": "0389ceda6cc4471c0b0b6b4ffc2d4a114d0a389088c2e3262c3df1eb22636936",
+          "web/descent.mp4": "6fdec337be1e57573794e661bc75b0d71e7a0eee3880af9dc995ef8f528d779f",
+          "web/index.html": "f2b109caab75181848253bebb2496202ffe8ca6d259a0b4d4aa4833b655e5304",
+          "web/summit.jpg": "14b8e4449f79af670357c43255f66a9e7df9167022ab490b871686f08fd88dcf",
+          "web/trail-basin.jpg": "ba39d240111abb8474677b1dad7ce514431534e657b5d1609756c8cf4a031ecc",
+          "web/trail-kestrel.jpg": "9b666fe14996c4240111ea76a250756f00c3621b1089e8e118004861bdc17084",
+          "web/trail-park.jpg": "0a636844884f32cdf4431d5f7b29bf19dd1165c387f1bbe695f5ac71938734f5",
+          "web/trail-ridge.jpg": "d1a36b423a1d74d230b811124a069be772a33f17f8c1d2492f850ba8b4f823aa"
+        }
+      },
+      "MF-ALP-015": {
+        "manifest": "f3167823ad1ad73dbeeefc176ab30b67b6e6dd2d0e62947575f051a01b062a4e",
+        "outputs": {
+          "web/THREE-LICENSE.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+          "web/_headers": "bc6024e1c6ded0c436ddf82e8d1e88bb8a42d1afdd8780c39dc20b14f6dcb819",
+          "web/alpine-2363820e1bfd.js": "2363820e1bfd4b172221f655e958d9f2b5dbc06d7aefec524e9f89901bd1700d",
+          "web/alpine-card.jpg": "947f14733d9c8f2c9a7953e2e1216369e4afda2fd0dda4787111319424ac63c5",
+          "web/alpine.png": "0389ceda6cc4471c0b0b6b4ffc2d4a114d0a389088c2e3262c3df1eb22636936",
+          "web/descent.mp4": "6fdec337be1e57573794e661bc75b0d71e7a0eee3880af9dc995ef8f528d779f",
+          "web/index.html": "1f53e5f6c6f74f3c1a7bb8b18490df6f3acdebdc682758002d453edae56634a8",
+          "web/summit.jpg": "14b8e4449f79af670357c43255f66a9e7df9167022ab490b871686f08fd88dcf",
+          "web/trail-basin.jpg": "ba39d240111abb8474677b1dad7ce514431534e657b5d1609756c8cf4a031ecc",
+          "web/trail-kestrel.jpg": "9b666fe14996c4240111ea76a250756f00c3621b1089e8e118004861bdc17084",
+          "web/trail-park.jpg": "0a636844884f32cdf4431d5f7b29bf19dd1165c387f1bbe695f5ac71938734f5",
+          "web/trail-ridge.jpg": "d1a36b423a1d74d230b811124a069be772a33f17f8c1d2492f850ba8b4f823aa"
+        }
+      },
+      "MF-ALP-016": {
+        "manifest": "fed571c414c8c5769e0a64f0a86a67424786fc0b21329ed5bc3887344f63c3b1",
+        "outputs": {
+          "web/THREE-LICENSE.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+          "web/_headers": "d16d6db4bbf16bb56822cfe4dcffef9cce27b75a77155424b454c4e578932ea8",
+          "web/alpine-4df2e06bc76e.js": "4df2e06bc76e0ca873e6ba4f246cc09b3cb5a98d7c1c2534ef91be88a80dac17",
+          "web/alpine-card.jpg": "947f14733d9c8f2c9a7953e2e1216369e4afda2fd0dda4787111319424ac63c5",
+          "web/alpine.png": "0389ceda6cc4471c0b0b6b4ffc2d4a114d0a389088c2e3262c3df1eb22636936",
+          "web/descent.mp4": "6fdec337be1e57573794e661bc75b0d71e7a0eee3880af9dc995ef8f528d779f",
+          "web/index.html": "59d37e21e7dec803c0028b5880fc995b5087a43a9f09bd1b0b8fad03af392d6a",
+          "web/summit.jpg": "14b8e4449f79af670357c43255f66a9e7df9167022ab490b871686f08fd88dcf",
+          "web/trail-basin.jpg": "ba39d240111abb8474677b1dad7ce514431534e657b5d1609756c8cf4a031ecc",
+          "web/trail-kestrel.jpg": "9b666fe14996c4240111ea76a250756f00c3621b1089e8e118004861bdc17084",
+          "web/trail-park.jpg": "0a636844884f32cdf4431d5f7b29bf19dd1165c387f1bbe695f5ac71938734f5",
+          "web/trail-ridge.jpg": "d1a36b423a1d74d230b811124a069be772a33f17f8c1d2492f850ba8b4f823aa"
+        }
+      },
+      "MF-ALP-017": {
+        "manifest": "5d879e3dd6194d5e703e8b9415683010ef5056e8cca0358992b935189747020b",
+        "outputs": {
+          "web/THREE-LICENSE.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+          "web/_headers": "8298a1564018086e4b32a9c2b855b65ea8462d34c4f8c56fdaa98c42dbce9cbc",
+          "web/alpine-80a8d1923ee2.js": "80a8d1923ee2f2a927a6401243f4242990d5c83e6f3542f66404cb279318c5e1",
+          "web/alpine-card.jpg": "947f14733d9c8f2c9a7953e2e1216369e4afda2fd0dda4787111319424ac63c5",
+          "web/alpine.png": "0389ceda6cc4471c0b0b6b4ffc2d4a114d0a389088c2e3262c3df1eb22636936",
+          "web/descent.mp4": "6fdec337be1e57573794e661bc75b0d71e7a0eee3880af9dc995ef8f528d779f",
+          "web/index.html": "f756d8e79cb1a3543dcd1f317c53c62b53efee69262460a6cfe3da26a747905c",
+          "web/summit.jpg": "14b8e4449f79af670357c43255f66a9e7df9167022ab490b871686f08fd88dcf",
+          "web/trail-basin.jpg": "ba39d240111abb8474677b1dad7ce514431534e657b5d1609756c8cf4a031ecc",
+          "web/trail-kestrel.jpg": "9b666fe14996c4240111ea76a250756f00c3621b1089e8e118004861bdc17084",
+          "web/trail-park.jpg": "0a636844884f32cdf4431d5f7b29bf19dd1165c387f1bbe695f5ac71938734f5",
+          "web/trail-ridge.jpg": "d1a36b423a1d74d230b811124a069be772a33f17f8c1d2492f850ba8b4f823aa"
+        }
+      },
+      "MF-ALP-018": {
+        "manifest": "22258f6cafdac90ab1cc6d2a27d0ef0fdc59b1158ae13ce0a69bdb12fe3bbd58",
+        "outputs": {
+          "web/THREE-LICENSE.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+          "web/_headers": "8298a1564018086e4b32a9c2b855b65ea8462d34c4f8c56fdaa98c42dbce9cbc",
+          "web/alpine-80a8d1923ee2.js": "80a8d1923ee2f2a927a6401243f4242990d5c83e6f3542f66404cb279318c5e1",
+          "web/alpine-card.jpg": "947f14733d9c8f2c9a7953e2e1216369e4afda2fd0dda4787111319424ac63c5",
+          "web/alpine.png": "0389ceda6cc4471c0b0b6b4ffc2d4a114d0a389088c2e3262c3df1eb22636936",
+          "web/descent.mp4": "6fdec337be1e57573794e661bc75b0d71e7a0eee3880af9dc995ef8f528d779f",
+          "web/index.html": "c2c88df40d6ac6368c449af39f51c85cbf4ec3b1a350fef2636d3485d80896a8",
+          "web/summit.jpg": "14b8e4449f79af670357c43255f66a9e7df9167022ab490b871686f08fd88dcf",
+          "web/trail-basin.jpg": "ba39d240111abb8474677b1dad7ce514431534e657b5d1609756c8cf4a031ecc",
+          "web/trail-kestrel.jpg": "9b666fe14996c4240111ea76a250756f00c3621b1089e8e118004861bdc17084",
+          "web/trail-park.jpg": "0a636844884f32cdf4431d5f7b29bf19dd1165c387f1bbe695f5ac71938734f5",
+          "web/trail-ridge.jpg": "d1a36b423a1d74d230b811124a069be772a33f17f8c1d2492f850ba8b4f823aa"
+        }
+      },
+      "MF-ALP-019": {
+        "manifest": "02010faa9b095a3dc2c7e77ff40d658fd4cf78e0e2972db8437e4bfae89140c5",
+        "outputs": {
+          "web/THREE-LICENSE.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+          "web/_headers": "18ac6a91fbd63aefd026a65b001e1c318c025216bd070f05f2fcf0db41508d8b",
+          "web/alpine-card.jpg": "947f14733d9c8f2c9a7953e2e1216369e4afda2fd0dda4787111319424ac63c5",
+          "web/alpine-daf4122b0e8b.js": "daf4122b0e8bc2115b53f05500ec602e6ca22356b7b48e0f25c0bff7f25a322e",
+          "web/alpine.png": "0389ceda6cc4471c0b0b6b4ffc2d4a114d0a389088c2e3262c3df1eb22636936",
+          "web/descent.mp4": "6fdec337be1e57573794e661bc75b0d71e7a0eee3880af9dc995ef8f528d779f",
+          "web/index.html": "49973c22f0e6ab4c55aab058b6ef2d87c0f65ea19578e3f2a1f48604ef82831f",
+          "web/summit.jpg": "14b8e4449f79af670357c43255f66a9e7df9167022ab490b871686f08fd88dcf",
+          "web/trail-basin.jpg": "ba39d240111abb8474677b1dad7ce514431534e657b5d1609756c8cf4a031ecc",
+          "web/trail-kestrel.jpg": "9b666fe14996c4240111ea76a250756f00c3621b1089e8e118004861bdc17084",
+          "web/trail-park.jpg": "0a636844884f32cdf4431d5f7b29bf19dd1165c387f1bbe695f5ac71938734f5",
+          "web/trail-ridge.jpg": "d1a36b423a1d74d230b811124a069be772a33f17f8c1d2492f850ba8b4f823aa"
+        }
+      },
+      "MF-ALP-020": {
+        "manifest": "51bdba659768ca7fe421556894e1e63e05ba3708e4e27bdaa6ce0aac017302fe",
+        "outputs": {
+          "web/THREE-LICENSE.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+          "web/_headers": "279bca01e88138fd4203c933bd1cae3cc0a0162eec100ea2b45fe6c69abc9619",
+          "web/alpine-4ce878d0c7e9.js": "4ce878d0c7e9fe10ca34c577b46497c337b421645b0802fa0a3401c03843639e",
+          "web/alpine-card.jpg": "947f14733d9c8f2c9a7953e2e1216369e4afda2fd0dda4787111319424ac63c5",
+          "web/alpine.png": "0389ceda6cc4471c0b0b6b4ffc2d4a114d0a389088c2e3262c3df1eb22636936",
+          "web/descent.mp4": "6fdec337be1e57573794e661bc75b0d71e7a0eee3880af9dc995ef8f528d779f",
+          "web/index.html": "e038afcbe4a3c63765e70714ce69a1b3dd776758bfb145b696dfd3bf53bbec69",
+          "web/summit.jpg": "14b8e4449f79af670357c43255f66a9e7df9167022ab490b871686f08fd88dcf",
+          "web/trail-basin.jpg": "ba39d240111abb8474677b1dad7ce514431534e657b5d1609756c8cf4a031ecc",
+          "web/trail-kestrel.jpg": "9b666fe14996c4240111ea76a250756f00c3621b1089e8e118004861bdc17084",
+          "web/trail-park.jpg": "0a636844884f32cdf4431d5f7b29bf19dd1165c387f1bbe695f5ac71938734f5",
+          "web/trail-ridge.jpg": "d1a36b423a1d74d230b811124a069be772a33f17f8c1d2492f850ba8b4f823aa"
+        }
+      },
+      "MF-ALP-021": {
+        "manifest": "737dbd5cbe10bd002994a8b530fff8e8560fd335820344c9aa8015550225a5d4",
+        "outputs": {
+          "web/THREE-LICENSE.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+          "web/_headers": "7efb04bede54c568ebfe461477bbaab12209ac0be7261619b31d8d226b448458",
+          "web/alpine-51a466832909.js": "51a466832909feb4fd152944d7130fe6c987e20ec86acf8bd15bc69c84c70516",
+          "web/alpine-card.jpg": "947f14733d9c8f2c9a7953e2e1216369e4afda2fd0dda4787111319424ac63c5",
+          "web/alpine.png": "0389ceda6cc4471c0b0b6b4ffc2d4a114d0a389088c2e3262c3df1eb22636936",
+          "web/descent.mp4": "6fdec337be1e57573794e661bc75b0d71e7a0eee3880af9dc995ef8f528d779f",
+          "web/index.html": "97dd97033fc1ec211e327e54890663923fee74bd09fde4900c3a16580adaefd6",
+          "web/summit.jpg": "14b8e4449f79af670357c43255f66a9e7df9167022ab490b871686f08fd88dcf",
+          "web/trail-air.jpg": "b0448ffc659526fba6b51b6ddb5d3b0a0a51e916d9bd655b44a966fb632f37b0",
+          "web/trail-basin.jpg": "ba39d240111abb8474677b1dad7ce514431534e657b5d1609756c8cf4a031ecc",
+          "web/trail-kestrel.jpg": "9b666fe14996c4240111ea76a250756f00c3621b1089e8e118004861bdc17084",
+          "web/trail-park.jpg": "0a636844884f32cdf4431d5f7b29bf19dd1165c387f1bbe695f5ac71938734f5",
+          "web/trail-ridge.jpg": "d1a36b423a1d74d230b811124a069be772a33f17f8c1d2492f850ba8b4f823aa"
+        }
+      },
+      "MF-ALP-022": {
+        "manifest": "b0fc3eb15153c213688bc086049f390f2adabe499378b0de81b43a798b4aefb4",
+        "outputs": {
+          "web/THREE-LICENSE.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+          "web/_headers": "0d067d081beb68340f10710a833e45d4fe59687a6114ad0615f71a5b0ba1a957",
+          "web/alpine-583dbacd3cf0.js": "583dbacd3cf08e8d9ff2db9e70f8e365bd5802c0b09448f1d69d810b7ac8851a",
+          "web/alpine-card.jpg": "947f14733d9c8f2c9a7953e2e1216369e4afda2fd0dda4787111319424ac63c5",
+          "web/alpine.png": "0389ceda6cc4471c0b0b6b4ffc2d4a114d0a389088c2e3262c3df1eb22636936",
+          "web/descent.mp4": "6fdec337be1e57573794e661bc75b0d71e7a0eee3880af9dc995ef8f528d779f",
+          "web/index.html": "ced16a6875cf7c5af2394954f9972f5279430387c10b6e5aacd2c3a480be3969",
+          "web/summit.jpg": "14b8e4449f79af670357c43255f66a9e7df9167022ab490b871686f08fd88dcf",
+          "web/trail-air.jpg": "b0448ffc659526fba6b51b6ddb5d3b0a0a51e916d9bd655b44a966fb632f37b0",
+          "web/trail-basin.jpg": "ba39d240111abb8474677b1dad7ce514431534e657b5d1609756c8cf4a031ecc",
+          "web/trail-kestrel.jpg": "9b666fe14996c4240111ea76a250756f00c3621b1089e8e118004861bdc17084",
+          "web/trail-park.jpg": "0a636844884f32cdf4431d5f7b29bf19dd1165c387f1bbe695f5ac71938734f5",
+          "web/trail-ridge.jpg": "d1a36b423a1d74d230b811124a069be772a33f17f8c1d2492f850ba8b4f823aa"
+        }
+      }
+    }
+  }
+}

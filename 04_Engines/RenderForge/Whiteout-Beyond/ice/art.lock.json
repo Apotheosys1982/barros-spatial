@@ -1,0 +1,143 @@
+[
+  {
+    "gate": 1,
+    "asset": "beyond-custodian-01",
+    "decision": {
+      "status": "pass",
+      "brief": "brief.md",
+      "decision": "decision.md",
+      "refinement": "design.png"
+    },
+    "files": {
+      "brief": "4cceccef1e931d93d87076442267b3e4f31001097818098fa74bcb33275e6cbd",
+      "refinement": "58947962691723893adb1ee19881123777781329cd381c6ba7f29a9513145437",
+      "decision": "81b571f7f74fdd60b0ec660717070525cc68c835bfdca8d3364d089a1f6c0f06",
+      "candidate/A": "9a2f9589d7957fb96b042c1a51bdfe3045ba8f116a91f3b7af5566e21b44f980",
+      "candidate/B": "9a2f9589d7957fb96b042c1a51bdfe3045ba8f116a91f3b7af5566e21b44f980",
+      "candidate/C": "9a2f9589d7957fb96b042c1a51bdfe3045ba8f116a91f3b7af5566e21b44f980"
+    },
+    "parent": null,
+    "candidates": {
+      "A": [
+        "concept.png",
+        "top"
+      ],
+      "B": [
+        "concept.png",
+        "middle"
+      ],
+      "C": [
+        "concept.png",
+        "base"
+      ]
+    },
+    "selected": "B",
+    "reviews": {
+      "flow_tone": "tone.md",
+      "flow_read": "read.md"
+    },
+    "reviewHashes": {
+      "flow_tone": "9eddd1adbef420c461c2019bf712fff128eb4f2e23d908fda5482ac7befb67b5",
+      "flow_read": "fda3a48a9ed8dfffb7dbc3ec58fe065e8c5788b25b28137439f4819fa2f9246e"
+    },
+    "corrections": [],
+    "sha256": "35b042eccf5c3a570ebff613fc37f500dbedeb43dd1a74a9128658a29a77cb51"
+  },
+  {
+    "gate": 2,
+    "asset": "beyond-custodian-01",
+    "decision": {
+      "status": "pass",
+      "specification": "spec.md",
+      "front": "design.png",
+      "side": "design.png",
+      "threeQuarter": "design.png",
+      "closeup": "design.png",
+      "construction": "design.png"
+    },
+    "files": {
+      "front": "58947962691723893adb1ee19881123777781329cd381c6ba7f29a9513145437",
+      "side": "58947962691723893adb1ee19881123777781329cd381c6ba7f29a9513145437",
+      "threeQuarter": "58947962691723893adb1ee19881123777781329cd381c6ba7f29a9513145437",
+      "closeup": "58947962691723893adb1ee19881123777781329cd381c6ba7f29a9513145437",
+      "construction": "58947962691723893adb1ee19881123777781329cd381c6ba7f29a9513145437",
+      "specification": "b0eccbcf020aa0c952734c5f9338227e861a3371c1568811ac11abb935ed3527"
+    },
+    "parent": "35b042eccf5c3a570ebff613fc37f500dbedeb43dd1a74a9128658a29a77cb51",
+    "corrections": [],
+    "sha256": "870881fb3c1e8a6ea09c9ea62d3257706c0b0cd95d3b5eaf884a3511bc24211a"
+  },
+  {
+    "gate": 3,
+    "asset": "beyond-custodian-01",
+    "decision": {
+      "status": "pass",
+      "model": "custodian.js",
+      "meshCheck": "mesh.json",
+      "comparison": "review.md"
+    },
+    "files": {
+      "model": "788454c9c382eea0838ff86654e928d0d1906fc31917b59182af10055cb42711",
+      "meshCheck": "27504a59bbe856b4d1ff5c93091b46a8440319ed6da18b07addc25a32f44064a",
+      "comparison": "9333011ab59dbbdb50b68e80b1bc984e5cfbccaf9f3ee4b45d2b16114e6e3212"
+    },
+    "parent": "870881fb3c1e8a6ea09c9ea62d3257706c0b0cd95d3b5eaf884a3511bc24211a",
+    "corrections": [],
+    "sha256": "1a6e073bc5e50d82a258185e4b9da81c753b953f6815bda7d820eccdaa8e16b4"
+  },
+  {
+    "gate": 4,
+    "asset": "beyond-custodian-01",
+    "decision": {
+      "status": "pass",
+      "texture": "design.png",
+      "detailRender": "detail.jpg",
+      "channels": "custodian.js",
+      "assessment": "review.md"
+    },
+    "files": {
+      "texture": "58947962691723893adb1ee19881123777781329cd381c6ba7f29a9513145437",
+      "channels": "788454c9c382eea0838ff86654e928d0d1906fc31917b59182af10055cb42711",
+      "detailRender": "7af3c04d650480540b909921d3ce156b16757676f22be860a2c713a300d1255a",
+      "assessment": "9333011ab59dbbdb50b68e80b1bc984e5cfbccaf9f3ee4b45d2b16114e6e3212"
+    },
+    "parent": "1a6e073bc5e50d82a258185e4b9da81c753b953f6815bda7d820eccdaa8e16b4",
+    "corrections": [
+      {
+        "record": {
+          "gate": 4,
+          "failure": "v1/detail.jpg",
+          "action": "review.md",
+          "recheck": "detail.jpg"
+        },
+        "files": {
+          "failure": "0186137be8aed4fe659c2af3dc6d310ae175dfb7e4ed315764be1bddb81e61a0",
+          "action": "9333011ab59dbbdb50b68e80b1bc984e5cfbccaf9f3ee4b45d2b16114e6e3212",
+          "recheck": "7af3c04d650480540b909921d3ce156b16757676f22be860a2c713a300d1255a"
+        }
+      }
+    ],
+    "sha256": "1df4dfe43c35abbad48d7e14f4ba065575bb89ecf766be94fdf750e881cf5d04"
+  },
+  {
+    "gate": 5,
+    "asset": "beyond-custodian-01",
+    "decision": {
+      "status": "pass",
+      "hero": "hero.jpg",
+      "alternate": "angle.jpg",
+      "comparison": "review.md",
+      "qa": "qa.md",
+      "qaReviewer": "flow_qa"
+    },
+    "files": {
+      "hero": "989b3a557f46c26999100c17d540eca3756a1a22c0caf8319bfccfacd25513a3",
+      "alternate": "f3e37ea836c1d8e6532e1c03781233a2647c6bd3b1b4fa11b09da424f0fda44c",
+      "comparison": "9333011ab59dbbdb50b68e80b1bc984e5cfbccaf9f3ee4b45d2b16114e6e3212",
+      "qa": "0e0cb127a4e1685f8e7ae136b72643427af5b204074cf1d0bc7bd77d5563b6f9"
+    },
+    "parent": "1df4dfe43c35abbad48d7e14f4ba065575bb89ecf766be94fdf750e881cf5d04",
+    "corrections": [],
+    "sha256": "94af92b5b2dee0949079aa4aa8f71962cf4a133e56fa8fe9e3184bb886e4c66d"
+  }
+]

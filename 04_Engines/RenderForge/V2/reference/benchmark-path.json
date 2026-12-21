@@ -1,0 +1,129 @@
+{
+  "build": "391ac0f0d4fdb9d1eb0adcd422e548bd24fe7a1c05bd49df00eb3dff1cafeace",
+  "renderer": "3.9.1",
+  "variant": "scalar_rgb",
+  "threads": 4,
+  "geometry": [
+    [
+      0,
+      "travertine",
+      12
+    ],
+    [
+      1,
+      "tile",
+      10712
+    ],
+    [
+      2,
+      "",
+      792
+    ]
+  ],
+  "omitted": [],
+  "settings": {
+    "shots": [],
+    "spp": 16,
+    "depth": 2,
+    "scale": 1.0,
+    "sun_only": true,
+    "stratified": false,
+    "suffix": "benchmark-path",
+    "no_normals": false,
+    "tier": null,
+    "crop": null,
+    "seed": 113
+  },
+  "shots": [
+    {
+      "name": "calibration",
+      "source": "391ac0f0d4fdb9d1eb0adcd422e548bd24fe7a1c05bd49df00eb3dff1cafeace",
+      "snapshot": "ec94733f412a3961001c25472a7e9e51c34411438a4f819b91941633dead01f5",
+      "camera": {
+        "id": "calibration",
+        "pos": [
+          0.72,
+          1.59,
+          3.48
+        ],
+        "aim": [
+          0,
+          0.56,
+          0
+        ],
+        "fov": 34,
+        "near": 0.05,
+        "far": 200,
+        "matrix": [
+          0.9792604195071027,
+          -6.938893903907228e-18,
+          -0.20260560403595226,
+          0,
+          -0.0564016374925484,
+          0.9604706035138825,
+          -0.27260791454731725,
+          0,
+          0.1945967267837058,
+          0.2783814285933569,
+          0.9405508461212447,
+          0,
+          0.72,
+          1.59,
+          3.48,
+          1
+        ],
+        "projection": [
+          1.839854597897329,
+          0,
+          0,
+          0,
+          0,
+          3.2708526184841404,
+          0,
+          0,
+          0,
+          0,
+          -1.000500125031258,
+          -1,
+          0,
+          0,
+          -0.1000250062515629,
+          0
+        ],
+        "exposure": 1.08,
+        "width": 640,
+        "height": 360,
+        "error": 0
+      },
+      "display_adapter_MAE": 0.0009360532276332378,
+      "tier": null,
+      "crop": null,
+      "passes": [
+        {
+          "seed": 113,
+          "batch": 16,
+          "spp": 16,
+          "elapsed_s": 1.314,
+          "display_rt": {
+            "coarse": 5.689046527777776,
+            "fine": 5.873577348090276
+          },
+          "linear_rt": {
+            "mae_channels": [
+              0.03152371197938919,
+              0.019746843725442886,
+              0.00880794133991003
+            ],
+            "absolute_mean": 0.02002631314098835,
+            "p95": 0.06668858230113983,
+            "avg_rt": 0.1842881143093109,
+            "avg_path": 0.20382925868034363
+          }
+        }
+      ],
+      "peak_rss": 185499648
+    }
+  ],
+  "practical_clearance": [],
+  "setup_s": 0.113
+}

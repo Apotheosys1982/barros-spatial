@@ -1,0 +1,70 @@
+{
+  "reason": "Previously sealed views replayed as regressions",
+  "rows": [
+    {
+      "id": "blind-A",
+      "mirror": 0,
+      "glError": 0,
+      "rt": {
+        "displayMAE": 0.5465278585069431,
+        "peak": 130.58159999999998,
+        "changed": 5672
+      },
+      "path": {
+        "displayMAE": 27.088615435763423,
+        "peak": 211.29739999999998,
+        "changed": 230369
+      }
+    },
+    {
+      "id": "blind-B",
+      "mirror": 0,
+      "glError": 0,
+      "rt": {
+        "displayMAE": 0.30682819270833395,
+        "peak": 94.377,
+        "changed": 5855
+      },
+      "path": {
+        "displayMAE": 18.452057742187833,
+        "peak": 227.4998,
+        "changed": 230365
+      }
+    },
+    {
+      "id": "blind-C",
+      "mirror": 1,
+      "glError": 0,
+      "rt": {
+        "displayMAE": 0.03588999131944444,
+        "peak": 71.8716,
+        "changed": 654
+      },
+      "path": {
+        "displayMAE": 31.215387602430752,
+        "peak": 197.2544,
+        "changed": 230351
+      }
+    },
+    {
+      "id": "blind-D",
+      "mirror": 0,
+      "glError": 0,
+      "rt": {
+        "displayMAE": 4.714519039930604,
+        "peak": 214.2286,
+        "changed": 56655
+      },
+      "path": {
+        "displayMAE": 20.746045282986685,
+        "peak": 223.1642,
+        "changed": 230395
+      }
+    }
+  ],
+  "build": {
+    "file": "Solstice.html",
+    "hash": "82cf3cf8f4b94f33207400ab1efcdaf9cef374172c1f17d687b84b984da029b6",
+    "chrome": "159.0.8154.108"
+  }
+}

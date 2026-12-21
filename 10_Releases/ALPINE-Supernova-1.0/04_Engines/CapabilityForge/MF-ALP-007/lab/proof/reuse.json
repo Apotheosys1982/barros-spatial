@@ -1,0 +1,84 @@
+{
+  "lift": {
+    "randomQueries": 481,
+    "ticks": 480,
+    "hz": 24,
+    "inputs": [
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        121,
+        -1,
+        0
+      ],
+      [
+        241,
+        -1,
+        1
+      ]
+    ],
+    "events": [
+      {
+        "event": "door",
+        "tick": 241
+      }
+    ]
+  },
+  "semanticTargets": [
+    {
+      "stance": "regular",
+      "grabbing": "Indy",
+      "role": "trail",
+      "edge": "toe",
+      "hand": "Right",
+      "balance": "Left",
+      "local": [
+        0.129,
+        -0.04,
+        0.027
+      ]
+    },
+    {
+      "stance": "regular",
+      "grabbing": "Weddle",
+      "role": "lead",
+      "edge": "toe",
+      "hand": "Left",
+      "balance": "Right",
+      "local": [
+        0.129,
+        0.111,
+        0.027
+      ]
+    },
+    {
+      "stance": "goofy",
+      "grabbing": "Indy",
+      "role": "trail",
+      "edge": "toe",
+      "hand": "Left",
+      "balance": "Right",
+      "local": [
+        -0.129,
+        -0.04,
+        0.027
+      ]
+    },
+    {
+      "stance": "goofy",
+      "grabbing": "Weddle",
+      "role": "lead",
+      "edge": "toe",
+      "hand": "Right",
+      "balance": "Left",
+      "local": [
+        -0.129,
+        0.111,
+        0.027
+      ]
+    }
+  ]
+}

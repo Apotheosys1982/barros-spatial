@@ -1,0 +1,145 @@
+{
+  "report": [
+    {
+      "method": "base",
+      "angle": "hero",
+      "shown": "",
+      "calls": 12,
+      "triangles": 110260
+    },
+    {
+      "method": "base",
+      "angle": "rear",
+      "shown": "",
+      "calls": 12,
+      "triangles": 110260
+    },
+    {
+      "method": "base",
+      "angle": "toe",
+      "shown": "",
+      "calls": 12,
+      "triangles": 110260
+    },
+    {
+      "method": "base",
+      "angle": "tail",
+      "shown": "",
+      "calls": 12,
+      "triangles": 110260
+    },
+    {
+      "method": "volume",
+      "angle": "hero",
+      "shown": "",
+      "calls": 12,
+      "triangles": 110260
+    },
+    {
+      "method": "volume",
+      "angle": "rear",
+      "shown": "",
+      "calls": 12,
+      "triangles": 110260
+    },
+    {
+      "method": "volume",
+      "angle": "toe",
+      "shown": "",
+      "calls": 12,
+      "triangles": 110260
+    },
+    {
+      "method": "volume",
+      "angle": "tail",
+      "shown": "",
+      "calls": 12,
+      "triangles": 110260
+    },
+    {
+      "method": "hold",
+      "angle": "hero",
+      "shown": "hold",
+      "calls": 12,
+      "triangles": 110260
+    },
+    {
+      "method": "hold",
+      "angle": "rear",
+      "shown": "hold",
+      "calls": 12,
+      "triangles": 110260
+    },
+    {
+      "method": "hold",
+      "angle": "toe",
+      "shown": "hold",
+      "calls": 12,
+      "triangles": 110260
+    },
+    {
+      "method": "hold",
+      "angle": "tail",
+      "shown": "hold",
+      "calls": 12,
+      "triangles": 110260
+    },
+    {
+      "method": "triple",
+      "angle": "hero",
+      "shown": "triple",
+      "calls": 1,
+      "triangles": 124986
+    },
+    {
+      "method": "triple",
+      "angle": "rear",
+      "shown": "triple",
+      "calls": 1,
+      "triangles": 124986
+    },
+    {
+      "method": "triple",
+      "angle": "toe",
+      "shown": "triple",
+      "calls": 1,
+      "triangles": 124986
+    },
+    {
+      "method": "triple",
+      "angle": "tail",
+      "shown": "triple",
+      "calls": 1,
+      "triangles": 124986
+    },
+    {
+      "method": "pair",
+      "angle": "hero",
+      "shown": "pair",
+      "calls": 1,
+      "triangles": 124984
+    },
+    {
+      "method": "pair",
+      "angle": "rear",
+      "shown": "pair",
+      "calls": 1,
+      "triangles": 124984
+    },
+    {
+      "method": "pair",
+      "angle": "toe",
+      "shown": "pair",
+      "calls": 1,
+      "triangles": 124984
+    },
+    {
+      "method": "pair",
+      "angle": "tail",
+      "shown": "pair",
+      "calls": 1,
+      "triangles": 124984
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,134 @@
+[
+  {
+    "gate": 1,
+    "asset": "whiteout-flux-rifle-02",
+    "decision": {
+      "status": "pass",
+      "brief": "art/brief.md",
+      "refinement": "art/1-Photo-1.jpg",
+      "decision": "art/decision.md"
+    },
+    "files": {
+      "brief": "00e50387b27a423c48fbaae1f92da387fadd273d62c1a482e9fcba2fc77a8f5a",
+      "refinement": "e5f6923cc0854df1273c7eb4f417413fec8acbc3c13e2265ac25e0fff180cc72",
+      "decision": "6269f260208a7ed03eda88a67165ef56f8e4692b37c29b37421d62de56bce4cf",
+      "candidate/A": "ac408adc9a985a9c72eefa0ff1b49e8bcf90d987a3763927a6c5d91fdb89d0ff",
+      "candidate/B": "ac408adc9a985a9c72eefa0ff1b49e8bcf90d987a3763927a6c5d91fdb89d0ff",
+      "candidate/C": "ac408adc9a985a9c72eefa0ff1b49e8bcf90d987a3763927a6c5d91fdb89d0ff",
+      "candidate/D": "4e7145844645a6db0d522c941ba22bdbe393917fde774444494f2dcf4d6917ce"
+    },
+    "parent": null,
+    "candidates": {
+      "A": [
+        "art/candidates.png",
+        "top"
+      ],
+      "B": [
+        "art/candidates.png",
+        "middle"
+      ],
+      "C": [
+        "art/candidates.png",
+        "bottom"
+      ],
+      "D": [
+        "art/2-Photo-2.jpg",
+        "supplied framing, screen right"
+      ]
+    },
+    "selected": "D",
+    "reviews": {
+      "art-director": "art/review-1.md",
+      "industrial-designer": "art/review-2.md"
+    },
+    "reviewHashes": {
+      "art-director": "87d4aca4e7ae4891ca07ded252a9d44779d0c03cb47765490694172affe72243",
+      "industrial-designer": "ad6d565735429a942b8b4d31ef15d2eee0ffbf15016176af7b177632badbe691"
+    },
+    "corrections": [],
+    "sha256": "411ed12b1bc51f21c730f9aad30cfffe34976f4fd6b292e4b8f6add11f5f0bb0"
+  },
+  {
+    "gate": 2,
+    "asset": "whiteout-flux-rifle-02",
+    "decision": {
+      "status": "pass",
+      "front": "art/5-Photo-5.jpg",
+      "side": "art/2-Photo-2.jpg",
+      "threeQuarter": "art/1-Photo-1.jpg",
+      "closeup": "art/5-Photo-5.jpg",
+      "construction": "art/1-Photo-1.jpg",
+      "specification": "art/spec.md"
+    },
+    "files": {
+      "front": "54e78cd44a8bd37589d9e51fa3bc15d3e400942cf59ac8be7f447869bbbd7a53",
+      "side": "4e7145844645a6db0d522c941ba22bdbe393917fde774444494f2dcf4d6917ce",
+      "threeQuarter": "e5f6923cc0854df1273c7eb4f417413fec8acbc3c13e2265ac25e0fff180cc72",
+      "closeup": "54e78cd44a8bd37589d9e51fa3bc15d3e400942cf59ac8be7f447869bbbd7a53",
+      "construction": "e5f6923cc0854df1273c7eb4f417413fec8acbc3c13e2265ac25e0fff180cc72",
+      "specification": "aa009328a1b39d3c9e76d5100e93ee3f580ac31a0c561fca66ff0f60bd501183"
+    },
+    "parent": "411ed12b1bc51f21c730f9aad30cfffe34976f4fd6b292e4b8f6add11f5f0bb0",
+    "corrections": [],
+    "sha256": "a259d0e969179dbfe6eb753ed7c21a3a5a1ba2ec8b92e74ad12bbf7358c2ed21"
+  },
+  {
+    "gate": 3,
+    "asset": "whiteout-flux-rifle-02",
+    "decision": {
+      "status": "pass",
+      "model": "model.js",
+      "meshCheck": "mesh.json",
+      "comparison": "geometry.md"
+    },
+    "files": {
+      "model": "cf2b4a22337fb672c16b86e5da3ebacb7c46d3adcc34f2da4ba073e8580bd87a",
+      "meshCheck": "f6216a86714af224bc064de731f2508cdb23ae251c9bb89368c6192733d23035",
+      "comparison": "0c6e268b3260f12a284c577a9f8358305237ebcf43e385d5cfaa4d7047ca7060"
+    },
+    "parent": "a259d0e969179dbfe6eb753ed7c21a3a5a1ba2ec8b92e74ad12bbf7358c2ed21",
+    "corrections": [],
+    "sha256": "2f4c093d0a2c134f2e5098045772da4f6122d3c31c73c1406bdfc9c115874245"
+  },
+  {
+    "gate": 4,
+    "asset": "whiteout-flux-rifle-02",
+    "decision": {
+      "status": "pass",
+      "texture": "art/finish.webp",
+      "channels": "model.js",
+      "detailRender": "detail.jpg",
+      "assessment": "material.md"
+    },
+    "files": {
+      "texture": "52679d9339af36b8c48353631b84af4d83d5da763a346520913ffdd0838a6f8c",
+      "channels": "cf2b4a22337fb672c16b86e5da3ebacb7c46d3adcc34f2da4ba073e8580bd87a",
+      "detailRender": "8d372bfd38e18ea8191b3eced73f1ec6bf8dab7846060214d6e7bce2c68d3b62",
+      "assessment": "aac7a8fc1193ecd0461aaa48c042788bec716704a4496cf156c1a24e45aec11a"
+    },
+    "parent": "2f4c093d0a2c134f2e5098045772da4f6122d3c31c73c1406bdfc9c115874245",
+    "corrections": [],
+    "sha256": "2c48248dd75169530c1e0249c01b6d0fa6f50d5108d27cee0a63b6787e318a91"
+  },
+  {
+    "gate": 5,
+    "asset": "whiteout-flux-rifle-02",
+    "decision": {
+      "status": "pass",
+      "hero": "hero.jpg",
+      "alternate": "alternate.jpg",
+      "comparison": "match.md",
+      "qaReviewer": "studioCritic",
+      "qa": "qa.md"
+    },
+    "files": {
+      "hero": "1b6784e89c20d5b2fdbf4cb771d0bfb42f5e1332b9eb32a3b72f2db55954f774",
+      "alternate": "92dfe64f4e44908a4a1ae55592271f6f994d02daba8aefc2fb07bcf5ce197ff6",
+      "comparison": "34af7b55277965fe0dcffe84714bb7b01d06d85185eef0a92b9fdaa46a1d14a9",
+      "qa": "f28607b782b0ae9f0da28ec6d0a503015346807abf39ac15dd9c4847fe8ad247"
+    },
+    "parent": "2c48248dd75169530c1e0249c01b6d0fa6f50d5108d27cee0a63b6787e318a91",
+    "corrections": [],
+    "sha256": "07d368dcb05237b8cb8f89086676b37f2a07e575c4c5f2310c88ea6b17fba2d7"
+  }
+]

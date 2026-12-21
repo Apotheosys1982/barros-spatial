@@ -1,0 +1,18 @@
+{
+ "node": "v22.22.3",
+ "platform": "darwin",
+ "arch": "arm64",
+ "npm": "10.9.8",
+ "install": "\nadded 4 packages in 1s\n",
+ "files": {
+  "data/world.json": "0dd780c4bd98f88cd51e30d4d79204d8ec361e65f2d88258433d5963228950cb",
+  "data/lab.json": "86bc02b289c1c10ff88830d5e55d4f405a9d8e1523680f7214d9c775bd0b9f9d",
+  "data/manifest.json": "b9baf03a1856fa1faaf6d72fa8c47d28c2cf94fe8a681412d66b87af0a08cee7",
+  "data/agent.json": "efc85bd025be8c604b2d23c5134074caf8f2838471c7f403d86a6a5a1ecc784e",
+  "data/world.schema.json": "4cfb40c13d617a9f665e4ff05ae8f761bb86a6e66536d2eeceef65c7cfc0b543",
+  "dist/Gallery.html": "0fcbed4106709fa4d95c305a006e234fa050b5dda4c22581dc9a230b10b58308",
+  "dist/Editor.html": "4df03793a5f0fa39ab5d839b9ccb40a0110a47bc9aabd459a62074cd6ee5a29f",
+  "dist/Laboratory.html": "e0f6e04a58b5f067b287bf2a8d7736a4e31ef9b8bb460f7cdb50494ff306e6ae",
+  "dist/Lanternwood.html": "e84e27ddb073b495033e75922112b2b870cb93198b13c88808601dd553d76992"
+ }
+}

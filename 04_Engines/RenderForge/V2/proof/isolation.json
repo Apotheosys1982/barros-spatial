@@ -1,0 +1,119 @@
+{
+  "build": {
+    "file": "Continuity.html",
+    "hash": "82a936417bf221c9b848f94762af53f319dc260267e4b8c3f0e7063843e72678",
+    "chrome": "159.0.8154.108"
+  },
+  "frames": {
+    "street": {
+      "all": {
+        "frame": 127.64457939761138,
+        "center": 103.68684177778235,
+        "error": 0
+      },
+      "noPractical": {
+        "frame": 126.09364513198375,
+        "center": 98.19960723958694,
+        "error": 0
+      },
+      "noHemisphere": {
+        "frame": 110.7158101519573,
+        "center": 84.75127188889286,
+        "error": 0
+      },
+      "noSun": {
+        "frame": 115.1220512066453,
+        "center": 97.28410609028252,
+        "error": 0
+      },
+      "noBounce": {
+        "frame": 125.24494460767104,
+        "center": 96.26992844097866,
+        "error": 0
+      },
+      "restored": {
+        "frame": 127.64457939761138,
+        "center": 103.68684177778235,
+        "error": 0
+      }
+    },
+    "living": {
+      "all": {
+        "frame": 74.7864115538698,
+        "center": 77.9818602812526,
+        "error": 0
+      },
+      "noPractical": {
+        "frame": 65.52889865454978,
+        "center": 61.86831907986103,
+        "error": 0
+      },
+      "noHemisphere": {
+        "frame": 73.9793676207107,
+        "center": 75.42795745833456,
+        "error": 0
+      },
+      "noSun": {
+        "frame": 72.34381564588207,
+        "center": 74.22596731250113,
+        "error": 0
+      },
+      "noBounce": {
+        "frame": 50.03824837844696,
+        "center": 61.890797333334184,
+        "error": 0
+      },
+      "restored": {
+        "frame": 74.7864115538698,
+        "center": 77.9818602812526,
+        "error": 0
+      }
+    },
+    "bath": {
+      "all": {
+        "frame": 130.55323550513856,
+        "center": 139.34772055207756,
+        "error": 0
+      },
+      "noPractical": {
+        "frame": 104.54386044971523,
+        "center": 119.49211919791409,
+        "error": 0
+      },
+      "noHemisphere": {
+        "frame": 130.23766053986114,
+        "center": 138.6101644305495,
+        "error": 0
+      },
+      "noSun": {
+        "frame": 130.1267608818739,
+        "center": 138.67959757291078,
+        "error": 0
+      },
+      "noBounce": {
+        "frame": 90.43470620229411,
+        "center": 90.97836719444994,
+        "error": 0
+      },
+      "restored": {
+        "frame": 130.55323550513856,
+        "center": 139.34772055207756,
+        "error": 0
+      }
+    }
+  },
+  "w": 640,
+  "h": 360,
+  "lights": [
+    1.85,
+    0.29,
+    0.85,
+    0.85,
+    2.6,
+    0.36,
+    0.36,
+    3.25,
+    0.95
+  ],
+  "interpretation": "Mean 8-bit display luma of whole frame and central half-width, half-height. One runtime term disabled per trial. The probe sky, cached reflections and prior light bakes stay fixed. Differences are not additive."
+}

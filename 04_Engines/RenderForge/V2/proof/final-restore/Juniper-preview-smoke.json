@@ -1,0 +1,95 @@
+{
+  "file": "Juniper-preview.html",
+  "hash": "cf4472722614a4f03610ddb3f96632888257222ea9d0070de4eedf02fac72c3e",
+  "chrome": "159.0.8154.108",
+  "bad": [],
+  "poses": [
+    [
+      "street",
+      0
+    ],
+    [
+      "living",
+      0
+    ],
+    [
+      "kitchen",
+      0
+    ],
+    [
+      "bedroom",
+      0
+    ],
+    [
+      "bath",
+      0
+    ],
+    [
+      "porch",
+      0
+    ],
+    [
+      "east",
+      0
+    ],
+    [
+      "rear",
+      0
+    ],
+    [
+      "detail",
+      0
+    ],
+    [
+      "garden",
+      0
+    ]
+  ],
+  "params": {
+    "length": 9.21,
+    "terrace": 2.07,
+    "windowWidth": 1.97,
+    "frame": "bronze",
+    "sofaOffset": 0.06
+  },
+  "width": 1.9699999999999998,
+  "barrier": false,
+  "shell": {
+    "isBox3": true,
+    "min": {
+      "x": -4.7129998207092285,
+      "y": -0.4320000112056732,
+      "z": -2.8559999465942383
+    },
+    "max": {
+      "x": 4.55049991607666,
+      "y": 2.7799999713897705,
+      "z": 2.799999952316284
+    }
+  },
+  "glazing": [
+    "iron",
+    "bronze",
+    "glass",
+    "EPDM",
+    "travertine",
+    "linen"
+  ],
+  "mirrors": 1,
+  "probes": [
+    {
+      "invalid": 14,
+      "blocked": 4032,
+      "filtered": 40671,
+      "nonfinite": 0
+    },
+    {
+      "invalid": 14,
+      "blocked": 4112,
+      "filtered": 40591,
+      "nonfinite": 0
+    }
+  ],
+  "hdr": 960,
+  "assemblies": 15
+}

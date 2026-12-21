@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-16T13:36:54.576981+00:00",
+  "work_order_id": "LF-INIT-001",
+  "operation": "Salt Hall v0.2 bounded browser and compiler qualification",
+  "method": "Offline Chrome, localhost timing, controlled input replay and independent isolated rebuild",
+  "input_references": [
+    "04_Engines/LightForge/scene.json",
+    "10_Releases/LF-INIT-001/checkpoint"
+  ],
+  "artifacts": [
+    "04_Engines/LightForge/README.md",
+    "04_Engines/LightForge/hashes.txt",
+    "04_Engines/LightForge/dist/manifest.json",
+    "04_Engines/LightForge/qa/walk.mp4",
+    "08_EngineeringKnowledge/LightForge/acceptance.json"
+  ],
+  "observed_results": [
+    "Both HTML outputs below 13 KiB, offline navigation and stairs passed, independent hashes verified"
+  ],
+  "errors": [
+    "First controlled walk ended below landing"
+  ],
+  "corrective_actions": [
+    "Extended input five frames and verified both routes"
+  ],
+  "next_authorized_action": "LightForge only. Review Salt Hall visual acceptance. Frontier Ground suspended until operator authorization.",
+  "environment": "Apple A18 Pro Metal",
+  "work_order_revision": "3.0.0",
+  "status": "passed",
+  "checks": [
+    "Standalone execution",
+    "Determinism",
+    "Preservation",
+    "Route"
+  ]
+}

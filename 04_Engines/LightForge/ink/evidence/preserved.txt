@@ -1,0 +1,14 @@
+dist/Fidelity.html: OK
+dist/Fidelity.html.br: OK
+dist/Fidelity.html.gz: OK
+dist/Fidelity.zip: OK
+dist/Micro.html: OK
+dist/Micro.html.br: OK
+dist/Micro.html.gz: OK
+dist/Micro.zip: OK
+dist/manifest.json: OK
+qa/Fidelity.json: OK
+qa/FidelityRoute.json: OK
+qa/Micro.json: OK
+qa/MicroRoute.json: OK
+../WorldForge/dist/index.html: OK

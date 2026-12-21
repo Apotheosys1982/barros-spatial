@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="sky" x2=".22" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#83e5ff"/><stop offset=".57" stop-color="#4384e0"/><stop offset="1" stop-color="#442073"/></linearGradient>
+    <linearGradient id="fur" x2=".16" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#f6f1ff"/><stop offset=".52" stop-color="#cbd9fc"/><stop offset="1" stop-color="#8885c4"/></linearGradient>
+    <linearGradient id="ear" x2=".1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ffb9c3"/><stop offset="1" stop-color="#bc669b"/></linearGradient>
+    <linearGradient id="iris" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#e2ffb0"/><stop offset="1" stop-color="#27bba6"/></linearGradient>
+    <clipPath id="tile"><rect x="72" y="69" width="880" height="880" rx="196"/></clipPath>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#171027" flood-opacity=".27"/></filter>
+    <path id="face" d="M251 518 Q208 417 223 279 Q227 233 264 251 Q366 294 411 361 Q504 335 608 360 Q664 291 757 251 Q798 231 800 281 Q815 424 770 514 Q824 605 776 694 Q725 779 512 798 Q299 779 248 694 Q199 605 251 518Z"/>
+    <clipPath id="head"><use href="#face"/></clipPath>
+  </defs>
+  <rect x="72" y="80" width="880" height="880" rx="196" fill="#261849" filter="url(#shadow)"/>
+  <g clip-path="url(#tile)">
+    <rect x="72" y="69" width="880" height="880" fill="url(#sky)"/>
+    <circle cx="734" cy="295" r="160" fill="#ffeea0"/>
+    <path d="M72 495 Q229 369 405 515 Q576 397 713 486 Q861 407 952 534 V950 H72Z" fill="#5abdac"/>
+    <path d="M72 601 Q230 496 433 654 Q611 574 761 617 Q851 546 952 600 V950 H72Z" fill="#39877f"/>
+    <path d="M72 782 Q388 662 952 854 V950 H72Z" fill="#2b456d"/>
+    <g fill="#fff4c1"><path d="M153 354q16-5 24-26 7 21 24 26-17 6-24 27-8-21-24-27Z"/><path d="M819 406q19-6 26-28 7 22 26 28-19 6-26 28-7-22-26-28Z"/></g>
+    <g stroke="#31234e" stroke-width="15" stroke-linejoin="round" filter="url(#shadow)">
+      <path d="M340 839 Q328 739 404 701 H622 Q701 745 681 839 Q620 884 512 886 Q403 879 340 839Z" fill="#7568ac"/>
+      <use href="#face" fill="url(#fur)"/>
+      <g clip-path="url(#head)" stroke="none" fill="#545385">
+        <path d="M424 337 Q453 399 463 449 Q472 474 490 467 Q482 395 467 337Z
+          M484 338 L511 447 Q518 466 530 447 L551 337Z M558 338 Q550 409 543 466 Q566 475 575 444 Q582 399 604 337Z"/>
+        <path d="M215 523 Q250 520 301 549 L221 554 M205 569 Q250 564 301 595 L201 606 M211 630 Q251 619 288 642 L222 661
+           M809 523 Q774 520 723 549 L803 554 M819 569 Q774 564 723 595 L823 606 M813 630 Q773 619 736 642 L802 661"/>
+      </g>
+      <path d="M263 303 Q322 315 367 373 Q313 388 274 433 Q257 383 263 303Z M761 303 Q702 315 657 373 Q711 388 750 433 Q767 383 761 303Z" fill="url(#ear)" stroke-width="8"/>
+      <path d="M442 677 Q465 637 511 654 Q566 637 589 676 Q621 733 563 754 Q513 764 461 752 Q406 738 442 677Z" fill="#fff8ec" stroke="none"/>
+      <path d="M313 557 Q351 484 433 522 Q466 548 446 598 Q406 642 351 616 Q316 600 313 557Z
+               M711 557 Q673 484 591 522 Q558 548 578 598 Q618 642 673 616 Q708 600 711 557Z" fill="url(#iris)" stroke="#362751" stroke-width="11"/>
+      <g fill="#282340" stroke="none"><ellipse cx="397" cy="567" rx="22" ry="43"/><ellipse cx="627" cy="567" rx="22" ry="43"/></g>
+      <g fill="#fff" stroke="none"><circle cx="385" cy="547" r="12"/><circle cx="615" cy="547" r="12"/><circle cx="408" cy="587" r="5"/><circle cx="638" cy="587" r="5"/></g>
+      <path d="M481 653 Q512 638 543 653 Q546 664 519 680 Q512 684 505 680 Q478 664 481 653Z" fill="#e987a5" stroke-width="8"/>
+      <path d="M512 679v19m0 0q-22 25-44 10m44-10q22 25 44 10" fill="none" stroke-width="8" stroke-linecap="round"/>
+      <g stroke="#fdf0ff" stroke-width="9" stroke-linecap="round">
+        <path d="M366 667l-80 -19m74 43-84 1m382-25 80-19m-74 43 84 1"/>
+      </g>
+      <path d="M369 789 Q511 844 655 789" fill="none" stroke="#48cbb6" stroke-width="21"/>
+      <circle cx="512" cy="831" r="30" fill="#ffdd68" stroke-width="8"/><circle cx="512" cy="830" r="10" fill="#fff2b1" stroke="none"/>
+    </g>
+  </g>
+  <rect x="76" y="73" width="872" height="872" rx="192" stroke="#ecebff" stroke-width="8" opacity=".55" fill="none"/>
+</svg>

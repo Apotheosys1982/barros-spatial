@@ -1,0 +1,171 @@
+{
+  "cases": [],
+  "finish": [
+    {
+      "mode": "gates",
+      "athlete": "male",
+      "pace": "sport",
+      "versus": true,
+      "steady": false,
+      "ghost": false,
+      "inside": true,
+      "source": "VERSUS / AVALANCHE CROWN",
+      "time": "2:14.21",
+      "detail": "+32 s penalties · Victory by 3.70 s · First ghost saved",
+      "s": 4000,
+      "title": "RUN COMPLETE",
+      "ticks": 12265,
+      "commits": [
+        "barros.supernova.MF-ALP-014.last",
+        "barros.alpine.ghost.18.sport.crown"
+      ],
+      "events": 1
+    },
+    {
+      "mode": "gates",
+      "athlete": "female",
+      "pace": "sport",
+      "versus": true,
+      "steady": true,
+      "ghost": true,
+      "inside": true,
+      "source": "VERSUS / AVALANCHE CROWN",
+      "time": "2:14.21",
+      "detail": "+32 s penalties · Victory by 3.70 s · Matched best",
+      "s": 4000,
+      "title": "RUN COMPLETE",
+      "ticks": 12265,
+      "commits": [
+        "barros.supernova.MF-ALP-014.last"
+      ],
+      "events": 1
+    },
+    {
+      "mode": "free",
+      "athlete": "male",
+      "pace": "cruise",
+      "versus": false,
+      "steady": false,
+      "ghost": false,
+      "inside": true,
+      "source": "FREE DESCENT / AVALANCHE CROWN",
+      "time": "1:45.33",
+      "detail": "",
+      "s": 4000,
+      "title": "RUN COMPLETE",
+      "ticks": 12639,
+      "commits": [
+        "barros.supernova.MF-ALP-014.last"
+      ],
+      "events": 1
+    },
+    {
+      "mode": "freestyle",
+      "athlete": "female",
+      "pace": "expert",
+      "versus": false,
+      "steady": false,
+      "ghost": false,
+      "inside": true,
+      "source": "FREESTYLE / AVALANCHE CROWN",
+      "time": "1:39.41",
+      "detail": "Best 0",
+      "s": 4000,
+      "title": "RUN COMPLETE",
+      "ticks": 11929,
+      "commits": [
+        "barros.supernova.MF-ALP-014.last"
+      ],
+      "events": 1
+    }
+  ],
+  "legacy": [
+    {
+      "v": 4,
+      "inside": true,
+      "source": "REPLAY / SWITCHBACK RIDGE",
+      "time": "1:11.06",
+      "detail": "+0 s penalties",
+      "s": 0,
+      "title": "RUN COMPLETE"
+    },
+    {
+      "v": 5,
+      "inside": true,
+      "source": "REPLAY / SWITCHBACK RIDGE",
+      "time": "0:56.68",
+      "detail": "+0 s penalties",
+      "s": 0,
+      "title": "RUN COMPLETE"
+    },
+    {
+      "v": 6,
+      "inside": true,
+      "source": "REPLAY / SWITCHBACK RIDGE",
+      "time": "0:56.68",
+      "detail": "+0 s penalties",
+      "s": 0,
+      "title": "RUN COMPLETE"
+    },
+    {
+      "v": 7,
+      "inside": true,
+      "source": "REPLAY / SWITCHBACK RIDGE",
+      "time": "0:56.76",
+      "detail": "+0 s penalties",
+      "s": 0,
+      "title": "RUN COMPLETE"
+    }
+  ],
+  "films": [
+    {
+      "inside": true,
+      "source": "EXPERT DUEL / AVALANCHE CROWN",
+      "time": "1:36.79",
+      "detail": "+0 s penalties · Male wins by 0.63 s",
+      "s": 0,
+      "title": "RUN COMPLETE"
+    },
+    {
+      "inside": true,
+      "source": "EXPERT DUEL / SWITCHBACK RIDGE",
+      "time": "0:56.76",
+      "detail": "+0 s penalties · Female wins by 2.37 s",
+      "s": 0,
+      "title": "RUN COMPLETE"
+    },
+    {
+      "inside": true,
+      "source": "EXPERT DUEL / KESTREL PASS",
+      "time": "0:46.78",
+      "detail": "+0 s penalties · Female wins by 0.08 s",
+      "s": 0,
+      "title": "RUN COMPLETE"
+    },
+    {
+      "inside": true,
+      "source": "EXPERT DUEL / PHANTOM BASIN",
+      "time": "0:44.88",
+      "detail": "+0 s penalties · Female wins by 0.24 s",
+      "s": 0,
+      "title": "RUN COMPLETE"
+    },
+    {
+      "inside": true,
+      "source": "EXPERT DUEL / SUPERNOVA PARK",
+      "time": "0:51.38",
+      "detail": "+0 s penalties · Female wins by 0.68 s",
+      "s": 0,
+      "title": "RUN COMPLETE"
+    },
+    {
+      "inside": true,
+      "source": "EXPERT DUEL / BIG AIR",
+      "time": "0:56.77",
+      "detail": "+0 s penalties · Female wins by 0.92 s",
+      "s": 0,
+      "title": "RUN COMPLETE"
+    }
+  ],
+  "directJump": true
+}

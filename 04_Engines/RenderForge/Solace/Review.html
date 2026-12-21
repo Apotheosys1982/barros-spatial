@@ -1,0 +1,31 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Solace · Design review</title>
+<style>
+body{background:#f4f0e6;color:#272f20;font:16px/1.6 -apple-system,BlinkMacSystemFont,Arial,sans-serif;margin:0 auto 9vh;width:min(1320px,90%)}a{color:inherit;text-underline-offset:5px}
+header,nav{display:flex;align-items:center;justify-content:space-between;gap:20px}nav{flex-wrap:wrap}header{padding:32px 0;border-bottom:1px solid #bebcaf}
+strong{font-size:12px;letter-spacing:3px}h1,h2{font:normal clamp(46px,7vw,108px)/1 Georgia;letter-spacing:-.046em;margin:6vh 0 25px}h2{font-size:clamp(30px,4vw,60px);margin:7vh 0 18px}
+section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(325px,100%),1fr));gap:20px}img{width:100%;height:auto;display:block}figure{margin:0}figcaption{font-size:14px;padding:.55em 0 1.4em}p{max-width:78ch}
+nav>a:first-child{border-radius:32px;color:#f4f0e6;background:#333c27;padding:10px 20px;text-decoration:none}
+@media(max-width:640px){header{align-items:flex-start;flex-direction:column}}
+</style>
+<header><strong>BARROS SPATIAL</strong><nav><a href="Solace.html">Visit the house ↗</a><a href="Walk.mp4">Play tour</a><a href="README.md">Build notes</a></nav></header>
+<h1>Solace</h1>
+<p>A single-storey garden home with 50.4 m² of enclosed footprint. The sheltered porch, garden path and open living space share a single axis. Select any image to see it at full size.</p>
+<div id="plates"></div>
+<script>
+const target=document.querySelector('#plates')
+function plate(title,desc,entries){
+ if(title)target.insertAdjacentHTML('beforeend','<h2>'+title+'</h2>')
+ if(desc)target.insertAdjacentHTML('beforeend','<p>'+desc+'</p>')
+ target.insertAdjacentHTML('beforeend','<section>'+entries.map(([src,caption])=>'<figure><a href="'+src+'"><img loading="lazy" alt="'+caption+'" src="'+src+'"></a><figcaption>'+caption+'</figcaption></figure>').join('')+'</section>')
+}
+plate('','',[['proof/4K-street.jpg','Garden approach · Chrome, 3840 × 2160']])
+for(let a of [['living','bedroom'],['bath','detail'],['kitchen','porch'],['east','rear']])plate('','',a.map(x=>['proof/'+(['living','bath','detail','bedroom'].includes(x)?'4K-':'')+x+'.jpg',({living:'Lounge and dining',bedroom:'Bedroom',bath:'Bathroom',detail:'Breeze block reveal',kitchen:'Kitchen',porch:'Porch',east:'Side approach',rear:'Rear elevation'})[x]]))
+plate('Design intent','Original generated studies. The live building interprets these references in three dimensions.',[['art/refined.png','Facade study'],['art/rooms/refined.png','Interior study'],['art/garden/refined.png','Garden study']])
+plate('Construction','Orthographic projections of the model with landscape hidden. The roof is hidden over the plan. These are visualizations only.',[['proof/south.jpg','South'],['proof/east-elevation.jpg','East'],['proof/plan-section.jpg','Roof removed']])
+plate('How light changes the room','Fixed camera, sun and exposure. The second frame adds four-bounce irradiance from the production geometry.',[['proof/no-bounce.jpg','Bounce disabled'],['proof/living.jpg','Bounce enabled']])
+plate('Surface response','Matched view with material response simplified, then restored.',[['proof/uniform-response.jpg','Flat normals and uniform roughness'],['proof/integrated.jpg','Authored normals and roughness']])
+plate('Independent check','Identical production mesh and camera inputs. Mitsuba traced the scene independently. The reference is grainy at 49 samples per pixel. Glass, lighting and the appearance of metals differ between the two renderers.',[])
+for(let [name,id] of [['Garden','street'],['Lounge','living'],['Bath','bath']])plate('','',[['rt','First baked pass'],['latest','Current build'],['ref','Mitsuba reference']].map(([suffix,caption])=>['reference/'+id+'-'+suffix+'.png',name+' · '+caption]))
+plate('Surface library','The texture sheets separate colour artwork, authored relief, occlusion, roughness and metal response. Fifteen finishes are bound in this scene. The rock study is reserved.',[['maps/oak.jpg','Millwork and stone'],['maps/mineral.jpg','Glaze and metal']])
+plate('','',[['maps/woven.jpg','Textile and cane'],['maps/garden.jpg','Garden finishes']])
+</script></html>

@@ -1,0 +1,1 @@
+Select B. A retains the unbroken half-sphere and lacks a rear landmark. C cuts deeply into the usable drum and obscures the mechanical opening. Retain B stepped ivory fins, a registered astronomical dial and two fan supports spreading to carry the panoramic terrace. Keep one storey and the working tracks rather than scaling the lantern to an arbitrary tower.

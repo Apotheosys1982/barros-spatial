@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "settings": {
+    "detail": 0,
+    "shine": 0.72,
+    "exposure": 0.72,
+    "water": 0,
+    "grass": 0,
+    "day": 1,
+    "night": 1
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "steady": [
+    {
+      "pace": "cruise",
+      "surface": "Mountain",
+      "min": 88.38,
+      "peak": 90.78,
+      "first": 2.275
+    },
+    {
+      "pace": "cruise",
+      "surface": "Groomed",
+      "min": 88.41,
+      "peak": 91.1,
+      "first": 2.275
+    },
+    {
+      "pace": "cruise",
+      "surface": "Packed",
+      "min": 88.88,
+      "peak": 91.56,
+      "first": 2.216666666666667
+    },
+    {
+      "pace": "cruise",
+      "surface": "Powder",
+      "min": 86.16,
+      "peak": 88.82,
+      "first": 4.625
+    },
+    {
+      "pace": "cruise",
+      "surface": "Rippled",
+      "min": 88.02,
+      "peak": 90.71,
+      "first": 2.325
+    },
+    {
+      "pace": "sport",
+      "surface": "Mountain",
+      "min": 91.11,
+      "peak": 93.49,
+      "first": 2.0166666666666666
+    },
+    {
+      "pace": "sport",
+      "surface": "Groomed",
+      "min": 91.13,
+      "peak": 93.82,
+      "first": 2.0166666666666666
+    },
+    {
+      "pace": "sport",
+      "surface": "Packed",
+      "min": 91.59,
+      "peak": 94.26,
+      "first": 1.9833333333333334
+    },
+    {
+      "pace": "sport",
+      "surface": "Powder",
+      "min": 88.85,
+      "peak": 91.53,
+      "first": 2.225
+    },
+    {
+      "pace": "sport",
+      "surface": "Rippled",
+      "min": 90.74,
+      "peak": 93.42,
+      "first": 2.05
+    },
+    {
+      "pace": "expert",
+      "surface": "Mountain",
+      "min": 93.92,
+      "peak": 96.21,
+      "first": 1.8333333333333333
+    },
+    {
+      "pace": "expert",
+      "surface": "Groomed",
+      "min": 93.95,
+      "peak": 96.52,
+      "first": 1.8333333333333333
+    },
+    {
+      "pace": "expert",
+      "surface": "Packed",
+      "min": 94.43,
+      "peak": 96.98,
+      "first": 1.8083333333333333
+    },
+    {
+      "pace": "expert",
+      "surface": "Powder",
+      "min": 91.56,
+      "peak": 94.24,
+      "first": 1.9833333333333334
+    },
+    {
+      "pace": "expert",
+      "surface": "Rippled",
+      "min": 93.55,
+      "peak": 96.14,
+      "first": 1.8583333333333334
+    }
+  ],
+  "old": [
+    {
+      "course": "ridge",
+      "score": 66,
+      "landings": 18,
+      "hits": 21
+    },
+    {
+      "course": "kestrel",
+      "score": 51,
+      "landings": 18,
+      "hits": 21
+    },
+    {
+      "course": "basin",
+      "score": 51,
+      "landings": 18,
+      "hits": 21
+    },
+    {
+      "course": "park",
+      "score": 51,
+      "landings": 18,
+      "hits": 21
+    }
+  ],
+  "expert": [
+    {
+      "course": "ridge",
+      "score": 66,
+      "landings": 18,
+      "hits": 19
+    },
+    {
+      "course": "kestrel",
+      "score": 51,
+      "landings": 18,
+      "hits": 20
+    },
+    {
+      "course": "basin",
+      "score": 51,
+      "landings": 18,
+      "hits": 20
+    },
+    {
+      "course": "park",
+      "score": 51,
+      "landings": 18,
+      "hits": 20
+    }
+  ],
+  "opponents": [
+    {
+      "course": "ridge",
+      "pace": "cruise",
+      "ticks": 15031
+    },
+    {
+      "course": "ridge",
+      "pace": "sport",
+      "ticks": 10014
+    },
+    {
+      "course": "ridge",
+      "pace": "expert",
+      "ticks": 9471
+    },
+    {
+      "course": "kestrel",
+      "pace": "cruise",
+      "ticks": 13545
+    },
+    {
+      "course": "kestrel",
+      "pace": "sport",
+      "ticks": 8466
+    },
+    {
+      "course": "kestrel",
+      "pace": "expert",
+      "ticks": 8131
+    },
+    {
+      "course": "basin",
+      "pace": "cruise",
+      "ticks": 15012
+    },
+    {
+      "course": "basin",
+      "pace": "sport",
+      "ticks": 8770
+    },
+    {
+      "course": "basin",
+      "pace": "expert",
+      "ticks": 8324
+    },
+    {
+      "course": "park",
+      "pace": "cruise",
+      "ticks": 13241
+    },
+    {
+      "course": "park",
+      "pace": "sport",
+      "ticks": 8410
+    },
+    {
+      "course": "park",
+      "pace": "expert",
+      "ticks": 7765
+    }
+  ],
+  "launchMs": 100
+}

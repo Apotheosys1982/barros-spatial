@@ -1,0 +1,129 @@
+[
+  {
+    "gate": 1,
+    "asset": "Lanternwood-courier-kit-01",
+    "decision": {
+      "status": "pass",
+      "brief": "direction/brief.md",
+      "refinement": "direction/kit.png",
+      "decision": "direction/decision.md"
+    },
+    "files": {
+      "brief": "a85ccc50fbbb60a7b1e092ff107c69cfb508220002fca8684e9c9f58d6c7be00",
+      "refinement": "2f5899326f5aa873ce00be64418d3b1f1c44a09661728056b0f3dc2b3e30ebf8",
+      "decision": "5cc8df0e7d290cbd03237f547f54a8634d3a5806404c744b968325f2e7136389",
+      "candidate/A": "5cd4b44bd8f62dc12c4de63eab2ef3f5430a12b4e6c7d5754f60b885075dd747",
+      "candidate/B": "5cd4b44bd8f62dc12c4de63eab2ef3f5430a12b4e6c7d5754f60b885075dd747",
+      "candidate/C": "5cd4b44bd8f62dc12c4de63eab2ef3f5430a12b4e6c7d5754f60b885075dd747"
+    },
+    "parent": null,
+    "candidates": {
+      "A": [
+        "direction/concepts.png",
+        "left"
+      ],
+      "B": [
+        "direction/concepts.png",
+        "center"
+      ],
+      "C": [
+        "direction/concepts.png",
+        "right"
+      ]
+    },
+    "selected": "B",
+    "reviews": {
+      "concept_direction": "direction/review-direction.md",
+      "concept_pixels": "direction/review-pixels.md"
+    },
+    "reviewHashes": {
+      "concept_direction": "621fb30ddac61d619d307c634db27fc5fa7e3300ea4ff2cb65145127ee445a9b",
+      "concept_pixels": "fe3aad148ee7548ee65319ccb8c75f9468f7ae81c4f23cf9b882cbe64730c961"
+    },
+    "corrections": [],
+    "sha256": "680638afeaaa949f92584f4520091857a812eee71c445855635d26d8cff344bc"
+  },
+  {
+    "gate": 2,
+    "asset": "Lanternwood-courier-kit-01",
+    "decision": {
+      "status": "pass",
+      "front": "direction/kit.png",
+      "side": "direction/kit.png",
+      "threeQuarter": "direction/kit.png",
+      "closeup": "direction/kit.png",
+      "construction": "direction/kit.png",
+      "specification": "direction/spec.md"
+    },
+    "files": {
+      "front": "2f5899326f5aa873ce00be64418d3b1f1c44a09661728056b0f3dc2b3e30ebf8",
+      "side": "2f5899326f5aa873ce00be64418d3b1f1c44a09661728056b0f3dc2b3e30ebf8",
+      "threeQuarter": "2f5899326f5aa873ce00be64418d3b1f1c44a09661728056b0f3dc2b3e30ebf8",
+      "closeup": "2f5899326f5aa873ce00be64418d3b1f1c44a09661728056b0f3dc2b3e30ebf8",
+      "construction": "2f5899326f5aa873ce00be64418d3b1f1c44a09661728056b0f3dc2b3e30ebf8",
+      "specification": "12c3bb41fa52fdc429f41441f859ec4bc9ff76685d18970d6ade3c72b88a69a9"
+    },
+    "parent": "680638afeaaa949f92584f4520091857a812eee71c445855635d26d8cff344bc",
+    "corrections": [],
+    "sha256": "5aa73cae9345dc507a3ff78eb7225d991f23ce850fd56cde24d8add800052aa9"
+  },
+  {
+    "gate": 3,
+    "asset": "Lanternwood-courier-kit-01",
+    "decision": {
+      "status": "pass",
+      "model": "src/kit.js",
+      "meshCheck": "direction/check.json",
+      "comparison": "direction/check.md"
+    },
+    "files": {
+      "model": "b4b9f3be8cc273e7dffb6b31f9d2dc331f5b223358e6ec40a6b972fef3c64ff9",
+      "meshCheck": "5f8bc2c863ae3f4c4da2b0a5f5060670c4af4c5c3f277bcb0ac1afcac19e157c",
+      "comparison": "42874b715015c927a77030fd8720baecebe97bcb60a7a1fde439442ae2fbda71"
+    },
+    "parent": "5aa73cae9345dc507a3ff78eb7225d991f23ce850fd56cde24d8add800052aa9",
+    "corrections": [],
+    "sha256": "857240991ed46e70fb48b7d4076995ccd3c87d45ebaabcb19ec94a569b9f351e"
+  },
+  {
+    "gate": 4,
+    "asset": "Lanternwood-courier-kit-01",
+    "decision": {
+      "status": "pass",
+      "texture": "direction/kit.png",
+      "channels": "src/kit.css",
+      "detailRender": "direction/desktop.png",
+      "assessment": "direction/check.md"
+    },
+    "files": {
+      "texture": "2f5899326f5aa873ce00be64418d3b1f1c44a09661728056b0f3dc2b3e30ebf8",
+      "channels": "cc3110cbb5128b1d2976715c28ed93cb608af97df897bf405317a1dbcdb7c1d3",
+      "detailRender": "5dbd09f8c1ae7279144cbf5021184d4b7798769872bcac1f7f3f089f84270a58",
+      "assessment": "42874b715015c927a77030fd8720baecebe97bcb60a7a1fde439442ae2fbda71"
+    },
+    "parent": "857240991ed46e70fb48b7d4076995ccd3c87d45ebaabcb19ec94a569b9f351e",
+    "corrections": [],
+    "sha256": "40f14199519318b760672cf01d0986af17a7623b22728f034d34759672d982d8"
+  },
+  {
+    "gate": 5,
+    "asset": "Lanternwood-courier-kit-01",
+    "decision": {
+      "status": "pass",
+      "hero": "direction/desktop.png",
+      "alternate": "direction/compact.png",
+      "comparison": "direction/check.md",
+      "qaReviewer": "independent_qa",
+      "qa": "direction/review-qa.md"
+    },
+    "files": {
+      "hero": "5dbd09f8c1ae7279144cbf5021184d4b7798769872bcac1f7f3f089f84270a58",
+      "alternate": "a3a93b982b997b6acfe0db1749d804b992402b863889c33c41a84d145adad176",
+      "comparison": "42874b715015c927a77030fd8720baecebe97bcb60a7a1fde439442ae2fbda71",
+      "qa": "de9fe7a7148856087cd0d7725ec60b70593b9c029a133260f859048532e42f14"
+    },
+    "parent": "40f14199519318b760672cf01d0986af17a7623b22728f034d34759672d982d8",
+    "corrections": [],
+    "sha256": "7d5c843a79aee985299e94ec73cea55da48f31c1632f4cf12d08b2a87a340192"
+  }
+]

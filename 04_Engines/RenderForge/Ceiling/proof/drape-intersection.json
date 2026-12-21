@@ -1,0 +1,199 @@
+{
+  "id": "Solstice",
+  "ms": 244061.527041,
+  "output": null,
+  "steps": [
+    {
+      "stage": "mesh-house",
+      "key": "b6cdb6ba33641f673a6a130844529668375852bd0a6503befabbe38077c521e0",
+      "hash": "d52ec2a8ae28b8ea26c61307a422117963780a81e2daa6625a276347925640ff",
+      "hit": false,
+      "ms": 369.15,
+      "bytes": 2001075
+    },
+    {
+      "stage": "mesh-rooms",
+      "key": "d568911e561cd3cf38c6d82cd4711b44802aa45a9da0e6a299a8d659b1614445",
+      "hash": "edb0b1fb082975b15b2d0207e24373a6736ce08730ce4456832f5b1309b30d68",
+      "hit": false,
+      "ms": 246.96,
+      "bytes": 3736324
+    },
+    {
+      "stage": "mesh-garden",
+      "key": "8dada58ef520fef543a470ab47619ad17cd63b850004e2e9af77f4e131cdf1eb",
+      "hash": "8355b74dd4b2d82ee58e519a2ae0e69a494c49ee02f6467c9cc31f6e7dc7b849",
+      "hit": false,
+      "ms": 94.59,
+      "bytes": 1129909
+    },
+    {
+      "stage": "diffuse-oak",
+      "key": "ae9647894b975272ac172d8d0a6e3483057a44bd401818c7be2cebf728c48db1",
+      "hash": "028acab2e08ce2336e670d885fa2ef8153e7c8d7769dcf8a1925e7c3b5d9b5a7",
+      "hit": false,
+      "ms": 63.89,
+      "bytes": 3072
+    },
+    {
+      "stage": "diffuse-walnut",
+      "key": "5bdec3514f77a2a724d3a2efeebff074480937a5f0b2b4fb68aab207671f3125",
+      "hash": "47d5827a56210664e0441a5807c5e438c94edac744fb0f3bf8a569dc5bd6c567",
+      "hit": false,
+      "ms": 82.86,
+      "bytes": 3072
+    },
+    {
+      "stage": "diffuse-plaster",
+      "key": "5af1ccd22109f249a48e040f746ff8b25325a7e3580929dc3983050fe6cc777e",
+      "hash": "8c8e4a2181f8af377b6614f04dad2497f23ab56a3c93c201f2098451eae11403",
+      "hit": false,
+      "ms": 67.34,
+      "bytes": 3072
+    },
+    {
+      "stage": "diffuse-travertine",
+      "key": "9cb6fc39b8db30022b47cc1ebb6f8572023586c29bc8543fd5d0c13c8e7683fc",
+      "hash": "4fb5586f3def9388a0bc90d6dfc763fc9c65de3baf3f3bfeb130671c57f5dbf0",
+      "hit": false,
+      "ms": 63,
+      "bytes": 3072
+    },
+    {
+      "stage": "diffuse-tile",
+      "key": "76b4863f915ec5470d799bc19a702e851936affef3be49d450f89289a9c5de45",
+      "hash": "02d381fb33acf9d41a289615277cc8b9518c09adace44cb6892d93c3e3c1e370",
+      "hit": false,
+      "ms": 58.69,
+      "bytes": 3072
+    },
+    {
+      "stage": "diffuse-clay",
+      "key": "8539172862e6f433cd1912576baf8a4a57870381ac0fd9cd25b955814d1f13a9",
+      "hash": "c503479ba916e1094df5107c310a841df9b992230f65e3337f1c2f356a16e2c9",
+      "hit": false,
+      "ms": 71.6,
+      "bytes": 3072
+    },
+    {
+      "stage": "diffuse-bronze",
+      "key": "67af3112b21e12823180ae072c81d18c10830f6cdd70b2be1c74d5fec9e15c83",
+      "hash": "9eb7e0dcc5f8e8451856844ca1c6eb91bc65eda0d9f6088fa165793f7b3f54af",
+      "hit": false,
+      "ms": 56.98,
+      "bytes": 3072
+    },
+    {
+      "stage": "diffuse-iron",
+      "key": "dd0c0731e208ac25c40cd92c72be67cef2d29ff9b6160c068749cdef287a9de6",
+      "hash": "9cfa5ddc855cff798cffa8d868a386d39d3e4420ad11b85f1eb527eb56e7b7c1",
+      "hit": false,
+      "ms": 57.22,
+      "bytes": 3072
+    },
+    {
+      "stage": "diffuse-boucle",
+      "key": "c35e18c16278d455302f129eb430691ef28aa9f3f2bd9a012cfef8ae93e30b34",
+      "hash": "49783501896fba4c50fc3ba72c8ca5fb899d1a9e9501058cdc781789ba38ca59",
+      "hit": false,
+      "ms": 95.44,
+      "bytes": 3072
+    },
+    {
+      "stage": "diffuse-linen",
+      "key": "c1a1eb0343c99d18133d89ff032e2e0ce16260d087cfb1943f996f3479865197",
+      "hash": "1138214cf21621b1e9319e46ab08090267fdd34e8668c9f31a8b679ebf3766d7",
+      "hit": false,
+      "ms": 87.22,
+      "bytes": 3072
+    },
+    {
+      "stage": "diffuse-cedar",
+      "key": "1205fb5739e51066260e70fd533759dc110f8b6fca14d8e9988a810c1e113a62",
+      "hash": "788d79eaaa2c0e9fb1f00198d6e9148477574eec4fe046ddaef62dbee5f4ebf1",
+      "hit": false,
+      "ms": 96.38,
+      "bytes": 3072
+    },
+    {
+      "stage": "diffuse-cane",
+      "key": "e95857348548c645eab30bbe8f368b43493706a165423cd6d8ae9e5debb01ad0",
+      "hash": "46406591101b689e16378780b776835d8690b5bdcac061a7203b734d22c882ed",
+      "hit": false,
+      "ms": 110.81,
+      "bytes": 3072
+    },
+    {
+      "stage": "diffuse-gravel",
+      "key": "f3e08a5e9ee3a3fe93087b08a88f60c6374663e1ab772fd94027ddeddce5a033",
+      "hash": "2c26f9118104a7454e001372f0d02f3381183c160b4c4d97ac4821ed195b5a65",
+      "hit": false,
+      "ms": 90.39,
+      "bytes": 3072
+    },
+    {
+      "stage": "diffuse-rock",
+      "key": "8390ee176c136d0c31cd704d6b1a9998ca127987527d7294802c339fa7896c98",
+      "hash": "bd487c8982e11dab94d80a0d51beb556ad73ea59951f44c1d0519bf47cf03c14",
+      "hit": false,
+      "ms": 79.02,
+      "bytes": 3072
+    },
+    {
+      "stage": "diffuse-bark",
+      "key": "761170a4c02109630651b297b8c68e6f6597f504e02fc7a22a349fff8ec493bb",
+      "hash": "b24e26c70e6f7c3cc8bf45dac086bb235c15bf6216b830961ff32ae5d891614c",
+      "hit": false,
+      "ms": 73.09,
+      "bytes": 3072
+    },
+    {
+      "stage": "diffuse-meadow",
+      "key": "6765973ac4d5597a3c8449822d7ff27b49b7107d9bdc39bc0675a2bc15fa7d2c",
+      "hash": "ad724ff2266594f268021d43737eee20c457bb2cb5cd409af0fbca3c111df2e8",
+      "hit": false,
+      "ms": 79.41,
+      "bytes": 3072
+    },
+    {
+      "stage": "native-code",
+      "key": "417bae7dfa9cbb469027cb54a3a3ba84d76b1ae99a40d1da4a0b900100db2514",
+      "hash": "2c633cdfe4d43df710942b370fb8c2b484724425a13136ae58f0346e51ae0ebb",
+      "hit": false,
+      "ms": 929.43,
+      "bytes": 55160
+    },
+    {
+      "stage": "export-closed",
+      "key": "2827605dc3bffbed984045007a888c7ddbd64da35c6d8221eddee4c6eddeff3e",
+      "hash": "8ed5b85221217fc4e3e163d8f5501a8f97f68994d6ceb28cc5bf7e52deefa8d3",
+      "hit": false,
+      "ms": 258.98,
+      "bytes": 3466224
+    },
+    {
+      "stage": "GI-closed",
+      "key": "4aac4531683754aa3e8b71f0fc6137db3830255f0c153c8b2cba50d7fecf424d",
+      "hash": "19518eb81cea425cdc7e3181b1b46aefca23b75eb3cd747ab632fdf4704468cb",
+      "hit": false,
+      "ms": 173983.55,
+      "bytes": 1520640
+    },
+    {
+      "stage": "export-open",
+      "key": "1ddd125dcccccdbb007b84388ce7b48be7a62187fabc4371b18fce74089b9a3a",
+      "hash": "3e5a17cc47a4ba219403e497bff4e1dca722c08b373a49959c14cf9f8da39fd5",
+      "hit": false,
+      "ms": 318.54,
+      "bytes": 3467542
+    },
+    {
+      "stage": "GI-open",
+      "key": "ef5cbdb9393d1f1345e56898cf1566c49ac9891d6bdf74c52649d4b19763a18b",
+      "hash": "a29abbc102caea0bebd45f027fdd513ed5c1da76d9a52b6ed1fbf0d7c57799e1",
+      "hit": false,
+      "ms": 66288.94,
+      "bytes": 1520640
+    }
+  ]
+}

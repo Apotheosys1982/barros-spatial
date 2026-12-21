@@ -1,0 +1,244 @@
+{
+  "order": "RF-GAME-015",
+  "continues": [
+    "RF-GAME-014D-Windup"
+  ],
+  "build": "WHITEOUT.html",
+  "inventory": [
+    "preserve",
+    "play",
+    "phone",
+    "interior",
+    "valley",
+    "plant",
+    "boss",
+    "save",
+    "resources",
+    "checks",
+    "perf",
+    "film",
+    "clean",
+    "receipt",
+    "art",
+    "hardware"
+  ],
+  "requirements": [
+    {
+      "RequirementId": "preserve",
+      "OriginalInstruction": "Keep Windup and other productions and public release unchanged",
+      "AssignedResponsibility": "Beyond",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/preserve.log"
+      ]
+    },
+    {
+      "RequirementId": "play",
+      "OriginalInstruction": "Continuous Kestrel mission to glacial reactor, offline desktop",
+      "AssignedResponsibility": "Beyond",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/loop.json",
+        "WHITEOUT.html"
+      ]
+    },
+    {
+      "RequirementId": "phone",
+      "OriginalInstruction": "Touch context priority, multitouch and full mobile route",
+      "AssignedResponsibility": "Beyond",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/phone/mission.json",
+        "proof/phone/gestures.json",
+        "proof/context.log"
+      ]
+    },
+    {
+      "RequirementId": "interior",
+      "OriginalInstruction": "Research wing, components, secret passage and lift",
+      "AssignedResponsibility": "Beyond",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "campaign.js",
+        "proof/passage.jpg"
+      ]
+    },
+    {
+      "RequirementId": "valley",
+      "OriginalInstruction": "Alpine valley, optional recovery and machinery",
+      "AssignedResponsibility": "Beyond",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "land.js",
+        "proof/valley.jpg"
+      ]
+    },
+    {
+      "RequirementId": "plant",
+      "OriginalInstruction": "Power distribution, environmental hazard and wave recovery",
+      "AssignedResponsibility": "Beyond",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/plant.jpg",
+        "campaign.js"
+      ]
+    },
+    {
+      "RequirementId": "boss",
+      "OriginalInstruction": "Original mechanical boss and phased finale",
+      "AssignedResponsibility": "Beyond",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "ice/art.lock.json",
+        "proof/reactor.jpg",
+        "proof/complete.jpg"
+      ]
+    },
+    {
+      "RequirementId": "save",
+      "OriginalInstruction": "Checkpoint persistence and recovery",
+      "AssignedResponsibility": "Beyond",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/checkpoint.json"
+      ]
+    },
+    {
+      "RequirementId": "resources",
+      "OriginalInstruction": "Streaming, bounded actors and quality control",
+      "AssignedResponsibility": "Beyond",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "land.js",
+        "proof/loop.json"
+      ]
+    },
+    {
+      "RequirementId": "checks",
+      "OriginalInstruction": "Collision, gestures, encounters and input",
+      "AssignedResponsibility": "Beyond",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/context.log",
+        "proof/loop.json"
+      ]
+    },
+    {
+      "RequirementId": "perf",
+      "OriginalInstruction": "Measure sustained pacing against 60 fps",
+      "AssignedResponsibility": "Beyond",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/perf.json",
+        "REVIEW.md"
+      ]
+    },
+    {
+      "RequirementId": "film",
+      "OriginalInstruction": "Campaign map and uninterrupted walkthrough",
+      "AssignedResponsibility": "Beyond",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "Campaign.mp4",
+        "Map.svg"
+      ]
+    },
+    {
+      "RequirementId": "clean",
+      "OriginalInstruction": "Archive reproduction",
+      "AssignedResponsibility": "Beyond",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "WHITEOUT-source.zip",
+        "proof/clean.log"
+      ]
+    },
+    {
+      "RequirementId": "receipt",
+      "OriginalInstruction": "Agent handoff and evidence",
+      "AssignedResponsibility": "Beyond",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "REVIEW.md",
+        "BLACKBOX.json",
+        "capability.json"
+      ]
+    },
+    {
+      "RequirementId": "art",
+      "OriginalInstruction": "Final operator review",
+      "AssignedResponsibility": "Beyond",
+      "ImplementationStatus": "Pending",
+      "VerificationStatus": "Pending",
+      "OutstandingWork": "Operator review",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "Campaign.mp4",
+        "ice/qa.md"
+      ]
+    },
+    {
+      "RequirementId": "hardware",
+      "OriginalInstruction": "Physical phone playtest",
+      "AssignedResponsibility": "Beyond",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Pending",
+      "OutstandingWork": "Touch emulation passed. No physical phone connected.",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/phone/mission.json",
+        "REVIEW.md"
+      ]
+    }
+  ],
+  "pinned": {
+    "WHITEOUT.html": "7fcbdc7c0f1e4a55d9364e4ceb0daa508b94534c3996bca7aca15c4c6fa404c1",
+    "WHITEOUT-source.zip": "8414ef1af57aeaf7ddcc2a86c1d3cc24a165e6f57f90012fb8f7cce833f597e4",
+    "Campaign.mp4": "e1b92e0d3095cbcd4935648fe3e850d25b89d77aca9ebfa58fadae71820d21b2",
+    "Map.svg": "eacaa683b47d0e033bba969f86730aabd00e592de8042cb7e2a20571647d6152",
+    "REVIEW.md": "60b8e49c63569db8c4370e53814ac927b77fde8511668cbb359179464a2466fd",
+    "BLACKBOX.json": "1a2064e4013bbbc0e8efba2fce3800e70a442043010666b92fa9a020aa2719ff"
+  }
+}

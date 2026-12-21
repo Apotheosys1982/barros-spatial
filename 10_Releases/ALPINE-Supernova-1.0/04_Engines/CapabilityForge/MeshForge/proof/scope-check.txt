@@ -1,0 +1,46 @@
+Latest authorized order: MeshForgeLocalDeployment V0.1 continues PERCEPTUALFORGE-ALPINE-002
+Inspect the latest playable at /Users/johnbarros/Documents/Codex/2026-12-06/exactly-we-don-t-need-to/BARROS-Spatial/04_Engines/CapabilityForge/MeshForge/trial/ALPINE.html
+MF.01.01 Inspect storage, Apple Silicon, memory, Python and existing MLX dependencies | Local inference Implemented Verified | proof/preflight.txt proof/postflight.txt
+MF.01.02 Verify repository revisions and record licenses | Local inference Implemented Verified | proof/commit.txt licenses/SF3D-LICENSE.md licenses/SF3D-NOTICE.md licenses/TripoSR-LICENSE licenses/BlenderMCP-LICENSE proof/versions.txt
+MF.01.03 Install SF3D MLX first in an isolated environment | Local inference Implemented Verified | proof/install.log proof/attempt.log proof/versions.txt
+MF.01.04 Acquire required SF3D weights | Local inference Partial Pending | proof/access.txt proof/weights.log proof/retry.log
+MF.02.01 Configure conservative MLX memory and masked local input | Local inference Implemented Verified | proof/attempt.log proof/retry.log
+MF.02.02 Run SF3D and verify textured output offline | Local inference Partial Pending | proof/attempt.log proof/access.txt
+MF.02.03 Measure SF3D peak memory and 8 GiB feasibility | Local inference Partial Pending | proof/attempt.log REPORT.md
+MF.02.04 Document primary failure before fallback | BLACKBOX Implemented Verified | proof/access.txt proof/attempt.log proof/fallback.log
+MF.02.05 Acquire and verify TripoSR CPU fallback weights and dependencies | Local inference Implemented Verified | proof/download-verified.txt proof/cpu-install.log
+MF.02.06 Perform offline CPU inference and repeat with the same crop | Local inference Implemented Verified | proof/initial-z-up/log results/rear/log results/front/log proof/repeat.log BLACKBOX.json
+MF.02.07 Measure fallback process memory and pressure | BLACKBOX Implemented Verified | results/rear/memory.log results/front/memory.log REPORT.md
+MF.02.08 Verify embedded textures and mesh extraction | BLACKBOX Implemented Verified | results/front/import.json results/rear/import.json results/paired/import.json
+MF.03.01 Load supplied Supernova artwork and prioritize rear view | Art and character Implemented Verified | ../Reconstruction/proof/crops.sha256 proof/preservation.log proof/initial-z-up/metrics.json
+MF.03.02 Generate actual textured character GLBs from rear and front | Art and character Implemented Verified | results/rear/Supernova.glb results/front/Supernova.glb
+MF.03.03 Produce a combined reference texture and compare to canonical views | Art and character Implemented Verified | results/paired/metrics.json Supernova.html proof/browser.json REPORT.md
+MF.03.04 Preserve original garment and equipment detail | Art and character Partial Pending | trial/control/Supernova.blend trial/proof/Movement.mp4 REPORT.md
+MF.03.05 Reject visually inferior candidates for release | Art and character Implemented Verified | REPORT.md BLACKBOX.json
+MF.04.01 Install Blender MCP and integrate with existing Blender | BlenderForge Implemented Verified | proof/versions.txt proof/mcp-paired.json
+MF.04.02 Register Codex MCP and verify scoped interactive inspection | BlenderForge Implemented Verified | proof/codex.log proof/mcp-rear.json proof/mcp-front.json proof/mcp-paired.json proof/mcp-rigged.json
+MF.04.03 Import results and inspect topology, materials and UVs | BlenderForge Implemented Verified | results/paired/import.json results/front/import.json results/rear/import.json
+MF.04.04 Evaluate rigging and animation compatibility in editable Blender project | BlenderForge Implemented Verified | proof/fit.json proof/inspection.json proof/rig.log trial/proof/skin.json
+MF.05.01 Test full 3D rider in existing RenderForge path without replacing production | ALPINE Implemented Verified | trial/ALPINE.html trial/control/Supernova.glb proof/preservation.log
+MF.05.02 Preserve existing movement architecture and accepted production files | ALPINE Implemented Verified | proof/preservation.log BLACKBOX.json
+MF.05.03 Test continuous reversal and third-person downhill camera | ALPINE Implemented Verified | trial/proof/browser.json trial/proof/inputs.json trial/proof/Movement.mp4
+MF.05.04 Benchmark rendering, frame pacing and resource counts | BLACKBOX Implemented Verified | trial/proof/run-1280-901.json proof/cadence.json REPORT.md
+MF.05.05 Qualify sustained 60 fps and physical mobile behavior | BLACKBOX Partial Pending | proof/sustained-context.txt trial/proof/run-1280-901.json REPORT.md
+MF.05.06 Promote only a visually qualified athlete to production | ALPINE Partial Pending | REPORT.md BLACKBOX.json
+MF.06.01 No hosted demos, remote inference, subscriptions or paid calls for this order | Local inference Implemented Verified | results/rear/metrics.json results/front/metrics.json README.md
+MF.06.02 No procedural body substitution or new generated artwork | Art and character Implemented Verified | proof/fit.json proof/repeat.log results/paired/metrics.json
+MF.06.03 Avoid unnecessary dependency duplication and uncontrolled memory pressure | Local inference Implemented Verified | proof/versions.txt proof/postflight.txt results/rear/memory.log
+MF.06.04 Deliver editable assets, playable specimen, reference comparison and hardware report | ALPINE Implemented Verified | Supernova.html trial/ALPINE.html trial/control/Supernova.blend trial/control/Supernova.glb REPORT.md
+MF.06.05 Deliver BLACKBOX verification and reusable production instructions | BLACKBOX Implemented Verified | README.md BLACKBOX.json registry.json
+Outstanding
+6
+MF.01.04 Partial Pending Obtain authorized checkpoint and validate the pinned hash. Official model requires authorized account access. HTTP 401 GatedRepo.
+MF.02.02 Partial Pending Run and repeat rear inference after checkpoint acquisition. Official model requires authorized account access. HTTP 401 GatedRepo.
+MF.02.03 Partial Pending Measure full RSS and MLX peak, swap and sustained memory pressure. Official model requires authorized account access. HTTP 401 GatedRepo.
+MF.03.04 Partial Pending Resolve color bleed, helmet and glove detail, cuff fit and joint deformation. Inspect independently. The combined study falls short of the turnaround at the helmet, hands and shoulders.
+MF.05.05 Partial Pending Repeat on stable power and a physical phone. Frame pacing varied and mobile checks used emulation.
+MF.05.06 Partial Pending Obtain independent review and operator acceptance before promotion. The combined study falls short of the turnaround at the helmet, hands and shoulders.
+Missing or stale
+0
+Artistic authority requires an explicit operator decision. Measurements cannot provide it.
+ALERT. Review these items before reporting. Repeat with --review 3997e2a4a8b009dc5654d3998f66c3c371fa5ebc8ceef5421466431e44ba1b96

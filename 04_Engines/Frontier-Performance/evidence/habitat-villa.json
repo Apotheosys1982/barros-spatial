@@ -1,0 +1,22 @@
+{
+  "info": {
+    "old": true,
+    "selected": true,
+    "moved": true,
+    "placed": true,
+    "newHit": true,
+    "cleared": true,
+    "invalid": true,
+    "lamp": true,
+    "x": 1.2
+  },
+  "report": {
+    "persisted": true,
+    "light": 0.34,
+    "separate": true,
+    "moved": true,
+    "removed": true,
+    "undid": true,
+    "recovered": true
+  }
+}

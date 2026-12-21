@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "ALPINE-PAD-152",
+  "revision": "1.5.2",
+  "issuing_authority": "John Barros · direct operator instructions",
+  "assigned_engine": "MotionForge",
+  "objective": "Layer flip, spin and grab on independent clocks and reduce accidental repeats.",
+  "authorized_scope": [
+    "Keep first-touch lift and filter incidental gestures",
+    "Brief trick anticipation with deliberate inputs",
+    "Preserve rotation speed and layer grabs, leave landing time",
+    "Check both athletes, older recordings and new timing",
+    "Update the desktop and existing Netlify game"
+  ],
+  "required_inputs": [
+    "ALPINE 1.5.1"
+  ],
+  "source_authority": [
+    "04_Engines/CapabilityForge/Trick-Pad-152/brief.md",
+    "00_MissionControl/Approvals/ALPINE-Netlify-standing.md"
+  ],
+  "dependencies": [
+    "RenderForge",
+    "ReplayForge"
+  ],
+  "implementation_stages": [
+    "Extend touch commands",
+    "Integrate air controller",
+    "Test, install and publish"
+  ],
+  "resource_constraints": [
+    "Reuse existing assets"
+  ],
+  "acceptance_criteria": [
+    "Touch triggers takeoff on the first consumed step",
+    "Repeated gestures chain within the current flight"
+  ],
+  "deliverables": [
+    "Desktop app and Netlify site"
+  ],
+  "verification_procedures": [
+    "04_Engines/CapabilityForge/Trick-Pad-152/README.md"
+  ],
+  "scope_approval": "Direct user request for responsive trick controls",
+  "release_authorization": "00_MissionControl/Approvals/ALPINE-Netlify-standing.md",
+  "state": "verification_pending",
+  "history": [
+    {
+      "timestamp": "2026-12-21T03:51:21.710255+00:00",
+      "from": "draft",
+      "to": "authorized",
+      "reason": "Direct user instructions documented retrospectively",
+      "evidence": [
+        {
+          "path": "04_Engines/CapabilityForge/Trick-Pad-152/brief.md",
+          "sha256": "d2c147e60afd03c2c2d3bff847067185a715de4950a923eb01dee372bc288005"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-21T03:51:21.710597+00:00",
+      "from": "authorized",
+      "to": "in_progress",
+      "reason": "Extended pad input and recorded commands",
+      "evidence": [
+        {
+          "path": "04_Engines/CapabilityForge/Trick-Pad-152/lab/src/air-chain.js",
+          "sha256": "87061114c32a2ccfb26743cbd4186e6c42f0fc7aa0145b700ebd8a73c8797716"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-21T03:51:21.710732+00:00",
+      "from": "in_progress",
+      "to": "verification_pending",
+      "reason": "Production URL checked. Physical phone experience remains for operator assessment.",
+      "evidence": [
+        {
+          "path": "04_Engines/CapabilityForge/Trick-Pad-152/proof/live-touch.json",
+          "sha256": "8774933d87ce461dfcde44f9a22e4b31c3b5e818d114f4f64afb9126ca57a4ed"
+        }
+      ]
+    }
+  ]
+}

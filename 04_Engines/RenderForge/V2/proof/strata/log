@@ -1,0 +1,6 @@
+Exported 138 103 45 108830912 bytes [ [ 'Sky', 'ShaderMaterial' ] ]
+jitc_llvm_init(): LLVM API initialization failed ..
+Reference geometry 103 groups 741198 triangles
+Loaded 6.46 seconds, 71 maps 1132527616
+strata {'seed': 7829, 'batch': 4096, 'spp': 4096, 'elapsed_s': 44.169, 'display_rt': {'coarse': 8.32974722222222, 'fine': 9.077085286458333}, 'linear_rt': {'mae_channels': [0.05571301281452179, 0.013280169107019901, 0.005552578717470169], 'absolute_mean': 0.02484861947596073, 'p95': 0.07576264441013336, 'avg_rt': 0.1329200714826584, 'avg_path': 0.1429251879453659}}
+strata {'seed': 8838, 'batch': 4096, 'spp': 8192, 'elapsed_s': 86.013, 'display_rt': {'coarse': 8.572421527777777, 'fine': 9.197387109375}, 'linear_rt': {'mae_channels': [0.057817697525024414, 0.012591776438057423, 0.005210094153881073], 'absolute_mean': 0.02520652674138546, 'p95': 0.08599740266799927, 'avg_rt': 0.1329200714826584, 'avg_path': 0.14366647601127625}, 'seed_comparison': {'coarse': 3.727089930555555, 'fine': 6.1219748046874995}, 'delta': {'coarse': 1.9713291666666655, 'fine': 3.095820052083333}, 'converged': {'coarse': False, 'fine': False}}

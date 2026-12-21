@@ -1,0 +1,143 @@
+[
+  {
+    "gate": 1,
+    "asset": "whiteout-ashera-follow-2",
+    "decision": {
+      "status": "pass",
+      "brief": "brief.md",
+      "decision": "decision.md",
+      "refinement": "open.png"
+    },
+    "files": {
+      "brief": "3e2bee501e66f9946f4ef5ddfeacace84548c93f9c3952cfccbebeb1162972d3",
+      "refinement": "96b97f5dd9e03b4094fd3a0afe41cd68aea2a31f9ec7828fc30cf1a974c4be72",
+      "decision": "6511e0565a9381e37343b89ad0fcd4a0ff88395202dec6ad7d23ee89ec2534a0",
+      "candidate/A": "0590e161043b3fd08822b934a142b64beda020ed57a3c2474bd60da290187bb3",
+      "candidate/B": "0590e161043b3fd08822b934a142b64beda020ed57a3c2474bd60da290187bb3",
+      "candidate/C": "0590e161043b3fd08822b934a142b64beda020ed57a3c2474bd60da290187bb3"
+    },
+    "parent": null,
+    "candidates": {
+      "A": [
+        "options.png",
+        "left"
+      ],
+      "B": [
+        "options.png",
+        "center"
+      ],
+      "C": [
+        "options.png",
+        "right"
+      ]
+    },
+    "selected": "B",
+    "reviews": {
+      "flow_tone": "tone.md",
+      "flow_read": "read.md"
+    },
+    "reviewHashes": {
+      "flow_tone": "b0177ded6608090db8d71fa9b38f566e8c3cbc331123a438083f3177a78136de",
+      "flow_read": "6515e45ef22b4a03b21516391a535cd893148a18af55fc4903d0d9e27d0d10a6"
+    },
+    "corrections": [
+      {
+        "record": {
+          "gate": 1,
+          "failure": "rejected.jpg",
+          "action": "decision.md",
+          "recheck": "open.png"
+        },
+        "files": {
+          "failure": "61275602617e8ba5a07e5f5ca2a5427c129438250221941e7a1a13269b9b3ef3",
+          "action": "6511e0565a9381e37343b89ad0fcd4a0ff88395202dec6ad7d23ee89ec2534a0",
+          "recheck": "96b97f5dd9e03b4094fd3a0afe41cd68aea2a31f9ec7828fc30cf1a974c4be72"
+        }
+      }
+    ],
+    "sha256": "c8997f5a5277f7ce4b3bcb8dc69a6ae40936ae1e78162b8e4837d45804f6f7e7"
+  },
+  {
+    "gate": 2,
+    "asset": "whiteout-ashera-follow-2",
+    "decision": {
+      "status": "pass",
+      "specification": "spec.md",
+      "front": "hold.png",
+      "side": "release.png",
+      "threeQuarter": "hold.png",
+      "closeup": "open.png",
+      "construction": "open.png"
+    },
+    "files": {
+      "front": "175af9f6f0458d6359d3ef7e13049c2bd9d47fdb01cb9d424d8ad2a3841d5b51",
+      "side": "07e1fb3678bc291ecd5e6b05331d9b9cf3ea4b2770d17888d3a49c4efb18fb78",
+      "threeQuarter": "175af9f6f0458d6359d3ef7e13049c2bd9d47fdb01cb9d424d8ad2a3841d5b51",
+      "closeup": "96b97f5dd9e03b4094fd3a0afe41cd68aea2a31f9ec7828fc30cf1a974c4be72",
+      "construction": "96b97f5dd9e03b4094fd3a0afe41cd68aea2a31f9ec7828fc30cf1a974c4be72",
+      "specification": "033c4dca0811146cb8bde00080bd47620d683ed5e54b30619d4ebaee9b03ce64"
+    },
+    "parent": "c8997f5a5277f7ce4b3bcb8dc69a6ae40936ae1e78162b8e4837d45804f6f7e7",
+    "corrections": [],
+    "sha256": "ce0c9ce72552812121506bba8fa39943bc865c5b00b8e6060e281099308c348d"
+  },
+  {
+    "gate": 3,
+    "asset": "whiteout-ashera-follow-2",
+    "decision": {
+      "status": "pass",
+      "model": "pose.js",
+      "meshCheck": "mesh.json",
+      "comparison": "review.md"
+    },
+    "files": {
+      "model": "60676bdb389ed40aa63af94827512bbb1b8d3197e3ab5c59d2a630d2961b90c4",
+      "meshCheck": "78dbe3ec8f9a3764deb91f347b12a2f677bf52562846d2ba98ac8b71bb438d40",
+      "comparison": "9f2036a94ea31c44c1c804977232658f5e04c89ce3936dc94f93995c71f1d574"
+    },
+    "parent": "ce0c9ce72552812121506bba8fa39943bc865c5b00b8e6060e281099308c348d",
+    "corrections": [],
+    "sha256": "a08420aadb972f7e88901752be159bb40c135430dca89e12f21036d355e8a374"
+  },
+  {
+    "gate": 4,
+    "asset": "whiteout-ashera-follow-2",
+    "decision": {
+      "status": "pass",
+      "texture": "open.webp",
+      "detailRender": "leave.jpg",
+      "channels": "pose.js",
+      "assessment": "review.md"
+    },
+    "files": {
+      "texture": "e4e036030624979a5615b3837df600307d62663ef682be1c3d4ad94b9cfa9024",
+      "channels": "60676bdb389ed40aa63af94827512bbb1b8d3197e3ab5c59d2a630d2961b90c4",
+      "detailRender": "92c36face59b426f7565b44304617195fb4c95baaec134aa46d021ddca40b1b8",
+      "assessment": "9f2036a94ea31c44c1c804977232658f5e04c89ce3936dc94f93995c71f1d574"
+    },
+    "parent": "a08420aadb972f7e88901752be159bb40c135430dca89e12f21036d355e8a374",
+    "corrections": [],
+    "sha256": "33fb412e583a0616ad12355771b25f243bb3b0c5e9c8e367a2cb7153718fe3bc"
+  },
+  {
+    "gate": 5,
+    "asset": "whiteout-ashera-follow-2",
+    "decision": {
+      "status": "pass",
+      "hero": "empty.jpg",
+      "alternate": "normal.jpg",
+      "comparison": "review.md",
+      "qa": "qa.md",
+      "qaReviewer": "flow_qa"
+    },
+    "files": {
+      "hero": "ab0831dd0b4c69731c7a76ed6bb7f4b4453c2908eb5ce71bce1d7a38b7a1cb58",
+      "alternate": "14989a48f6ba3aaf9698fcaf60f006574f1bc36297584ba12b8c2e302fda80e4",
+      "comparison": "9f2036a94ea31c44c1c804977232658f5e04c89ce3936dc94f93995c71f1d574",
+      "qa": "fac404b892c6043b5ee23d784c9037fd0ea0a67cea9d7fdf4c80b0bbcdf235c1"
+    },
+    "parent": "33fb412e583a0616ad12355771b25f243bb3b0c5e9c8e367a2cb7153718fe3bc",
+    "corrections": [],
+    "sha256": "57eb713b8a6e712201f0ea859015ef2e30e398278b3f653f72bc233f04574707"
+  }
+]

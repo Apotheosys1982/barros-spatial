@@ -1,0 +1,68 @@
+{
+  "status": "failed",
+  "checks": [
+    {
+      "name": "Blue-hour lighting, illuminated patio and daylight restore",
+      "value": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)"
+    },
+    {
+      "name": "Cabin light switch changes rendered interior pixels",
+      "value": {
+        "lit": 14685,
+        "dark": 9839
+      }
+    },
+    {
+      "name": "human uses back door in both directions",
+      "value": {
+        "deck": [
+          -1.25,
+          0.075,
+          -5.062916666666666
+        ],
+        "inside": [
+          -1.25,
+          0.14,
+          -1.3799999999999966
+        ]
+      }
+    },
+    {
+      "name": "cat uses back door in both directions",
+      "value": {
+        "deck": [
+          -1.25,
+          0.075,
+          -4.889583333333342
+        ],
+        "inside": [
+          -1.25,
+          0.14,
+          -1.5516666666666654
+        ]
+      }
+    },
+    {
+      "name": "Terrace slide starts automatically, plays stunt and splash, then restores control",
+      "value": {
+        "terrace": [
+          1.4586862626872388,
+          3.14,
+          -2.843501513418789
+        ],
+        "after": [
+          -0.588150260799834,
+          -0.345,
+          -8.699082573225029
+        ]
+      }
+    }
+  ],
+  "errors": [
+    "AssertionError [ERR_ASSERTION]: The input did not match the regular expression /Use springboard/. Input:\n\n'E · Climb surface'\n\n    at file:///Users/johnbarros/Documents/Codex/2026-12-06/exactly-we-don-t-need-to/BARROS-Spatial/04_Engines/WorldForge/tools/cabin-and-stunts-qa.mjs:186:10"
+  ],
+  "external": [],
+  "offline": true,
+  "sha256": "1720e1493a1e549a6558f226cd6413e6999f7da6ff11b3906b2170fe14bc88c4",
+  "backend": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)"
+}

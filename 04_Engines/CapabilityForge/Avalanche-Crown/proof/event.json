@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-21T03:33:08.067207+00:00",
+  "work_order_id": "ALPINE-AVALANCHE-CROWN-001",
+  "operation": "ALPINE 1.5.0 · Avalanche Crown, expert duel and MotionForge finish",
+  "method": "Compare six course definitions. Simulate landings and rider runs. Replay archived runs and instrument storage. Inspect Netlify, desktop and video capture. Measure frame intervals for 15 minutes.",
+  "input_references": [
+    "04_Engines/CapabilityForge/Avalanche-Crown/brief.md",
+    "09_Verification/receipts/MF-ALP-023.json"
+  ],
+  "artifacts": [
+    "09_Verification/receipts/ALPINE-AVALANCHE-CROWN-001.json",
+    "04_Engines/MotionForge/FinishForge/finish.mjs",
+    "04_Engines/MotionForge/FinishForge/README.md",
+    "04_Engines/CapabilityForge/Avalanche-Crown/README.md",
+    "04_Engines/CapabilityForge/Avalanche-Crown/web/index.html",
+    "04_Engines/CapabilityForge/Avalanche-Crown/lab/src/crown.js",
+    "04_Engines/CapabilityForge/Avalanche-Crown/proof/Trail-Guide.png",
+    "04_Engines/CapabilityForge/Avalanche-Crown/proof/Performance.md",
+    "04_Engines/CapabilityForge/Avalanche-Crown/proof/Limitations.md",
+    "04_Engines/CapabilityForge/Avalanche-Crown/proof/deploy.json",
+    "04_Engines/CapabilityForge/Avalanche-Crown/proof/site-integrity.json",
+    "04_Engines/CapabilityForge/Avalanche-Crown/proof/sustained.json",
+    "04_Engines/CapabilityForge/Avalanche-Crown/proof/lengths.json",
+    "04_Engines/CapabilityForge/Avalanche-Crown/proof/trials.json",
+    "04_Engines/CapabilityForge/Avalanche-Crown/proof/envelope.json",
+    "04_Engines/CapabilityForge/Avalanche-Crown/proof/regression.json",
+    "04_Engines/CapabilityForge/Avalanche-Crown/proof/live-smoke.json",
+    "04_Engines/CapabilityForge/Avalanche-Crown/proof/app-smoke.json",
+    "04_Engines/CapabilityForge/Avalanche-Crown/proof/Avalanche-Crown.mp4",
+    "04_Engines/CapabilityForge/Avalanche-Crown/proof/Crown-Drop.mp4",
+    "04_Engines/CapabilityForge/Avalanche-Crown/proof/Carve-female.mp4",
+    "04_Engines/CapabilityForge/Avalanche-Crown/proof/Carve-male.mp4",
+    "04_Engines/CapabilityForge/Avalanche-Crown/proof/Finish-Comparison.mp4"
+  ],
+  "observed_results": [
+    "Six unique lengths. 4000 m, 42 gates and seven sectors on Crown.",
+    "216 Crown approaches, 54 trick or straight flights and 36 course runs",
+    "Four instrumented finish commits, six duels and four legacy playback tests",
+    "59.959 FPS, p50 16.70 ms, p95 16.70 ms, p99 16.80 ms, maximum 150.00 ms",
+    "Netlify 6b28993790b1de4ed90e83b1 matched 13 runtime files with the desktop app after HTML normalization."
+  ],
+  "errors": [
+    "The initial cliff mesh crossed the drop. Some frame intervals exceeded 16.67 ms."
+  ],
+  "corrective_actions": [
+    "Keep dense snow columns near the landing and align samples at the cliff. Preserve the failed capture and timing tails."
+  ],
+  "next_authorized_action": "Review gameplay, mobile device feedback and operator artistic acceptance.",
+  "execution_environment": "Apple A18 Pro 8 GB · Chrome headless · 844 × 390 at 1x · offline desktop resources and public Netlify game in touch-emulated Chrome",
+  "verification_status": "passed"
+}

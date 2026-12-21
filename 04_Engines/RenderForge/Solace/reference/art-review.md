@@ -1,0 +1,17 @@
+# Solace | Independent visual read
+
+I compared the three refined design boards in art, art/rooms and art/garden with the four actual captures in proof. These observations refer to the intermediate c512943c lighting pass. The design boards use different lenses and daylight. They establish composition and material intent. Pixel judgments below use only the aligned renderer captures in reference.
+
+**Approach.** The screen's circular apertures, recessed white portal, dark outer fascia, slatted soffit and cedar bedroom fins survive the translation. The path and orange flowers guide the eye to the threshold. In the concept, warm wood is visible all the way to the handle. In street.jpg the entrance reads as a black opening. Restore some diffuse illumination in the recess. The first correction swung door luma from 120 to 39 against 70 in the independent render. The sunlit walk stays within one level. Foreground foliage also obscures the upper screen, and the narrow uninterrupted perimeter fence dominates the glimpses of hills. The planted approach is denser, more upright and less soft than the grassy drifts on the garden sheet.
+
+**Living.** The pendant-to-dining axis, green backsplash, fluted cabinet run, cream upholstery and rust/olive cushions are identifiable. The room reads warm evening, substantially lower in contrast at the sofa than the daylight reference. A short, hard stripe of light on the foreground rug draws more attention than the sofa. Preserve the corrected pendant shadow. The ceiling patch is now 87 against 76 independently, down from 178. A small textured object on the left wall or nonuniform greenery beyond the fence could give the left side more spatial depth. Keep the kitchen sightline clear.
+
+**Bedroom.** The slat headboard framed by paired bedside lights and side tables is the closest silhouette match. The terracotta throw fills the entire lower frame and has a uniformly wavy shoulder edge. A viewpoint slightly farther back or downward would show how the throw ends and how the bed meets the floor. The dark central pillow and broad plain left wall lose the subtle fabric and wall variation seen in the art.
+
+**Bath.** The green tile corner and brass-edged glazing convincingly establish the shower as a separate volume. The new mirror probe captures an opposing opening but its exaggerated blur still suggests frosted metal. The wall has lost the towel and textile rhythm of the study, and the toilet compresses the negative space around the vanity. A probe cannot guarantee correct mirror parallax under movement. Treat the mirror as the main remaining optical discrepancy.
+
+Priority for this pass is door legibility, then bedroom framing and mirror response. Editing the entire exposure to cure these local defects would move already close surfaces away from the independent render. Artistic acceptance remains with the operator.
+
+### Follow-up on 70eec338
+
+The final runtime approach restores warm wood and a readable vertical handle while retaining generous shadow at the threshold. The original door objection is resolved. I reviewed the final approach, living and bath against the matched independent cameras. The living ceiling no longer competes with the pendant. Shower readability, mirror blur, foreground planting density and limited color separation between the sofa and walls remain visible departures from the design boards. See README.md for region measurements and the bath regression.

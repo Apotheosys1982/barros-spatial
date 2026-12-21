@@ -1,0 +1,27 @@
+{
+  "project": "frontier-ground",
+  "status": "passed",
+  "checked_at": "2026-12-21T01:48:47.016559+00:00",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "node": "v22.22.3",
+  "npm": "10.9.8",
+  "lock_sha256": "d49c1a8c74fa6dec27144cb88922bd59af1da9d5fcf9e7305ed2a6ac473732b1",
+  "input_manifest": "4dedad11587e539ea0ae147b37a176dd9a088ab770cecacab5045c09b1bb771b",
+  "offline_install": true,
+  "used_saved_lighting": false,
+  "checks": "Party simulation and Chrome interaction, four HTML checksums",
+  "matched_outputs": {
+    "Frontier-Party/dist/index.html": "9b9c42f06c0e82b1e7d5f21267dcd5b75c3a0fdd443ff2b5eca5ecfdda608c00",
+    "WorldForge/dist/index.html": "756ff10b6caa4ae6e6063a55751ebb7571438fd5f34e79ad8662cb0eddff41db",
+    "Frontier-Performance/dist/index.html": "7f6114c5802676b9b84dca15c5592b1873c38a6c0cbbffb8f43b08a0d67c44fb",
+    "Frontier-Recreation/dist/index.html": "5a68fea21a838d03bd4a9f5905491751add5e3632d1f219932a32a073667d394"
+  },
+  "elapsed_seconds": 12.17,
+  "max_child_rss_native_units": 591233024,
+  "limit": "Peak is the largest child reported by getrusage, bytes on macOS. No visual approval, external deployment or sustained performance test.",
+  "source_commit": "852d5de4185f347c00057c23616e0eafebc33655",
+  "method": "Git archive into a fresh directory, isolated npm cache, build, project checks, SHA-256 comparison",
+  "reference": "Preserved local product",
+  "artistic_approval": "not assessed",
+  "history": null
+}

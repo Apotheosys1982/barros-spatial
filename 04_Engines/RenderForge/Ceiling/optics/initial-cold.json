@@ -1,0 +1,34 @@
+[
+  {
+    "stage": "export-closed",
+    "key": "2827605dc3bffbed984045007a888c7ddbd64da35c6d8221eddee4c6eddeff3e",
+    "hash": "8ed5b85221217fc4e3e163d8f5501a8f97f68994d6ceb28cc5bf7e52deefa8d3",
+    "hit": false,
+    "ms": 258.98,
+    "bytes": 3466224
+  },
+  {
+    "stage": "GI-closed",
+    "key": "4aac4531683754aa3e8b71f0fc6137db3830255f0c153c8b2cba50d7fecf424d",
+    "hash": "19518eb81cea425cdc7e3181b1b46aefca23b75eb3cd747ab632fdf4704468cb",
+    "hit": false,
+    "ms": 173983.55,
+    "bytes": 1520640
+  },
+  {
+    "stage": "export-open",
+    "key": "1ddd125dcccccdbb007b84388ce7b48be7a62187fabc4371b18fce74089b9a3a",
+    "hash": "3e5a17cc47a4ba219403e497bff4e1dca722c08b373a49959c14cf9f8da39fd5",
+    "hit": false,
+    "ms": 318.54,
+    "bytes": 3467542
+  },
+  {
+    "stage": "GI-open",
+    "key": "ef5cbdb9393d1f1345e56898cf1566c49ac9891d6bdf74c52649d4b19763a18b",
+    "hash": "a29abbc102caea0bebd45f027fdd513ed5c1da76d9a52b6ed1fbf0d7c57799e1",
+    "hit": false,
+    "ms": 66288.94,
+    "bytes": 1520640
+  }
+]

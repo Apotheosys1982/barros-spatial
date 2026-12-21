@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "asset": "Solace-rooms-01",
+  "selected": "A",
+  "candidates": {
+    "A": [
+      "art/rooms/candidates.png",
+      "row A"
+    ],
+    "B": [
+      "art/rooms/candidates.png",
+      "row B"
+    ],
+    "C": [
+      "art/rooms/candidates.png",
+      "row C"
+    ]
+  },
+  "reviews": {
+    "Creative": "art/rooms/decision.md",
+    "rooms": "art/rooms/review.md"
+  },
+  "gates": [
+    {
+      "status": "pass",
+      "brief": "art/rooms/candidates.txt",
+      "refinement": "art/rooms/refined.png",
+      "decision": "art/rooms/decision.md"
+    },
+    {
+      "status": "pass",
+      "front": "art/rooms/refined.png",
+      "side": "art/rooms/refined.png",
+      "threeQuarter": "art/rooms/refined.png",
+      "closeup": "art/rooms/refined.png",
+      "construction": "art/rooms/refined.png",
+      "specification": "art/rooms/spec.md"
+    },
+    {
+      "status": "pass",
+      "model": "src/rooms.js",
+      "meshCheck": "art/rooms/mesh.json",
+      "comparison": "art/rooms/comparison.md"
+    },
+    {
+      "status": "pass",
+      "texture": "maps/woven.png",
+      "channels": "src/materials.js",
+      "detailRender": "art/rooms/detail.jpg",
+      "assessment": "art/rooms/comparison.md"
+    },
+    {
+      "status": "pass",
+      "hero": "art/rooms/hero.jpg",
+      "alternate": "art/rooms/alternate.jpg",
+      "comparison": "art/rooms/comparison.md",
+      "qa": "art/rooms/qa.md",
+      "qaReviewer": "garden9"
+    },
+    {
+      "status": "pending"
+    }
+  ]
+}

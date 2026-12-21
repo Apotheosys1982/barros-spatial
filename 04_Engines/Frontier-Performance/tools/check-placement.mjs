@@ -1,0 +1,13 @@
+import {createCabin} from '../src/cabin.js';
+import {validateHome} from '../src/functional-placement.js';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+const {model}=createCabin({modern:true,backDoor:true});
+const audit=validateHome(model);
+console.log(audit.rows.filter(r=>r.issues.length).map(r=>[r.id,r.object,r.frontGap,r.issues]),audit.swings.filter(s=>s.hits.length));
+fs.writeFileSync('../../09_Verification/worldforge/FG-RES-003/interior/placement.json',JSON.stringify(audit,null,2));
+const wc=audit.rows.filter(r=>r.object==='WC floor pedestal');
+assert.equal(wc.length,2);assert(wc.every(r=>!r.issues.length));
+const tank=model.getObjectByName('Toilet cistern');
+tank.position.z+=.5;
+assert(validateHome(model).rows.some(r=>r.issues.includes('support or orientation')));

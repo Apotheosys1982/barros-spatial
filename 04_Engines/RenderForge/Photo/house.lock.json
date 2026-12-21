@@ -1,0 +1,129 @@
+[
+  {
+    "gate": 1,
+    "asset": "Solace-house-01",
+    "decision": {
+      "status": "pass",
+      "brief": "art/concepts.txt",
+      "refinement": "art/refined.png",
+      "decision": "art/decision.md"
+    },
+    "files": {
+      "brief": "89b8e4b3bebdad1eb25f1e43219d66542f29ab7394f99b79a9f33f8cd31f363d",
+      "refinement": "d0b6e0d8b8965c08084798311a90f52ae896769dae432600f7f88fc3fd4063c7",
+      "decision": "1622a9c449fe28856a64facfb15e00f94d0b7b0434355e7a2ad0c8732b9c785c",
+      "candidate/A": "0df5ea47d18c801c87d9fb25d6733863299978aaf0cdd722e93db2b2c722a5a6",
+      "candidate/B": "0df5ea47d18c801c87d9fb25d6733863299978aaf0cdd722e93db2b2c722a5a6",
+      "candidate/C": "0df5ea47d18c801c87d9fb25d6733863299978aaf0cdd722e93db2b2c722a5a6"
+    },
+    "parent": null,
+    "candidates": {
+      "A": [
+        "art/concepts.png",
+        "row A"
+      ],
+      "B": [
+        "art/concepts.png",
+        "row B"
+      ],
+      "C": [
+        "art/concepts.png",
+        "row C"
+      ]
+    },
+    "selected": "A",
+    "reviews": {
+      "Creative": "art/decision.md",
+      "Reference": "reference/critique.md"
+    },
+    "reviewHashes": {
+      "Creative": "1622a9c449fe28856a64facfb15e00f94d0b7b0434355e7a2ad0c8732b9c785c",
+      "Reference": "3d3334e791778e24cfb50bc153e54ecb3f25b34a0b24fa6eb01296f07749393c"
+    },
+    "corrections": [],
+    "sha256": "26c072bd73ef28f8b5dfd0b5114c46b6d97d2b38eb39e2fd15342168eb8d6db5"
+  },
+  {
+    "gate": 2,
+    "asset": "Solace-house-01",
+    "decision": {
+      "status": "pass",
+      "front": "art/refined.png",
+      "side": "art/refined.png",
+      "threeQuarter": "art/refined.png",
+      "closeup": "art/refined.png",
+      "construction": "art/refined.png",
+      "specification": "art/spec.md"
+    },
+    "files": {
+      "front": "d0b6e0d8b8965c08084798311a90f52ae896769dae432600f7f88fc3fd4063c7",
+      "side": "d0b6e0d8b8965c08084798311a90f52ae896769dae432600f7f88fc3fd4063c7",
+      "threeQuarter": "d0b6e0d8b8965c08084798311a90f52ae896769dae432600f7f88fc3fd4063c7",
+      "closeup": "d0b6e0d8b8965c08084798311a90f52ae896769dae432600f7f88fc3fd4063c7",
+      "construction": "d0b6e0d8b8965c08084798311a90f52ae896769dae432600f7f88fc3fd4063c7",
+      "specification": "683276f6eb7931030392b03ae005edd8ef5f53df77ae0e42088e684adbf2e300"
+    },
+    "parent": "26c072bd73ef28f8b5dfd0b5114c46b6d97d2b38eb39e2fd15342168eb8d6db5",
+    "corrections": [],
+    "sha256": "12343324fa57ed7063bbd2fe99fc167fee2845970f2957f99645e6c3a53fd7e2"
+  },
+  {
+    "gate": 3,
+    "asset": "Solace-house-01",
+    "decision": {
+      "status": "pass",
+      "model": "src/house.js",
+      "meshCheck": "art/mesh.json",
+      "comparison": "art/comparison.md"
+    },
+    "files": {
+      "model": "b91727e2fab73e16d5b641974aa997d56e071c3bfad5ee219e5a89b372e5d8d3",
+      "meshCheck": "395f7038a61ee47e80a803f4c6d0bee8d5464b1b4ee9f231af9417ed1633a66e",
+      "comparison": "23794ae47674e1226c5b4d0732e864e96925de079624bff19d82839cc92874da"
+    },
+    "parent": "12343324fa57ed7063bbd2fe99fc167fee2845970f2957f99645e6c3a53fd7e2",
+    "corrections": [],
+    "sha256": "a32183044f1004cf7ae368a746388a1064f388e75f46b0bb200eb449c8b68660"
+  },
+  {
+    "gate": 4,
+    "asset": "Solace-house-01",
+    "decision": {
+      "status": "pass",
+      "texture": "maps/oak.png",
+      "channels": "src/materials.js",
+      "detailRender": "art/detail.jpg",
+      "assessment": "art/comparison.md"
+    },
+    "files": {
+      "texture": "d906aeea7861a857ace865acdf171da6192c8b8635dc058324748aab48264879",
+      "channels": "f6f361f809bcbe41b972021cbb371ef3f2c1768663657c17f796e75f1dd51cc5",
+      "detailRender": "aa807c3449a5b2fc9a1959735e77bf7200a07dec255a87bbaf074412babaaa46",
+      "assessment": "23794ae47674e1226c5b4d0732e864e96925de079624bff19d82839cc92874da"
+    },
+    "parent": "a32183044f1004cf7ae368a746388a1064f388e75f46b0bb200eb449c8b68660",
+    "corrections": [],
+    "sha256": "cec13904e726a961fa2bc244b26f0073c06a630155736be0358fdda348b19dc4"
+  },
+  {
+    "gate": 5,
+    "asset": "Solace-house-01",
+    "decision": {
+      "status": "pass",
+      "hero": "art/hero.jpg",
+      "alternate": "art/alternate.jpg",
+      "comparison": "art/comparison.md",
+      "qa": "art/qa.md",
+      "qaReviewer": "rooms9"
+    },
+    "files": {
+      "hero": "332ff4f82e02bce9d17ef31babc7da067a7a6a0ab65c41350ccc86ded1e98e73",
+      "alternate": "9883deffa729ddf051a07bb3be3be38330f8161ab2e5c5b39da45653fb598df0",
+      "comparison": "23794ae47674e1226c5b4d0732e864e96925de079624bff19d82839cc92874da",
+      "qa": "c50f29ea906e1a4742fa189a707f57e61c32575f60d7c766be672d6622a54a31"
+    },
+    "parent": "cec13904e726a961fa2bc244b26f0073c06a630155736be0358fdda348b19dc4",
+    "corrections": [],
+    "sha256": "4faa6982568f03985e149509aa01adb9ef34e8055ce3c0934f85ab60a09ccebd"
+  }
+]

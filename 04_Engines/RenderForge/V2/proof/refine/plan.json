@@ -1,0 +1,38 @@
+{
+  "build": "82a936417bf221c9b848f94762af53f319dc260267e4b8c3f0e7063843e72678",
+  "rules": "Follow-up only. Fixed geometric center of the same image after full 128x80 region failed seed convergence at 512. Higher budget, smaller domain. Do not replace the prior result.",
+  "conditions": [
+    {
+      "name": "center",
+      "camera": [
+        [
+          1.825,
+          1.51,
+          1.436
+        ],
+        [
+          1.898,
+          1.57,
+          -2.576
+        ],
+        37
+      ],
+      "door": 0.62,
+      "sunFactor": 0.84,
+      "crop": [
+        616,
+        344,
+        48,
+        32
+      ],
+      "batches": [
+        512,
+        512,
+        1024,
+        2048,
+        4096
+      ],
+      "seed": 3497
+    }
+  ]
+}

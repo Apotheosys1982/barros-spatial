@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-18T06:03:21.818121+00:00",
+  "work_order_id": "RF-SURFACE-008",
+  "work_order_revision": "1.0.0",
+  "environment": "Chrome 159.0.8154.108 offline \u00b7 Apple A18 Pro \u00b7 8 GiB \u00b7 ANGLE Metal",
+  "operation": "Ascendant local technical staging. Artistic decision pending.",
+  "method": "Three studios, reference locks, independent cross-review, camera pairs and offline Chrome with fixed exposure. Native WASM regeneration and clean source build.",
+  "input_references": [
+    "04_Engines/RenderForge/Zenith/Aether.html",
+    "04_Engines/RenderForge/Ascendant/surface/authority.md"
+  ],
+  "artifacts": [
+    "04_Engines/RenderForge/Ascendant/Aether.html",
+    "04_Engines/RenderForge/Ascendant/Review.html",
+    "04_Engines/RenderForge/Ascendant/Walk.mp4",
+    "04_Engines/RenderForge/Ascendant/scope.json",
+    "04_Engines/RenderForge/Ascendant/evidence/blackbox8.json",
+    "04_Engines/RenderForge/Ascendant/surface/SurfaceInk.yaml",
+    "04_Engines/RenderForge/Ascendant/evidence/route.json",
+    "04_Engines/RenderForge/Ascendant/evidence/route1080.json",
+    "04_Engines/RenderForge/Ascendant/evidence/clean.log",
+    "04_Engines/RenderForge/Ascendant/REPORT.md",
+    "04_Engines/RenderForge/Ascendant/Ascendant-Offline.zip",
+    "04_Engines/RenderForge/Ascendant/Ascendant-Source.zip"
+  ],
+  "observed_results": [
+    "591378843c9ed1412567e4011489fa98f25b7e79f73bdab44d9901c7b4317d60",
+    "14 compiled mesh finishes plus 6 terrain bindings for rock and snow. 35 pairs. Seven JPEG and one PNG native 4K inspections. 411 baseline files unchanged.",
+    "55.18 FPS at 720p and 39.58 FPS at 1080p on camera routes. 60 preferred remains open.",
+    "See authority.md for missing historical definitions. No operator approval."
+  ],
+  "errors": [],
+  "corrective_actions": [
+    "Closed aperture ends, addressed exposed pier perimeter and checked deeper sockets.",
+    "Boosted window response and board variation. Rejected a mistimed capture, explicitly sized the target and measured each replacement."
+  ],
+  "status": "passed",
+  "checks": [
+    "Passed local staging tests only",
+    "Verified player traversal, dome axes, native buffer, five-bounce replay, filters and delivery rebuild."
+  ],
+  "next_authorized_action": "Operator review. Recover missing original records if available. No release."
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-17T23:02:40.299338+00:00",
+  "work_order_id": "RF-INIT-001",
+  "work_order_revision": "1.0.0",
+  "operation": "Local Aether prototype",
+  "environment": "A18 Pro 8 GiB Chrome ANGLE Metal",
+  "method": "Offline Chrome tests, temporary clean build, FFprobe",
+  "input_references": [
+    "04_Engines/RenderForge/Aether/world.json"
+  ],
+  "artifacts": [
+    "04_Engines/RenderForge/Aether/Aether.html",
+    "04_Engines/RenderForge/Aether/Aether.mp4",
+    "04_Engines/RenderForge/Aether/Walk.mp4",
+    "04_Engines/RenderForge/Aether/evidence/results.json",
+    "04_Engines/RenderForge/Aether/evidence/SHA256",
+    "04_Engines/RenderForge/Aether/README.md"
+  ],
+  "observed_results": [
+    "Byte-identical HTML and WASM",
+    "600 trailer frames and 384 walking frames",
+    "Closed-door and terrace boundary checks passed"
+  ],
+  "errors": [],
+  "corrective_actions": [
+    "Reduced skyline occlusion and corrected slit orientation"
+  ],
+  "status": "passed",
+  "checks": [
+    "Local prototype only"
+  ],
+  "next_authorized_action": "Local review"
+}

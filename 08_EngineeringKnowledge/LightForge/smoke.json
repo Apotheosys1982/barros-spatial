@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-16T13:32:18.834Z",
+  "esbuild": "0.28.2",
+  "chrome": "159.0.8154.107",
+  "playwright": "1.65.2",
+  "src": "const n=4;globalThis.result=16;\n",
+  "offlineInlineResult": 16,
+  "fragmentCompiled": true
+}

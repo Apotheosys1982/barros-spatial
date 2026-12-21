@@ -1,0 +1,4 @@
+interface:
+  display_name: "BARROS · CharacterIdentityLock"
+  short_description: "Normalize the same athlete across distinct 3D poses using equi"
+  default_prompt: "Use $barros-v1-identity to review the current work and apply the verified CharacterIdentityLock procedure."

@@ -1,0 +1,158 @@
+{
+  "timestamp": "2026-12-07T06:06:14.647654+00:00",
+  "execution_environment": "ComputeNode-001",
+  "work_order_id": "TS-MF-001",
+  "operation": "Verify local MotionForge release candidate from extracted source",
+  "source_ref": "motionforge-v0.1.0-rc.1",
+  "commit": "33952e6986f5b511b2848d12cd16b292cca4e738",
+  "zip_sha256": "44d722a8bb309df4abe31bcc7155ac6cfed78ed4b273eec7c2806793fabef3c0",
+  "zip_size_bytes": 26659220,
+  "integrity_manifest_files_verified": 170,
+  "artifacts": [
+    "10_Releases/MotionForge-v0.1.0-rc.1.zip",
+    "10_Releases/MotionForge-v0.1.0-rc.1.zip.sha256",
+    "10_Releases/MotionForge-v0.1.0-rc.1-contents.zip.sha256"
+  ],
+  "method": [
+    "lab.py export-source and verify-zip",
+    "shasum -a 256 -c",
+    "byte-identical ZIP replay",
+    "extract and validate written evidence",
+    "npm ci --offline using project cache",
+    "rebuild and confirm exact HTML SHA-256",
+    "physics tests, offline Chrome pointer lock/motion/capture and WorldShell regression",
+    "git status --porcelain"
+  ],
+  "observed_results": [
+    "ZIP and manifest integrity passed; repeated archive bytes matched",
+    "Compiled HTML rebuilt byte-for-byte",
+    "Offline Chrome, numerical movement, WorldShell and bootstrap checks passed from extracted source",
+    "Git working tree is clean"
+  ],
+  "rebuilt_html_sha256": "fba6e6e65e4ac0aca2d2ac1f590fd1de4bc3dac03e2d54fb9ebe008ba543083e",
+  "extracted_browser_checks": [
+    {
+      "name": "Offline hardware render",
+      "detail": {
+        "title": "Frontier Ground \u00b7 WorldShell",
+        "backend": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+        "samples": 25
+      }
+    },
+    {
+      "name": "Invalid motion configuration is rejected before replacing the live scene",
+      "detail": {
+        "badHz": 0
+      }
+    },
+    {
+      "name": "Director orbit and saved world-space viewpoint",
+      "detail": {
+        "saved": [
+          12.999999999999998,
+          7.5,
+          17
+        ],
+        "restored": [
+          12.999999999999998,
+          7.5,
+          17
+        ]
+      }
+    },
+    {
+      "name": "Grounded body walks, sprints, brakes, jumps, lands and crouches; mouse aim changes",
+      "detail": {
+        "spawn": [
+          6,
+          -0.22699462413787794,
+          9
+        ],
+        "walk": [
+          4.989025829933513,
+          -0.09804441983878444,
+          7.501169155284876
+        ],
+        "sprintSpeed": 7.2,
+        "sprintFov": 73.99296839667922,
+        "airRise": 0.8039999999999997,
+        "crouchedHeight": 1.16,
+        "yawChange": -0.13749999999999996,
+        "pitchChange": 0.07999999999999999
+      }
+    },
+    {
+      "name": "Actual pointer lock, Escape release, scoped diagnostics and blur-state cleanup",
+      "detail": {
+        "locked": true,
+        "released": false,
+        "blurTest": "Browser window blur handler triggered while W was down"
+      }
+    },
+    {
+      "name": "Reduced camera motion leaves locomotion and the user-enabled audio graph intact",
+      "detail": {
+        "bob": 0,
+        "distance": 2.0726360665452614,
+        "audio": {
+          "muted": false,
+          "volume": 0.21,
+          "played": 3,
+          "state": "running"
+        }
+      }
+    },
+    {
+      "name": "Capsule stops at an actual registered solid, third-person boom retracts, view changes preserve the body",
+      "detail": {
+        "wallClearance": 0.3000001000000001,
+        "afterRemoval": 6.854583433333353,
+        "thirdBoomFraction": 0.15458333333333313,
+        "body": [
+          0,
+          -0.5203198194503786,
+          12
+        ],
+        "firstTransitionDisplacement": 0
+      }
+    },
+    {
+      "name": "Free flight ascends, descends and returns without moving the physical player",
+      "detail": {
+        "initialFlight": [
+          -0.04106486341994936,
+          0.840009825837094,
+          12.741915199000104
+        ],
+        "ascending": [
+          -0.04106486341994936,
+          5.249166205837094,
+          12.741915199000104
+        ],
+        "descending": [
+          -0.04106486341994936,
+          3.6136301258370924,
+          12.741915199000104
+        ],
+        "body": [
+          0,
+          -0.5203198194503786,
+          12
+        ]
+      }
+    },
+    {
+      "name": "Recorded live WebGL camera movement in all four modes",
+      "detail": {
+        "durationMs": 7771.199999928474,
+        "bytes": 2360568,
+        "framesFrom": "canvas.captureStream(30)",
+        "telemetrySamples": 77
+      }
+    }
+  ],
+  "errors": [],
+  "corrective_actions": [],
+  "status": "passed",
+  "next_authorized_action": "Await Mission Control experiential acceptance and approved TS-AF-001 inputs."
+}

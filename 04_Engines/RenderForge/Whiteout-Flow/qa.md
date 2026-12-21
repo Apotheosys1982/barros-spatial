@@ -1,0 +1,12 @@
+# Independent studio review · WHITEOUT 01
+
+Reviewer **studiocritic**, separate from concept selection and production modeling. I compared art/spec.md and art/refined.png against hero.jpg, alternate.jpg, detail.jpg, oblique.jpg and hall.jpg. I also compared the earlier hero, detail and hall frames in proof/rejected.
+
+**Disposition — pass for isolated environment staging.** No remaining blocking defect in the standalone assembly. This review covers visible form, materials and relationships in the supplied stills. Operator artistic acceptance remains pending.
+
+- **Approach and flank.** The central returning portal, diagonal shoulders, second-storey band, heavy right drum, radial supports and aerial lights read together. The alternate angle establishes actual frame depth. The flank is a broad blank wall, and the luminous windows are much flatter than the occupied lab in the concept. The front elevation hides the dish and crops the taller masts. At staging, inspect the tower from a little farther back and watch the flank on the return path.
+- **Hall.** The cyan cylinder, surrounding rail, separate concentric light bands, cable drops, glazed sample cases and paired floor routes preserve the hierarchy. The warm overhead band is now a narrow ring instead of the earlier bright solid disk. The floor reads as brushed tile with distinct seams. Amber annulus reflections are weak, and the rear wall has far less equipment than the reference. Verify routes and reflections at walking height.
+- **Drone and tuner.** The close and oblique angles show genuine gaps between the segmented shields and eye sphere, separate pivots, an inset coral iris, and a clear opening through the cyan-lined white and orange ring. The glove wraps the grip. The straight sleeve ends in a conspicuous flat disk in the studio pose. Keep its end outside the first-person frame through all wrist and movement poses. The pale shell looks more granular than the refined enamel. Check that the recovery eye reads distinctly in motion.
+- **Reject history.** The earlier sphere showed printed atlas labels, the sleeve carried hard alternating bands, and the walls and floor repeated swatch grids. These defects are absent in the corresponding new views. Keep the corrected material inputs.
+
+The standalone background does not establish ground contact, exterior scale or vegetation. Confirm those in the live scene along with movement, shoulder clearance, occlusion, and panel state transitions before technical gameplay sign-off.

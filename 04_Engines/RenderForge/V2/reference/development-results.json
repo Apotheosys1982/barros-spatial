@@ -1,0 +1,82 @@
+[
+  {
+    "id": "lounge",
+    "cacheHit": true,
+    "key": "067a6bd63a7b3e886fc3150d1bf177da90c4ef91d35620004446bf407f8792d6",
+    "build": "bfe60ba73f8188ef46e8c5c5f24a5cb4970d59d7da0314159d09d95dda0c8dda",
+    "path_origin": "bfe60ba73f8188ef46e8c5c5f24a5cb4970d59d7da0314159d09d95dda0c8dda",
+    "seconds": 5.272661958006211,
+    "tier": "preview",
+    "geometry": "bc7cf889db19e9fd9b2d55c8a505afc18df6d0250a320961d1cbd3ba4a5d1780",
+    "spp": 49,
+    "seed_convergence": {
+      "coarse": true,
+      "fine": false
+    },
+    "linear_delta": 0.05316032096743584,
+    "display_delta": {
+      "coarse": 15.323161805555555,
+      "fine": 22.52265735069444
+    }
+  },
+  {
+    "id": "finish",
+    "cacheHit": true,
+    "key": "6b7e01b6410382b460c56a90a0772ce951f9b4b155f6e7bc05a27b86fe6fb576",
+    "build": "bfe60ba73f8188ef46e8c5c5f24a5cb4970d59d7da0314159d09d95dda0c8dda",
+    "path_origin": "bfe60ba73f8188ef46e8c5c5f24a5cb4970d59d7da0314159d09d95dda0c8dda",
+    "seconds": 4.37401512498036,
+    "tier": "development",
+    "geometry": "bc7cf889db19e9fd9b2d55c8a505afc18df6d0250a320961d1cbd3ba4a5d1780",
+    "spp": 128,
+    "seed_convergence": {
+      "coarse": true,
+      "fine": false
+    },
+    "linear_delta": 0.03451551869511604,
+    "display_delta": {
+      "coarse": 10.496254861111108,
+      "fine": 15.361952494720962
+    }
+  },
+  {
+    "id": "weave",
+    "cacheHit": true,
+    "key": "5b961771b9bc8005b23b087030e45e5d566f8923302408ae0a9b028c6dda053b",
+    "build": "bfe60ba73f8188ef46e8c5c5f24a5cb4970d59d7da0314159d09d95dda0c8dda",
+    "path_origin": "bfe60ba73f8188ef46e8c5c5f24a5cb4970d59d7da0314159d09d95dda0c8dda",
+    "seconds": 5.044856125023216,
+    "tier": "qualification",
+    "geometry": "bc7cf889db19e9fd9b2d55c8a505afc18df6d0250a320961d1cbd3ba4a5d1780",
+    "spp": 512,
+    "seed_convergence": {
+      "coarse": true,
+      "fine": true
+    },
+    "linear_delta": 0.00654287775978446,
+    "display_delta": {
+      "coarse": 3.567603472222222,
+      "fine": 4.318969222222222
+    }
+  },
+  {
+    "id": "millwork",
+    "cacheHit": false,
+    "key": "e3432055bfcb32d640ca5a96146e0dca5b3a45cfeb434bbc160ba1b5c53364c9",
+    "build": "bfe60ba73f8188ef46e8c5c5f24a5cb4970d59d7da0314159d09d95dda0c8dda",
+    "path_origin": "bfe60ba73f8188ef46e8c5c5f24a5cb4970d59d7da0314159d09d95dda0c8dda",
+    "seconds": 72.81188566697529,
+    "tier": "qualification",
+    "geometry": "bc7cf889db19e9fd9b2d55c8a505afc18df6d0250a320961d1cbd3ba4a5d1780",
+    "spp": 512,
+    "seed_convergence": {
+      "coarse": true,
+      "fine": false
+    },
+    "linear_delta": 0.031934212893247604,
+    "display_delta": {
+      "coarse": 6.629629861111111,
+      "fine": 12.189590111185984
+    }
+  }
+]

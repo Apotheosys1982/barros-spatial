@@ -1,0 +1,63 @@
+{
+  "order": "MF-ALP-007",
+  "desktop": {
+    "lab/ALPINE.html": "62ff64cb21f6d60bfeb70c7d09b61bc762011aab47f8cc3ac7c8acb5244eb27b",
+    "proof/ALPINE-Cinema.mp4": "005b253c004dc4240979318c8fbed924fd1783505fed6b53fe7d3af203c7e640",
+    "proof/ALPINE-Cinema-Phone.mp4": "37a939aa5f47546051d28eca2c1dc180066778c05cd8a4303cd505dbcc16871a"
+  },
+  "rider": "ad6e046ad9813e96b85ce8ebf78bd0ec9bc37687fa4ae8fc549285c4c24f8e4b",
+  "interval": {
+    "mean": 16.66005481581645,
+    "p50": 16.699999999953434,
+    "p95": 16.70000000006985,
+    "p99": 16.800000000046566,
+    "max": 33.400000000001455,
+    "over50": 0
+  },
+  "fps": 60.023812109587794,
+  "laps": 29,
+  "rssMiB": 1605.3125,
+  "forestTriangleReduction": [
+    0.24284088119099168,
+    0.38087651269315026
+  ],
+  "contact": {
+    "0": {
+      "name": "Weddle",
+      "turns": 1,
+      "n": 45,
+      "maxGap": 0.0014278978917343953,
+      "minY": 0.10558221862179858,
+      "maxY": 0.1320322756020549,
+      "hem": 1
+    },
+    "2": {
+      "name": "Weddle",
+      "turns": 2,
+      "n": 55,
+      "maxGap": 0.0014801019225215064,
+      "minY": 0.11897847360590676,
+      "maxY": 0.12020046905822218,
+      "hem": 1
+    },
+    "3": {
+      "name": "Indy",
+      "turns": 1,
+      "n": 47,
+      "maxGap": 0.0016336252384797829,
+      "minY": -0.02466869751695574,
+      "maxY": 0.01470182972501198,
+      "hem": 1
+    }
+  },
+  "regression": {
+    "poses": 3782,
+    "delta": 0.10181049816348184,
+    "hipRise": 0.040000000000000036,
+    "maxSegmentError": 8.326672684688674e-16,
+    "boardShift": 0,
+    "unreachable": "rejected",
+    "degenerate": "rejected"
+  },
+  "acceptance": "Shoulder pinch flagged by operator. See MF-ALP-008. Artistic approval pending."
+}

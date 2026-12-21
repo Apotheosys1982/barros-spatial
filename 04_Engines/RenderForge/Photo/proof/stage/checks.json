@@ -1,0 +1,1901 @@
+{
+  "build": {
+    "file": "Arroyo.html",
+    "hash": "54756b9e689b28a7fdfc2f622cc29db99bd9bdbd3f9f33f2120799b62654d8b8",
+    "chrome": "159.0.8154.108"
+  },
+  "views": [
+    {
+      "zone": "house",
+      "id": "hero",
+      "pos": [
+        -3.65,
+        1.45,
+        12.8
+      ],
+      "aim": [
+        0,
+        1.28,
+        2.2
+      ],
+      "fov": 38,
+      "error": 0,
+      "f": "proof/stage/house-hero.jpg",
+      "hash": "d49a0ab4a85b8d862007853ee2229d725da898e4c6856ad5bcbfa533ed80b537"
+    },
+    {
+      "zone": "house",
+      "id": "alternate",
+      "pos": [
+        9,
+        3.55,
+        8.5
+      ],
+      "aim": [
+        0,
+        1.36,
+        0
+      ],
+      "fov": 42,
+      "error": 0,
+      "f": "proof/stage/house-alternate.jpg",
+      "hash": "faca0a3a36c9c98d26740506a9d53df73a23e9b9c0cdb69d5f58a472f359a0d7"
+    },
+    {
+      "zone": "house",
+      "id": "detail",
+      "pos": [
+        -3.14,
+        1.9,
+        5.34
+      ],
+      "aim": [
+        -4.26,
+        1.54,
+        3.62
+      ],
+      "fov": 46,
+      "error": 0,
+      "f": "proof/stage/house-detail.jpg",
+      "hash": "dea8396792b9cf24455fbf996f8336a26c6773f0294dcdad237ef173ee11efa6"
+    },
+    {
+      "zone": "garden",
+      "id": "hero",
+      "pos": [
+        0,
+        1.32,
+        11.8
+      ],
+      "aim": [
+        0,
+        0.78,
+        4.6
+      ],
+      "fov": 58,
+      "error": 0,
+      "f": "proof/stage/garden-hero.jpg",
+      "hash": "0fbdb11f3d119ffa16d7d57d73f2ab6c87482f3cc8060e4408fb4f6ea5f844d1"
+    },
+    {
+      "zone": "garden",
+      "id": "alternate",
+      "pos": [
+        -0.8,
+        1.52,
+        4.5
+      ],
+      "aim": [
+        -0.58,
+        0.48,
+        9.7
+      ],
+      "fov": 68,
+      "error": 0,
+      "f": "proof/stage/garden-alternate.jpg",
+      "hash": "5b4e99831518a4f047d3692b8402e6099a735d3b979cf83a223aadec6a3db676"
+    },
+    {
+      "zone": "garden",
+      "id": "detail",
+      "pos": [
+        0.23,
+        0.37,
+        9.97
+      ],
+      "aim": [
+        1.25,
+        -0.05,
+        8.22
+      ],
+      "fov": 52,
+      "error": 0,
+      "f": "proof/stage/garden-detail.jpg",
+      "hash": "5c887ef06c60e69e71e029b6f79c0c209301f8c3f178e6043ffb26ed4ebb1ede"
+    },
+    {
+      "zone": "rooms",
+      "id": "hero",
+      "pos": [
+        0.49,
+        1.38,
+        2.22
+      ],
+      "aim": [
+        -2.33,
+        1.02,
+        -0.59
+      ],
+      "fov": 66,
+      "error": 0,
+      "f": "proof/stage/rooms-hero.jpg",
+      "hash": "1fbbb9c184dec6a3d79329ebe6de844c2f3cd59f475943321d9f293c231afeb0"
+    },
+    {
+      "zone": "rooms",
+      "id": "alternate",
+      "pos": [
+        1.2,
+        1.39,
+        1.05
+      ],
+      "aim": [
+        4.31,
+        0.98,
+        1.05
+      ],
+      "fov": 62,
+      "error": 0,
+      "f": "proof/stage/rooms-alternate.jpg",
+      "hash": "49fade9d3df67a1e5b6bab59ab1565c0e35615855cf871c9fcf3027e1d91b84a"
+    },
+    {
+      "zone": "rooms",
+      "id": "detail",
+      "pos": [
+        -1.61,
+        1.24,
+        2.51
+      ],
+      "aim": [
+        -3.87,
+        0.57,
+        1.25
+      ],
+      "fov": 47,
+      "error": 0,
+      "f": "proof/stage/rooms-detail.jpg",
+      "hash": "76a9ffaf8a37203b73efdbe03c2c14f4d5c43532ab7e8880738d51e7caa256e3"
+    },
+    {
+      "zone": "rooms",
+      "id": "bath",
+      "pos": [
+        1.78,
+        1.46,
+        -0.73
+      ],
+      "aim": [
+        2.35,
+        1.28,
+        -2.37
+      ],
+      "fov": 75,
+      "error": 0,
+      "f": "proof/stage/rooms-bath.jpg",
+      "hash": "b97fd29bb52b6a5c2202164e51cd9bb572091a62eae64f4d9b45016f56e3c101"
+    }
+  ],
+  "geometry": {
+    "shell": {
+      "zone": "house",
+      "bounds": {
+        "isBox3": true,
+        "min": {
+          "x": -4.502999782562256,
+          "y": -0.4320000112056732,
+          "z": -2.8559999465942383
+        },
+        "max": {
+          "x": 4.55049991607666,
+          "y": 2.7799999713897705,
+          "z": 2.799999952316284
+        }
+      },
+      "elements": [
+        {
+          "id": "shell/1",
+          "name": "shell · travertine",
+          "material": "travertine",
+          "vertices": 36,
+          "faces": 12,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "shell/2",
+          "name": "shell · plaster",
+          "material": "plaster",
+          "vertices": 552,
+          "faces": 276,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "shell/3",
+          "name": "shell · oak",
+          "material": "oak",
+          "vertices": 1264,
+          "faces": 2424,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "shell/4",
+          "name": "shell · walnut",
+          "material": "walnut",
+          "vertices": 120,
+          "faces": 60,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "shell/5",
+          "name": "shell · bronze",
+          "material": "bronze",
+          "vertices": 36,
+          "faces": 12,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "shell/6",
+          "name": "shell · cedar",
+          "material": "cedar",
+          "vertices": 8512,
+          "faces": 16800,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "shell/7",
+          "name": "shell · iron",
+          "material": "iron",
+          "vertices": 36,
+          "faces": 12,
+          "collapsed": 0,
+          "nonunit": 0
+        }
+      ]
+    },
+    "roof": {
+      "zone": "house",
+      "bounds": {
+        "isBox3": true,
+        "min": {
+          "x": -5.021500110626221,
+          "y": -0.25999999046325684,
+          "z": -3.4059998989105225
+        },
+        "max": {
+          "x": 5.021500110626221,
+          "y": 3.0759999752044678,
+          "z": 4.446000099182129
+        }
+      },
+      "elements": [
+        {
+          "id": "roof/47",
+          "name": "roof · plaster",
+          "material": "plaster",
+          "vertices": 36,
+          "faces": 12,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "roof/48",
+          "name": "roof · iron",
+          "material": "iron",
+          "vertices": 4044,
+          "faces": 4968,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "roof/49",
+          "name": "roof · walnut",
+          "material": "walnut",
+          "vertices": 36,
+          "faces": 12,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "roof/50",
+          "name": "roof · cedar",
+          "material": "cedar",
+          "vertices": 6624,
+          "faces": 3312,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "roof/51",
+          "name": "roof · ",
+          "material": "",
+          "vertices": 924,
+          "faces": 896,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "roof/52",
+          "name": "roof · bronze",
+          "material": "bronze",
+          "vertices": 444,
+          "faces": 400,
+          "collapsed": 0,
+          "nonunit": 0
+        }
+      ]
+    },
+    "floor": {
+      "zone": "house",
+      "bounds": {
+        "isBox3": true,
+        "min": {
+          "x": -4.349999904632568,
+          "y": -0.08250000327825546,
+          "z": -2.6449999809265137
+        },
+        "max": {
+          "x": 4.349999904632568,
+          "y": 9.238719789195216e-10,
+          "z": 2.6449999809265137
+        }
+      },
+      "elements": [
+        {
+          "id": "floor/9",
+          "name": "floor · walnut",
+          "material": "walnut",
+          "vertices": 36,
+          "faces": 12,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "floor/10",
+          "name": "floor · oak",
+          "material": "oak",
+          "vertices": 744,
+          "faces": 372,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "floor/11",
+          "name": "floor · oak",
+          "material": "oak",
+          "vertices": 696,
+          "faces": 348,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "floor/12",
+          "name": "floor · oak",
+          "material": "oak",
+          "vertices": 696,
+          "faces": 348,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "floor/13",
+          "name": "floor · oak",
+          "material": "oak",
+          "vertices": 576,
+          "faces": 288,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "floor/14",
+          "name": "floor · travertine",
+          "material": "travertine",
+          "vertices": 576,
+          "faces": 288,
+          "collapsed": 0,
+          "nonunit": 0
+        }
+      ]
+    },
+    "windows": {
+      "zone": "house",
+      "bounds": {
+        "isBox3": true,
+        "min": {
+          "x": -4.565000057220459,
+          "y": 0.013500001281499863,
+          "z": -2.8550000190734863
+        },
+        "max": {
+          "x": 4.125,
+          "y": 2.559999942779541,
+          "z": 2.861999988555908
+        }
+      },
+      "elements": [
+        {
+          "id": "windows/16",
+          "name": "windows · iron",
+          "material": "iron",
+          "vertices": 456,
+          "faces": 228,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "windows/17",
+          "name": "windows · bronze",
+          "material": "bronze",
+          "vertices": 192,
+          "faces": 96,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "windows/18",
+          "name": "windows · glass",
+          "material": "glass",
+          "vertices": 168,
+          "faces": 84,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "windows/19",
+          "name": "windows · EPDM",
+          "material": "EPDM",
+          "vertices": 672,
+          "faces": 336,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "windows/20",
+          "name": "windows · travertine",
+          "material": "travertine",
+          "vertices": 72,
+          "faces": 36,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "windows/21",
+          "name": "windows · linen",
+          "material": "linen",
+          "vertices": 915,
+          "faces": 1680,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "windows/22",
+          "name": "windows · linen",
+          "material": "linen",
+          "vertices": 915,
+          "faces": 1680,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "windows/23",
+          "name": "windows · linen",
+          "material": "linen",
+          "vertices": 915,
+          "faces": 1680,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "windows/24",
+          "name": "windows · linen",
+          "material": "linen",
+          "vertices": 915,
+          "faces": 1680,
+          "collapsed": 0,
+          "nonunit": 0
+        }
+      ]
+    },
+    "fins": {
+      "zone": "house",
+      "bounds": {
+        "isBox3": true,
+        "min": {
+          "x": 0.9570000171661377,
+          "y": -1.1444091896350983e-8,
+          "z": 2.756500005722046
+        },
+        "max": {
+          "x": 4.497000217437744,
+          "y": 2.7799999713897705,
+          "z": 2.948499917984009
+        }
+      },
+      "elements": [
+        {
+          "id": "fins/26",
+          "name": "fins · cedar",
+          "material": "cedar",
+          "vertices": 1976,
+          "faces": 3900,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "fins/27",
+          "name": "fins · cedar",
+          "material": "cedar",
+          "vertices": 3952,
+          "faces": 7800,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "fins/28",
+          "name": "fins · cedar",
+          "material": "cedar",
+          "vertices": 4256,
+          "faces": 8400,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "fins/29",
+          "name": "fins · walnut",
+          "material": "walnut",
+          "vertices": 96,
+          "faces": 48,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "fins/30",
+          "name": "fins · iron",
+          "material": "iron",
+          "vertices": 608,
+          "faces": 1200,
+          "collapsed": 0,
+          "nonunit": 0
+        }
+      ]
+    },
+    "screen": {
+      "zone": "house",
+      "bounds": {
+        "isBox3": true,
+        "min": {
+          "x": -4.783999919891357,
+          "y": 6.109476258231439e-10,
+          "z": 3.927000045776367
+        },
+        "max": {
+          "x": 4.493000030517578,
+          "y": 2.819000005722046,
+          "z": 4.208499908447266
+        }
+      },
+      "elements": [
+        {
+          "id": "screen/32",
+          "name": "screen · travertine",
+          "material": "travertine",
+          "vertices": 47364,
+          "faces": 24492,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "screen/33",
+          "name": "screen · iron",
+          "material": "iron",
+          "vertices": 48,
+          "faces": 24,
+          "collapsed": 0,
+          "nonunit": 0
+        }
+      ]
+    },
+    "portal": {
+      "zone": "house",
+      "bounds": {
+        "isBox3": true,
+        "min": {
+          "x": -1.1200000047683716,
+          "y": 5.960464066756543e-11,
+          "z": 2.614000000655651
+        },
+        "max": {
+          "x": 0.9800000190734863,
+          "y": 2.7899999618530273,
+          "z": 3.6679999828338623
+        }
+      },
+      "elements": [
+        {
+          "id": "portal/35",
+          "name": "portal · plaster",
+          "material": "plaster",
+          "vertices": 328,
+          "faces": 612,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "portal/36",
+          "name": "portal · oak",
+          "material": "oak",
+          "vertices": 72,
+          "faces": 36,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "portal/37",
+          "name": "portal · iron",
+          "material": "iron",
+          "vertices": 180,
+          "faces": 152,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "portal/38",
+          "name": "portal · bronze",
+          "material": "bronze",
+          "vertices": 264,
+          "faces": 256,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "portal/39",
+          "name": "portal · ",
+          "material": "",
+          "vertices": 660,
+          "faces": 640,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "portal/40",
+          "name": "portal · walnut",
+          "material": "walnut",
+          "vertices": 328,
+          "faces": 612,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "portal/41",
+          "name": "portal · cane",
+          "material": "cane",
+          "vertices": 152,
+          "faces": 300,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "portal/43",
+          "name": "Opening · walnut",
+          "material": "walnut",
+          "vertices": 152,
+          "faces": 300,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "portal/44",
+          "name": "Opening · oak",
+          "material": "oak",
+          "vertices": 2736,
+          "faces": 5400,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "portal/45",
+          "name": "Opening · iron",
+          "material": "iron",
+          "vertices": 360,
+          "faces": 304,
+          "collapsed": 0,
+          "nonunit": 0
+        }
+      ]
+    },
+    "deck": {
+      "zone": "house",
+      "bounds": {
+        "isBox3": true,
+        "min": {
+          "x": -4.828499794006348,
+          "y": -0.30000001192092896,
+          "z": 2.801833391189575
+        },
+        "max": {
+          "x": 4.828499794006348,
+          "y": 1.0892231464385986,
+          "z": 5.389500141143799
+        }
+      },
+      "elements": [
+        {
+          "id": "deck/54",
+          "name": "deck · iron",
+          "material": "iron",
+          "vertices": 3568,
+          "faces": 3492,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "deck/55",
+          "name": "deck · bronze",
+          "material": "bronze",
+          "vertices": 528,
+          "faces": 512,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "deck/56",
+          "name": "deck · walnut",
+          "material": "walnut",
+          "vertices": 36,
+          "faces": 12,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "deck/57",
+          "name": "deck · cedar",
+          "material": "cedar",
+          "vertices": 3648,
+          "faces": 7200,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "deck/58",
+          "name": "deck · cedar",
+          "material": "cedar",
+          "vertices": 3192,
+          "faces": 6300,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "deck/59",
+          "name": "deck · travertine",
+          "material": "travertine",
+          "vertices": 568,
+          "faces": 856,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "deck/60",
+          "name": "deck · clay",
+          "material": "clay",
+          "vertices": 132,
+          "faces": 128,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "deck/61",
+          "name": "deck · iron",
+          "material": "iron",
+          "vertices": 528,
+          "faces": 480,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "deck/62",
+          "name": "deck · clay",
+          "material": "clay",
+          "vertices": 684,
+          "faces": 960,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "deck/63",
+          "name": "deck · cane",
+          "material": "cane",
+          "vertices": 2464,
+          "faces": 2256,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "deck/64",
+          "name": "deck · oak",
+          "material": "oak",
+          "vertices": 2440,
+          "faces": 3904,
+          "collapsed": 0,
+          "nonunit": 0
+        }
+      ]
+    },
+    "kitchen": {
+      "zone": "rooms",
+      "bounds": {
+        "isBox3": true,
+        "min": {
+          "x": -4.28000020980835,
+          "y": 1.6689301052252858e-9,
+          "z": -2.6394999027252197
+        },
+        "max": {
+          "x": 0.8994999527931213,
+          "y": 2.328000068664551,
+          "z": -1.934999942779541
+        }
+      },
+      "elements": [
+        {
+          "id": "kitchen/1",
+          "name": "kitchen · walnut",
+          "material": "walnut",
+          "vertices": 888,
+          "faces": 552,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "kitchen/2",
+          "name": "kitchen · oak",
+          "material": "oak",
+          "vertices": 4200,
+          "faces": 1452,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "kitchen/3",
+          "name": "kitchen · oak",
+          "material": "oak",
+          "vertices": 23524,
+          "faces": 7904,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "kitchen/4",
+          "name": "kitchen · oak",
+          "material": "oak",
+          "vertices": 17172,
+          "faces": 5724,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "kitchen/5",
+          "name": "kitchen · oak",
+          "material": "oak",
+          "vertices": 12960,
+          "faces": 4320,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "kitchen/6",
+          "name": "kitchen · Satin steel",
+          "material": "Satin steel",
+          "vertices": 2280,
+          "faces": 1564,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "kitchen/7",
+          "name": "kitchen · iron",
+          "material": "iron",
+          "vertices": 1716,
+          "faces": 700,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "kitchen/8",
+          "name": "kitchen · bronze",
+          "material": "bronze",
+          "vertices": 6176,
+          "faces": 2416,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "kitchen/9",
+          "name": "kitchen · plaster",
+          "material": "plaster",
+          "vertices": 24,
+          "faces": 12,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "kitchen/10",
+          "name": "kitchen · travertine",
+          "material": "travertine",
+          "vertices": 1424,
+          "faces": 1840,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "kitchen/11",
+          "name": "kitchen · ceramic",
+          "material": "ceramic",
+          "vertices": 420,
+          "faces": 156,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "kitchen/12",
+          "name": "kitchen · Opal",
+          "material": "Opal",
+          "vertices": 24,
+          "faces": 12,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "kitchen/13",
+          "name": "kitchen · tile",
+          "material": "tile",
+          "vertices": 2952,
+          "faces": 1476,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "kitchen/14",
+          "name": "kitchen · clay",
+          "material": "clay",
+          "vertices": 407,
+          "faces": 720,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "kitchen/15",
+          "name": "kitchen · tile",
+          "material": "tile",
+          "vertices": 1200,
+          "faces": 1260,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "kitchen/16",
+          "name": "kitchen · linen",
+          "material": "linen",
+          "vertices": 240,
+          "faces": 252,
+          "collapsed": 0,
+          "nonunit": 0
+        }
+      ]
+    },
+    "living": {
+      "zone": "rooms",
+      "bounds": {
+        "isBox3": true,
+        "min": {
+          "x": -4.28000020980835,
+          "y": -2.1606683109354208e-10,
+          "z": -1.6970000267028809
+        },
+        "max": {
+          "x": 0.9900000095367432,
+          "y": 2.7799999713897705,
+          "z": 2.380000114440918
+        }
+      },
+      "elements": [
+        {
+          "id": "living/18",
+          "name": "living · travertine",
+          "material": "travertine",
+          "vertices": 2338,
+          "faces": 4120,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "living/19",
+          "name": "living · bronze",
+          "material": "bronze",
+          "vertices": 1560,
+          "faces": 708,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "living/20",
+          "name": "living · Opal",
+          "material": "Opal",
+          "vertices": 315,
+          "faces": 520,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "living/21",
+          "name": "living · walnut",
+          "material": "walnut",
+          "vertices": 1344,
+          "faces": 572,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "living/22",
+          "name": "living · tile",
+          "material": "tile",
+          "vertices": 2568,
+          "faces": 2576,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "living/23",
+          "name": "living · linen",
+          "material": "linen",
+          "vertices": 2616,
+          "faces": 4376,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "living/24",
+          "name": "living · oak",
+          "material": "oak",
+          "vertices": 4908,
+          "faces": 3604,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "living/25",
+          "name": "living · oak",
+          "material": "oak",
+          "vertices": 1104,
+          "faces": 416,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "living/26",
+          "name": "living · cane",
+          "material": "cane",
+          "vertices": 672,
+          "faces": 228,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "living/27",
+          "name": "living · boucle",
+          "material": "boucle",
+          "vertices": 13772,
+          "faces": 22576,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "living/28",
+          "name": "living · linen",
+          "material": "linen",
+          "vertices": 2136,
+          "faces": 3872,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "living/29",
+          "name": "living · plaster",
+          "material": "plaster",
+          "vertices": 48,
+          "faces": 24,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "living/30",
+          "name": "living · clay",
+          "material": "clay",
+          "vertices": 268,
+          "faces": 176,
+          "collapsed": 0,
+          "nonunit": 0
+        }
+      ]
+    },
+    "bedroom": {
+      "zone": "rooms",
+      "bounds": {
+        "isBox3": true,
+        "min": {
+          "x": 1.852000117301941,
+          "y": -4.291534239087014e-9,
+          "z": -0.36900004744529724
+        },
+        "max": {
+          "x": 4.342556953430176,
+          "y": 1.6660000085830688,
+          "z": 2.4590001106262207
+        }
+      },
+      "elements": [
+        {
+          "id": "bedroom/32",
+          "name": "bedroom · cane",
+          "material": "cane",
+          "vertices": 24,
+          "faces": 12,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "bedroom/33",
+          "name": "bedroom · walnut",
+          "material": "walnut",
+          "vertices": 720,
+          "faces": 324,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "bedroom/34",
+          "name": "bedroom · oak",
+          "material": "oak",
+          "vertices": 11532,
+          "faces": 3876,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "bedroom/35",
+          "name": "bedroom · bronze",
+          "material": "bronze",
+          "vertices": 1526,
+          "faces": 1824,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "bedroom/36",
+          "name": "bedroom · Opal",
+          "material": "Opal",
+          "vertices": 630,
+          "faces": 1040,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "bedroom/37",
+          "name": "bedroom · travertine",
+          "material": "travertine",
+          "vertices": 703,
+          "faces": 1224,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "bedroom/38",
+          "name": "bedroom · tile",
+          "material": "tile",
+          "vertices": 1200,
+          "faces": 1260,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "bedroom/39",
+          "name": "bedroom · linen",
+          "material": "linen",
+          "vertices": 2376,
+          "faces": 4124,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "bedroom/40",
+          "name": "bedroom · plaster",
+          "material": "plaster",
+          "vertices": 48,
+          "faces": 24,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "bedroom/41",
+          "name": "bedroom · oak",
+          "material": "oak",
+          "vertices": 324,
+          "faces": 108,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "bedroom/42",
+          "name": "bedroom · linen",
+          "material": "linen",
+          "vertices": 10812,
+          "faces": 18796,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "bedroom/43",
+          "name": "bedroom · linen",
+          "material": "linen",
+          "vertices": 5893,
+          "faces": 11480,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "bedroom/44",
+          "name": "bedroom · linen",
+          "material": "linen",
+          "vertices": 11739,
+          "faces": 22784,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "bedroom/45",
+          "name": "bedroom · linen",
+          "material": "linen",
+          "vertices": 1944,
+          "faces": 3200,
+          "collapsed": 0,
+          "nonunit": 0
+        }
+      ]
+    },
+    "bath": {
+      "zone": "rooms",
+      "bounds": {
+        "isBox3": true,
+        "min": {
+          "x": 1.1924999952316284,
+          "y": -2.8610229740877458e-9,
+          "z": -2.6449999809265137
+        },
+        "max": {
+          "x": 4.340000152587891,
+          "y": 2.446500062942505,
+          "z": -0.675000011920929
+        }
+      },
+      "elements": [
+        {
+          "id": "bath/47",
+          "name": "bath · oak",
+          "material": "oak",
+          "vertices": 396,
+          "faces": 144,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "bath/48",
+          "name": "bath · oak",
+          "material": "oak",
+          "vertices": 5508,
+          "faces": 1836,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "bath/49",
+          "name": "bath · oak",
+          "material": "oak",
+          "vertices": 2916,
+          "faces": 972,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "bath/50",
+          "name": "bath · oak",
+          "material": "oak",
+          "vertices": 324,
+          "faces": 108,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "bath/51",
+          "name": "bath · travertine",
+          "material": "travertine",
+          "vertices": 503,
+          "faces": 768,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "bath/52",
+          "name": "bath · ceramic",
+          "material": "ceramic",
+          "vertices": 2350,
+          "faces": 2604,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "bath/53",
+          "name": "bath · iron",
+          "material": "iron",
+          "vertices": 612,
+          "faces": 396,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "bath/54",
+          "name": "bath · bronze",
+          "material": "bronze",
+          "vertices": 2152,
+          "faces": 2100,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "bath/55",
+          "name": "bath · Vanity mirror",
+          "material": "Vanity mirror",
+          "vertices": 388,
+          "faces": 256,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "bath/56",
+          "name": "bath · Opal",
+          "material": "Opal",
+          "vertices": 315,
+          "faces": 520,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "bath/57",
+          "name": "bath · walnut",
+          "material": "walnut",
+          "vertices": 204,
+          "faces": 120,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "bath/58",
+          "name": "bath · tile",
+          "material": "tile",
+          "vertices": 1200,
+          "faces": 1260,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "bath/59",
+          "name": "bath · linen",
+          "material": "linen",
+          "vertices": 240,
+          "faces": 252,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "bath/60",
+          "name": "bath · clay",
+          "material": "clay",
+          "vertices": 196,
+          "faces": 128,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "bath/61",
+          "name": "bath · Satin steel",
+          "material": "Satin steel",
+          "vertices": 220,
+          "faces": 140,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "bath/62",
+          "name": "bath · plaster",
+          "material": "plaster",
+          "vertices": 48,
+          "faces": 24,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "bath/63",
+          "name": "bath · tile",
+          "material": "tile",
+          "vertices": 7872,
+          "faces": 3936,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "bath/64",
+          "name": "bath · glass",
+          "material": "glass",
+          "vertices": 24,
+          "faces": 12,
+          "collapsed": 0,
+          "nonunit": 0
+        }
+      ]
+    },
+    "terrain": {
+      "zone": "garden",
+      "bounds": {
+        "isBox3": true,
+        "min": {
+          "x": -85.80000305175781,
+          "y": -2.4731194972991943,
+          "z": -85.80000305175781
+        },
+        "max": {
+          "x": 85.80000305175781,
+          "y": 19.7916316986084,
+          "z": 85.80000305175781
+        }
+      },
+      "elements": [
+        {
+          "id": "terrain/1",
+          "name": "Decomposed granite",
+          "material": "gravel",
+          "vertices": 8827,
+          "faces": 17280,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "terrain/2",
+          "name": "Western red cedar battens",
+          "material": "cedar",
+          "vertices": 24,
+          "faces": 12,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "terrain/3",
+          "name": "Fence rails",
+          "material": "walnut",
+          "vertices": 192,
+          "faces": 96,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "terrain/4",
+          "name": "Court surround",
+          "material": "iron",
+          "vertices": 984,
+          "faces": 492,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "terrain/5",
+          "name": "Walnut gate • closed",
+          "material": "walnut",
+          "vertices": 336,
+          "faces": 168,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "terrain/6",
+          "name": "Bronze pull",
+          "material": "bronze",
+          "vertices": 456,
+          "faces": 900,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "terrain/7",
+          "name": "Chaparral ridges",
+          "material": "meadow",
+          "vertices": 20205,
+          "faces": 39424,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "terrain/8",
+          "name": "Scree",
+          "material": "",
+          "vertices": 24,
+          "faces": 8,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "terrain/9",
+          "name": "Mown openings • mixed fescues",
+          "material": "meadow",
+          "vertices": 3464,
+          "faces": 6048,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "terrain/10",
+          "name": "Scree • cut margin",
+          "material": "Granite grains",
+          "vertices": 60,
+          "faces": 20,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "terrain/11",
+          "name": "Service walk 0",
+          "material": "travertine",
+          "vertices": 152,
+          "faces": 300,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "terrain/12",
+          "name": "Service walk 1",
+          "material": "travertine",
+          "vertices": 152,
+          "faces": 300,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "terrain/13",
+          "name": "Service walk 2",
+          "material": "travertine",
+          "vertices": 152,
+          "faces": 300,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "terrain/14",
+          "name": "Service walk 3",
+          "material": "travertine",
+          "vertices": 152,
+          "faces": 300,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "terrain/15",
+          "name": "Service walk 4",
+          "material": "travertine",
+          "vertices": 152,
+          "faces": 300,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "terrain/16",
+          "name": "Service walk 5",
+          "material": "travertine",
+          "vertices": 152,
+          "faces": 300,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "terrain/17",
+          "name": "Service walk 6",
+          "material": "travertine",
+          "vertices": 152,
+          "faces": 300,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "terrain/18",
+          "name": "Service walk 7",
+          "material": "travertine",
+          "vertices": 152,
+          "faces": 300,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "terrain/19",
+          "name": "Service walk 8",
+          "material": "travertine",
+          "vertices": 152,
+          "faces": 300,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "terrain/20",
+          "name": "Phoenix • arching fronds",
+          "material": "Backlot foliage",
+          "vertices": 6912,
+          "faces": 2808,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "terrain/21",
+          "name": "California oaks • distant foliage",
+          "material": "Backlot foliage",
+          "vertices": 2124,
+          "faces": 708,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "terrain/22",
+          "name": "Terrace • lemon and stonecrop",
+          "material": "Backlot foliage",
+          "vertices": 3680,
+          "faces": 2944,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "terrain/23",
+          "name": "Residential context • plaster",
+          "material": "plaster",
+          "vertices": 1470,
+          "faces": 2280,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "terrain/24",
+          "name": "Residential context • plain",
+          "material": "",
+          "vertices": 32814,
+          "faces": 29518,
+          "collapsed": 0,
+          "nonunit": 0
+        }
+      ]
+    },
+    "path": {
+      "zone": "garden",
+      "bounds": {
+        "isBox3": true,
+        "min": {
+          "x": -3.9466216564178467,
+          "y": -0.3490000069141388,
+          "z": 5.4670000076293945
+        },
+        "max": {
+          "x": 3.9285366535186768,
+          "y": 0.17000000178813934,
+          "z": 11.656999588012695
+        }
+      },
+      "elements": [
+        {
+          "id": "path/26",
+          "name": "Honed limestone • 9 courses",
+          "material": "travertine",
+          "vertices": 1368,
+          "faces": 2700,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "path/27",
+          "name": "Cast seat • asymmetrical arcs",
+          "material": "plaster",
+          "vertices": 768,
+          "faces": 1404,
+          "collapsed": 0,
+          "nonunit": 0
+        }
+      ]
+    },
+    "planting": {
+      "zone": "garden",
+      "bounds": {
+        "isBox3": true,
+        "min": {
+          "x": -10.287936186069516,
+          "y": -0.500945508480072,
+          "z": -7.1157886573312865
+        },
+        "max": {
+          "x": 9.584346019245466,
+          "y": 4.40430436559331,
+          "z": 13.72562393435559
+        }
+      },
+      "elements": [
+        {
+          "id": "planting/29",
+          "name": "Olea • shoots",
+          "material": "Sun reed • cuticles",
+          "vertices": 276,
+          "faces": 180,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "planting/30",
+          "name": "Olea • shoots",
+          "material": "Sun reed • cuticles",
+          "vertices": 276,
+          "faces": 180,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "planting/31",
+          "name": "Olea • shoots",
+          "material": "Sun reed • cuticles",
+          "vertices": 276,
+          "faces": 180,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "planting/32",
+          "name": "Olea • shoots",
+          "material": "Sun reed • cuticles",
+          "vertices": 276,
+          "faces": 180,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "planting/33",
+          "name": "Olea • shoots",
+          "material": "Sun reed • cuticles",
+          "vertices": 276,
+          "faces": 180,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "planting/34",
+          "name": "Olea • shoots",
+          "material": "Sun reed • cuticles",
+          "vertices": 276,
+          "faces": 180,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "planting/35",
+          "name": "Olea • forks",
+          "material": "bark",
+          "vertices": 20338,
+          "faces": 21456,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "planting/36",
+          "name": "Agave • folded blades",
+          "material": "Sun reed • cuticles",
+          "vertices": 672,
+          "faces": 784,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "planting/37",
+          "name": "Sage • companion planting",
+          "material": "Sun reed • cuticles",
+          "vertices": 276,
+          "faces": 180,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "planting/38",
+          "name": "Stipa • panicles",
+          "material": "Sun reed • cuticles",
+          "vertices": 1416,
+          "faces": 1200,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "planting/39",
+          "name": "Meadow • drift 0",
+          "material": "Sun reed • cuticles",
+          "vertices": 430,
+          "faces": 230,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "planting/40",
+          "name": "Meadow • drift 1",
+          "material": "Sun reed • cuticles",
+          "vertices": 430,
+          "faces": 230,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "planting/41",
+          "name": "Meadow • drift 2",
+          "material": "Sun reed • cuticles",
+          "vertices": 430,
+          "faces": 230,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "planting/42",
+          "name": "Fescue • sheared margin",
+          "material": "Sun reed • cuticles",
+          "vertices": 129,
+          "faces": 43,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "planting/43",
+          "name": "Fescue • bent tips -1",
+          "material": "Sun reed • cuticles",
+          "vertices": 205,
+          "faces": 123,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "planting/44",
+          "name": "Fescue • bent tips 1",
+          "material": "Sun reed • cuticles",
+          "vertices": 205,
+          "faces": 123,
+          "collapsed": 0,
+          "nonunit": 0
+        },
+        {
+          "id": "planting/45",
+          "name": "Mixed hedges • alternating leaf pairs",
+          "material": "Sun reed • cuticles",
+          "vertices": 1920,
+          "faces": 1480,
+          "collapsed": 0,
+          "nonunit": 0
+        }
+      ]
+    }
+  }
+}

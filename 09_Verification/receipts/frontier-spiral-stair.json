@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-15T23:22:32.242412+00:00",
+  "work_order_id": "TS-WF-001",
+  "operation": "Replace the Frontier House interior stair with a spiral stair and hall landing",
+  "method": "Fixed-step controller traversal and offline Chrome house checks, with rendered interior inspection",
+  "input_references": [
+    "04_Engines/WorldForge/src/spiral-stair.js",
+    "04_Engines/WorldForge/src/cabin.js",
+    "04_Engines/WorldForge/src/house-interior.js"
+  ],
+  "artifacts": [
+    "09_Verification/worldforge/spiral-stair/browser.json",
+    "09_Verification/worldforge/spiral-stair/routes.json",
+    "09_Verification/worldforge/spiral-stair/entry-interior.png",
+    "04_Engines/WorldForge/dist/index.html",
+    "09_Verification/worldforge/spiral-stair/stunts.json"
+  ],
+  "observed_results": [
+    "Both human and cat walked up and down the spiral. Bedroom, bath, terrace, rooftop garden and pool ride routes passed.",
+    "The Chrome framebuffer rendered without errors. Browser and controller tests used the same source revision.",
+    "Chrome input walked the cat up the spiral and through the terrace door, then completed the terrace slide. Build SHA-256 1720e1493a1e549a6558f226cd6413e6999f7da6ff11b3906b2170fe14bc88c4."
+  ],
+  "errors": [
+    "The initial solid threshold blocked the human capsule ahead of the last riser.",
+    "The initial rear upper hall was too tight for the cat to turn toward the terrace door in Chrome.",
+    "The wider run passed the stair, terrace door and terrace slide, then stopped at the separate springboard prompt assertion."
+  ],
+  "corrective_actions": [
+    "Sample the final threshold as a stair surface and retain solid collision on the landing beyond it.",
+    "Widened the upper rear hall by 20 cm and reran controller and Chrome checks."
+  ],
+  "next_authorized_action": "Review the rebuilt Frontier Ground house in Chrome.",
+  "status": "passed",
+  "environment": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+  "work_order_revision": "1.0.0",
+  "checks": [
+    "Human and cat ascent and descent",
+    "Upstairs hall and room routes",
+    "Offline Chrome rendering and house interactions",
+    "Chrome stair ascent and terrace slide route"
+  ]
+}

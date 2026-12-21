@@ -1,0 +1,10 @@
+{
+  "site_id": "6d6b77d2-6e48-480b-af61-d419f825fe6a",
+  "site_name": "barros-whiteout",
+  "deploy_id": "6b2546ee9fc53a1f64e37d9e",
+  "deploy_url": "https://6b2546ee9fc53a1f64e37d9e--barros-whiteout.netlify.app",
+  "logs": "https://app.netlify.com/projects/barros-whiteout/deploys/6b2546ee9fc53a1f64e37d9e",
+  "function_logs": "https://app.netlify.com/projects/barros-whiteout/logs/functions",
+  "edge_function_logs": "https://app.netlify.com/projects/barros-whiteout/logs/edge-functions",
+  "url": "https://barros-whiteout.netlify.app"
+}

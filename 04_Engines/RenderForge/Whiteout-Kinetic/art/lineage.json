@@ -1,0 +1,180 @@
+{
+  "name": "BARROSSurfaceInk",
+  "version": "1.0",
+  "parent": "BARROSOriginalInk",
+  "activation": "@@SurfaceInk;Activate",
+  "shortcut": "SurfaceInk",
+  "authority": "surface/authority.md",
+  "guidance": {
+    "surface": 80,
+    "graphic": 20,
+    "shaderParameter": false
+  },
+  "directives": [
+    "RecoverBARROSOriginalInkAndEstablishedHybridArtisticLanguages",
+    "AdaptForHighFidelityThreeDimensionalSpatialProduction",
+    "Prioritize80Surface20GraphicAbstraction",
+    "PreservePhysicalGeometryPerspectiveScaleAndConstruction",
+    "TransferArtisticIntelligenceNotCartoonRendering",
+    "CommissionOriginalHighDetailSurfaceArtwork",
+    "HybridizeDynamicComicDecoInkZenithInkObsidianInkOdysseyInkAndOtherQualifiedBARROSStylesAsAppropriate",
+    "EmphasizeMaterialSpecificMicrostructureDirectionalDetailOrnamentationWeatheringAndChromaticSophistication",
+    "PreservePhysicallyBasedReflectanceContinuousLightTransportAndDimensionalSurfaceResponse",
+    "GenerateAndValidateIndependentPBRMaterialChannels",
+    "RejectGlobalComicOutlinesFlatCelShadingGenericProceduralTexturesAndBakedLightingArtifacts",
+    "RequireActual3DAssetIntegrationMultiAngleInspectionAndIndependentVisualQA",
+    "CompileIntoProductionYAML"
+  ],
+  "zones": {
+    "exterior": {
+      "selection": "B",
+      "reference": "ddda6b833daa76b0a1978527c9a23396107af4ebe87702228d58c60d8bb20619",
+      "gateDigest": "48fe0e1d748a76f729d10c34ac12a3cff2375c0759d8528f8cfacd3362882f2d",
+      "files": [
+        "crown.js",
+        "gallery8.js",
+        "pavilion.js",
+        "summit.js"
+      ]
+    },
+    "interior": {
+      "selection": "A",
+      "reference": "e8bb8e07719ee6b56d963ab050f93fde5cdd0306790282bad17307d628ce0e31",
+      "gateDigest": "5e56b2248fc3f69dc5403d874d39b7782d84a4480fc1beca7f000db21b85a6dd",
+      "files": [
+        "interior.js",
+        "envelope.js",
+        "library.js",
+        "salon.js"
+      ]
+    },
+    "alpine": {
+      "selection": "B",
+      "reference": "03050c200acdef3ec9f2b64cc87e9c4d7235c5b35c2210d65b9c05b5dce8d073",
+      "gateDigest": "f1dc2263ba95a101771d2e47d09408d3b65d7ff8095ffbee18cbcf1e6a33dce2",
+      "files": [
+        "alpine.js",
+        "sky.glsl",
+        "mist.glsl"
+      ]
+    }
+  },
+  "artwork": {
+    "cabin.png": "ffe65c1f9d6ff27500aea149a8aa6c4500a22e0bb89e937730c1e1bbdb3917c2",
+    "metal.png": "295778fd31a0d1bc7c60bd13f58e6a97b6c07201ca421e899789600f716a38f2",
+    "mineral.png": "25e3ad98f9dcf2f80c80dfb7ba814f74d61f0ca1eae399815584ddf65668fa54",
+    "ornament.png": "eec69fd555893fdbb7de936e2ac950163a1d2048d0d5a4ba344478b85c607a46"
+  },
+  "scaleAndOptics": [
+    "tileMetres",
+    "roughness",
+    "metalness",
+    "reliefStrength"
+  ],
+  "materials": {
+    "bronze": [
+      0.6,
+      0.31,
+      1,
+      0.16
+    ],
+    "copper": [
+      0.8,
+      0.48,
+      0.97,
+      0.32
+    ],
+    "metal": [
+      0.65,
+      0.49,
+      0,
+      0.13
+    ],
+    "panel": [
+      1,
+      0.335,
+      0.89,
+      0.1
+    ],
+    "stone": [
+      2,
+      0.51,
+      0,
+      0.28
+    ],
+    "rock": [
+      6,
+      0.78,
+      0,
+      1.4
+    ],
+    "snow": [
+      4,
+      0.84,
+      0,
+      0.52
+    ],
+    "concrete": [
+      1.8,
+      0.73,
+      0,
+      0.36
+    ],
+    "hardwood": [
+      1.7,
+      0.39,
+      0,
+      0.19
+    ],
+    "walnut": [
+      1.5,
+      0.42,
+      0,
+      0.18
+    ],
+    "textile": [
+      0.29,
+      0.88,
+      0,
+      0.58
+    ],
+    "leather": [
+      0.36,
+      0.53,
+      0,
+      0.4
+    ],
+    "inlay": [
+      0.85,
+      0.36,
+      0,
+      0.24
+    ],
+    "ornament": [
+      0.92,
+      0.37,
+      0,
+      0.23
+    ],
+    "chart": [
+      1.8,
+      0.52,
+      0,
+      0.12
+    ],
+    "grille": [
+      0.6,
+      0.49,
+      0.58,
+      0.34
+    ]
+  },
+  "channels": [
+    "sRGB base",
+    "linear normal",
+    "linear packed AO roughness metal height",
+    "selective emission",
+    "view-dependent glazing"
+  ],
+  "scope": "operator-authorized spatial projects only"
+}

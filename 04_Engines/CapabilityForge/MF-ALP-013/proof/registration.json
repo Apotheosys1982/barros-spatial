@@ -1,0 +1,38 @@
+{
+  "motionforge.dual-athlete": {
+    "engine": "MotionForge",
+    "version": "1.0.0",
+    "contract": "04_Engines/CapabilityForge/MF-ALP-013/README.md",
+    "entry": "04_Engines/CapabilityForge/MF-ALP-013/lab/src/female.js",
+    "verification": "04_Engines/CapabilityForge/MF-ALP-013/src/fit-test.mjs",
+    "receipt": "09_Verification/receipts/MF-ALP-013.json",
+    "verified_scope": "SupernovaFemale001 shared targets, independent rigid boots, 25 bones, ride and export drift measurements"
+  },
+  "motionforge.combined-flips": {
+    "engine": "MotionForge",
+    "version": "1.0.0",
+    "contract": "04_Engines/CapabilityForge/MF-ALP-013/README.md",
+    "entry": "04_Engines/CapabilityForge/MF-ALP-013/lab/src/rotation.js",
+    "verification": "04_Engines/CapabilityForge/MF-ALP-013/src/rules.mjs",
+    "receipt": "09_Verification/receipts/MF-ALP-013.json",
+    "verified_scope": "Two riders, both flip directions and either grab on a common board pivot"
+  },
+  "replayforge.versus": {
+    "engine": "ReplayForge",
+    "version": "1.0.0",
+    "contract": "04_Engines/CapabilityForge/MF-ALP-013/README.md",
+    "entry": "04_Engines/CapabilityForge/MF-ALP-013/lab/src/ghost.js",
+    "verification": "04_Engines/CapabilityForge/MF-ALP-013/src/sim.mjs",
+    "receipt": "09_Verification/receipts/MF-ALP-013.json",
+    "verified_scope": "Pace-specific personal best, deterministic alternate athlete and version 2 replay import"
+  },
+  "renderforge.board-trace": {
+    "engine": "RenderForge",
+    "version": "1.0.0",
+    "contract": "04_Engines/CapabilityForge/MF-ALP-013/README.md",
+    "entry": "04_Engines/CapabilityForge/MF-ALP-013/lab/src/snow.js",
+    "verification": "04_Engines/CapabilityForge/MF-ALP-013/src/tracks-check.mjs",
+    "receipt": "09_Verification/receipts/MF-ALP-013.json",
+    "verified_scope": "Player and rival board sweep, pitch-aware contact, separate fields and seek tests"
+  }
+}

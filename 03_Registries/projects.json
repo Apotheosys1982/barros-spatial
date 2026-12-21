@@ -5,7 +5,9 @@
       "id": "TS-WF-001",
       "name": "Frontier Ground",
       "engine": "WorldForge",
-      "contract": "04_Engines/WorldForge/README.md"
+      "contract": "04_Engines/WorldForge/README.md",
+      "status": "active",
+      "checkpoint": "10_Releases/LF-INIT-001/frontier.json"
     },
     {
       "id": "CF-INIT-001",
@@ -26,6 +28,46 @@
       "knowledge": "08_EngineeringKnowledge/characterforge-advanced.md",
       "dependency_graph": "07_AssetLibrary/Mishellxy/dependency-graph-v0.2.0.json",
       "receipt": "09_Verification/receipts/characterforge-advanced-qualification.json"
+    },
+    {
+      "id": "LF-INIT-001",
+      "name": "LightForge",
+      "engine": "LightForge",
+      "contract": "04_Engines/LightForge/README.md",
+      "status": "suspended",
+      "checkpoint": "09_Verification/receipts/LF-AI-003.json"
+    },
+    {
+      "id": "RF-AETHER-001",
+      "name": "Aether Observatory",
+      "engine": "RenderForge",
+      "contract": "04_Engines/RenderForge/Ascendant/README.md",
+      "status": "active",
+      "checkpoint": "09_Verification/receipts/RF-SURFACE-008.json"
+    },
+    {
+      "id": "RF-ARCH-009",
+      "name": "Solace ADU",
+      "engine": "RenderForge",
+      "contract": "04_Engines/RenderForge/Solace/README.md",
+      "status": "local review",
+      "checkpoint": "09_Verification/receipts/RF-ARCH-009.json"
+    },
+    {
+      "id": "MF-ALP-012",
+      "name": "ALPINE — Supernova Edition",
+      "engine": "RenderForge",
+      "contract": "04_Engines/CapabilityForge/MF-ALP-012/README.md",
+      "status": "frozen reference",
+      "checkpoint": "09_Verification/receipts/MF-ALP-012.json"
+    },
+    {
+      "id": "MF-ALP-013",
+      "name": "ALPINE · Dual Athlete 1.1",
+      "engine": "RenderForge",
+      "contract": "04_Engines/CapabilityForge/MF-ALP-013/README.md",
+      "status": "Published by operator request. Artistic review open.",
+      "checkpoint": "09_Verification/receipts/MF-ALP-013.json"
     }
   ]
 }

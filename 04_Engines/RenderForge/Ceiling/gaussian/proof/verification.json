@@ -1,0 +1,10 @@
+{
+  "packedVersion": 1,
+  "calibration": "aca6a2eee6aca9c13e0e5e6b19e96db8a1339346c68ee9132b8d8059c04aa853",
+  "sampleCount": 46878,
+  "sharedCells": 4759,
+  "meshTriangles": 22994,
+  "fringeTriangles": 8954,
+  "fringeSubset": true,
+  "minTrunkClearanceMetres": 2.2212208230787556
+}

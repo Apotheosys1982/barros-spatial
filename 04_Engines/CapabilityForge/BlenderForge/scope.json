@@ -1,0 +1,350 @@
+{
+  "order": "BF-QUAL-001",
+  "continues": "BS-CAP-001",
+  "build": "BlenderForge.html",
+  "inventory": [
+    "BF.01.01",
+    "BF.01.02",
+    "BF.01.03",
+    "BF.01.04",
+    "BF.01.05",
+    "BF.01.06",
+    "BF.01.07",
+    "BF.01.08",
+    "BF.01.09",
+    "BF.01.10",
+    "BF.01.11",
+    "BF.01.12"
+  ],
+  "requirements": [
+    {
+      "RequirementId": "BF.01.01",
+      "Section": "Acquisition",
+      "OriginalInstruction": "Keep a project-local background backend and verify the distribution",
+      "AssignedResponsibility": "CapabilityForge",
+      "ImplementationLocation": [
+        "acquire.sh",
+        "blend.sh",
+        "blender.sha256"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/acquire.log",
+        "proof/start.txt"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "BF.01.02",
+      "Section": "Baseline",
+      "OriginalInstruction": "Recover the existing methods, include ScultaForge where relevant and preserve prior titles",
+      "AssignedResponsibility": "CapabilityForge",
+      "ImplementationLocation": [
+        "baseline.mjs",
+        "recipes/sofa.sculta"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "inputs.sha256",
+        "base/baseline.json",
+        "packed/baseline.json",
+        "trial/sculta.json",
+        "proof/base-repeat.log"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "BF.01.03",
+      "Section": "sofa",
+      "OriginalInstruction": "Curved furniture and panel optimization",
+      "AssignedResponsibility": "CapabilityForge",
+      "ImplementationLocation": [
+        "recipes/qualify.py"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "base/sofa.glb",
+        "trial/sofa.blend",
+        "trial/sofa.glb",
+        "trial/sofa.json",
+        "proof/sofa-front.jpg",
+        "proof/sofa-detail.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "BF.01.04",
+      "Section": "cat",
+      "OriginalInstruction": "Animal articulation and sampled skeletal movement",
+      "AssignedResponsibility": "CapabilityForge",
+      "ImplementationLocation": [
+        "recipes/qualify.py"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "base/cat.glb",
+        "trial/cat.blend",
+        "trial/cat.glb",
+        "trial/cat.json",
+        "proof/cat-front.jpg",
+        "proof/cat-detail.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "BF.01.05",
+      "Section": "quilt",
+      "OriginalInstruction": "Residential folds, seams and cloth simulation",
+      "AssignedResponsibility": "CapabilityForge",
+      "ImplementationLocation": [
+        "recipes/qualify.py"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "base/quilt.glb",
+        "trial/quilt.blend",
+        "trial/quilt.glb",
+        "trial/quilt.json",
+        "proof/quilt-front.jpg",
+        "proof/quilt-detail.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "BF.01.06",
+      "Section": "house",
+      "OriginalInstruction": "Modular architecture and materials",
+      "AssignedResponsibility": "CapabilityForge",
+      "ImplementationLocation": [
+        "recipes/qualify.py"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "base/house.glb",
+        "trial/house.blend",
+        "trial/house.glb",
+        "trial/house.json",
+        "proof/house-front.jpg",
+        "proof/house-detail.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "BF.01.07",
+      "Section": "Fidelity",
+      "OriginalInstruction": "Check visual, material, texture, movement and geometry differences",
+      "AssignedResponsibility": "CapabilityForge",
+      "ImplementationLocation": [
+        "inspect.mjs",
+        "live-check.mjs"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/geometry.json",
+        "proof/tabby-motion.json",
+        "proof/attempt1/house-front.jpg",
+        "proof/summary.json",
+        "README.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "BF.01.08",
+      "Section": "Performance",
+      "OriginalInstruction": "Compare offline host rendering and identify limits",
+      "AssignedResponsibility": "CapabilityForge",
+      "ImplementationLocation": [
+        "benchmark.mjs",
+        "aether.mjs",
+        "bridge.mjs"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/runtime.json",
+        "proof/aether.json",
+        "proof/aether-trial-sofa.jpg",
+        "proof/live-trial-house.jpg",
+        "proof/no-clear/aether-trial-sofa.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "BF.01.09",
+      "Section": "Production",
+      "OriginalInstruction": "Record processing time, resource and agent accounting availability",
+      "AssignedResponsibility": "CapabilityForge",
+      "ImplementationLocation": [
+        "run.sh",
+        "report.py"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/trial-blender.log",
+        "proof/rerun-blender.log",
+        "proof/trial-pressure.txt",
+        "proof/trial-sculta.log",
+        "proof/summary.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "BF.01.10",
+      "Section": "Reproduction",
+      "OriginalInstruction": "Preserve replay evidence, commands, editable workflows and candidate decisions",
+      "AssignedResponsibility": "CapabilityForge",
+      "ImplementationLocation": [
+        "verify.py",
+        "recipes/reopen.py",
+        "README.md",
+        "recipes.json"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/reopen.json",
+        "proof/summary.json",
+        "rerun/sofa.glb",
+        "rerun/quilt.glb",
+        "rerun/cat.glb",
+        "rerun/house.glb"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "BF.01.11",
+      "Section": "Inspection",
+      "OriginalInstruction": "Provide side-by-side comparison with synchronized inspection",
+      "AssignedResponsibility": "CapabilityForge",
+      "ImplementationLocation": [
+        "review.html",
+        "review.js",
+        "recipes/view.js",
+        "package.mjs",
+        "check-view.mjs"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "BlenderForge.html",
+        "proof/viewer.json",
+        "proof/mobile.jpg",
+        "proof/review-cat-base.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "BF.01.12",
+      "Section": "Review",
+      "OriginalInstruction": "Keep candidate status until artistic and production evidence supports promotion",
+      "AssignedResponsibility": "CapabilityForge",
+      "ImplementationLocation": [
+        "recipes.json"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "README.md",
+        "proof/tabby-motion.json"
+      ],
+      "OutstandingWork": "Independent and operator visual review pending. Savings unknown. No deployment or promotion.",
+      "BlockerWhereApplicable": ""
+    }
+  ],
+  "pinned": {
+    "BlenderForge.html": "051e322393796891e32faa6aa6500c21c0dac2ab688c1e9f32b9e8b9d4256642",
+    "README.md": "b753fe604735c95847923421abbf254c25972a0f02efb512eb699b1d310591ed",
+    "acquire.sh": "b3d5a8ed2d65874e1b0a789e4840754d647645b3f96f5c3b5ef7f989d70f86ba",
+    "aether.mjs": "8dcc9ae57aeddaf55818ebc82254d3d50ed888e3ff6675c99db0f8176bf38dd5",
+    "base/baseline.json": "535764cb9a0541030d2030ec274c7f81e788a7599b8cf2f1e78e953399ee4e9a",
+    "base/cat.glb": "22233d06389ce6e3710b8ff4ce56ac14ab16383859e8fc565e3296bd5bd940f8",
+    "base/house.glb": "cf49fc6e587e84d60c5d87ae06e9646fb57bd54b53cbcdd8afe71f5791a57214",
+    "base/quilt.glb": "f7138f5a82a5320ad239095aa4cb0742b13a5046c01496e19add8173b3b0aa4a",
+    "base/sofa.glb": "c1a62536b19bc6da36d01d0d88ed3ac21f5e3c7924d81dde6a06ae423094889c",
+    "baseline.mjs": "f025ac54e63b4bbd1149d3333f66a4da3db7dacdfad1e2ec5363f06105066282",
+    "benchmark.mjs": "debf12b0fad6c25a7c8d18c2f8241aaf45d12dd9148ca0cba52f8102957e4813",
+    "blend.sh": "fe65349b3bff3b065edf01731155eb4de670db0b073cb700e640a2413d6f7968",
+    "blender.sha256": "9b48cb17e9c0e43d4196be65a608774e0e393cc85604c36ac8e43574517ab51f",
+    "bridge.mjs": "bf9f88e4b230edd51a16a60e78770ce5a7583fad4b0ca40c39e8bd5ea6d483cc",
+    "check-view.mjs": "765d01f779d654589e4bf7b7ba6edb4271e5743806c10aaba562237e7acaf2cd",
+    "inputs.sha256": "1ec212a78c5622233adf28940ae2f64ec337d5bdb585399f9c56363e4891cbec",
+    "inspect.mjs": "aa68dfabcce72906ac2e21c51032aaba585adc6d63168d3c62b117ac00fd35f2",
+    "live-check.mjs": "d4df5695ecfc7e80426bec44c26018b6a5b114e99738f576c780565f5071d301",
+    "package.mjs": "774b513909eedc853a6dc11354e137ea2196e32f34532b4f949b83478a7ec2b8",
+    "packed/baseline.json": "7b0646485d08c99aabf6a14d545abdc7705fad646f18014bc6c89c9503d22095",
+    "proof/acquire.log": "5182c1109ac7841e21e8b5eb2ae976fcb071d968606c29593a742f9cf38ed253",
+    "proof/aether-trial-sofa.jpg": "f5161d9646ac1b2e46256e15a950451fc36004547954997bdaeba5bc62182fd0",
+    "proof/aether.json": "8069d9cad34140a16dd6fb92ce0ef316f3baad12a8099c1467ec44d79539586a",
+    "proof/attempt1/house-front.jpg": "885c1b53b168ec4687e426475f3a6214a7b1c9735fba48571b29635f8b17567f",
+    "proof/base-repeat.log": "0f9fa08e5d3f294acc739714242b353dcb07ffe41eb16e71b3711f88fcb8523c",
+    "proof/cat-detail.jpg": "04406487655951dce3cf03be1ed4298efb4f64e2a1772ffd5d3f28e0a9dc8065",
+    "proof/cat-front.jpg": "4ed992e56aa005cd2b33e751c7d390c60d54b98ec0bf1685ba5e3260708271ac",
+    "proof/geometry.json": "8fba4233c8a4107985f34708c1b3b6bca55a41538dddfb7ffd49269db46faacc",
+    "proof/house-detail.jpg": "743e2cbc79070e20d8c7f52fc8f1b109e4d38f2e7e2b856185d56f013ad41d3c",
+    "proof/house-front.jpg": "1faf94cc65b40eb8c4d73be58f56060acf04050abe2233c0e5b33c837b74a43f",
+    "proof/live-trial-house.jpg": "85f3689ff67770cebe91c04bba9795aa6daf77384c5bd2812c795b6258f2d382",
+    "proof/mobile.jpg": "140c1db5dbf21bb975abc5255167bde084a7fc8afd831d31fc43843b508c06e6",
+    "proof/no-clear/aether-trial-sofa.jpg": "179b8cea5c23e3d0c503fd17334a222f390d85f83b2c74c18c88a4fdf3054be7",
+    "proof/quilt-detail.jpg": "fb4397fe7d5b218664ac66d06341fada3085b7c73d9184ee799aa0c14b048629",
+    "proof/quilt-front.jpg": "1e62dbbe0d8019835cb062f4dd5ccf6c583ca281ed469b4b49584e83b6a2c0da",
+    "proof/reopen.json": "ded33f3c2956fef315d0a9205f7ebf65791b27d9882ac4f17f11941b720dc796",
+    "proof/rerun-blender.log": "cc89b3332eab0b1f3931817d3c1034a26de151574e9eb1482a818a7b19c66a6b",
+    "proof/review-cat-base.jpg": "ae2d03cf0e148f71b40eeae6d8133c75f715f86acf96f024f4d3ac538e12c28e",
+    "proof/runtime.json": "8bd55b2a98d3d030b9d41f01845d7c6bee746d0714f6c13d5620c53d176a0631",
+    "proof/sofa-detail.jpg": "468da3bbfe1adc6fc717999bf38cf92a5a3328928202e79df34f6d1f8563b42b",
+    "proof/sofa-front.jpg": "a43433cc1a9d84955ddba06dbdb623453eebff8fc6c028f9fbcb59b968273fa8",
+    "proof/start.txt": "7618dd4c723eba2ad0b76ec22485f3b7324d02ac28a4c75e3357337601107807",
+    "proof/summary.json": "078038fca63e90c69cee589a123d23e6f69810727cbc15cd2358b53b2724a5e0",
+    "proof/tabby-motion.json": "bc8e338254b009b9aa6d516cb0534d8233e02904a8a74847d9134655d1a27f65",
+    "proof/trial-blender.log": "ea1c02eb09ccc947906909bc84c02e073f31bfb49955e3e0b0e5b4621a6731bd",
+    "proof/trial-pressure.txt": "eb187bf802910e91564cefa4d5434435d43bc6dd2772c47babead12dcb1d0b1c",
+    "proof/trial-sculta.log": "05707bc2c0124e6e4a5dca9c7d56c5a91b2c78ac9624ec6a7f5b061710bf9a20",
+    "proof/viewer.json": "38ef4574e1b35745d631d8ea9ba738d7b59301c73f6748c7089d3abe4578c645",
+    "recipes.json": "6c431e5ef0f2632853bd88ca92259a1fa0db7c6cf79a7f349a696515824beb8b",
+    "recipes/qualify.py": "613bace935372c219eaa7812dbcb3471d82cb025ef5ca9a229f1eb9d61db39a8",
+    "recipes/reopen.py": "c3225141cb000bc2b771c5c161ab5f1aa32bf3d954b7b0fdbe9dc0fd17cf7cbf",
+    "recipes/sofa.sculta": "b1bb89ee58ef2a15a8b6cd5c1144b3e382804167e7df378d009a44f11575b235",
+    "recipes/view.js": "bdca3d09a0e5de694258998f876f6c11042badaccfaefcacb3d85becb743d72f",
+    "report.py": "ef5a0f67a100930e9087d1a365e559d0117ef89271abc1198043fdbfa65e380d",
+    "rerun/cat.glb": "4cdef5fd6609120c1f772e17c8101f335f570e9343941025c44a5e951bf2b6f2",
+    "rerun/house.glb": "fad92e733c723b32214bd392a5017dbb69217f76def1cb48cb953f881f2c63f0",
+    "rerun/quilt.glb": "d81b82babaeba752a39064a6c3671fd5f34c1a0f58a32b224dc0d7e27852a229",
+    "rerun/sofa.glb": "89f3b9310a4adfd322039212affc54ae6971da128a28a35d81ccee62495a2eaa",
+    "review.html": "8dd4a58ab929b5d6ff4c9d2c62ef5c0582319c68bef73411990d7edd3e5c9d01",
+    "review.js": "3d2e812724ca8571064b8c9a03fe13b0482ab733dbbb03239928d73f2b7423d6",
+    "run.sh": "db15ee2eb2b373bed69985620daa6fd3199ee1bdb2f97eb6fe8e74f146e6754f",
+    "trial/cat.blend": "22d3fe1a84ac04adbf4578d45e45355ad53d9a74318647d49ae5791fed4daf2a",
+    "trial/cat.glb": "4cdef5fd6609120c1f772e17c8101f335f570e9343941025c44a5e951bf2b6f2",
+    "trial/cat.json": "9db6ad2c2b1edaafd7f8b2f2118fdfdff3f6b7cd1fe718b2522fe718676df873",
+    "trial/house.blend": "5dea757e650a3efc5d4e823c9328e90f482398742fe8396581ddc9eac434898c",
+    "trial/house.glb": "fad92e733c723b32214bd392a5017dbb69217f76def1cb48cb953f881f2c63f0",
+    "trial/house.json": "93740342a4d19c0e580125f762bc21c1869030d18cdeee870fa202b0b72bcb86",
+    "trial/quilt.blend": "03d31f969ca5eb576611684fc8934c06ec39f6673930e2727b5a40abbe7f0484",
+    "trial/quilt.glb": "d81b82babaeba752a39064a6c3671fd5f34c1a0f58a32b224dc0d7e27852a229",
+    "trial/quilt.json": "82e4f4011ffaedea25ee2b2cc6e01e14234063a9897a72398ee55db92543efeb",
+    "trial/sculta.json": "44e7fc1abe64e7e6ae8218c1e2f4288cdb6058c00ec2088b7ae1088f2c813c93",
+    "trial/sofa.blend": "b36cf427aaee5dc456cd21f412912a594ac58a58a5144055723048e8eb945de4",
+    "trial/sofa.glb": "1cb0ee9bcbcea6c8ac01a79e5f7ad63dfbf1c4127bf658ce375274cce783c28b",
+    "trial/sofa.json": "a3aaa4335d7f6f1804e1cdd366fd7573ffe533babd97f5950c94072b7a506dde",
+    "verify.py": "52ffb7e17409e940e5df73db949d756dc57220695430e5040a18ee55cf079e3e"
+  }
+}

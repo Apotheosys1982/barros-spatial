@@ -1,0 +1,110 @@
+{
+  "errors": [],
+  "log": [
+    {
+      "behind": {
+        "state": null,
+        "visible": false,
+        "leaves": 0,
+        "cut": 0,
+        "outlined": [],
+        "coins": 14,
+        "x": 0,
+        "z": 0.68,
+        "time": 0.116
+      },
+      "clear": {
+        "state": null,
+        "visible": false,
+        "leaves": 0,
+        "cut": 0,
+        "outlined": [],
+        "coins": 14,
+        "x": 0,
+        "z": 1.9735999999999958,
+        "time": 0.6110000000000003
+      }
+    },
+    {
+      "actions": [
+        "swipe",
+        "rise",
+        "spin"
+      ],
+      "peakLeaves": 48,
+      "returned": {
+        "state": null,
+        "visible": false,
+        "leaves": 16,
+        "cut": 2,
+        "outlined": [],
+        "coins": 18,
+        "x": -1.21,
+        "z": 1,
+        "time": 2.3109999999999977
+      }
+    },
+    {
+      "grown": {
+        "state": null,
+        "visible": false,
+        "leaves": 0,
+        "cut": 0,
+        "outlined": [],
+        "coins": 18,
+        "x": -1.21,
+        "z": 1,
+        "time": 19.36100000000014
+      },
+      "repeated": {
+        "state": null,
+        "visible": false,
+        "leaves": 24,
+        "cut": 1,
+        "outlined": [],
+        "coins": 18,
+        "x": -1.21,
+        "z": 1,
+        "time": 20.087000000000167
+      }
+    },
+    {
+      "taps": [
+        "swipe",
+        "rise",
+        "comet"
+      ]
+    },
+    {
+      "branch": [
+        "swipe",
+        "rise",
+        "spin"
+      ]
+    }
+  ],
+  "shots": [
+    "soft-cover",
+    "swipe4",
+    "swipe7",
+    "swipe10",
+    "rise5",
+    "rise8",
+    "spin5",
+    "spin11",
+    "spin13",
+    "spin16",
+    "cut-away",
+    "regrown",
+    "chop-contact",
+    "action-2",
+    "action-3",
+    "action-3",
+    "action-4",
+    "action-4",
+    "comet-4",
+    "comet-9",
+    "held-4",
+    "held-9"
+  ]
+}

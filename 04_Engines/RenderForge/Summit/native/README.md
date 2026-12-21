@@ -1,0 +1,5 @@
+### Meridian Range
+
+The shipped ridge.wasm needs no installation. Bundle with esbuild's binary loader. To regenerate, run `npm ci --ignore-scripts && node compile.mjs && node benchmark.mjs` from this directory. The isolated YoWASP compiler is development only. Apple Clang on the test machine lacks wasm32. Exclude node_modules from all releases.
+
+One call generates a radial mesh's elevations. The C++ kernel uses eight rotated ridged noise octaves and separate cliff and distant peak envelopes. Vertices are colored using slope, elevation and mineral bands. The radial lattice reserves more samples near the summit. Only the terrain kernel is timed. benchmark.mjs translates the trusted project's scalar equations into JS and checks every float, alternating order after two warmups. On the original A18 Pro run the eight-sample median was 9.42 ms JS and 9.19 ms WASM including typed-array copies. Zero maximum error. This small measured difference may vary with system load and does not establish a frame-rate improvement.

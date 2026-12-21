@@ -1,0 +1,115 @@
+{
+  "errors": [],
+  "requests": [],
+  "checks": [
+    {
+      "source": "paired",
+      "mode": "color",
+      "a": 0,
+      "w": 930,
+      "info": [
+        "18,540 triangles",
+        "0°",
+        930,
+        264
+      ]
+    },
+    {
+      "source": "paired",
+      "mode": "color",
+      "a": 180,
+      "w": 930,
+      "info": [
+        "18,540 triangles",
+        "180°",
+        930,
+        264
+      ]
+    },
+    {
+      "source": "paired",
+      "mode": "color",
+      "a": 90,
+      "w": 930,
+      "info": [
+        "18,540 triangles",
+        "90°",
+        930,
+        264
+      ]
+    },
+    {
+      "source": "rear",
+      "mode": "color",
+      "a": 0,
+      "w": 930,
+      "info": [
+        "17,984 triangles",
+        "0°",
+        930,
+        264
+      ]
+    },
+    {
+      "source": "rear",
+      "mode": "color",
+      "a": 180,
+      "w": 930,
+      "info": [
+        "17,984 triangles",
+        "180°",
+        930,
+        264
+      ]
+    },
+    {
+      "source": "rear",
+      "mode": "shape",
+      "a": 90,
+      "w": 930,
+      "info": [
+        "17,984 triangles",
+        "90°",
+        930,
+        264
+      ]
+    },
+    {
+      "source": "front",
+      "mode": "color",
+      "a": 0,
+      "w": 930,
+      "info": [
+        "18,540 triangles",
+        "0°",
+        930,
+        264
+      ]
+    },
+    {
+      "source": "front",
+      "mode": "color",
+      "a": 180,
+      "w": 930,
+      "info": [
+        "18,540 triangles",
+        "180°",
+        930,
+        264
+      ]
+    },
+    {
+      "source": "rear",
+      "mode": "wire",
+      "a": 0,
+      "w": 390,
+      "info": [
+        "17,984 triangles",
+        "0°",
+        390,
+        264
+      ]
+    }
+  ],
+  "version": "159.0.8154.108"
+}

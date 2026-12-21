@@ -1,0 +1,139 @@
+{
+  "pairs": [
+    {
+      "name": "Garden overview",
+      "w": 1280,
+      "h": 800,
+      "meanAbs8": 0.07252506510416666,
+      "changedAbove35": 0.000359375
+    },
+    {
+      "name": "Swimming pool",
+      "w": 1280,
+      "h": 800,
+      "meanAbs8": 0.08919303385416667,
+      "changedAbove35": 0.000255859375
+    },
+    {
+      "name": "Kitchen and living room",
+      "w": 1280,
+      "h": 800,
+      "meanAbs8": 0.0003225911458333333,
+      "changedAbove35": 0
+    },
+    {
+      "name": "Roof garden",
+      "w": 1280,
+      "h": 800,
+      "meanAbs8": 0.06877604166666666,
+      "changedAbove35": 0.0006103515625
+    },
+    {
+      "name": "Playground",
+      "w": 1280,
+      "h": 800,
+      "meanAbs8": 0.07457096354166666,
+      "changedAbove35": 0.0005986328125
+    },
+    {
+      "name": "Room designer",
+      "w": 1280,
+      "h": 800,
+      "meanAbs8": 0.24602311197916665,
+      "changedAbove35": 0.0000029296875
+    },
+    {
+      "name": "Bluebird rooftop",
+      "w": 1280,
+      "h": 800,
+      "meanAbs8": 10.536936848958334,
+      "changedAbove35": 0.0781953125
+    },
+    {
+      "name": "Cedar Lodge",
+      "w": 1120,
+      "h": 700,
+      "meanAbs8": 6.369522108843538,
+      "changedAbove35": 0.03183545918367347
+    },
+    {
+      "name": "Fern Retreat",
+      "w": 1120,
+      "h": 700,
+      "meanAbs8": 6.566894132653061,
+      "changedAbove35": 0.03357015306122449
+    },
+    {
+      "name": "Sunrise Loft",
+      "w": 1120,
+      "h": 700,
+      "meanAbs8": 6.177294217687074,
+      "changedAbove35": 0.026151785714285714
+    },
+    {
+      "name": "Bluebird Lookout",
+      "w": 1120,
+      "h": 700,
+      "meanAbs8": 9.88227593537415,
+      "changedAbove35": 0.06414158163265306
+    },
+    {
+      "name": "Maple Lodge",
+      "w": 1120,
+      "h": 700,
+      "meanAbs8": 8.494882227891157,
+      "changedAbove35": 0.060474489795918365
+    },
+    {
+      "name": "Willow Retreat",
+      "w": 1120,
+      "h": 700,
+      "meanAbs8": 6.621005527210884,
+      "changedAbove35": 0.03314413265306122
+    },
+    {
+      "name": "Clover Loft",
+      "w": 1120,
+      "h": 700,
+      "meanAbs8": 7.3734659863945575,
+      "changedAbove35": 0.03983673469387755
+    },
+    {
+      "name": "Cloud Lookout",
+      "w": 1120,
+      "h": 700,
+      "meanAbs8": 6.5572674319727895,
+      "changedAbove35": 0.03217091836734694
+    },
+    {
+      "name": "Birch Lodge",
+      "w": 1120,
+      "h": 700,
+      "meanAbs8": 6.710410714285715,
+      "changedAbove35": 0.031910714285714285
+    },
+    {
+      "name": "Laurel Retreat",
+      "w": 1120,
+      "h": 700,
+      "meanAbs8": 6.4127950680272106,
+      "changedAbove35": 0.02565561224489796
+    },
+    {
+      "name": "Honey Loft",
+      "w": 1120,
+      "h": 700,
+      "meanAbs8": 7.00194175170068,
+      "changedAbove35": 0.03476147959183674
+    },
+    {
+      "name": "Starling Lookout",
+      "w": 1120,
+      "h": 700,
+      "meanAbs8": 7.455897108843537,
+      "changedAbove35": 0.04070663265306122
+    }
+  ],
+  "errors": [],
+  "offline": true
+}

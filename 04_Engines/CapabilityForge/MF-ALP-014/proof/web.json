@@ -1,0 +1,55 @@
+{
+  "app": false,
+  "errors": [],
+  "menus": [
+    {
+      "name": "Switchback Ridge",
+      "loaded": 1152,
+      "sw": 390,
+      "sh": 844,
+      "bottom": 685.125
+    },
+    {
+      "name": "Kestrel Pass",
+      "loaded": 1152,
+      "sw": 844,
+      "sh": 390,
+      "bottom": 147.109375
+    },
+    {
+      "name": "Phantom Basin",
+      "loaded": 1152,
+      "sw": 1280,
+      "sh": 800,
+      "bottom": 547.453125
+    },
+    {
+      "name": "Supernova Park",
+      "loaded": 1152,
+      "sw": 375,
+      "sh": 667,
+      "bottom": 511.671875
+    }
+  ],
+  "runs": [
+    {
+      "name": "LandingCompleted",
+      "id": "1797802364668-6",
+      "tick": 694,
+      "lip": 0,
+      "flip": 1,
+      "turns": 1,
+      "grab": true,
+      "grabName": "Weddle",
+      "peak": 6.793793083513387,
+      "seconds": 1.8083333333333333,
+      "points": 910,
+      "chain": 1
+    }
+  ],
+  "film": [
+    6.53732852122307,
+    true,
+    66
+  ]
+}

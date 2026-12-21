@@ -1,0 +1,7 @@
+860c74ed12328b9a31a1d5b82de36b86185a573f46e78e0542a0d8a03afa673f  dist/index.html
+fb6b96a8d0926f5cfdb4fd6485cdec1db36aa29bf26b23a3b97eab8212e6f81b  ../../09_Verification/worldforge/title-drone/chase.png
+f3857757c6ab84f5814132eaf51d267b7943c84a5eb58e1ead2b57937730edeb  ../../09_Verification/worldforge/title-drone/drone-preview.mp4
+a0f14da7db3bb6e13d3bdbbff2b12587fa0af469f26b04f1d98c3999f5432448  ../../09_Verification/worldforge/title-drone/flyover.png
+3999aee3b99369ac9ba40eaadf523878739a339485670b3a7d2fb8e205dac245  ../../09_Verification/worldforge/title-drone/orbit.png
+62a8e16fc437e8358d6f7720a6caf4a88afa305fe4e1f91c4cae4bb693e66366  ../../09_Verification/worldforge/title-drone/title-drone.json
+5eab7dc6de84fc241d4cb2057ef3c26dfea08e07471c3543344ab7f2ec47915a  ../../09_Verification/worldforge/title-drone/title.json

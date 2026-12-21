@@ -1,0 +1,82 @@
+{
+  "run": {
+    "file": "Solace-V2.html",
+    "hash": "bfe60ba73f8188ef46e8c5c5f24a5cb4970d59d7da0314159d09d95dda0c8dda",
+    "chrome": "159.0.8154.108"
+  },
+  "glTF": {
+    "before": {
+      "uv": 22500,
+      "normals": 22500,
+      "positions": 22500,
+      "indices": 22500,
+      "nodes": 9,
+      "materials": [
+        "EPDM",
+        "bronze",
+        "glass",
+        "iron",
+        "linen",
+        "linen",
+        "linen",
+        "linen",
+        "travertine"
+      ],
+      "box": [
+        8.690000057220459,
+        2.546499941498041,
+        5.7170000076293945
+      ]
+    },
+    "after": {
+      "uv": 22500,
+      "normals": 22500,
+      "positions": 22500,
+      "indices": 22500,
+      "nodes": 9,
+      "materials": [
+        "EPDM",
+        "bronze",
+        "glass",
+        "iron",
+        "linen",
+        "linen",
+        "linen",
+        "linen",
+        "travertine"
+      ],
+      "box": [
+        8.690000057220459,
+        2.546499941498041,
+        5.7170000076293945
+      ]
+    },
+    "bytes": 736720
+  },
+  "basis": {
+    "w": 1254,
+    "h": 1254,
+    "levels": 11,
+    "astc": true,
+    "bytes": 2104704,
+    "uncompressed": 8384072,
+    "gpu": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "png": 4089855,
+    "ktx": 1969726,
+    "encodeMS": 32357.972708,
+    "mae": 0.943146524423281,
+    "psnr": 45.86958191197177
+  }
+}

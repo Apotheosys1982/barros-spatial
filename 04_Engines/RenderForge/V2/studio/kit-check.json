@@ -1,0 +1,36 @@
+[
+  {
+    "hemFloor": 0.04611871764063835,
+    "blocks": 69,
+    "digest": "c34381cb839419e5a19e7c3ae4419704b0bddf14c968322602c1b02080582ebf"
+  },
+  {
+    "params": {
+      "windowWidth": 2.2,
+      "frame": "iron",
+      "sofaOffset": 0
+    },
+    "hemFloor": 0.04611871764063835,
+    "blocks": 69,
+    "digest": "c34381cb839419e5a19e7c3ae4419704b0bddf14c968322602c1b02080582ebf"
+  },
+  {
+    "params": {
+      "windowWidth": 1.6,
+      "sofaOffset": -0.2
+    },
+    "hemFloor": 0.04611871764063835,
+    "blocks": 69,
+    "digest": "e36c7f76b7d129a0ecb6a9c02c64d7bd8b833baad0c857a1de1572b16b108306"
+  },
+  {
+    "params": {
+      "windowWidth": 2.55,
+      "frame": "bronze",
+      "sofaOffset": 0.15
+    },
+    "hemFloor": 0.04611871764063835,
+    "blocks": 69,
+    "digest": "61e761d3fc823223afc6e1acd4572e915e69983782a44a18e183a5c8f3141c5b"
+  }
+]

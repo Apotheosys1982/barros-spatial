@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-15T23:06:39.463514+00:00",
+  "work_order_id": "GAME-AUDIO-001",
+  "operation": "Frontier Ground / GameAudioForge 1.0 Sunpatch",
+  "input_references": [
+    "04_Engines/GameAudioForge/GameAudioManifest.json",
+    "10_Releases/frontier-before-GAME-AUDIO-001.html"
+  ],
+  "method": "Offline Chrome via Playwright, Web Audio recording, excerpts auditioned, ffmpeg EBU R128, full timed match",
+  "artifacts": [
+    "04_Engines/WorldForge/dist/index.html",
+    "09_Verification/worldforge/game-audio/test.json",
+    "09_Verification/worldforge/game-audio/perf.json",
+    "09_Verification/worldforge/game-audio/Sunpatch.mp4",
+    "09_Verification/worldforge/game-audio/levels.log",
+    "09_Verification/worldforge/game-audio/mixer.png",
+    "09_Verification/worldforge/game-audio/initial-failure.log"
+  ],
+  "observed_results": [
+    "59a592591616d274853882d09355f0beda2a833c7dea518d7137e0a273688be7",
+    "49 Vorbis clips decoded. 35 event routes, seven arrangements, nine mix controls.",
+    "10 concurrent foreground voices at high water. Captured MP4 -24.1 LUFS and -7.0 dBTP.",
+    "1280x720 ten-second movement sample FPS before/after [60.1, 60.1]",
+    "Scope and exceptions in GameAudioForge/README.md"
+  ],
+  "errors": [
+    "First test found duplicate swipe event and a hidden Main Menu button in the scripted route."
+  ],
+  "corrective_actions": [
+    "Use existing paw-contact event. Enter Game tab before Main Menu. Reduce NPC paddle cadence and gain."
+  ],
+  "next_authorized_action": "Mission Control can audition Frontier Ground in desktop Chrome and review the mix.",
+  "work_order_revision": "1.0.0",
+  "environment": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+  "status": "passed",
+  "checks": [
+    "title",
+    "walk",
+    "tag",
+    "pool",
+    "kitchen",
+    "toy",
+    "noMusic",
+    "noPlayer",
+    "versus",
+    "roundEnd",
+    "Reload persistence"
+  ]
+}

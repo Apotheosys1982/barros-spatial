@@ -1,0 +1,33 @@
+{
+  "locations": 18,
+  "checks": 576,
+  "legacy": 13,
+  "experts": {
+    "ridge": {
+      "cleared": 2,
+      "bypassed": 1,
+      "score": 66
+    },
+    "kestrel": {
+      "cleared": 3,
+      "bypassed": 0,
+      "score": 51
+    },
+    "basin": {
+      "cleared": 4,
+      "bypassed": 0,
+      "score": 51
+    },
+    "park": {
+      "cleared": 4,
+      "bypassed": 0,
+      "score": 51
+    },
+    "air": {
+      "cleared": 4,
+      "bypassed": 0,
+      "score": 42
+    }
+  },
+  "failures": []
+}

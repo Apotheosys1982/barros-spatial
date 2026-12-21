@@ -1,0 +1,129 @@
+[
+  {
+    "gate": 1,
+    "asset": "Solace-rooms-01",
+    "decision": {
+      "status": "pass",
+      "brief": "art/rooms/candidates.txt",
+      "refinement": "art/rooms/refined.png",
+      "decision": "art/rooms/decision.md"
+    },
+    "files": {
+      "brief": "de109c2c7d7c8d44726362746861d48a5743d7f2dffe494f9aa1617a49dbe7aa",
+      "refinement": "054a669aa2d62ad84409cbe123d496c6d77dabad185fb5312a6180e485e0145d",
+      "decision": "d478d728a2399111cc3edaba515f119a9fb12fb2f3d60091f16ba82452dab337",
+      "candidate/A": "94a6a09aa578bc67d70a1c352a2457cb375f04879878b348c1d7ed85fcd32bd4",
+      "candidate/B": "94a6a09aa578bc67d70a1c352a2457cb375f04879878b348c1d7ed85fcd32bd4",
+      "candidate/C": "94a6a09aa578bc67d70a1c352a2457cb375f04879878b348c1d7ed85fcd32bd4"
+    },
+    "parent": null,
+    "candidates": {
+      "A": [
+        "art/rooms/candidates.png",
+        "row A"
+      ],
+      "B": [
+        "art/rooms/candidates.png",
+        "row B"
+      ],
+      "C": [
+        "art/rooms/candidates.png",
+        "row C"
+      ]
+    },
+    "selected": "A",
+    "reviews": {
+      "Creative": "art/rooms/decision.md",
+      "rooms": "art/rooms/review.md"
+    },
+    "reviewHashes": {
+      "Creative": "d478d728a2399111cc3edaba515f119a9fb12fb2f3d60091f16ba82452dab337",
+      "rooms": "cfabe246c08024e4875a2ea9ef3c360edff0776ad0ccd51d5bad89f051ca95c8"
+    },
+    "corrections": [],
+    "sha256": "1c554735a6590863a8002b4133479f5da024161e77a39d94432cccd8256b8109"
+  },
+  {
+    "gate": 2,
+    "asset": "Solace-rooms-01",
+    "decision": {
+      "status": "pass",
+      "front": "art/rooms/refined.png",
+      "side": "art/rooms/refined.png",
+      "threeQuarter": "art/rooms/refined.png",
+      "closeup": "art/rooms/refined.png",
+      "construction": "art/rooms/refined.png",
+      "specification": "art/rooms/spec.md"
+    },
+    "files": {
+      "front": "054a669aa2d62ad84409cbe123d496c6d77dabad185fb5312a6180e485e0145d",
+      "side": "054a669aa2d62ad84409cbe123d496c6d77dabad185fb5312a6180e485e0145d",
+      "threeQuarter": "054a669aa2d62ad84409cbe123d496c6d77dabad185fb5312a6180e485e0145d",
+      "closeup": "054a669aa2d62ad84409cbe123d496c6d77dabad185fb5312a6180e485e0145d",
+      "construction": "054a669aa2d62ad84409cbe123d496c6d77dabad185fb5312a6180e485e0145d",
+      "specification": "b1edd87de0db33afd762988446ec88dd002c1116c14f3d8f5456e2cc2fb58d15"
+    },
+    "parent": "1c554735a6590863a8002b4133479f5da024161e77a39d94432cccd8256b8109",
+    "corrections": [],
+    "sha256": "f7671d93d57d32912921458430d4332193a5a96e755c7db6f0aeced8f43b3c15"
+  },
+  {
+    "gate": 3,
+    "asset": "Solace-rooms-01",
+    "decision": {
+      "status": "pass",
+      "model": "src/rooms.js",
+      "meshCheck": "art/rooms/mesh.json",
+      "comparison": "art/rooms/comparison.md"
+    },
+    "files": {
+      "model": "3e38d7f39587613715fd601fea1ba276f5360fd14f1dce2c547a0f7a0a6a055d",
+      "meshCheck": "a38ca14f83ccc4d09ce8ccdce99f4a694b4468e6f6dfb6da998aa117dfa97929",
+      "comparison": "7185723efbf64bbc43f4dbbd6f25f0b371428b74028726e6c9f081c76205a23b"
+    },
+    "parent": "f7671d93d57d32912921458430d4332193a5a96e755c7db6f0aeced8f43b3c15",
+    "corrections": [],
+    "sha256": "35c08fc27ae765ad3f5d2a1ce9959aca45d64e3ab77362853aade60ea74b4fc3"
+  },
+  {
+    "gate": 4,
+    "asset": "Solace-rooms-01",
+    "decision": {
+      "status": "pass",
+      "texture": "maps/woven.png",
+      "channels": "src/materials.js",
+      "detailRender": "art/rooms/detail.jpg",
+      "assessment": "art/rooms/comparison.md"
+    },
+    "files": {
+      "texture": "812b07f735587ed6f0a4d2b6d24760c7530a72eb0cd6ae6a95d3a0d9c240c366",
+      "channels": "f6f361f809bcbe41b972021cbb371ef3f2c1768663657c17f796e75f1dd51cc5",
+      "detailRender": "9838378b4c68bc035fc0c92480aeedf68b4bfa562d0c68bd32845b1834ad15d1",
+      "assessment": "7185723efbf64bbc43f4dbbd6f25f0b371428b74028726e6c9f081c76205a23b"
+    },
+    "parent": "35c08fc27ae765ad3f5d2a1ce9959aca45d64e3ab77362853aade60ea74b4fc3",
+    "corrections": [],
+    "sha256": "3c3fef0298645b823341e13dfe94ef1949d17c47fc2232d370ce57e00c1809c5"
+  },
+  {
+    "gate": 5,
+    "asset": "Solace-rooms-01",
+    "decision": {
+      "status": "pass",
+      "hero": "art/rooms/hero.jpg",
+      "alternate": "art/rooms/alternate.jpg",
+      "comparison": "art/rooms/comparison.md",
+      "qa": "art/rooms/qa.md",
+      "qaReviewer": "garden9"
+    },
+    "files": {
+      "hero": "7e60b7b829e7dba8557e59077fc97850f418bad1298d1f24eb76875dbdcea560",
+      "alternate": "65c53354fa659654737749c63e1d1cebcb1cc4a66a225e6f486cb13b172ea35a",
+      "comparison": "7185723efbf64bbc43f4dbbd6f25f0b371428b74028726e6c9f081c76205a23b",
+      "qa": "05c90d6fc1fe7051353e72e117b1d567b63fb05b63fbd1590601dd2e833f0881"
+    },
+    "parent": "3c3fef0298645b823341e13dfe94ef1949d17c47fc2232d370ce57e00c1809c5",
+    "corrections": [],
+    "sha256": "55fa99abcf2989b1ca701b17c04b91deba13cd0a8c0547ac97d4f39661e07ce1"
+  }
+]

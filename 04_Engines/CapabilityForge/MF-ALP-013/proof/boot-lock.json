@@ -1,0 +1,57 @@
+{
+  "duration": 10,
+  "joints": 25,
+  "triangles": 147855,
+  "animated": {
+    "sampleFrames": 300,
+    "tipLateralRange": 0.08277551591592135,
+    "parts": [
+      {
+        "material": "Switch • ratchet",
+        "vertices": 9608,
+        "driftMM": 0.0008674504295946726
+      },
+      {
+        "material": "Comet • laminated deck",
+        "vertices": 644,
+        "driftMM": 5.557081804659037e-13
+      },
+      {
+        "material": "Supernova • Technical shell",
+        "vertices": 4578,
+        "driftMM": 0.0011331711906556225
+      },
+      {
+        "material": "Switch • ratchet",
+        "vertices": 9608,
+        "driftMM": 0.0011772143828149284
+      }
+    ]
+  },
+  "runtime": {
+    "sampleFrames": 300,
+    "tipLateralRange": 0.1584308119554484,
+    "parts": [
+      {
+        "material": "Switch • ratchet",
+        "vertices": 9608,
+        "driftMM": 0.0004586605209165563
+      },
+      {
+        "material": "Comet • laminated deck",
+        "vertices": 644,
+        "driftMM": 8.881784197001252e-13
+      },
+      {
+        "material": "Supernova • Technical shell",
+        "vertices": 4578,
+        "driftMM": 0.000460133425368877
+      },
+      {
+        "material": "Switch • ratchet",
+        "vertices": 9608,
+        "driftMM": 0.00046480294944578284
+      }
+    ]
+  }
+}

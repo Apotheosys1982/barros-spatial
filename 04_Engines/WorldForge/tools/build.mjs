@@ -4,7 +4,7 @@ import {join} from 'node:path';
 
 const output=process.argv[2]??'dist';
 const result=await build({entryPoints:['src/main.js'],bundle:true,write:false,target:'chrome120',
-  format:'iife',minify:true,loader:{'.glb':'binary'},legalComments:'inline',supported:{'inline-script':false}});
+  format:'iife',minify:true,loader:{'.jpg':'dataurl','.glb':'binary'},legalComments:'inline',supported:{'inline-script':false}});
 const [template,style,license]=await Promise.all([
   readFile('index.template.html','utf8'),readFile('src/style.css','utf8'),readFile('node_modules/three/LICENSE','utf8')
 ]);

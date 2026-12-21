@@ -1,0 +1,223 @@
+{
+  "app": false,
+  "errors": [],
+  "menus": [
+    {
+      "label": "document",
+      "through": true,
+      "first": true,
+      "opacity": 0.82,
+      "z": "2147483647",
+      "text": "BARROS Spatial",
+      "inside": true
+    },
+    {
+      "label": "riders",
+      "through": true,
+      "first": true,
+      "opacity": 0.82,
+      "z": "2147483647",
+      "text": "BARROS Spatial",
+      "inside": true
+    },
+    {
+      "label": "courses",
+      "through": true,
+      "first": true,
+      "opacity": 0.82,
+      "z": "2147483647",
+      "text": "BARROS Spatial",
+      "inside": true
+    },
+    {
+      "label": "studio",
+      "through": true,
+      "first": true,
+      "opacity": 0.82,
+      "z": "2147483647",
+      "text": "BARROS Spatial",
+      "inside": true
+    }
+  ],
+  "runs": [
+    {
+      "x": 0.02,
+      "y": 0.03,
+      "down": {
+        "ticks": 25,
+        "jumpTick": 3.6666666666666665,
+        "phase": "Crouch",
+        "turns": 0,
+        "flip": 0,
+        "grab": "",
+        "height": 0,
+        "steer": 0,
+        "tuck": false,
+        "jumps": 1,
+        "starts": 0
+      }
+    },
+    {
+      "x": 0.5,
+      "y": 0.03,
+      "down": {
+        "ticks": 3,
+        "jumpTick": 7.333333333333333,
+        "phase": "Crouch",
+        "turns": 0,
+        "flip": 0,
+        "grab": "",
+        "height": 0,
+        "steer": 0,
+        "tuck": false,
+        "jumps": 1,
+        "starts": 0
+      }
+    },
+    {
+      "x": 0.98,
+      "y": 0.03,
+      "down": {
+        "ticks": 3,
+        "jumpTick": 7.333333333333333,
+        "phase": "Crouch",
+        "turns": 0,
+        "flip": 0,
+        "grab": "",
+        "height": 0,
+        "steer": 0,
+        "tuck": false,
+        "jumps": 1,
+        "starts": 0
+      }
+    },
+    {
+      "x": 0.02,
+      "y": 0.5,
+      "down": {
+        "ticks": 3,
+        "jumpTick": 7.333333333333333,
+        "phase": "Crouch",
+        "turns": 0,
+        "flip": 0,
+        "grab": "",
+        "height": 0,
+        "steer": 0,
+        "tuck": false,
+        "jumps": 1,
+        "starts": 0
+      }
+    },
+    {
+      "x": 0.5,
+      "y": 0.5,
+      "down": {
+        "ticks": 3,
+        "jumpTick": 7.333333333333333,
+        "phase": "Crouch",
+        "turns": 0,
+        "flip": 0,
+        "grab": "",
+        "height": 0,
+        "steer": 0,
+        "tuck": false,
+        "jumps": 1,
+        "starts": 0
+      }
+    },
+    {
+      "x": 0.98,
+      "y": 0.5,
+      "down": {
+        "ticks": 3,
+        "jumpTick": 7.333333333333333,
+        "phase": "Crouch",
+        "turns": 0,
+        "flip": 0,
+        "grab": "",
+        "height": 0,
+        "steer": 0,
+        "tuck": false,
+        "jumps": 1,
+        "starts": 0
+      }
+    },
+    {
+      "x": 0.02,
+      "y": 0.97,
+      "down": {
+        "ticks": 3,
+        "jumpTick": 7.333333333333333,
+        "phase": "Crouch",
+        "turns": 0,
+        "flip": 0,
+        "grab": "",
+        "height": 0,
+        "steer": 0,
+        "tuck": false,
+        "jumps": 1,
+        "starts": 0
+      }
+    },
+    {
+      "x": 0.5,
+      "y": 0.97,
+      "down": {
+        "ticks": 3,
+        "jumpTick": 7.333333333333333,
+        "phase": "Crouch",
+        "turns": 0,
+        "flip": 0,
+        "grab": "",
+        "height": 0,
+        "steer": 0,
+        "tuck": false,
+        "jumps": 1,
+        "starts": 0
+      }
+    },
+    {
+      "x": 0.98,
+      "y": 0.97,
+      "down": {
+        "ticks": 3,
+        "jumpTick": 7.333333333333333,
+        "phase": "Crouch",
+        "turns": 0,
+        "flip": 0,
+        "grab": "",
+        "height": 0,
+        "steer": 0,
+        "tuck": false,
+        "jumps": 1,
+        "starts": 0
+      }
+    }
+  ],
+  "chain": {
+    "ticks": 23,
+    "jumpTick": 54,
+    "phase": "Takeoff",
+    "turns": 1,
+    "flip": 1,
+    "grab": "Weddle",
+    "height": 0.3767500000000001,
+    "steer": 0,
+    "tuck": false,
+    "jumps": 1,
+    "starts": 1
+  },
+  "both": {
+    "ticks": 9,
+    "jumpTick": 7.333333333333333,
+    "phase": "Crouch",
+    "turns": 0,
+    "flip": 0,
+    "grab": "",
+    "height": 0,
+    "steer": 0.4482758620689655,
+    "tuck": false,
+    "jumps": 1,
+    "starts": 0
+  }
+}

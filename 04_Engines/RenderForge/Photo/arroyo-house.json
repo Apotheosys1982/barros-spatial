@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "asset": "Arroyo-012-house",
+  "selected": "A",
+  "candidates": {
+    "A": [
+      "art/concepts.png",
+      "row A"
+    ],
+    "B": [
+      "art/concepts.png",
+      "row B"
+    ],
+    "C": [
+      "art/concepts.png",
+      "row C"
+    ]
+  },
+  "reviews": {
+    "Creative": "art/decision.md",
+    "Reference": "reference/critique.md"
+  },
+  "gates": [
+    {
+      "status": "pass",
+      "brief": "art/concepts.txt",
+      "refinement": "art/refined.png",
+      "decision": "art/decision.md"
+    },
+    {
+      "status": "pass",
+      "front": "art/refined.png",
+      "side": "art/refined.png",
+      "threeQuarter": "art/refined.png",
+      "closeup": "art/refined.png",
+      "construction": "art/refined.png",
+      "specification": "art/spec.md"
+    },
+    {
+      "status": "pass",
+      "model": "src/house.js",
+      "meshCheck": "proof/stage/checks.json",
+      "comparison": "proof/stage/compare.md"
+    },
+    {
+      "status": "pass",
+      "texture": "maps/oak.png",
+      "channels": "src/materials.js",
+      "detailRender": "proof/stage/house-detail.jpg",
+      "assessment": "proof/stage/compare.md"
+    },
+    {
+      "status": "pass",
+      "hero": "proof/stage/house-hero.jpg",
+      "alternate": "proof/stage/house-alternate.jpg",
+      "comparison": "proof/stage/compare.md",
+      "qa": "proof/stage/independent.md",
+      "qaReviewer": "blind_final12"
+    },
+    {
+      "status": "pending"
+    }
+  ],
+  "parent": {
+    "authority": "12343324fa57ed7063bbd2fe99fc167fee2845970f2957f99645e6c3a53fd7e2",
+    "historicalReview": "4faa6982568f03985e149509aa01adb9ef34e8055ce3c0934f85ab60a09ccebd"
+  }
+}

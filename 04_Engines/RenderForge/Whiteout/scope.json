@@ -1,0 +1,942 @@
+{
+  "order": "RF-GAME-014",
+  "continues": [
+    "RF-PHOTO-012 unchanged"
+  ],
+  "build": "WHITEOUT.html",
+  "inventory": [
+    "preservation",
+    "releaseCheckpoint",
+    "design",
+    "provenance",
+    "architecture",
+    "terrain",
+    "forest",
+    "interior",
+    "narrative",
+    "interaction",
+    "materials",
+    "camera",
+    "movement",
+    "jump",
+    "collision",
+    "equipment",
+    "robotics",
+    "arcade",
+    "puzzles",
+    "objectives",
+    "checkpoints",
+    "pause",
+    "restart",
+    "difficulty",
+    "audio",
+    "feedback",
+    "HDR",
+    "PBR",
+    "nativeGI",
+    "reflections",
+    "multiscale",
+    "gaussian",
+    "instancing",
+    "visibility",
+    "prediction",
+    "temporal",
+    "desktop",
+    "mobile",
+    "compact",
+    "720p",
+    "1080p",
+    "framePacing",
+    "fullLoop",
+    "capture",
+    "navigation",
+    "regression",
+    "offline",
+    "cleanRoom",
+    "source",
+    "architectureDocs",
+    "receipt",
+    "report",
+    "capability",
+    "operator",
+    "landscape",
+    "gestures",
+    "grenade",
+    "mobileRoute",
+    "netlify"
+  ],
+  "pinned": {
+    "AFTER-ACTION.md": "1ff9c7d584dc820777836cc1f7979f958dfd4bbb1d53686977d031cd53bf1a23",
+    "README.md": "c68c6874354e51a66f91123de5ca127d0e9e6b605b9b3208d4754b7f93a61304",
+    "WHITEOUT-source.zip": "1469949d57ed377a18ec7bbd4570ee2261a56a5cc00c21489437bf384ee0e081",
+    "WHITEOUT.html": "344adde5c13466a7a5b158308e7d1a61785d43fe548da818d891aad4d0811bee",
+    "WHITEOUT.mp4": "5035c09734e90767497382d8c3130a7d0097c796ce11e78b430b3ccdae7c367b",
+    "art.json": "acb5f560e496ebb7ea6b9ddb0a1b796d868c019cc0566a4f4855d445f477a8b9",
+    "assets/field.json": "5797b46f4fd7d652f6c5670814ec81a4b7833ece9de3cba9d49b087499032b85",
+    "assets/fir.webp": "c045f4f32072f078d253f96b0701d1a2fd811fe9befe0f09b0ef71c5e3896b18",
+    "build.mjs": "2a7da260448bd6a01dae3121cac81d9e74c9d4ce0dbed4d7aef28e7f6efdd660",
+    "capability.json": "b7e573962af739b1d281debad77786889fd5abb714e45666838b64d9748f4fcd",
+    "fir.js": "48a9fa2df22f653d031ce9d77344031a9fa97047cce3c7cdd8b604fb99b22a1f",
+    "frost/art.json": "2785d6aa7d973eed96617370d9159302e9805c957ffc6caaeb467b2da88d02be",
+    "frost/focus.webp": "b427da24cc1565e3c3a828126737c6bbd916c8d0fbc52e51c0bffaf7e0638942",
+    "frost/hip.webp": "d2ada91b2ee8af4be65e9c48eaf05fc6e54fed29521100d0fd0737ad67388e17",
+    "frost/qa.md": "1aa7e0c62d2b82416ebbcf6c5b4277e8e6ec31ecb061473485733b040e6ac5a5",
+    "frost/view.js": "2433ab7e83d3af0916063a2dbf369f1ff05c5d71a7261d4223567a2b551b75f4",
+    "game.js": "d76c4f343bd6547acd809f463883758e3c21eeeae1d33232242714df3ea34183",
+    "index.html": "83fbadaefe6355cfbcff8a8ebef8482aff0a7f5ae3dcb0d7145dbff4b5a1a3b1",
+    "instruments.js": "bea8d93db29649210ce156e59fbb2a0fe943f15051666a8c68d65d0065c4dfd3",
+    "lib/bake.cpp": "31a8b4d2a89b690f27b3c1fa63b2241ab166359adb1fc5a0a9e27d082243a6fc",
+    "lib/hdr.js": "405ff5c465475210be75505036e4ac85e2c4168e053939ec93603c4c1b6085f0",
+    "material.md": "1ad1ddc6ce96efdd49bc3a3850556ace1a507db549c22afc49df17b88495a994",
+    "mobile.js": "a38607154f10724cbbb557381cf1bca4424f262ae3aa0f51f39476b1b3f00ca2",
+    "motion.js": "b926c57fef48ba468bb24e749b25852fcafc71012cf5c318c39a76059e7f3b76",
+    "native.mjs": "f0f75b9e0297fd90e75a91a6dab4d583e8c38f7a591565ba394494f71e82f0ba",
+    "nova.js": "57e59de03d3e478b025f88304af6161e30fc609cde6ae446b89c69d8c8fbd371",
+    "phone.mjs": "59b2664b27ab29ccdff84e556ace7accdda080dcd9727b4a771aa4e1b0c63f30",
+    "plan.json": "d584fc20fe72efc74c7061777ca82ab1e3d09ddbc1925a8a25f96e7a8efcb919",
+    "proof/challenge.json": "6a779b2f026a9287d42edf3e2e857b4a54b8f13384859e95d16f0b5b9e20bc6b",
+    "proof/clean.log": "fbc54830fcf03c3a7771875b01a2ce57ba0e94f83409afd6a436fe69915fb05d",
+    "proof/cover.jpg": "de49002c625996ef967f9af9e86fd9c9210a72c376d9c1b363018526c2d920b6",
+    "proof/cues.json": "865c38f54f908dc05a520698b12e24c1bd5b3357ea370c75e378594e24aec07d",
+    "proof/east.jpg": "4361ea24ab885494a2ecc6bd832da517078b9b4cef66ae5100fb315686ee596c",
+    "proof/film.json": "b1c091b0802b1ea9bcba8d65010258e04a944f9df59ab6b9602d2f59d692f89c",
+    "proof/focus.jpg": "e4e69aee8fa195830742994fcb3a2570ca2c57c9a0f6cd68408d6f0ba87dc0f7",
+    "proof/frames.json": "1ea47f3e512bc337a3f47d551b8b417925c2e1eca907bfeee13d2631a022306b",
+    "proof/hosting.json": "43cfb607c54ca6acf0ac0928324b10a4868951af10ca9ad54cc735e3d8f6aa3d",
+    "proof/input.json": "c3d9a18d6b3ffd3a224287473e3af781f5859757045407d456582e866619c705",
+    "proof/live-review.md": "5a4f678897ee7fa204304ce6ebccdb1b74854c510880e5f5bad6cd6700268d5a",
+    "proof/live-standalone.log": "978dfde986b0ffa6d8c8ea1e816e1499704222ce2ec2d0a1eccfc8e873575ae8",
+    "proof/live/game.jpg": "7ad54ed201ac1341696043e3cab6644397fe7cf357e3fea182e77237a73b23ee",
+    "proof/live/gestures.json": "0ef6b6ffe028099c97272163863e30056b333ab188e1708991e149f98e37653c",
+    "proof/live/nova.jpg": "b5fb0a10b3cc04c3730d1d7e0113722aa08296df3d02d817f168408889b9f8fc",
+    "proof/loop.json": "7186452a99415aff1cf91e82b861d978dbbd702b409152a0e95d903d3105c580",
+    "proof/phone/gestures.json": "287a8eada12c90da2f99b763ccca0808d545b5df67a91f057d98e61a7023a7ea",
+    "proof/phone/mission.json": "49635c3d854ba95e59d3f115a1acaae48f5fa31844d8b6beb38a0ce2605a7836",
+    "proof/preservation.log": "2ace8249b41b523c4906bb51b5252823d737a71d70a023800bd2f894484b5e94",
+    "proof/pressure.log": "0035fc6a42eeb085b974c1b4bef5ac14afe330006a4338ca2808942d271746e3",
+    "proof/pulse.jpg": "56de9be3ce662ce4ff9f5b5e2ed7e5759d29e8e463597ab32050065d82ed673e",
+    "proof/standalone.jpg": "01f10fcfce05d6bacd83d1bb453c755d586abfc0e9c2d03c5494985baa7117c9",
+    "proof/start.jpg": "c926227e012194d632e5318cd7a2a0f9bc6647f40725125316e7bdb9a66b976e",
+    "proof/threshold.jpg": "0a5054892e34fbba102280967b5201fcee1298aa98c60d8aba3abe28c5f073b7",
+    "proof/transition.jpg": "984e96be22152a3966d4368bd08bfcf44b0aae46ec498ce1dd2a08f0829a238a",
+    "render.js": "66f02f638e60c3c91394453d4a0185d498a2965f3ac2f51334653a5ed43c51f5",
+    "run.mjs": "b4b8949a6cbf327ef4e24c58267cd1f5f11598cc0a695ae9de61d2e3f5673a64",
+    "sound.js": "8d5e67c79fa758438d7d4caa8fd41c0b7a0b41ced396329dfdd0ecad4fc599ae",
+    "station.js": "3021419243d36b0541b0a3d6bf5bf51bf2449bb1a95e94dfed98c1bf39d4a304",
+    "surface.js": "e5bbe7f0575e4b7d6ee012b1f0c73ca176e2d40672603098d2a0f889ea26b0eb",
+    "valley.js": "ca805c0a56ba4970d42d26eb779306158a1e81176afe2692548c39b5a19edb98",
+    "weather.js": "5be3af222fb70c8fd9f82b9155d852be61c68ab0f998e618649c339f1a87c02c",
+    "BLACKBOX.json": "870b5ce9121522ee9678f5dd585d8d956ae265ad7389e5d5b89c9c51d9807eb6"
+  },
+  "requirements": [
+    {
+      "RequirementId": "preservation",
+      "OriginalInstruction": "preservation",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/preservation.log"
+      ]
+    },
+    {
+      "RequirementId": "releaseCheckpoint",
+      "OriginalInstruction": "releaseCheckpoint",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/preservation.log"
+      ]
+    },
+    {
+      "RequirementId": "design",
+      "OriginalInstruction": "design",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "art.json",
+        "frost/art.json",
+        "frost/qa.md",
+        "README.md"
+      ]
+    },
+    {
+      "RequirementId": "provenance",
+      "OriginalInstruction": "provenance",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "art.json",
+        "frost/art.json",
+        "frost/qa.md",
+        "README.md"
+      ]
+    },
+    {
+      "RequirementId": "architecture",
+      "OriginalInstruction": "architecture",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "README.md",
+        "plan.json"
+      ]
+    },
+    {
+      "RequirementId": "terrain",
+      "OriginalInstruction": "terrain",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "valley.js",
+        "fir.js",
+        "proof/start.jpg"
+      ]
+    },
+    {
+      "RequirementId": "forest",
+      "OriginalInstruction": "forest",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "valley.js",
+        "fir.js",
+        "proof/start.jpg"
+      ]
+    },
+    {
+      "RequirementId": "interior",
+      "OriginalInstruction": "interior",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "station.js",
+        "weather.js",
+        "proof/threshold.jpg",
+        "proof/east.jpg"
+      ]
+    },
+    {
+      "RequirementId": "narrative",
+      "OriginalInstruction": "narrative",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "station.js",
+        "weather.js",
+        "proof/threshold.jpg",
+        "proof/east.jpg"
+      ]
+    },
+    {
+      "RequirementId": "interaction",
+      "OriginalInstruction": "interaction",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "station.js",
+        "weather.js",
+        "proof/threshold.jpg",
+        "proof/east.jpg"
+      ]
+    },
+    {
+      "RequirementId": "materials",
+      "OriginalInstruction": "materials",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "surface.js",
+        "material.md",
+        "proof/threshold.jpg"
+      ]
+    },
+    {
+      "RequirementId": "camera",
+      "OriginalInstruction": "camera",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "frost/view.js",
+        "motion.js",
+        "proof/focus.jpg",
+        "proof/transition.jpg"
+      ]
+    },
+    {
+      "RequirementId": "movement",
+      "OriginalInstruction": "movement",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/challenge.json",
+        "proof/loop.json",
+        "proof/input.json"
+      ]
+    },
+    {
+      "RequirementId": "jump",
+      "OriginalInstruction": "jump",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/challenge.json",
+        "proof/loop.json",
+        "proof/input.json"
+      ]
+    },
+    {
+      "RequirementId": "collision",
+      "OriginalInstruction": "collision",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/challenge.json",
+        "proof/loop.json",
+        "proof/input.json"
+      ]
+    },
+    {
+      "RequirementId": "equipment",
+      "OriginalInstruction": "equipment",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "frost/view.js",
+        "motion.js",
+        "proof/focus.jpg",
+        "proof/transition.jpg"
+      ]
+    },
+    {
+      "RequirementId": "robotics",
+      "OriginalInstruction": "robotics",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "game.js",
+        "instruments.js",
+        "proof/loop.json"
+      ]
+    },
+    {
+      "RequirementId": "arcade",
+      "OriginalInstruction": "arcade",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "game.js",
+        "instruments.js",
+        "proof/loop.json"
+      ]
+    },
+    {
+      "RequirementId": "puzzles",
+      "OriginalInstruction": "puzzles",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/challenge.json",
+        "proof/loop.json",
+        "proof/input.json"
+      ]
+    },
+    {
+      "RequirementId": "objectives",
+      "OriginalInstruction": "objectives",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "game.js",
+        "instruments.js",
+        "proof/loop.json"
+      ]
+    },
+    {
+      "RequirementId": "checkpoints",
+      "OriginalInstruction": "checkpoints",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/challenge.json",
+        "proof/loop.json",
+        "proof/input.json"
+      ]
+    },
+    {
+      "RequirementId": "pause",
+      "OriginalInstruction": "pause",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/input.json"
+      ]
+    },
+    {
+      "RequirementId": "restart",
+      "OriginalInstruction": "restart",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/input.json"
+      ]
+    },
+    {
+      "RequirementId": "difficulty",
+      "OriginalInstruction": "difficulty",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/input.json"
+      ]
+    },
+    {
+      "RequirementId": "audio",
+      "OriginalInstruction": "audio",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "sound.js",
+        "proof/cues.json",
+        "proof/pulse.jpg"
+      ]
+    },
+    {
+      "RequirementId": "feedback",
+      "OriginalInstruction": "feedback",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "sound.js",
+        "proof/cues.json",
+        "proof/pulse.jpg"
+      ]
+    },
+    {
+      "RequirementId": "HDR",
+      "OriginalInstruction": "HDR",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "lib/hdr.js",
+        "proof/frames.json",
+        "proof/pressure.log"
+      ]
+    },
+    {
+      "RequirementId": "PBR",
+      "OriginalInstruction": "PBR",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "surface.js",
+        "material.md",
+        "proof/threshold.jpg"
+      ]
+    },
+    {
+      "RequirementId": "nativeGI",
+      "OriginalInstruction": "nativeGI",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "native.mjs",
+        "lib/bake.cpp",
+        "assets/field.json",
+        "proof/clean.log"
+      ]
+    },
+    {
+      "RequirementId": "reflections",
+      "OriginalInstruction": "reflections",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "render.js",
+        "proof/threshold.jpg"
+      ]
+    },
+    {
+      "RequirementId": "multiscale",
+      "OriginalInstruction": "multiscale",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "surface.js",
+        "material.md",
+        "proof/threshold.jpg"
+      ]
+    },
+    {
+      "RequirementId": "gaussian",
+      "OriginalInstruction": "gaussian",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "weather.js",
+        "valley.js",
+        "README.md"
+      ]
+    },
+    {
+      "RequirementId": "instancing",
+      "OriginalInstruction": "instancing",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "valley.js",
+        "fir.js",
+        "proof/start.jpg"
+      ]
+    },
+    {
+      "RequirementId": "visibility",
+      "OriginalInstruction": "visibility",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "game.js",
+        "fir.js",
+        "proof/loop.json"
+      ]
+    },
+    {
+      "RequirementId": "prediction",
+      "OriginalInstruction": "prediction",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "game.js",
+        "fir.js",
+        "proof/loop.json"
+      ]
+    },
+    {
+      "RequirementId": "temporal",
+      "OriginalInstruction": "temporal",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Open",
+      "OutstandingWork": "Fine branches and the two-pose handoff still need a human motion review.",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/live-review.md",
+        "WHITEOUT.mp4",
+        "proof/live/game.jpg"
+      ]
+    },
+    {
+      "RequirementId": "desktop",
+      "OriginalInstruction": "desktop",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/input.json"
+      ]
+    },
+    {
+      "RequirementId": "mobile",
+      "OriginalInstruction": "mobile",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Open",
+      "OutstandingWork": "A physical phone is needed to verify its OS, input and frame pacing.",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "mobile.js",
+        "proof/live/gestures.json",
+        "proof/live-standalone.log",
+        "proof/standalone.jpg"
+      ]
+    },
+    {
+      "RequirementId": "compact",
+      "OriginalInstruction": "compact",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "WHITEOUT.html",
+        "proof/clean.log"
+      ]
+    },
+    {
+      "RequirementId": "720p",
+      "OriginalInstruction": "720p",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Open",
+      "OutstandingWork": "Observed 59.95 FPS over 20 seconds. Sustained 60 FPS remains unproven.",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "lib/hdr.js",
+        "proof/frames.json",
+        "proof/pressure.log"
+      ]
+    },
+    {
+      "RequirementId": "1080p",
+      "OriginalInstruction": "1080p",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Open",
+      "OutstandingWork": "Observed 59.5 FPS over 20 seconds. Sustained 60 FPS remains unproven.",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "lib/hdr.js",
+        "proof/frames.json",
+        "proof/pressure.log"
+      ]
+    },
+    {
+      "RequirementId": "framePacing",
+      "OriginalInstruction": "framePacing",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "lib/hdr.js",
+        "proof/frames.json",
+        "proof/pressure.log"
+      ]
+    },
+    {
+      "RequirementId": "fullLoop",
+      "OriginalInstruction": "fullLoop",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "game.js",
+        "instruments.js",
+        "proof/loop.json"
+      ]
+    },
+    {
+      "RequirementId": "capture",
+      "OriginalInstruction": "capture",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "WHITEOUT.mp4",
+        "proof/film.json"
+      ]
+    },
+    {
+      "RequirementId": "navigation",
+      "OriginalInstruction": "navigation",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/challenge.json",
+        "proof/loop.json",
+        "proof/input.json"
+      ]
+    },
+    {
+      "RequirementId": "regression",
+      "OriginalInstruction": "regression",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/live-review.md",
+        "WHITEOUT.mp4",
+        "proof/live/game.jpg"
+      ]
+    },
+    {
+      "RequirementId": "offline",
+      "OriginalInstruction": "offline",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "WHITEOUT.html",
+        "proof/clean.log"
+      ]
+    },
+    {
+      "RequirementId": "cleanRoom",
+      "OriginalInstruction": "cleanRoom",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "WHITEOUT-source.zip",
+        "proof/clean.log"
+      ]
+    },
+    {
+      "RequirementId": "source",
+      "OriginalInstruction": "source",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "WHITEOUT-source.zip",
+        "proof/clean.log"
+      ]
+    },
+    {
+      "RequirementId": "architectureDocs",
+      "OriginalInstruction": "architectureDocs",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "README.md",
+        "plan.json"
+      ]
+    },
+    {
+      "RequirementId": "receipt",
+      "OriginalInstruction": "receipt",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "BLACKBOX.json"
+      ]
+    },
+    {
+      "RequirementId": "report",
+      "OriginalInstruction": "report",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "AFTER-ACTION.md"
+      ]
+    },
+    {
+      "RequirementId": "capability",
+      "OriginalInstruction": "capability",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "capability.json",
+        "README.md"
+      ]
+    },
+    {
+      "RequirementId": "operator",
+      "OriginalInstruction": "operator",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Pending",
+      "VerificationStatus": "Open",
+      "OutstandingWork": "User artistic review pending.",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/live-review.md",
+        "WHITEOUT.mp4",
+        "proof/live/game.jpg"
+      ]
+    },
+    {
+      "RequirementId": "landscape",
+      "OriginalInstruction": "landscape",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "mobile.js",
+        "proof/live/gestures.json",
+        "proof/live-standalone.log",
+        "proof/standalone.jpg"
+      ]
+    },
+    {
+      "RequirementId": "gestures",
+      "OriginalInstruction": "gestures",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "mobile.js",
+        "proof/live/gestures.json",
+        "proof/live-standalone.log",
+        "proof/standalone.jpg"
+      ]
+    },
+    {
+      "RequirementId": "grenade",
+      "OriginalInstruction": "grenade",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "nova.js",
+        "proof/live/gestures.json",
+        "proof/live/nova.jpg"
+      ]
+    },
+    {
+      "RequirementId": "mobileRoute",
+      "OriginalInstruction": "mobileRoute",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/phone/mission.json"
+      ]
+    },
+    {
+      "RequirementId": "netlify",
+      "OriginalInstruction": "netlify",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/hosting.json",
+        "proof/live/gestures.json"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "html": "/tmp/woodland-tag.9LswJq/final/index.html",
+  "sha256": "4cdfb4aceec114aac1a73a55a79239a77fbbace6b9f468b5d2118390c15135c6",
+  "at": "2026-12-14T06:53:33.226Z",
+  "chrome": "158.0.8127.108",
+  "offline": true,
+  "samples": {
+    "spawn": {
+      "x": 0,
+      "z": 12,
+      "heading": 0,
+      "viewYaw": 0,
+      "boomYaw": 0,
+      "behind": 1,
+      "camera": [
+        0,
+        0.7738605716735341,
+        14.624210185187147
+      ],
+      "captured": true,
+      "speed": 0
+    },
+    "straight": {
+      "x": 0,
+      "z": 11.07250000000001,
+      "heading": 0,
+      "viewYaw": 0,
+      "boomYaw": 0,
+      "behind": 1,
+      "camera": [
+        0,
+        0.836316500399748,
+        13.865590723137368
+      ],
+      "captured": true,
+      "speed": 3.85
+    },
+    "turning": {
+      "x": 0.14656281740070942,
+      "z": 10.519391289256465,
+      "heading": -0.4770000000000001,
+      "viewYaw": -0.4770000000000001,
+      "boomYaw": -0.3429607119993533,
+      "behind": 0.9910301764265894,
+      "camera": [
+        -0.7849403290251771,
+        0.8765531376568223,
+        13.1281208451074
+      ],
+      "captured": true,
+      "speed": 3.8500000000000005
+    },
+    "right": {
+      "x": 0.6967029361924235,
+      "z": 9.999356349568467,
+      "heading": -1.113318,
+      "viewYaw": -1.113318,
+      "boomYaw": -0.9721784587751732,
+      "behind": 0.9900563381907719,
+      "camera": [
+        -1.5822889631721153,
+        0.9072215938578739,
+        11.5538788175989
+      ],
+      "captured": true,
+      "speed": 3.8500000000000005
+    },
+    "stop": {
+      "x": 0.9594987299595569,
+      "z": 9.869978822967385,
+      "heading": -1.113318,
+      "viewYaw": -1.113318,
+      "boomYaw": -1.1132640198933563,
+      "behind": 0.999999998543074,
+      "camera": [
+        -1.3951303954507217,
+        0.9050674345482252,
+        11.02934894428106
+      ],
+      "captured": true,
+      "speed": 0
+    },
+    "mouse": {
+      "x": 0.9594987299595569,
+      "z": 9.869978822967385,
+      "heading": -1.7508180000000004,
+      "viewYaw": -1.7508180000000004,
+      "boomYaw": -1.7507411206435812,
+      "behind": 0.9999999970447823,
+      "camera": [
+        -1.6222974192723423,
+        0.9050640211019306,
+        9.400317842780707
+      ],
+      "captured": true,
+      "speed": 0
+    },
+    "moved": {
+      "x": 2.3495823982472275,
+      "z": 10.122962818714813,
+      "heading": -1.7508180000000004,
+      "viewYaw": -1.7508180000000004,
+      "boomYaw": -1.7508179999502431,
+      "behind": 1,
+      "camera": [
+        -0.23368526133697481,
+        0.7932860684885917,
+        9.652828977615034
+      ],
+      "captured": true,
+      "speed": 0
+    },
+    "released": {
+      "x": 2.3495823982472275,
+      "z": 10.122962818714813,
+      "heading": -1.7508180000000004,
+      "viewYaw": -1.7508180000000004,
+      "boomYaw": -1.7508179999636972,
+      "behind": 1,
+      "camera": [
+        -0.23328897190692713,
+        0.793259825338767,
+        9.652901099053361
+      ],
+      "captured": false,
+      "speed": 0
+    },
+    "orbit": {
+      "x": 2.3495823982472275,
+      "z": 10.122962818714813,
+      "heading": -1.7508180000000004,
+      "viewYaw": -0.8633180000000009,
+      "boomYaw": -0.7581458904649536,
+      "behind": 0.5464539513829867,
+      "camera": [
+        0.5376137808671975,
+        0.793189191237877,
+        12.036484660883021
+      ],
+      "captured": false,
+      "speed": 0
+    },
+    "recaptured": {
+      "x": 2.3495823982472275,
+      "z": 10.122962818714813,
+      "heading": -1.7508180000000004,
+      "viewYaw": -1.7508180000000004,
+      "boomYaw": -1.7507936329039373,
+      "behind": 0.9999999997031223,
+      "camera": [
+        -0.23219793733943153,
+        0.793189052372034,
+        9.65316465229548
+      ],
+      "captured": true,
+      "speed": 0
+    }
+  },
+  "passed": [
+    "Captured third-person W advances along initial heading",
+    "W+D turns smoothly right with camera trailing and key release stops motion",
+    "Horizontal mouse turns stationary cat and W follows the new heading",
+    "Second click releases and unlocked drag orbits without turning cat",
+    "Recapturing restores a trailing camera offline"
+  ],
+  "errors": []
+}

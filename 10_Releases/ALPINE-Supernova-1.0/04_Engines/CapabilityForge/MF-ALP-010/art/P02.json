@@ -1,0 +1,15 @@
+{
+  "id": "P02",
+  "src": "art/P02.png",
+  "sha256": "edfdbeecf8e4abc67e79e09634ce36ffcd8bab5da496e69f12c83a69fc422656",
+  "assets": {
+    "front": {
+      "file": "art/P02-inspection.png",
+      "sha256": "c4b69539eaf6faf220ef8ea3f85326ebc82b8206b651809c1332f62d0af7733d"
+    },
+    "back": {
+      "file": "art/P02-right.png",
+      "sha256": "2252cd44c6cdbf35319cbb0757b1f693deda499d2166e80b3dfda9b67353ac02"
+    }
+  }
+}

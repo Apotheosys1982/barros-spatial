@@ -1,0 +1,133 @@
+{
+  "app": false,
+  "errors": [],
+  "menus": [],
+  "runs": [
+    {
+      "label": "tap and release",
+      "tucked": true,
+      "requested": 0,
+      "brake": 0
+    },
+    {
+      "label": "recontact",
+      "tucked": true,
+      "requested": 0,
+      "brake": 0
+    },
+    {
+      "label": "steer left",
+      "tucked": true,
+      "requested": -0.5936675461741425,
+      "brake": 0
+    },
+    {
+      "label": "steer right",
+      "tucked": true,
+      "requested": 0.8443271767810027,
+      "brake": 0
+    },
+    {
+      "label": "cross centre",
+      "tucked": true,
+      "requested": 1,
+      "brake": 0
+    },
+    {
+      "label": "drag back and lift",
+      "tucked": true,
+      "requested": 0,
+      "brake": 0
+    },
+    {
+      "label": "hold and release",
+      "tucked": true,
+      "requested": 0,
+      "brake": 0
+    },
+    {
+      "label": "cancel",
+      "tucked": true,
+      "requested": 0,
+      "brake": 0
+    },
+    {
+      "label": "brake",
+      "tucked": true,
+      "requested": 0,
+      "brake": 0.7407597393541085
+    },
+    {
+      "label": "brake lifted",
+      "tucked": true,
+      "requested": 0,
+      "brake": 0.07329557864991891
+    },
+    {
+      "label": "tap on right",
+      "tucked": true,
+      "requested": 0,
+      "brake": 0.04022546643732038
+    },
+    {
+      "label": "pause resume",
+      "tucked": true,
+      "requested": 0,
+      "brake": 0.014076409182022217
+    },
+    {
+      "label": "steer and swipe",
+      "tucked": true,
+      "requested": -0.5936675461741425,
+      "brake": 0.004925866944724452
+    },
+    {
+      "label": "lift both",
+      "tucked": true,
+      "requested": 0,
+      "brake": 0.003140871435099444
+    },
+    {
+      "label": "second tap",
+      "tucked": false,
+      "requested": 0,
+      "brake": 0.001723746791057918
+    },
+    {
+      "label": "quick out and back",
+      "tucked": false,
+      "requested": 0,
+      "brake": 0.0006032040721003845
+    },
+    {
+      "label": "untucked hold",
+      "tucked": false,
+      "requested": 0,
+      "brake": 0.000009045393001606263
+    },
+    {
+      "label": "landscape tap",
+      "tucked": true,
+      "requested": 0,
+      "brake": 0.000005767597220306725
+    },
+    {
+      "label": "landscape steer",
+      "tucked": true,
+      "requested": 0.42758620689655175,
+      "brake": 0.000002724420016554945
+    },
+    {
+      "label": "landscape release",
+      "tucked": true,
+      "requested": 0,
+      "brake": 0.0000011076665191212208
+    },
+    {
+      "label": "keyboard",
+      "tucked": false,
+      "requested": 0,
+      "brake": 8.205795398040948e-7
+    }
+  ]
+}

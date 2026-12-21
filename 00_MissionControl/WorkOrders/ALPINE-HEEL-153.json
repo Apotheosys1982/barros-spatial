@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "ALPINE-HEEL-153",
+  "revision": "1.5.3",
+  "issuing_authority": "John Barros · direct operator instructions",
+  "assigned_engine": "MotionForge",
+  "objective": "Restore assisted spins, add two heel grabs for both riders and separate ponytail locks.",
+  "authorized_scope": [
+    "Automatic ramp spins and variety",
+    "Manual takeover and continuity",
+    "Image generation and Tripo for both athletes",
+    "Rig and animate both heel grabs",
+    "Desktop, Netlify and replay regression",
+    "Give the ponytail distinct moving locks of varied size and length, joined at a single tie"
+  ],
+  "required_inputs": [
+    "ALPINE 1.5.2"
+  ],
+  "source_authority": [
+    "04_Engines/CapabilityForge/Heel-Grabs-153/brief.md",
+    "00_MissionControl/Approvals/ALPINE-Netlify-standing.md"
+  ],
+  "dependencies": [
+    "RenderForge",
+    "ReplayForge"
+  ],
+  "implementation_stages": [
+    "Extend touch commands",
+    "Integrate air controller",
+    "Test, install and publish"
+  ],
+  "resource_constraints": [
+    "Four authorized Tripo reference models. No additional purchases."
+  ],
+  "acceptance_criteria": [
+    "Touch triggers takeoff on the first consumed step",
+    "Repeated gestures chain within the current flight"
+  ],
+  "deliverables": [
+    "Desktop app and Netlify site"
+  ],
+  "verification_procedures": [
+    "04_Engines/CapabilityForge/Heel-Grabs-153/README.md"
+  ],
+  "scope_approval": "Direct instructions for automatic spins, new heel grabs and separate hair locks",
+  "release_authorization": "00_MissionControl/Approvals/ALPINE-Netlify-standing.md",
+  "state": "verification_pending",
+  "history": [
+    {
+      "timestamp": "2026-12-21T04:37:16.888281+00:00",
+      "from": "draft",
+      "to": "authorized",
+      "reason": "Direct user instructions documented retrospectively",
+      "evidence": [
+        {
+          "path": "04_Engines/CapabilityForge/Heel-Grabs-153/brief.md",
+          "sha256": "58bc0cf7e7c7b4f489c6db80a3da2a774105b658319147b5433f48aa7a03be47"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-21T04:37:16.889165+00:00",
+      "from": "authorized",
+      "to": "in_progress",
+      "reason": "Extended pad input and recorded commands",
+      "evidence": [
+        {
+          "path": "04_Engines/CapabilityForge/Heel-Grabs-153/lab/src/air-chain.js",
+          "sha256": "241fc354ed42ba7d6940a6a060602c01f42da336fd9299a9570b936a82f4bc5d"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-21T04:37:16.889516+00:00",
+      "from": "in_progress",
+      "to": "verification_pending",
+      "reason": "Production URL checked. Physical phone experience remains for operator assessment.",
+      "evidence": [
+        {
+          "path": "04_Engines/CapabilityForge/Heel-Grabs-153/proof/live-touch.json",
+          "sha256": "ec08bb95b73a1b1d8ac2ea4c845e6582230af18e0b23fee095762d08cdc7e70d"
+        }
+      ]
+    }
+  ]
+}

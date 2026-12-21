@@ -1,0 +1,28 @@
+[
+  {
+    "name": "esbuild",
+    "url": "https://registry.npmjs.org/esbuild/0.28.2",
+    "version": "0.28.2",
+    "hash": "sha512-HKVLS8dvII+xoKW9kmqxbRKrnWEXfJJr/FZhhJmiqIB0e053QNYFqOBouTMO/k5sID4MvCiUCvv8b9M4h32wIA==",
+    "count": 7,
+    "mismatch": [
+      "package/bin/esbuild"
+    ]
+  },
+  {
+    "name": "playwright-core",
+    "url": "https://registry.npmjs.org/playwright-core/1.65.2",
+    "version": "1.65.2",
+    "hash": "sha512-aHu9F46Mx5ha9iiB+VLZMUUtex3PBw4am9MHptc0IXaJhz++6YXsH96eEyThwCwMkIUiB8TdZcwXqnb3xKDzmA==",
+    "count": 116,
+    "mismatch": []
+  },
+  {
+    "name": "@esbuild/darwin-arm64",
+    "url": "https://registry.npmjs.org/@esbuild/darwin-arm64/0.28.2",
+    "version": "0.28.2",
+    "hash": "sha512-n4KqkOQrraxHJcgjM1RvwbigfQKIKJVpM7xp+KsxiyUSrRdIXnt73VhrPAx0fV44hgfmIVKjxMN9J1t5jySVkw==",
+    "count": 3,
+    "mismatch": []
+  }
+]

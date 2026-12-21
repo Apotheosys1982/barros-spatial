@@ -1,0 +1,558 @@
+{
+  "url": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "browser": "159.0.8154.107",
+  "headless": true,
+  "resources": [
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/",
+      "status": 200,
+      "type": "text/html",
+      "release": "74b2406612f0e45fa8b7",
+      "encoded": 4363
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/assets/index-CN2UlEJJ.css",
+      "status": 200,
+      "type": "text/css",
+      "encoded": 3232
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/assets/geometry-CFJeglUV.js",
+      "status": 200,
+      "type": "text/javascript",
+      "encoded": 57194
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/assets/engine-DSZL9DWf.js",
+      "status": 200,
+      "type": "text/javascript",
+      "encoded": 3286
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/assets/index-DRGFB-nU.js",
+      "status": 200,
+      "type": "text/javascript",
+      "encoded": 522942
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/assets/teaching-ChDOEVlJ.js",
+      "status": 200,
+      "type": "text/javascript",
+      "encoded": 105891
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/assets/iris-_2AaJ_ry.js",
+      "status": 200,
+      "type": "text/javascript",
+      "encoded": 47469
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/assets/night-audio-DkyzKi9i.js",
+      "status": 200,
+      "type": "text/javascript",
+      "encoded": 11955
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/assets/pool-CAye2teK.js",
+      "status": 200,
+      "type": "text/javascript",
+      "encoded": 208958
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/assets/acoustics-q-WO2BQ4.js",
+      "status": 200,
+      "type": "text/javascript",
+      "encoded": 793401
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/assets/textiles-C-hr_vtY.js",
+      "status": 200,
+      "type": "text/javascript",
+      "encoded": 9221
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/assets/opening-D3ja6csw.webp",
+      "status": 200,
+      "type": "image/webp",
+      "encoded": 72999
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/cdn-cgi/challenge-platform/h/g/scripts/jsd/17ee31ac63b7/main.js",
+      "status": 200,
+      "type": "application/javascript",
+      "encoded": 17469
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/assets/naga_bg-BdBSWnDo.js",
+      "status": 200,
+      "type": "text/javascript",
+      "encoded": 449
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/cdn-cgi/challenge-platform/h/g/jsd/oneshot/17ee31ac63b7/0.7931845690145123:1797426333:VoNqkGGu2b_GLvV1ItEpZecmqiFtsWDgy1ep2m1zw50/a6ae0cd5ddd62",
+      "status": 200,
+      "type": "text/plain",
+      "encoded": 2342
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/assets/glslang-DB3MXr3g.js",
+      "status": 200,
+      "type": "text/javascript",
+      "encoded": 489
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/assets/naga_bg-CkaPnABl.wasm",
+      "status": 200,
+      "type": "application/wasm",
+      "encoded": 2055923
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/assets/glslang-BtWdPkkN.js",
+      "status": 200,
+      "type": "text/javascript",
+      "encoded": 419405
+    },
+    {
+      "path": "data:application/octet-stream;base64,AGFzbQEAAAAB8gM/YAF/AX9gAn9/AGAGf39/f39/AGACf38Bf2AEf39/fwBgAX8AYAN/f38AYAN/f38Bf2AFf39/f38AYAR/f39/AX9gBX9/f39/AX9gBn9/f39/fwF/YAAAYAABf2AIf39/f39/f38Bf2AHf39/f39",
+      "status": 200,
+      "type": "application/octet-stream",
+      "encoded": 943680
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/surfaces.json",
+      "status": 200,
+      "type": "application/json",
+      "encoded": 5770
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/surface/glaze.bin",
+      "status": 200,
+      "type": "application/octet-stream",
+      "encoded": 65973
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/surface/stipple.bin",
+      "status": 200,
+      "type": "application/octet-stream",
+      "encoded": 131567
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/assets/desktop-model-C_53FlrH.js",
+      "status": 200,
+      "type": "text/javascript",
+      "encoded": 2032
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/assets/laminate-DVHp6_hl.webp",
+      "status": 200,
+      "type": "image/webp",
+      "encoded": 1264907
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/light/charts.json",
+      "status": 200,
+      "type": "application/json",
+      "encoded": 20635
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/light/volume.bin.gz",
+      "status": 200,
+      "type": "application/gzip",
+      "encoded": 6336853
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/light/contact.bin.gz",
+      "status": 200,
+      "type": "application/gzip",
+      "encoded": 1163399
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/light/garden.bin.gz",
+      "status": 200,
+      "type": "application/gzip",
+      "encoded": 5297361
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/thresholds/ramp.webp",
+      "status": 200,
+      "type": "image/webp",
+      "encoded": 102109
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/surfaces/tiles-1d-5a8160bcca4995c24121.bin",
+      "status": 200,
+      "type": "application/octet-stream",
+      "encoded": 2645987
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/surfaces/tiles-1d-bb282b352132cb51d41e.bin",
+      "status": 200,
+      "type": "application/octet-stream",
+      "encoded": 2938355
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/surfaces/tiles-1f-9819c0ddfd96730a1435.bin",
+      "status": 200,
+      "type": "application/octet-stream",
+      "encoded": 937236
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/surfaces/tiles-d-74517aab9688e1f8701b.bin",
+      "status": 200,
+      "type": "application/octet-stream",
+      "encoded": 966784
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/surfaces/tiles-d-b30c597521b886ee2c21.bin",
+      "status": 200,
+      "type": "application/octet-stream",
+      "encoded": 2929828
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/surfaces/tiles-1-4e8848cfddb8f9ae5d00.bin",
+      "status": 200,
+      "type": "application/octet-stream",
+      "encoded": 2008127
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/surfaces/tiles-5-49fff203a97f73c79991.bin",
+      "status": 200,
+      "type": "application/octet-stream",
+      "encoded": 324934
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/surfaces/tiles-1-6b82b24dfd53ceafcc5e.bin",
+      "status": 200,
+      "type": "application/octet-stream",
+      "encoded": 2934554
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/surfaces/tiles-19-35608c0d1bf953c4c39e.bin",
+      "status": 200,
+      "type": "application/octet-stream",
+      "encoded": 713817
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/surfaces/tiles-1-ecb2657193ee15a751a6.bin",
+      "status": 200,
+      "type": "application/octet-stream",
+      "encoded": 2936210
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/surfaces/tiles-1-8423e32ed6ee39e25527.bin",
+      "status": 200,
+      "type": "application/octet-stream",
+      "encoded": 2936676
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/surfaces/tiles-5-778fc253025f0f33a0e0.bin",
+      "status": 200,
+      "type": "application/octet-stream",
+      "encoded": 2861671
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/surfaces/tiles-f-d7ad0736a08c29ea8ecf.bin",
+      "status": 200,
+      "type": "application/octet-stream",
+      "encoded": 1056756
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/art/graf-scraps.webp",
+      "status": 200,
+      "type": "image/webp",
+      "encoded": 1688036
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/second/link.webp",
+      "status": 200,
+      "type": "image/webp",
+      "encoded": 86137
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/art/graf-sprays.webp",
+      "status": 200,
+      "type": "image/webp",
+      "encoded": 1858871
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/art/graf-pieces.webp",
+      "status": 200,
+      "type": "image/webp",
+      "encoded": 1638737
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/art/infirmary-forms.webp",
+      "status": 200,
+      "type": "image/webp",
+      "encoded": 27995
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/art/courtyard-contact.webp",
+      "status": 200,
+      "type": "image/webp",
+      "encoded": 1789
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/env/yard/shade.webp",
+      "status": 200,
+      "type": "image/webp",
+      "encoded": 2640
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/light/irradiance.webp",
+      "status": 200,
+      "type": "image/webp",
+      "encoded": 4094488
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/light/specular.webp",
+      "status": 200,
+      "type": "image/webp",
+      "encoded": 2155143
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/surface/weather-n.webp",
+      "status": 200,
+      "type": "image/webp",
+      "encoded": 1463874
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/surface/weather.webp",
+      "status": 200,
+      "type": "image/webp",
+      "encoded": 1293680
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/icons/afterlight-192.png",
+      "status": 200,
+      "type": "image/png",
+      "encoded": 8188
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/surfaces.json",
+      "status": 200,
+      "type": "application/json",
+      "encoded": 5763
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/light/charts.json",
+      "status": 200,
+      "type": "application/json",
+      "encoded": 20602
+    },
+    {
+      "path": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/light/charts.json",
+      "status": 200,
+      "type": "application/json",
+      "encoded": 0
+    }
+  ],
+  "shots": [
+    {
+      "id": "initial",
+      "input": "fresh load",
+      "time": "2026-12-16T13:31:49.562Z",
+      "text": "AFTERLIGHT\n\nOpening Piscine des Ormes"
+    },
+    {
+      "id": "loaded",
+      "input": "wait",
+      "time": "2026-12-16T13:31:59.580Z",
+      "text": "AFTERLIGHT\n\nPreparing materials · 27%"
+    },
+    {
+      "id": "arrival",
+      "input": "wait",
+      "time": "2026-12-16T13:32:06.197Z",
+      "text": "Afterlight\nPISCINE DES ORMES\nPiscine des Ormes\nFiltration\nBassin n° 2\nPataugeoire\nGalerie vitrée\nLe Pavillon\nBassin des Iris\nSalle des films\nFoyer des Naïades\nThéâtre d’eau\nLa Régie\nLe Plongeoir\nJardin d’hiver\nLes Marées\nLes Marées · Écume\nLes Marées · Promenade\nLa Nocturne\nLa Nocturne · Le Diner\nLa Nocturne · Salle de jeux\nLa Nocturne · À fleur d’eau\nExplore\nWASD Move Mouse Look Space Jump C Dive F Flashlight Esc Pause"
+    },
+    {
+      "id": "settings",
+      "input": "bottom-right",
+      "time": "2026-12-16T13:32:16.430Z",
+      "text": "AFTERLIGHT\n×\nCamera & light\nExposure\n0 EV\nBodycam lens\nBody movement\nQuality\nPerformance\nSmooth\nBalanced\nNative\nUltra\nSave still\n1280 × 720 · Native\nAnti-aliasing\nTemporal\nTemporal + FXAA\nTemporal Advanced\nTemporal Advanced + FXAA\nFXAA only\nSharpness\nFlashlight\nBounced light\nLight shafts\nReflections\nSound\nHDR output\n16-bit scene · SDR output\n\nWASD to move · Mouse or arrows to look\nShift to run or swim faster · C to crouch or dive\nSpace to jump, surface or climb out at the edge\nE for pool ladders · F for flashlight\nG for bounced light · Esc to pause\nShift + F for full screen\n\nStart over\nResume"
+    },
+    {
+      "id": "on",
+      "input": "resume, default bounce on",
+      "time": "2026-12-16T13:32:24.830Z",
+      "text": ""
+    },
+    {
+      "id": "off",
+      "input": "G off, stationary",
+      "time": "2026-12-16T13:32:27.045Z",
+      "text": "Bounced light off"
+    },
+    {
+      "id": "edge",
+      "input": "G restored, W 780ms",
+      "time": "2026-12-16T13:32:51.783Z",
+      "text": "Bounced light on"
+    },
+    {
+      "id": "detail",
+      "input": "look down 520ms",
+      "time": "2026-12-16T13:32:53.178Z",
+      "text": "Bounced light on"
+    },
+    {
+      "id": "attempt",
+      "input": "E near ladder",
+      "time": "2026-12-16T13:33:01.731Z",
+      "text": "Bounced light on"
+    },
+    {
+      "id": "basin",
+      "input": "W 3400ms",
+      "time": "2026-12-16T13:33:05.977Z",
+      "text": "Bounced light on"
+    },
+    {
+      "id": "tiles",
+      "input": "W 3600ms",
+      "time": "2026-12-16T13:33:37.044Z",
+      "text": "Bounced light on"
+    }
+  ],
+  "errors": [],
+  "timing": {
+    "times": [
+      90594.8,
+      90611.5,
+      90644.9,
+      90678.2,
+      90711.5,
+      90744.9,
+      90761.6,
+      90794.8,
+      90828.1,
+      90861.5,
+      90894.8,
+      90911.5,
+      90944.8,
+      90978.2,
+      91011.5,
+      91028.2,
+      91061.5,
+      91078.2,
+      91111.5,
+      91144.9,
+      91178.1,
+      91211.4,
+      91244.8,
+      91261.5,
+      91294.8,
+      91328.2,
+      91361.5,
+      91394.8,
+      91411.4,
+      91444.8,
+      91478.1,
+      91494.8,
+      91544.8,
+      91561.4,
+      91594.8
+    ],
+    "canvas": [
+      [
+        1280,
+        720
+      ]
+    ],
+    "gpu": true
+  },
+  "manifests": [
+    {
+      "url": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/surfaces.json",
+      "keys": [
+        "format",
+        "packets"
+      ],
+      "shape": [
+        [
+          "format",
+          "number",
+          null
+        ],
+        [
+          "packets",
+          "object",
+          35
+        ]
+      ]
+    },
+    {
+      "url": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/r/74b2406612f0e45fa8b7/light/charts.json",
+      "keys": [
+        "width",
+        "height",
+        "samples",
+        "bounces",
+        "signature",
+        "format",
+        "inputs",
+        "files",
+        "charts"
+      ],
+      "shape": [
+        [
+          "width",
+          "number",
+          null
+        ],
+        [
+          "height",
+          "number",
+          null
+        ],
+        [
+          "samples",
+          "number",
+          null
+        ],
+        [
+          "bounces",
+          "number",
+          null
+        ],
+        [
+          "signature",
+          "string",
+          null
+        ],
+        [
+          "format",
+          "number",
+          null
+        ],
+        [
+          "inputs",
+          "string",
+          null
+        ],
+        [
+          "files",
+          "object",
+          null
+        ],
+        [
+          "charts",
+          "object",
+          2054
+        ]
+      ]
+    }
+  ],
+  "chartHeader": {
+    "width": 4096,
+    "height": 1140,
+    "samples": 768,
+    "bounces": 5,
+    "format": 2
+  }
+}

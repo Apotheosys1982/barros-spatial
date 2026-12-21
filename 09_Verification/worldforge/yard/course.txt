@@ -1,0 +1,2 @@
+PASS steps, rope bridge, lookout and swatting the ball from below
+PASS 3600 simulation frames, autonomous activity, all three species, escape and tag cooldown

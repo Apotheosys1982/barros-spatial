@@ -1,0 +1,1 @@
+MF-ALP-008. Preserve component athlete D. Correct the visibly pinched sleeve as a continuous region. Compare the original hero frame, the more elevated study of elbow placement and the broad, low extension of the gameplay concept with the new Weddle master. Limit reconstruction to one separate held-pose specimen. Never overwrite the original rig.

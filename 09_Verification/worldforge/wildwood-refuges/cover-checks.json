@@ -1,0 +1,26 @@
+[
+  {
+    "species": "rabbit",
+    "kind": "cave",
+    "approach": "cave-0",
+    "status": "Hidden in stone den"
+  },
+  {
+    "species": "rabbit",
+    "kind": "brush",
+    "approach": "brush-0",
+    "status": "Hidden in bramble cover"
+  },
+  {
+    "species": "squirrel",
+    "kind": "cave",
+    "approach": "cave-0",
+    "status": "Hidden in stone den"
+  },
+  {
+    "species": "squirrel",
+    "kind": "brush",
+    "approach": "brush-0",
+    "status": "Hidden in bramble cover"
+  }
+]

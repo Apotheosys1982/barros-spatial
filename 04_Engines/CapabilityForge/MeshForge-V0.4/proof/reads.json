@@ -1,0 +1,16 @@
+{
+  "tripo_list_model_assets": {
+    "page_size": 2,
+    "responseKeys": [
+      "models"
+    ],
+    "success": true
+  },
+  "tripo_list_model_tasks": {
+    "page_size": 2,
+    "responseKeys": [
+      "tasks"
+    ],
+    "success": true
+  }
+}

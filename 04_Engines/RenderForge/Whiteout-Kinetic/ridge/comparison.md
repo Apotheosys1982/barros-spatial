@@ -1,0 +1,1 @@
+The hip silhouette leaves the center free and sets the blue optic at roughly two thirds width and just under half height. The tilted phase shows a separate left hand reaching to the right. The rear edge originally ended inside the frame and was extended past the crop. The turns use different authored perspective captures, so silhouettes can change abruptly. No approval implied.

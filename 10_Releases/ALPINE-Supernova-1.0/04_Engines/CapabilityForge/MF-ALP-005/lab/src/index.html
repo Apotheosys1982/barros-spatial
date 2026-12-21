@@ -1,0 +1,84 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>ALPINE • Supernova | Kestrel Pass</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#061323;color:#fff;font:15px -apple-system,BlinkMacSystemFont,Arial,sans-serif;overflow:hidden;touch-action:none;user-select:none}
+body,canvas,#menu,#ride{position:absolute;inset:0;width:100%;height:100%}
+[hidden]{display:none!important}button,select{font:inherit;cursor:pointer;color:inherit;background:#192e47;border:0;border-radius:10px;padding:13px 18px;font-weight:650}button:hover,button:focus-visible{background:#245381;outline:2px solid #78e0fe}button:active,.on{background:#137ba3}
+#menu{display:flex;flex-direction:column;justify-content:center;align-items:start;background:linear-gradient(90deg,#061426fa,#061426db 31%,#06142611 82%),linear-gradient(0deg,#061426a6,transparent 50%);padding:5vw;overflow:auto;touch-action:pan-y;z-index:2}
+#menu.title{background-color:#0d2037}
+#cover{position:fixed;inset:0;z-index:-2;overflow:hidden}#cover img{position:absolute;width:204%;height:224%;object-fit:cover;object-position:100% 50%;right:-1%;top:-10%}
+#menu.title:before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(90deg,#061423fa,#091933b8 32%,transparent 75%),linear-gradient(0deg,#04112cb3,transparent 45%)}
+#menu:not(.title) #cover{display:none}
+#panel{max-width:min(435px,95%);margin:auto 0}
+small,.tag{font:700 11px ui-monospace,Menlo,monospace;letter-spacing:2px;text-transform:uppercase;color:#93e4fc}
+#brand{display:flex;align-items:center;gap:14px}.mark{display:inline-block;background:#ff752e;clip-path:polygon(0 100%,34% 7%,54% 59%,66% 26%,100% 100%,84% 100%,67% 60%,54% 94%,34% 42%,14% 100%);width:45px;height:31px}
+h1{font:italic 1000 clamp(64px,9vw,150px)/.91 Arial,sans-serif;letter-spacing:-.074em;margin:22px 0 8px -4px}
+h2{margin:10px 0;color:#ff8b4a;letter-spacing:.23em;font-size:clamp(16px,1.8vw,26px);text-transform:uppercase}
+p{color:#dfebf5;line-height:1.5;margin:22px 0}button.primary{background:#ff752e;color:#081729}
+.actions{display:flex;flex-wrap:wrap;gap:9px}#summary{font-weight:700}
+.mini{font-size:13px;padding:12px 0;background:none;color:#abdef2;margin-right:22px}
+#options{padding:10px 0;font-size:14px;line-height:2}label{display:inline-flex;align-items:center;gap:6px;margin-right:12px}select{padding:5px}input{accent-color:#ff752e}
+#ride{pointer-events:none;padding:max(16px,env(safe-area-inset-top)) 3vw}
+#top,#bottom{display:flex;align-items:center;gap:10px;justify-content:space-between}
+#ride button,#touch{pointer-events:auto;touch-action:none}
+.glass,#ride button{background:rgba(4,19,39,.84);border:1px solid #d4fcff40;color:white;backdrop-filter:blur(10px);border-radius:12px}
+.glass{padding:13px 18px}#speed{font:italic 800 29px/1 Arial}#stats{display:flex;gap:16px;align-items:center;font-variant-numeric:tabular-nums}
+#goal{font-weight:700}#bottom{position:absolute;bottom:4vh;left:3vw;right:3vw;justify-content:center}
+#feedback{position:absolute;top:20%;left:50%;transform:translate(-50%,-50%);font-weight:700;white-space:nowrap}
+#touch{display:none}#hints{font-size:13px}#meter{height:4px;width:96px;background:#8192a4;position:relative;margin-top:6px}#meter b{height:9px;width:7px;background:#ff792f;position:absolute;top:-2px;border-radius:5px}
+#ride .on{background:#c95220}#debug{position:absolute;left:3vw;top:19%;font:12px/1.7 Menlo,monospace;white-space:pre}
+#touch button{padding:18px 20px}#touch div{display:flex;gap:7px}
+@media(pointer:coarse),(max-width:760px){#hints{display:none}#touch{display:flex;justify-content:space-between;width:100%}#touch button{padding:16px 12px;font-size:14px}#touch div:first-child button{font-size:20px;min-width:54px}#bottom{bottom:max(18px,env(safe-area-inset-bottom))}#meter,#lean{display:none}#stats{gap:0}.glass,#ride button{padding:10px}small,.tag{font-size:10px;letter-spacing:1px}#goal{font-size:13px}#debug{font-size:10px;top:13%}#panel{max-width:100%}#menu.title:before{background:linear-gradient(0deg,#041125fa,#061426a3 65%,#07122555)}#cover img{width:204%;height:224%;object-position:76% center}#panel{margin:auto 0 0}#menu{padding:28px 6vw}p{margin:16px 0}}
+@media(max-height:520px){#menu{padding:14px 4vw;justify-content:flex-start}#panel{margin:0;max-width:470px}h1{font-size:49px;margin:5px 0}h2{font-size:14px}p{font-size:13px;margin:9px 0}#bottom{bottom:10px}}
+@media(min-width:761px){#cover{left:25%}#cover img{object-position:84% 50%}#menu.title:before{background:linear-gradient(90deg,#061423 0%,#061423 25%,#091933ab 45%,transparent 85%),linear-gradient(0deg,#04112ca1,transparent 50%)}}@media(max-height:600px){#hints{display:none}}
+
+#studio{position:absolute;inset:0;pointer-events:none;display:flex;justify-content:space-between;align-items:center;flex-direction:column;padding:3vh 4vw}
+#studio .glass{pointer-events:auto;display:flex;gap:16px;align-items:center;justify-content:center;flex-wrap:wrap}
+#studio button{pointer-events:auto;padding:9px 14px}
+#studio #exitStudio{background:#f96b2a;color:#08172b}
+@media(max-width:720px),(max-height:510px){
+#studio .glass{gap:6px;font-size:12px;padding:6px 10px}#studio input{width:65px}#studio label{margin-right:3px}
+#studio small{font-size:9px}#studio button{font-size:12px}
+}
+
+.pick{display:flex;gap:12px;align-items:center;margin:20px 0 10px;flex-wrap:wrap}.pick label,#modelStats{font-size:11px;letter-spacing:.08em;font-weight:700;color:#add5e6}.pick select,#part{background:#153146;color:#fff;border:1px solid #5b8499;padding:9px 11px;font-size:14px}#studio .glass{flex-wrap:wrap;justify-content:center}#part{pointer-events:auto}#studio .glass small{white-space:normal}#menu{overflow-y:auto}#panel{max-height:95vh}#menu.title{padding-top:2vh;padding-bottom:2vh}
+@media(max-width:600px){#panel h1{font-size:54px}#panel p{font-size:13px;margin:8px 0}#menu{justify-content:safe center}.pick{margin:7px 0}.pick select{padding:6px}#part{max-width:42vw}.pick label{display:none}}
+#route,#look{position:absolute;bottom:5vh}
+#route{left:3vw;width:210px;padding:11px 14px}#look{right:3vw;font-size:13px}
+#sector{font-size:10px;letter-spacing:.09em}#height{float:right;font-size:12px;font-variant-numeric:tabular-nums}
+#profile{margin-top:7px;background:#48607b;height:3px}#progress{display:block;background:#ff803d;height:100%}
+@media(max-width:1060px),(pointer:coarse){#route{bottom:16vh}#look{bottom:16vh}#hints{display:none}}
+@media(max-width:600px),(max-height:540px){#route{display:none}#look{top:76px;bottom:auto;padding:8px 12px!important}}
+#points{display:block;font:italic 800 15px Arial;color:#ff994b;margin-top:3px}
+#air{position:absolute;top:14%;right:3vw;font:italic 800 18px Arial;border-left:4px solid #ff7128}
+#extras{display:none;position:absolute;right:3vw;bottom:calc(4vh + 68px);gap:6px}
+@media(pointer:coarse),(max-width:760px){#extras{display:flex}#extras button{padding:9px 14px;font-size:16px}#look{top:76px;bottom:auto}#air{top:125px;font-size:13px}#route{left:3vw;bottom:calc(4vh + 68px)}}
+@media(max-height:520px){#extras{bottom:72px}#air{left:3vw;right:auto;top:76px}}
+@media(max-width:530px){#extras{bottom:calc(4vh + 146px)}#extras button{padding:9px 10px}}
+</style></head><body>
+<section id="menu" class="title"><div id="cover"><img src="__BOARD__" alt=""></div><div id="panel">
+<div id="brand"><span class="mark"></span><small>BARROS Spatial &nbsp; / &nbsp; Kestrel Pass / 05</small></div>
+<h1>ALPINE</h1><h2>Supernova • Kestrel Pass</h2>
+<div class="pick"><label for="variant">RIDER</label><select id="variant"><option value="A">A · Original</option><option value="B">B · TripoSR</option><option value="C">C · Full rider</option><option value="D" selected>D · Components</option></select><span id="modelStats"></span></div>
+<p id="note">Ride four jumps on the 127 m descent to Kestrel Station. Carry speed over the blue lines for automatic grabs and spins.</p>
+<div class="actions"><button id="resume" hidden class="primary">Resume</button><button class="primary" id="free">Free ride</button><button id="gates">10 gates · 4 jumps</button></div>
+<button class="mini" id="reversal">Watch jump & carve ↗</button><button class="mini" id="inspect">Inspect 3D rider</button><button class="mini" id="prefs">Ride settings</button>
+<div id="options" hidden><label><input type="checkbox" id="assist" checked>Auto tricks on jumps</label><br><label>Surface <select id="surface"><option>Mountain</option><option>Groomed</option><option>Powder</option><option>Packed</option><option>Rippled</option></select></label>
+<label>Sensitivity <input id="sensitivity" type="range" min=".5" max="1.5" step=".05" value="1"></label><br>
+<label><input type="checkbox" id="steady">Reduced motion</label><label><input type="checkbox" id="warm">Warm light</label>
+<label><input type="checkbox" id="sound" checked>Sound</label><label><input type="checkbox" id="speedOn" checked>Speed</label>
+<label><input type="checkbox" id="diag">Telemetry</label></div>
+<div id="guide"><small>Controls</small><p>A / D or ← → steer &nbsp; · &nbsp; W tuck &nbsp; · &nbsp; S brake<br>Space jump &nbsp; · &nbsp; G Weddle · F Indy &nbsp; · &nbsp; Q / E spin left or right<br>Esc pause &nbsp; · &nbsp; R restart &nbsp; · &nbsp; Hold V to look back<br>Weddle uses the left hand, Indy the right. Add a spin with either. Switch off auto tricks in Ride settings for manual control.</p></div>
+</div></section>
+<section id="ride" hidden><div id="top"><div id="stats" class="glass"><div id="dial"><span id="speed"></span> <small>km/h</small></div><div id="lean"><small id="phase">Neutral</small><div id="meter"><b></b></div></div></div><div class="glass" id="goal"></div><button id="pause">Ⅱ &nbsp; Pause</button></div>
+<div id="route" class="glass"><small id="sector"></small><b id="height"></b><span id="points"></span><div id="profile"><i id="progress"></i></div></div>
+<div id="air" class="glass" hidden></div>
+<div id="extras"><button data-key="KeyQ">↶</button><button data-key="KeyG">Weddle</button><button data-key="KeyF">Indy</button><button data-key="KeyE">↷</button></div>
+<button id="look">Look back</button><div class="glass" id="feedback" hidden></div><div id="debug" class="glass" hidden></div>
+<div id="bottom"><div class="glass" id="hints">← → &nbsp; Steer &nbsp; &nbsp; Space &nbsp; Jump &nbsp; &nbsp; G &nbsp; Weddle &nbsp; F &nbsp; Indy &nbsp; &nbsp; Q / E &nbsp; Spin &nbsp; &nbsp; Esc &nbsp; Pause</div>
+<div id="touch"><div><button data-key="ArrowLeft">←</button><button data-key="ArrowRight">→</button></div><div><button data-key="KeyW">Tuck</button><button data-key="KeyS">Brake</button><button data-key="Space">Jump</button></div></div></div></section>
+<section id="studio" hidden><div class="glass"><small><span id="variantName">Supernova</span> · DRAG TO ROTATE</small><select aria-label="Component" id="part"><option value="">Whole rider</option></select><button id="exitStudio">Back</button></div>
+<div class="glass"><label>Angle<input id="az" type="range" min="-180" max="180" value="-36"></label>
+<label>Turn<input id="bank" type="range" min="-100" max="100" value="0"></label>
+<label>Tuck<input id="load" type="range" min="0" max="100" value="12"></label>
+<button id="deck">Deck view</button></div></section>
+<script>__GAME__</script></body></html>

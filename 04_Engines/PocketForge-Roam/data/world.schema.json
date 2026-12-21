@@ -1,0 +1,316 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PocketForge · PixelDiorama 1",
+  "type": "object",
+  "required": [
+    "version",
+    "id",
+    "maps"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-zA-Z0-9_-]{1,72}$"
+    },
+    "name": {
+      "type": "string"
+    },
+    "profile": {
+      "const": "PixelDiorama"
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "oak",
+          "glasshouse",
+          "mill",
+          "dome",
+          "house",
+          "lamp",
+          "tree",
+          "blossom",
+          "flower",
+          "rock",
+          "lily",
+          "hedge",
+          "bench",
+          "sign",
+          "chest",
+          "pot",
+          "table",
+          "bookcase",
+          "rug",
+          "gate",
+          "star",
+          "dial",
+          "tabby",
+          "hare",
+          "otter",
+          "point"
+        ]
+      }
+    },
+    "start": {
+      "type": "string",
+      "pattern": "^[a-zA-Z0-9_-]{1,72}$"
+    },
+    "goals": {
+      "type": "array",
+      "items": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "minItems": 2
+      }
+    },
+    "maps": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/map"
+      },
+      "minItems": 1
+    }
+  },
+  "$defs": {
+    "map": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "light",
+        "w",
+        "h",
+        "tiles",
+        "objects",
+        "spawn"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9_-]{1,72}$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "light": {
+          "enum": [
+            "morning",
+            "midday",
+            "golden",
+            "dusk",
+            "night",
+            "rain"
+          ]
+        },
+        "room": {
+          "type": "boolean"
+        },
+        "w": {
+          "type": "integer",
+          "minimum": 3,
+          "maximum": 81,
+          "not": {
+            "multipleOf": 2
+          }
+        },
+        "h": {
+          "type": "integer",
+          "minimum": 3,
+          "maximum": 81,
+          "not": {
+            "multipleOf": 2
+          }
+        },
+        "tiles": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/tile"
+          }
+        },
+        "objects": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/placement"
+          }
+        },
+        "spawn": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {
+            "type": "number"
+          }
+        }
+      }
+    },
+    "tile": {
+      "type": "object",
+      "required": [
+        "kind",
+        "y"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "grass",
+            "path",
+            "stone",
+            "wood",
+            "water",
+            "bridge",
+            "brick"
+          ]
+        },
+        "y": {
+          "type": "number",
+          "minimum": -6,
+          "maximum": 6
+        },
+        "walk": {
+          "type": "boolean"
+        }
+      }
+    },
+    "placement": {
+      "type": "object",
+      "required": [
+        "id",
+        "asset",
+        "x",
+        "z",
+        "rotation",
+        "scale",
+        "radius"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9_-]{1,72}$"
+        },
+        "asset": {
+          "enum": [
+            "oak",
+            "glasshouse",
+            "mill",
+            "dome",
+            "house",
+            "lamp",
+            "tree",
+            "blossom",
+            "flower",
+            "rock",
+            "lily",
+            "hedge",
+            "bench",
+            "sign",
+            "chest",
+            "pot",
+            "table",
+            "bookcase",
+            "rug",
+            "gate",
+            "star",
+            "dial",
+            "tabby",
+            "hare",
+            "otter",
+            "point"
+          ]
+        },
+        "x": {
+          "type": "number"
+        },
+        "z": {
+          "type": "number"
+        },
+        "rotation": {
+          "type": "number"
+        },
+        "scale": {
+          "type": "number",
+          "minimum": 0.2,
+          "maximum": 4
+        },
+        "radius": {
+          "type": "number",
+          "minimum": 0
+        },
+        "label": {
+          "type": "string"
+        },
+        "text": {
+          "type": "string"
+        },
+        "again": {
+          "type": "string"
+        },
+        "to": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9_-]{1,72}$"
+        },
+        "arrive": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {
+            "type": "number"
+          }
+        },
+        "light": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 10
+        },
+        "need": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9_-]{1,72}$"
+        },
+        "lock": {
+          "type": "string"
+        },
+        "grant": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9_-]{1,72}$"
+        },
+        "schedule": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 2,
+            "items": {
+              "type": "number"
+            }
+          },
+          "minItems": 1
+        },
+        "agenda": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "action": {
+          "enum": [
+            "sit",
+            "bell",
+            "wheel"
+          ]
+        },
+        "note": {
+          "enum": [
+            0,
+            1,
+            2
+          ]
+        }
+      }
+    }
+  }
+}

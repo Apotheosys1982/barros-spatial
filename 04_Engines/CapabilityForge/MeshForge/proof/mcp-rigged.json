@@ -1,0 +1,128 @@
+{
+  "server": "MCP for Blender",
+  "protocol": "2025-11-25",
+  "scene": {
+    "name": "Scene",
+    "object_count": 3,
+    "objects": [
+      {
+        "name": "MotionTargets",
+        "type": "ARMATURE",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "ALPINE \u2022 deck bindings boots",
+        "type": "MESH",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "Supernova",
+        "type": "MESH",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "materials_count": 17
+  },
+  "rider": {
+    "name": "Supernova",
+    "type": "MESH",
+    "location": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "visible": true,
+    "materials": [
+      "Supernova \u2022 reference transfer"
+    ],
+    "world_bounding_box": [
+      [
+        -0.27886489033699036,
+        -0.3732529282569885,
+        0.14178051054477692
+      ],
+      [
+        0.43277233839035034,
+        0.585512101650238,
+        1.6712324619293213
+      ]
+    ],
+    "mesh": {
+      "vertices": 12491,
+      "edges": 28643,
+      "polygons": 16472
+    }
+  },
+  "repeat": true,
+  "importCheck": {
+    "sha256": "e3778683fa810171445010df6ef22b084964fbd2d4a6d45cf2f99f4eb19245b5",
+    "vertices": 12491,
+    "polygons": 16472,
+    "materials": [
+      "Supernova \u2022 reference transfer"
+    ],
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "rig": "MotionTargets",
+    "bones": 24,
+    "fps": 30.0,
+    "start": 1,
+    "end": 481,
+    "framesMovingOver1cm": 479,
+    "finite": true,
+    "unchanged": true
+  },
+  "rig": {
+    "name": "MotionTargets",
+    "type": "ARMATURE",
+    "location": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "visible": true,
+    "materials": []
+  },
+  "sha256": "e3778683fa810171445010df6ef22b084964fbd2d4a6d45cf2f99f4eb19245b5",
+  "unchanged": true,
+  "listenerClosed": true,
+  "seconds": 2.2487066669855267,
+  "package": "2.6.7",
+  "addon": "d3af9b040e480123739e98208411fe4e1f172a8b567f409fbb3b017f002616ad"
+}

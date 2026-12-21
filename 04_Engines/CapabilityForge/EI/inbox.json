@@ -1,0 +1,26 @@
+{
+  "https://github.com/dgreenheck/threejs-particle-fluids": {
+    "stage": "discovered",
+    "query": "threejs particles language:TypeScript",
+    "license_hint": "MIT",
+    "updated": "2026-12-16T08:14:54Z"
+  },
+  "https://github.com/NewKrok/three-particles": {
+    "stage": "discovered",
+    "query": "threejs particles language:TypeScript",
+    "license_hint": "MIT",
+    "updated": "2026-12-03T17:24:06Z"
+  },
+  "https://github.com/QingXia-Ela/Up2017-Particles-Effect-Template": {
+    "stage": "discovered",
+    "query": "threejs particles language:TypeScript",
+    "license_hint": "MIT",
+    "updated": "2026-12-06T20:33:56Z"
+  },
+  "https://github.com/JatinChopra/emissive-dissolve-effect": {
+    "stage": "discovered",
+    "query": "threejs particles language:TypeScript",
+    "license_hint": null,
+    "updated": "2026-12-17T21:58:18Z"
+  }
+}

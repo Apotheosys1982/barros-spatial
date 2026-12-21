@@ -1,0 +1,66 @@
+{
+  "passed": [
+    {
+      "name": "3D model and first/third-person controls",
+      "detail": 35
+    },
+    {
+      "name": "Third-person cat uses E at the front door",
+      "detail": true
+    },
+    {
+      "name": "Cat uses E and walks into the cabin",
+      "detail": [
+        0,
+        0.14,
+        1.3604166666666622
+      ]
+    },
+    {
+      "name": "House climb and walkable flat roof",
+      "detail": {
+        "eave": [
+          2.451916666666659,
+          6.0135,
+          1.5
+        ],
+        "roof": [
+          0.9469166666666617,
+          6.0135,
+          1.5
+        ]
+      }
+    },
+    {
+      "name": "Swimming, diving, surfacing and climbing out onto patio",
+      "detail": {
+        "surface": [
+          1.4320069444444492,
+          -0.45999999999999996,
+          -8.25
+        ],
+        "patio": [
+          -4.6267499999999835,
+          0.11699999999999999,
+          -8.25
+        ]
+      }
+    },
+    {
+      "name": "Climb a tree trunk",
+      "detail": [
+        -26.26427798909445,
+        1.2126698579050568,
+        -22.441128722392023
+      ]
+    },
+    {
+      "name": "Human mode and offline runtime preserved",
+      "detail": 1.82
+    }
+  ],
+  "errors": [],
+  "chrome": "158.0.8127.108",
+  "offline": true,
+  "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)"
+}

@@ -1,0 +1,69 @@
+{
+  "errors": [],
+  "mediaAborts": [
+    {
+      "file": "Movement.mp4",
+      "type": "media",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "file": "Movement.mp4",
+      "type": "media",
+      "error": "net::ERR_ABORTED"
+    }
+  ],
+  "paths": [
+    {
+      "file": "Review.html",
+      "status": {
+        "art": 4,
+        "parts": 9,
+        "video": 49.666667,
+        "playback": [
+          {
+            "elapsed": 33.4929,
+            "width": 1280,
+            "height": 720,
+            "duration": 49.666667
+          },
+          {
+            "elapsed": 8.2482,
+            "width": 1536,
+            "height": 864,
+            "duration": 12
+          }
+        ]
+      },
+      "counts": [
+        11,
+        4
+      ]
+    },
+    {
+      "file": "ALPINE — Rider Review.html",
+      "status": {
+        "art": 4,
+        "parts": 9,
+        "video": 49.666667,
+        "playback": [
+          {
+            "elapsed": 33.499,
+            "width": 1280,
+            "height": 720,
+            "duration": 49.666667
+          },
+          {
+            "elapsed": 8.2498,
+            "width": 1536,
+            "height": 864,
+            "duration": 12
+          }
+        ]
+      },
+      "counts": [
+        11,
+        4
+      ]
+    }
+  ]
+}

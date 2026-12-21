@@ -1,0 +1,20 @@
+{
+  "name": "pocketforge-lanternwood",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node tools/schema.mjs && node tools/build.mjs && node tools/gallery.mjs",
+    "validate": "node tools/world.mjs data/world.json",
+    "test": "node tools/map-tests.mjs && node tools/verify.mjs",
+    "regression": "node tools/regression.mjs && node tools/play.mjs && node tools/editor-test.mjs",
+    "reproduce": "node tools/repro.mjs"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright-core": "1.65.2"
+  }
+}

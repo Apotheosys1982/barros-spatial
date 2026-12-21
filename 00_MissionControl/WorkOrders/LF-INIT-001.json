@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "id": "LF-INIT-001",
+  "revision": "3.0.0",
+  "issuing_authority": "BARROS Mission Control",
+  "assigned_engine": "LightForge",
+  "objective": "Compile interactive procedural halls",
+  "authorized_scope": [
+    "Independent local rendering and comparison only"
+  ],
+  "required_inputs": [
+    "04_Engines/LightForge/scene.json"
+  ],
+  "source_authority": [
+    "BS-SWITCH-LF-001"
+  ],
+  "dependencies": [
+    "Chrome",
+    "esbuild",
+    "Playwright Core"
+  ],
+  "implementation_stages": [
+    "Preserve",
+    "Research",
+    "Compile",
+    "Verify"
+  ],
+  "resource_constraints": [
+    "8 GiB serial"
+  ],
+  "acceptance_criteria": [
+    "Reproducible standalone playable builds"
+  ],
+  "deliverables": [
+    "04_Engines/LightForge/README.md",
+    "04_Engines/LightForge/hashes.txt",
+    "04_Engines/LightForge/dist/manifest.json",
+    "04_Engines/LightForge/qa/walk.mp4",
+    "08_EngineeringKnowledge/LightForge/acceptance.json"
+  ],
+  "verification_procedures": [
+    "Standalone execution",
+    "Determinism",
+    "Preservation",
+    "Route"
+  ],
+  "release_authorization": null,
+  "scope_approval": "BS-SWITCH-LF-001",
+  "state": "verification_pending",
+  "history": [
+    {
+      "timestamp": "2026-12-16T13:36:54.576981+00:00",
+      "from": "draft",
+      "to": "authorized",
+      "reason": "BS-SWITCH-LF-001 v3 operator directive and execution record",
+      "evidence": [
+        {
+          "path": "10_Releases/LF-INIT-001/checkpoint",
+          "sha256": "252e1f87386a7bc0a83ab4ef950cb97bbc8b9875d5264f8c408004f19f4b9a6e"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-16T13:36:54.576981+00:00",
+      "from": "authorized",
+      "to": "in_progress",
+      "reason": "BS-SWITCH-LF-001 v3 operator directive and execution record",
+      "evidence": [
+        {
+          "path": "04_Engines/LightForge/scene.json",
+          "sha256": "d63de5a2668e474ffbf5edc0ed36b3ff2f8176f8cc29f4654859ae7f328d1863"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-16T13:36:54.576981+00:00",
+      "from": "in_progress",
+      "to": "verification_pending",
+      "reason": "BS-SWITCH-LF-001 v3 operator directive and execution record",
+      "evidence": [
+        {
+          "path": "09_Verification/receipts/LF-INIT-001.json",
+          "sha256": "a54462624f28666f9f044fa8d4865137957358c1389ff74d7276cf21970a57f1"
+        }
+      ]
+    }
+  ]
+}

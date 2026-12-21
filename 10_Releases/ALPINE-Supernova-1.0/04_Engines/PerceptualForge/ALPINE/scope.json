@@ -1,0 +1,1074 @@
+{
+  "order": "PERCEPTUALFORGE-ALPINE-002",
+  "continues": "PERCEPTUALFORGE-001 + 001-A",
+  "build": "ALPINE.html",
+  "inventory": [
+    "ALP.00.01",
+    "ALP.00.02",
+    "ALP.00.03",
+    "ALP.01.01",
+    "ALP.01.02",
+    "ALP.02.01",
+    "ALP.02.02",
+    "ALP.02.03",
+    "ALP.03.01",
+    "ALP.03.02",
+    "ALP.03.03",
+    "ALP.04.01",
+    "ALP.04.02",
+    "ALP.04.03",
+    "ALP.04.04",
+    "ALP.04.05",
+    "ALP.04.06",
+    "ALP.04.07",
+    "ALP.04.08",
+    "ALP.04.09",
+    "ALP.05.01",
+    "ALP.05.02",
+    "ALP.05.03",
+    "ALP.06.01",
+    "ALP.06.02",
+    "ALP.06.03",
+    "ALP.07.01",
+    "ALP.07.02",
+    "ALP.07.03",
+    "ALP.08.01",
+    "ALP.08.02",
+    "ALP.08.03",
+    "ALP.08.04",
+    "ALP.09.01",
+    "ALP.09.02",
+    "ALP.09.03",
+    "ALP.09.04",
+    "ALP.09.05",
+    "ALP.10.01",
+    "ALP.10.02",
+    "ALP.11.01",
+    "ALP.11.02",
+    "ALP.12.01",
+    "ALP.12.02",
+    "ALP.12.03",
+    "ALP.12.04",
+    "ALP.13.01",
+    "ALP.13.02",
+    "ALP.13.03",
+    "ALP.13.04",
+    "ALP.13.05",
+    "ALP.14.01",
+    "ALP.14.02",
+    "ALP.14.03",
+    "ALP.14.04"
+  ],
+  "requirements": [
+    {
+      "RequirementId": "ALP.00.01",
+      "Section": "00 Recovery",
+      "OriginalInstruction": "Recover parent, amendment, doctrine, prior comparative research and runtime contracts",
+      "AssignedResponsibility": "Production",
+      "ImplementationLocation": [
+        "RECOVERY.md"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "RECOVERY.md",
+        "proof/baseline.sha256"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "ALP.00.02",
+      "Section": "00 Recovery",
+      "OriginalInstruction": "Archive both artistic authorities and graph, preserve provenance and reject nine-pose authority",
+      "AssignedResponsibility": "Art",
+      "ImplementationLocation": [
+        "references/brief.md"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "references/SHA256SUMS",
+        "references/brief.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "ALP.00.03",
+      "Section": "00 Recovery",
+      "OriginalInstruction": "Protect accepted productions and existing Gaussian, hybrid and RenderForge paths",
+      "AssignedResponsibility": "Production",
+      "ImplementationLocation": [
+        "RECOVERY.md"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/baseline.sha256",
+        "proof/preservation.log"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "ALP.01.01",
+      "Section": "01 Identity",
+      "OriginalInstruction": "Adult regular left lead, exact wardrobe, proportions, helmet, lens, graphics, gloves, boots and no extra logos",
+      "AssignedResponsibility": "Art",
+      "ImplementationLocation": [
+        "tools/supernova.py",
+        "control/Supernova.blend"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "references/turnaround.jpg",
+        "references/equipment.jpg",
+        "proof/skin.json"
+      ],
+      "OutstandingWork": "Review the 3D study for exact correspondence to the supplied views",
+      "BlockerWhereApplicable": "Operator acceptance and independent review pending"
+    },
+    {
+      "RequirementId": "ALP.01.02",
+      "Section": "01 Identity",
+      "OriginalInstruction": "One coherent rider and single board, fixed boot and binding contact and unchanged dimensions",
+      "AssignedResponsibility": "Art",
+      "ImplementationLocation": [
+        "src/kinematics.js"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "proof/kinematics.json",
+        "proof/exchange.json"
+      ],
+      "OutstandingWork": "Review deformation, clearances and binding details at all angles",
+      "BlockerWhereApplicable": "Operator acceptance and independent review pending"
+    },
+    {
+      "RequirementId": "ALP.02.01",
+      "Section": "02 Camera",
+      "OriginalInstruction": "Elevated trailing camera, travel independent of torso, controlled smooth heading, vertical response and horizon",
+      "AssignedResponsibility": "RenderForge",
+      "ImplementationLocation": [
+        "src/view.js",
+        "src/state.js"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/state.json",
+        "proof/browser.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "ALP.02.02",
+      "Section": "02 Camera",
+      "OriginalInstruction": "Inspect neutral long axis, downhill nose, correct left and right movement, full helmet, bindings and board in lower center",
+      "AssignedResponsibility": "Art",
+      "ImplementationLocation": [
+        "src/view.js"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "proof/browser.json",
+        "references/anchors.json"
+      ],
+      "OutstandingWork": "Review full-resolution perspective and near occlusion independently",
+      "BlockerWhereApplicable": "Independent 3D athlete review open"
+    },
+    {
+      "RequirementId": "ALP.02.03",
+      "Section": "02 Camera",
+      "OriginalInstruction": "Reduced motion, adjustable motion, optional shake and blur",
+      "AssignedResponsibility": "Access",
+      "ImplementationLocation": [
+        "src/index.html",
+        "src/view.js"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "proof/browser.json"
+      ],
+      "OutstandingWork": "Reduced heading implemented. Continuous camera slider and optional shake and blur remain open",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "ALP.03.01",
+      "Section": "03 Authority",
+      "OriginalInstruction": "Fixed-step continuous position, segment, progress, velocity, heading, angle, steering, compression, ground and flight",
+      "AssignedResponsibility": "Motion",
+      "ImplementationLocation": [
+        "src/state.js"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/state.json",
+        "proof/kinematics.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "ALP.03.02",
+      "Section": "03 Authority",
+      "OriginalInstruction": "Start, select, jump, land, challenge, recovery and completion events, idempotent scoring and serializable snapshots",
+      "AssignedResponsibility": "Simulation",
+      "ImplementationLocation": [
+        "src/state.js"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "proof/state.json",
+        "proof/browser.json",
+        "proof/faults.json"
+      ],
+      "OutstandingWork": "Verify persistence with actual fork selection",
+      "BlockerWhereApplicable": "Requires motion and snow passage"
+    },
+    {
+      "RequirementId": "ALP.03.03",
+      "Section": "03 Authority",
+      "OriginalInstruction": "Continuous control with momentum, surface response, acceleration, deceleration, reversal and no animation lock",
+      "AssignedResponsibility": "Motion",
+      "ImplementationLocation": [
+        "src/state.js",
+        "src/main.js"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/state.json",
+        "proof/browser.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "ALP.04.01",
+      "Section": "04 Movement",
+      "OriginalInstruction": "Isolated neutral snow, minimal horizon, controlled light and playable free ride and gate drill",
+      "AssignedResponsibility": "Lab",
+      "ImplementationLocation": [
+        "ALPINE.html",
+        "src/view.js"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/browser.json",
+        "proof/state.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "ALP.04.02",
+      "Section": "04 Movement",
+      "OriginalInstruction": "A • Image references only. Operator superseded image-based play, pre-rendered player B and hybrid player D",
+      "AssignedResponsibility": "Character",
+      "ImplementationLocation": [
+        "references/revision.md"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "references/revision.md",
+        "references/SHA256SUMS"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "ALP.04.03",
+      "Section": "04 Movement",
+      "OriginalInstruction": "C • Blender-built 3D skinned rider with live articulation, bindings, board and turntable",
+      "AssignedResponsibility": "Character",
+      "ImplementationLocation": [
+        "tools/supernova.py",
+        "control/Supernova.glb",
+        "src/athlete.js",
+        "src/kinematics.js"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/skin.json",
+        "proof/browser.json",
+        "proof/repeat.log"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "ALP.04.04",
+      "Section": "04 Movement",
+      "OriginalInstruction": "Reference correspondence, continuous garment deformation and anatomical plausibility",
+      "AssignedResponsibility": "Art",
+      "ImplementationLocation": [
+        "control/Supernova.blend"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "proof/Movement.mp4",
+        "proof/visual-review.md",
+        "references/turnaround.jpg",
+        "references/equipment.jpg"
+      ],
+      "OutstandingWork": "Independent visual acceptance and corrections",
+      "BlockerWhereApplicable": "Operator acceptance and independent review pending"
+    },
+    {
+      "RequirementId": "ALP.04.05",
+      "Section": "04 Movement",
+      "OriginalInstruction": "Neutral, initial, moderate, sustained, recover in both directions and recenter. Interrupt either direction and during compression",
+      "AssignedResponsibility": "Motion",
+      "ImplementationLocation": [
+        "src/state.js",
+        "tools/check.mjs"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "proof/state.json",
+        "proof/browser.json"
+      ],
+      "OutstandingWork": "Controller and live motion tested. Independent review of weighting and arm transitions open",
+      "BlockerWhereApplicable": "Independent 3D athlete review open"
+    },
+    {
+      "RequirementId": "ALP.04.06",
+      "Section": "04 Movement",
+      "OriginalInstruction": "Idle breathing, observation and weight shift. Preparation, launch, acceleration, glide and speed compression",
+      "AssignedResponsibility": "Animation",
+      "ImplementationLocation": [
+        "src/state.js"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "proof/state.json"
+      ],
+      "OutstandingWork": "Finish distinct poses and continuous animation",
+      "BlockerWhereApplicable": "Independent 3D athlete review open"
+    },
+    {
+      "RequirementId": "ALP.04.07",
+      "Section": "04 Movement",
+      "OriginalInstruction": "Partial and deep crouch, extension, jump anticipation through landing and recovery, progressive braking, balance corrections and restart",
+      "AssignedResponsibility": "Animation",
+      "ImplementationLocation": [
+        "src/state.js",
+        "src/kinematics.js"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "proof/kinematics.json",
+        "proof/browser.json"
+      ],
+      "OutstandingWork": "Check body mechanics. Extend recovery gestures and distinct launch / rest actions",
+      "BlockerWhereApplicable": "Independent 3D athlete review open"
+    },
+    {
+      "RequirementId": "ALP.04.08",
+      "Section": "04 Movement",
+      "OriginalInstruction": "Bind root, nose, tail, left and right bindings, body and surface references to pose metadata and controller",
+      "AssignedResponsibility": "Motion",
+      "ImplementationLocation": [
+        "references/anchors.json",
+        "src/state.js",
+        "src/kinematics.js"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "proof/exchange.json",
+        "references/anchors.json"
+      ],
+      "OutstandingWork": "Retain estimated metres until dimensional authority supplied",
+      "BlockerWhereApplicable": "Operator acceptance and independent review pending"
+    },
+    {
+      "RequirementId": "ALP.04.09",
+      "Section": "04 Movement",
+      "OriginalInstruction": "Qualify actual uninterrupted movement, stance, gear, contact, camera and stable identity before expansion",
+      "AssignedResponsibility": "Review",
+      "ImplementationLocation": [],
+      "ImplementationStatus": "Pending",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "RECOVERY.md",
+        "references/brief.md"
+      ],
+      "OutstandingWork": "Independent review and correction loop",
+      "BlockerWhereApplicable": "Independent 3D athlete review open"
+    },
+    {
+      "RequirementId": "ALP.05.01",
+      "Section": "05 Snow",
+      "OriginalInstruction": "Macro elevation and slope, authored grooming and deposits, fine normal, roughness and illumination in groomed, powder, packed, uneven variants",
+      "AssignedResponsibility": "Surface",
+      "ImplementationLocation": [
+        "src/view.js",
+        "src/state.js"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "proof/state.json"
+      ],
+      "OutstandingWork": "Early procedural response only. Need detailed slope, material, relief and lighting studies",
+      "BlockerWhereApplicable": "Motion acceptance precedes snow qualification"
+    },
+    {
+      "RequirementId": "ALP.05.02",
+      "Section": "05 Snow",
+      "OriginalInstruction": "Shadow alignment, continuous board traces, spray and local disturbance, suspend in air and resume on landing",
+      "AssignedResponsibility": "FX",
+      "ImplementationLocation": [
+        "src/view.js"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "proof/browser.json"
+      ],
+      "OutstandingWork": "Current marks reset at takeoff. Review registration and maintain past tracks across landings",
+      "BlockerWhereApplicable": "Motion acceptance precedes snow qualification"
+    },
+    {
+      "RequirementId": "ALP.05.03",
+      "Section": "05 Snow",
+      "OriginalInstruction": "Inspect no floating, no scrolling illusion, no disconnected effects in matched continuous light studies",
+      "AssignedResponsibility": "Review",
+      "ImplementationLocation": [],
+      "ImplementationStatus": "Pending",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "RECOVERY.md",
+        "references/brief.md"
+      ],
+      "OutstandingWork": "Independent matched snow inspection",
+      "BlockerWhereApplicable": "Motion acceptance precedes snow qualification"
+    },
+    {
+      "RequirementId": "ALP.06.01",
+      "Section": "06 Route",
+      "OriginalInstruction": "Summit Crown start, Powder Reach snowfield, Timberline forest fork, Sapphire Basin lake and rejoin, Ember Lodge arrival",
+      "AssignedResponsibility": "World",
+      "ImplementationLocation": [],
+      "ImplementationStatus": "Pending",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "RECOVERY.md",
+        "references/brief.md"
+      ],
+      "OutstandingWork": "Build connected five-district course",
+      "BlockerWhereApplicable": "Requires motion and snow passage"
+    },
+    {
+      "RequirementId": "ALP.06.02",
+      "Section": "06 Route",
+      "OriginalInstruction": "Segment metadata for direction, elevation, width, boundaries, identity, links and representation, consistent landmarks",
+      "AssignedResponsibility": "World",
+      "ImplementationLocation": [],
+      "ImplementationStatus": "Pending",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "RECOVERY.md",
+        "references/brief.md"
+      ],
+      "OutstandingWork": "Author and verify connections and approach",
+      "BlockerWhereApplicable": "Requires motion and snow passage"
+    },
+    {
+      "RequirementId": "ALP.06.03",
+      "Section": "06 Route",
+      "OriginalInstruction": "Free descent, timed runs, optional challenge scoring, progression and replayable choices",
+      "AssignedResponsibility": "Gameplay",
+      "ImplementationLocation": [
+        "src/state.js"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "proof/state.json"
+      ],
+      "OutstandingWork": "Free and timed practice gates only. Add integrated route modes",
+      "BlockerWhereApplicable": "Requires motion and snow passage"
+    },
+    {
+      "RequirementId": "ALP.07.01",
+      "Section": "07 Representation",
+      "OriginalInstruction": "Sky panorama, atmosphere, clouds, distant and intermediate mountains with depth, simplified mesh and Gaussian candidates",
+      "AssignedResponsibility": "Rendering",
+      "ImplementationLocation": [],
+      "ImplementationStatus": "Pending",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "RECOVERY.md",
+        "references/brief.md"
+      ],
+      "OutstandingWork": "Test camera envelopes and visual continuity",
+      "BlockerWhereApplicable": "Requires motion and snow passage"
+    },
+    {
+      "RequirementId": "ALP.07.02",
+      "Section": "07 Representation",
+      "OriginalInstruction": "Distant forest clusters, instancing, splats and hybrids, near forest spatial assets, active snow and interactive geometry",
+      "AssignedResponsibility": "Rendering",
+      "ImplementationLocation": [],
+      "ImplementationStatus": "Pending",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "RECOVERY.md",
+        "references/brief.md"
+      ],
+      "OutstandingWork": "Use same approach trajectory and illumination",
+      "BlockerWhereApplicable": "Requires motion and snow passage"
+    },
+    {
+      "RequirementId": "ALP.07.03",
+      "Section": "07 Representation",
+      "OriginalInstruction": "Contracts for access now and later, translation and direction, depth, lighting, occlusion, interaction, cost, failures and resource ownership",
+      "AssignedResponsibility": "Architecture",
+      "ImplementationLocation": [
+        "representations.json"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "representations.json"
+      ],
+      "OutstandingWork": "Lab manifest only. Quantify approach, translation, transition and landmark boundaries",
+      "BlockerWhereApplicable": "Requires motion and snow passage"
+    },
+    {
+      "RequirementId": "ALP.08.01",
+      "Section": "08 Blender",
+      "OriginalInstruction": "Optional headless development backend, scriptable skeleton exchange into Three, player has no Blender dependency",
+      "AssignedResponsibility": "BlenderForge",
+      "ImplementationLocation": [
+        "tools/blender.py",
+        "tools/exchange.mjs"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/blender.json",
+        "proof/exchange.json",
+        "proof/browser.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "ALP.08.02",
+      "Section": "08 Blender",
+      "OriginalInstruction": "Human rigging, clothing and cloth, equipment, environment, baking, synthetic depth, color and multi-view capture",
+      "AssignedResponsibility": "Production",
+      "ImplementationLocation": [
+        "tools/blender.py",
+        "tools/supernova.py",
+        "tools/panel.py"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "proof/blender.json",
+        "proof/skin.json",
+        "proof/repeat.log"
+      ],
+      "OutstandingWork": "Real skinned rider built. Cloth dynamics, baking, environments and synthetic capture unqualified",
+      "BlockerWhereApplicable": "Operator acceptance and independent review pending"
+    },
+    {
+      "RequirementId": "ALP.08.03",
+      "Section": "08 Blender",
+      "OriginalInstruction": "Compare procedural BARROS, ScultaForge, BlenderForge and hybrid authoring quality, cost, first and repeat usage, agent and runtime costs",
+      "AssignedResponsibility": "Economics",
+      "ImplementationLocation": [],
+      "ImplementationStatus": "Pending",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "RECOVERY.md",
+        "references/brief.md"
+      ],
+      "OutstandingWork": "Record matched asset decisions and actual separate costs",
+      "BlockerWhereApplicable": "Operator acceptance and independent review pending"
+    },
+    {
+      "RequirementId": "ALP.08.04",
+      "Section": "08 Blender",
+      "OriginalInstruction": "Preserve Gaussian and hybrid code. Compare synthetic capture and vegetation against instanced mesh",
+      "AssignedResponsibility": "Rendering",
+      "ImplementationLocation": [
+        "RECOVERY.md"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "proof/baseline.sha256"
+      ],
+      "OutstandingWork": "No alpine capture trial or measured advantage",
+      "BlockerWhereApplicable": "Requires motion and snow passage"
+    },
+    {
+      "RequirementId": "ALP.09.01",
+      "Section": "09 Comparative",
+      "OriginalInstruction": "A • Competent spatial baseline with culling, batching, instancing and continuous spatial travel",
+      "AssignedResponsibility": "Presentation",
+      "ImplementationLocation": [],
+      "ImplementationStatus": "Pending",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "RECOVERY.md",
+        "references/brief.md"
+      ],
+      "OutstandingWork": "Preserve as distinct standalone specimen",
+      "BlockerWhereApplicable": "Requires qualified route and presentations"
+    },
+    {
+      "RequirementId": "ALP.09.02",
+      "Section": "09 Comparative",
+      "OriginalInstruction": "B • Relative frame with same geometry, then isolate recycling and reuse",
+      "AssignedResponsibility": "Presentation",
+      "ImplementationLocation": [],
+      "ImplementationStatus": "Pending",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "RECOVERY.md",
+        "references/brief.md"
+      ],
+      "OutstandingWork": "Preserve as distinct standalone specimen",
+      "BlockerWhereApplicable": "Requires qualified route and presentations"
+    },
+    {
+      "RequirementId": "ALP.09.03",
+      "Section": "09 Comparative",
+      "OriginalInstruction": "C • Panorama, depth, selective geometry, common rider, Gaussian only when beneficial",
+      "AssignedResponsibility": "Presentation",
+      "ImplementationLocation": [],
+      "ImplementationStatus": "Pending",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "RECOVERY.md",
+        "references/brief.md"
+      ],
+      "OutstandingWork": "Preserve as distinct standalone specimen",
+      "BlockerWhereApplicable": "Requires qualified route and presentations"
+    },
+    {
+      "RequirementId": "ALP.09.04",
+      "Section": "09 Comparative",
+      "OriginalInstruction": "D • Predetermined journey plus limited interactive variant, expose unsupported capabilities",
+      "AssignedResponsibility": "Presentation",
+      "ImplementationLocation": [],
+      "ImplementationStatus": "Pending",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "RECOVERY.md",
+        "references/brief.md"
+      ],
+      "OutstandingWork": "Preserve as distinct standalone specimen",
+      "BlockerWhereApplicable": "Requires qualified route and presentations"
+    },
+    {
+      "RequirementId": "ALP.09.05",
+      "Section": "09 Comparative",
+      "OriginalInstruction": "Match route, state, art, rider, audio and benchmark conditions. Record failures and capability differences without full factorial testing",
+      "AssignedResponsibility": "QA",
+      "ImplementationLocation": [],
+      "ImplementationStatus": "Pending",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "RECOVERY.md",
+        "references/brief.md"
+      ],
+      "OutstandingWork": "Compare qualified components and integrated experiences",
+      "BlockerWhereApplicable": "Requires qualified route and presentations"
+    },
+    {
+      "RequirementId": "ALP.10.01",
+      "Section": "10 Audio",
+      "OriginalInstruction": "Wind, snow, direction, woodland, airborne and landing sounds, smooth region transitions driven by state",
+      "AssignedResponsibility": "Sonic",
+      "ImplementationLocation": [
+        "src/audio.js"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "src/audio.js"
+      ],
+      "OutstandingWork": "Prototype synthesis only. Verify sound output, direction, forest and transitions",
+      "BlockerWhereApplicable": "Requires motion and snow passage"
+    },
+    {
+      "RequirementId": "ALP.10.02",
+      "Section": "10 Audio",
+      "OriginalInstruction": "Original recurring theme in summit, descent, forest, valley and arrival arrangements shared across specimens",
+      "AssignedResponsibility": "Sonic",
+      "ImplementationLocation": [],
+      "ImplementationStatus": "Pending",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "RECOVERY.md",
+        "references/brief.md"
+      ],
+      "OutstandingWork": "Compose and qualify original shared arrangements",
+      "BlockerWhereApplicable": "Requires qualified route and presentations"
+    },
+    {
+      "RequirementId": "ALP.11.01",
+      "Section": "11 Interface",
+      "OriginalInstruction": "Minimal optional speed, guidance, challenge feedback, completion, scenic mode",
+      "AssignedResponsibility": "UX",
+      "ImplementationLocation": [
+        "src/index.html",
+        "src/main.js"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "proof/browser.json"
+      ],
+      "OutstandingWork": "Add scenic view and route guidance control to production UI",
+      "BlockerWhereApplicable": "Requires motion and snow passage"
+    },
+    {
+      "RequirementId": "ALP.11.02",
+      "Section": "11 Interface",
+      "OriginalInstruction": "Continuous keyboard, touch drag, alternative buttons, sensitivity, demo override and orientation option",
+      "AssignedResponsibility": "Input",
+      "ImplementationLocation": [
+        "src/main.js"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "proof/browser.json"
+      ],
+      "OutstandingWork": "Physical touch and tilt remain untested. Tilt input not implemented",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "ALP.12.01",
+      "Section": "12 Measurement",
+      "OriginalInstruction": "A18 Pro 8 GB, 60 fps objective, 15 minutes or more with average, median, p95 and p99, memory and release behavior",
+      "AssignedResponsibility": "Performance",
+      "ImplementationLocation": [
+        "tools/bench.mjs"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "proof/run-1280-901.json",
+        "proof/browser.json"
+      ],
+      "OutstandingWork": "Movement study only. Integrated repeated trials and additional resolutions outstanding",
+      "BlockerWhereApplicable": "Requires qualified route and presentations"
+    },
+    {
+      "RequirementId": "ALP.12.02",
+      "Section": "12 Measurement",
+      "OriginalInstruction": "CPU, GPU when available, decode when relevant, activation overhead, input receipt to logic, presentation and submission",
+      "AssignedResponsibility": "Performance",
+      "ImplementationLocation": [
+        "src/main.js",
+        "tools/bench.mjs"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "proof/run-1280-901.json",
+        "proof/inputs.json"
+      ],
+      "OutstandingWork": "Browser timing proxy only. Complete profile comparisons",
+      "BlockerWhereApplicable": "Requires qualified route and presentations"
+    },
+    {
+      "RequirementId": "ALP.12.03",
+      "Section": "12 Measurement",
+      "OriginalInstruction": "Crop, atlases, bounded residency and eviction, download vs observed and estimated runtime memory",
+      "AssignedResponsibility": "Performance",
+      "ImplementationLocation": [
+        "src/view.js",
+        "src/renderforge.js"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "proof/run-1280-901.json"
+      ],
+      "OutstandingWork": "3D skin replaces player atlas. Re-evaluate environment texture residency at world stage",
+      "BlockerWhereApplicable": "Independent 3D athlete review open"
+    },
+    {
+      "RequirementId": "ALP.12.04",
+      "Section": "12 Measurement",
+      "OriginalInstruction": "Asset, integration and repeat time, agent usage where available, package bytes, failure registry and tradeoffs",
+      "AssignedResponsibility": "Economics",
+      "ImplementationLocation": [
+        "RECOVERY.md"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "proof/sustained-active.log"
+      ],
+      "OutstandingWork": "No asset comparison or agent billing evidence",
+      "BlockerWhereApplicable": "Requires qualified route and presentations"
+    },
+    {
+      "RequirementId": "ALP.13.01",
+      "Section": "13 BLACKBOX",
+      "OriginalInstruction": "Persistent requirement inventory, scope inspection with stale evidence and review alerts",
+      "AssignedResponsibility": "QA",
+      "ImplementationLocation": [
+        "tools/ledger.py"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/preservation.log"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "ALP.13.02",
+      "Section": "13 BLACKBOX",
+      "OriginalInstruction": "Identity, rear perspective, board orientation, reversal, crouch, flight, landing, bindings and effect contact checks",
+      "AssignedResponsibility": "QA",
+      "ImplementationLocation": [
+        "tools/check.mjs",
+        "tools/browser.mjs"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "proof/browser.json",
+        "proof/state.json",
+        "proof/kinematics.json"
+      ],
+      "OutstandingWork": "Repeat on final rider and snow, independent visual inspection",
+      "BlockerWhereApplicable": "Independent 3D athlete review open"
+    },
+    {
+      "RequirementId": "ALP.13.03",
+      "Section": "13 BLACKBOX",
+      "OriginalInstruction": "Verify connections, landmarks, camera limits, representation transitions and applicable splats, meaningful decisions and complete descent",
+      "AssignedResponsibility": "QA",
+      "ImplementationLocation": [],
+      "ImplementationStatus": "Pending",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "RECOVERY.md",
+        "references/brief.md"
+      ],
+      "OutstandingWork": "Run both branches and replay descent under each representation",
+      "BlockerWhereApplicable": "Requires qualified route and presentations"
+    },
+    {
+      "RequirementId": "ALP.13.04",
+      "Section": "13 BLACKBOX",
+      "OriginalInstruction": "Interrupt, duplicate notification, suspend, delayed loading, restore route and repeated disposal",
+      "AssignedResponsibility": "QA",
+      "ImplementationLocation": [
+        "tools/check.mjs",
+        "tools/browser.mjs"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "proof/state.json",
+        "proof/browser.json"
+      ],
+      "OutstandingWork": "Test delayed representation fallback and post-fork restore in production",
+      "BlockerWhereApplicable": "Requires qualified route and presentations"
+    },
+    {
+      "RequirementId": "ALP.13.05",
+      "Section": "13 BLACKBOX",
+      "OriginalInstruction": "Common art and feature comparisons, sustained and offline testing, regression and reproduction",
+      "AssignedResponsibility": "QA",
+      "ImplementationLocation": [
+        "tools/browser.mjs"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "proof/preservation.log",
+        "proof/rebuild.log"
+      ],
+      "OutstandingWork": "Rerun with all four integrated specimens",
+      "BlockerWhereApplicable": "Requires qualified route and presentations"
+    },
+    {
+      "RequirementId": "ALP.14.01",
+      "Section": "14 Delivery",
+      "OriginalInstruction": "Movement, snow, representation labs, four ALPINE specimens, browser launcher",
+      "AssignedResponsibility": "Production",
+      "ImplementationLocation": [
+        "ALPINE.html"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "proof/browser.json"
+      ],
+      "OutstandingWork": "Only movement lab available. Deliver remaining labs and launcher after gates",
+      "BlockerWhereApplicable": "Independent 3D athlete review open"
+    },
+    {
+      "RequirementId": "ALP.14.02",
+      "Section": "14 Delivery",
+      "OriginalInstruction": "Character and movement authorities, continuous footage, snow study, matched gameplay stills and full walkthrough",
+      "AssignedResponsibility": "Art",
+      "ImplementationLocation": [
+        "references/brief.md"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "references/SHA256SUMS",
+        "proof/Movement.mp4"
+      ],
+      "OutstandingWork": "Lab footage only. Mission Control owns imagery. Full walkthrough after gates",
+      "BlockerWhereApplicable": "Independent 3D athlete review open"
+    },
+    {
+      "RequirementId": "ALP.14.03",
+      "Section": "14 Delivery",
+      "OriginalInstruction": "Editable source, Blender scripts, manifests, route graph, anchors, comparisons, limitations, receipt, ledger and reproduction instructions",
+      "AssignedResponsibility": "Engineering",
+      "ImplementationLocation": [
+        "README.md",
+        "tools/ledger.py"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "README.md",
+        "representations.json"
+      ],
+      "OutstandingWork": "Checkpoint source and receipt only. Full research package pending",
+      "BlockerWhereApplicable": "Requires qualified route and presentations"
+    },
+    {
+      "RequirementId": "ALP.14.04",
+      "Section": "14 Delivery",
+      "OriginalInstruction": "Preserve prior titles, keep publication deferred and record operator approval separately",
+      "AssignedResponsibility": "Operator",
+      "ImplementationLocation": [
+        "RECOVERY.md"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "proof/preservation.log"
+      ],
+      "OutstandingWork": "Operator visual and gameplay acceptance pending",
+      "BlockerWhereApplicable": ""
+    }
+  ],
+  "pinned": {
+    "src/renderforge.js": "5ef5b1a1c139432bd2b1e81f5d75588861d6a907c4bf827fd5ff2e3f86d0edb9",
+    "src/index.html": "fe197d5a0a335dff3b238df3292a72c9b88ac4bc534cf9374040af2e3dc1cd3f",
+    "src/kinematics.js": "5e16d2de11930ab22c364c32c541bf71d15516598bc30f03c203b91c013053ed",
+    "src/main.js": "bdfa62ae0897b8d59a2e7ec0fc6e924a3535c168b2ed9f3b8f203458d7b97852",
+    "src/audio.js": "15eeb3df48a165f511ed0ffcb6ab83b2aa0bd6f9124530f2a0b6fd5afe9f8cb8",
+    "src/state.js": "6f54201c7ba8569ce245dce85b0b3a180acc7c4e910078a155e094fd3fe7ae35",
+    "src/athlete.js": "b27097d83b58f5887eca57903eb485570e8da0fa53666638be7822cd9a7794fb",
+    "src/view.js": "f17497abb246530cea446640c0fb722bcd142a724965610ccb18978765454d80",
+    "references/revision.md": "9ed34e499545a5e61052a984ff59eaafc88856fca83fe03b295f5e1b7aa4435b",
+    "references/anchors.json": "769f4b26858b5e4a1474e8a6cee5b4d210778f7740fdc39c40acccd199c69cf4",
+    "references/directional.jpg": "274bfb77d479a3ad7d7628fb15c53908dd0e97cb45bd048cd5c21145323d3ea4",
+    "references/supernova.jpg": "a1e418f46c15aa8647dbc908182ee37d36ec0bc17a4af78fc63b6e594ccdb421",
+    "references/equipment.jpg": "8730f56b31c9ef7b8d778bad97abf39bfb4817bd2f41b13373b880ec30401206",
+    "references/handoff.jpg": "855a1e14507ec628b4edb5e74b51dc9cfb19464943de70412ae10ad421173fd3",
+    "references/intake-template.json": "f49b64151958cb34f065a40d096da2c870f6e6bce7a053200c525a073b1b0adf",
+    "references/art.json": "c97599db8b88c25b36595946f1373fb59457339f08157e1fac9b6e6d97e80ee8",
+    "references/brief.md": "3bd92d2437fb09d3a5853e66478d8c8842bd9df48bedd9090643e414a2228d12",
+    "references/dependencies.jpg": "aa4d52df36d45d4e4a6f0554e2be07156a02df34275cb5f4471cde3e1f47813c",
+    "references/turnaround.jpg": "002cbed5985946e026802812d4114bee506b3952a07984f92cda03ee09c31419",
+    "references/SHA256SUMS": "db8f5d60681047156537562294176b708cf6aa0787ea92dc4440e946aec8e3c0",
+    "control/motion.json": "de1b040fda829fc426c4e748331d504b4a7d6fe2f5c0e0fb0d4703814a4a6608",
+    "control/Targets.blend": "07378a1b2aa34cb9712a63420e1144453d910b6c08e050fe39ba142287eb9cce",
+    "control/Targets.glb": "37b547975707bf6abdf6387689b2c23f48ba097073a2bf757b1af1176a27a082",
+    "control/Supernova.glb": "9fae35ebd288e0c9d54567852048b9a4f93a315a010e951c9268b5d694eefbb6",
+    "control/Supernova.blend": "4e87e0403c7d0d9d60b584900b6985051c52777851fe11157c5b3ef9a2eb81d9",
+    "proof/exchange.json": "86ada24be4acf75cfa559cf0e6fd276d5531bc94f0fbc0722e30b35c52083e53",
+    "proof/regression.log": "c98f9bfa0480cd9cca5a776de1cb90cacd71c8edaa44cef9a3c587a883910852",
+    "proof/rig-first.log": "09f09741e9d9d62c3e78409c83e00b2aee90fda5b067c4687f75d6d219ed9a85",
+    "proof/model-r2.log": "f89fa67c749dbbcc1f502cff2fc661d5205e8f376c52af876d1638c7df87ce8c",
+    "proof/state.json": "47f299169d9d5221585961f44b98fb627ef0ca32df569cb19a860b9086748b43",
+    "proof/baseline.sha256": "bbaa19af8f47f0ea7b34963c8340eca4f34bf18c8e9752f54fa1a91f3aeaf0d9",
+    "proof/sustained-active.log": "6eff55bb0041a4abd490e9785ee7629c4f1a40fbf1fdd38cf9357960bb99dd98",
+    "proof/rig-hash.txt": "7d2b28149485fcae7e2a03bd9ac94cf5fbcc0e260a2b7612a9420d55042b41e2",
+    "proof/skin-hash.txt": "a070b6b77fb5f917430912942f634ba813d5f7842a546e218568c46640acea5a",
+    "proof/kinematics.json": "40465438897718f1ea2c42564627efbb7d2faf7776960a96fc39b74a21ef7b1c",
+    "proof/rig.log": "e4ba5fcae9f641cfe56e0248b21702a5a2958b26f0dc2b68880fe70f876e4054",
+    "proof/mesh.json": "75a9feeaba133bda5262b20cdfd951322fd34b468af40acc2aa74b421523d93c",
+    "proof/skin.json": "ee63ae4799c9b3d6b74094ea94f67c3ac54e492dbc07ec927e24602686b2ce0e",
+    "proof/rebuild.log": "fbb419b501841b84a64113aa6999a728139f0daa08ccc7105178d8b0fc6e03d6",
+    "proof/blender.json": "238b7deb0b1016c211e2bf120d9da12a70161da78a535b24b4c8c6eef278b1c1",
+    "proof/Movement.mp4": "91cdb5d4bde08947111dfd1f8ddd67e681b688e80d186451f5dd7bfec13f476f",
+    "proof/visual-review.md": "f2cdac7930de7ae21129157cfaebed75a69842438656d0c0e172720a1f1125ba",
+    "proof/reach-failure.log": "9c859f705d752dc80ac774032773cc3c8845f71457f3b16a068a14353462b2ed",
+    "proof/preservation.log": "249d24404859ba2d9f5f6d8ca74e63fbb1579c39f5ed9093d0329d758f241f2e",
+    "proof/inputs.json": "4d0301c5f8b09240cb71fe7aadab9d68dc67b6247039d5799e7bd872bdbe40ec",
+    "proof/model.log": "133bfa6ce995abe0d2f50aad7c33c5fbf50bf60d87974e2172de4fd0847323ca",
+    "proof/faults.json": "fa8af17e3c2102ac71e9a35466f8c697598bfdb8d2df10471d245ce835bbf78c",
+    "proof/repeat.log": "5e1e60c40ed7f423165418048b6abeb14e69515b68c19a6a5272cc0b5b9358de",
+    "proof/video.json": "e27a8a766c3c63ad4b5e1a216065a0c476cc2e3bf7b80ab7c351c7fe2ff04203",
+    "proof/record.log": "4ef6cfc2c123df8af760173ae2122750ec83bac53d84786eec157b86c88c646d",
+    "proof/initial-browser.json": "927b4eea6e683a1c5eafdfe7d087ffc2117c49fa6ba46f56a93288b90d77d9cd",
+    "proof/npm-metadata.diff": "ca9eb8bdc607fc063db8ed8e765adc7abce533897d01480c9b764690013fa1ec",
+    "proof/run-1280-901.json": "9b00c37d931ebf4b123e1594c884e5f70cd1eb04f57f965531c7a41a3b085e7a",
+    "proof/browser.json": "95ebeaa9ffec4a43245ec11f8c6b5d4ab11c3f31d6c09d5f54615f99267b20f7",
+    "proof/bench-first.log": "ab1d91a53ba7d7fb3cae2374ddb57f6e0dab9c4f0563b7d6c7c639871eaf416f",
+    "tools/probe.mjs": "a186d13bb5c99fad6d71efbdc23d1432a01d11dfa274c0f17e5b9f141c5f55be",
+    "tools/model.sh": "1fd14e698513e1e528b935fa12d8560e69e04497f531b613f35bb2ff61bb18ac",
+    "tools/skin.mjs": "b0a3a89be9ecd7c468d92a95c5ca186684faff2391da19022b0a17c4fa41897a",
+    "tools/bench-wall.mjs": "57bea80d516e225bcfb349aca381c2cecac041b194d47f23611b082129051365",
+    "tools/browser.mjs": "8525471361759ac4be0928fca7854a59579cca6de0e9bb04351706186ef18656",
+    "tools/faults.mjs": "da309ddda81ab4061b8d3e5f72b383822c20312c16fc3eb0d0e2365c54fa823d",
+    "tools/controls.mjs": "18c104dd3868a072207f37f1d1380aa89f58e79a3246c5ef5462bfb8861d34ab",
+    "tools/ledger.py": "4011772ddeaf730e25bbf70564550732766f5a9e5c8bb2425309f31b8212573b",
+    "tools/live.mjs": "1430bfe9a7b57fd79f58d9af70820bdf291400440308a4b7ad3111e7fed0ce52",
+    "tools/blender.py": "6a2e847882ef02760ba70db1e5fc702ca0f13fc0ccb7cafa571797174928a9c8",
+    "tools/exchange.mjs": "e97552cfd518716c2d7938c60dd755ec30c3b4b6771678c00365e3553414be77",
+    "tools/check.mjs": "351f55cfddc1e0abd3ec3bb925751b6f6ab141356adfa411e0bf1d3faf285a99",
+    "tools/record.mjs": "20ed00f3dfb5377ef621dcb225e50a756f2e3808c3eb5963eb49535a9be506f3",
+    "tools/bench.mjs": "9e237c57b02fa20628e009a37c0535155a4e02c80587ceaf0107595bff9151bb",
+    "tools/build.mjs": "154c5d5e2c8f4ee188404610b24940be356464356c7ecccadf0697a410768d89",
+    "tools/supernova.py": "ebde9a1ce654bd0a5500a4f6b385d228d42fd95b318177565af55387360d4b2c",
+    "tools/verify-local.sh": "7f1036d127685f80709a190c87d64770f84f9b92e4d19d918be54f74fab3dc77",
+    "tools/audit.mjs": "9df6d89aefc3685d25733212ab40db7c1240f239f748bbd77b6b4d8ed69ee19a",
+    "tools/panel.py": "cc8b091028bd808fbac35d4cca0fda73ca7b6adf1d4d4426c0f246c312216ee8",
+    "tools/validate-rider.mjs": "3a6425aa465b062a0bd1b94a761d6aa2f02ac94735ccb4a310817559238e5b45",
+    "tools/receipt.mjs": "e139a1021ff2b27a52124ab80ff909caa34788822d2c511a82a511ab90c9f246",
+    "tools/rig.sh": "37900abd808782c1482da7ddb5e3b90cb8fda90b3b0bc7e86f9be08249e46b07",
+    "ALPINE.html": "a6fb1d2e856a760c7b5f258baf0560020d54ac826dce8e3a62f42ec5c1e15584",
+    "package.json": "0083eff27e95039a5074df11d300fa71fb8aa3998c49a5ccbaf563590cf3fdc7",
+    "package-lock.json": "b504ed327cd14b9d640d0a3492b3f6d9cba064f4a7e2bf060900bf7567ef5fcf",
+    "representations.json": "330cbb826f040033c1a234db8502af6fdf4995e810422c19795af90e2b1e37d2",
+    "RECOVERY.md": "0fcab0b1e95ea50ccbd9d9a047143ca60dedc0934334ddecb1a2f43693ea0d01",
+    "README.md": "380de549fa3766aeab61df7f6e91a9e50af167eaa0699e7dda99c87043170339",
+    "REPORT.md": "ae60265a0119311a2c2e35147e4767584d19430a05470c0ad18a017d1d3fcdfb",
+    "BLACKBOX.json": "0ec554e5136cd6fc68585ab4d8f76a6383c322ef5739533f8d9bd6b91f723f19",
+    "THREE-LICENSE.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+  }
+}

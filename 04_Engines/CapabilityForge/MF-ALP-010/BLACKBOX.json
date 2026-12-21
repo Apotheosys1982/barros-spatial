@@ -1,0 +1,86 @@
+{
+  "order": "MF-ALP-010",
+  "scope": "Local PoseAtlas review",
+  "runtime": "2289e7137962ebb111bd735243ca4823b1691c876d1e26102c5af40023781342",
+  "previousWeddle": "4b6f6fb8766f209daf460b37020793e75fa78ed340857e7ecd27e31de2c63497",
+  "distinctPoses": 13,
+  "newJobs": 12,
+  "studio": {
+    "provider": "Tripo Studio MCP",
+    "method": "Signed-in Studio balance before and after the batch. Per-job price estimated from previous work.",
+    "before": 2340,
+    "after": 1500,
+    "estimatedEach": 70,
+    "tasks": 12,
+    "observedTotal": 840,
+    "purchases": 0,
+    "repeatGenerations": 0,
+    "reused": "P06"
+  },
+  "video": {
+    "Recovery": [
+      {
+        "codec_name": "h264",
+        "width": 800,
+        "height": 800,
+        "duration": "8.000000",
+        "nb_frames": "240",
+        "side_data_list": [
+          {}
+        ]
+      }
+    ],
+    "Right-Wrist": [
+      {
+        "codec_name": "h264",
+        "width": 720,
+        "height": 1080,
+        "duration": "8.000000",
+        "nb_frames": "240",
+        "side_data_list": [
+          {}
+        ]
+      }
+    ],
+    "PoseAtlas": [
+      {
+        "codec_name": "h264",
+        "width": 1152,
+        "height": 864,
+        "duration": "49.466667",
+        "nb_frames": "1484",
+        "side_data_list": [
+          {}
+        ]
+      },
+      {
+        "codec_name": "aac",
+        "duration": "49.466000",
+        "nb_frames": "2320"
+      }
+    ],
+    "PoseAtlas-Phone": [
+      {
+        "codec_name": "h264",
+        "width": 800,
+        "height": 600,
+        "duration": "49.466667",
+        "nb_frames": "1484",
+        "side_data_list": [
+          {}
+        ]
+      },
+      {
+        "codec_name": "aac",
+        "duration": "49.466000",
+        "nb_frames": "2320"
+      }
+    ]
+  },
+  "connectedMeshes": 13,
+  "verifiedReplayTicks": 3933,
+  "turnTests": 15,
+  "gates": 15,
+  "artisticAcceptance": "Pending John",
+  "limitations": "See README. Switches are visible. No sustained frame rate qualification."
+}

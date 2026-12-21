@@ -1,0 +1,327 @@
+{
+  "result": "pass",
+  "archive": {
+    "file": "RenderForge-Solstice.zip",
+    "sha256": "b3730efeb8461abf4abf4930683a30307aa25e067d5a949f678a2f5c6554027c",
+    "bytes": 57025699,
+    "entries": 222,
+    "modifiedLocal": "2026-12-18T01:45:15-08:00"
+  },
+  "environment": {
+    "os": "macOS 26.5.2 arm64",
+    "node": "22.22.3",
+    "npm": "10.9.8",
+    "compiler": "Apple clang 21.0.0",
+    "chrome": "159.0.8154.108"
+  },
+  "isolation": {
+    "source": "Only the named ZIP was extracted into a fresh mktemp directory. No prebuilt HTML, build cache, installed dependencies or other releases were used as source.",
+    "setup": [
+      "shasum -a 256 RenderForge-Solstice.zip",
+      "scratch=$(mktemp -d)",
+      "unzip -q RenderForge-Solstice.zip -d \"$scratch\"",
+      "cd \"$scratch\""
+    ],
+    "finalDiskKiB": 260432,
+    "scratchRemoved": true
+  },
+  "install": {
+    "command": "npm ci --offline --ignore-scripts --no-audit --no-fund",
+    "exitCode": 0,
+    "wallSeconds": 1.217,
+    "packagesInstalled": 8
+  },
+  "originalIR": {
+    "file": "scenes/solstice.json",
+    "sha256": "8e21cc7c7e3884bf14fd15cc01767e54dec498658c7782f5617d45006e2da6cc"
+  },
+  "cold": {
+    "command": "RF_THREADS=4 node compile.js",
+    "exitCode": 0,
+    "id": "Solstice",
+    "sha256": "82cf3cf8f4b94f33207400ab1efcdaf9cef374172c1f17d687b84b984da029b6",
+    "file": "Solstice.html",
+    "bytes": 35135316,
+    "params": {
+      "length": 9,
+      "terrace": 1.93,
+      "windowWidth": 2.2,
+      "frame": "iron",
+      "sofaOffset": 0
+    },
+    "area": 50.4,
+    "grove": "hybrid",
+    "stages": 26,
+    "hits": 0,
+    "recomputed": [
+      "mesh-house",
+      "mesh-rooms",
+      "mesh-garden",
+      "diffuse-oak",
+      "diffuse-walnut",
+      "diffuse-plaster",
+      "diffuse-travertine",
+      "diffuse-tile",
+      "diffuse-clay",
+      "diffuse-bronze",
+      "diffuse-iron",
+      "diffuse-boucle",
+      "diffuse-linen",
+      "diffuse-cedar",
+      "diffuse-cane",
+      "diffuse-gravel",
+      "diffuse-rock",
+      "diffuse-bark",
+      "diffuse-meadow",
+      "native-code",
+      "export-closed",
+      "GI-closed",
+      "export-open",
+      "GI-open",
+      "material-recipes",
+      "distribution"
+    ],
+    "fields": [
+      {
+        "stage": "GI-closed",
+        "hash": "4f71f6c457a26d7418bbdc66c0b619dd89db9948e8f6342454c02074899f227f",
+        "ms": 202210.03
+      },
+      {
+        "stage": "GI-open",
+        "hash": "7e7f5d9ca879afb3807190cb7c91aedc9514ccbdbf33641139fe3694aa8fdd2f",
+        "ms": 66514.21
+      }
+    ],
+    "compileMs": 275005.678,
+    "samples": {
+      "closed": 128,
+      "open": 48
+    },
+    "mtimeMs": 1797587425523.1345,
+    "startUTC": "2026-12-18T09:45:50Z",
+    "wallSeconds": 275.17,
+    "hashCommand": "shasum -a 256 Solstice.html",
+    "expectedSha256": "82cf3cf8f4b94f33207400ab1efcdaf9cef374172c1f17d687b84b984da029b6",
+    "exactMatch": true,
+    "smoke": {
+      "command": "node tests/smoke.js Solstice.html",
+      "exitCode": 0,
+      "result": "pass",
+      "wallSeconds": 2.642,
+      "sha256": "82cf3cf8f4b94f33207400ab1efcdaf9cef374172c1f17d687b84b984da029b6",
+      "chrome": "159.0.8154.108",
+      "offline": true,
+      "routeChecks": 391,
+      "routeCollisions": [],
+      "webglErrorsByPose": {
+        "street": 0,
+        "living": 0,
+        "kitchen": 0,
+        "bedroom": 0,
+        "bath": 0,
+        "porch": 0,
+        "east": 0,
+        "rear": 0,
+        "detail": 0,
+        "garden": 0
+      },
+      "params": {
+        "length": 9,
+        "terrace": 1.93,
+        "windowWidth": 2.2,
+        "frame": "iron",
+        "sofaOffset": 0
+      },
+      "measuredOpeningM": 2.2,
+      "barrier": false,
+      "shellMinX": -4.502999782562256,
+      "mirrors": 1,
+      "probes": [
+        {
+          "invalid": 15,
+          "blocked": 4388,
+          "filtered": 40312,
+          "nonfinite": 0,
+          "edges": 4197,
+          "repaired": 12,
+          "unresolved": 3
+        },
+        {
+          "invalid": 15,
+          "blocked": 4570,
+          "filtered": 40130,
+          "nonfinite": 0,
+          "edges": 4260,
+          "repaired": 12,
+          "unresolved": 3
+        }
+      ],
+      "hdrWidth": 960,
+      "assemblies": 15
+    }
+  },
+  "warm": {
+    "command": "RF_THREADS=4 node compile.js",
+    "exitCode": 0,
+    "id": "Solstice",
+    "sha256": "82cf3cf8f4b94f33207400ab1efcdaf9cef374172c1f17d687b84b984da029b6",
+    "file": "Solstice.html",
+    "bytes": 35135316,
+    "params": {
+      "length": 9,
+      "terrace": 1.93,
+      "windowWidth": 2.2,
+      "frame": "iron",
+      "sofaOffset": 0
+    },
+    "area": 50.4,
+    "grove": "hybrid",
+    "stages": 26,
+    "hits": 26,
+    "recomputed": [],
+    "fields": [
+      {
+        "stage": "GI-closed",
+        "hash": "4f71f6c457a26d7418bbdc66c0b619dd89db9948e8f6342454c02074899f227f",
+        "ms": 1.89
+      },
+      {
+        "stage": "GI-open",
+        "hash": "7e7f5d9ca879afb3807190cb7c91aedc9514ccbdbf33641139fe3694aa8fdd2f",
+        "ms": 0.94
+      }
+    ],
+    "compileMs": 396.278,
+    "samples": {
+      "closed": 128,
+      "open": 48
+    },
+    "mtimeMs": 1797587425523.1345,
+    "unchangedSha256": true,
+    "unchangedMtime": true,
+    "allStagesReused": true
+  },
+  "variant": {
+    "command": "RF_THREADS=4 node compile.js scenes/custom.json --preview",
+    "exitCode": 0,
+    "id": "Sienna-EYgQDP744t",
+    "sha256": "3f749341d4de32ca9a8dd74d4ac2ea3f27be717afca1d5e3d8dcf304135609c2",
+    "file": "Sienna-EYgQDP744t-preview.html",
+    "bytes": 35212960,
+    "params": {
+      "length": 9.25,
+      "terrace": 1.93,
+      "windowWidth": 1.95,
+      "frame": "iron",
+      "sofaOffset": 0
+    },
+    "area": 51.8,
+    "grove": "mesh",
+    "stages": 26,
+    "hits": 19,
+    "recomputed": [
+      "mesh-house",
+      "mesh-rooms",
+      "export-closed",
+      "GI-closed",
+      "export-open",
+      "GI-open",
+      "distribution"
+    ],
+    "fields": [
+      {
+        "stage": "GI-closed",
+        "hash": "3fca0ee5fc14a48c6f3beb4ad618b042d7ec512875431f7e6202df23a96d4349",
+        "ms": 2689.34
+      },
+      {
+        "stage": "GI-open",
+        "hash": "212ed5dcf176d6fc466b811b167e26392b5c3079de66736f7a96c645fba4db7e",
+        "ms": 2707.76
+      }
+    ],
+    "compileMs": 7426.931,
+    "samples": {
+      "closed": 2,
+      "open": 2
+    },
+    "mtimeMs": 1797587446591.7205,
+    "irFile": "scenes/custom.json",
+    "irSha256": "fdf85327252e5ffec312aa01cccb4264d8159495868b8074581fb22a01dc3aae",
+    "editCommand": "node --input-type=module -e '\nimport fs from \"node:fs\"\nconst scene=JSON.parse(fs.readFileSync(\"scenes/solstice.json\"))\nscene.id=\"Sienna-EYgQDP744t\"\nscene.params.windowWidth=1.95\nscene.params.length=9.25\nscene.resources.grove=\"mesh\"\nfs.writeFileSync(\"scenes/custom.json\",JSON.stringify(scene,null,2)+\"\\n\",{flag:\"wx\"})\n'",
+    "changes": {
+      "id": "Sienna-EYgQDP744t",
+      "params.length": 9.25,
+      "params.windowWidth": 1.95,
+      "resources.grove": "mesh"
+    },
+    "hashCommand": "shasum -a 256 Sienna-EYgQDP744t-preview.html",
+    "smoke": {
+      "command": "node tests/smoke.js Sienna-EYgQDP744t-preview.html",
+      "exitCode": 0,
+      "result": "pass",
+      "wallSeconds": 3.388,
+      "sha256": "3f749341d4de32ca9a8dd74d4ac2ea3f27be717afca1d5e3d8dcf304135609c2",
+      "chrome": "159.0.8154.108",
+      "offline": true,
+      "routeChecks": 391,
+      "routeCollisions": [],
+      "webglErrorsByPose": {
+        "street": 0,
+        "living": 0,
+        "kitchen": 0,
+        "bedroom": 0,
+        "bath": 0,
+        "porch": 0,
+        "east": 0,
+        "rear": 0,
+        "detail": 0,
+        "garden": 0
+      },
+      "params": {
+        "length": 9.25,
+        "terrace": 1.93,
+        "windowWidth": 1.95,
+        "frame": "iron",
+        "sofaOffset": 0
+      },
+      "measuredOpeningM": 1.9500000000000002,
+      "barrier": false,
+      "shellMinX": -4.752999782562256,
+      "mirrors": 1,
+      "probes": [
+        {
+          "invalid": 15,
+          "blocked": 4179,
+          "filtered": 40519,
+          "nonfinite": 0,
+          "edges": 8971,
+          "repaired": 13,
+          "unresolved": 2
+        },
+        {
+          "invalid": 15,
+          "blocked": 4263,
+          "filtered": 40435,
+          "nonfinite": 0,
+          "edges": 9065,
+          "repaired": 13,
+          "unresolved": 2
+        }
+      ],
+      "hdrWidth": 960,
+      "assemblies": 15
+    }
+  },
+  "finalVerification": {
+    "command": "shasum -a 256 -c proof/freeze.sha",
+    "result": "Solstice.html: OK",
+    "archiveSha256Rechecked": true
+  },
+  "blockers": [],
+  "notes": [
+    "Offline installation requires a populated npm cache. Compilation times come from each build log. Smoke durations are wall times.",
+    "Both offline smoke tests passed with zero nonfinite probes. Probe diagnostics reported three unresolved entries in each full field and two in each preview field. The smoke test does not require zero unresolved entries."
+  ]
+}

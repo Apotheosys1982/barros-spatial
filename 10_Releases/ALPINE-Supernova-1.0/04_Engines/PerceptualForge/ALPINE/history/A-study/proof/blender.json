@@ -1,0 +1,8 @@
+{
+  "blender": "4.5.18 LTS",
+  "targets": 24,
+  "keys": 481,
+  "peakPositionErrorM": 1.1975055614722979e-06,
+  "meshes": 0,
+  "status": "Control motion only. No model, image or skin."
+}

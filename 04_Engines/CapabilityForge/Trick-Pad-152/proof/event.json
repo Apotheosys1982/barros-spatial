@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-21T03:51:21.711875+00:00",
+  "work_order_id": "ALPINE-PAD-152",
+  "operation": "ALPINE 1.5.2 mobile trick pad",
+  "method": "Simulate repeated commands and replay seeks, then use Chromium touch events on desktop resources and Netlify",
+  "input_references": [
+    "00_MissionControl/Approvals/ALPINE-Netlify-standing.md",
+    "04_Engines/CapabilityForge/Trick-Pad-152/brief.md"
+  ],
+  "artifacts": [
+    "09_Verification/receipts/ALPINE-PAD-152.json",
+    "04_Engines/CapabilityForge/Trick-Pad-152/brief.md",
+    "04_Engines/CapabilityForge/Trick-Pad-152/README.md",
+    "04_Engines/CapabilityForge/Trick-Pad-152/web/index.html",
+    "04_Engines/CapabilityForge/Trick-Pad-152/web/alpine-3fbe6c72e1d7.js",
+    "04_Engines/CapabilityForge/Trick-Pad-152/proof/deploy.json",
+    "04_Engines/CapabilityForge/Trick-Pad-152/proof/regression.json",
+    "04_Engines/CapabilityForge/Trick-Pad-152/proof/live-touch.json",
+    "04_Engines/CapabilityForge/Trick-Pad-152/proof/app-touch.json",
+    "04_Engines/CapabilityForge/Trick-Pad-152/proof/pad-trials.json",
+    "04_Engines/CapabilityForge/Trick-Pad-152/proof/overlap.json",
+    "04_Engines/CapabilityForge/Trick-Pad-152/proof/live-chain.jpg"
+  ],
+  "observed_results": [
+    "16 combined trajectories matched isolated angles. 103 older replay frames matched.",
+    "14 first-step contacts, 28 air presses, 1710 approaches and 1854 replay seeks",
+    "Six expert films and four archive imports. Steering, tuck, taps and holds passed on live site.",
+    "Published 6b28a21df074ee6249456387"
+  ],
+  "errors": [
+    "1.5.1 accelerated active rotations and serialized the spin and flip."
+  ],
+  "corrective_actions": [
+    "Give yaw, pitch and grip independent fixed-duration curves. Filter thumb jitter. Preserve legacy playback."
+  ],
+  "next_authorized_action": "Collect physical-device feedback.",
+  "execution_environment": "Apple Silicon, Chrome 844 × 390 touch emulation on Netlify and offline",
+  "verification_status": "passed"
+}

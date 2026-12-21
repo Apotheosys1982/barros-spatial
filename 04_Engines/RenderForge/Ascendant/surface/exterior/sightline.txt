@@ -1,0 +1,1 @@
+{ verts: 165734, faces: 162252, degenerate: 0, samples: 225 }

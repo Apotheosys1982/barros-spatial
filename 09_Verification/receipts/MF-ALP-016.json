@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-20T21:57:06.562051+00:00",
+  "work_order_id": "MF-ALP-016",
+  "operation": "ALPINE 1.2.2 replay toolbar gestures",
+  "method": "Chrome replay touch, mouse and keyboard tests on local build, desktop resources and Netlify",
+  "input_references": [
+    "04_Engines/CapabilityForge/MF-ALP-015/README.md"
+  ],
+  "artifacts": [
+    "04_Engines/CapabilityForge/MF-ALP-016/README.md",
+    "04_Engines/CapabilityForge/MF-ALP-016/web/index.html",
+    "04_Engines/CapabilityForge/MF-ALP-016/proof/web.json",
+    "04_Engines/CapabilityForge/MF-ALP-016/proof/app.json",
+    "04_Engines/CapabilityForge/MF-ALP-016/proof/live.json",
+    "04_Engines/CapabilityForge/MF-ALP-016/proof/deploy.json"
+  ],
+  "observed_results": [
+    "12 replay checkpoints and gameplay check per target",
+    "Toolbars left the viewport and returned with replay state intact",
+    "Published 6b284f1b7f366e0388983658"
+  ],
+  "errors": [],
+  "corrective_actions": [],
+  "next_authorized_action": "Retain previous build and await operator feedback.",
+  "environment": "macOS Apple Silicon, headless Chrome and Playwright touch emulation",
+  "status": "passed",
+  "work_order_revision": "1.2.2",
+  "checks": [
+    "Static release checks and browser tests only",
+    "No artistic or sustained final-build FPS certification"
+  ]
+}

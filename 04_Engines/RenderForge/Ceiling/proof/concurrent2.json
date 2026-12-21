@@ -1,0 +1,41 @@
+{
+  "cold": {
+    "ms": 16678.481832999998,
+    "miss": [
+      "mesh-house",
+      "mesh-rooms",
+      "mesh-garden",
+      "diffuse-oak",
+      "diffuse-walnut",
+      "diffuse-plaster",
+      "diffuse-travertine",
+      "diffuse-tile",
+      "diffuse-clay",
+      "diffuse-bronze",
+      "diffuse-iron",
+      "diffuse-boucle",
+      "diffuse-linen",
+      "diffuse-cedar",
+      "diffuse-cane",
+      "diffuse-gravel",
+      "diffuse-rock",
+      "diffuse-bark",
+      "diffuse-meadow",
+      "native-code",
+      "export-closed",
+      "GI-closed",
+      "export-open",
+      "GI-open",
+      "material-recipes",
+      "distribution"
+    ],
+    "output": "556b08e7ec09253e49ec07edd0779db5a4ee7a1aaac8a7db7cf14361ccd14404"
+  },
+  "warm": {
+    "ms": 1666.9927080000016,
+    "miss": [
+      "distribution"
+    ],
+    "output": "425d794a658be902d24d3a6bd9490960603ce06cc6be15622f042b38c257e943"
+  }
+}

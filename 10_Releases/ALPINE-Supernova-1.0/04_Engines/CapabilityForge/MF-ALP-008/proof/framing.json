@@ -1,0 +1,185 @@
+{
+  "check": "High-contrast border clearance at 900 × 720. Does not check anatomy.",
+  "bounds": [
+    {
+      "method": "base",
+      "angle": "hero",
+      "l": 191,
+      "t": 154,
+      "r": 662,
+      "b": 677,
+      "n": 98467
+    },
+    {
+      "method": "base",
+      "angle": "rear",
+      "l": 227,
+      "t": 160,
+      "r": 714,
+      "b": 672,
+      "n": 90117
+    },
+    {
+      "method": "base",
+      "angle": "toe",
+      "l": 177,
+      "t": 152,
+      "r": 717,
+      "b": 631,
+      "n": 94046
+    },
+    {
+      "method": "base",
+      "angle": "tail",
+      "l": 338,
+      "t": 158,
+      "r": 587,
+      "b": 714,
+      "n": 83445
+    },
+    {
+      "method": "volume",
+      "angle": "hero",
+      "l": 191,
+      "t": 154,
+      "r": 662,
+      "b": 677,
+      "n": 100804
+    },
+    {
+      "method": "volume",
+      "angle": "rear",
+      "l": 227,
+      "t": 160,
+      "r": 737,
+      "b": 672,
+      "n": 93749
+    },
+    {
+      "method": "volume",
+      "angle": "toe",
+      "l": 158,
+      "t": 152,
+      "r": 717,
+      "b": 631,
+      "n": 97644
+    },
+    {
+      "method": "volume",
+      "angle": "tail",
+      "l": 343,
+      "t": 158,
+      "r": 587,
+      "b": 714,
+      "n": 77584
+    },
+    {
+      "method": "hold",
+      "angle": "hero",
+      "l": 191,
+      "t": 154,
+      "r": 662,
+      "b": 677,
+      "n": 100815
+    },
+    {
+      "method": "hold",
+      "angle": "rear",
+      "l": 227,
+      "t": 160,
+      "r": 737,
+      "b": 672,
+      "n": 93744
+    },
+    {
+      "method": "hold",
+      "angle": "toe",
+      "l": 158,
+      "t": 152,
+      "r": 717,
+      "b": 631,
+      "n": 97680
+    },
+    {
+      "method": "hold",
+      "angle": "tail",
+      "l": 343,
+      "t": 158,
+      "r": 587,
+      "b": 714,
+      "n": 77631
+    },
+    {
+      "method": "triple",
+      "angle": "hero",
+      "l": 165,
+      "t": 165,
+      "r": 659,
+      "b": 634,
+      "n": 91274
+    },
+    {
+      "method": "triple",
+      "angle": "rear",
+      "l": 228,
+      "t": 168,
+      "r": 729,
+      "b": 636,
+      "n": 96448
+    },
+    {
+      "method": "triple",
+      "angle": "toe",
+      "l": 165,
+      "t": 165,
+      "r": 713,
+      "b": 591,
+      "n": 85592
+    },
+    {
+      "method": "triple",
+      "angle": "tail",
+      "l": 184,
+      "t": 166,
+      "r": 571,
+      "b": 680,
+      "n": 84828
+    },
+    {
+      "method": "pair",
+      "angle": "hero",
+      "l": 159,
+      "t": 125,
+      "r": 668,
+      "b": 657,
+      "n": 109659
+    },
+    {
+      "method": "pair",
+      "angle": "rear",
+      "l": 222,
+      "t": 133,
+      "r": 719,
+      "b": 649,
+      "n": 106223
+    },
+    {
+      "method": "pair",
+      "angle": "toe",
+      "l": 172,
+      "t": 124,
+      "r": 715,
+      "b": 612,
+      "n": 101976
+    },
+    {
+      "method": "pair",
+      "angle": "tail",
+      "l": 141,
+      "t": 128,
+      "r": 589,
+      "b": 701,
+      "n": 102818
+    }
+  ]
+}

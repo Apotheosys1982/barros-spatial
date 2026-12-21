@@ -1,0 +1,14 @@
+{
+  "stride": 67,
+  "surfaceTexels": 282,
+  "samplesPerTexel": 768,
+  "replay": "bit-identical for selected texels",
+  "meanLinearYByDiffuseOrder0to5": [
+    0.0095179201,
+    0.0252056537,
+    0.0034807157,
+    0.0009113318,
+    0.0004137882,
+    3.44233e-05
+  ]
+}

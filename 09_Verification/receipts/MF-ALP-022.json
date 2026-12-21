@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-20T23:21:16.147902+00:00",
+  "work_order_id": "MF-ALP-022",
+  "operation": "ALPINE 1.3.1 Board contact",
+  "method": "Matched skinned board samples against rendered triangles, replay tests, offline desktop resources and Netlify browser checks",
+  "input_references": [
+    "04_Engines/CapabilityForge/MF-ALP-021/README.md"
+  ],
+  "artifacts": [
+    "04_Engines/CapabilityForge/MF-ALP-022/README.md",
+    "04_Engines/CapabilityForge/MF-ALP-022/web/index.html",
+    "04_Engines/CapabilityForge/MF-ALP-022/lab/src/contact.js",
+    "04_Engines/CapabilityForge/MF-ALP-022/proof/comparison.jpg",
+    "04_Engines/CapabilityForge/MF-ALP-022/proof/contact.json",
+    "04_Engines/CapabilityForge/MF-ALP-022/proof/ramps.json",
+    "04_Engines/CapabilityForge/MF-ALP-022/proof/after.json",
+    "04_Engines/CapabilityForge/MF-ALP-022/proof/app.json",
+    "04_Engines/CapabilityForge/MF-ALP-022/proof/live.json",
+    "04_Engines/CapabilityForge/MF-ALP-022/proof/deploy.json",
+    "04_Engines/CapabilityForge/MF-ALP-022/proof/live.sha256"
+  ],
+  "observed_results": [
+    "366 matched states per build including 86 ramp approaches per representation",
+    "Rear running surface maximum positive clearance in three reconstructed male Powder tuck cases fell from 11 mm to 2 mm",
+    "344 matched jump trials passed",
+    "Desktop resources matched the web release",
+    "Published 6b2862bc079594fb9b562f07"
+  ],
+  "errors": [
+    "The original slope estimate missed bank and deck curvature. The initial correction still left gaps along sharp ramp crests."
+  ],
+  "corrective_actions": [
+    "Sample rendered snow triangles and adjust loaded shape and pivot. Round the visible lip and verify every ramp approach."
+  ],
+  "next_authorized_action": "Retain previous build and await operator feedback.",
+  "environment": "macOS Apple Silicon, headless Chrome and Playwright touch emulation",
+  "status": "passed",
+  "work_order_revision": "1.3.1",
+  "checks": [
+    "Sampled geometry and Chrome checks. No physical iPhone test",
+    "No artistic or sustained final-build FPS certification"
+  ]
+}

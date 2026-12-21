@@ -1,0 +1,95 @@
+{
+  "sha256": "6401f8706ca7e6c0c253c351ed7c10104cc53f67e92008efb36aa2d04df57fbe",
+  "checks": [
+    {
+      "name": "Rabbit enters a linked burrow and appears at a physical perimeter exit",
+      "data": {
+        "start": [
+          -8,
+          -0.6012516127660563,
+          12.4
+        ],
+        "end": [
+          -35,
+          -1.1437463595948292,
+          -31.6
+        ],
+        "population": 21
+      }
+    },
+    {
+      "name": "The rabbit catch occurs during a real hunter swipe, with confetti and respawn",
+      "data": {
+        "species": "rabbit",
+        "caught": 1,
+        "hunted": 5,
+        "escapeTime": 3.699899999999993,
+        "grace": 2.2,
+        "transit": null,
+        "message": "Back in the wild",
+        "refuge": null,
+        "kind": null,
+        "action": null,
+        "nearest": {
+          "label": "Rabbit burrow",
+          "position": [
+            -8,
+            -0.6012516127660563,
+            12.4
+          ],
+          "distance": 45
+        },
+        "hunters": [
+          {
+            "name": "Ash",
+            "target": "bird-3",
+            "striking": false,
+            "swipe": 0,
+            "position": [
+              -4.743397716665261,
+              0,
+              5.901343939955168
+            ]
+          },
+          {
+            "name": "Rusty",
+            "target": "bird-10",
+            "striking": false,
+            "swipe": 0,
+            "position": [
+              16.858224253983867,
+              -0.0718722620350121,
+              -13.878072247489149
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Squirrel reaches a nest from the trunk and descends with E",
+      "data": [
+        -39,
+        5.87455897249913,
+        13
+      ]
+    },
+    {
+      "name": "Squirrel climbs a perimeter tree under actual keyboard input",
+      "data": [
+        -39,
+        5.87455897249913,
+        13
+      ]
+    },
+    {
+      "name": "Bird can enter a raised nest and relaunch while two cats hunt below",
+      "data": [
+        -39.82,
+        4.3075589724991294,
+        14.1
+      ]
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

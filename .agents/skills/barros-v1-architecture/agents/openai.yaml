@@ -1,0 +1,4 @@
+interface:
+  display_name: "BARROS · SpatialArchitecture"
+  short_description: "Recover an ALPINE-style game or map a new BARROS production to"
+  default_prompt: "Use $barros-v1-architecture to review the current work and apply the verified SpatialArchitecture procedure."

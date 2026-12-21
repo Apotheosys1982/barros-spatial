@@ -1,0 +1,8 @@
+{
+  "sampledMeshes": 61,
+  "frames": 30,
+  "peakLocalVertexErrorM": {
+    "n2_": 0.023731142282485962,
+    "n127_": 0.07972546860074364
+  }
+}

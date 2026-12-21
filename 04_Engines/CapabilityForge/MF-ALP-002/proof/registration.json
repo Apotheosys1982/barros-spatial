@@ -1,0 +1,41 @@
+{
+  "entries": {
+    "meshforge.tripo.components": {
+      "engine": "MeshForge",
+      "version": "0.2.0",
+      "contract": "04_Engines/CapabilityForge/MF-ALP-002/knowledge/contract.md",
+      "entry": "04_Engines/CapabilityForge/MF-ALP-002/src/jobs.py",
+      "verification": "04_Engines/CapabilityForge/MF-ALP-002/src/acquisition.py",
+      "receipt": "04_Engines/CapabilityForge/MF-ALP-002/proof/credits.json",
+      "verified_scope": "H3.5 multi-view and seven isolated garment and equipment reconstructions. This specific paid order only."
+    },
+    "blenderforge.athlete.assembly": {
+      "engine": "BlenderForge",
+      "version": "0.2.0",
+      "contract": "04_Engines/CapabilityForge/MF-ALP-002/knowledge/contract.md",
+      "entry": "04_Engines/CapabilityForge/MF-ALP-002/src/assemble.py",
+      "verification": "04_Engines/CapabilityForge/MF-ALP-002/src/reopen.py",
+      "receipt": "04_Engines/CapabilityForge/MF-ALP-002/proof/reopen.json",
+      "verified_scope": "Editable Supernova fit, packed source maps and 481 frames. Retopology and artistic review remain open."
+    },
+    "capabilityforge.athlete.comparison": {
+      "engine": "CapabilityForge",
+      "version": "0.2.0",
+      "contract": "04_Engines/CapabilityForge/MF-ALP-002/knowledge/contract.md",
+      "entry": "04_Engines/CapabilityForge/MF-ALP-002/lab/ALPINE.html",
+      "verification": "04_Engines/CapabilityForge/MF-ALP-002/lab/tools/compare.mjs",
+      "receipt": "04_Engines/CapabilityForge/MF-ALP-002/lab/proof/comparison.json",
+      "verified_scope": "Four offline controls under the same state, pose, camera and light. No production promotion."
+    }
+  },
+  "skill": {
+    "name": "meshforge-athlete",
+    "version": "0.2.0",
+    "path": ".agents/skills/meshforge-athlete/SKILL.md",
+    "authored": true,
+    "registered": "repository-native",
+    "discoverable": false,
+    "invoked": false,
+    "evidence": "04_Engines/CapabilityForge/MF-ALP-002/proof/skill.txt"
+  }
+}

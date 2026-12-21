@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "asset": "Solace-house-01",
+  "selected": "A",
+  "candidates": {
+    "A": [
+      "art/concepts.png",
+      "row A"
+    ],
+    "B": [
+      "art/concepts.png",
+      "row B"
+    ],
+    "C": [
+      "art/concepts.png",
+      "row C"
+    ]
+  },
+  "reviews": {
+    "Creative": "art/decision.md",
+    "Reference": "reference/critique.md"
+  },
+  "gates": [
+    {
+      "status": "pass",
+      "brief": "art/concepts.txt",
+      "refinement": "art/refined.png",
+      "decision": "art/decision.md"
+    },
+    {
+      "status": "pass",
+      "front": "art/refined.png",
+      "side": "art/refined.png",
+      "threeQuarter": "art/refined.png",
+      "closeup": "art/refined.png",
+      "construction": "art/refined.png",
+      "specification": "art/spec.md"
+    },
+    {
+      "status": "pass",
+      "model": "src/house.js",
+      "meshCheck": "art/mesh.json",
+      "comparison": "art/comparison.md"
+    },
+    {
+      "status": "pass",
+      "texture": "maps/oak.png",
+      "channels": "src/materials.js",
+      "detailRender": "art/detail.jpg",
+      "assessment": "art/comparison.md"
+    },
+    {
+      "status": "pass",
+      "hero": "art/hero.jpg",
+      "alternate": "art/alternate.jpg",
+      "comparison": "art/comparison.md",
+      "qa": "art/qa.md",
+      "qaReviewer": "rooms9"
+    },
+    {
+      "status": "pending"
+    }
+  ]
+}

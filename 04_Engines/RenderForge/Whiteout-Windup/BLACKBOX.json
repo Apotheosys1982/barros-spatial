@@ -1,0 +1,190 @@
+{
+  "order": "RF-GAME-014D-Windup",
+  "prior": "Whiteout-Arc",
+  "files": {
+    "WHITEOUT.html": {
+      "sha256": "af8dfb65085d62c821b5ec1b348daecd2fadeb9b24f8cd65d738cc616b91c7db",
+      "bytes": 7630537
+    },
+    "WHITEOUT-source.zip": {
+      "sha256": "18d4f1e99f9ff5719e498155430a5d010af732adcdcec71d130f06bca7233e70",
+      "bytes": 75403655
+    },
+    "Throw.mp4": {
+      "sha256": "dea9962f21702a8ca95a3f124c180f17d7ed65098cbf458af4a10dc612c782f6",
+      "bytes": 9605953
+    },
+    "Motion.mp4": {
+      "sha256": "f467922d6ae656ecae01a396ee79e6787cbb0db7efaa33df03e815d8f46ae598",
+      "bytes": 7504740
+    },
+    "proof/windup.jpg": {
+      "sha256": "29448f8d5feba2e3b1f7a42fc130991e00d1943ab20470583dca50656675e5cd",
+      "bytes": 353173
+    },
+    "arc/take.js": {
+      "sha256": "1811bfa983ddeff6aa6149fda5a4574ba43ba80e6ee5f452a744417d5ef911c8",
+      "bytes": 2352
+    },
+    "arc/art.lock.json": {
+      "sha256": "3fa489a0ab743450812a096041211fd66eafdc521744f4012a0ef7f3ac773337",
+      "bytes": 5570
+    }
+  },
+  "desktop": {
+    "chrome": "159.0.8154.108",
+    "startup": 989,
+    "w": 960,
+    "h": 540,
+    "frames": 1092,
+    "mode": "win",
+    "repairs": 7,
+    "error": 0,
+    "lost": 0
+  },
+  "touch": {
+    "chrome": "159.0.8154.108",
+    "startup": 1023,
+    "w": 844,
+    "h": 390,
+    "frames": 1851,
+    "mode": "win",
+    "repairs": 7,
+    "error": 0,
+    "lost": 0
+  },
+  "motion": {
+    "fpsClock": 60,
+    "leftmost": 170.4856,
+    "highest": 172.9856,
+    "releaseGapHeights": 0.002095604347638414,
+    "free": 189,
+    "base": 200,
+    "keys": [
+      [
+        189,
+        "A",
+        0.45971875545036905,
+        0.016284638591863722
+      ],
+      [
+        190,
+        "A",
+        0.5626184293703689,
+        0.027497270480449813
+      ],
+      [
+        191,
+        "B",
+        0.6336857956464647,
+        0.012165873817310763
+      ],
+      [
+        192,
+        "B",
+        0.6961120158064645,
+        0.009828321402810836
+      ],
+      [
+        193,
+        "C",
+        0.7585915056163846,
+        0.00786654887649806
+      ],
+      [
+        194,
+        "C",
+        0.8258135705763847,
+        0.014048696117276528
+      ],
+      [
+        195,
+        "C",
+        0.9023863940546567,
+        0.021076493186789464
+      ],
+      [
+        196,
+        "C",
+        0.9995871466946572,
+        0.039985423362646155
+      ]
+    ]
+  },
+  "visibility": [
+    {
+      "width": 960,
+      "height": 540,
+      "offscreen": [
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182
+      ]
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "offscreen": [
+        176,
+        177,
+        178,
+        179,
+        180,
+        181
+      ]
+    },
+    {
+      "width": 1152,
+      "height": 540,
+      "offscreen": [
+        176,
+        177,
+        178,
+        179,
+        180,
+        181
+      ]
+    },
+    {
+      "width": 1280,
+      "height": 360,
+      "offscreen": [
+        176,
+        177,
+        178,
+        179,
+        180,
+        181
+      ]
+    }
+  ],
+  "comparison": {
+    "frame187ExposureDelta": 6.284306048494337e-06,
+    "unchangedPoseFrames": [
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200
+    ],
+    "release": 189,
+    "rest": 200,
+    "sameCarriedInterval": true
+  },
+  "clean": true,
+  "public": false,
+  "phoneHardwareTested": false
+}

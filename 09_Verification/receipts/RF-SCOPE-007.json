@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-18T01:13:13.360662+00:00",
+  "work_order_id": "RF-SCOPE-007",
+  "work_order_revision": "1.0.0",
+  "operation": "Zenith local integration, technical verification only",
+  "environment": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+  "method": "Independent art decisions, locked models, matched old and current cameras, movement, bake replay and clean build",
+  "input_references": [
+    "04_Engines/RenderForge/Meridian/authority.json",
+    "04_Engines/RenderForge/Zenith/scope.json"
+  ],
+  "artifacts": [
+    "04_Engines/RenderForge/Zenith/evidence/SHA256",
+    "04_Engines/RenderForge/Zenith/Review.html",
+    "04_Engines/RenderForge/Zenith/Aether.html",
+    "04_Engines/RenderForge/Zenith/REPORT.md",
+    "04_Engines/RenderForge/Zenith/evidence/reminder.txt",
+    "04_Engines/RenderForge/Zenith/Zenith-Source.zip",
+    "04_Engines/RenderForge/Zenith/Zenith-Review.zip",
+    "04_Engines/RenderForge/Zenith/Zenith-Offline.zip"
+  ],
+  "observed_results": [
+    "Existing Meridian sofa preserved and nine additional asset classes integrated",
+    "No operator approval. All ten environmental decisions pending.",
+    "8e10223097cecb56d965e11a5225b4cddfdd0a42349cc08beb1c6e81478efab3"
+  ],
+  "errors": [
+    "First studio review found several construction issues",
+    "Initial in-room highlights and console exposure needed review"
+  ],
+  "corrective_actions": [
+    "Reworked post hardware, leather straps, book stacks, pendant, fire and instrument controls",
+    "Adjusted linear highlight response, glass and instrument reflections, telescope camera and repeated checks"
+  ],
+  "status": "passed",
+  "checks": [
+    "Technical staging and local evidence only"
+  ],
+  "next_authorized_action": "Operator artistic review of all ten assets in context"
+}

@@ -1,0 +1,32 @@
+{
+  "bytes": 1760544,
+  "sha256": "fee411eda91498c288dc41e4331286f1a0201c6a8b6cd91abec73225360a4d9b",
+  "triangles": 18540,
+  "vertices": 14029,
+  "primitives": 1,
+  "skins": 0,
+  "extensions": [],
+  "materials": 1,
+  "maps": [
+    [
+      "image/png",
+      1087464,
+      [
+        1024,
+        1024
+      ]
+    ]
+  ],
+  "attributes": [
+    "POSITION",
+    "TEXCOORD_0",
+    "NORMAL"
+  ],
+  "channels": [
+    [
+      "baseColorTexture",
+      "roughnessFactor",
+      "metallicFactor"
+    ]
+  ]
+}

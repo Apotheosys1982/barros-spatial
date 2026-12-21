@@ -1,0 +1,36 @@
+{
+  "sha256": "de0ae56fe1abf372b2bffb1aadecc9e36ed77108b46f76915005dbe1d1065e91",
+  "shots": [
+    {
+      "name": "terrace-slide-inlet",
+      "file": "terrace-slide-inlet.png"
+    },
+    {
+      "name": "terrace-slide-grazing",
+      "file": "terrace-slide-grazing.png"
+    },
+    {
+      "name": "springboard-approach",
+      "file": "springboard-approach.png"
+    },
+    {
+      "name": "club-board-seam",
+      "file": "club-board-seam.png"
+    },
+    {
+      "name": "high-platform-seam",
+      "file": "high-platform-seam.png"
+    },
+    {
+      "name": "tower-slide-entrance",
+      "file": "tower-slide-entrance.png"
+    },
+    {
+      "name": "tower-sandbox-exit",
+      "file": "tower-sandbox-exit.png"
+    }
+  ],
+  "errors": [],
+  "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+  "passed": true
+}

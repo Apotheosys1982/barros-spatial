@@ -10,7 +10,7 @@ const args=process.argv.slice(2);
 const smoke=args.includes('--smoke');
 const directory=resolve(args.find(arg=>!arg.startsWith('--'))??'../../09_Verification/worldforge/latest');
 const artifact=resolve(process.env.WORLDSHELL_HTML??'dist/index.html');
-const requestedURL=pathToFileURL(artifact).href;
+const requestedURL=pathToFileURL(artifact).href+'?quickplay=1';
 const executablePath=process.env.WORLDSHELL_CHROME??'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 const viewport={width:1440,height:900};
 const chromeArgs=['--disable-software-rasterizer'];

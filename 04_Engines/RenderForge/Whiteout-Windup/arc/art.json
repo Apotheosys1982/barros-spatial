@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "asset": "whiteout-arc-1",
+  "selected": "B",
+  "candidates": {
+    "A": [
+      "study.png",
+      "left"
+    ],
+    "B": [
+      "study.png",
+      "center"
+    ],
+    "C": [
+      "study.png",
+      "right"
+    ]
+  },
+  "reviews": {
+    "flow_tone": "tone.md",
+    "flow_read": "read.md"
+  },
+  "gates": [
+    {
+      "status": "pass",
+      "brief": "brief.md",
+      "decision": "decision.md",
+      "refinement": "refined.png"
+    },
+    {
+      "status": "pass",
+      "specification": "spec.md",
+      "front": "study.png",
+      "side": "study.png",
+      "threeQuarter": "study.png",
+      "closeup": "refined.png",
+      "construction": "refined.png"
+    },
+    {
+      "status": "pass",
+      "model": "pose.js",
+      "meshCheck": "mesh.json",
+      "comparison": "review.md"
+    },
+    {
+      "status": "pass",
+      "texture": "arm.webp",
+      "detailRender": "leave.jpg",
+      "channels": "pose.js",
+      "assessment": "review.md"
+    },
+    {
+      "status": "pass",
+      "hero": "empty.jpg",
+      "alternate": "normal.jpg",
+      "comparison": "review.md",
+      "qa": "qa.md",
+      "qaReviewer": "flow_qa"
+    },
+    {
+      "status": "pending"
+    }
+  ],
+  "corrections": [
+    {
+      "gate": 3,
+      "failure": "rejected.jpg",
+      "action": "review.md",
+      "recheck": "short.jpg"
+    },
+    {
+      "gate": 3,
+      "failure": "long.jpg",
+      "action": "review.md",
+      "recheck": "short.jpg"
+    }
+  ]
+}

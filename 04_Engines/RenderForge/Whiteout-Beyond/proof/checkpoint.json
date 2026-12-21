@@ -1,0 +1,132 @@
+{
+  "key": "whiteout-beyond-v1",
+  "first": 1,
+  "reloaded": 2,
+  "retry": [
+    3,
+    0,
+    -12
+  ],
+  "doors": [
+    {
+      "step": 3,
+      "blocked": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "barrier": false,
+      "y": 0,
+      "lost": 0
+    },
+    {
+      "step": 4,
+      "blocked": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "barrier": false,
+      "y": 0,
+      "lost": 0
+    },
+    {
+      "step": 5,
+      "blocked": [
+        false,
+        true,
+        true,
+        true
+      ],
+      "barrier": true,
+      "y": 2.4,
+      "lost": 0
+    },
+    {
+      "step": 6,
+      "blocked": [
+        false,
+        false,
+        true,
+        true
+      ],
+      "barrier": true,
+      "y": 2.4,
+      "lost": 0
+    },
+    {
+      "step": 9,
+      "blocked": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "barrier": true,
+      "y": 0,
+      "lost": 0
+    },
+    {
+      "step": 13,
+      "blocked": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "barrier": true,
+      "y": 0,
+      "lost": 0
+    },
+    {
+      "step": 18,
+      "blocked": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "barrier": true,
+      "y": 0,
+      "lost": 0
+    },
+    {
+      "step": 19,
+      "blocked": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "barrier": true,
+      "y": 0,
+      "lost": 0
+    }
+  ],
+  "wave": [
+    0,
+    2,
+    0
+  ],
+  "newAndInvalid": "clear",
+  "prompt": "↑ / LINK FEED",
+  "swipes": {
+    "zoom": {
+      "stage": 0,
+      "ads": 1,
+      "grenades": 0
+    },
+    "normal": {
+      "stage": 0,
+      "ads": 0,
+      "grenades": 0
+    },
+    "interact": {
+      "stage": 1,
+      "ads": 0,
+      "grenades": 0
+    }
+  }
+}

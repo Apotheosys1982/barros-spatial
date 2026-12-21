@@ -1,0 +1,14 @@
+716de92b894f4b0eed6a195a4a94e3781e042f50497ae323ffc0535231fb22f5  dist/index.html
+113f3aefe799e6810c5354100f855943286294d7a4870468d7b136c15de96236  ../../09_Verification/worldforge/cat-v3/cat-v3.json
+1046159f233399d8d291ba1737ffe198a8c30ddfa3da420b8a1f569033a7632b  ../../09_Verification/worldforge/cat-v3/catch.png
+95f9ff3f00ee3b5b370848a6408a42e67df9c9e3d4980f50dde2cceaf1c267a1  ../../09_Verification/worldforge/cat-v3/groom.png
+c83ca61c5aae231b4db3185fb7e3d183efc53c93b1fe537d21260a04455fdd12  ../../09_Verification/worldforge/cat-v3/hunt.json
+e4a112e373f5239f213ebc270552789c9bf53f0ba2079440b95c25bbef09aafc  ../../09_Verification/worldforge/cat-v3/inspect.png
+216511dba8c044f4fc1f361291c9159498502fba5c510b1654acce18e1fbb669  ../../09_Verification/worldforge/cat-v3/nap.png
+4f1d78bf2ce78e1d71848976731f6eeb1996bd35fe787b2452c0c8a1ab2e3d8d  ../../09_Verification/worldforge/cat-v3/pool-regression.json
+6656073224ec8baf1755ae135a42a1cb061f1aab65ec2d4f5196f7878ac5214c  ../../09_Verification/worldforge/cat-v3/pounce.mp4
+6c544645d25c7a35e51e4115139136d7ef375f189b3faad9bbd81f63653816cd  ../../09_Verification/worldforge/cat-v3/real-idle.json
+6b583966b2d187ee8dbab6d4805d5c9207959a60a944a107185b1578723c40bf  ../../09_Verification/worldforge/cat-v3/title-mobile.png
+9ca0919001e55141b3563a2a7e6b275538b45dd2748c1a222621077b36bd6715  ../../09_Verification/worldforge/cat-v3/title.json
+de5a190dc2d7c691e90338e7775314b32eea2ae07d64eb199fe1a7bd790fd301  ../../09_Verification/worldforge/cat-v3/title.png
+1f4de08473160e37cf92d3a58b6a7ebd69d462cc5db4ddd7a6a0c79e7b54cddf  ../../09_Verification/worldforge/cat-v3/yarn.png

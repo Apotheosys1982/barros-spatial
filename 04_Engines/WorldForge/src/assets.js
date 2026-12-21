@@ -65,8 +65,43 @@ export function createAssets(scene, heightAt) {
     };
   }
 
+  function mount(id,model,changes,sourceName,behavior=null) {
+    if(!id?.trim()) throw new Error('Asset registration needs an ID.');
+    const localBounds=new T.Box3().setFromObject(model,true);
+    if(localBounds.isEmpty() || ![...localBounds.min,...localBounds.max].every(Number.isFinite)) {
+      throw new Error('Asset has no finite mesh bounds.');
+    }
+    const group=new T.Group(), nodes=[];
+    group.name=id;
+    group.userData.semanticId=id;
+    model.traverse(node=>{
+      if(!node.isMesh) return;
+      if(![].concat(node.material).some(material=>material.transparent)) node.castShadow=node.receiveShadow=true;
+      node.userData.pickId=`${id}/${node.name || 'mesh'}@${nodes.length}`;
+      nodes.push(node);
+    });
+    group.add(model);
+    const record={sourceName,group,nodes,localBounds,placement:identity,behavior};
+    place(record,changes);
+    detach(id);
+    scene.add(group);
+    records.set(id,record);
+    emit(id,'ready');
+    return metadata(id);
+  }
+
   return {
     events:notify, records, metadata,
+    registerModel(id, model, changes, sourceName, behavior) {
+      pending.delete(id);
+      try {
+        return mount(id,model,changes,sourceName,behavior);
+      } catch (error) {
+        disposeTree(model);
+        emit(id,'error',error.message);
+        throw error;
+      }
+    },
     async register(id, data, changes=identity, sourceName='embedded GLB') {
       if(!id?.trim()) throw new Error('Asset registration needs an ID.');
       const token=Symbol(id);
@@ -79,27 +114,7 @@ export function createAssets(scene, heightAt) {
           disposeTree(model);
           return null;
         }
-        const localBounds=new T.Box3().setFromObject(model,true);
-        if(localBounds.isEmpty() || ![...localBounds.min,...localBounds.max].every(Number.isFinite)) {
-          throw new Error('Asset has no finite mesh bounds.');
-        }
-        const group=new T.Group(), nodes=[];
-        group.name=id;
-        group.userData.semanticId=id;
-        model.traverse(node=>{
-          if(!node.isMesh) return;
-          node.castShadow=node.receiveShadow=true;
-          node.userData.pickId=`${id}/${node.name || 'mesh'}@${nodes.length}`;
-          nodes.push(node);
-        });
-        group.add(model);
-        const record={sourceName,group,nodes,localBounds,placement:identity};
-        place(record,changes);
-        detach(id);
-        scene.add(group);
-        records.set(id,record);
-        emit(id,'ready');
-        return metadata(id);
+        return mount(id,model,changes,sourceName);
       } catch (error) {
         if(model) disposeTree(model);
         if(pending.get(id)===token) emit(id,'error',error.message);

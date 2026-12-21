@@ -1,0 +1,191 @@
+{
+  "order": "MeshForge V0.2",
+  "continues": "MeshForgeLocalDeployment V0.1",
+  "build": "../MeshForge/trial/ALPINE.html",
+  "inventory": [
+    "MF02.01",
+    "MF02.02",
+    "MF02.03",
+    "MF02.04",
+    "MF02.05",
+    "MF02.06",
+    "MF02.07",
+    "MF02.08",
+    "MF02.09"
+  ],
+  "requirements": [
+    {
+      "RequirementId": "MF02.01",
+      "Section": "Supernova",
+      "OriginalInstruction": "Retain TripoSR technical baseline and record operator rejection",
+      "AssignedResponsibility": "QA",
+      "ImplementationLocation": [
+        "art.json",
+        "checkpoint.py"
+      ],
+      "EvidencePath": [
+        "BLACKBOX.json",
+        "../MeshForge/BLACKBOX.json"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF02.02",
+      "Section": "Supernova",
+      "OriginalInstruction": "Acquire authorized SF3D MLX checkpoint for local use",
+      "AssignedResponsibility": "Inference",
+      "ImplementationLocation": [
+        "acquire.py"
+      ],
+      "EvidencePath": [
+        "proof/access.log"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "OutstandingWork": "Obtain authorization and verify official file.",
+      "BlockerWhereApplicable": "Hugging Face returned HTTP 401. Account holder access required."
+    },
+    {
+      "RequirementId": "MF02.03",
+      "Section": "Supernova",
+      "OriginalInstruction": "Prioritize rear perspective and reject screenshot substitutes",
+      "AssignedResponsibility": "Art",
+      "ImplementationLocation": [
+        "input.py"
+      ],
+      "EvidencePath": [
+        "proof/guard.log",
+        "art.json"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "OutstandingWork": "Verify original HD artwork and preserve canonical identity.",
+      "BlockerWhereApplicable": "No original HD turnaround or isolated rear file available."
+    },
+    {
+      "RequirementId": "MF02.04",
+      "Section": "Supernova",
+      "OriginalInstruction": "Execute local MLX and measure texture, reconstruction time, memory and offline repeatability",
+      "AssignedResponsibility": "Inference",
+      "ImplementationLocation": [
+        "run.sh",
+        "execute.py"
+      ],
+      "EvidencePath": [
+        "proof/access.log",
+        "proof/guard.log"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "OutstandingWork": "Measure actual MLX execution.",
+      "BlockerWhereApplicable": "SF3D mesh pending authorized checkpoint and art."
+    },
+    {
+      "RequirementId": "MF02.05",
+      "Section": "Supernova",
+      "OriginalInstruction": "Improve garment shape, folds, stitching, clarity, helmet, gloves, anatomy, materials and joints",
+      "AssignedResponsibility": "Art",
+      "ImplementationLocation": [
+        "art.json"
+      ],
+      "EvidencePath": [
+        "README.md",
+        "art.json"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "OutstandingWork": "Review SF3D and Blender refinement under matched lighting and motion.",
+      "BlockerWhereApplicable": "SF3D mesh pending authorized checkpoint and art."
+    },
+    {
+      "RequirementId": "MF02.06",
+      "Section": "Supernova",
+      "OriginalInstruction": "Compare prior two rigs under identical scale, camera, lighting and animation",
+      "AssignedResponsibility": "Rendering",
+      "ImplementationLocation": [
+        "matched.cjs"
+      ],
+      "EvidencePath": [
+        "proof/matched.json",
+        "BLACKBOX.json"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF02.07",
+      "Section": "Supernova",
+      "OriginalInstruction": "Compare all four candidates, evaluate sustained 60 fps and fidelity",
+      "AssignedResponsibility": "Performance",
+      "ImplementationLocation": [
+        "matched.cjs"
+      ],
+      "EvidencePath": [
+        "proof/matched.json",
+        "README.md"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "OutstandingWork": "Extend to SF3D and Blender hybrid and run sustained tests.",
+      "BlockerWhereApplicable": "SF3D mesh pending authorized checkpoint and art."
+    },
+    {
+      "RequirementId": "MF02.08",
+      "Section": "Supernova",
+      "OriginalInstruction": "Preserve existing builds and local-only operation without subscriptions or uploads",
+      "AssignedResponsibility": "QA",
+      "ImplementationLocation": [
+        "checkpoint.py",
+        "execute.py"
+      ],
+      "EvidencePath": [
+        "BLACKBOX.json",
+        "proof/access.log"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF02.09",
+      "Section": "Supernova",
+      "OriginalInstruction": "Require BLACKBOX and separate operator approval",
+      "AssignedResponsibility": "QA",
+      "ImplementationLocation": [
+        "checkpoint.py",
+        "art.json"
+      ],
+      "EvidencePath": [
+        "BLACKBOX.json",
+        "art.json"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "OutstandingWork": "Obtain explicit artistic approval for a new candidate.",
+      "BlockerWhereApplicable": "SF3D mesh pending authorized checkpoint and art."
+    }
+  ],
+  "pinned": {
+    "checkpoint.py": "e2f74f698172fc54a29298ba5220c1e22d9194bea2fffb95932c51ef1a00f334",
+    "acquire.py": "9c5734085819d694c95fe43edbbddd6bc0dc6a4a3f32f7d7c55cfc886e60769f",
+    "execute.py": "05f960bc37eb0bb60a92e9321e180d91df6652d82892b24164a983b6d617ee8f",
+    "input.py": "90a4aa11570e03ce07c21c6962cf9a5401d9d4c6793d25e415210230590eeafd",
+    "run.sh": "0123382f2810fef741585faa51e6f40848c1b66483ced0f89a27559393ad53cb",
+    "matched.cjs": "ce3641eb8d8ab33f9be32a322a19d3e84c0937188c384a00db51ce85d5b4c739",
+    "art.json": "fd4fb39a9d1003d74faecd8f55f2a2991a597e5b4b9e0da79d6b67579d07caf5",
+    "BLACKBOX.json": "58435932e98d1c655112b02d488c2f372d9c99db7c23ad07598f21fe6316b181",
+    "README.md": "d6d40aea12229ce1e72c1cb06d0957ec7cdaeedf6d014a758e7c7c1334ca6010",
+    "proof/matched.json": "c2e24631bef4f2a7aff3c369c59609b1d816a6a8e776f97fcc12f2e732445b72",
+    "proof/access.log": "6213e6f8547fe6eb3ab9716c4740ae26b7f1f00853e6cdaa41a3c15a904f62d5",
+    "proof/guard.log": "df76bd9173972265c5d6aa093e37434b03b969e36f8effff1698ede2fecbbaa1",
+    "../MeshForge/trial/ALPINE.html": "8f7f42da5575b5557f21188feab3c56ef259bf6fd2d1d4b44017a96ce63346a8",
+    "../../PerceptualForge/ALPINE/ALPINE.html": "a6fb1d2e856a760c7b5f258baf0560020d54ac826dce8e3a62f42ec5c1e15584",
+    "../MeshForge/scope.json": "c0a347fc39ed658d5e3d362f080fad0638535e6faadd79bd75083cc6b8a199e6"
+  }
+}

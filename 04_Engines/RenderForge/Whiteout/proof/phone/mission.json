@@ -1,0 +1,48 @@
+{
+  "info": {
+    "chrome": "159.0.8154.108",
+    "startup": 920,
+    "w": 844,
+    "h": 390
+  },
+  "frames": 1057,
+  "final": {
+    "grenades": 0,
+    "grenadeReady": true,
+    "burst": false,
+    "pad": {
+      "x": 0,
+      "y": 0
+    },
+    "mode": "win",
+    "stage": 4,
+    "seq": 3,
+    "hp": 100,
+    "charge": 100,
+    "cp": 4,
+    "elapsed": 41.24999999999984,
+    "door": 1,
+    "repairs": 7,
+    "lost": 0,
+    "ready": true,
+    "zone": "yard",
+    "lock": false,
+    "yaw": -2.3953000034458864,
+    "pitch": -0.07590487218058325,
+    "simT": 44.108666666666345,
+    "ads": 0,
+    "shots": 14,
+    "impact": -3.156666666666664,
+    "pos": [
+      4.52,
+      0,
+      15.16
+    ],
+    "dist": 0,
+    "dy": 0,
+    "fire": false,
+    "jumps": 2,
+    "impacts": 6,
+    "error": 0
+  }
+}

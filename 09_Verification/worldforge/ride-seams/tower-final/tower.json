@@ -1,0 +1,37 @@
+{
+  "sha256": "de0ae56fe1abf372b2bffb1aadecc9e36ed77108b46f76915005dbe1d1065e91",
+  "checks": [
+    "Pinwheel and bounce mushroom operate individually with E",
+    "E climbs the wall, rings the summit bell and rides the slide into the sand, which preserves paw prints, piles and a packed castle"
+  ],
+  "errors": [],
+  "summit": [
+    -15.34,
+    3.85,
+    1.0889167666666653
+  ],
+  "dig": {
+    "prints": 3,
+    "digs": 3,
+    "builds": 0,
+    "grains": 22,
+    "low": 0.03088524006307125,
+    "high": 0.21523310244083405,
+    "volumeChange": 3.987885861990441e-10
+  },
+  "castle": {
+    "prints": 0,
+    "digs": 0,
+    "builds": 6,
+    "grains": 57,
+    "low": 0.023000000044703484,
+    "high": 0.5482080578804016,
+    "volumeChange": -1.8489288996501136e-9
+  },
+  "landing": [
+    -22.860000000000003,
+    0.17300000000000004,
+    3.1500000000000004
+  ],
+  "passed": true
+}

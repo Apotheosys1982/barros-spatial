@@ -1,0 +1,4 @@
+set -eu
+for i in 170 178 185 188 189 190 191 192 193 194 196 200;do cat .tmp/flow-$i.jpg;done|ffmpeg -loglevel error -y -f image2pipe -vcodec mjpeg -i - -vf 'crop=760:540:0:0,scale=390:-2,tile=3x4:padding=3:color=0x091221' -q:v 2 -frames:v 1 proof/arc.jpg
+for i in 190 192 193;do cat .tmp/flow-$i.jpg;done|ffmpeg -loglevel error -y -f image2pipe -vcodec mjpeg -i - -vf 'crop=510:480:166:60,scale=400:-2,tile=3x1:padding=3:color=0x091221' -q:v 2 -frames:v 1 proof/three.jpg
+ffmpeg -loglevel error -y -framerate 60 -start_number 150 -i .tmp/flow-%03d.jpg -filter_complex "[0:v]trim=end_frame=90,split[a][b];[a]setpts=PTS-STARTPTS[full];[b]setpts=4*(PTS-STARTPTS)[slow];[full][slow]concat=n=2:v=1:a=0,fps=60[out]" -map '[out]' -c:v libx264 -crf 15 -threads 2 -pix_fmt yuv420p -movflags +faststart Throw.mp4

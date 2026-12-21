@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-17T05:48:09.013197+00:00",
+  "work_order_id": "FG-TreeSand-01",
+  "operation": "Frontier Ground treehouses, perching, sand studio, slide supports, pool and daylight timing",
+  "method": "Offline Chrome and deterministic controller and geometry tests",
+  "input_references": [
+    "10_Releases/FG-RES-003/index.html"
+  ],
+  "artifacts": [
+    "10_Releases/FG-TreeSand-01/SHA256SUMS",
+    "10_Releases/FG-TreeSand-01/source.tgz",
+    "10_Releases/FG-TreeSand-01/index.html",
+    "09_Verification/worldforge/tree-sand/woods/browser.json",
+    "09_Verification/worldforge/tree-sand/checks.json",
+    "09_Verification/worldforge/tree-sand/perch.json",
+    "09_Verification/worldforge/tree-sand/season-landing.log",
+    "09_Verification/worldforge/tree-sand/slide-clearance.log"
+  ],
+  "observed_results": [
+    "96 return trips with actual terrain and habitat solids",
+    "Two simulated cycles of 600 seconds day and 180 seconds night",
+    "Six simulated perch and lift tests, Chrome landing and stationary hold",
+    "Four animal sand drawing checks",
+    "Rebuild byte identical",
+    "Visible pool and slide checks sampled only, no exhaustive temporal flicker proof"
+  ],
+  "errors": [
+    "NPC goal outside west foraging bounds",
+    "Quickplay excludes pause menu",
+    "Prior park test approach overlapped a second animal",
+    "Some distant assisted entries exceeded six seconds"
+  ],
+  "corrective_actions": [
+    "Relocated west home",
+    "Test through game menu",
+    "Select clear approach",
+    "Allow eight seconds for full approach and settling"
+  ],
+  "next_authorized_action": "Frontier Ground local play review. LightForge remains suspended.",
+  "execution_environment": "Desktop Chrome offline, Node",
+  "verification_status": "passed"
+}

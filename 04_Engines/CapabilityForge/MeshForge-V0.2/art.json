@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "asset": "Supernova-MeshForge-V0.2",
+  "selected": null,
+  "candidates": {},
+  "reviews": {},
+  "gates": [
+    {
+      "status": "pending"
+    },
+    {
+      "status": "pending"
+    },
+    {
+      "status": "pending"
+    },
+    {
+      "status": "pending"
+    },
+    {
+      "status": "pending"
+    },
+    {
+      "status": "pending"
+    }
+  ],
+  "corrections": [
+    "Keep TripoSR for technical comparison only. Operator rejected V0.1 garment volume, anatomical proportions, helmet, materials, texture clarity and joint motion."
+  ]
+}

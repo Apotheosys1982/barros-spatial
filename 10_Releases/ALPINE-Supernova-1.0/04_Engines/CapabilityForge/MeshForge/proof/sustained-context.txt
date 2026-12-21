@@ -1,0 +1,27 @@
+Sat Dec 19 19:51:06 UTC 2026
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+Note: No CPU power status has been recorded
+Now drawing from 'Battery Power'
+ -InternalBattery-0 (id=22610019)	20%; discharging; 1:24 remaining present: true
+ hibernatefile        /var/vm/sleepimage
+ networkoversleep     0
+ disksleep            10
+ sleep                0 (sleep prevented by ChatGPT, caffeinate, powerd, coreaudiod, sha
+ displaysleep         2 (display sleep prevented by caffeinate)
+ lowpowermode         1
+vm.swapusage: total = 2048.00M  used = 813.25M  free = 1234.75M  (encrypted)
+The system has 8589934592 (524288 pages with a page size of 16384).
+System-wide memory free percentage: 38%
+Processes: 424 total, 3 running, 421 sleeping, 2528 threads 
+2026/12/19 11:51:06
+Load Avg: 2.58, 3.77, 4.25 
+CPU usage: 24.0% user, 25.71% sys, 50.28% idle 
+SharedLibs: 186M resident, 56M data, 48M linkedit.
+MemRegions: 277725 total, 1785M resident, 80M private, 757M shared.
+PhysMem: 7628M used (2030M wired, 2691M compressor), 102M unused.
+VM: 193T vsize, 6144M framework vsize, 2057176(0) swapins, 3596583(0) swapouts.
+Networks: packets: 52926925/54G in, 25120922/20G out.
+Disks: 70530733/1465G read, 30097085/465G written.
+
+

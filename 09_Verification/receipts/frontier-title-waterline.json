@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-15T17:56:07.779328+00:00",
+  "work_order_id": "TS-WF-001",
+  "work_order_revision": "1.0.0",
+  "environment": "ComputeNode-001, local Chrome with software rasterization disabled",
+  "operation": "Frontier Ground main-menu cats swim at the waterline",
+  "method": "Offline Chrome, live title routes and real rig pose, world-space head height, pool wake and exit checks",
+  "input_references": [
+    "04_Engines/WorldForge/src/title-cats.js",
+    "04_Engines/WorldForge/src/navigation.js",
+    "04_Engines/WorldForge/src/world.js",
+    "04_Engines/WorldForge/tools/title-qa.mjs"
+  ],
+  "artifacts": [
+    "09_Verification/worldforge/title-waterline/title.json",
+    "09_Verification/worldforge/title-waterline/title-swim-lynx.png",
+    "09_Verification/worldforge/title-waterline/title-swim-classic.png",
+    "04_Engines/WorldForge/dist/index.html"
+  ],
+  "observed_results": [
+    "Both intro cats paddled and crossed the basin. Minimum sampled head clearances were 0.351 m and 0.265 m.",
+    "Both cats generated pool wakes and exited to land. The title overlay and gameplay handoff passed.",
+    "Tested and installed HTML SHA-256 33aea6ed0274fdf35366e30f4f3f079c686368672f86f5fdfb05a6eb4dd436f8"
+  ],
+  "errors": [
+    "Earlier verification covered gameplay but omitted the scripted title actor routes, which used pool-floor elevations and a land gait."
+  ],
+  "corrective_actions": [
+    "Use the shared water query and cat draft in title routes, apply the swim gait, and register the actors with pool effects."
+  ],
+  "status": "passed",
+  "checks": [
+    "live rendering at title",
+    "both title cats paddle above the waterline, make wakes and exit",
+    "keyboard input in live game",
+    "menu and resume",
+    "title returns on refresh",
+    "both cats",
+    "Director tour",
+    "mobile layout"
+  ],
+  "next_authorized_action": "Mission Control can review the corrected local Frontier Ground start screen in Chrome."
+}

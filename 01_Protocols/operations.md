@@ -16,6 +16,8 @@ Maintain editable sources plus glTF/GLB or other portable exports as applicable,
 
 ## CapabilityForge
 
+Apply the [Capability Acquisition Doctrine](capability-acquisition.md) at planning time for new capabilities, replacements and dependency changes. Attach the decision to the existing work record. For a repeated use within verified scope, cite the prior receipt and check for drift. Keep the current production path available until a replacement passes the same acceptance tests.
+
 Record requirement, contract, dependency constraints, implementation, independent checks, actual receipts, registration, version, rollback and reusable knowledge. Roll back via the prior qualified Git revision and dependency lock, keeping current failure receipts. Capability scope matters. Engine registration defines intended responsibility. Skill authorship, registration in a supported location, discovery by Codex, invocation in a real session, and independent verification are separate observations.
 
 ## Verification and releases
@@ -38,3 +40,7 @@ Run the normative checks in `verification.md`. Use receipts with work order ID, 
 | `@@ComputeBridge;Activate` | Inspect manual transfer and verify the package manifest. |
 
 Phrases are repository instructions.
+
+### Prominent assets
+
+Apply the [Art Direction Council and six acceptance gates](art-authority.md) before modeling and throughout production. The process supplements formal visual authority intake and retains any project-specific constraints.

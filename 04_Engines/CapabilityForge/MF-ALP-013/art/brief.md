@@ -1,0 +1,1 @@
+MF-ALP-013. Create SupernovaFemale001, adult pro rider, with individual attire and hardware. John's team palette and rear wind-driven ponytail are mandatory. Preserve original player, gameplay and distribution separately.

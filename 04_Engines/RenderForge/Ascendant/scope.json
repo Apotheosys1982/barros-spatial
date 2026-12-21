@@ -1,0 +1,2956 @@
+{
+  "order": "RF-SURFACE-008",
+  "continues": [
+    "RF-SCOPE-007",
+    "RF-ART-005",
+    "RF-VIS-004",
+    "RF-GI-003"
+  ],
+  "build": "Aether.html",
+  "inventory": [
+    "Recovery.PreserveBaselines",
+    "Recovery.RecoverCompiler",
+    "Recovery.NativeCPP",
+    "Recovery.WASM",
+    "Recovery.GLSL",
+    "Recovery.ProductionGI",
+    "Recovery.HDR",
+    "Recovery.ReflectionInfrastructure",
+    "Recovery.MaterialForge",
+    "Recovery.ImageForge",
+    "Recovery.ScultaForge",
+    "Recovery.ArtisticAuthorityProtocol",
+    "Recovery.ExecutionScopeLedger",
+    "Recovery.BLACKBOX",
+    "Recovery.HistoricalInkDefinitions",
+    "Recovery.SourceProvenance",
+    "Recovery.IndependentCouncil",
+    "Doctrine.SurfaceInkV1",
+    "Doctrine.Macro",
+    "Doctrine.ProductionYAML",
+    "Doctrine.ReusableSkill",
+    "Doctrine.ImageGeneration",
+    "Doctrine.ReferenceDrivenMaterialCompilation",
+    "Doctrine.HybridArtDirection",
+    "Doctrine.VisualConceptRuntimeVerification",
+    "Doctrine.RegisterCapabilities",
+    "Doctrine.PreserveOriginalMacros",
+    "Exterior.Dome",
+    "Exterior.DomePanels",
+    "Exterior.RotatingMechanism",
+    "Exterior.ObservationAperture",
+    "Exterior.Supports",
+    "Exterior.Facade",
+    "Exterior.WallAssemblies",
+    "Exterior.Roof",
+    "Exterior.Glazing",
+    "Exterior.Entrance",
+    "Exterior.Terrace",
+    "Exterior.Railings",
+    "Exterior.Lighting",
+    "Exterior.Foundation",
+    "Exterior.MountainIntegration",
+    "Interior.MeridianSofa",
+    "Interior.ArcChairs",
+    "Interior.CairnTable",
+    "Interior.Fireplace",
+    "Interior.Archives",
+    "Interior.Telescope",
+    "Interior.Console",
+    "Interior.Pendants",
+    "Interior.Glazing",
+    "Interior.Wall",
+    "Interior.SecondaryFurniture",
+    "Interior.Bedding",
+    "Interior.Ceiling",
+    "Interior.Flooring",
+    "Interior.Cabinetry",
+    "Interior.ScientificInstruments",
+    "Interior.Accessories",
+    "Interior.Transitions",
+    "Alpine.Geology",
+    "Alpine.Stratification",
+    "Alpine.Erosion",
+    "Alpine.SnowDeposition",
+    "Alpine.TerrainVariation",
+    "Alpine.Scale",
+    "Alpine.AtmosphericDepth",
+    "Alpine.LandscapeIntegration",
+    "Artwork.ArchitecturalStone",
+    "Artwork.GeologicalRock",
+    "Artwork.BrushedBronze",
+    "Artwork.PatinatedCopper",
+    "Artwork.StructuralMetal",
+    "Artwork.PanelFinishes",
+    "Artwork.Hardwood",
+    "Artwork.Walnut",
+    "Artwork.WovenTextile",
+    "Artwork.Leather",
+    "Artwork.DecorativeInlay",
+    "Artwork.SnowWeathering",
+    "Artwork.Concrete",
+    "Artwork.Ornament",
+    "Material.ColorSpace",
+    "Material.UVScale",
+    "Material.Normal",
+    "Material.Roughness",
+    "Material.Metallic",
+    "Material.Height",
+    "Material.AmbientOcclusion",
+    "Material.Emission",
+    "Material.Transmission",
+    "Material.AnisotropicMetal",
+    "Material.MultiscaleDetail",
+    "Material.IntegratedOrnament",
+    "Material.Weathering",
+    "Material.PhysicalReflectance",
+    "Material.MaterialGallery",
+    "Graphics.NativeResolution",
+    "Graphics.HDR",
+    "Graphics.Multisampling",
+    "Graphics.IndirectLightTransport",
+    "Graphics.Reflections",
+    "Graphics.TerrainBlending",
+    "Graphics.ExteriorIndirectLighting",
+    "Graphics.Controls",
+    "Graphics.OfflineExecution",
+    "Views.DistantHero",
+    "Views.GroundApproach",
+    "Views.RoofDome",
+    "Views.RearElevation",
+    "Views.Terrace",
+    "Views.Entrance",
+    "Views.Lounge",
+    "Views.Chamber",
+    "Views.Panorama",
+    "Views.SurfaceCloseups",
+    "Views.Native4K",
+    "Views.MatchedZenith",
+    "Checks.IndependentVisualReview",
+    "Checks.ConceptFidelity",
+    "Checks.GeometryIntegrity",
+    "Checks.RuntimeMapBindings",
+    "Checks.MechanicalOperation",
+    "Checks.CollisionConsistency",
+    "Checks.InteriorNavigation",
+    "Checks.ExteriorNavigation",
+    "Checks.Walkthrough",
+    "Checks.Performance30FPS",
+    "Checks.Performance60Preferred",
+    "Checks.Memory",
+    "Checks.Preservation",
+    "Checks.CleanCompilation",
+    "Checks.PackageSource",
+    "Checks.OfflineDistribution",
+    "Checks.Receipt",
+    "Checks.ScopeReview",
+    "Checks.OperatorApproval",
+    "ExteriorDesign.ThreeConceptDirections",
+    "ExteriorDesign.IndependentCritique",
+    "ExteriorDesign.Selection",
+    "ExteriorDesign.Refinement",
+    "ExteriorDesign.DayTwilight",
+    "ExteriorDesign.DetailStudies",
+    "ExteriorDesign.SealedReferences",
+    "ExteriorDesign.EditableGeometry",
+    "ExteriorDesign.StandaloneInspection",
+    "ExteriorDesign.InRoomVerification",
+    "InteriorDesign.ThreeConceptDirections",
+    "InteriorDesign.IndependentCritique",
+    "InteriorDesign.Selection",
+    "InteriorDesign.Refinement",
+    "InteriorDesign.DayTwilight",
+    "InteriorDesign.DetailStudies",
+    "InteriorDesign.SealedReferences",
+    "InteriorDesign.EditableGeometry",
+    "InteriorDesign.StandaloneInspection",
+    "InteriorDesign.InRoomVerification",
+    "AlpineDesign.ThreeConceptDirections",
+    "AlpineDesign.IndependentCritique",
+    "AlpineDesign.Selection",
+    "AlpineDesign.Refinement",
+    "AlpineDesign.DayTwilight",
+    "AlpineDesign.DetailStudies",
+    "AlpineDesign.SealedReferences",
+    "AlpineDesign.EditableGeometry",
+    "AlpineDesign.StandaloneInspection",
+    "AlpineDesign.InRoomVerification"
+  ],
+  "requirements": [
+    {
+      "RequirementId": "Recovery.PreserveBaselines",
+      "OriginalInstruction": "Recovery \u2022 PreserveBaselines",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface/lineage.json",
+        "surface/preserved.log",
+        "surface/authority.md",
+        "surface/registry.json",
+        "surface/native.log",
+        "surface/start.log"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Recovery.RecoverCompiler",
+      "OriginalInstruction": "Recovery \u2022 RecoverCompiler",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface/lineage.json",
+        "surface/preserved.log",
+        "surface/authority.md",
+        "surface/registry.json",
+        "surface/native.log",
+        "surface/start.log"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Recovery.NativeCPP",
+      "OriginalInstruction": "Recovery \u2022 NativeCPP",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface/lineage.json",
+        "surface/preserved.log",
+        "surface/authority.md",
+        "surface/registry.json",
+        "surface/native.log",
+        "surface/start.log"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Recovery.WASM",
+      "OriginalInstruction": "Recovery \u2022 WASM",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface/lineage.json",
+        "surface/preserved.log",
+        "surface/authority.md",
+        "surface/registry.json",
+        "surface/native.log",
+        "surface/start.log"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Recovery.GLSL",
+      "OriginalInstruction": "Recovery \u2022 GLSL",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface/lineage.json",
+        "surface/preserved.log",
+        "surface/authority.md",
+        "surface/registry.json",
+        "surface/native.log",
+        "surface/start.log"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Recovery.ProductionGI",
+      "OriginalInstruction": "Recovery \u2022 ProductionGI",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface/lineage.json",
+        "surface/preserved.log",
+        "surface/authority.md",
+        "surface/registry.json",
+        "surface/native.log",
+        "surface/start.log"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Recovery.HDR",
+      "OriginalInstruction": "Recovery \u2022 HDR",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface/lineage.json",
+        "surface/preserved.log",
+        "surface/authority.md",
+        "surface/registry.json",
+        "surface/native.log",
+        "surface/start.log"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Recovery.ReflectionInfrastructure",
+      "OriginalInstruction": "Recovery \u2022 ReflectionInfrastructure",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface/lineage.json",
+        "surface/preserved.log",
+        "surface/authority.md",
+        "surface/registry.json",
+        "surface/native.log",
+        "surface/start.log"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Recovery.MaterialForge",
+      "OriginalInstruction": "Recovery \u2022 MaterialForge",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface/lineage.json",
+        "surface/preserved.log",
+        "surface/authority.md",
+        "surface/registry.json",
+        "surface/native.log",
+        "surface/start.log"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Recovery.ImageForge",
+      "OriginalInstruction": "Recovery \u2022 ImageForge",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface/lineage.json",
+        "surface/preserved.log",
+        "surface/authority.md",
+        "surface/registry.json",
+        "surface/native.log",
+        "surface/start.log"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Recovery.ScultaForge",
+      "OriginalInstruction": "Recovery \u2022 ScultaForge",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface/lineage.json",
+        "surface/preserved.log",
+        "surface/authority.md",
+        "surface/registry.json",
+        "surface/native.log",
+        "surface/start.log"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Recovery.ArtisticAuthorityProtocol",
+      "OriginalInstruction": "Recovery \u2022 ArtisticAuthorityProtocol",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface/lineage.json",
+        "surface/preserved.log",
+        "surface/authority.md",
+        "surface/registry.json",
+        "surface/native.log",
+        "surface/start.log"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Recovery.ExecutionScopeLedger",
+      "OriginalInstruction": "Recovery \u2022 ExecutionScopeLedger",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface/lineage.json",
+        "surface/preserved.log",
+        "surface/authority.md",
+        "surface/registry.json",
+        "surface/native.log",
+        "surface/start.log"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Recovery.BLACKBOX",
+      "OriginalInstruction": "Recovery \u2022 BLACKBOX",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface/lineage.json",
+        "surface/preserved.log",
+        "surface/authority.md",
+        "surface/registry.json",
+        "surface/native.log",
+        "surface/start.log"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Recovery.HistoricalInkDefinitions",
+      "OriginalInstruction": "Recovery \u2022 HistoricalInkDefinitions",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Blocked",
+      "VerificationStatus": "Audited",
+      "EvidencePath": [
+        "surface/lineage.json",
+        "surface/preserved.log",
+        "surface/authority.md",
+        "surface/registry.json",
+        "surface/native.log",
+        "surface/start.log"
+      ],
+      "OutstandingWork": "Recover additional historical macros and acceptance records if supplied. Operator summaries only for eight derivatives.",
+      "BlockerWhereApplicable": "Full historical authority unavailable in searched records. See surface/authority.md"
+    },
+    {
+      "RequirementId": "Recovery.SourceProvenance",
+      "OriginalInstruction": "Recovery \u2022 SourceProvenance",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface/lineage.json",
+        "surface/preserved.log",
+        "surface/authority.md",
+        "surface/registry.json",
+        "surface/native.log",
+        "surface/start.log"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Recovery.IndependentCouncil",
+      "OriginalInstruction": "Recovery \u2022 IndependentCouncil",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface/lineage.json",
+        "surface/preserved.log",
+        "surface/authority.md",
+        "surface/registry.json",
+        "surface/native.log",
+        "surface/start.log"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Doctrine.SurfaceInkV1",
+      "OriginalInstruction": "Doctrine \u2022 SurfaceInkV1",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface/SurfaceInk.yaml",
+        "surface/SKILL.md",
+        "surface/validation.log",
+        "surface/registry.json",
+        "surface/macro.txt"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Doctrine.Macro",
+      "OriginalInstruction": "Doctrine \u2022 Macro",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface/SurfaceInk.yaml",
+        "surface/SKILL.md",
+        "surface/validation.log",
+        "surface/registry.json",
+        "surface/macro.txt"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Doctrine.ProductionYAML",
+      "OriginalInstruction": "Doctrine \u2022 ProductionYAML",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface/SurfaceInk.yaml",
+        "surface/SKILL.md",
+        "surface/validation.log",
+        "surface/registry.json",
+        "surface/macro.txt"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Doctrine.ReusableSkill",
+      "OriginalInstruction": "Doctrine \u2022 ReusableSkill",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface/SurfaceInk.yaml",
+        "surface/SKILL.md",
+        "surface/validation.log",
+        "surface/registry.json",
+        "surface/macro.txt"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Doctrine.ImageGeneration",
+      "OriginalInstruction": "Doctrine \u2022 ImageGeneration",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface/SurfaceInk.yaml",
+        "surface/SKILL.md",
+        "surface/validation.log",
+        "surface/registry.json",
+        "surface/macro.txt"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Doctrine.ReferenceDrivenMaterialCompilation",
+      "OriginalInstruction": "Doctrine \u2022 ReferenceDrivenMaterialCompilation",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface/SurfaceInk.yaml",
+        "surface/SKILL.md",
+        "surface/validation.log",
+        "surface/registry.json",
+        "surface/macro.txt"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Doctrine.HybridArtDirection",
+      "OriginalInstruction": "Doctrine \u2022 HybridArtDirection",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface/SurfaceInk.yaml",
+        "surface/SKILL.md",
+        "surface/validation.log",
+        "surface/registry.json",
+        "surface/macro.txt"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Doctrine.VisualConceptRuntimeVerification",
+      "OriginalInstruction": "Doctrine \u2022 VisualConceptRuntimeVerification",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface/SurfaceInk.yaml",
+        "surface/SKILL.md",
+        "surface/validation.log",
+        "surface/registry.json",
+        "surface/macro.txt"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Doctrine.RegisterCapabilities",
+      "OriginalInstruction": "Doctrine \u2022 RegisterCapabilities",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface/SurfaceInk.yaml",
+        "surface/SKILL.md",
+        "surface/validation.log",
+        "surface/registry.json",
+        "surface/macro.txt"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Doctrine.PreserveOriginalMacros",
+      "OriginalInstruction": "Doctrine \u2022 PreserveOriginalMacros",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface/SurfaceInk.yaml",
+        "surface/SKILL.md",
+        "surface/validation.log",
+        "surface/registry.json",
+        "surface/macro.txt"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Exterior.Dome",
+      "OriginalInstruction": "Exterior \u2022 Dome",
+      "AssignedResponsibility": "Exterior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "crown.js",
+        "summit.js",
+        "sockets.js",
+        "surface/contacts.json",
+        "surface/exterior/sightline.txt",
+        "evidence/4K-solstice.jpg",
+        "evidence/4K-rear.jpg",
+        "evidence/4K-roof.jpg",
+        "evidence/4K-buttress.jpg",
+        "evidence/4K-terrace.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Exterior.DomePanels",
+      "OriginalInstruction": "Exterior \u2022 DomePanels",
+      "AssignedResponsibility": "Exterior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "crown.js",
+        "summit.js",
+        "sockets.js",
+        "surface/contacts.json",
+        "surface/exterior/sightline.txt",
+        "evidence/4K-solstice.jpg",
+        "evidence/4K-rear.jpg",
+        "evidence/4K-roof.jpg",
+        "evidence/4K-buttress.jpg",
+        "evidence/4K-terrace.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Exterior.RotatingMechanism",
+      "OriginalInstruction": "Exterior \u2022 RotatingMechanism",
+      "AssignedResponsibility": "Exterior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "crown.js",
+        "summit.js",
+        "sockets.js",
+        "surface/contacts.json",
+        "surface/exterior/sightline.txt",
+        "evidence/4K-solstice.jpg",
+        "evidence/4K-rear.jpg",
+        "evidence/4K-roof.jpg",
+        "evidence/4K-buttress.jpg",
+        "evidence/4K-terrace.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Exterior.ObservationAperture",
+      "OriginalInstruction": "Exterior \u2022 ObservationAperture",
+      "AssignedResponsibility": "Exterior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "crown.js",
+        "summit.js",
+        "sockets.js",
+        "surface/contacts.json",
+        "surface/exterior/sightline.txt",
+        "evidence/4K-solstice.jpg",
+        "evidence/4K-rear.jpg",
+        "evidence/4K-roof.jpg",
+        "evidence/4K-buttress.jpg",
+        "evidence/4K-terrace.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Exterior.Supports",
+      "OriginalInstruction": "Exterior \u2022 Supports",
+      "AssignedResponsibility": "Exterior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "crown.js",
+        "summit.js",
+        "sockets.js",
+        "surface/contacts.json",
+        "surface/exterior/sightline.txt",
+        "evidence/4K-solstice.jpg",
+        "evidence/4K-rear.jpg",
+        "evidence/4K-roof.jpg",
+        "evidence/4K-buttress.jpg",
+        "evidence/4K-terrace.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Exterior.Facade",
+      "OriginalInstruction": "Exterior \u2022 Facade",
+      "AssignedResponsibility": "Exterior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "crown.js",
+        "summit.js",
+        "sockets.js",
+        "surface/contacts.json",
+        "surface/exterior/sightline.txt",
+        "evidence/4K-solstice.jpg",
+        "evidence/4K-rear.jpg",
+        "evidence/4K-roof.jpg",
+        "evidence/4K-buttress.jpg",
+        "evidence/4K-terrace.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Exterior.WallAssemblies",
+      "OriginalInstruction": "Exterior \u2022 WallAssemblies",
+      "AssignedResponsibility": "Exterior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "crown.js",
+        "summit.js",
+        "sockets.js",
+        "surface/contacts.json",
+        "surface/exterior/sightline.txt",
+        "evidence/4K-solstice.jpg",
+        "evidence/4K-rear.jpg",
+        "evidence/4K-roof.jpg",
+        "evidence/4K-buttress.jpg",
+        "evidence/4K-terrace.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Exterior.Roof",
+      "OriginalInstruction": "Exterior \u2022 Roof",
+      "AssignedResponsibility": "Exterior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "crown.js",
+        "summit.js",
+        "sockets.js",
+        "surface/contacts.json",
+        "surface/exterior/sightline.txt",
+        "evidence/4K-solstice.jpg",
+        "evidence/4K-rear.jpg",
+        "evidence/4K-roof.jpg",
+        "evidence/4K-buttress.jpg",
+        "evidence/4K-terrace.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Exterior.Glazing",
+      "OriginalInstruction": "Exterior \u2022 Glazing",
+      "AssignedResponsibility": "Exterior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "crown.js",
+        "summit.js",
+        "sockets.js",
+        "surface/contacts.json",
+        "surface/exterior/sightline.txt",
+        "evidence/4K-solstice.jpg",
+        "evidence/4K-rear.jpg",
+        "evidence/4K-roof.jpg",
+        "evidence/4K-buttress.jpg",
+        "evidence/4K-terrace.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Exterior.Entrance",
+      "OriginalInstruction": "Exterior \u2022 Entrance",
+      "AssignedResponsibility": "Exterior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "crown.js",
+        "summit.js",
+        "sockets.js",
+        "surface/contacts.json",
+        "surface/exterior/sightline.txt",
+        "evidence/4K-solstice.jpg",
+        "evidence/4K-rear.jpg",
+        "evidence/4K-roof.jpg",
+        "evidence/4K-buttress.jpg",
+        "evidence/4K-terrace.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Exterior.Terrace",
+      "OriginalInstruction": "Exterior \u2022 Terrace",
+      "AssignedResponsibility": "Exterior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "crown.js",
+        "summit.js",
+        "sockets.js",
+        "surface/contacts.json",
+        "surface/exterior/sightline.txt",
+        "evidence/4K-solstice.jpg",
+        "evidence/4K-rear.jpg",
+        "evidence/4K-roof.jpg",
+        "evidence/4K-buttress.jpg",
+        "evidence/4K-terrace.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Exterior.Railings",
+      "OriginalInstruction": "Exterior \u2022 Railings",
+      "AssignedResponsibility": "Exterior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "crown.js",
+        "summit.js",
+        "sockets.js",
+        "surface/contacts.json",
+        "surface/exterior/sightline.txt",
+        "evidence/4K-solstice.jpg",
+        "evidence/4K-rear.jpg",
+        "evidence/4K-roof.jpg",
+        "evidence/4K-buttress.jpg",
+        "evidence/4K-terrace.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Exterior.Lighting",
+      "OriginalInstruction": "Exterior \u2022 Lighting",
+      "AssignedResponsibility": "Exterior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "crown.js",
+        "summit.js",
+        "sockets.js",
+        "surface/contacts.json",
+        "surface/exterior/sightline.txt",
+        "evidence/4K-solstice.jpg",
+        "evidence/4K-rear.jpg",
+        "evidence/4K-roof.jpg",
+        "evidence/4K-buttress.jpg",
+        "evidence/4K-terrace.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Exterior.Foundation",
+      "OriginalInstruction": "Exterior \u2022 Foundation",
+      "AssignedResponsibility": "Exterior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "crown.js",
+        "summit.js",
+        "sockets.js",
+        "surface/contacts.json",
+        "surface/exterior/sightline.txt",
+        "evidence/4K-solstice.jpg",
+        "evidence/4K-rear.jpg",
+        "evidence/4K-roof.jpg",
+        "evidence/4K-buttress.jpg",
+        "evidence/4K-terrace.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Exterior.MountainIntegration",
+      "OriginalInstruction": "Exterior \u2022 MountainIntegration",
+      "AssignedResponsibility": "Exterior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "crown.js",
+        "summit.js",
+        "sockets.js",
+        "surface/contacts.json",
+        "surface/exterior/sightline.txt",
+        "evidence/4K-solstice.jpg",
+        "evidence/4K-rear.jpg",
+        "evidence/4K-roof.jpg",
+        "evidence/4K-buttress.jpg",
+        "evidence/4K-terrace.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Interior.MeridianSofa",
+      "OriginalInstruction": "Interior \u2022 MeridianSofa",
+      "AssignedResponsibility": "Interior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "interior.js",
+        "surface/interior/audit.md",
+        "evidence/stations.json",
+        "evidence/4K-vesper.jpg",
+        "evidence/salon.jpg",
+        "evidence/entry.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Interior.ArcChairs",
+      "OriginalInstruction": "Interior \u2022 ArcChairs",
+      "AssignedResponsibility": "Interior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "interior.js",
+        "surface/interior/audit.md",
+        "evidence/stations.json",
+        "evidence/4K-vesper.jpg",
+        "evidence/salon.jpg",
+        "evidence/entry.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Interior.CairnTable",
+      "OriginalInstruction": "Interior \u2022 CairnTable",
+      "AssignedResponsibility": "Interior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "interior.js",
+        "surface/interior/audit.md",
+        "evidence/stations.json",
+        "evidence/4K-vesper.jpg",
+        "evidence/salon.jpg",
+        "evidence/entry.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Interior.Fireplace",
+      "OriginalInstruction": "Interior \u2022 Fireplace",
+      "AssignedResponsibility": "Interior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "interior.js",
+        "surface/interior/audit.md",
+        "evidence/stations.json",
+        "evidence/4K-vesper.jpg",
+        "evidence/salon.jpg",
+        "evidence/entry.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Interior.Archives",
+      "OriginalInstruction": "Interior \u2022 Archives",
+      "AssignedResponsibility": "Interior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "interior.js",
+        "surface/interior/audit.md",
+        "evidence/stations.json",
+        "evidence/4K-vesper.jpg",
+        "evidence/salon.jpg",
+        "evidence/entry.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Interior.Telescope",
+      "OriginalInstruction": "Interior \u2022 Telescope",
+      "AssignedResponsibility": "Interior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "interior.js",
+        "surface/interior/audit.md",
+        "evidence/stations.json",
+        "evidence/4K-vesper.jpg",
+        "evidence/salon.jpg",
+        "evidence/entry.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Interior.Console",
+      "OriginalInstruction": "Interior \u2022 Console",
+      "AssignedResponsibility": "Interior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "interior.js",
+        "surface/interior/audit.md",
+        "evidence/stations.json",
+        "evidence/4K-vesper.jpg",
+        "evidence/salon.jpg",
+        "evidence/entry.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Interior.Pendants",
+      "OriginalInstruction": "Interior \u2022 Pendants",
+      "AssignedResponsibility": "Interior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "interior.js",
+        "surface/interior/audit.md",
+        "evidence/stations.json",
+        "evidence/4K-vesper.jpg",
+        "evidence/salon.jpg",
+        "evidence/entry.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Interior.Glazing",
+      "OriginalInstruction": "Interior \u2022 Glazing",
+      "AssignedResponsibility": "Interior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "interior.js",
+        "surface/interior/audit.md",
+        "evidence/stations.json",
+        "evidence/4K-vesper.jpg",
+        "evidence/salon.jpg",
+        "evidence/entry.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Interior.Wall",
+      "OriginalInstruction": "Interior \u2022 Wall",
+      "AssignedResponsibility": "Interior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "interior.js",
+        "surface/interior/audit.md",
+        "evidence/stations.json",
+        "evidence/4K-vesper.jpg",
+        "evidence/salon.jpg",
+        "evidence/entry.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Interior.SecondaryFurniture",
+      "OriginalInstruction": "Interior \u2022 SecondaryFurniture",
+      "AssignedResponsibility": "Interior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "interior.js",
+        "surface/interior/audit.md",
+        "evidence/stations.json",
+        "evidence/4K-vesper.jpg",
+        "evidence/salon.jpg",
+        "evidence/entry.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Interior.Bedding",
+      "OriginalInstruction": "Interior \u2022 Bedding",
+      "AssignedResponsibility": "Interior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "interior.js",
+        "surface/interior/audit.md",
+        "evidence/stations.json",
+        "evidence/4K-vesper.jpg",
+        "evidence/salon.jpg",
+        "evidence/entry.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Interior.Ceiling",
+      "OriginalInstruction": "Interior \u2022 Ceiling",
+      "AssignedResponsibility": "Interior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "interior.js",
+        "surface/interior/audit.md",
+        "evidence/stations.json",
+        "evidence/4K-vesper.jpg",
+        "evidence/salon.jpg",
+        "evidence/entry.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Interior.Flooring",
+      "OriginalInstruction": "Interior \u2022 Flooring",
+      "AssignedResponsibility": "Interior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "interior.js",
+        "surface/interior/audit.md",
+        "evidence/stations.json",
+        "evidence/4K-vesper.jpg",
+        "evidence/salon.jpg",
+        "evidence/entry.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Interior.Cabinetry",
+      "OriginalInstruction": "Interior \u2022 Cabinetry",
+      "AssignedResponsibility": "Interior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "interior.js",
+        "surface/interior/audit.md",
+        "evidence/stations.json",
+        "evidence/4K-vesper.jpg",
+        "evidence/salon.jpg",
+        "evidence/entry.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Interior.ScientificInstruments",
+      "OriginalInstruction": "Interior \u2022 ScientificInstruments",
+      "AssignedResponsibility": "Interior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "interior.js",
+        "surface/interior/audit.md",
+        "evidence/stations.json",
+        "evidence/4K-vesper.jpg",
+        "evidence/salon.jpg",
+        "evidence/entry.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Interior.Accessories",
+      "OriginalInstruction": "Interior \u2022 Accessories",
+      "AssignedResponsibility": "Interior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "interior.js",
+        "surface/interior/audit.md",
+        "evidence/stations.json",
+        "evidence/4K-vesper.jpg",
+        "evidence/salon.jpg",
+        "evidence/entry.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Interior.Transitions",
+      "OriginalInstruction": "Interior \u2022 Transitions",
+      "AssignedResponsibility": "Interior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "interior.js",
+        "surface/interior/audit.md",
+        "evidence/stations.json",
+        "evidence/4K-vesper.jpg",
+        "evidence/salon.jpg",
+        "evidence/entry.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Alpine.Geology",
+      "OriginalInstruction": "Alpine \u2022 Geology",
+      "AssignedResponsibility": "Alpine",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "alpine.js",
+        "mist.glsl",
+        "surface/alpine/mesh.json",
+        "surface/contacts.json",
+        "evidence/4K-range.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Alpine.Stratification",
+      "OriginalInstruction": "Alpine \u2022 Stratification",
+      "AssignedResponsibility": "Alpine",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "alpine.js",
+        "mist.glsl",
+        "surface/alpine/mesh.json",
+        "surface/contacts.json",
+        "evidence/4K-range.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Alpine.Erosion",
+      "OriginalInstruction": "Alpine \u2022 Erosion",
+      "AssignedResponsibility": "Alpine",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "alpine.js",
+        "mist.glsl",
+        "surface/alpine/mesh.json",
+        "surface/contacts.json",
+        "evidence/4K-range.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Alpine.SnowDeposition",
+      "OriginalInstruction": "Alpine \u2022 SnowDeposition",
+      "AssignedResponsibility": "Alpine",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "alpine.js",
+        "mist.glsl",
+        "surface/alpine/mesh.json",
+        "surface/contacts.json",
+        "evidence/4K-range.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Alpine.TerrainVariation",
+      "OriginalInstruction": "Alpine \u2022 TerrainVariation",
+      "AssignedResponsibility": "Alpine",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "alpine.js",
+        "mist.glsl",
+        "surface/alpine/mesh.json",
+        "surface/contacts.json",
+        "evidence/4K-range.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Alpine.Scale",
+      "OriginalInstruction": "Alpine \u2022 Scale",
+      "AssignedResponsibility": "Alpine",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "alpine.js",
+        "mist.glsl",
+        "surface/alpine/mesh.json",
+        "surface/contacts.json",
+        "evidence/4K-range.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Alpine.AtmosphericDepth",
+      "OriginalInstruction": "Alpine \u2022 AtmosphericDepth",
+      "AssignedResponsibility": "Alpine",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "alpine.js",
+        "mist.glsl",
+        "surface/alpine/mesh.json",
+        "surface/contacts.json",
+        "evidence/4K-range.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Alpine.LandscapeIntegration",
+      "OriginalInstruction": "Alpine \u2022 LandscapeIntegration",
+      "AssignedResponsibility": "Alpine",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "alpine.js",
+        "mist.glsl",
+        "surface/alpine/mesh.json",
+        "surface/contacts.json",
+        "evidence/4K-range.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Artwork.ArchitecturalStone",
+      "OriginalInstruction": "Artwork \u2022 ArchitecturalStone",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface/maps/mineral.txt",
+        "surface/maps/mineral.png",
+        "surface/maps/mineral.jpg",
+        "evidence/blackbox8.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Artwork.GeologicalRock",
+      "OriginalInstruction": "Artwork \u2022 GeologicalRock",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface/maps/mineral.txt",
+        "surface/maps/mineral.png",
+        "surface/maps/mineral.jpg",
+        "evidence/blackbox8.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Artwork.BrushedBronze",
+      "OriginalInstruction": "Artwork \u2022 BrushedBronze",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface/maps/metal.txt",
+        "surface/maps/metal.png",
+        "surface/maps/metal.jpg",
+        "evidence/blackbox8.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Artwork.PatinatedCopper",
+      "OriginalInstruction": "Artwork \u2022 PatinatedCopper",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface/maps/metal.txt",
+        "surface/maps/metal.png",
+        "surface/maps/metal.jpg",
+        "evidence/blackbox8.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Artwork.StructuralMetal",
+      "OriginalInstruction": "Artwork \u2022 StructuralMetal",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface/maps/metal.txt",
+        "surface/maps/metal.png",
+        "surface/maps/metal.jpg",
+        "evidence/blackbox8.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Artwork.PanelFinishes",
+      "OriginalInstruction": "Artwork \u2022 PanelFinishes",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface/maps/metal.txt",
+        "surface/maps/metal.png",
+        "surface/maps/metal.jpg",
+        "evidence/blackbox8.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Artwork.Hardwood",
+      "OriginalInstruction": "Artwork \u2022 Hardwood",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface/maps/cabin.txt",
+        "surface/maps/cabin.png",
+        "surface/maps/cabin.jpg",
+        "evidence/blackbox8.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Artwork.Walnut",
+      "OriginalInstruction": "Artwork \u2022 Walnut",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface/maps/cabin.txt",
+        "surface/maps/cabin.png",
+        "surface/maps/cabin.jpg",
+        "evidence/blackbox8.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Artwork.WovenTextile",
+      "OriginalInstruction": "Artwork \u2022 WovenTextile",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface/maps/cabin.txt",
+        "surface/maps/cabin.png",
+        "surface/maps/cabin.jpg",
+        "evidence/blackbox8.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Artwork.Leather",
+      "OriginalInstruction": "Artwork \u2022 Leather",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface/maps/cabin.txt",
+        "surface/maps/cabin.png",
+        "surface/maps/cabin.jpg",
+        "evidence/blackbox8.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Artwork.DecorativeInlay",
+      "OriginalInstruction": "Artwork \u2022 DecorativeInlay",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface/maps/ornament.txt",
+        "surface/maps/ornament.png",
+        "surface/maps/ornament.jpg",
+        "evidence/blackbox8.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Artwork.SnowWeathering",
+      "OriginalInstruction": "Artwork \u2022 SnowWeathering",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface/maps/mineral.txt",
+        "surface/maps/mineral.png",
+        "surface/maps/mineral.jpg",
+        "evidence/blackbox8.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Artwork.Concrete",
+      "OriginalInstruction": "Artwork \u2022 Concrete",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface/maps/mineral.txt",
+        "surface/maps/mineral.png",
+        "surface/maps/mineral.jpg",
+        "evidence/blackbox8.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Artwork.Ornament",
+      "OriginalInstruction": "Artwork \u2022 Ornament",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface/maps/ornament.txt",
+        "surface/maps/ornament.png",
+        "surface/maps/ornament.jpg",
+        "evidence/blackbox8.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Material.ColorSpace",
+      "OriginalInstruction": "Material \u2022 ColorSpace",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface.js",
+        "surface/maps/recipes.json",
+        "gallery.js",
+        "evidence/blackbox8.json",
+        "transport.js"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Material.UVScale",
+      "OriginalInstruction": "Material \u2022 UVScale",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface.js",
+        "surface/maps/recipes.json",
+        "gallery.js",
+        "evidence/blackbox8.json",
+        "transport.js"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Material.Normal",
+      "OriginalInstruction": "Material \u2022 Normal",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface.js",
+        "surface/maps/recipes.json",
+        "gallery.js",
+        "evidence/blackbox8.json",
+        "transport.js"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Material.Roughness",
+      "OriginalInstruction": "Material \u2022 Roughness",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface.js",
+        "surface/maps/recipes.json",
+        "gallery.js",
+        "evidence/blackbox8.json",
+        "transport.js"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Material.Metallic",
+      "OriginalInstruction": "Material \u2022 Metallic",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface.js",
+        "surface/maps/recipes.json",
+        "gallery.js",
+        "evidence/blackbox8.json",
+        "transport.js"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Material.Height",
+      "OriginalInstruction": "Material \u2022 Height",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface.js",
+        "surface/maps/recipes.json",
+        "gallery.js",
+        "evidence/blackbox8.json",
+        "transport.js"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Material.AmbientOcclusion",
+      "OriginalInstruction": "Material \u2022 AmbientOcclusion",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface.js",
+        "surface/maps/recipes.json",
+        "gallery.js",
+        "evidence/blackbox8.json",
+        "transport.js"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Material.Emission",
+      "OriginalInstruction": "Material \u2022 Emission",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface.js",
+        "surface/maps/recipes.json",
+        "gallery.js",
+        "evidence/blackbox8.json",
+        "transport.js"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Material.Transmission",
+      "OriginalInstruction": "Material \u2022 Transmission",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface.js",
+        "surface/maps/recipes.json",
+        "gallery.js",
+        "evidence/blackbox8.json",
+        "transport.js"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Material.AnisotropicMetal",
+      "OriginalInstruction": "Material \u2022 AnisotropicMetal",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface.js",
+        "surface/maps/recipes.json",
+        "gallery.js",
+        "evidence/blackbox8.json",
+        "transport.js"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Material.MultiscaleDetail",
+      "OriginalInstruction": "Material \u2022 MultiscaleDetail",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface.js",
+        "surface/maps/recipes.json",
+        "gallery.js",
+        "evidence/blackbox8.json",
+        "transport.js"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Material.IntegratedOrnament",
+      "OriginalInstruction": "Material \u2022 IntegratedOrnament",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface.js",
+        "surface/maps/recipes.json",
+        "gallery.js",
+        "evidence/blackbox8.json",
+        "transport.js"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Material.Weathering",
+      "OriginalInstruction": "Material \u2022 Weathering",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface.js",
+        "surface/maps/recipes.json",
+        "gallery.js",
+        "evidence/blackbox8.json",
+        "transport.js"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Material.PhysicalReflectance",
+      "OriginalInstruction": "Material \u2022 PhysicalReflectance",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface.js",
+        "surface/maps/recipes.json",
+        "gallery.js",
+        "evidence/blackbox8.json",
+        "transport.js"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Material.MaterialGallery",
+      "OriginalInstruction": "Material \u2022 MaterialGallery",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface.js",
+        "surface/maps/recipes.json",
+        "gallery.js",
+        "evidence/blackbox8.json",
+        "transport.js"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Graphics.NativeResolution",
+      "OriginalInstruction": "Graphics \u2022 NativeResolution",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "transport.js",
+        "engine.js",
+        "hdr.js",
+        "evidence/ascendant.json",
+        "evidence/orders.json",
+        "evidence/packing.json",
+        "evidence/blackbox8.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Graphics.HDR",
+      "OriginalInstruction": "Graphics \u2022 HDR",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "transport.js",
+        "engine.js",
+        "hdr.js",
+        "evidence/ascendant.json",
+        "evidence/orders.json",
+        "evidence/packing.json",
+        "evidence/blackbox8.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Graphics.Multisampling",
+      "OriginalInstruction": "Graphics \u2022 Multisampling",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "transport.js",
+        "engine.js",
+        "hdr.js",
+        "evidence/ascendant.json",
+        "evidence/orders.json",
+        "evidence/packing.json",
+        "evidence/blackbox8.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Graphics.IndirectLightTransport",
+      "OriginalInstruction": "Graphics \u2022 IndirectLightTransport",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "transport.js",
+        "engine.js",
+        "hdr.js",
+        "evidence/ascendant.json",
+        "evidence/orders.json",
+        "evidence/packing.json",
+        "evidence/blackbox8.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Graphics.Reflections",
+      "OriginalInstruction": "Graphics \u2022 Reflections",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "transport.js",
+        "engine.js",
+        "hdr.js",
+        "evidence/ascendant.json",
+        "evidence/orders.json",
+        "evidence/packing.json",
+        "evidence/blackbox8.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Graphics.TerrainBlending",
+      "OriginalInstruction": "Graphics \u2022 TerrainBlending",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "transport.js",
+        "engine.js",
+        "hdr.js",
+        "evidence/ascendant.json",
+        "evidence/orders.json",
+        "evidence/packing.json",
+        "evidence/blackbox8.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Graphics.ExteriorIndirectLighting",
+      "OriginalInstruction": "Graphics \u2022 ExteriorIndirectLighting",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "transport.js",
+        "engine.js",
+        "hdr.js",
+        "evidence/ascendant.json",
+        "evidence/orders.json",
+        "evidence/packing.json",
+        "evidence/blackbox8.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Graphics.Controls",
+      "OriginalInstruction": "Graphics \u2022 Controls",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "transport.js",
+        "engine.js",
+        "hdr.js",
+        "evidence/ascendant.json",
+        "evidence/orders.json",
+        "evidence/packing.json",
+        "evidence/blackbox8.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Graphics.OfflineExecution",
+      "OriginalInstruction": "Graphics \u2022 OfflineExecution",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "transport.js",
+        "engine.js",
+        "hdr.js",
+        "evidence/ascendant.json",
+        "evidence/orders.json",
+        "evidence/packing.json",
+        "evidence/blackbox8.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Views.DistantHero",
+      "OriginalInstruction": "Views \u2022 DistantHero",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "Review.html",
+        "views.json",
+        "evidence/review8.jpg",
+        "surface/review8.log",
+        "evidence/blackbox8.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Views.GroundApproach",
+      "OriginalInstruction": "Views \u2022 GroundApproach",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "Review.html",
+        "views.json",
+        "evidence/review8.jpg",
+        "surface/review8.log",
+        "evidence/blackbox8.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Views.RoofDome",
+      "OriginalInstruction": "Views \u2022 RoofDome",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "Review.html",
+        "views.json",
+        "evidence/review8.jpg",
+        "surface/review8.log",
+        "evidence/blackbox8.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Views.RearElevation",
+      "OriginalInstruction": "Views \u2022 RearElevation",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "Review.html",
+        "views.json",
+        "evidence/review8.jpg",
+        "surface/review8.log",
+        "evidence/blackbox8.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Views.Terrace",
+      "OriginalInstruction": "Views \u2022 Terrace",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "Review.html",
+        "views.json",
+        "evidence/review8.jpg",
+        "surface/review8.log",
+        "evidence/blackbox8.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Views.Entrance",
+      "OriginalInstruction": "Views \u2022 Entrance",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "Review.html",
+        "views.json",
+        "evidence/review8.jpg",
+        "surface/review8.log",
+        "evidence/blackbox8.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Views.Lounge",
+      "OriginalInstruction": "Views \u2022 Lounge",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "Review.html",
+        "views.json",
+        "evidence/review8.jpg",
+        "surface/review8.log",
+        "evidence/blackbox8.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Views.Chamber",
+      "OriginalInstruction": "Views \u2022 Chamber",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "Review.html",
+        "views.json",
+        "evidence/review8.jpg",
+        "surface/review8.log",
+        "evidence/blackbox8.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Views.Panorama",
+      "OriginalInstruction": "Views \u2022 Panorama",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "Review.html",
+        "views.json",
+        "evidence/review8.jpg",
+        "surface/review8.log",
+        "evidence/blackbox8.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Views.SurfaceCloseups",
+      "OriginalInstruction": "Views \u2022 SurfaceCloseups",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "Review.html",
+        "views.json",
+        "evidence/review8.jpg",
+        "surface/review8.log",
+        "evidence/blackbox8.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Views.Native4K",
+      "OriginalInstruction": "Views \u2022 Native4K",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "Review.html",
+        "views.json",
+        "evidence/review8.jpg",
+        "surface/review8.log",
+        "evidence/blackbox8.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Views.MatchedZenith",
+      "OriginalInstruction": "Views \u2022 MatchedZenith",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "Review.html",
+        "views.json",
+        "evidence/review8.jpg",
+        "surface/review8.log",
+        "evidence/blackbox8.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Checks.IndependentVisualReview",
+      "OriginalInstruction": "Checks \u2022 IndependentVisualReview",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface/environment-qa.md",
+        "REPORT.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Checks.ConceptFidelity",
+      "OriginalInstruction": "Checks \u2022 ConceptFidelity",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "Review.html",
+        "REPORT.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Checks.GeometryIntegrity",
+      "OriginalInstruction": "Checks \u2022 GeometryIntegrity",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface/exterior/mesh.json",
+        "surface/interior/mesh.json",
+        "surface/alpine/mesh.json",
+        "surface/contacts.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Checks.RuntimeMapBindings",
+      "OriginalInstruction": "Checks \u2022 RuntimeMapBindings",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/blackbox8.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Checks.MechanicalOperation",
+      "OriginalInstruction": "Checks \u2022 MechanicalOperation",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface/exterior/sightline.txt",
+        "evidence/stations.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Checks.CollisionConsistency",
+      "OriginalInstruction": "Checks \u2022 CollisionConsistency",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/blackbox8.json",
+        "evidence/results.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Checks.InteriorNavigation",
+      "OriginalInstruction": "Checks \u2022 InteriorNavigation",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/results.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Checks.ExteriorNavigation",
+      "OriginalInstruction": "Checks \u2022 ExteriorNavigation",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/blackbox8.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Checks.Walkthrough",
+      "OriginalInstruction": "Checks \u2022 Walkthrough",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "Walk.mp4",
+        "evidence/video.json",
+        "evidence/walksheet.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Checks.Performance30FPS",
+      "OriginalInstruction": "Checks \u2022 Performance30FPS",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/route.json",
+        "evidence/route1080.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Checks.Performance60Preferred",
+      "OriginalInstruction": "Checks \u2022 Performance60Preferred",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Audited",
+      "EvidencePath": [
+        "evidence/route.json",
+        "METRICS.md"
+      ],
+      "OutstandingWork": "Preferred 60 FPS not sustained on 400-frame routes. Target of 30 met on both.",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Checks.Memory",
+      "OriginalInstruction": "Checks \u2022 Memory",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/meter.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Checks.Preservation",
+      "OriginalInstruction": "Checks \u2022 Preservation",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface/preserved.log"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Checks.CleanCompilation",
+      "OriginalInstruction": "Checks \u2022 CleanCompilation",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/clean.log"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Checks.PackageSource",
+      "OriginalInstruction": "Checks \u2022 PackageSource",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "Ascendant-Source.zip"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Checks.OfflineDistribution",
+      "OriginalInstruction": "Checks \u2022 OfflineDistribution",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "Ascendant-Offline.zip"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Checks.Receipt",
+      "OriginalInstruction": "Checks \u2022 Receipt",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/receipt.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Checks.ScopeReview",
+      "OriginalInstruction": "Checks \u2022 ScopeReview",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface/start.log",
+        "surface/standalone.log",
+        "surface/preflight.log"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Checks.OperatorApproval",
+      "OriginalInstruction": "Checks \u2022 OperatorApproval",
+      "AssignedResponsibility": "Director and surface materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "PendingArtisticAcceptance",
+      "EvidencePath": [
+        "Review.html",
+        "REPORT.md"
+      ],
+      "OutstandingWork": "Operator visual decision on Ascendant and retained Zenith assets.",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "ExteriorDesign.ThreeConceptDirections",
+      "OriginalInstruction": "ExteriorDesign \u2022 ThreeConceptDirections",
+      "AssignedResponsibility": "Exterior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "exterior.lock.json",
+        "surface/exterior/qa.md",
+        "surface/exterior/comparison.md",
+        "surface/exterior/refined.png",
+        "surface/exterior/hero.jpg",
+        "evidence/4K-solstice.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "ExteriorDesign.IndependentCritique",
+      "OriginalInstruction": "ExteriorDesign \u2022 IndependentCritique",
+      "AssignedResponsibility": "Exterior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "exterior.lock.json",
+        "surface/exterior/qa.md",
+        "surface/exterior/comparison.md",
+        "surface/exterior/refined.png",
+        "surface/exterior/hero.jpg",
+        "evidence/4K-solstice.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "ExteriorDesign.Selection",
+      "OriginalInstruction": "ExteriorDesign \u2022 Selection",
+      "AssignedResponsibility": "Exterior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "exterior.lock.json",
+        "surface/exterior/qa.md",
+        "surface/exterior/comparison.md",
+        "surface/exterior/refined.png",
+        "surface/exterior/hero.jpg",
+        "evidence/4K-solstice.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "ExteriorDesign.Refinement",
+      "OriginalInstruction": "ExteriorDesign \u2022 Refinement",
+      "AssignedResponsibility": "Exterior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "exterior.lock.json",
+        "surface/exterior/qa.md",
+        "surface/exterior/comparison.md",
+        "surface/exterior/refined.png",
+        "surface/exterior/hero.jpg",
+        "evidence/4K-solstice.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "ExteriorDesign.DayTwilight",
+      "OriginalInstruction": "ExteriorDesign \u2022 DayTwilight",
+      "AssignedResponsibility": "Exterior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "exterior.lock.json",
+        "surface/exterior/qa.md",
+        "surface/exterior/comparison.md",
+        "surface/exterior/refined.png",
+        "surface/exterior/hero.jpg",
+        "evidence/4K-solstice.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "ExteriorDesign.DetailStudies",
+      "OriginalInstruction": "ExteriorDesign \u2022 DetailStudies",
+      "AssignedResponsibility": "Exterior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "exterior.lock.json",
+        "surface/exterior/qa.md",
+        "surface/exterior/comparison.md",
+        "surface/exterior/refined.png",
+        "surface/exterior/hero.jpg",
+        "evidence/4K-solstice.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "ExteriorDesign.SealedReferences",
+      "OriginalInstruction": "ExteriorDesign \u2022 SealedReferences",
+      "AssignedResponsibility": "Exterior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "exterior.lock.json",
+        "surface/exterior/qa.md",
+        "surface/exterior/comparison.md",
+        "surface/exterior/refined.png",
+        "surface/exterior/hero.jpg",
+        "evidence/4K-solstice.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "ExteriorDesign.EditableGeometry",
+      "OriginalInstruction": "ExteriorDesign \u2022 EditableGeometry",
+      "AssignedResponsibility": "Exterior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "exterior.lock.json",
+        "surface/exterior/qa.md",
+        "surface/exterior/comparison.md",
+        "surface/exterior/refined.png",
+        "surface/exterior/hero.jpg",
+        "evidence/4K-solstice.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "ExteriorDesign.StandaloneInspection",
+      "OriginalInstruction": "ExteriorDesign \u2022 StandaloneInspection",
+      "AssignedResponsibility": "Exterior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "exterior.lock.json",
+        "surface/exterior/qa.md",
+        "surface/exterior/comparison.md",
+        "surface/exterior/refined.png",
+        "surface/exterior/hero.jpg",
+        "evidence/4K-solstice.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "ExteriorDesign.InRoomVerification",
+      "OriginalInstruction": "ExteriorDesign \u2022 InRoomVerification",
+      "AssignedResponsibility": "Exterior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "exterior.lock.json",
+        "surface/exterior/qa.md",
+        "surface/exterior/comparison.md",
+        "surface/exterior/refined.png",
+        "surface/exterior/hero.jpg",
+        "evidence/4K-solstice.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "InteriorDesign.ThreeConceptDirections",
+      "OriginalInstruction": "InteriorDesign \u2022 ThreeConceptDirections",
+      "AssignedResponsibility": "Interior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "interior.lock.json",
+        "surface/interior/qa.md",
+        "surface/interior/comparison.md",
+        "surface/interior/refined.png",
+        "surface/interior/hero.jpg",
+        "evidence/4K-vesper.jpg",
+        "surface/interior/light.png"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "InteriorDesign.IndependentCritique",
+      "OriginalInstruction": "InteriorDesign \u2022 IndependentCritique",
+      "AssignedResponsibility": "Interior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "interior.lock.json",
+        "surface/interior/qa.md",
+        "surface/interior/comparison.md",
+        "surface/interior/refined.png",
+        "surface/interior/hero.jpg",
+        "evidence/4K-vesper.jpg",
+        "surface/interior/light.png"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "InteriorDesign.Selection",
+      "OriginalInstruction": "InteriorDesign \u2022 Selection",
+      "AssignedResponsibility": "Interior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "interior.lock.json",
+        "surface/interior/qa.md",
+        "surface/interior/comparison.md",
+        "surface/interior/refined.png",
+        "surface/interior/hero.jpg",
+        "evidence/4K-vesper.jpg",
+        "surface/interior/light.png"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "InteriorDesign.Refinement",
+      "OriginalInstruction": "InteriorDesign \u2022 Refinement",
+      "AssignedResponsibility": "Interior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "interior.lock.json",
+        "surface/interior/qa.md",
+        "surface/interior/comparison.md",
+        "surface/interior/refined.png",
+        "surface/interior/hero.jpg",
+        "evidence/4K-vesper.jpg",
+        "surface/interior/light.png"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "InteriorDesign.DayTwilight",
+      "OriginalInstruction": "InteriorDesign \u2022 DayTwilight",
+      "AssignedResponsibility": "Interior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "interior.lock.json",
+        "surface/interior/qa.md",
+        "surface/interior/comparison.md",
+        "surface/interior/refined.png",
+        "surface/interior/hero.jpg",
+        "evidence/4K-vesper.jpg",
+        "surface/interior/light.png"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "InteriorDesign.DetailStudies",
+      "OriginalInstruction": "InteriorDesign \u2022 DetailStudies",
+      "AssignedResponsibility": "Interior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "interior.lock.json",
+        "surface/interior/qa.md",
+        "surface/interior/comparison.md",
+        "surface/interior/refined.png",
+        "surface/interior/hero.jpg",
+        "evidence/4K-vesper.jpg",
+        "surface/interior/light.png"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "InteriorDesign.SealedReferences",
+      "OriginalInstruction": "InteriorDesign \u2022 SealedReferences",
+      "AssignedResponsibility": "Interior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "interior.lock.json",
+        "surface/interior/qa.md",
+        "surface/interior/comparison.md",
+        "surface/interior/refined.png",
+        "surface/interior/hero.jpg",
+        "evidence/4K-vesper.jpg",
+        "surface/interior/light.png"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "InteriorDesign.EditableGeometry",
+      "OriginalInstruction": "InteriorDesign \u2022 EditableGeometry",
+      "AssignedResponsibility": "Interior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "interior.lock.json",
+        "surface/interior/qa.md",
+        "surface/interior/comparison.md",
+        "surface/interior/refined.png",
+        "surface/interior/hero.jpg",
+        "evidence/4K-vesper.jpg",
+        "surface/interior/light.png"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "InteriorDesign.StandaloneInspection",
+      "OriginalInstruction": "InteriorDesign \u2022 StandaloneInspection",
+      "AssignedResponsibility": "Interior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "interior.lock.json",
+        "surface/interior/qa.md",
+        "surface/interior/comparison.md",
+        "surface/interior/refined.png",
+        "surface/interior/hero.jpg",
+        "evidence/4K-vesper.jpg",
+        "surface/interior/light.png"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "InteriorDesign.InRoomVerification",
+      "OriginalInstruction": "InteriorDesign \u2022 InRoomVerification",
+      "AssignedResponsibility": "Interior",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "interior.lock.json",
+        "surface/interior/qa.md",
+        "surface/interior/comparison.md",
+        "surface/interior/refined.png",
+        "surface/interior/hero.jpg",
+        "evidence/4K-vesper.jpg",
+        "surface/interior/light.png"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "AlpineDesign.ThreeConceptDirections",
+      "OriginalInstruction": "AlpineDesign \u2022 ThreeConceptDirections",
+      "AssignedResponsibility": "Alpine",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "alpine.lock.json",
+        "surface/alpine/qa.md",
+        "surface/alpine/comparison.md",
+        "surface/alpine/refined.png",
+        "surface/alpine/hero.jpg",
+        "evidence/4K-range.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "AlpineDesign.IndependentCritique",
+      "OriginalInstruction": "AlpineDesign \u2022 IndependentCritique",
+      "AssignedResponsibility": "Alpine",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "alpine.lock.json",
+        "surface/alpine/qa.md",
+        "surface/alpine/comparison.md",
+        "surface/alpine/refined.png",
+        "surface/alpine/hero.jpg",
+        "evidence/4K-range.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "AlpineDesign.Selection",
+      "OriginalInstruction": "AlpineDesign \u2022 Selection",
+      "AssignedResponsibility": "Alpine",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "alpine.lock.json",
+        "surface/alpine/qa.md",
+        "surface/alpine/comparison.md",
+        "surface/alpine/refined.png",
+        "surface/alpine/hero.jpg",
+        "evidence/4K-range.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "AlpineDesign.Refinement",
+      "OriginalInstruction": "AlpineDesign \u2022 Refinement",
+      "AssignedResponsibility": "Alpine",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "alpine.lock.json",
+        "surface/alpine/qa.md",
+        "surface/alpine/comparison.md",
+        "surface/alpine/refined.png",
+        "surface/alpine/hero.jpg",
+        "evidence/4K-range.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "AlpineDesign.DayTwilight",
+      "OriginalInstruction": "AlpineDesign \u2022 DayTwilight",
+      "AssignedResponsibility": "Alpine",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "alpine.lock.json",
+        "surface/alpine/qa.md",
+        "surface/alpine/comparison.md",
+        "surface/alpine/refined.png",
+        "surface/alpine/hero.jpg",
+        "evidence/4K-range.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "AlpineDesign.DetailStudies",
+      "OriginalInstruction": "AlpineDesign \u2022 DetailStudies",
+      "AssignedResponsibility": "Alpine",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "alpine.lock.json",
+        "surface/alpine/qa.md",
+        "surface/alpine/comparison.md",
+        "surface/alpine/refined.png",
+        "surface/alpine/hero.jpg",
+        "evidence/4K-range.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "AlpineDesign.SealedReferences",
+      "OriginalInstruction": "AlpineDesign \u2022 SealedReferences",
+      "AssignedResponsibility": "Alpine",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "alpine.lock.json",
+        "surface/alpine/qa.md",
+        "surface/alpine/comparison.md",
+        "surface/alpine/refined.png",
+        "surface/alpine/hero.jpg",
+        "evidence/4K-range.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "AlpineDesign.EditableGeometry",
+      "OriginalInstruction": "AlpineDesign \u2022 EditableGeometry",
+      "AssignedResponsibility": "Alpine",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "alpine.lock.json",
+        "surface/alpine/qa.md",
+        "surface/alpine/comparison.md",
+        "surface/alpine/refined.png",
+        "surface/alpine/hero.jpg",
+        "evidence/4K-range.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "AlpineDesign.StandaloneInspection",
+      "OriginalInstruction": "AlpineDesign \u2022 StandaloneInspection",
+      "AssignedResponsibility": "Alpine",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "alpine.lock.json",
+        "surface/alpine/qa.md",
+        "surface/alpine/comparison.md",
+        "surface/alpine/refined.png",
+        "surface/alpine/hero.jpg",
+        "evidence/4K-range.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "AlpineDesign.InRoomVerification",
+      "OriginalInstruction": "AlpineDesign \u2022 InRoomVerification",
+      "AssignedResponsibility": "Alpine",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "alpine.lock.json",
+        "surface/alpine/qa.md",
+        "surface/alpine/comparison.md",
+        "surface/alpine/refined.png",
+        "surface/alpine/hero.jpg",
+        "evidence/4K-range.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    }
+  ],
+  "pinned": {
+    "Aether.html": "591378843c9ed1412567e4011489fa98f25b7e79f73bdab44d9901c7b4317d60",
+    "Review.html": "eddb226e195414e7f07502af37ff6d8a6d94372209a9cf7c5b8fc591795856ed",
+    "Walk.mp4": "955f00c1f21d4487321b4e4cbcf9bdce8513a54966edeccf6bdbfcaf04df57f7",
+    "lighting.f32": "8cae43e3f36760a8acd651224bd745435dc1d167275315ad021aeb5e59afee19",
+    "surface/SurfaceInk.yaml": "df8af2b07a88026dcd4da6aad0e6c681403c78967c9f27e638aab0beb3ae3526",
+    "Ascendant-Source.zip": "0faa39f7309b99f22c4b80658aaf5dc0be118bd89f7527ab5bb013330024a5b7",
+    "Ascendant-Offline.zip": "912ae2b661515d5fc4bb7fb88c2200d0608e7f8b1384a0e1c77b2832240d8a12",
+    "evidence/blackbox8.json": "88a64b8377f53678af18ce86a47cf1b7e849468cd77bf2f585859b5660fe838c",
+    "finish8.sha": "72899bdab338ab0b33b39c42aa2ae6fcb44c7951df46007a7889b91b39a4a87d"
+  }
+}

@@ -1,0 +1,1 @@
+A carries honey wood through three spaces and the quiet olive tile gives scale to the kitchen and shower. Repeat the clay accent in small doses. B sacrifices daylight and introduces a second stone palette. C overloads a small home with too many patterned vertical and horizontal planes.

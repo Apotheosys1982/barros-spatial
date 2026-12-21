@@ -1,0 +1,75 @@
+{
+  "development": [
+    {
+      "id": "facade",
+      "camera": [
+        [
+          0.76,
+          1.4,
+          12.34
+        ],
+        [
+          0,
+          1.35,
+          2.18
+        ],
+        43
+      ],
+      "roi": [
+        0.28,
+        0.36,
+        0.45,
+        0.64
+      ],
+      "tier": "facade"
+    }
+  ],
+  "tiers": {
+    "preview": {
+      "w": 480,
+      "h": 270,
+      "batches": [
+        12,
+        12
+      ]
+    },
+    "development": {
+      "w": 960,
+      "h": 540,
+      "batches": [
+        32,
+        32,
+        64
+      ]
+    },
+    "qualification": {
+      "w": 1280,
+      "h": 720,
+      "batches": [
+        64,
+        64,
+        128,
+        256,
+        512,
+        1024,
+        2048,
+        4096
+      ]
+    },
+    "facade": {
+      "w": 640,
+      "h": 360,
+      "batches": [
+        32,
+        32,
+        64,
+        128
+      ]
+    }
+  },
+  "convergence": {
+    "test": "new batch against previous cumulative estimate on display luma. Coarse agreement <= 3.0/255 at 32x18, fine agreement <= 6.0/255 at native crop. This is stochastic consistency, not proof of accuracy.",
+    "coarse": 3,
+    "fine": 6
+  }
+}

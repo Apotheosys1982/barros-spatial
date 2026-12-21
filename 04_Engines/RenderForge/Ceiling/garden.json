@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "asset": "Solace-garden-01",
+  "selected": "A",
+  "candidates": {
+    "A": [
+      "art/garden/candidates.png",
+      "row A"
+    ],
+    "B": [
+      "art/garden/candidates.png",
+      "row B"
+    ],
+    "C": [
+      "art/garden/candidates.png",
+      "row C"
+    ]
+  },
+  "reviews": {
+    "Creative": "art/garden/decision.md",
+    "garden": "art/garden/review.md"
+  },
+  "gates": [
+    {
+      "status": "pass",
+      "brief": "art/garden/candidates.txt",
+      "refinement": "art/garden/refined.png",
+      "decision": "art/garden/decision.md"
+    },
+    {
+      "status": "pass",
+      "front": "art/garden/refined.png",
+      "side": "art/garden/refined.png",
+      "threeQuarter": "art/garden/refined.png",
+      "closeup": "art/garden/refined.png",
+      "construction": "art/garden/refined.png",
+      "specification": "art/garden/spec.md"
+    },
+    {
+      "status": "pass",
+      "model": "src/garden.js",
+      "meshCheck": "art/garden/mesh.json",
+      "comparison": "art/garden/comparison.md"
+    },
+    {
+      "status": "pass",
+      "texture": "maps/garden.png",
+      "channels": "src/materials.js",
+      "detailRender": "art/garden/detail.jpg",
+      "assessment": "art/garden/comparison.md"
+    },
+    {
+      "status": "pass",
+      "hero": "art/garden/hero.jpg",
+      "alternate": "art/garden/alternate.jpg",
+      "comparison": "art/garden/comparison.md",
+      "qa": "art/garden/qa.md",
+      "qaReviewer": "rooms9"
+    },
+    {
+      "status": "pending"
+    }
+  ]
+}

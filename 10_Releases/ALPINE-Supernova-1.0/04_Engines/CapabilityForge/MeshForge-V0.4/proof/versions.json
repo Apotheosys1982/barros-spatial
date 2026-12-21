@@ -1,0 +1,5 @@
+{
+  "tripo_image_to_model": "Explicit model version (e.g. v2.5-20250123, v3.0-20250812, v3.1-20260211, v3.5-20261108 for family=hd; Nexus-v1.0-20260214 or Nexus-v2.0-20260801 for family=smart_mesh). Unlisted future versions are validated by Creation.",
+  "tripo_multiview_to_model": "Explicit model version (e.g. v2.5-20250123, v3.0-20250812, v3.1-20260211, v3.5-20261108 for family=hd; Nexus-v1.0-20260214 or Nexus-v2.0-20260801 for family=smart_mesh). Unlisted future versions are validated by Creation.",
+  "tripo_smart_low_poly_model": "Optional smart low-poly model version: P-v3.0-20260909 (default P1.0; Basic+ available; +30 credits on top of 5/10 topology base; quad max 10000) or P-v4.0-20261209 (P2.0; Starter+ paid subscribers only; +30 credits on top of 5/10 topology base, mutually exclusive with P1.0; default 10000 faces; quad max 25000). Omit to use Creation's default P-v3.0-20260909."
+}

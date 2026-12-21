@@ -1,0 +1,2 @@
+# Evidence index
+Use Journey.mp4 and journey.json for the full 26-action UI playthrough on the delivery revision. Workshop.mp4 is the 31-second silent editor workflow on the earlier camera revision. Its round-trip test ran again after the camera correction. The desktop map editor targets a wide viewport. The visual audit covered the original scene, then the corrected threshold and portrait swatches. Files under review1 preserve earlier defects. Short current timings are in release.json. The longer keyboard endurance run applies to the archived HTML only.

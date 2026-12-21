@@ -4,6 +4,21 @@
   "node": "ComputeNode-001",
   "active_work_orders": [
     {
+      "id": "FG-RES-003",
+      "file": "00_MissionControl/WorkOrders/FG-RES-003.json",
+      "state": "verification_pending"
+    },
+    {
+      "id": "LF-AI-003",
+      "file": "00_MissionControl/WorkOrders/LF-AI-003.json",
+      "state": "verification_pending"
+    },
+    {
+      "id": "LF-INIT-001",
+      "file": "00_MissionControl/WorkOrders/LF-INIT-001.json",
+      "state": "verification_pending"
+    },
+    {
       "id": "TS-AF-001",
       "file": "00_MissionControl/WorkOrders/TS-AF-001.json",
       "state": "draft"
@@ -19,7 +34,9 @@
     "character.masked-wardrobe",
     "character.pose-timeline",
     "character.seated-retarget-probe",
+    "game.audio",
     "geometry.obj-inspect",
+    "lightforge.hall-compiler",
     "motion.character-attachment",
     "motion.fixed-step-player",
     "motion.input-effects",
@@ -32,7 +49,11 @@
     "world.profile-diagnostics",
     "world.runtime",
     "world.semantic-picking",
-    "world.terrain-atmosphere"
+    "world.terrain-atmosphere",
+    "lightforge.ink-preview",
+    "worldforge.seaglass",
+    "worldforge.terrace",
+    "worldforge.fixture-access"
   ],
   "pending_operations": [
     "Mission Control experiential acceptance of the exact RC.2 HTML recorded in 00_MissionControl/Decisions/TS-MF-001-RQ-001-experiential.json",
@@ -65,8 +86,8 @@
     "motionforge_candidate": "motionforge-v0.1.0-rc.2",
     "characterforge": "0.2.0"
   },
-  "last_verified_execution": "09_Verification/receipts/characterforge-advanced-qualification.json",
-  "next_authorized_action": "Mission Control may review private CharacterForge v0.2.0. Commission neutral geometry reconstruction separately if a full-body rig is required.",
+  "last_verified_execution": "09_Verification/receipts/FG-FIDELITY-004.json",
+  "next_authorized_action": "Frontier Ground ready for operator review. LightForge suspended.",
   "outstanding_approval_requirements": [
     "TS-AF-001 scope, approved image package and derivative permissions",
     "Dependency and weight budget, substantive inference, and release by Mission Control"

@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "asset": "whiteout-frost-03",
+  "selected": "D",
+  "candidates": {
+    "A": [
+      "art/candidates.png",
+      "top"
+    ],
+    "B": [
+      "art/candidates.png",
+      "middle"
+    ],
+    "C": [
+      "art/candidates.png",
+      "bottom"
+    ],
+    "D": [
+      "art/2-Photo-2.jpg",
+      "supplied framing, screen right"
+    ]
+  },
+  "reviews": {
+    "art-director": "art/review-1.md",
+    "industrial-designer": "art/review-2.md"
+  },
+  "gates": [
+    {
+      "status": "pass",
+      "brief": "art/brief.md",
+      "refinement": "art/hip.png",
+      "decision": "art/decision.md"
+    },
+    {
+      "status": "pass",
+      "front": "art/focus.png",
+      "side": "art/hip.png",
+      "threeQuarter": "art/hip.png",
+      "closeup": "art/hip.png",
+      "construction": "art/focus.png",
+      "specification": "art/spec.md"
+    },
+    {
+      "status": "pass",
+      "model": "view.js",
+      "meshCheck": "mesh.json",
+      "comparison": "geometry.md"
+    },
+    {
+      "status": "pass",
+      "texture": "art/hip.png",
+      "channels": "view.js",
+      "detailRender": "detail.jpg",
+      "assessment": "material.md"
+    },
+    {
+      "status": "pass",
+      "hero": "hero.jpg",
+      "alternate": "alternate.jpg",
+      "comparison": "match.md",
+      "qaReviewer": "studioCritic",
+      "qa": "qa.md"
+    },
+    {
+      "status": "pending",
+      "playable": "WHITEOUT.html",
+      "room": "room.jpg",
+      "performance": "performance.json",
+      "assessment": "environment.md",
+      "operatorApproval": "operator.md"
+    }
+  ],
+  "corrections": []
+}

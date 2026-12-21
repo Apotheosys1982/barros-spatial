@@ -1,0 +1,19 @@
+# WHITEOUT · Flow | Private animation review
+
+This local revision of Kinetic keeps the Ridge environment, lighting, recorded sound bank and game rules. Start with proof/palm-strip.jpg and Motion.mp4. Slow.mp4 shows the same 300 gameplay frames at one-third speed. Capture used a scripted Chrome session with touch emulation at 1152 × 540. The mono sound mix uses game events. Frame counts describe the simulation timeline only.
+
+## What changed
+
+The previous shader transposed the two UV coordinates of the black glove. That reversed the thumb and little finger in the first-person view. The new shader keeps the orientation of both original cells in motion/black.png. Interpolated landmarks register the cuff, thumb, palm heel and fingers. The wrist has a separate rotation track. The open palm is visible before it curls, then relaxes on return. The cyan pulse is a fictional display effect. No physical bolt operation or real-world weapon procedure is modeled.
+
+An early version of the curl inverted small mesh triangles near the fingertips. Increasing the neighborhood of the landmark fit corrected those folds. hand-test.mjs samples all 8,704 triangles at 101 blend values. The minimum signed area ratio was 0.166 in local pose coordinates. The test checks the mesh before camera projection. See proof/glove-review.jpg for visual review. In the 60 Hz recording the fully visible open pose begins at frame 78, with the first fully curled pose at 98. The thumb remains on the viewer's left. This is a layered glove with two authored views for this pose change. Individual fingertips can soften briefly mid-transition. It has no general-purpose three-dimensional grasp solver.
+
+The approved direction for the prop was a flat matte black pack with one cyan accent. The earlier cube is gone. The separate orb and pack gestures use a 14-channel finger rig and an independently turning wrist. The glowing orb carries across the foreground and world views at frame 189. The live recording affected one robot. The isolated field test included two visible nearby robots and excluded four outside the effect or unavailable. For animation timing, the earlier research included a [study with left-handed pitchers](https://pubmed.ncbi.nlm.nih.gov/27256719/) and [Toon Boom's animation principles](https://helpcentre.toonboom.com/hc/en-ca/articles/57087608774931-About-the-12-Principles-of-Animation). These are motion references. No player footage or game sprites from the supplied screenshots are packaged.
+
+## Checks and handoff
+
+- The offline desktop and emulated touch routes both won with seven robots deactivated, two jumps and no recorded context loss. The gesture checks include held drag, cancellation, independent releases and focus recovery.
+- The sustained input test observed 104 simulation ticks between empty and the next action, about 1.73 seconds. There was no early action. The pose, orb and recovery checks are in motion.mjs, hand-test.mjs, orb-test.mjs and kinetic-test.mjs.
+- The source archive keeps the authored artwork, review history, motion tracks, material sources, field data, C++ source and locked npm dependencies by version. See README.md for reproduction. Check proof/clean.log in the working directory for the independent build result. Source artwork and videos are separate from the standalone HTML.
+- The playable is 6,722,137 bytes. SHA-256 is b483acadb08e54bcb58ea2d1b056d8768d6abb7ec882bb85204112178a3d7c58. Preservation checks cover twelve pinned files, Kinetic's pinned outputs and the existing art manifests. The local mobile web package has five files. No deployment was requested for this revision.
+- Physical phone performance, device fullscreen behavior and artistic acceptance remain open. No new sustained FPS claim. The scripted desktop and phone runs use fixed simulation steps. Timing and memory logs refer to the test process and system pressure, with no isolated GPU memory measurement.

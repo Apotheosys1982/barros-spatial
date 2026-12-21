@@ -1,0 +1,95 @@
+{
+  "file": "Courtyard.html",
+  "hash": "ef3ffea5dd36228eeca258096486cc61eabe5c59b3979b7530f598c2512012ab",
+  "chrome": "159.0.8154.108",
+  "bad": [],
+  "poses": [
+    [
+      "street",
+      0
+    ],
+    [
+      "living",
+      0
+    ],
+    [
+      "kitchen",
+      0
+    ],
+    [
+      "bedroom",
+      0
+    ],
+    [
+      "bath",
+      0
+    ],
+    [
+      "porch",
+      0
+    ],
+    [
+      "east",
+      0
+    ],
+    [
+      "rear",
+      0
+    ],
+    [
+      "detail",
+      0
+    ],
+    [
+      "garden",
+      0
+    ]
+  ],
+  "params": {
+    "length": 9.42,
+    "terrace": 2.15,
+    "windowWidth": 2.5,
+    "frame": "bronze",
+    "sofaOffset": -0.15
+  },
+  "width": 2.5,
+  "barrier": false,
+  "shell": {
+    "isBox3": true,
+    "min": {
+      "x": -4.922999858856201,
+      "y": -0.4320000112056732,
+      "z": -2.8559999465942383
+    },
+    "max": {
+      "x": 4.55049991607666,
+      "y": 2.7799999713897705,
+      "z": 2.799999952316284
+    }
+  },
+  "glazing": [
+    "iron",
+    "bronze",
+    "glass",
+    "EPDM",
+    "travertine",
+    "linen"
+  ],
+  "mirrors": 1,
+  "probes": [
+    {
+      "invalid": 18,
+      "blocked": 3801,
+      "filtered": 40884,
+      "nonfinite": 0
+    },
+    {
+      "invalid": 18,
+      "blocked": 3881,
+      "filtered": 40804,
+      "nonfinite": 0
+    }
+  ],
+  "hdr": 960,
+  "assemblies": 15
+}

@@ -1,0 +1,17 @@
+{
+  "recorded": "EngineeringIntelligenceForge inventory-first policy and MotionForge backend qualification",
+  "timestamp": "2026-12-20T19:49:01.101120+00:00"
+}
+Latest authorized order: EI-MOTION-001 · MotionForge animation inventory continues EI-ACQ-001
+Inspect the latest playable at /Users/johnbarros/Documents/Codex/2026-12-06/exactly-we-don-t-need-to/BARROS-Spatial/04_Engines/MotionForge/Inventory-001/assets/Walk.html
+EI-MOTION.01 Inspect Tripo operations, available presets and credit information without spending. Identify any limits of pricing evidence. | EngineeringIntelligenceForge and MotionForge Implemented Verified | proof/tripo.json proof/presets.json proof/cost.json
+EI-MOTION.02 Enable the bundled Rigify and exercise Blender native operations in isolation | EngineeringIntelligenceForge and MotionForge Implemented Verified | assets/Control.blend proof/rigify.json proof/native.json
+EI-MOTION.03 Acquire free Quaternius libraries 1 and 2 and verify import | EngineeringIntelligenceForge and MotionForge Implemented Verified | proof/libraries.json proof/bake.log
+EI-MOTION.04 Test Rokoko retarget, bake and export on a compatible pair | EngineeringIntelligenceForge and MotionForge Implemented Verified | proof/retarget.json proof/playback.json proof/preview.txt assets/Walk.html
+EI-MOTION.05 Register findings and require existing inventory review before development or acquisition | EngineeringIntelligenceForge and MotionForge Implemented Verified | ../../CapabilityForge/EI/animation-inventory.json proof/registry.log ../../../09_Verification/receipts/EI-MOTION-001.json
+EI-MOTION.06 Keep ALPINE intact | EngineeringIntelligenceForge and MotionForge Implemented Verified | proof/frozen.json
+Outstanding
+0
+Missing or stale
+0
+Artistic authority requires an explicit operator decision. Measurements cannot provide it.

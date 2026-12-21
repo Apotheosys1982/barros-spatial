@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meridian 01 • Aether furniture studies</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;background:#1b1917;color:#efe6da;font:16px/1.55 system-ui;max-width:1480px;padding:0 5vw 6em}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+header,footer{border-bottom:1px solid #534638;padding:22px 0}
+header,small,label,footer{font:600 11px/1.6 system-ui;letter-spacing:.17em;text-transform:uppercase;color:#e2b889}
+a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}
+header a{color:#211e19;background:#ebc598;padding:10px 18px;letter-spacing:.09em}
+h1,h2{font:normal clamp(44px,6vw,86px)/1 Georgia;letter-spacing:-.045em;margin:.56em 0 .38em}
+h1 em{font-weight:normal;color:#c59c71}h2{font-size:clamp(36px,4vw,57px)}
+p{max-width:54ch;color:#c1b8ad;margin:.5em 0 1.5em}img,video{display:block;width:100%;background:#352f29}
+figure{margin:0}figcaption{margin:10px 0 20px;color:#d2c5b7;font-size:14px}section{margin:58px 0;border-top:1px solid #534638;padding-top:25px}
+.grid,.three{display:grid;grid-template-columns:1fr 1fr;gap:18px}.three{grid-template-columns:repeat(3,1fr)}
+.three p{font-size:14px}.three b{color:#efbe89}
+nav{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px}button{background:transparent;color:inherit;border:1px solid #746252;padding:10px 14px;font:inherit;font-size:14px;cursor:pointer}button[aria-pressed=true]{background:#ebc598;color:#261d12}
+#viewer{position:relative;overflow:hidden;background:#241d17}#viewer img{position:absolute;inset:0;height:100%;object-fit:contain}#line{position:absolute;top:0;bottom:0;width:2px;background:white;box-shadow:0 0 6px black}
+input{accent-color:#ecc391;flex:1;min-width:40px;margin:20px 0}label{max-width:33%}
+@media(max-width:740px){.grid,.three{grid-template-columns:1fr}header{gap:8px}header,small,label{font-size:10px}.row{gap:6px}section{margin:26px 0}}
+</style>
+<header>BARROS　 /　 Aether Observatory<a href="Aether.html">Open room　↗</a></header>
+<div class="row"><h1>Meridian <em>01</em></h1><small>Furniture study　 /　 Review pending</small></div>
+<figure><a href="evidence/path.png"><img src="evidence/path.png" alt="Path-traced reconstruction of the walnut cradle with two seats and dark bolster"></a><figcaption>Original 3D reconstruction　 ·　 48-sample studio path trace　 ·　 3107 × 1121 × 860 mm</figcaption></figure>
+<section><small>01　 /　 Direction</small><h2>Three ways to hold a seat</h2>
+<p>The view from the passage decided the brief. The back had to carry the design even when the cushions disappeared from sight.</p>
+<div class="three">
+<figure><a href="art/A.png"><img src="art/A.png" alt="Meridian concept"></a><figcaption><b>A　 /　 Meridian</b>　 Selected</figcaption><p>The walnut shell turns the full corner. A slim deck leaves daylight below the seat.</p></figure>
+<figure><a href="art/B.png"><img src="art/B.png" alt="Eclipse concept"></a><figcaption>B　 /　 Eclipse</figcaption><p>Fine channel work. The descending back gives too little support at the far end.</p></figure>
+<figure><a href="art/C.png"><img src="art/C.png" alt="Rigel concept"></a><figcaption>C　 /　 Rigel</figcaption><p>Strong visible joints. The woven lattice competes with the window grid.</p></figure>
+</div>
+<div class="grid"><figure><a href="art/views.png"><img loading="lazy" src="art/views.png" alt="Generated design elevations"></a><figcaption>Generated elevations. Written dimensions control the depth.</figcaption></figure><figure><a href="art/details.png"><img loading="lazy" src="art/details.png" alt="Generated construction studies"></a><figcaption>Generated material studies. Inspect the modeled returns below.</figcaption></figure></div></section>
+<section><small>02　 /　 Correspondence</small><h2>From concept to room</h2>
+<p>Drag to compare. The first pair compares a generated design with modeled geometry. The room pairs use the same camera in both builds.</p>
+<nav id="choices"></nav>
+<div id="viewer"><img id="after" alt="Reconstruction"><img id="before" alt="Reference"><div id="line"></div></div>
+<div class="row"><label for="split" id="leftLabel"></label><input id="split" type="range" value="48" aria-label="Reveal left image"><label id="rightLabel" for="split"></label></div>
+<figcaption id="note"></figcaption></section>
+<section><small>03　 /　 Construction</small><h2>The return, the seam and the load</h2>
+<div class="grid" id="details"></div>
+<a href="alternate.jpg"><img loading="lazy" src="alternate.jpg" alt="Oiled walnut back"></a>
+<figcaption>Reverse studio view. Horizontal figured grain turns into both arms.</figcaption>
+</section>
+<section><small>04　 /　 In the engine</small><h2>Seen from the passage</h2>
+<video controls muted loop preload="metadata" poster="evidence/passage.jpg" src="Passage.mp4"></video>
+<p>Three-second camera track. In the playable build choose Explore, then press J for the sofa view. Press J again to return to your previous position.</p>
+</section>
+<footer><a href="qa.md">Independent review ↗</a><a href="art/reassessment.md">Ten-asset audit ↗</a><a href="Walk.mp4">Walkthrough ↗</a><a href="METRICS.md">Measurements ↗</a></footer>
+<script>
+const el=id=>document.getElementById(id)
+const scenes=[
+ ['Design','art/refined.png','hero.jpg','Refined concept','Studio mesh','16/9','The arm ends are rounder and the folds are softer in the mesh. Camera matching is approximate.'],
+ ...[['Hearth','room'],['Passage','passage'],['Arm','arm'],['Wide','front']].map(([title,id])=>[title,'evidence/old-'+id+'.jpg','evidence/'+id+'.jpg','Atelier','Meridian','5/3','Matched poses. The second build includes a fresh lighting bake and new foot contacts.']),
+ ['Bounce','evidence/no-bounce.png','evidence/bounce.png','Indirect off','Indirect on','16/9','Fixed direct lighting, 1.08 exposure and the same captured reflection field.'],
+ ['Correction','evidence/rejected1/detail.jpg','detail.jpg','Rejected','Revised','4/3','The fabric and wood originally shared an end plane. The revised end rolls over the timber. Framing changed slightly.']]
+function draw(){let x=el('split').value;el('line').style.left=x+'%';el('before').style.clipPath='inset(0 '+(100-x)+'% 0 0)'}
+for(const [name,a,b,l,r,ratio,note] of scenes){
+ const btn=document.createElement('button');btn.textContent=name;el('choices').appendChild(btn)
+ btn.onclick=()=>{for(const child of el('choices').children)child.setAttribute('aria-pressed',child===btn)
+ el('viewer').style.aspectRatio=ratio;el('before').src=a;el('after').src=b;el('leftLabel').textContent=l;el('rightLabel').textContent=r;el('note').textContent=note;draw()}
+}
+el('split').oninput=draw;el('choices').firstChild.click()
+for(const [name,caption] of [['detail','Upholstered cap and welt'],['joint','Paired inlays at the ash foot'],['stitches','Espresso bolster with 48 wrap stitches'],['front','Orthographic inspection']]){
+ el('details').insertAdjacentHTML('beforeend','<figure><a href="'+name+'.jpg"><img loading="lazy" src="'+name+'.jpg" alt="'+caption+'"></a><figcaption>'+caption+'</figcaption></figure>')
+}
+</script></html>

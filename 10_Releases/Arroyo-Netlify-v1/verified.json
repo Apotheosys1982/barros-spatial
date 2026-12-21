@@ -1,0 +1,31 @@
+{
+  "time": "2026-12-18T11:48:09.989Z",
+  "url": "https://barros-arroyo.netlify.app/",
+  "chrome": "159.0.8154.108",
+  "status": 200,
+  "bytes": 16127229,
+  "sha256": "c353ffd99fc8c971bd20fcb9c8964a0d4fd96fbc00e7508e74842bdd6931d936",
+  "matchedWithoutHostingMarkup": true,
+  "layouts": [
+    {
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "width": 390,
+      "height": 844
+    },
+    {
+      "width": 844,
+      "height": 390
+    },
+    {
+      "width": 360,
+      "height": 740
+    }
+  ],
+  "tourAdvanced": true,
+  "freeWalkMovement": true,
+  "gl": 0,
+  "errors": []
+}

@@ -1,0 +1,11 @@
+{
+  "steps": 18,
+  "maxDisplacementM": 0.2760163142225102,
+  "verticesOver1mm": 4459,
+  "hems": 5,
+  "importMs": 40.791124978568405,
+  "recipeAndSaveMs": 1294.6418750216253,
+  "exportMs": 48.57695795362815,
+  "totalMs": 1384.0099579538219,
+  "bytes": 3257272
+}

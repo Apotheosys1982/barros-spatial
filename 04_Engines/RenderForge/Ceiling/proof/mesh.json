@@ -1,0 +1,32 @@
+{
+  "house": {
+    "bytesBefore": 6069986,
+    "bytesAfter": 2001075,
+    "decodedBefore": 10666752,
+    "decodedAfter": 4050160,
+    "triangles": 111112,
+    "rotated": 58298,
+    "values": 2666688,
+    "sha": "d52ec2a8ae28b8ea26c61307a422117963780a81e2daa6625a276347925640ff"
+  },
+  "rooms": {
+    "bytesBefore": 3777088,
+    "bytesAfter": 3736257,
+    "decodedBefore": 6852920,
+    "decodedAfter": 6852920,
+    "triangles": 159780,
+    "rotated": 61208,
+    "values": 3834720,
+    "sha": "c1f7ef199715de95342f6bcbaed6d48aaaad4cdf7cd1aaa905b06109383726d5"
+  },
+  "garden": {
+    "bytesBefore": 1934905,
+    "bytesAfter": 1655890,
+    "decodedBefore": 3111924,
+    "decodedAfter": 2846292,
+    "triangles": 70240,
+    "rotated": 62705,
+    "values": 2265882,
+    "sha": "ca582f7ede2bdcb0ff79d761b9a47c8c865af8770a1989344a19b4b6370e1b7b"
+  }
+}

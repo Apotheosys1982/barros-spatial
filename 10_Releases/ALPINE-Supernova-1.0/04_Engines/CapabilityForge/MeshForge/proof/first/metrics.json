@@ -1,0 +1,15 @@
+{
+  "input": "4aabc402a058d1e45c8ad038eb7878dfc77dac9492e6a9f2e6379926c8c73f4c",
+  "view": "rear",
+  "device": "cpu",
+  "threads": 3,
+  "pythonSocketGuard": true,
+  "grid": 160,
+  "bake": 768,
+  "stages": {
+    "imports": {
+      "elapsed": 20.053313333017286,
+      "peakRSS": 296009728
+    }
+  }
+}

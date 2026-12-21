@@ -1,0 +1,12 @@
+set -e
+sh pressure.sh >>proof/pressure.log
+/usr/bin/time -l node build.mjs >proof/build.log 2>&1
+head -3 proof/build.log
+sh preserve.sh >proof/preserve.log
+/usr/bin/time -l sh motion.sh >proof/clip.log 2>&1
+sh review-frames.sh
+sh arc/replay.sh
+node arc-test.mjs
+sh pressure.sh >>proof/pressure.log
+/usr/bin/time -l sh verify-flow.sh >proof/verify.log 2>&1
+sh pressure.sh >>proof/pressure.log

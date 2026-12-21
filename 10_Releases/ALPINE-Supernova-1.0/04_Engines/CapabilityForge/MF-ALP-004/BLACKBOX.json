@@ -1,0 +1,132 @@
+{
+  "order": "MF-ALP-004",
+  "status": "Local playable study. Independent art review and John Barros approval pending.",
+  "unchanged": {
+    "lab/control/C.glb": "ef165bcecf0f35637ac948b70ed848baf83618286e3b8dec1322944e77d4ec3e",
+    "lab/control/B.glb": "b025522904aefae0962fb9bfc208d868eeb561b0d847493023352a4f2b9a274f",
+    "lab/control/A.glb": "9fae35ebd288e0c9d54567852048b9a4f93a315a010e951c9268b5d694eefbb6",
+    "lab/control/D.glb": "ad6e046ad9813e96b85ce8ebf78bd0ec9bc37687fa4ae8fc549285c4c24f8e4b",
+    "lab/references/supernova.jpg": "a1e418f46c15aa8647dbc908182ee37d36ec0bc17a4af78fc63b6e594ccdb421",
+    "lab/references/fir.webp": "c045f4f32072f078d253f96b0701d1a2fd811fe9befe0f09b0ef71c5e3896b18",
+    "lab/references/mineral.webp": "c727131633a21fe7ff47eeaa24cf7f2fb87fd33a068a337e13a858737aaf16c9",
+    "lab/references/daylight.jpg": "26d82b973d1fa6a34c330d6a205c3eebbdb244ccc8971e7270c67ddb2dd4c684",
+    "lab/src/kestrel/plan.json": "d584fc20fe72efc74c7061777ca82ab1e3d09ddbc1925a8a25f96e7a8efcb919",
+    "lab/src/kestrel/kit.js": "533ec35ee261d842f353fd09c06ce719e3e90d4e716a6872daa7e3dbd131c04d",
+    "lab/src/kestrel/station.js": "3021419243d36b0541b0a3d6bf5bf51bf2449bb1a95e94dfed98c1bf39d4a304",
+    "lab/src/kestrel/lib/kit.js": "e520c8b201dc23e66fca28524fc4b1843b88ee091b232a4d4e34805295ab2d7a"
+  },
+  "tripoJobs": 0,
+  "desktop": {
+    "lab/ALPINE.html": "9f40793faa8508a349492cdbc668d90d1e603722dfcacd398b1f88783584b1da",
+    "proof/Kestrel.mp4": "c1aa594511831ca8a149a15f8e2a86125cc044c36cafc2b8fd9ae8dc6972d192",
+    "proof/Air.mp4": "26bb30c60818039138a6cd330ad632122425a963e4eb6b14b4e3ee102c361a68"
+  },
+  "recordedRun": {
+    "input": "Automated key events on the live game",
+    "gateScore": 10,
+    "style": 2100,
+    "dropM": 126.96926738820055,
+    "simSeconds": 31.541666666666668,
+    "landings": [
+      {
+        "name": "LandingCompleted",
+        "id": "1797777625487-7",
+        "tick": 901,
+        "lip": 0,
+        "turns": 1,
+        "grab": true,
+        "peak": 5.056373390074042,
+        "seconds": 1.525,
+        "points": 460
+      },
+      {
+        "name": "LandingCompleted",
+        "id": "1797777625487-13",
+        "tick": 1905,
+        "lip": 1,
+        "turns": -1,
+        "grab": false,
+        "peak": 5.876072984934834,
+        "seconds": 1.7166666666666666,
+        "points": 360
+      },
+      {
+        "name": "LandingCompleted",
+        "id": "1797777625487-19",
+        "tick": 2840,
+        "lip": 2,
+        "turns": 2,
+        "grab": true,
+        "peak": 5.893597643055487,
+        "seconds": 1.8,
+        "points": 820
+      },
+      {
+        "name": "LandingCompleted",
+        "id": "1797777625487-24",
+        "tick": 3660,
+        "lip": 3,
+        "turns": 1,
+        "grab": true,
+        "peak": 3.8172417641155003,
+        "seconds": 1.3416666666666666,
+        "points": 460
+      }
+    ],
+    "compositorFrames": 1895,
+    "encodedFrames": 1993
+  },
+  "technical": {
+    "surfaceRuns": 10,
+    "manualOverrideRuns": 48,
+    "maxGripProxyErrorMetres": 0.004650509858150446,
+    "offlineSamples": 21
+  },
+  "performance": {
+    "method": "Headless offline Chrome, direct file, automated reversal, no input after start. rAF intervals and JS step-to-submit only.",
+    "limitations": "One minute at 1280x720 after warm-up. Browser timing only. RSS summed across child processes can count shared pages more than once.",
+    "system": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+    "memory": 8589934592,
+    "metrics": {
+      "count": 3580,
+      "seconds": 60.04749999999706,
+      "fps": 59.61946792123195,
+      "interval": {
+        "mean": 16.773044692736608,
+        "p50": 16.69999999999709,
+        "p95": 16.700000000004366,
+        "p99": 16.80000000000291,
+        "max": 33.400000000001455,
+        "over50": 0
+      },
+      "logic": {
+        "mean": 0.09611731792628432,
+        "p50": 0.10000002384185791,
+        "p95": 0.19999998807907104,
+        "p99": 0.30000001192092896,
+        "max": 0.6000000238418579,
+        "over50": 0
+      },
+      "updateAndSubmit": {
+        "mean": 5.373128491440299,
+        "p50": 5.700000047683716,
+        "p95": 6.5,
+        "p99": 6.800000011920929,
+        "max": 23.19999998807907,
+        "over50": 0
+      }
+    },
+    "peakSampledProcessGroupRSSKiB": 1607312,
+    "power": {
+      "ts": 1797777739.55002,
+      "rssKiB": 928,
+      "largestKiB": 928,
+      "processes": 1,
+      "power": "Now drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t90%; AC attached; not charging present: true",
+      "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+      "lowPower": [
+        " lowpowermode         1"
+      ]
+    }
+  }
+}

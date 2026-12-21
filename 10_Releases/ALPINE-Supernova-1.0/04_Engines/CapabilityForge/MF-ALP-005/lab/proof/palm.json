@@ -1,0 +1,49 @@
+[
+  {
+    "force": "",
+    "data": {
+      "Weddle": {
+        "samples": 107,
+        "minDown": 0.988229273131733,
+        "maxDown": 0.9998992248677956,
+        "maxNearestVertexToNominalToeEdge": 0.013878329912122116,
+        "minAlong": 0.08808148533402493,
+        "maxAlong": 0.10013110401461629
+      },
+      "Indy": {
+        "samples": 43,
+        "minDown": 0.9878373021479692,
+        "maxDown": 0.9955260390710226,
+        "maxNearestVertexToNominalToeEdge": 0.011521622110001796,
+        "minAlong": -0.00532476069078868,
+        "maxAlong": -0.0025782694968988795
+      }
+    }
+  },
+  {
+    "force": "Weddle",
+    "data": {
+      "Weddle": {
+        "samples": 150,
+        "minDown": 0.988229273131733,
+        "maxDown": 0.9998992248677956,
+        "maxNearestVertexToNominalToeEdge": 0.013878329912122116,
+        "minAlong": 0.08808148533402493,
+        "maxAlong": 0.10054890751221732
+      }
+    }
+  },
+  {
+    "force": "Indy",
+    "data": {
+      "Indy": {
+        "samples": 150,
+        "minDown": 0.9871688168795276,
+        "maxDown": 0.9997831625892619,
+        "maxNearestVertexToNominalToeEdge": 0.011828381199355644,
+        "minAlong": -0.010240860912663897,
+        "maxAlong": -0.0017103265943677077
+      }
+    }
+  }
+]

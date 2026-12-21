@@ -1,0 +1,30 @@
+{
+  "sha256": "4cc03c210796c7891db97fd32b3b48546fe045244daaca7f26815588faa4bd6e",
+  "checks": [
+    {
+      "name": "Overhead marker and behind-camera edge arrow appear simultaneously and update with camera movement",
+      "ash": {
+        "edge": false,
+        "transform": "translate3d(731px, 305px, 0px)",
+        "text": "Ash 8 m"
+      },
+      "rusty": {
+        "edge": true,
+        "transform": "translate3d(685px, 815px, 0px)",
+        "text": "Rusty 8 m"
+      }
+    },
+    {
+      "name": "Colored triangle pixels remain visible over an opaque layer covering the rendered world",
+      "pixelProof": [
+        230,
+        293
+      ]
+    },
+    {
+      "name": "Waypoint layer resumes with Wildwood and stays hidden on the title and in regular cat play"
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

@@ -1,0 +1,98 @@
+{
+  "baseline": "82a936417bf221c9b848f94762af53f319dc260267e4b8c3f0e7063843e72678",
+  "candidate": "82cf3cf8f4b94f33207400ab1efcdaf9cef374172c1f17d687b84b984da029b6",
+  "chrome": "159.0.8154.108",
+  "poses": {
+    "mirror": {
+      "boxXYWH": [
+        238,
+        145,
+        84,
+        80
+      ],
+      "meanA": 111.00064053571441,
+      "meanB": 126.88952056547585,
+      "gradA": 3.83669032738096,
+      "gradB": 4.976240952380968,
+      "mae": 25.738884732142825
+    },
+    "bath": {
+      "boxXYWH": [
+        190,
+        100,
+        90,
+        68
+      ],
+      "meanA": 85.1212658496736,
+      "meanB": 86.9944147385627,
+      "gradA": 7.423901862745138,
+      "gradB": 9.207679901960782,
+      "mae": 11.227210261437886
+    },
+    "lounge": {
+      "boxXYWH": [
+        30,
+        140,
+        380,
+        170
+      ],
+      "meanA": 77.35024073993834,
+      "meanB": 74.95353348916368,
+      "gradA": 5.259500086686914,
+      "gradB": 5.328439148606515,
+      "mae": 4.540915455108328
+    },
+    "shower": {
+      "boxXYWH": [
+        270,
+        70,
+        140,
+        170
+      ],
+      "meanA": 112.47109317647055,
+      "meanB": 95.98487136134457,
+      "gradA": 3.287882731092596,
+      "gradB": 3.162949630252281,
+      "mae": 17.10468721008379
+    },
+    "pane": {
+      "boxXYWH": [
+        201,
+        80,
+        170,
+        210
+      ],
+      "meanA": 95.69260033613521,
+      "meanB": 87.71930287955148,
+      "gradA": 5.69609169747945,
+      "gradB": 5.8512289691881785,
+      "mae": 8.737203002800833
+    }
+  },
+  "temporal": {
+    "../V2/Continuity.html": {
+      "handoffFrame": 37,
+      "handoff": 0.17780671296296297,
+      "max": 1.5120081018518519,
+      "median": {
+        "enabled": 20.600000023841858,
+        "disabled": 7.099999964237213
+      }
+    },
+    "Solstice.html": {
+      "handoffFrame": 37,
+      "handoff": 0.1255787037037037,
+      "max": 1.9842303240740742,
+      "median": {
+        "enabled": 17.799999952316284,
+        "disabled": 12.899999976158142
+      }
+    }
+  },
+  "targetBytes": {
+    "../V2/Continuity.html": 21233664,
+    "Solstice.html": 9437184
+  },
+  "targetPixelsSaved": 0.5555555555555556,
+  "limit": "RGB-derived display luma in 8-bit code values. Mean absolute horizontal difference measures local spatial contrast, which also changes with illumination and noise. Whole production builds vary in multiple ways. Use the paired single-effect controls from each runtime JSON to isolate mechanisms."
+}

@@ -1,0 +1,134 @@
+import {run} from './browser.mjs'
+import fs from 'node:fs'
+import assert from 'node:assert/strict'
+import {spawn} from 'node:child_process'
+const phone=process.argv.includes('--phone')
+const film=process.argv.includes('--film'),fps=24
+const trace=[],captures=[],challenge=process.argv.includes('--challenge'), checks={}
+await run(async(p,info)=>{
+ await p.evaluate(()=>{rf.inspect();window.sfx=[];window.audioStamp=(k,t)=>sfx.push([k,t])})
+ if(phone)await p.tap('#play');else await p.click('#play')
+ await p.waitForFunction(()=>rf.state().mode==='play')
+ const out=film?spawn('ffmpeg',['-loglevel','error','-y','-f','image2pipe','-r',String(fps),'-vcodec','mjpeg','-i','-','-an','-vf','scale=in_range=full:out_range=tv','-c:v','libx264','-threads','3','-crf','19','-pix_fmt','yuv420p','-movflags','+faststart','.tmp/route.mp4'],{stdio:['pipe','inherit','inherit']}):null
+ let n=0
+ async function tick(a={}){
+ const q=await p.evaluate(({a,fps,phone})=>{
+ let r=rf,s=r.state(),b=r.body,c=r.cam
+ const down=window.kset??=new Set()
+ let controls=new Set()
+ let [x,y,z]=b.position
+ let yaw=s.yaw,pitch=s.pitch,dy=0
+ let goal=a.point
+ let dist=0,fire=false
+ if(a.bots){
+ if(a.bots[0]===0||a.bots[0]===3||a.bots[0]===5)controls.add('KeyQ')
+ let j=a.bots.map(i=>r.bots[i]).find(b=>b.active)
+ if(j){const t=j.model.position;goal=[t.x,t.z,t.y];fire=true}
+ }
+ if(goal){
+ const dx=goal[0]-x,dz=goal[1]-z
+ dist=Math.hypot(dx,dz)
+ dy=Math.atan2(-dx,-dz)-yaw
+ dy=Math.atan2(Math.sin(dy),Math.cos(dy))
+ const damp=lim=>Math.max(-lim,Math.min(lim,dy))
+ yaw+=damp(3.65/fps)
+ let dp=Math.atan2((goal[2]??1.63)-y-1.68,dist)-pitch
+ pitch+=Math.min(2/fps,Math.max(-2/fps,dp))
+ if(a.move&&Math.abs(dy)<.38&&dist>(a.stop??.68))controls.add('KeyW')
+ if(fire&&Math.abs(dy)<.054&&Math.abs(dp)<.05)controls.add('KeyF')
+ }
+ if(a.use)controls.add('KeyE')
+ if(a.jumpZ&&Math.abs(z-2.85)<a.jumpZ&&b.grounded&&b.position[1]<.1)controls.add('Space')
+ if(phone){
+ // Replay thumb input through pointer listeners. A separate CDP test exercises native pointer capture.
+ const cv=r.gl.domElement
+ const send=(type,id,x,y)=>cv.dispatchEvent(new PointerEvent('pointer'+type,{pointerId:id,pointerType:'touch',clientX:x,clientY:y,bubbles:true,cancelable:true}))
+ const drag=(id,x,y)=>{if(!window['pressed'+id]){send('down',id,x,y);window['pressed'+id]=true}}
+ const release=(id,x,y)=>{if(window['pressed'+id]){send('up',id,x,y);window['pressed'+id]=false}}
+ if(controls.has('KeyW')){drag(3,140,210);send('move',3,140,125)}
+ else release(3,140,125)
+ const dx=yaw-s.yaw,dp=pitch-s.pitch
+ if(Math.abs(dx)+Math.abs(dp)>.003){
+ const speed=.0027*560/Math.max(270,innerHeight)
+ const mx=-dx/speed,my=-dp/(speed*.85)
+ send('down',4,630,175)
+ if(Math.hypot(mx,my)<10)send('move',4,645,175)
+ send('move',4,630+mx,175+my)
+ send('up',4,630+mx,175+my)
+ }
+ if(controls.has('KeyF')){send('down',5,640,200);send('up',5,640,200)}
+ }else{
+ for(let k of down)if(!controls.has(k))window.dispatchEvent(new KeyboardEvent('keyup',{code:k}))
+ for(let k of controls)if(!down.has(k))window.dispatchEvent(new KeyboardEvent('keydown',{code:k}))
+ window.kset=controls
+ r.look(yaw,pitch)}r.step(1/fps)
+ return {...r.state(),pos:b.position.map(k=>+k.toFixed(2)),dist,dy,fire,jumps:b.jumps,impacts:b.impacts,error:r.gl.getContext().getError()}
+ },{a,fps,phone})
+ if(q.error||q.mode==='down')throw Error(JSON.stringify(q))
+ trace.push(q)
+ if(film){
+ const data=await p.screenshot({type:'jpeg',quality:91,timeout:8000})
+ if(!out.stdin.write(data))await new Promise(ok=>out.stdin.once('drain',ok))
+ }
+ n++;return q
+ }
+ async function move(x,z,jumpZ=0,stop=.68){
+ const a={point:[x,z],move:true,jumpZ,stop}
+ let q
+ for(let i=0;i<fps*9;i++){q=await tick(a);if(q.dist<=stop)break}
+ if(q.dist>stop)throw Error('stuck '+JSON.stringify(a)+' '+JSON.stringify(q))
+ await hold(.32)
+ }
+ async function hold(t,a={}){let q;for(let i=0;i<t*fps;i++)q=await tick(a);return q}
+ async function tune(...bots){
+ for(let i=0;i<fps*8;i++){let q=await tick({bots});if(!q.fire)return}
+ throw Error('bot obstruction '+bots+' '+JSON.stringify(trace.at(-1)))
+ }
+ async function snap(k){
+ if(challenge||phone)return;let q=trace.at(-1)
+ console.log(k,q.pos,q.stage,q.seq,q.repairs,q.hp,q.jumps,q.elapsed)
+ await p.screenshot({path:'proof/'+k+'.jpg',quality:92});captures.push(k)
+ }
+ async function link(i){
+ const point=await p.evaluate(i=>[...rf.P.stations[i].slice(0,2),1.4],i)
+ await hold(.85,{point});await tick({use:true});await hold(.59)
+ }
+ try{
+ await hold(.77);await tune(0,1);await snap('approach')
+ await move(-5.95,12.85);await link(0);await snap('power')
+ await move(-2.3,10.2);await move(0,5)
+ if(challenge){
+ const blocked=await hold(1.38,{point:[0,-1.35],move:true})
+ checks.sill=blocked.pos;assert.ok(blocked.pos[2]>2.8&&blocked.stage===1)
+ await move(0,5.5)
+ }
+ await move(0,-1.35,1.45);await snap('threshold')
+ if(challenge){
+ await p.keyboard.press('r')
+ const restored=await tick()
+ checks.restore=[restored.cp,restored.repairs,restored.hp]
+ assert.deepEqual(checks.restore,[2,2,100])
+ }
+ await tune(2)
+ await move(2.9,-3.9)
+ await tune(3);await snap('core')
+ await move(7.98,-4.27);await link(2);await snap('east')
+ if(challenge){
+ await link(2);checks.repeat=(await tick()).seq;assert.equal(checks.repeat,1)
+ await move(2.9,-3.9);await move(-2.7,-3.71);await move(-7.91,-4.4);await link(1);checks.wrong=(await tick()).seq;assert.equal(checks.wrong,0)
+ await move(-2.7,-3.71);await move(2.9,-3.9);await move(7.98,-4.27)
+ await link(2);checks.corrected=(await tick()).seq;assert.equal(checks.corrected,1)
+ console.log(checks);fs.writeFileSync('proof/challenge.json',JSON.stringify(checks,null,2));return
+ }
+ await move(3.3,-8.5);await move(2.6,-12.4);await tune(4);await move(.1,-12.56);await link(3)
+ await move(-3,-12.2);await move(-3.26,-6.4);await move(-7.91,-4.4);await link(1);await snap('west')
+ await move(-2.7,-3.71);await move(0,-.3);await move(0,6.4,1.48)
+ await tune(5,6);await snap('return')
+ await move(2.66,13.2);await move(4.7,15.35);await link(4)
+ const q=await hold(1);await snap('complete')
+ assert.equal(q.mode,'win');assert.equal(q.jumps,2);assert.equal(q.repairs,7)
+ if(phone){fs.writeFileSync('proof/phone/mission.json',JSON.stringify({info,frames:n,final:q},null,2));console.log(q.mode,q.repairs,q.shots,q.jumps);return}
+ fs.writeFileSync('proof/cues.json',JSON.stringify(await p.evaluate(()=>sfx)))
+ fs.writeFileSync('proof/loop.json',JSON.stringify({info,fps,frames:n,captures,final:q,trace:trace.filter((_,i)=>i%fps===0)},null,1))
+ }finally{if(out){out.stdin.end();await new Promise(ok=>out.on('close',ok))}}
+},phone?844:film?1280:960,phone?390:film?720:540,phone)

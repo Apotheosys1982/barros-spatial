@@ -1,0 +1,10 @@
+{
+  "status": "failed",
+  "offline": true,
+  "checks": [],
+  "errors": [
+    "AssertionError [ERR_ASSERTION]: [0,0.14,0.5710834333333299]\n    at file:///Users/johnbarros/Documents/Codex/2026-12-06/exactly-we-don-t-need-to/BARROS-Spatial/04_Engines/WorldForge/tools/cabin-traversal.mjs:68:12"
+  ],
+  "sha256": "b85c170e83cff4bf61d768065d94e28af95b3872277cd8917cdfc0d6349cebdc",
+  "chrome": "158.0.8127.108"
+}

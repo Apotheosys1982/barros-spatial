@@ -1,0 +1,650 @@
+{
+  "app": "62ff64cb21f6d60bfeb70c7d09b61bc762011aab47f8cc3ac7c8acb5244eb27b",
+  "width": 1280,
+  "height": 720,
+  "duration": 900,
+  "start": "2026-12-20T15:42:53.461Z",
+  "version": "159.0.8154.108",
+  "cpu": "Apple A18 Pro",
+  "memoryBytes": 8589934592,
+  "os": "26.5.2",
+  "scenario": "Headless offline Chrome, direct file, consecutive live 4-course races with automated keyboard steering, music, snow, assisted tricks and local PB after each first run. rAF intervals and JS step-to-submit only.",
+  "samples": [
+    {
+      "at": 2893.899999976158,
+      "ticks": 241,
+      "geometry": 35,
+      "textures": 29,
+      "active": true,
+      "heap": 212000000,
+      "frames": 121,
+      "swap": "total = 3072.00M  used = 1811.88M  free = 1260.12M  (encrypted)",
+      "pressure": "System-wide memory free percentage: 56%"
+    },
+    {
+      "at": 32916.80000001192,
+      "ticks": 3845,
+      "geometry": 82,
+      "textures": 30,
+      "active": true,
+      "heap": 212000000,
+      "frames": 1923,
+      "swap": "total = 3072.00M  used = 1811.88M  free = 1260.12M  (encrypted)",
+      "pressure": "System-wide memory free percentage: 56%"
+    },
+    {
+      "at": 62936.69999998808,
+      "ticks": 3263,
+      "geometry": 86,
+      "textures": 42,
+      "active": true,
+      "heap": 212000000,
+      "frames": 3721,
+      "swap": "total = 3072.00M  used = 1811.88M  free = 1260.12M  (encrypted)",
+      "pressure": "System-wide memory free percentage: 55%"
+    },
+    {
+      "at": 92953.59999996424,
+      "ticks": 2932,
+      "geometry": 86,
+      "textures": 42,
+      "active": true,
+      "heap": 212000000,
+      "frames": 5522,
+      "swap": "total = 3072.00M  used = 1811.88M  free = 1260.12M  (encrypted)",
+      "pressure": "System-wide memory free percentage: 53%"
+    },
+    {
+      "at": 122969.30000001192,
+      "ticks": 2937,
+      "geometry": 86,
+      "textures": 42,
+      "active": true,
+      "heap": 212000000,
+      "frames": 7323,
+      "swap": "total = 3072.00M  used = 1811.88M  free = 1260.12M  (encrypted)",
+      "pressure": "System-wide memory free percentage: 53%"
+    },
+    {
+      "at": 152986.19999998808,
+      "ticks": 3117,
+      "geometry": 86,
+      "textures": 42,
+      "active": true,
+      "heap": 212000000,
+      "frames": 9124,
+      "swap": "total = 3072.00M  used = 1811.88M  free = 1260.12M  (encrypted)",
+      "pressure": "System-wide memory free percentage: 56%"
+    },
+    {
+      "at": 183006.69999998808,
+      "ticks": 2797,
+      "geometry": 86,
+      "textures": 42,
+      "active": true,
+      "heap": 212000000,
+      "frames": 10925,
+      "swap": "total = 3072.00M  used = 1811.88M  free = 1260.12M  (encrypted)",
+      "pressure": "System-wide memory free percentage: 56%"
+    },
+    {
+      "at": 213023.19999998808,
+      "ticks": 2672,
+      "geometry": 86,
+      "textures": 42,
+      "active": true,
+      "heap": 212000000,
+      "frames": 12726,
+      "swap": "total = 3072.00M  used = 1811.88M  free = 1260.12M  (encrypted)",
+      "pressure": "System-wide memory free percentage: 56%"
+    },
+    {
+      "at": 243042.19999998808,
+      "ticks": 2799,
+      "geometry": 86,
+      "textures": 42,
+      "active": true,
+      "heap": 212000000,
+      "frames": 14527,
+      "swap": "total = 3072.00M  used = 1811.88M  free = 1260.12M  (encrypted)",
+      "pressure": "System-wide memory free percentage: 56%"
+    },
+    {
+      "at": 273061.39999997616,
+      "ticks": 3083,
+      "geometry": 86,
+      "textures": 42,
+      "active": true,
+      "heap": 212000000,
+      "frames": 16328,
+      "swap": "total = 3072.00M  used = 1811.88M  free = 1260.12M  (encrypted)",
+      "pressure": "System-wide memory free percentage: 55%"
+    },
+    {
+      "at": 303086.09999996424,
+      "ticks": 2503,
+      "geometry": 86,
+      "textures": 42,
+      "active": true,
+      "heap": 212000000,
+      "frames": 18130,
+      "swap": "total = 3072.00M  used = 1811.88M  free = 1260.12M  (encrypted)",
+      "pressure": "System-wide memory free percentage: 49%"
+    },
+    {
+      "at": 333106.89999997616,
+      "ticks": 2169,
+      "geometry": 86,
+      "textures": 42,
+      "active": true,
+      "heap": 212000000,
+      "frames": 19929,
+      "swap": "total = 3072.00M  used = 1811.88M  free = 1260.12M  (encrypted)",
+      "pressure": "System-wide memory free percentage: 48%"
+    },
+    {
+      "at": 363126.39999997616,
+      "ticks": 2173,
+      "geometry": 86,
+      "textures": 42,
+      "active": true,
+      "heap": 212000000,
+      "frames": 21730,
+      "swap": "total = 3072.00M  used = 1811.88M  free = 1260.12M  (encrypted)",
+      "pressure": "System-wide memory free percentage: 43%"
+    },
+    {
+      "at": 393146.3000000119,
+      "ticks": 2356,
+      "geometry": 86,
+      "textures": 42,
+      "active": true,
+      "heap": 212000000,
+      "frames": 23532,
+      "swap": "total = 3072.00M  used = 1811.88M  free = 1260.12M  (encrypted)",
+      "pressure": "System-wide memory free percentage: 42%"
+    },
+    {
+      "at": 423154.8000000119,
+      "ticks": 2034,
+      "geometry": 86,
+      "textures": 42,
+      "active": true,
+      "heap": 212000000,
+      "frames": 25332,
+      "swap": "total = 3072.00M  used = 1811.88M  free = 1260.12M  (encrypted)",
+      "pressure": "System-wide memory free percentage: 42%"
+    },
+    {
+      "at": 453183.8000000119,
+      "ticks": 1909,
+      "geometry": 86,
+      "textures": 42,
+      "active": true,
+      "heap": 212000000,
+      "frames": 27134,
+      "swap": "total = 3072.00M  used = 1811.88M  free = 1260.12M  (encrypted)",
+      "pressure": "System-wide memory free percentage: 43%"
+    },
+    {
+      "at": 483200.39999997616,
+      "ticks": 2038,
+      "geometry": 86,
+      "textures": 42,
+      "active": true,
+      "heap": 212000000,
+      "frames": 28935,
+      "swap": "total = 3072.00M  used = 1811.88M  free = 1260.12M  (encrypted)",
+      "pressure": "System-wide memory free percentage: 43%"
+    },
+    {
+      "at": 513215.6999999881,
+      "ticks": 2322,
+      "geometry": 86,
+      "textures": 42,
+      "active": true,
+      "heap": 212000000,
+      "frames": 30736,
+      "swap": "total = 3072.00M  used = 1811.88M  free = 1260.12M  (encrypted)",
+      "pressure": "System-wide memory free percentage: 43%"
+    },
+    {
+      "at": 543232,
+      "ticks": 1743,
+      "geometry": 86,
+      "textures": 42,
+      "active": true,
+      "heap": 212000000,
+      "frames": 32537,
+      "swap": "total = 3072.00M  used = 1811.88M  free = 1260.12M  (encrypted)",
+      "pressure": "System-wide memory free percentage: 43%"
+    },
+    {
+      "at": 573248.6999999881,
+      "ticks": 1411,
+      "geometry": 86,
+      "textures": 42,
+      "active": true,
+      "heap": 212000000,
+      "frames": 34338,
+      "swap": "total = 3072.00M  used = 1811.88M  free = 1260.12M  (encrypted)",
+      "pressure": "System-wide memory free percentage: 39%"
+    },
+    {
+      "at": 603262,
+      "ticks": 1417,
+      "geometry": 86,
+      "textures": 42,
+      "active": true,
+      "heap": 212000000,
+      "frames": 36139,
+      "swap": "total = 3072.00M  used = 1811.88M  free = 1260.12M  (encrypted)",
+      "pressure": "System-wide memory free percentage: 44%"
+    },
+    {
+      "at": 633276,
+      "ticks": 1593,
+      "geometry": 86,
+      "textures": 42,
+      "active": true,
+      "heap": 212000000,
+      "frames": 37940,
+      "swap": "total = 3072.00M  used = 1811.88M  free = 1260.12M  (encrypted)",
+      "pressure": "System-wide memory free percentage: 46%"
+    },
+    {
+      "at": 663290,
+      "ticks": 1271,
+      "geometry": 86,
+      "textures": 42,
+      "active": true,
+      "heap": 212000000,
+      "frames": 39741,
+      "swap": "total = 3072.00M  used = 1811.88M  free = 1260.12M  (encrypted)",
+      "pressure": "System-wide memory free percentage: 47%"
+    },
+    {
+      "at": 693309.0999999642,
+      "ticks": 1145,
+      "geometry": 86,
+      "textures": 42,
+      "active": true,
+      "heap": 212000000,
+      "frames": 41542,
+      "swap": "total = 3072.00M  used = 1811.88M  free = 1260.12M  (encrypted)",
+      "pressure": "System-wide memory free percentage: 42%"
+    },
+    {
+      "at": 723330.8000000119,
+      "ticks": 1274,
+      "geometry": 86,
+      "textures": 42,
+      "active": true,
+      "heap": 212000000,
+      "frames": 43343,
+      "swap": "total = 3072.00M  used = 1811.88M  free = 1260.12M  (encrypted)",
+      "pressure": "System-wide memory free percentage: 44%"
+    },
+    {
+      "at": 753353.0999999642,
+      "ticks": 1560,
+      "geometry": 86,
+      "textures": 42,
+      "active": true,
+      "heap": 212000000,
+      "frames": 45145,
+      "swap": "total = 3072.00M  used = 1811.88M  free = 1260.12M  (encrypted)",
+      "pressure": "System-wide memory free percentage: 46%"
+    },
+    {
+      "at": 783377.8000000119,
+      "ticks": 981,
+      "geometry": 86,
+      "textures": 42,
+      "active": true,
+      "heap": 212000000,
+      "frames": 46946,
+      "swap": "total = 3072.00M  used = 1811.88M  free = 1260.12M  (encrypted)",
+      "pressure": "System-wide memory free percentage: 44%"
+    },
+    {
+      "at": 813407.5999999642,
+      "ticks": 649,
+      "geometry": 86,
+      "textures": 42,
+      "active": true,
+      "heap": 212000000,
+      "frames": 48748,
+      "swap": "total = 3072.00M  used = 1811.88M  free = 1260.12M  (encrypted)",
+      "pressure": "System-wide memory free percentage: 45%"
+    },
+    {
+      "at": 843423.8000000119,
+      "ticks": 655,
+      "geometry": 86,
+      "textures": 42,
+      "active": true,
+      "heap": 212000000,
+      "frames": 50549,
+      "swap": "total = 3072.00M  used = 1795.75M  free = 1276.25M  (encrypted)",
+      "pressure": "System-wide memory free percentage: 46%"
+    },
+    {
+      "at": 873436,
+      "ticks": 833,
+      "geometry": 86,
+      "textures": 42,
+      "active": true,
+      "heap": 212000000,
+      "frames": 52350,
+      "swap": "total = 3072.00M  used = 1795.75M  free = 1276.25M  (encrypted)",
+      "pressure": "System-wide memory free percentage: 46%"
+    },
+    {
+      "at": 902915.5999999642,
+      "ticks": 447,
+      "geometry": 86,
+      "textures": 42,
+      "active": true,
+      "heap": 212000000,
+      "frames": 54119,
+      "swap": "total = 3072.00M  used = 1795.75M  free = 1276.25M  (encrypted)",
+      "pressure": "System-wide memory free percentage: 47%"
+    }
+  ],
+  "errors": [],
+  "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+  "metrics": {
+    "laps": [
+      {
+        "course": "ridge",
+        "time": 34.833333333333336,
+        "gates": 15,
+        "style": 2100,
+        "frames": 2091,
+        "withGhost": 0,
+        "at": 35717.89999997616
+      },
+      {
+        "course": "ridge",
+        "time": 32.75,
+        "gates": 15,
+        "style": 2100,
+        "frames": 1964,
+        "withGhost": 1934,
+        "at": 68496.09999996424
+      },
+      {
+        "course": "kestrel",
+        "time": 29.941666666666666,
+        "gates": 10,
+        "style": 2100,
+        "frames": 1798,
+        "withGhost": 0,
+        "at": 98465.5
+      },
+      {
+        "course": "kestrel",
+        "time": 28.5,
+        "gates": 10,
+        "style": 2100,
+        "frames": 1712,
+        "withGhost": 1689,
+        "at": 126992.39999997616
+      },
+      {
+        "course": "basin",
+        "time": 32.675,
+        "gates": 10,
+        "style": 2100,
+        "frames": 1961,
+        "withGhost": 0,
+        "at": 159679.69999998808
+      },
+      {
+        "course": "basin",
+        "time": 31.041666666666668,
+        "gates": 10,
+        "style": 2100,
+        "frames": 1863,
+        "withGhost": 1838,
+        "at": 190741.09999996424
+      },
+      {
+        "course": "park",
+        "time": 28.925,
+        "gates": 10,
+        "style": 2100,
+        "frames": 1737,
+        "withGhost": 0,
+        "at": 219693.09999996424
+      },
+      {
+        "course": "park",
+        "time": 27.625,
+        "gates": 10,
+        "style": 2100,
+        "frames": 1659,
+        "withGhost": 1636,
+        "at": 247341.5
+      },
+      {
+        "course": "ridge",
+        "time": 34.833333333333336,
+        "gates": 15,
+        "style": 2100,
+        "frames": 2092,
+        "withGhost": 2064,
+        "at": 282208.39999997616
+      },
+      {
+        "course": "ridge",
+        "time": 32.766666666666666,
+        "gates": 15,
+        "style": 2100,
+        "frames": 1966,
+        "withGhost": 0,
+        "at": 315003.09999996424
+      },
+      {
+        "course": "kestrel",
+        "time": 29.95,
+        "gates": 10,
+        "style": 2100,
+        "frames": 1799,
+        "withGhost": 1776,
+        "at": 344987.89999997616
+      },
+      {
+        "course": "kestrel",
+        "time": 28.491666666666667,
+        "gates": 10,
+        "style": 2100,
+        "frames": 1711,
+        "withGhost": 0,
+        "at": 373498.39999997616
+      },
+      {
+        "course": "basin",
+        "time": 32.666666666666664,
+        "gates": 10,
+        "style": 2100,
+        "frames": 1961,
+        "withGhost": 1937,
+        "at": 406180.1999999881
+      },
+      {
+        "course": "basin",
+        "time": 31.05,
+        "gates": 10,
+        "style": 2100,
+        "frames": 1864,
+        "withGhost": 0,
+        "at": 437251.39999997616
+      },
+      {
+        "course": "park",
+        "time": 28.916666666666668,
+        "gates": 10,
+        "style": 2100,
+        "frames": 1737,
+        "withGhost": 1714,
+        "at": 466195.5
+      },
+      {
+        "course": "park",
+        "time": 27.625,
+        "gates": 10,
+        "style": 2100,
+        "frames": 1659,
+        "withGhost": 0,
+        "at": 493842.89999997616
+      },
+      {
+        "course": "ridge",
+        "time": 34.80833333333333,
+        "gates": 15,
+        "style": 2100,
+        "frames": 2090,
+        "withGhost": 2062,
+        "at": 528680.3999999762
+      },
+      {
+        "course": "ridge",
+        "time": 32.75,
+        "gates": 15,
+        "style": 2100,
+        "frames": 1967,
+        "withGhost": 0,
+        "at": 561462.0999999642
+      },
+      {
+        "course": "kestrel",
+        "time": 29.95,
+        "gates": 10,
+        "style": 2100,
+        "frames": 1799,
+        "withGhost": 1776,
+        "at": 591437.6999999881
+      },
+      {
+        "course": "kestrel",
+        "time": 28.508333333333333,
+        "gates": 10,
+        "style": 2100,
+        "frames": 1712,
+        "withGhost": 0,
+        "at": 619975.8999999762
+      },
+      {
+        "course": "basin",
+        "time": 32.675,
+        "gates": 10,
+        "style": 2100,
+        "frames": 1962,
+        "withGhost": 1938,
+        "at": 652671.5
+      },
+      {
+        "course": "basin",
+        "time": 31.041666666666668,
+        "gates": 10,
+        "style": 2100,
+        "frames": 1864,
+        "withGhost": 0,
+        "at": 683741.5
+      },
+      {
+        "course": "park",
+        "time": 28.916666666666668,
+        "gates": 10,
+        "style": 2100,
+        "frames": 1737,
+        "withGhost": 1714,
+        "at": 712686.6999999881
+      },
+      {
+        "course": "park",
+        "time": 27.625,
+        "gates": 10,
+        "style": 2100,
+        "frames": 1659,
+        "withGhost": 0,
+        "at": 740331.6999999881
+      },
+      {
+        "course": "ridge",
+        "time": 34.80833333333333,
+        "gates": 15,
+        "style": 2100,
+        "frames": 2090,
+        "withGhost": 2062,
+        "at": 775170
+      },
+      {
+        "course": "ridge",
+        "time": 32.766666666666666,
+        "gates": 15,
+        "style": 2100,
+        "frames": 1968,
+        "withGhost": 0,
+        "at": 807970.1999999881
+      },
+      {
+        "course": "kestrel",
+        "time": 29.941666666666666,
+        "gates": 10,
+        "style": 2100,
+        "frames": 1798,
+        "withGhost": 1775,
+        "at": 837934.6999999881
+      },
+      {
+        "course": "kestrel",
+        "time": 28.5,
+        "gates": 10,
+        "style": 2100,
+        "frames": 1712,
+        "withGhost": 0,
+        "at": 866467.5
+      },
+      {
+        "course": "basin",
+        "time": 32.675,
+        "gates": 10,
+        "style": 2100,
+        "frames": 1962,
+        "withGhost": 1938,
+        "at": 899167.1999999881
+      }
+    ],
+    "count": 53999,
+    "seconds": 899.6262999992725,
+    "fps": 60.023812109587794,
+    "interval": {
+      "mean": 16.66005481581645,
+      "p50": 16.699999999953434,
+      "p95": 16.70000000006985,
+      "p99": 16.800000000046566,
+      "max": 33.400000000001455,
+      "over50": 0
+    },
+    "logic": {
+      "mean": 0.08129224620546865,
+      "p50": 0.09999996423721313,
+      "p95": 0.19999998807907104,
+      "p99": 0.20000004768371582,
+      "max": 4,
+      "over50": 0
+    },
+    "updateAndSubmit": {
+      "mean": 4.8504935276570365,
+      "p50": 5.800000011920929,
+      "p95": 6.600000023841858,
+      "p99": 6.900000035762787,
+      "max": 37.30000001192093,
+      "over50": 0
+    }
+  },
+  "end": "2026-12-20T15:57:56.568Z"
+}

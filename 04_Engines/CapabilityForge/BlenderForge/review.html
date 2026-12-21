@@ -1,0 +1,20 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>BlenderForge • Material studies</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f4ed;color:#1c3631;font:15px/1.48 -apple-system,BlinkMacSystemFont,Arial,sans-serif;--line:#c9ccc1;--accent:#a34121}main{width:min(1480px,93%);margin:auto}header,.row,nav,.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+header{padding:20px 0;border-bottom:1px solid var(--line)}header strong{font-weight:750;letter-spacing:-.04em;font-size:19px}header strong:before{content:'◩';color:var(--accent);font-size:21px;margin-right:9px}
+small,.cap,dt{font:600 11px/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.09em}.cap,dt{color:#65706b}button,select{font:inherit;color:inherit;background:none;cursor:pointer;border:1px solid var(--line);border-radius:5px;padding:6px 13px}button:hover,select:hover{border-color:#335048}nav{gap:0;justify-content:start}nav button{padding:9px 16px;border:0;font-size:14px}nav button[aria-pressed=true]{background:#1c3932;color:white}
+h1{font:normal clamp(32px,3.5vw,56px)/1.1 Georgia,serif;letter-spacing:-.045em;margin:5px 0 0}.head{padding:24px 0 19px;align-items:end}.head small{color:var(--accent)}
+#stage{position:relative;height:clamp(355px,51vh,700px);background:linear-gradient(#e8e7df,#f1eee5);border-top:1px solid var(--line);border-bottom:1px solid var(--line);isolation:isolate}
+#stage:after{content:"";position:absolute;left:50%;height:100%;width:1px;background:var(--line);pointer-events:none}.label{position:absolute;left:1.5%;top:15px;z-index:1;pointer-events:none}.right{left:51.5%}.label b{color:var(--accent);margin-right:7px}
+canvas{position:absolute;width:100%;height:100%;touch-action:none;cursor:grab;outline-offset:2px}canvas:active{cursor:grabbing}
+.bar{border-bottom:1px solid var(--line);padding:11px 0;font-size:13px}.bar div{display:flex;gap:6px;align-items:center}.bar span,footer{color:#586660}article{display:grid;grid-template-columns:1fr 1fr;gap:5%;padding:22px 0}h2{font:normal 27px/1.15 Georgia;margin:4px 0 8px}p{margin:0;max-width:65ch}table{width:100%;font:13px ui-monospace,monospace;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{border-bottom:1px solid var(--line);text-align:right;padding:5px 0}td:first-child,th:first-child{text-align:left}footer{padding:12px 0 24px;font-size:12px;border-top:1px solid var(--line)}
+@media(max-width:760px){article{grid-template-columns:1fr;gap:18px}.bar span{display:none}nav button{padding:8px 11px}#stage{height:60vh;min-height:460px}#stage:after{top:50%;height:1px;width:100%;left:0}.right{top:calc(50% + 10px)}.label{left:3%}header{padding:10px 0}.head{padding:16px 0}small{font-size:10px}}
+</style>
+<main><header><strong>BARROS Spatial</strong><small>CapabilityForge &nbsp; / &nbsp; BlenderForge &nbsp; 01</small></header>
+<div class="row head"><div><small id=origin></small><h1 id=title>Asset studies</h1></div><nav aria-label=Asset></nav></div>
+<section id=stage><small class=label><b>A</b><span id=nameA>Source</span></small><small class="label right"><b>B</b>Blender</small></section>
+<div class=bar><div><select id=compare aria-label="Comparison method"></select><button id=motion>Pause</button></div><span>Drag to orbit · Scroll to zoom</span><div><button id=minus aria-label="Zoom out">−</button><button id=plus aria-label="Zoom in">+</button><button id=reset>Reset view</button></div></div>
+<article><div><small class=cap>Qualification note</small><h2 id=call></h2><p id=note></p></div><table><thead><tr><th>Measure</th><th id=colA>Source</th><th>Blender</th></tr></thead><tbody></tbody></table></article>
+<footer>Local study · Sizes refer to standalone GLBs. Draw calls include shadows and exclude the empty scene. Frame times cover the whole Lanternwood scene at 1280 × 720 in two short desktop runs. Use the arrow keys to rotate the focused view.</footer></main>
+<script>/*DATA*/</script><script>/*APP*/</script></html>

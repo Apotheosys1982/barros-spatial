@@ -1,0 +1,6 @@
+# Solace · Arroyo web edition v1
+RF-PHOTO-012 compact build, hosted at https://barros-arroyo.netlify.app/ on 18 December 2026. The operator explicitly requested publication of a playable version to Netlify. This covers the web walkthrough alone. The older private preflight predates this authorization. No source release or artistic certification is implied.
+
+Only public/index.html was uploaded. The first upload of the original compact file worked but Netlify's public badge blocked Walk and Exit. The second upload reserves the hosting strip with CSS. The original game code, textures, scene and offline release remain unchanged. Chrome tested the live guided tour, keyboard movement, exit and reentry. The four sizes in verified.json are browser viewport checks on this Mac.
+
+Run python3 -B package.py here to recreate public/index.html. Check shasum -a 256 -c SHA256SUMS and run node verify.mjs with the Photo dependencies to check the live app. Netlify adds a comment and badge script at the edge. The verifier compares the application after removing those additions. The hosted response hash therefore differs from the uploaded file. Use the explicit site ID from deploy.json for any later authorized upload. The parent folder is linked to an unrelated site.

@@ -1,0 +1,95 @@
+{
+  "file": "Cove-preview.html",
+  "hash": "6d9263a40b859be25cff08c952c797542f01d27eee7f079ab3c148cc86c7285b",
+  "chrome": "159.0.8154.108",
+  "bad": [],
+  "poses": [
+    [
+      "street",
+      0
+    ],
+    [
+      "living",
+      0
+    ],
+    [
+      "kitchen",
+      0
+    ],
+    [
+      "bedroom",
+      0
+    ],
+    [
+      "bath",
+      0
+    ],
+    [
+      "porch",
+      0
+    ],
+    [
+      "east",
+      0
+    ],
+    [
+      "rear",
+      0
+    ],
+    [
+      "detail",
+      0
+    ],
+    [
+      "garden",
+      0
+    ]
+  ],
+  "params": {
+    "length": 9.24,
+    "terrace": 1.86,
+    "windowWidth": 1.82,
+    "frame": "bronze",
+    "sofaOffset": 0.09
+  },
+  "width": 1.8200000000000003,
+  "barrier": false,
+  "shell": {
+    "isBox3": true,
+    "min": {
+      "x": -4.74299955368042,
+      "y": -0.4320000112056732,
+      "z": -2.8559999465942383
+    },
+    "max": {
+      "x": 4.55049991607666,
+      "y": 2.7799999713897705,
+      "z": 2.799999952316284
+    }
+  },
+  "glazing": [
+    "iron",
+    "bronze",
+    "glass",
+    "EPDM",
+    "travertine",
+    "linen"
+  ],
+  "mirrors": 1,
+  "probes": [
+    {
+      "invalid": 13,
+      "blocked": 4066,
+      "filtered": 40644,
+      "nonfinite": 0
+    },
+    {
+      "invalid": 13,
+      "blocked": 4146,
+      "filtered": 40564,
+      "nonfinite": 0
+    }
+  ],
+  "hdr": 960,
+  "assemblies": 15
+}

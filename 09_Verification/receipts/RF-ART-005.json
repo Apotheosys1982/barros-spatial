@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-18T00:39:56.625743+00:00",
+  "work_order_id": "RF-ART-005",
+  "work_order_revision": "1.0.0",
+  "operation": "Art-direction workflow and isolated Meridian study, technical checks only",
+  "environment": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+  "method": "Evidence lock and adversarial gate tests, physical mesh inspection, offline rendering, paired room and movement checks, deterministic rebake input and build hashes",
+  "input_references": [
+    "04_Engines/RenderForge/Meridian/authority.json",
+    "04_Engines/RenderForge/Meridian/art/spec.md",
+    "04_Engines/RenderForge/Meridian/art/refined.png",
+    "04_Engines/RenderForge/Meridian/art/views.png"
+  ],
+  "artifacts": [
+    "04_Engines/RenderForge/Meridian/authority.lock.json",
+    "04_Engines/RenderForge/Meridian/evidence/SHA256",
+    "04_Engines/RenderForge/Meridian/Review.html",
+    "04_Engines/RenderForge/Meridian/Meridian-Offline.zip",
+    "04_Engines/RenderForge/Meridian/Meridian-Source.zip",
+    "04_Engines/RenderForge/Meridian/Meridian-Review.zip",
+    "04_Engines/RenderForge/Meridian/METRICS.md",
+    "04_Engines/RenderForge/Meridian/qa.md",
+    "04_Engines/RenderForge/Meridian/environment.md",
+    "04_Engines/RenderForge/Meridian/evidence/room-review.md"
+  ],
+  "observed_results": [
+    "5 sealed gates, digest 74af77c5ff004b9a8b193cfae701598f4ee8ec4bce95959dcb36c75c21522fa3",
+    "No operator visual signoff. Environmental gate is open.",
+    "Paired tour FPS previous and current [30.0, 30.0]",
+    "No degenerate triangles, non-unit normals or collapsed UV triangles in 40 inspected parts",
+    "Matched production input and playable hashes at rebuild"
+  ],
+  "errors": [
+    "Coplanar cap, excessive regularity, unsuitable footprint shadow in rejected passes",
+    "Corner test slid past end, which did not exercise the rear collider at its center"
+  ],
+  "corrective_actions": [
+    "Separated cap, localized textile folds, moved foot contacts and tested moderate reflection intensity",
+    "Repeated trajectory through center after full passage test"
+  ],
+  "status": "passed",
+  "checks": [
+    "Local stage checks only, no production or artistic acceptance"
+  ],
+  "next_authorized_action": "Operator visual review of the local study"
+}

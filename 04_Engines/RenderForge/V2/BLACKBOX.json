@@ -1,0 +1,798 @@
+{
+  "schema_version": 1,
+  "work_order_id": "RF-CORE-010",
+  "timestamp": "2026-12-18T09:11:02.718316+00:00",
+  "production": "Solace Garden Residence · Continuity",
+  "operation": "Isolated local staging. Open issues below. Artistic decision reserved to operator.",
+  "base": "04_Engines/RenderForge/V2/",
+  "primary": "Continuity.html",
+  "hashes": {
+    "Continuity.html": "82a936417bf221c9b848f94762af53f319dc260267e4b8c3f0e7063843e72678",
+    "Courtyard.html": "ef3ffea5dd36228eeca258096486cc61eabe5c59b3979b7530f598c2512012ab",
+    "README.md": "93889cbbd64a50a551eb3eeb1a5876a0b351ad8d37bbc294534b2457d26cf74b",
+    "RESULTS.md": "6d384862daf54679d9c5be416bae681325bf197374ca9f346bbdc16213c9854c",
+    "RenderForge-V2.zip": "e237a94643143cbd6ebbd283990b1c0c95268c144adfe7d8f4ada0d5ba66f54d",
+    "Review.html": "541d5064239b99db94ea92ec7c2bb6a2de83bfcaa569463a0d11896a69fdd062",
+    "Solace-V2.html": "bfe60ba73f8188ef46e8c5c5f24a5cb4970d59d7da0314159d09d95dda0c8dda",
+    "THREE-LICENSE.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+    "Walk.mp4": "f78d248d7ff707540a7637e43258c7de5eba06329576eebd1b5d609e46c065b6",
+    "bake.cpp": "4b99411660f33186e857fe100c2ecf0e0caa62294891ceeede7e97c08d15fcf0",
+    "check.js": "b674fe5cfd347fd62645ff86618823eba80d30cab2047c855dad738b7fa5c078",
+    "compile.js": "4cf107fc0ffc1218ed7e1c1e6f63cecd4f1a26cd57fc84a7c1b2f8f7f2835862",
+    "core/cache.js": "2891b9a1301c856effc69a3942e86f4c1a22c74643f1554ba3bf7790ba209996",
+    "core/decode.js": "8386b5ce62bed90310b187729f9db4407547e5453a90435ba941b22b53a71aff",
+    "core/encode.js": "3b02305c9adccdbc95efba8b70abf5002220ce2c8c26408963aae1d3d6f92c11",
+    "core/fade.js": "436553ac4f12a25ab16287e1f181aadf927bdb5b9070a771d172db1c7a1faf5e",
+    "core/ir.js": "ecf66d658830520fd8ff5dc111bc67a23c11636063e3e8a52d765407a2ef2845",
+    "core/kit.js": "e520c8b201dc23e66fca28524fc4b1843b88ee091b232a4d4e34805295ab2d7a",
+    "core/levels.js": "2554fa3ba75433afc14e1df26533fe91b8b8a09e13c79252b7ef9d022c900257",
+    "core/native.js": "677b06b92525807988789e2cb93cb5716e48a7f7aed1311401a7926ea074beb1",
+    "core/optics.js": "3a26ca6310834ba9f0b1c8b99a31f64271f151ad535cd19b0d570dcf1e17af64",
+    "core/probes.js": "ff54aa9266ac154a15cfcfffd23c7a8cea2b9f7b4b833e053dd81fead200cdc4",
+    "engine.js": "26e5233ca408d122f9be61a583d28257c408e9403163029af3c9c410be0a3850",
+    "materials/README.md": "c2d41a9c1f822402e44a6ca81f474d5055b7f5f054985a151a778bdf51795ff5",
+    "materials/boucle.png": "320cd90014a78632d8bfe56e6231543f19d3c83ff485c601ee28256414c4e288",
+    "materials/look.js": "86fe2c5a99457e86ff60578b1a40ffa1a1c4101e7a398129862dc146b11a91f0",
+    "materials/metrics.json": "6b42d498b7f12519d0cacacee171917ac617275291d792cbca5ef58771506226",
+    "materials/native-boucle-grazing.jpg": "051e7e41163752fc7230ebd8ae50eb384c3d098bb533aca41d8a844d10b2c430",
+    "materials/native-distant.jpg": "f04a482d194460e990083f290d5c1cd367eb05c8825b8cd4ebb0a2a78b73a187",
+    "materials/native-raking.jpg": "cea1f277acd28a4deabbf2b2ea0db60721d1672629d25d2922590c0b1c241439",
+    "materials/native-right.jpg": "841d8e34bf676b68fd24809146d5edcb8956c88a451c509979c5520de7c87ed6",
+    "materials/oak.png": "322d2fea82fdc77dc33e53ee85f2293899ac1e17046e08fdf1b0b969a32b9b96",
+    "materials/testbed.mjs": "65569476a5101522169d2c032380d6d016d19692bd6a6c27fe84106927e7c492",
+    "materials/tiers.json": "3e0306ec12ac90c7d34cfa531442839cfff044e5906b17455ae8134b505185b6",
+    "proof/Continuity-smoke.json": "f769f620d7b58de0ebd215f7f18e144b746937536197e7a767d5390a9e0c125f",
+    "proof/Courtyard-compile.json": "4bce4e7c1b6cd658f7678b7055d76a365cc020d0dbe0c476c9bb8c2ef93b3651",
+    "proof/Courtyard-smoke.json": "d6dd39d00e03b1a249d6a97f4084ed2f964c4ae44f03ba59d3ae885ee3d7c02d",
+    "proof/cache.json": "ca87444b83c57c8a7a02b4525334db9765bcf13f46bbf31dd1d445f1da067274",
+    "proof/captures.json": "8f2c9732118f96b48ab4cfc7158bca4cf7c3506a470a44b4530ce65c4f114f11",
+    "proof/catalog.json": "b3b1ddf1375525aeee23a1263abbaf13c13ba991f04c0dad4f1fbfdc694d5226",
+    "proof/challenge/execute.py": "996dad6fef15523b5267d13ae3fe568b975bdfb64eb443522a36180012fd4525",
+    "proof/challenge/export.mjs": "b2a7f20a1a5588544f43a89881f3b6fb9a60817fd333cae5004ccb20091e3fb5",
+    "proof/challenge/joinery-at-1024.png": "17adebc01542f449c7e5cdb4f0e7444ed2be759c7f16a61f51dc8fe5a717be48",
+    "proof/challenge/joinery-at-2048.png": "072b3c847d8934cb4e5df7f1bee77237a955f3fea917c2d7cd17e1cf685a2548",
+    "proof/challenge/joinery-at-256.png": "a17644883f33f6c45f66df89e79eeba393230ae5ba3ce0fbcec878372d6b19ea",
+    "proof/challenge/joinery-at-512.png": "08aed53064e18846186907536f0c3b7165e2a6ad9228f4bcfa75c3f0d054437e",
+    "proof/challenge/joinery-linear.npz": "60b5bcda37eb45e27500cc6e4fb5a0e54e520486cf52031b0a4d0ca652c2ed09",
+    "proof/challenge/joinery-metadata.json": "469ef5c5a25fbf46dfc3e954b25346cb1f8e307f2dede9ab0247eb5ef3959560",
+    "proof/challenge/joinery-path.json": "44c8068519a1d82c0278c65f6bfd41d59118f7e9d6f13f6d4ca35a3cc7a45fb4",
+    "proof/challenge/joinery-path.png": "0360e2391d79b2643ba434d8bad36373c820f5a9c982de910a808364f1f45886",
+    "proof/challenge/joinery-pose.json": "b00aa4e728303e21c88673377c617d57af5b47e42ffd51a724f3194a8d92ad47",
+    "proof/challenge/joinery-rt-crop.png": "9c816ee428b3884e6f5840c962398d38d95e1ff36a6a08ac136b4169bcf3b639",
+    "proof/challenge/joinery-rt.png": "3bf41e5f86e8f71c9f2a998b5696b792e2acb82dd9aba4c8475c1a09c7a084e9",
+    "proof/challenge/plan.json": "cca96e881e2d7b6ed081abd0a948550106c2d91656854d42eed9e4c4298b2160",
+    "proof/challenge/plan.sha": "cd0bca184e08b915bf1e39dfab0023782c169fc725435ae0c9aa89f041b2b4b9",
+    "proof/challenge/recheck.log": "5d76365d6d6e8032a3d96b98745064b9a06d8c86ce422cd56d4b95093624a003",
+    "proof/challenge/reflection-at-128.png": "ae554922afab5c4476a729f6b17160f02bb8fce9afd12ae24411ddec8dedaab4",
+    "proof/challenge/reflection-at-256.png": "9f521c1d524c2e5508e9963285860f134e19361d8c2e4ea7360fe56f346b6260",
+    "proof/challenge/reflection-at-64.png": "a07816b1856c73b43c2ebed672518f281400aef2c4e26b1161a234dcc1895706",
+    "proof/challenge/reflection-linear.npz": "f44cb38edea3ca004c09bc010d4690c5945c9dae9cd966780bc4f4f7c877b5fa",
+    "proof/challenge/reflection-metadata.json": "ef2fc68377a561f09f6657c3f866fa999fdab2604748ad6fc066014a08b39bbb",
+    "proof/challenge/reflection-path.json": "4ef0cb33267e45e3f0d6ba5c74338b67efd1bf138f2253cf49b9a947df817734",
+    "proof/challenge/reflection-path.png": "531ff3df28fb66ae653fdff9310a0ff2b125c59b083cea1715f9b5b869f3f610",
+    "proof/challenge/reflection-pose.json": "cd2ae8a46ff3d151014235b78d8587e859743cae429c00bd2f07655f274e8830",
+    "proof/challenge/reflection-rt-crop.png": "7804587503fde0cf21ac19a57986859b7c8f0669da2a6d7a3b4688015ca2fbb1",
+    "proof/challenge/reflection-rt.png": "345d24b761d5f3519cc4e1d129a1b6ef2be3eae90dfbc66f8e5da371204b805b",
+    "proof/challenge/suite.json": "cc334a4d12d987d232adb587c3cfd1573f8b2e2e91e04aa439ca888fd6bf96f2",
+    "proof/challenge/trace.py": "620681ee42c8c1e6ac19db52fe6191583fb6c770924eb38adb2a2d48b98a126d",
+    "proof/court-check.json": "a2b59abf296ac000886a78070881b6c6e1f05428d24b2b1e7214b4bfb320443e",
+    "proof/endurance.json": "19446c3f640d376f39065d8ea412522d0b70e907ecd254dea63d321869293061",
+    "proof/film.json": "97c9d7ce6328de732d0a733256d41344c8d3fc2bf789e302d035bcace5f409e6",
+    "proof/final-restore/Continuity-cold-compile.json": "a17fd3dc89ae81b8041ca3c7b93d78a75d9b66953a48e9a1fde7335e47808ef4",
+    "proof/final-restore/Continuity-smoke.json": "f769f620d7b58de0ebd215f7f18e144b746937536197e7a767d5390a9e0c125f",
+    "proof/final-restore/Continuity-warm-compile.json": "5c3b0ecab50f34330761d11d0b4ef5aac32b4d631784e7fa411620c0ec5ab191",
+    "proof/final-restore/Juniper-preview-compile.json": "75a89c41357b91bdfcb7dd199767136258b402d942cd4c942d7cc59149a91c5b",
+    "proof/final-restore/Juniper-preview-smoke.json": "e7024b3b8ad433ba02cbbe730d6c9ae3f8b9314985eec86b3b472ac901196c6c",
+    "proof/final-restore/README.md": "ea2bd4694a0a9f707752681677d8876a7c6fcbd5247a4e11b6ea86edad20f88d",
+    "proof/final-restore/archive.sha256": "30f05f84d6efefb51235b064c8019a46707dffb574f85d82855169f081ea4e08",
+    "proof/final-restore/cold.log": "6b31a66ddc424e8794e352f050fdbfc9c3eddee9478dbf9cbec74f37ff3140fc",
+    "proof/final-restore/cold.sha256": "a2e69e86ccfa1c8e60ba0545ee1bc6efff5581588102023f0b24316515d2dfd9",
+    "proof/final-restore/install.log": "d94c62da15120bf410719c6fe766081246614bca5a7245126599011988a7eaf7",
+    "proof/final-restore/juniper.json": "17b5b590dc6b22ce7b0ec38c9adafe648ea4dff59261c98d8b308fd6229ad9a0",
+    "proof/final-restore/preview-smoke.log": "32b4918629920313fec13af38be56b966ee2fec259d2739a3e4cad3dd319c61e",
+    "proof/final-restore/preview.log": "0fff2bca71043e55392461b8ac4688c350a02a1c9e774487aace23fb744fe09d",
+    "proof/final-restore/preview.sha256": "7cdb2a97ba6888107d2bc8d71cfe392656e09a8e0a16fcb1756aedbb6be6b576",
+    "proof/final-restore/results.json": "8041c2135a0fc0b2018cf154c471fd59e372c65a1473c4e638fb55f7a39d4d4f",
+    "proof/final-restore/smoke.log": "8d3572ae073078e32386293282a1ebd47151f75f0f7be82323c82c3be5847d28",
+    "proof/final-restore/warm.log": "c1352e76c48f15815c7344419f90be48289d7728c425aa4e989eba1f94b444b8",
+    "proof/final-restore/warm.sha256": "a2e69e86ccfa1c8e60ba0545ee1bc6efff5581588102023f0b24316515d2dfd9",
+    "proof/finalize.py": "7561f09e50413e704bb046e0120611ca92a4b5ee8fe5d264a7dd6cd05892a1ac",
+    "proof/immutable.sha": "da6f8a295a1dfdefab65737312f9888beabae1ebb41eb93efb7d6548ad02982e",
+    "proof/interop/backends.json": "01f8da7a72bb183873a07ea167f33151297c09ff675f0dc905abe521af6c981b",
+    "proof/interop/oak.ktx2": "9783d474ed8d9a2a4a44a4645caf824e8f8447ec72a7b24b5ce7b29325037858",
+    "proof/interop/report.json": "10ae2175d4dffb563d3a43e9b3a773cac684e8e5cea4e47497ea28d879249154",
+    "proof/interop/webgpu.png": "81d282b228d8261af8d7d6576b63caf88f6326a3e51345ef16c15a18d7f374a7",
+    "proof/interop/windows.glb": "a664670cbc3b16a94e630d1bd91ee5d7cc10919bfd6c780ec292fc3336c3cb87",
+    "proof/isolate.mjs": "8ce67e1aca37cddff3263d57f53a3f6048088355df7169bb541c6e1c32e9b77a",
+    "proof/isolation.json": "e072b6d1ee32823323513ca3598e7e1ebf26bf262c70ddb0aaaf7f7c8684e5bf",
+    "proof/latest-check.json": "f177e1b9634234c45354d3973093968a80d64d3e06b64cd21f7bbc7aa0b7e0db",
+    "proof/latest-plan.jpg": "bbc8d43b273c57974d09af28319209cee499b9873980fa4574825b21c0029cdf",
+    "proof/latest/4K-detail.jpg": "b07fc131c66b19fa9982a80e1fd860eaa0ab107343b6caac60bcdb5fb7788565",
+    "proof/latest/4K-living.jpg": "fa75661cb40907933c09f5f1ddd8321f108ef1637eba3fe52fefb30c2b787d8d",
+    "proof/latest/4K-street.jpg": "ee4591dd4819db68da603771f5b74900c7f37d7b4c2a441698a0572e046079a3",
+    "proof/latest/bath.jpg": "00679e8f11968e264eabd98738f7db8d4b0c53bf67e31f3a56366f8007dd9b63",
+    "proof/latest/bedroom.jpg": "b9341a5f45c8836e710ce151e85e981164c63d9acd3757eb29595192569a7a15",
+    "proof/latest/benchmark.json": "af61a86f7f8d682512d27ced163b65c573ae12446a9ba2a5df7006db920fe0b7",
+    "proof/latest/film.jpg": "44c136b0cc9d378df3ad1c37fe0d7093ebf58bbf627b6f09503f4252905127f4",
+    "proof/latest/kitchen.jpg": "339d7ec7aa22c59f39dd38ab1d92cb9cd4dab5ea05dbe6423ca3ebed41ab00c8",
+    "proof/latest/living.jpg": "85f260135d4f1e4fb37f55aa1d572cff56b720236420211d307ff0a6ab022e1f",
+    "proof/latest/no-bounce.jpg": "5a2be16d11822bf3a0714f1a060e3870ccc25712c896b97f25610baa0ac316bd",
+    "proof/latest/regression.json": "65dde6060eec486f69300988e91b1a04b17066a81e29e7b00aa99c79c3c4de04",
+    "proof/latest/street.jpg": "de9338b419989000b459f8e9bfccd245872ce350c0c920b6d6da49b3cc05bdba",
+    "proof/latest/visual-review.md": "1d65b30e9d9b292cc555583e1d842d77182da695fa9d7e2f240477f6fc9216f0",
+    "proof/levels.json": "ce28536ef083f52c59c8e717f92f9600bd07dab0ed0da7370aa35d8e563cdf36",
+    "proof/mirror-path.sha": "f5acf78a0c2dfab12ec60d8b0aa363bb03415d5abaefb2300ea7ec34dcd1ea67",
+    "proof/optics.json": "a8f9a49e0063dbeefa4632e836f7c9bb20c61d3d8fc30eac9e1cdb0eba3daac8",
+    "proof/parity.json": "b0201cc68408d07ab530ab5b1712ed3b3a8a1ca575d5457bffe551f4a0215bcf",
+    "proof/parity.mjs": "bf1fc91465bae1cc38cfe5b2e85f2713055d1a656cb44c690a27f86ebc5b8e73",
+    "proof/passes/final.png": "b69a78da88ef31c6ecb844a22b24ac3224721c13bc26d3de129bfe6f511a0fd7",
+    "proof/passes/manifest.json": "88f8894b832aa25c077eb98a4614fada65c17ca9e31273d9fe84de76220f6356",
+    "proof/passes/offAxis-new.png": "7c1f234b0d281454b393413ea1cfe267a35a1a9d19de8489ccac5a015ee87af8",
+    "proof/preserved.log": "7c403792c8d2b5e73f3488823c34cc04779dfc4f3c9ef57d82987db9110c867a",
+    "proof/probe-audit.json": "2abb1b8e85f09d7bdd9e9d79511a229c5629b421c3844892ac6e4958730a5fc0",
+    "proof/probe-audit.mjs": "ed3e063c2b791df6a60e896106adf551c926731411411358124221763151e540",
+    "proof/refine/center-at-1024.png": "9a5e7c33d741ba93b42960a6b01a4132bef6b0107cf496a66fc85580264cf131",
+    "proof/refine/center-at-2048.png": "88877b463b308db004063a2dcf59f254be7bfeb619c3704456aa9a5dd8f488f1",
+    "proof/refine/center-at-4096.png": "8064f4cc88375bcec162feebdf3056765e230cd03b5b589b2c634eed4c226f21",
+    "proof/refine/center-at-512.png": "7cdeae7e70b5f834c7a396cdb84937111b83352b2a9681c58578db6145ed2d8c",
+    "proof/refine/center-linear.npz": "92789c59d843cce57a271b1c0c6b2de3736386c3cd66fc06e59615c8ad2c4a01",
+    "proof/refine/center-metadata.json": "d79c0e075122d9f7528a4b1cb21cd501e340cec09945da85ac5fde87eadbaad9",
+    "proof/refine/center-path.json": "4c9ca93a7ea154f7150bd33246b9315d2c5ec668b1a0cb1c18b123137ea34fe4",
+    "proof/refine/center-path.png": "d9e6f15a709305bdc80088d97754af225270ee74b71d87319434c34d0e4400fc",
+    "proof/refine/center-pose.json": "326792d8f61e375628bfd44362a48b0329eddd1ae1d89182d5d6feff5432aa7e",
+    "proof/refine/center-rt-crop.png": "359a02cb588e6c42c4e69a6a4f91676faa7ad09747232fc28712c01e4800e6cb",
+    "proof/refine/center-rt.png": "345d24b761d5f3519cc4e1d129a1b6ef2be3eae90dfbc66f8e5da371204b805b",
+    "proof/refine/execute.py": "996dad6fef15523b5267d13ae3fe568b975bdfb64eb443522a36180012fd4525",
+    "proof/refine/export.mjs": "b2a7f20a1a5588544f43a89881f3b6fb9a60817fd333cae5004ccb20091e3fb5",
+    "proof/refine/log": "0527421cc1544c64608718dbf5933ec80787a5e064c3e94bdc0a006eda055a81",
+    "proof/refine/plan.json": "0fcf19570163e7dd08af9404fc543e2480635886007ad36d5bf5bfe3fa4701ba",
+    "proof/refine/plan.sha": "1d63fc1e0cfa3b947eb72ee4f7e6e63ab78b7c6a4c24515c68e0bd4f2876890c",
+    "proof/refine/suite.json": "db400fed9d96211c858e94bc9f082aae2c9553194c91ebbdc1ba4779c42fef35",
+    "proof/refine/trace.py": "620681ee42c8c1e6ac19db52fe6191583fb6c770924eb38adb2a2d48b98a126d",
+    "proof/rehydration/geometry-check.json": "5fa483d8107d2bf790f6a1d84887e2df5441c8b5412511f33b249636431e9095",
+    "proof/rehydration/retry-check.json": "6109a7a4c870776f6ed3f2b9237743f1d6b10520ad82cc54981c8a152445a731",
+    "proof/replay.sh": "7b8eaef84c924a0426b3689b8364d9a2a0f5e5d264ffbbd6de884bf60158d789",
+    "proof/resources.json": "3ef6eb4d59aa696e8537d2612ba7a5b39d846c95dcc6e4e17561c6718f629d36",
+    "proof/resources.py": "cf274fb13a9dce0b0bf8e7f974ff2d6db0e710b03bc28b1f68c6ea0218db8564",
+    "proof/restore.json": "930f62e335daa85513e3455b7e35fc7603062c0fda3abfb5ee6ace3753f811b6",
+    "proof/restore.py": "3e9b59cda1d1a173aa6128881637c7ab45dda293822714f916f9a0166bbe7369",
+    "proof/review.json": "2447ded6e22197f3b64f872e38966de38f2a43165bf46903be91f5bfe234e495",
+    "proof/review.mjs": "a1890e107a18e135d9129fe9fdec6af9dd34ecfc9c107605256592aea363feae",
+    "proof/section.jpg": "2fe5c0ffca68ccf7f3ff4bb0bed4ba407f9747b15fbb2bf6a494d33bb4c49aa2",
+    "proof/semantic/correspondence.json": "847707d7d5618cc6884a59b11f04f7c3fa4f995d52aa5528d1e0ecbf562c5f7c",
+    "proof/semantic/index.html": "2c69f26c5be1762faa13f926ee9e3ea5873ba33488299f45a17a09428ca23d47",
+    "proof/smooth-optics.json": "3027a03c8a8cd58ac7f0bb3d10e649511b511620163e7c48362beff733afef7c",
+    "proof/source.sha": "30f05f84d6efefb51235b064c8019a46707dffb574f85d82855169f081ea4e08",
+    "proof/strata/execute.py": "94b4b86baca8b5ee2c7f4d919c6312404f73adeb7a20ad41b816e2a9267bcd1c",
+    "proof/strata/export.mjs": "b2a7f20a1a5588544f43a89881f3b6fb9a60817fd333cae5004ccb20091e3fb5",
+    "proof/strata/log": "0bd2f377ab03fcf68cd1d2701f0f52d3254bef8b386fb69d2a5af15a02ade2d8",
+    "proof/strata/plan.json": "e4032cc3cd3b27893d12aa160e499191002884bd867295d035e90b3beff88c7a",
+    "proof/strata/plan.sha": "65d23089c2b1bde99bed8eacadf799e4d3b8842d9b1b8a31bfef913904aa2cfc",
+    "proof/strata/strata-at-4096.png": "b0d362b854c888bf069e0e858ec975ecd65198f9bd7db4f63efa40390de255c8",
+    "proof/strata/strata-linear.npz": "e809ef1fb547b87d7f0f76f8405b327a2cefa6349f55fb561bbda89fad172030",
+    "proof/strata/strata-metadata.json": "653f52f2b35ec77bbf375488d174b5a7d30809448fde409ffc242f7891c8393c",
+    "proof/strata/strata-path.json": "cc045839ecc2d78d6d91e3caea9adada66adcf82f9df4d3e9db1e2a6ca5ea79f",
+    "proof/strata/strata-path.png": "036717eba29a7b2b0308976a46266c2e140ce530153b195a5cec24fa789ae63c",
+    "proof/strata/strata-pose.json": "80dccbbeeb29d6e17823d8e9a39310b880dce98b9bae46190a18ab8ffa156f3b",
+    "proof/strata/strata-rt-crop.png": "9c816ee428b3884e6f5840c962398d38d95e1ff36a6a08ac136b4169bcf3b639",
+    "proof/strata/strata-rt.png": "3bf41e5f86e8f71c9f2a998b5696b792e2acb82dd9aba4c8475c1a09c7a084e9",
+    "proof/strata/suite.json": "86b513e93f4665a0763c5585b14ce8a89d7e42d73f95dbd2514afb864c0c23a4",
+    "proof/strata/trace.py": "620681ee42c8c1e6ac19db52fe6191583fb6c770924eb38adb2a2d48b98a126d",
+    "reference/README.md": "1a31adeed6b3c7710c96767050a4f543f4165e9ea392f068653b6d8601d37588",
+    "reference/blind-flight.png": "87b8196f319ad9c571c8ec1055b5de200512c44974d1a83e1f872d325d5fbb5f",
+    "reference/calibration-bias.json": "bddad8ff0fb60d4354c5b439d01dc08379b14f793f40b17e57f70b298919edc4",
+    "reference/development-results.json": "3009e9fd739cda4af066a757dee7366649d23eb91e213dae7c820ed59ce3a0bb",
+    "reference/flight.json": "f9da4e00524729e835d7f5100a98d867e749d94a881d0e8d4dafcb397beb15fe",
+    "reference/holdout-regions.json": "630623f1cb7a6dd25cd048615addbf8764b6126583d5b73efa4c37b47d34ece1",
+    "reference/holdout-results.json": "9c3d893078263267d6d7a648321aacf52c1d55652922e801905283739c2f6d6a",
+    "reference/holdout.lock": "1ba4b8e0aa1e301b710b230ff1f26afc053eccd02fbc0a3ed149acdb2396635c",
+    "reference/holdout.sha": "19547dce4b9f1e8309cb66810e6ede786f2a0ac26814e6817317c178a2d7e91b",
+    "reference/independent-review.md": "a75e3315d4b48ad3762d1b7300587ec9b28c53d7e57cf4916228c020bf9232d9",
+    "reference/millwork-path.json": "cbb014eeb0889175d6e38d60c744f54b81d35bc56f5c363c82d98abe1cd4bfc5",
+    "reference/suite.json": "e0d069dced8c26dda98ba80774f5fed6599765fc4e62f67db13e1de92ccb9570",
+    "reference/swatch-results.json": "da065199efc5c5ffbe8b13df23cfb6de0ea7e4e0805034ce1ce5540d75b1034e",
+    "reference/trace.py": "620681ee42c8c1e6ac19db52fe6191583fb6c770924eb38adb2a2d48b98a126d",
+    "reference/weave-path.json": "8fd8f961d71c98edbadd8d85c0cc751d33bdc2edc072e16edecd846ab2fbcea9",
+    "scenes/continuity.json": "82d5c2f0f5a790c769c99f3293a251712892763e8e481051e2baa72ed1aa5629",
+    "scenes/courtyard.json": "fc38b9ccb46d787ea140bc58271cc496f0091012ec55c7348d8bba8fb41a0ef7",
+    "scenes/schema.json": "cbd762079baa0609a65827c0b317056788a6e826e3852a0fc355ccdc322f2a5f",
+    "scope.json": "2b4e93cd2c77829105dd2ac153f25d1b348f625d7226eb03a050d25f6a43d370",
+    "skill/SKILL.md": "8ea4e767938bad1db517d3d2e24e7ec8dda1971a26865faed08780249be78412",
+    "src/lighting.js": "1b05045df4ba4e48f87f2fa8c8309e45d4d943189e7c9101e2da095b7415af5b",
+    "src/materials.js": "68b9f214086db89c2d44806e56fc2694f9d2cd2a9b20c6f756a709ff07b9665a",
+    "status.py": "57e094315ebe72277c02d3424928c3a19d8c7935a719e129399bfb5784809336",
+    "studio/kit-check.json": "ac90baeab38de7ba4f5da743455dc3e9193f1668cecd5b3949f9343c172ec001",
+    "studio/kit-review.md": "4be7d3062aa86b552ec4bf2ec6f03ce6efd1d500ae6b3a1501190176ebae4439",
+    "tests/backends.js": "204f05ebb02d11ecc7c01d3c95306ff53eaddaf5191dc87a3cea3b01f3001bd7",
+    "tests/cache.js": "de7baa24c221987f8b9eff2b3a55cab6f27f32fc02b3c786e8f536c88e51fd77",
+    "tests/endurance.js": "06da7935e4ee144a52f5a2d40ccb8ae4789a3d6b53d488ba624bb97c29840a3e",
+    "tests/interchange.js": "d62a25bde4284e0e07fda7e25a9ff9437892dcb7e93f33735e88c6fe69d0d5be",
+    "tests/library.js": "e7e8954fb3be8a8b8abaa95cc7ae7714352d51cf704bfa60b595681b40feaa28",
+    "tests/loft.js": "807ea0c74a88b00612809d9c01df81f48f20aaef93f9059f531306d6ae6e41c6",
+    "tests/passes.js": "dda61f55739c797680fc31c0e58240d3849e4f4b716e6a176277af5949a63514",
+    "tests/semantic-lattice.js": "7ab697c63b568f2325fa95b6f3d187f4b864fcac4ef3e4762db4c5ef79b3dd1a",
+    "tests/semantic.js": "28c5bacbf299935c588ce2ab59c1871e968cb057a60d095bd42d4e3cfaee0f64",
+    "tests/semantic.md": "a75bca76aacc15d5c37f0d0a3f575d873e02f0dbb652377e62322ad28530c1f0",
+    "verify.js": "561d5333c0ecc4e912669e4a608198bd6eea3fe8b4cc8c4ac8c18a2f13d688ea"
+  },
+  "preserved": [
+    "Solace/Solace.html: OK",
+    "Solace/Walk.mp4: OK",
+    "Solace/Solace-Source.zip: OK",
+    "Ascendant/Aether.html: OK"
+  ],
+  "registration": [
+    "renderforge.spatial-ir",
+    "renderforge.incremental",
+    "renderforge.assembly-kit",
+    "renderforge.correspondence",
+    "renderforge.look-development",
+    "renderforge.irradiance-pair",
+    "renderforge.planar-vanity",
+    "renderforge.progressive-reference"
+  ],
+  "subjects": {
+    "Solace-V2": {
+      "area": 50.4,
+      "barriers": 69,
+      "meshCount": 138,
+      "frame": "iron"
+    },
+    "Courtyard": {
+      "area": 52.751999999999995,
+      "barriers": 69,
+      "meshCount": 138,
+      "frame": "bronze"
+    }
+  },
+  "correspondence": 33,
+  "holdout": [
+    {
+      "id": "blind-A",
+      "cacheHit": false,
+      "key": "309bfe9f99e12a25df0f603e203680e06833e7de0688c6084ab42d60fee89023",
+      "build": "bfe60ba73f8188ef46e8c5c5f24a5cb4970d59d7da0314159d09d95dda0c8dda",
+      "path_origin": "bfe60ba73f8188ef46e8c5c5f24a5cb4970d59d7da0314159d09d95dda0c8dda",
+      "seconds": 64.57107604097109,
+      "tier": "preview",
+      "geometry": "bc7cf889db19e9fd9b2d55c8a505afc18df6d0250a320961d1cbd3ba4a5d1780",
+      "spp": 49,
+      "seed_convergence": {
+        "coarse": true,
+        "fine": false
+      },
+      "linear_delta": 0.07325731962919235,
+      "display_delta": {
+        "coarse": 20.41334409722222,
+        "fine": 26.722226769965282
+      }
+    },
+    {
+      "id": "blind-B",
+      "cacheHit": false,
+      "key": "a152ab61e8604334407b9b41c3a4415b128917f19f0f961113be2bce1b8d61f3",
+      "build": "bfe60ba73f8188ef46e8c5c5f24a5cb4970d59d7da0314159d09d95dda0c8dda",
+      "path_origin": "bfe60ba73f8188ef46e8c5c5f24a5cb4970d59d7da0314159d09d95dda0c8dda",
+      "seconds": 53.1358258749824,
+      "tier": "preview",
+      "geometry": "bc7cf889db19e9fd9b2d55c8a505afc18df6d0250a320961d1cbd3ba4a5d1780",
+      "spp": 49,
+      "seed_convergence": {
+        "coarse": true,
+        "fine": false
+      },
+      "linear_delta": 0.042427532374858856,
+      "display_delta": {
+        "coarse": 15.982328125,
+        "fine": 21.650221192708333
+      }
+    },
+    {
+      "id": "blind-C",
+      "cacheHit": false,
+      "key": "d98360b13f8a0d5a276f5b5a4b5f07f59e15c7a98ef1ef8dfd3fbea914f047d4",
+      "build": "bfe60ba73f8188ef46e8c5c5f24a5cb4970d59d7da0314159d09d95dda0c8dda",
+      "path_origin": "bfe60ba73f8188ef46e8c5c5f24a5cb4970d59d7da0314159d09d95dda0c8dda",
+      "seconds": 45.425514000002295,
+      "tier": "preview",
+      "geometry": "bc7cf889db19e9fd9b2d55c8a505afc18df6d0250a320961d1cbd3ba4a5d1780",
+      "spp": 49,
+      "seed_convergence": {
+        "coarse": true,
+        "fine": false
+      },
+      "linear_delta": 0.1937892585992813,
+      "display_delta": {
+        "coarse": 20.453545138888888,
+        "fine": 30.4000425
+      }
+    }
+  ],
+  "replay": {
+    "reason": "Previously sealed views replayed as regressions",
+    "rows": [
+      {
+        "id": "blind-A",
+        "mirror": 0,
+        "glError": 0,
+        "rt": {
+          "displayMAE": 0,
+          "peak": 0,
+          "changed": 0
+        },
+        "path": {
+          "displayMAE": 26.722226769965193,
+          "peak": 220.5852,
+          "changed": 230382
+        }
+      },
+      {
+        "id": "blind-B",
+        "mirror": 0,
+        "glError": 0,
+        "rt": {
+          "displayMAE": 0,
+          "peak": 0,
+          "changed": 0
+        },
+        "path": {
+          "displayMAE": 21.650221192708248,
+          "peak": 234.84759999999997,
+          "changed": 230357
+        }
+      },
+      {
+        "id": "blind-C",
+        "mirror": 1,
+        "glError": 0,
+        "rt": {
+          "displayMAE": 0,
+          "peak": 0,
+          "changed": 0
+        },
+        "path": {
+          "displayMAE": 30.400042499999568,
+          "peak": 190.3904,
+          "changed": 230344
+        }
+      }
+    ],
+    "build": {
+      "file": "Continuity.html",
+      "hash": "82a936417bf221c9b848f94762af53f319dc260267e4b8c3f0e7063843e72678",
+      "chrome": "159.0.8154.108"
+    }
+  },
+  "extraTests": {
+    "reflection": {
+      "seed": 3646,
+      "batch": 256,
+      "spp": 512,
+      "elapsed_s": 33.711,
+      "display_rt": {
+        "coarse": 30.615059027777775,
+        "fine": 31.607949492187494
+      },
+      "linear_rt": {
+        "mae_channels": [
+          0.08551877737045288,
+          0.046399157494306564,
+          0.026242613792419434
+        ],
+        "absolute_mean": 0.05272013321518898,
+        "p95": 0.16653959453105927,
+        "avg_rt": 0.0737212598323822,
+        "avg_path": 0.10218076407909393
+      },
+      "seed_comparison": {
+        "coarse": 3.080873958333333,
+        "fine": 14.900014628906252
+      },
+      "delta": {
+        "coarse": 1.6673743055555554,
+        "fine": 7.4428374609375
+      },
+      "converged": {
+        "coarse": false,
+        "fine": false
+      }
+    },
+    "joinery": {
+      "seed": 4479,
+      "batch": 2048,
+      "spp": 4096,
+      "elapsed_s": 44.542,
+      "display_rt": {
+        "coarse": 8.274958333333334,
+        "fine": 9.846340950520833
+      },
+      "linear_rt": {
+        "mae_channels": [
+          0.06779862195253372,
+          0.01615140773355961,
+          0.00569203682243824
+        ],
+        "absolute_mean": 0.02988068200647831,
+        "p95": 0.07372477650642395,
+        "avg_rt": 0.1329200714826584,
+        "avg_path": 0.14744824171066284
+      },
+      "seed_comparison": {
+        "coarse": 3.8743486111111114,
+        "fine": 7.9512162109375
+      },
+      "delta": {
+        "coarse": 1.9052392361111121,
+        "fine": 3.86670625
+      },
+      "converged": {
+        "coarse": false,
+        "fine": false
+      }
+    },
+    "center": {
+      "seed": 7533,
+      "batch": 4096,
+      "spp": 8192,
+      "elapsed_s": 29.27,
+      "display_rt": {
+        "coarse": 25.910322916666665,
+        "fine": 25.97768684895833
+      },
+      "linear_rt": {
+        "mae_channels": [
+          0.04979325830936432,
+          0.0287222508341074,
+          0.01550077274441719
+        ],
+        "absolute_mean": 0.03133876621723175,
+        "p95": 0.06663275510072708,
+        "avg_rt": 0.04382022097706795,
+        "avg_path": 0.07304026186466217
+      },
+      "seed_comparison": {
+        "coarse": 2.088446180555555,
+        "fine": 4.062252473958334
+      },
+      "delta": {
+        "coarse": 1.1290263888888883,
+        "fine": 2.072812109375
+      },
+      "converged": {
+        "coarse": true,
+        "fine": true
+      }
+    },
+    "strata": {
+      "seed": 8838,
+      "batch": 4096,
+      "spp": 8192,
+      "elapsed_s": 86.013,
+      "display_rt": {
+        "coarse": 8.572421527777777,
+        "fine": 9.197387109375
+      },
+      "linear_rt": {
+        "mae_channels": [
+          0.057817697525024414,
+          0.012591776438057423,
+          0.005210094153881073
+        ],
+        "absolute_mean": 0.02520652674138546,
+        "p95": 0.08599740266799927,
+        "avg_rt": 0.1329200714826584,
+        "avg_path": 0.14366647601127625
+      },
+      "seed_comparison": {
+        "coarse": 3.727089930555555,
+        "fine": 6.1219748046874995
+      },
+      "delta": {
+        "coarse": 1.9713291666666655,
+        "fine": 3.095820052083333
+      },
+      "converged": {
+        "coarse": false,
+        "fine": false
+      }
+    }
+  },
+  "performance": {
+    "build": "82a936417bf221c9b848f94762af53f319dc260267e4b8c3f0e7063843e72678",
+    "host": "8589934592\nApple A18 Pro\n",
+    "device": [
+      1920,
+      1080,
+      1,
+      4,
+      "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)"
+    ],
+    "chrome": "159.0.8154.108",
+    "launchToReadyMS": [
+      6590.692625,
+      3784.2935000000007,
+      3739.1250419999997
+    ],
+    "routeSeconds": 900.014,
+    "intervals": {
+      "15": {
+        "n": 412,
+        "fps": 27.40691958197794,
+        "median": 33.39999999999782,
+        "p95": 50.099999999999454,
+        "p99": 66.59999999999991,
+        "max": 66.70000000000027,
+        "over50": 21,
+        "over100": 0
+      },
+      "60": {
+        "n": 1795,
+        "fps": 29.892951591737194,
+        "median": 33.30000000000291,
+        "p95": 50,
+        "p99": 66.60000000000218,
+        "max": 100,
+        "over50": 70,
+        "over100": 0
+      },
+      "300": {
+        "n": 10585,
+        "fps": 35.28278056977313,
+        "median": 33.29999999998836,
+        "p95": 33.40000000002328,
+        "p99": 50.09999999997672,
+        "max": 100,
+        "over50": 106,
+        "over100": 0
+      },
+      "900": {
+        "n": 33212,
+        "fps": 36.90164819658328,
+        "median": 33.29999999998836,
+        "p95": 33.40000000002328,
+        "p99": 50,
+        "max": 100,
+        "over50": 155,
+        "over100": 0
+      }
+    },
+    "routeSegments": {
+      "porch": {
+        "n": 6448,
+        "fps": 34.49198147018857,
+        "median": 33.29999999998836,
+        "p95": 33.5,
+        "p99": 50,
+        "max": 99.90000000002328,
+        "over50": 57,
+        "over100": 0
+      },
+      "living": {
+        "n": 13307,
+        "fps": 38.566956578190556,
+        "median": 33.29999999993015,
+        "p95": 33.40000000002328,
+        "p99": 50,
+        "max": 100,
+        "over50": 57,
+        "over100": 0
+      },
+      "bed": {
+        "n": 8138,
+        "fps": 39.29337589391465,
+        "median": 33.20000000001164,
+        "p95": 33.40000000002328,
+        "p99": 33.40000000002328,
+        "max": 83.30000000001746,
+        "over50": 15,
+        "over100": 0
+      },
+      "bath": {
+        "n": 5319,
+        "fps": 33.05225350624828,
+        "median": 33.30000000000291,
+        "p95": 33.40000000002328,
+        "p99": 50,
+        "max": 100,
+        "over50": 26,
+        "over100": 0
+      }
+    },
+    "errors": [],
+    "contextsLost": [],
+    "finalGL": 0,
+    "sampledHeapBytes": [
+      179073671,
+      268161581
+    ],
+    "shaderCallMS": {
+      "linkProgram": {
+        "count": 43,
+        "max": 0.10000002384185791,
+        "total": 0.10000002384185791
+      },
+      "compileShader": {
+        "count": 86,
+        "max": 0.09999996423721313,
+        "total": 0.19999992847442627
+      },
+      "getProgramParameter": {
+        "count": 129,
+        "max": 0.30000001192092896,
+        "total": 6.3000001311302185
+      }
+    },
+    "systemSwapUsageMB": [
+      654.12,
+      809.38
+    ],
+    "systemFreePercent": [
+      41.0,
+      55.0
+    ],
+    "lowPower": [
+      1.0
+    ],
+    "residentCounts": [
+      {
+        "geometries": 141,
+        "textures": 62
+      },
+      {
+        "geometries": 141,
+        "textures": 63
+      }
+    ],
+    "estimatedBytesAt1080p": {
+      "vertexAndIndexBytes": 18373596,
+      "residentMaterialRGBA8EstimatedWithMips": 119727120,
+      "rgba16fHDRAndDepthAssumingResolvedAndMSAA": 124416000,
+      "sourceCubeColor": 12582912,
+      "mirrorColorAndDepthAssumingResolveAndTwoSamples": 21233664,
+      "directionalShadowDepthOnly": 67108864,
+      "fourProbeTextures": 1520640
+    },
+    "subtotalMiB": 348.0556449890137,
+    "geometryStreamSizesBeforeAndAfterCompression": [
+      [
+        9491712,
+        5365875
+      ],
+      [
+        6626952,
+        3568075
+      ],
+      [
+        2202484,
+        1280293
+      ]
+    ],
+    "framebuffers": [
+      [
+        1280,
+        720,
+        1,
+        1280,
+        720,
+        1280,
+        720
+      ],
+      [
+        1920,
+        1080,
+        1,
+        1920,
+        1080,
+        1920,
+        1080
+      ],
+      [
+        2560,
+        1440,
+        1,
+        2560,
+        1440,
+        2560,
+        1440
+      ],
+      [
+        3840,
+        2160,
+        1,
+        3840,
+        2160,
+        3840,
+        2160
+      ]
+    ],
+    "factors": [
+      "One continuous offline Chrome run with cumulative intervals. Host also ran a lower-priority two-thread compiler for part of the measurement.",
+      "Fresh browser starts can share the OS file cache. rAF intervals measure scheduling and presentation opportunity, not GPU timestamps.",
+      "API instrumentation includes compile and link calls. Asynchronous shader stalls cannot be uniquely identified from those calls.",
+      "GPU subtotal estimates use four bytes per depth sample and eight per HDR pixel. Driver padding, default framebuffer, generated PMREM, some render targets, decoded sources, CPU staging and heap are separate. Heap is sampled. No physical GPU peak allocation is claimed.",
+      "System-wide memory and swap samples include unrelated processes. Benchmark scenes are repeated tour segments grouped by time."
+    ]
+  },
+  "cachePreview": {
+    "coldMS": 41121.221334,
+    "warmMS": 743.8848750000034,
+    "ratio": 55.27901254075076
+  },
+  "independentRestore": {
+    "archive": "e237a94643143cbd6ebbd283990b1c0c95268c144adfe7d8f4ada0d5ba66f54d",
+    "app": "82a936417bf221c9b848f94762af53f319dc260267e4b8c3f0e7063843e72678",
+    "measurement": "Lower-priority two-thread clean restore on the same host during the 1080p endurance test. Offline packages already present. Timings apply to this run only.",
+    "cold": {
+      "shellSeconds": 641.26,
+      "compilerMilliseconds": 640945.5871669999,
+      "hits": 0,
+      "steps": 26,
+      "closedAndOpenStageMS": [
+        460088.4,
+        169116.99
+      ]
+    },
+    "warm": {
+      "shellSeconds": 0.97,
+      "compilerMilliseconds": 690.1804999999999,
+      "hits": 26,
+      "steps": 26,
+      "closedAndOpenStageMS": [
+        2.99,
+        2.23
+      ]
+    },
+    "Continuity": {
+      "hash": "82a936417bf221c9b848f94762af53f319dc260267e4b8c3f0e7063843e72678",
+      "params": {
+        "length": 9,
+        "terrace": 1.93,
+        "windowWidth": 2.2,
+        "frame": "iron",
+        "sofaOffset": 0
+      },
+      "poses": 10,
+      "blocked": [],
+      "assemblies": 15
+    },
+    "Juniper-preview": {
+      "hash": "cf4472722614a4f03610ddb3f96632888257222ea9d0070de4eedf02fac72c3e",
+      "params": {
+        "length": 9.21,
+        "terrace": 2.07,
+        "windowWidth": 1.97,
+        "frame": "bronze",
+        "sofaOffset": 0.06
+      },
+      "poses": 10,
+      "blocked": [],
+      "assemblies": 15
+    }
+  },
+  "film": {
+    "codec_name": "h264",
+    "width": 1280,
+    "height": 720,
+    "avg_frame_rate": "24/1",
+    "duration": "39.000000",
+    "nb_read_frames": "936",
+    "side_data_list": [
+      {}
+    ]
+  },
+  "scopeSize": 109,
+  "unresolved": {
+    "convergence": "Coarse convergence passed for the three blind views. Native pixel noise still exceeds the threshold. Restrict interpretation to stable scales.",
+    "leaks": "Opaque partition constraints were tested. Thin surfaces, doors and unmodeled occlusion still need wider validation.",
+    "glazing": "Thin-pane transmission and box projection remain approximations. Reference glass and reflected brightness differ.",
+    "secondary-candidates": "MaterialX, OpenUSD, OpenImageIO and xatlas screened only. No adoption or runtime qualification.",
+    "Solace-revision": "Screen openings show UV stretch at native 4K. Retain tested release and require a fresh evaluation on any geometry edits.",
+    "daylight": "Reference comparisons still show opposite entry and bathroom biases. No lighting parity claim.",
+    "landscape": "Fine grasses still look stiff. Inspect planting silhouettes at close range.",
+    "rapid-15": "27.41 FPS at 1080p below 30 FPS requirement on this interval.",
+    "route-60": "29.89 FPS at 1080p below 30 FPS requirement on this interval.",
+    "acceptance": "Awaiting operator visual decision on Continuity."
+  },
+  "operatorApproval": false,
+  "externalRelease": false
+}

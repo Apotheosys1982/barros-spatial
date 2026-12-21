@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Supernova • Rider study 01</title>
+<style>
+*{box-sizing:border-box}body{font:15px -apple-system,BlinkMacSystemFont,sans-serif;margin:0;color:#192f44;background:#f6f8f8}
+main{max-width:1540px;margin:auto;padding:2.4vw 3vw}header,nav,footer,.bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+strong,b,small{font:600 11px ui-monospace,monospace;letter-spacing:1.5px;text-transform:uppercase}strong:before{content:"";display:inline-block;background:linear-gradient(90deg,#ff6819 44%,transparent 44% 55%,#00c8d7 55%);width:29px;height:11px;margin-right:10px;transform:skew(-35deg)}
+h1{font-size:clamp(32px,4vw,64px);line-height:1;letter-spacing:-.055em;margin:18px 0;font-weight:750}h1 span{color:#608094;font-weight:350}nav{gap:3px;padding:4px;background:#e5ecef;border-radius:11px}button{font:inherit;font-weight:600;font-size:14px;border:none;color:#274559;background:transparent;padding:10px 15px;cursor:pointer;border-radius:8px}button[aria-pressed=true]{color:white;background:#143148}button:hover{box-shadow:inset 0 0 0 1px #75a0b9}
+section{display:grid;gap:1px;grid-template-columns:repeat(var(--n),minmax(0,1fr));background:#dce6e9;border:1px solid #dce6e9;border-radius:14px;overflow:hidden}
+article{padding:15px;background:white}h2{font-size:17px;margin:0 0 4px;letter-spacing:-.3px}p{color:#547082;margin:0;line-height:1.5;font-size:13px}
+figure{position:relative;margin:16px 0 5px;overflow:hidden;height:auto;aspect-ratio:4/7;max-height:60vh;cursor:zoom-in;touch-action:pan-y}
+figure img{display:block;width:100%;height:100%;object-fit:contain;transform:scale(var(--z,1));transform-origin:50% var(--y,50%)}.bar{margin-bottom:14px}footer{margin:16px 0}small{color:#567182}summary{cursor:pointer;padding:14px 0}details img{max-width:100%}
+@media(max-width:780px){main{padding:16px}section{grid-template-columns:repeat(2,1fr)}figure{max-height:66vw}article{padding:8px}button{padding:9px}h2{font-size:14px}nav{gap:0}p{font-size:12px}header small{display:none}}
+</style><main><header><strong>BARROS Spatial &nbsp; / &nbsp; Alpine</strong><small>MeshForge &nbsp; 04 &nbsp; · &nbsp; Study 01</small></header>
+<div class="bar"><h1>Supernova <span> / Rider</span></h1><nav id="angles" aria-label="Camera"></nav></div>
+<section id="grid"></section>
+<footer><nav id="zoom" aria-label="Detail"></nav><p>Matched Blender views · Equal rider height · Use ← → to rotate</p></footer>
+<p id="caption"></p>
+<details><summary>Approved rider and equipment sheets</summary><div id="sheets"></div></details></main>
+<script>
+const data=__DATA__, $=id=>document.getElementById(id)
+const views=['Rear','Front','Profile','Three-quarter'], crops=['Full body','Helmet','Jacket','Gloves','Boots']
+let a=0,z=0
+function buttons(id,labels,current,change){$(id).replaceChildren(...labels.map((txt,i)=>{const b=document.createElement('button');b.textContent=txt;b.setAttribute('aria-pressed',i===current);b.onclick=()=>{change(i);show();$(id).children[i].focus({preventScroll:true})};return b}))}
+function show(){
+buttons('angles',views,a,i=>a=i);buttons('zoom',crops,z,i=>z=i)
+$('grid').style.setProperty('--n',data.cards.length)
+$('grid').style.setProperty('--z',[1,2.65,1.75,1.58,2][z])
+$('grid').style.setProperty('--y',['50%','6%','32%','53%','96%'][z])
+$('grid').replaceChildren(...data.cards.map(c=>{const el=document.createElement('article');el.innerHTML='<h2>'+c.title+'</h2><p>'+c.meta+'</p><figure><img alt="'+c.title+' '+views[a]+'"></figure>';el.querySelector('img').src=c.images[a];el.querySelector('figure').onclick=()=>{z=(z+1)%5;show()};return el}))
+$('caption').textContent=(a===3?'The three-quarter view was held back from reconstruction. Its angle is approximate. ':'')+'The reference is a screenshot crop. Enlarging it reveals the source pixels. The models are unrigged inspection copies.'
+}
+document.onkeydown=e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){a=(a+(e.key==='ArrowLeft'?3:1))%4;show()}}
+data.sheets.forEach(src=>{const i=new Image();i.src=src;i.alt='Approved Supernova reference sheet';$('sheets').append(i)})
+show()
+</script></html>

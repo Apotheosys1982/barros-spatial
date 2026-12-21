@@ -1,0 +1,18 @@
+{
+  "oak":{"tier":"hero","master":"materials/oak.png","axis":"U","finish":"waxed rift oak"},
+  "boucle":{"tier":"hero","master":"materials/boucle.png","axis":"pile","finish":"looped wool"},
+  "plaster":{"tier":"primary"},
+  "bronze":{"tier":"primary","axis":"U"},
+  "walnut":{"tier":"primary","axis":"U"},
+  "travertine":{"tier":"primary"},
+  "cedar":{"tier":"primary","axis":"U"},
+  "tile":{"tier":"primary"},
+  "linen":{"tier":"primary"},
+  "cane":{"tier":"secondary"},
+  "clay":{"tier":"secondary"},
+  "iron":{"tier":"secondary"},
+  "gravel":{"tier":"primary"},
+  "bark":{"tier":"primary"},
+  "rock":{"tier":"distant"},
+  "meadow":{"tier":"distant"}
+}

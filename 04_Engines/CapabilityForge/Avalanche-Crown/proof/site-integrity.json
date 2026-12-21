@@ -1,0 +1,67 @@
+{
+  "THREE-LICENSE.txt": {
+    "bytes": 1081,
+    "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+    "match": true
+  },
+  "alpine-088715e5b0f4.js": {
+    "bytes": 96792632,
+    "sha256": "088715e5b0f46141883fa7e2f5fd5428201e960345dd2f1580ed6db957da9728",
+    "match": true
+  },
+  "alpine-card.jpg": {
+    "bytes": 196363,
+    "sha256": "947f14733d9c8f2c9a7953e2e1216369e4afda2fd0dda4787111319424ac63c5",
+    "match": true
+  },
+  "alpine.png": {
+    "bytes": 6946,
+    "sha256": "0389ceda6cc4471c0b0b6b4ffc2d4a114d0a389088c2e3262c3df1eb22636936",
+    "match": true
+  },
+  "descent.mp4": {
+    "bytes": 9100107,
+    "sha256": "6fdec337be1e57573794e661bc75b0d71e7a0eee3880af9dc995ef8f528d779f",
+    "match": true
+  },
+  "index.html": {
+    "bytes": 42616,
+    "sha256": "2ba13c2c2c10da9e1a8f58ab79fb26f691844d5442335d8b9303858447aaf23c",
+    "match": true
+  },
+  "summit.jpg": {
+    "bytes": 398502,
+    "sha256": "14b8e4449f79af670357c43255f66a9e7df9167022ab490b871686f08fd88dcf",
+    "match": true
+  },
+  "trail-air.jpg": {
+    "bytes": 292641,
+    "sha256": "b0448ffc659526fba6b51b6ddb5d3b0a0a51e916d9bd655b44a966fb632f37b0",
+    "match": true
+  },
+  "trail-basin.jpg": {
+    "bytes": 122967,
+    "sha256": "ba39d240111abb8474677b1dad7ce514431534e657b5d1609756c8cf4a031ecc",
+    "match": true
+  },
+  "trail-crown.jpg": {
+    "bytes": 286353,
+    "sha256": "2e5412827d2dec35f6cc2f8f95d37283daecffb49ab304698c44a60aaf430254",
+    "match": true
+  },
+  "trail-kestrel.jpg": {
+    "bytes": 103262,
+    "sha256": "9b666fe14996c4240111ea76a250756f00c3621b1089e8e118004861bdc17084",
+    "match": true
+  },
+  "trail-park.jpg": {
+    "bytes": 89313,
+    "sha256": "0a636844884f32cdf4431d5f7b29bf19dd1165c387f1bbe695f5ac71938734f5",
+    "match": true
+  },
+  "trail-ridge.jpg": {
+    "bytes": 250531,
+    "sha256": "d1a36b423a1d74d230b811124a069be772a33f17f8c1d2492f850ba8b4f823aa",
+    "match": true
+  }
+}

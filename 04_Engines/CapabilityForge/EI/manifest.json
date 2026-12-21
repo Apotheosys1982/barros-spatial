@@ -1,0 +1,17 @@
+{
+  "pins": {
+    "lab/package.json": "df6b736482e6bc2bb0a3595b7878d8974698f798f7bfadf1639184b504bf5e02",
+    "lab/package-lock.json": "495579bd060c1cf7b4912c892d656e918d0700c1cc2e29b31e18679db2bd16fd",
+    "hyper/package.json": "7af437e847a92e964e9ae99c73605af6af2930391c34ff60b4b5faafcb193171",
+    "hyper/package-lock.json": "37be0bb4b52d59dff8b61a5fba9c27a03f5833b32f1e873b943b7bac2063d920"
+  },
+  "platform": "Apple A18 Pro arm64, 8 GiB, macOS 26.5.2",
+  "node": "22.22.3",
+  "external": [
+    "Google Chrome",
+    "FFmpeg with ffprobe",
+    "Python 3",
+    "npm",
+    "curl"
+  ]
+}

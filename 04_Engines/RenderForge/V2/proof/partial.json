@@ -1,0 +1,443 @@
+{
+  "date": "2026-12-18T07:25:45.711Z",
+  "hash": "bfe60ba73f8188ef46e8c5c5f24a5cb4970d59d7da0314159d09d95dda0c8dda",
+  "hardware": "8589934592\nApple A18 Pro\n",
+  "startup": [
+    2127.131125,
+    2017.610959,
+    2029.272333
+  ],
+  "samples": [
+    {
+      "seconds": 0.016700000000000045,
+      "heap": 268109069,
+      "gl": 0,
+      "resource": {
+        "geometries": 141,
+        "textures": 62
+      },
+      "timings": {
+        "linkProgram": {
+          "count": 43,
+          "max": 0.09999996423721313,
+          "total": 0.09999996423721313
+        },
+        "compileShader": {
+          "count": 86,
+          "max": 0,
+          "total": 0
+        },
+        "getProgramParameter": {
+          "count": 129,
+          "max": 0.19999998807907104,
+          "total": 2.9999998807907104
+        }
+      },
+      "system": "total = 3072.00M  used = 1941.69M  free = 1130.31M  (encrypted)\nThe system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 46%\n"
+    },
+    {
+      "seconds": 15.016099999999998,
+      "heap": 273026292,
+      "gl": 0,
+      "resource": {
+        "geometries": 141,
+        "textures": 62
+      },
+      "timings": {
+        "linkProgram": {
+          "count": 43,
+          "max": 0.09999996423721313,
+          "total": 0.09999996423721313
+        },
+        "compileShader": {
+          "count": 86,
+          "max": 0,
+          "total": 0
+        },
+        "getProgramParameter": {
+          "count": 129,
+          "max": 0.19999998807907104,
+          "total": 2.9999998807907104
+        }
+      },
+      "system": "total = 3072.00M  used = 2261.00M  free = 811.00M  (encrypted)\nThe system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 31%\n"
+    },
+    {
+      "seconds": 60.014300000000006,
+      "heap": 275930295,
+      "gl": 0,
+      "resource": {
+        "geometries": 141,
+        "textures": 63
+      },
+      "mirror": 650,
+      "timings": {
+        "linkProgram": {
+          "count": 43,
+          "max": 0.09999996423721313,
+          "total": 0.09999996423721313
+        },
+        "compileShader": {
+          "count": 86,
+          "max": 0,
+          "total": 0
+        },
+        "getProgramParameter": {
+          "count": 129,
+          "max": 0.19999998807907104,
+          "total": 2.9999998807907104
+        }
+      },
+      "system": "total = 3072.00M  used = 2486.00M  free = 586.00M  (encrypted)\nThe system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 43%\n"
+    },
+    {
+      "seconds": 120.02860000000001,
+      "heap": 196191644,
+      "gl": 0,
+      "resource": {
+        "geometries": 141,
+        "textures": 63
+      },
+      "mirror": 1824,
+      "timings": {
+        "linkProgram": {
+          "count": 43,
+          "max": 0.09999996423721313,
+          "total": 0.09999996423721313
+        },
+        "compileShader": {
+          "count": 86,
+          "max": 0,
+          "total": 0
+        },
+        "getProgramParameter": {
+          "count": 129,
+          "max": 0.19999998807907104,
+          "total": 2.9999998807907104
+        }
+      },
+      "system": "total = 3072.00M  used = 2454.00M  free = 618.00M  (encrypted)\nThe system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 47%\n"
+    },
+    {
+      "seconds": 180.0095,
+      "heap": 196607075,
+      "gl": 0,
+      "resource": {
+        "geometries": 141,
+        "textures": 63
+      },
+      "mirror": 2624,
+      "timings": {
+        "linkProgram": {
+          "count": 43,
+          "max": 0.09999996423721313,
+          "total": 0.09999996423721313
+        },
+        "compileShader": {
+          "count": 86,
+          "max": 0,
+          "total": 0
+        },
+        "getProgramParameter": {
+          "count": 129,
+          "max": 0.19999998807907104,
+          "total": 2.9999998807907104
+        }
+      },
+      "system": "total = 3072.00M  used = 2430.00M  free = 642.00M  (encrypted)\nThe system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 38%\n"
+    },
+    {
+      "seconds": 240.0071,
+      "heap": 198495733,
+      "gl": 0,
+      "resource": {
+        "geometries": 141,
+        "textures": 63
+      },
+      "mirror": 3690,
+      "timings": {
+        "linkProgram": {
+          "count": 43,
+          "max": 0.09999996423721313,
+          "total": 0.09999996423721313
+        },
+        "compileShader": {
+          "count": 86,
+          "max": 0,
+          "total": 0
+        },
+        "getProgramParameter": {
+          "count": 129,
+          "max": 0.19999998807907104,
+          "total": 2.9999998807907104
+        }
+      },
+      "system": "total = 3072.00M  used = 2430.00M  free = 642.00M  (encrypted)\nThe system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 47%\n"
+    },
+    {
+      "seconds": 300.0047,
+      "heap": 201257730,
+      "gl": 0,
+      "resource": {
+        "geometries": 141,
+        "textures": 63
+      },
+      "mirror": 4534,
+      "timings": {
+        "linkProgram": {
+          "count": 43,
+          "max": 0.09999996423721313,
+          "total": 0.09999996423721313
+        },
+        "compileShader": {
+          "count": 86,
+          "max": 0,
+          "total": 0
+        },
+        "getProgramParameter": {
+          "count": 129,
+          "max": 0.19999998807907104,
+          "total": 2.9999998807907104
+        }
+      },
+      "system": "total = 3072.00M  used = 2422.00M  free = 650.00M  (encrypted)\nThe system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 42%\n"
+    },
+    {
+      "seconds": 360.0023,
+      "heap": 188324058,
+      "gl": 0,
+      "resource": {
+        "geometries": 141,
+        "textures": 63
+      },
+      "mirror": 5523,
+      "timings": {
+        "linkProgram": {
+          "count": 43,
+          "max": 0.09999996423721313,
+          "total": 0.09999996423721313
+        },
+        "compileShader": {
+          "count": 86,
+          "max": 0,
+          "total": 0
+        },
+        "getProgramParameter": {
+          "count": 129,
+          "max": 0.19999998807907104,
+          "total": 2.9999998807907104
+        }
+      },
+      "system": "total = 3072.00M  used = 2422.00M  free = 650.00M  (encrypted)\nThe system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 50%\n"
+    },
+    {
+      "seconds": 420.0166,
+      "heap": 180971221,
+      "gl": 0,
+      "resource": {
+        "geometries": 141,
+        "textures": 63
+      },
+      "mirror": 6386,
+      "timings": {
+        "linkProgram": {
+          "count": 43,
+          "max": 0.09999996423721313,
+          "total": 0.09999996423721313
+        },
+        "compileShader": {
+          "count": 86,
+          "max": 0,
+          "total": 0
+        },
+        "getProgramParameter": {
+          "count": 129,
+          "max": 0.19999998807907104,
+          "total": 2.9999998807907104
+        }
+      },
+      "system": "total = 3072.00M  used = 2414.00M  free = 658.00M  (encrypted)\nThe system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 49%\n"
+    },
+    {
+      "seconds": 480.03090000000003,
+      "heap": 185229605,
+      "gl": 0,
+      "resource": {
+        "geometries": 141,
+        "textures": 63
+      },
+      "mirror": 7359,
+      "timings": {
+        "linkProgram": {
+          "count": 43,
+          "max": 0.09999996423721313,
+          "total": 0.09999996423721313
+        },
+        "compileShader": {
+          "count": 86,
+          "max": 0,
+          "total": 0
+        },
+        "getProgramParameter": {
+          "count": 129,
+          "max": 0.19999998807907104,
+          "total": 2.9999998807907104
+        }
+      },
+      "system": "total = 3072.00M  used = 2414.00M  free = 658.00M  (encrypted)\nThe system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 31%\n"
+    },
+    {
+      "seconds": 540.0118,
+      "heap": 186925732,
+      "gl": 0,
+      "resource": {
+        "geometries": 141,
+        "textures": 63
+      },
+      "mirror": 8029,
+      "timings": {
+        "linkProgram": {
+          "count": 43,
+          "max": 0.09999996423721313,
+          "total": 0.09999996423721313
+        },
+        "compileShader": {
+          "count": 86,
+          "max": 0,
+          "total": 0
+        },
+        "getProgramParameter": {
+          "count": 129,
+          "max": 0.19999998807907104,
+          "total": 2.9999998807907104
+        }
+      },
+      "system": "total = 3328.00M  used = 3275.19M  free = 52.81M  (encrypted)\nThe system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 21%\n"
+    },
+    {
+      "seconds": 600.0094,
+      "heap": 186224596,
+      "gl": 0,
+      "resource": {
+        "geometries": 141,
+        "textures": 63
+      },
+      "mirror": 8761,
+      "timings": {
+        "linkProgram": {
+          "count": 43,
+          "max": 0.09999996423721313,
+          "total": 0.09999996423721313
+        },
+        "compileShader": {
+          "count": 86,
+          "max": 0,
+          "total": 0
+        },
+        "getProgramParameter": {
+          "count": 129,
+          "max": 0.19999998807907104,
+          "total": 2.9999998807907104
+        }
+      },
+      "system": "total = 3328.00M  used = 3040.00M  free = 288.00M  (encrypted)\nThe system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 47%\n"
+    },
+    {
+      "seconds": 660.0069,
+      "heap": 183373375,
+      "gl": 0,
+      "resource": {
+        "geometries": 141,
+        "textures": 63
+      },
+      "mirror": 9737,
+      "timings": {
+        "linkProgram": {
+          "count": 43,
+          "max": 0.09999996423721313,
+          "total": 0.09999996423721313
+        },
+        "compileShader": {
+          "count": 86,
+          "max": 0,
+          "total": 0
+        },
+        "getProgramParameter": {
+          "count": 129,
+          "max": 0.19999998807907104,
+          "total": 2.9999998807907104
+        }
+      },
+      "system": "total = 3328.00M  used = 3031.75M  free = 296.25M  (encrypted)\nThe system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 50%\n"
+    }
+  ],
+  "errors": [],
+  "tiers": {
+    "15": {
+      "n": 799,
+      "fps": 53.20955507755022,
+      "median": 16.699999999999818,
+      "p95": 33.30000000000018,
+      "p99": 33.400000000000546,
+      "max": 50.099999999999454,
+      "over50": 1,
+      "over100": 0
+    },
+    "60": {
+      "n": 3227,
+      "fps": 53.770518026538106,
+      "median": 16.69999999999709,
+      "p95": 33.30000000000291,
+      "p99": 33.400000000001455,
+      "max": 50.099999999999454,
+      "over50": 1,
+      "over100": 0
+    },
+    "300": {
+      "n": 15796,
+      "fps": 52.65250844402833,
+      "median": 16.69999999999709,
+      "p95": 33.300000000046566,
+      "p99": 33.40000000002328,
+      "max": 66.69999999999709,
+      "over50": 4,
+      "over100": 0
+    }
+  },
+  "browser": "159.0.8154.108",
+  "environment": [
+    1920,
+    1080,
+    1,
+    4,
+    "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+    [
+      {
+        "invalid": 15,
+        "blocked": 4198,
+        "filtered": 40502,
+        "nonfinite": 0
+      },
+      {
+        "invalid": 15,
+        "blocked": 4380,
+        "filtered": 40320,
+        "nonfinite": 0
+      }
+    ],
+    [
+      [
+        9491712,
+        5365875
+      ],
+      [
+        6626952,
+        3568075
+      ],
+      [
+        2202484,
+        1280293
+      ]
+    ]
+  ]
+}

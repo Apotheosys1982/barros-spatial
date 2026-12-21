@@ -1,0 +1,8 @@
+{
+ "build":"82a936417bf221c9b848f94762af53f319dc260267e4b8c3f0e7063843e72678",
+ "rules":"Fixed final candidate, no tuning. Supplemental independent stress check in the reflection blending region and higher sampling of a pre-existing uncertain cabinet detail. Original thresholds remain unchanged. Preserve failures.",
+ "conditions":[
+  {"name":"reflection","camera":[[1.825,1.51,1.436],[1.898,1.57,-2.576],37],"door":0.62,"sunFactor":0.84,"crop":[576,320,128,80],"batches":[64,64,128,256],"seed":619},
+  {"name":"joinery","camera":[[-1.37,1.59,-1.12],[-1.51,1.86,-2.5],43],"door":0,"sunFactor":1,"crop":[602,342,64,48],"batches":[256,256,512,1024,2048],"seed":443}
+ ]
+}

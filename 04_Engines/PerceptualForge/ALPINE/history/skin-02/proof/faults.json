@@ -1,0 +1,10 @@
+{
+  "seed": 82,
+  "flights": 202,
+  "restarts": 19,
+  "duplicateAttempts": 1246,
+  "restores": 109,
+  "ticks": 66759,
+  "maxContactError": 5.551115123125783e-17,
+  "maxSpeed": 18.272732538166874
+}

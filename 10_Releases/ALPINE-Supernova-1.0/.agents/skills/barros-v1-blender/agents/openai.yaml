@@ -1,0 +1,4 @@
+interface:
+  display_name: "BARROS · BlenderForge"
+  short_description: "Evaluate registered 3D posture corrections in an editable Blen"
+  default_prompt: "Use $barros-v1-blender to review the current work and apply the verified BlenderForge procedure."

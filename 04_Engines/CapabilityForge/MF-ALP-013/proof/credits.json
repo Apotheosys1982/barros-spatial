@@ -1,0 +1,8 @@
+{
+ "source": "Tripo Studio signed-in account header, direct observations on December 20 2026 Pacific time",
+ "before": 1500,
+ "after": 1360,
+ "netDecrease": 140,
+ "scope": "Two H3.5 jobs and GLB exports for the female rider and binding. No individual invoice split inferred. No new purchases.",
+ "jobs": ["rider.json", "binding.json"]
+}

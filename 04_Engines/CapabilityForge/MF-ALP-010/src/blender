@@ -1,0 +1,6 @@
+#!/bin/bash
+set -eu
+app=${BLENDER:-../BlenderForge/local/Blender.app/Contents/MacOS/Blender}
+if ! test -x "$app"; then app=$(command -v blender);fi
+if [[ $(uname) == Darwin ]];then timer=(/usr/bin/time -l);else timer=(time);fi
+exec "${timer[@]}" "$app" -b --factory-startup -t 4 --python-exit-code 1 -P "src/$1.py" -- "${@:2}"

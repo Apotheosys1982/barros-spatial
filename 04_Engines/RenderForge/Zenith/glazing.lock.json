@@ -1,0 +1,129 @@
+[
+  {
+    "gate": 1,
+    "asset": "Zenith-glazing-01",
+    "decision": {
+      "status": "pass",
+      "brief": "design/envelope/candidates.txt",
+      "refinement": "design/envelope/refined.png",
+      "decision": "design/envelope/selection.md"
+    },
+    "files": {
+      "brief": "267a2bc1b8ad0586a80bdf2d97fb75cdcb419d416d3b8c427256b43b41fec792",
+      "refinement": "15916857ba85096842a9649a3cf6de76a8fece2ca4e2333dc0926c47d12fef28",
+      "decision": "455d354c43ff960c379a52dfb7bfbfebcb642222aaded40b741d7a2928786f80",
+      "candidate/A": "9dbf0c47cbfce0b58ac3a8d7ca8e438405f87b789e40c398c17c39556598975f",
+      "candidate/B": "9dbf0c47cbfce0b58ac3a8d7ca8e438405f87b789e40c398c17c39556598975f",
+      "candidate/C": "9dbf0c47cbfce0b58ac3a8d7ca8e438405f87b789e40c398c17c39556598975f"
+    },
+    "parent": null,
+    "candidates": {
+      "A": [
+        "design/envelope/candidates.png",
+        "row 1 col A"
+      ],
+      "B": [
+        "design/envelope/candidates.png",
+        "row 1 col B"
+      ],
+      "C": [
+        "design/envelope/candidates.png",
+        "row 1 col C"
+      ]
+    },
+    "selected": "B",
+    "reviews": {
+      "peer": "design/envelope/review.md",
+      "coordinator": "design/envelope/selection.md"
+    },
+    "reviewHashes": {
+      "peer": "9f029668c22127b8f9ed4160e1acbe4a034b780a6a668e5fb26d7611d9e558ae",
+      "coordinator": "455d354c43ff960c379a52dfb7bfbfebcb642222aaded40b741d7a2928786f80"
+    },
+    "corrections": [],
+    "sha256": "1c66783545f03b77cfdd307a28b6fbcd09d0615f1f046442eea921d7270820c1"
+  },
+  {
+    "gate": 2,
+    "asset": "Zenith-glazing-01",
+    "decision": {
+      "status": "pass",
+      "front": "design/envelope/refined.png",
+      "side": "design/envelope/refined.png",
+      "threeQuarter": "design/envelope/refined.png",
+      "closeup": "design/envelope/refined.png",
+      "construction": "design/envelope/refined.png",
+      "specification": "design/envelope/spec.md"
+    },
+    "files": {
+      "front": "15916857ba85096842a9649a3cf6de76a8fece2ca4e2333dc0926c47d12fef28",
+      "side": "15916857ba85096842a9649a3cf6de76a8fece2ca4e2333dc0926c47d12fef28",
+      "threeQuarter": "15916857ba85096842a9649a3cf6de76a8fece2ca4e2333dc0926c47d12fef28",
+      "closeup": "15916857ba85096842a9649a3cf6de76a8fece2ca4e2333dc0926c47d12fef28",
+      "construction": "15916857ba85096842a9649a3cf6de76a8fece2ca4e2333dc0926c47d12fef28",
+      "specification": "58c813ef7b7f22f3590cd51bcd1b2647dc3786f73d6184d3c4a25bff42e723c7"
+    },
+    "parent": "1c66783545f03b77cfdd307a28b6fbcd09d0615f1f046442eea921d7270820c1",
+    "corrections": [],
+    "sha256": "6eefee2146d598d5aee1fbb94b4c83786d64e9a22144d346eb4aaa00cf04d3c7"
+  },
+  {
+    "gate": 3,
+    "asset": "Zenith-glazing-01",
+    "decision": {
+      "status": "pass",
+      "model": "envelope.js",
+      "meshCheck": "evidence/mesh.json",
+      "comparison": "standalone.md"
+    },
+    "files": {
+      "model": "d465095ef25c55435bcbce723ba35dd9e73a2b6631b1aa3dfa92538f6890f2d0",
+      "meshCheck": "48470b07484b60140e2b659355fc0112e98fc9bb5425a0d35bb880ea5be230e7",
+      "comparison": "d1438275cdecfb9e09defd456f76ecbcc408f1bfe034d264883554772c63420b"
+    },
+    "parent": "6eefee2146d598d5aee1fbb94b4c83786d64e9a22144d346eb4aaa00cf04d3c7",
+    "corrections": [],
+    "sha256": "68591fa114e8a18d1db37a8bedef0951ae95818c2df4e8b84a2c112e21aa39d5"
+  },
+  {
+    "gate": 4,
+    "asset": "Zenith-glazing-01",
+    "decision": {
+      "status": "pass",
+      "texture": "textures/study.png",
+      "channels": "evidence/mesh.json",
+      "detailRender": "evidence/glazing-2.jpg",
+      "assessment": "standalone.md"
+    },
+    "files": {
+      "texture": "7c76d4a9a61ced5d1e82c51fd3c07e0ee43f04f15b9c6400ed0fdcfb2f2d9f5f",
+      "channels": "48470b07484b60140e2b659355fc0112e98fc9bb5425a0d35bb880ea5be230e7",
+      "detailRender": "3e3fb45cab54102c3d34245b57fd46bc2b8c8439f991c1af08e17f4ca5519302",
+      "assessment": "d1438275cdecfb9e09defd456f76ecbcc408f1bfe034d264883554772c63420b"
+    },
+    "parent": "68591fa114e8a18d1db37a8bedef0951ae95818c2df4e8b84a2c112e21aa39d5",
+    "corrections": [],
+    "sha256": "7545f565e9daa53d15e0de7c09803e305b7e406e26a4e2ae50eebde5493c8cd2"
+  },
+  {
+    "gate": 5,
+    "asset": "Zenith-glazing-01",
+    "decision": {
+      "status": "pass",
+      "hero": "evidence/glazing-0.jpg",
+      "alternate": "evidence/glazing-1.jpg",
+      "comparison": "standalone.md",
+      "qa": "design/envelope/qa.md",
+      "qaReviewer": "library"
+    },
+    "files": {
+      "hero": "814c17f521b8b0d8007f7c25843f6fc569c9010d1f4e9fea4c296b59dd288e28",
+      "alternate": "52d4e775f9669044c37c0d24f583199575a5284da33388f2f7703df5180703e8",
+      "comparison": "d1438275cdecfb9e09defd456f76ecbcc408f1bfe034d264883554772c63420b",
+      "qa": "a2ffad29112eb2bf139986ea78c2a22370ecebc83ce9f3076d697134960bba11"
+    },
+    "parent": "7545f565e9daa53d15e0de7c09803e305b7e406e26a4e2ae50eebde5493c8cd2",
+    "corrections": [],
+    "sha256": "3ac2f6edc806c17ecd60946239c9acd8c240cd515dfa2e833850eeac90046c71"
+  }
+]

@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "asset": "whiteout-ashera-follow-2",
+  "selected": "B",
+  "candidates": {
+    "A": [
+      "options.png",
+      "left"
+    ],
+    "B": [
+      "options.png",
+      "center"
+    ],
+    "C": [
+      "options.png",
+      "right"
+    ]
+  },
+  "reviews": {
+    "flow_tone": "tone.md",
+    "flow_read": "read.md"
+  },
+  "gates": [
+    {
+      "status": "pass",
+      "brief": "brief.md",
+      "decision": "decision.md",
+      "refinement": "open.png"
+    },
+    {
+      "status": "pass",
+      "specification": "spec.md",
+      "front": "hold.png",
+      "side": "release.png",
+      "threeQuarter": "hold.png",
+      "closeup": "open.png",
+      "construction": "open.png"
+    },
+    {
+      "status": "pass",
+      "model": "pose.js",
+      "meshCheck": "mesh.json",
+      "comparison": "review.md"
+    },
+    {
+      "status": "pass",
+      "texture": "open.webp",
+      "detailRender": "leave.jpg",
+      "channels": "pose.js",
+      "assessment": "review.md"
+    },
+    {
+      "status": "pass",
+      "hero": "empty.jpg",
+      "alternate": "normal.jpg",
+      "comparison": "review.md",
+      "qa": "qa.md",
+      "qaReviewer": "flow_qa"
+    },
+    {
+      "status": "pending"
+    }
+  ],
+  "corrections": [
+    {
+      "gate": 1,
+      "failure": "rejected.jpg",
+      "action": "decision.md",
+      "recheck": "open.png"
+    }
+  ]
+}

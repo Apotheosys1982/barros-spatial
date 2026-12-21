@@ -1,0 +1,311 @@
+{
+  "result": "pass",
+  "checkedUTC": "2026-12-18T09:42:34.542Z",
+  "scope": "Offline restoration, two samples per state, preview builds and browser smoke tests only. Full bake and visual qualification excluded.",
+  "archive": "RenderForge-Solstice.zip",
+  "archiveSha256": "c34e6091b9a14553db86b7805082779a4a4f157f2236554a7514a4252cb7ad4e",
+  "expectedDefaultSha256": "0afe4c4fe9e5d3f83fed48e07600b8e83784439f6e7e3709da8de5805dedd571",
+  "defaultMatches": true,
+  "documentation": "README.md and skill/SKILL.md sufficed for both previews on this host. The README gives the exact commands and parameter changes. No sibling release, prior build artifacts or source edits were required.",
+  "environment": {
+    "platform": "darwin",
+    "arch": "arm64",
+    "node": "v22.22.3",
+    "npm": "10.9.8",
+    "compiler": "Apple clang 21.0.0 (clang-2100.1.1.101)",
+    "RF_THREADS": 2,
+    "lockSha256": "23eca3e33fbb4b4495e9f6966191720e2f4cce3c1c8668bcf974112b89df4ce2",
+    "packagesInstalledOffline": 8,
+    "browser": "Chrome via Playwright, offline file URL, 960 × 540",
+    "finalTempDirectoryKiB": 259588
+  },
+  "commandsFromArchiveDirectory": [
+    "archive=\"$PWD/RenderForge-Solstice.zip\"",
+    "work=$(mktemp -d /tmp/solstice-restore.XXXXXX)",
+    "shasum -a 256 \"$archive\"",
+    "unzip -q \"$archive\" -d \"$work\"",
+    "cd \"$work\"",
+    "export RF_THREADS=2",
+    "npm ci --offline --ignore-scripts --no-audit --no-fund",
+    "node compile.js --preview",
+    "shasum -a 256 Solstice-preview.html",
+    "node tests/smoke.js Solstice-preview.html",
+    "node --input-type=module -e 'import fs from \"node:fs\"; const s=JSON.parse(fs.readFileSync(\"scenes/solstice.json\")); s.id=\"Sienna\"; s.params.windowWidth=1.95; s.params.length=9.25; s.resources.grove=\"mesh\"; fs.writeFileSync(\"scenes/custom.json\",JSON.stringify(s,null,2))'",
+    "node compile.js scenes/custom.json --preview",
+    "shasum -a 256 Sienna-preview.html",
+    "node tests/smoke.js Sienna-preview.html",
+    "du -sk ."
+  ],
+  "changedIR": [
+    {
+      "path": "id",
+      "from": "Solstice",
+      "to": "Sienna"
+    },
+    {
+      "path": "params.windowWidth",
+      "from": 2.2,
+      "to": 1.95
+    },
+    {
+      "path": "params.length",
+      "from": 9,
+      "to": 9.25
+    },
+    {
+      "path": "resources.grove",
+      "from": "hybrid",
+      "to": "mesh"
+    }
+  ],
+  "builds": [
+    {
+      "id": "Solstice",
+      "source": "scenes/solstice.json",
+      "sourceSha256": "8e21cc7c7e3884bf14fd15cc01767e54dec498658c7782f5617d45006e2da6cc",
+      "generatedSha256": "67a24f189e0afac183e8fca1d30b84e22fdc8854313681d9c7e72932a2b43401",
+      "file": "Solstice-preview.html",
+      "sha256": "0afe4c4fe9e5d3f83fed48e07600b8e83784439f6e7e3709da8de5805dedd571",
+      "bytes": 35133742,
+      "compileMs": 22020.841125,
+      "cacheHits": 0,
+      "stages": 26,
+      "fieldSha256": {
+        "GI-closed": "dff553593938c73937d165d68f770a3090fc32e0311443e9acc623e5f52fea87",
+        "GI-open": "b0a66fab646357b2d927f1cb942d41f2402f1f73a93a86303ced514f360b011a"
+      },
+      "grove": "hybrid",
+      "areaM2": 50.4,
+      "smokeExitCode": 0,
+      "routeSamples": 391,
+      "smoke": {
+        "file": "Solstice-preview.html",
+        "hash": "0afe4c4fe9e5d3f83fed48e07600b8e83784439f6e7e3709da8de5805dedd571",
+        "chrome": "159.0.8154.108",
+        "bad": [],
+        "poses": [
+          [
+            "street",
+            0
+          ],
+          [
+            "living",
+            0
+          ],
+          [
+            "kitchen",
+            0
+          ],
+          [
+            "bedroom",
+            0
+          ],
+          [
+            "bath",
+            0
+          ],
+          [
+            "porch",
+            0
+          ],
+          [
+            "east",
+            0
+          ],
+          [
+            "rear",
+            0
+          ],
+          [
+            "detail",
+            0
+          ],
+          [
+            "garden",
+            0
+          ]
+        ],
+        "params": {
+          "length": 9,
+          "terrace": 1.93,
+          "windowWidth": 2.2,
+          "frame": "iron",
+          "sofaOffset": 0
+        },
+        "width": 2.2,
+        "barrier": false,
+        "shell": {
+          "isBox3": true,
+          "min": {
+            "x": -4.502999782562256,
+            "y": -0.4320000112056732,
+            "z": -2.8559999465942383
+          },
+          "max": {
+            "x": 4.55049991607666,
+            "y": 2.7799999713897705,
+            "z": 2.799999952316284
+          }
+        },
+        "glazing": [
+          "iron",
+          "bronze",
+          "glass",
+          "EPDM",
+          "travertine",
+          "linen"
+        ],
+        "mirrors": 1,
+        "probes": [
+          {
+            "invalid": 15,
+            "blocked": 4388,
+            "filtered": 40312,
+            "nonfinite": 0,
+            "edges": 9111,
+            "repaired": 12,
+            "unresolved": 3
+          },
+          {
+            "invalid": 15,
+            "blocked": 4570,
+            "filtered": 40130,
+            "nonfinite": 0,
+            "edges": 9164,
+            "repaired": 12,
+            "unresolved": 3
+          }
+        ],
+        "hdr": 960,
+        "assemblies": 15
+      }
+    },
+    {
+      "id": "Sienna",
+      "source": "scenes/custom.json",
+      "sourceSha256": "9357da3209fbb94ce8239e789450cb2b442a60319ad5e38db3881a00cca50877",
+      "generatedSha256": "8d3321db40b9a33e172555c807d3a801366ee686d6bbfbca8e95881c97b0764a",
+      "file": "Sienna-preview.html",
+      "sha256": "0159deb0338fb8645522e83bece23f9adf50e7c2e20e0d4145e10a2de42efa1f",
+      "bytes": 35211364,
+      "compileMs": 17871.279542,
+      "cacheHits": 19,
+      "stages": 26,
+      "fieldSha256": {
+        "GI-closed": "3fca0ee5fc14a48c6f3beb4ad618b042d7ec512875431f7e6202df23a96d4349",
+        "GI-open": "212ed5dcf176d6fc466b811b167e26392b5c3079de66736f7a96c645fba4db7e"
+      },
+      "grove": "mesh",
+      "areaM2": 51.8,
+      "smokeExitCode": 0,
+      "routeSamples": 391,
+      "smoke": {
+        "file": "Sienna-preview.html",
+        "hash": "0159deb0338fb8645522e83bece23f9adf50e7c2e20e0d4145e10a2de42efa1f",
+        "chrome": "159.0.8154.108",
+        "bad": [],
+        "poses": [
+          [
+            "street",
+            0
+          ],
+          [
+            "living",
+            0
+          ],
+          [
+            "kitchen",
+            0
+          ],
+          [
+            "bedroom",
+            0
+          ],
+          [
+            "bath",
+            0
+          ],
+          [
+            "porch",
+            0
+          ],
+          [
+            "east",
+            0
+          ],
+          [
+            "rear",
+            0
+          ],
+          [
+            "detail",
+            0
+          ],
+          [
+            "garden",
+            0
+          ]
+        ],
+        "params": {
+          "length": 9.25,
+          "terrace": 1.93,
+          "windowWidth": 1.95,
+          "frame": "iron",
+          "sofaOffset": 0
+        },
+        "width": 1.9500000000000002,
+        "barrier": false,
+        "shell": {
+          "isBox3": true,
+          "min": {
+            "x": -4.752999782562256,
+            "y": -0.4320000112056732,
+            "z": -2.8559999465942383
+          },
+          "max": {
+            "x": 4.55049991607666,
+            "y": 2.7799999713897705,
+            "z": 2.799999952316284
+          }
+        },
+        "glazing": [
+          "iron",
+          "bronze",
+          "glass",
+          "EPDM",
+          "travertine",
+          "linen"
+        ],
+        "mirrors": 1,
+        "probes": [
+          {
+            "invalid": 15,
+            "blocked": 4179,
+            "filtered": 40519,
+            "nonfinite": 0,
+            "edges": 8971,
+            "repaired": 13,
+            "unresolved": 2
+          },
+          {
+            "invalid": 15,
+            "blocked": 4263,
+            "filtered": 40435,
+            "nonfinite": 0,
+            "edges": 9065,
+            "repaired": 13,
+            "unresolved": 2
+          }
+        ],
+        "hdr": 960,
+        "assemblies": 15
+      }
+    }
+  ],
+  "issues": [],
+  "notes": [
+    "Offline installation relied on the host's populated npm cache, as documented.",
+    "The browser measured a 0.25 m westward shell extension and a window width change from 2.20 m to 1.95 m. The compiled Sienna plan selected mesh for the grove.",
+    "Both smoke tests passed with zero nonfinite values. Probe diagnostics retained three unresolved samples per state in Solstice and two per state in Sienna. The smoke assertions do not require zero unresolved samples."
+  ]
+}

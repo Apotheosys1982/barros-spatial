@@ -1,0 +1,226 @@
+{
+  "order": "MeshForge V0.4",
+  "continues": "MeshForge V0.2",
+  "build": "README.md",
+  "inventory": [
+    "MF04.01",
+    "MF04.02",
+    "MF04.03",
+    "MF04.04",
+    "MF04.05",
+    "MF04.06",
+    "MF04.07",
+    "MF04.08",
+    "MF04.09",
+    "MF04.10",
+    "MF04.11",
+    "MF04.12"
+  ],
+  "requirements": [
+    {
+      "RequirementId": "MF04.01",
+      "Section": "Supernova",
+      "OriginalInstruction": "Install official Tripo Studio MCP and skill",
+      "AssignedResponsibility": "MeshForge",
+      "ImplementationLocation": [
+        "check.py",
+        "receipt.py"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/skill.txt",
+        "proof/resource.json",
+        "proof/registered.txt"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF04.02",
+      "Section": "Supernova",
+      "OriginalInstruction": "Authorize existing personal account",
+      "AssignedResponsibility": "MeshForge",
+      "ImplementationLocation": [
+        "check.py",
+        "readcheck.py"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/inventory.json",
+        "proof/reads.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF04.03",
+      "Section": "Supernova",
+      "OriginalInstruction": "Verify live MCP schema for H3.5 and P2.0 retopology",
+      "AssignedResponsibility": "MeshForge",
+      "ImplementationLocation": [
+        "check.py",
+        "receipt.py"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/versions.json",
+        "proof/inventory.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF04.04",
+      "Section": "Supernova",
+      "OriginalInstruction": "Read balance and check account quote before generation",
+      "AssignedResponsibility": "MeshForge",
+      "ImplementationLocation": [
+        "README.md"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "proof/studio.json"
+      ],
+      "OutstandingWork": "Read balance and check account quote before generation",
+      "BlockerWhereApplicable": "Confirm paid plan, allowances and final price before submission."
+    },
+    {
+      "RequirementId": "MF04.05",
+      "Section": "Supernova",
+      "OriginalInstruction": "Estimate base and optional processing costs",
+      "AssignedResponsibility": "MeshForge",
+      "ImplementationLocation": [
+        "README.md"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "README.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF04.06",
+      "Section": "Supernova",
+      "OriginalInstruction": "Verify HD art and submit isolated views for H3.5 only",
+      "AssignedResponsibility": "MeshForge",
+      "ImplementationLocation": [],
+      "ImplementationStatus": "Pending",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "BLACKBOX.json"
+      ],
+      "OutstandingWork": "Verify HD art and submit isolated views for H3.5 only",
+      "BlockerWhereApplicable": "Original HD Mission Control views required."
+    },
+    {
+      "RequirementId": "MF04.07",
+      "Section": "Supernova",
+      "OriginalInstruction": "Archive verified master and inspect anatomy, helmet, gloves and garments",
+      "AssignedResponsibility": "MeshForge",
+      "ImplementationLocation": [],
+      "ImplementationStatus": "Pending",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "BLACKBOX.json"
+      ],
+      "OutstandingWork": "Archive verified master and inspect anatomy, helmet, gloves and garments",
+      "BlockerWhereApplicable": "No eligible master or runtime asset yet."
+    },
+    {
+      "RequirementId": "MF04.08",
+      "Section": "Supernova",
+      "OriginalInstruction": "Evaluate P2 retopology and export optimized asset with detail and normal bakes",
+      "AssignedResponsibility": "MeshForge",
+      "ImplementationLocation": [],
+      "ImplementationStatus": "Pending",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "BLACKBOX.json"
+      ],
+      "OutstandingWork": "Evaluate P2 retopology and export optimized asset with detail and normal bakes",
+      "BlockerWhereApplicable": "No eligible master or runtime asset yet."
+    },
+    {
+      "RequirementId": "MF04.09",
+      "Section": "Supernova",
+      "OriginalInstruction": "Refine in BlenderForge and qualify continuous reversal and trailing view",
+      "AssignedResponsibility": "MeshForge",
+      "ImplementationLocation": [],
+      "ImplementationStatus": "Pending",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "BLACKBOX.json"
+      ],
+      "OutstandingWork": "Refine in BlenderForge and qualify continuous reversal and trailing view",
+      "BlockerWhereApplicable": "No eligible master or runtime asset yet."
+    },
+    {
+      "RequirementId": "MF04.10",
+      "Section": "Supernova",
+      "OriginalInstruction": "Integrate and benchmark offline RenderForge playback",
+      "AssignedResponsibility": "MeshForge",
+      "ImplementationLocation": [],
+      "ImplementationStatus": "Pending",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "BLACKBOX.json"
+      ],
+      "OutstandingWork": "Integrate and benchmark offline RenderForge playback",
+      "BlockerWhereApplicable": "No eligible master or runtime asset yet."
+    },
+    {
+      "RequirementId": "MF04.11",
+      "Section": "Supernova",
+      "OriginalInstruction": "Keep legacy archived, preserve builds and avoid unauthorized charges",
+      "AssignedResponsibility": "MeshForge",
+      "ImplementationLocation": [
+        "receipt.py"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "BLACKBOX.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF04.12",
+      "Section": "Supernova",
+      "OriginalInstruction": "Obtain operator artistic acceptance and full BLACKBOX evidence before recording a qualified skill",
+      "AssignedResponsibility": "MeshForge",
+      "ImplementationLocation": [
+        "receipt.py"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "BLACKBOX.json"
+      ],
+      "OutstandingWork": "Obtain operator artistic acceptance and full BLACKBOX evidence before recording a qualified skill",
+      "BlockerWhereApplicable": "No eligible master or runtime asset yet."
+    }
+  ],
+  "pinned": {
+    "readcheck.py": "085a87f0532854f92e8a61455188d746a41a66b3358a784b88d1c4bc9074a9f3",
+    "proof/versions.json": "34ca3652928f1d896b56c517f3800727bebac11f81b73e41fd8d9f0e305b1ad5",
+    "proof/studio.json": "44389e4da8ffbb1237192dff6508a113dd9272d8f2c3e090378c2baf0a674a18",
+    "proof/reads.json": "d002025838b6fd2c22cf21e2cd0ff42e88cca0614deadad450d087fc8d73dea0",
+    "receipt.py": "a26346ccdc93371a9443fc8bbfb2963bcff2c35fa4a818175e2ff0c18e18a06a",
+    "README.md": "0ac06308118486887a252f80255e6d6ae7eb06b8a99031cd74e023275ea8c2b0",
+    "check.py": "284856e4da4ef25d2e6dae258783f3b51f9bdda0a55519da5d405a2089ba9199",
+    "Connect Tripo.command": "83c9c3edb5cf66b88cd80369fd4eace814fc92862e91ed5a0cb563f6c22de8e2",
+    "BLACKBOX.json": "aff5121a9f0465167243d2542dde81ad28c9506ec5cd58a3b8a2f3b6fde133dd",
+    "proof/skill.txt": "63bb21573b70f62d0910978a67802d7b438f8700f9be2d8a6e75ed03167c317c",
+    "proof/registered.txt": "e43b103c2cedd392b66155079faaec24e054266a65b2dd44562f6b4a5eb98a76",
+    "proof/resource.json": "e27be94fcf9cc5218659e9a3be17d241f02c32ae79ad7718e117831fcf9d6dc7",
+    "proof/inventory.json": "f12e414c744e29c3c5f04267e3e4115c780e2df17c7ef8a4bf11c589f369f983",
+    "../MeshForge-V0.2/scope.json": "bf6b5757de29034cc8983735b560443b264e30098a587e31f3f9183023663210"
+  }
+}

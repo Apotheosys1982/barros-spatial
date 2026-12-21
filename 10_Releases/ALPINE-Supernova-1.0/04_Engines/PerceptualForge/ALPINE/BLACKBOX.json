@@ -1,0 +1,106 @@
+{
+  "order": "PERCEPTUALFORGE-ALPINE-002",
+  "checkpoint": "3D movement study 03",
+  "timestamp": "2026-12-19T19:35:12.099Z",
+  "status": "Partial. Visual gate open. No mountain expansion, release, or operator acceptance.",
+  "app": "a6fb1d2e856a760c7b5f258baf0560020d54ac826dce8e3a62f42ec5c1e15584",
+  "bytes": 5070104,
+  "checks": {
+    "skin": {
+      "vertices": 47699,
+      "bones": 24,
+      "triangles": 78452,
+      "poses": 192
+    },
+    "offline": "159.0.8154.108",
+    "webSamples": 18,
+    "fault": {
+      "seed": 82,
+      "flights": 202,
+      "restarts": 19,
+      "duplicateAttempts": 1246,
+      "restores": 109,
+      "ticks": 66759,
+      "maxContactError": 5.551115123125783e-17,
+      "maxSpeed": 18.272732538166874
+    },
+    "activeSeconds": 901.0166666666667,
+    "metrics": {
+      "count": 54065,
+      "seconds": 901.0472999992144,
+      "fps": 60.00239943013773,
+      "interval": {
+        "mean": 16.666000184948015,
+        "p50": 16.699999999953434,
+        "p95": 16.70000000006985,
+        "p99": 16.800000000046566,
+        "max": 16.800000000046566,
+        "over50": 0
+      },
+      "logic": {
+        "mean": 0.06395449933826697,
+        "p50": 0.09999996423721313,
+        "p95": 0.19999998807907104,
+        "p99": 0.20000004768371582,
+        "max": 0.800000011920929,
+        "over50": 0
+      },
+      "updateAndSubmit": {
+        "mean": 1.568206788243809,
+        "p50": 1.600000023841858,
+        "p95": 1.9000000357627869,
+        "p99": 2.100000023841858,
+        "max": 4.300000011920929,
+        "over50": 0
+      }
+    },
+    "controlPointExchange": {
+      "offset": 0.03333333507180214,
+      "tracks": 72,
+      "samples": 481,
+      "markers": 24,
+      "peak": 0.000003272299500391785,
+      "at": {
+        "i": 373,
+        "k": "LeftWrist"
+      },
+      "units": "m",
+      "limit": 0.0001
+    },
+    "video": {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "duration": "49.633333",
+      "nb_frames": "1489"
+    },
+    "eventTimingProxyMs": {
+      "count": 61,
+      "logicP50": 16.100000023841858,
+      "logicP95": 18,
+      "submitP50": 16.400000035762787,
+      "submitP95": 18.30000001192093
+    }
+  },
+  "sources": [
+    "proof/browser.json",
+    "proof/inputs.json",
+    "proof/faults.json",
+    "proof/state.json",
+    "proof/run-1280-901.json",
+    "proof/blender.json",
+    "proof/exchange.json",
+    "proof/repeat.log",
+    "proof/skin.json",
+    "proof/visual-review.md",
+    "proof/preservation.log"
+  ],
+  "limitations": [
+    "Inferred dimensions",
+    "Cloth approximation",
+    "Art review pending",
+    "no hardware touch or physical latency test",
+    "full comparative research pending",
+    "see scope.json for complete disposition"
+  ]
+}

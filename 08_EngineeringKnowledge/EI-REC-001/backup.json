@@ -1,0 +1,9 @@
+{
+  "commit": "e26162706cd7ff0a7db93ffbfb8bb17595064910",
+  "tag": "recovery-v1",
+  "bundle": "BARROS-Recovery-v1.bundle",
+  "bytes": 965247767,
+  "sha256": "24b4849ca1294011868ebf4c961e61339911aef0bf2de31c0f9b7e761bdc26a9",
+  "restore": "Verified Git bundle, cloned bare, compared HEAD, ran fsck and restored ALPINE from the clone with an empty npm cache.",
+  "scope": "Same disk only. No remote hosting, publication, private push or independent machine test."
+}

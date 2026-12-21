@@ -1,0 +1,14 @@
+set -e
+test -s arc/qa.md
+python3 .tmp/lock.py
+python3 ../../../09_Verification/art_gate.py arc/art.json --through 5 --seal
+python3 ../../../09_Verification/art_gate.py arc/art.json --through 5
+sh pressure.sh >>proof/pressure.log
+/usr/bin/time -l node build.mjs >proof/build.log 2>&1
+head -5 proof/build.log
+sh preserve.sh >proof/preserve.log
+/usr/bin/time -l sh motion.sh >proof/clip.log 2>&1
+sh review-frames.sh
+sh pressure.sh >>proof/pressure.log
+/usr/bin/time -l sh verify-flow.sh >proof/verify.log 2>&1
+sh pressure.sh >>proof/pressure.log

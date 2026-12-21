@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-21T01:55:03.015479+00:00",
+  "work_order_id": "EI-REC-001",
+  "operation": "Versioned BARROS production recovery collection",
+  "method": "Git archive by project and dependencies, empty npm cache, staged offline install and serial project tests. Earlier edition checks compare builds and hashes only. Restore ALPINE again through a fresh bare clone of the local backup.",
+  "input_references": [
+    "03_Registries/projects.json",
+    "09_Verification/receipts/MF-ALP-023.json",
+    "08_EngineeringKnowledge/EngineeringIntelligence.md"
+  ],
+  "artifacts": [
+    "08_EngineeringKnowledge/EI-REC-001/index.md",
+    "08_EngineeringKnowledge/EI-REC-001/backup.json",
+    "08_EngineeringKnowledge/EI-REC-001/clone-alpine.json",
+    "08_EngineeringKnowledge/EI-REC-001/alpine.json",
+    "08_EngineeringKnowledge/EI-REC-001/arroyo.json",
+    "08_EngineeringKnowledge/EI-REC-001/whiteout.json",
+    "08_EngineeringKnowledge/EI-REC-001/frontier-ground.json",
+    "08_EngineeringKnowledge/EI-REC-001/aether.json",
+    "08_EngineeringKnowledge/EI-REC-001/solstice.json",
+    "08_EngineeringKnowledge/EI-REC-001/solace.json",
+    "08_EngineeringKnowledge/EI-REC-001/solace-v2.json",
+    "08_EngineeringKnowledge/EI-REC-001/lanternwood.json",
+    "08_EngineeringKnowledge/EI-REC-001/claimsforge-release.json",
+    "08_EngineeringKnowledge/EI-REC-001/claimsforge.json",
+    "08_EngineeringKnowledge/EI-REC-001/surface-assistant.json",
+    "08_EngineeringKnowledge/EI-REC-001/mishellxy.json",
+    "08_EngineeringKnowledge/EI-REC-001/salt-hall.json"
+  ],
+  "observed_results": [
+    "14 clean restored packages and 131 current output files matched their references",
+    "26 earlier edition builds matched",
+    "62 source paths mapped to reusable capabilities. Reuse in new consumers remains untested",
+    "Bundle 24b4849ca1294011868ebf4c961e61339911aef0bf2de31c0f9b7e761bdc26a9"
+  ],
+  "errors": [
+    "ALPINE shared engine imports and missing landscape images",
+    "Arroyo compact build required proof/webp.json",
+    "WHITEOUT mark-512 varied after browser rasterization. Restored original shipping icons.",
+    "Frontier Ground audio imports and missing registry data",
+    "Aether compilation requires rejected art evidence",
+    "Grove kit requires direction sources",
+    "ClaimsForge working tree diverged from distribution. Recovered both.",
+    "Studio face-selection timing failed on one clean run. Waited two frames for camera matrices and reran with the original assertions.",
+    "The project registry points to earlier ALPINE and Frontier builds than the desktop release. The checkpoint names an earlier work order than the journal."
+  ],
+  "corrective_actions": [
+    "Follow release evidence and actual launcher targets. Preserve prior release directories and checkpoint entries. Keep generated ClaimsForge and the release separate."
+  ],
+  "next_authorized_action": "Preserve the originals. Keep the verified bundle private pending separate backup direction.",
+  "environment": "Apple Silicon macOS, Node 22, npm 10, local Chrome and Python",
+  "status": "passed",
+  "work_order_revision": "1.0.0",
+  "checks": [
+    "No public push, no off-device copy",
+    "Synthetic test sessions only",
+    "No new artistic approvals, physical phone checks or sustained FPS claims",
+    "Do not assume unlisted experiments or external authoring environments are included"
+  ]
+}

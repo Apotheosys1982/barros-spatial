@@ -1,0 +1,1 @@
+Select A. B has an attractive but competing overhead dial. C makes the bed look tension-hung. A repeats the exterior fan at intimate scale. Keep gold welts thin and the blanket visually heavy. Respect the glazing and head clearance.

@@ -1,0 +1,5 @@
+# Construction review • library agent
+Rows from top, A/B/C from left. Original generative studies.
+- Hearth B first. Book-matched stone recalls a celestial V and stepped bronze reveal supplies depth, but resolve asymmetric seam into a true offset inlaid bar terminating at the lip. A has a credible masonry arch but would dominate the open room vertically. C has good relief and hood construction yet heavy rubble is stylistically remote from the precision instrument theme.
+- Archive A first. Upright brass posts carry clearly demarcated shelves and avoid obscuring bindings. Drawing the oversized single map drawers can risk sag. Split the bank into two widths behind the elevation. B is pale, and the arched recess wastes valuable space near the ceiling. C crossed bars conflict with retrieval, a museum vitrine rather than a working archive.
+- Lamp B first. Stepped reflectors control glare and echo the clockwork motif, but resolve lens retaining band and braided drop terminations. A has excellent material warmth but a large vertical obstruction to the sightline. C distributes luminous targets too widely around the already bright window grid.

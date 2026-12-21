@@ -1,0 +1,1 @@
+Simulated silhouette review. The hero study shows too acute an elbow angle. In the elevated study the cuff sits low and a pronounced dent interrupts the arm. Favor the long reach seen in the concept board. Keep the hero view as the matched test and retain the tuck instead of borrowing the concept’s standing posture.

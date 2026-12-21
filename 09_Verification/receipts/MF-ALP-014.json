@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-20T21:34:45.072184+00:00",
+  "work_order_id": "MF-ALP-014",
+  "operation": "ALPINE 1.2 extended trails and expert demos",
+  "method": "Fixed-tick simulation, recorded input planning, touch emulation, app and production checks",
+  "input_references": [
+    "04_Engines/CapabilityForge/MF-ALP-013/README.md"
+  ],
+  "artifacts": [
+    "04_Engines/CapabilityForge/MF-ALP-014/README.md",
+    "04_Engines/CapabilityForge/MF-ALP-014/web/index.html",
+    "04_Engines/CapabilityForge/MF-ALP-014/proof/expert.json",
+    "04_Engines/CapabilityForge/MF-ALP-014/proof/rules.json",
+    "04_Engines/CapabilityForge/MF-ALP-014/proof/app.json",
+    "04_Engines/CapabilityForge/MF-ALP-014/proof/live.json",
+    "04_Engines/CapabilityForge/MF-ALP-014/proof/deploy.json",
+    "04_Engines/CapabilityForge/MF-ALP-014/proof/ALPINE-Expert.mp4"
+  ],
+  "observed_results": [
+    "72 long runs, 32 bank sides, 8 trick combinations and a prior length replay",
+    "Four expert recordings cleared all 219 gates and 84 boosts",
+    "Published 6b2849aa3ec45d9011606462"
+  ],
+  "errors": [
+    "Early layouts placed pads under airborne paths"
+  ],
+  "corrective_actions": [
+    "Moved pads to accessible stretches and tested contact on all four courses"
+  ],
+  "next_authorized_action": "Preserve both releases and await operator feedback.",
+  "environment": "macOS Apple Silicon, headless Chrome and Playwright touch emulation",
+  "status": "passed",
+  "work_order_revision": "1.2.0",
+  "checks": [
+    "Static release checks and browser tests only",
+    "No artistic or sustained final-build FPS certification"
+  ]
+}

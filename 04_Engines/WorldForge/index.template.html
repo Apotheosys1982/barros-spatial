@@ -8,8 +8,52 @@
 <style>/*__STYLE__*/</style>
 </head>
 <body>
-<main id="world" aria-label="Frontier Ground interactive 3D environment">
-  <canvas id="scene" tabindex="0" aria-label="Interactive landscape and survey station"></canvas>
+<main id="world" class="at-title player-hud" aria-label="Frontier Ground interactive 3D environment">
+  <canvas id="scene" tabindex="0" aria-label="Interactive landscape and cabin"></canvas>
+  <button id="hud-menu" type="button" aria-label="Pause game"><span class="pause-bars" aria-hidden="true"></span><span>Menu</span><kbd>M</kbd></button>
+  <div id="hud-camera" aria-hidden="true"><kbd>V</kbd><span id="hud-camera-name">Third person</span></div>
+  <section id="pause-screen" role="dialog" aria-modal="true" aria-labelledby="pause-heading" hidden>
+    <div class="pause-window">
+      <header class="pause-head">
+        <h2 id="pause-heading">Paused!</h2>
+        <button type="button" id="pause-resume"><span class="play-shape" aria-hidden="true"></span> Resume</button>
+      </header>
+      <nav class="pause-tabs" aria-label="Game options">
+        <button type="button" data-pause-tab="game" aria-pressed="true">Game</button>
+        <button type="button" data-pause-tab="camera" aria-pressed="false">Camera</button>
+        <button type="button" data-pause-tab="settings" aria-pressed="false">Settings</button>
+        <button type="button" data-pause-tab="sound" aria-pressed="false">Sound</button>
+        <button type="button" data-pause-tab="creator" aria-pressed="false">Creator</button>
+      </nav>
+      <div class="pause-panel" id="creator" data-pause-panel="creator" hidden>
+        <section></section>
+        <div><button id="create-reset">Reset</button> <button id="create-import">Import</button> <button id="create-export">Export</button></div>
+        <input type="file" accept=".json" id="create-file" hidden>
+        <span id="creator-status" role="status">Live preview · Cycle lengths affect automatic skies</span>
+      </div>
+      <div class="pause-panel" data-pause-panel="sound" hidden>
+        <div id="sound-mix"></div>
+        <small>♫ Sunpatch · BARROS SONIC · Keys by jRhodes3d</small>
+      </div>
+      <div class="pause-panel" data-pause-panel="game">
+        <label class="pause-line" for="avatar">Play as</label>
+        <div id="pause-avatar"></div>
+        <div class="pause-actions" id="pause-actions"></div>
+        <button type="button" id="pause-title">Back to title</button>
+      </div>
+      <div class="pause-panel" data-pause-panel="camera" hidden>
+        <div class="pause-mode-grid" id="pause-modes"></div>
+        <div class="pause-actions" id="pause-camera-actions"></div>
+        <div class="pause-actions" id="pause-views"></div>
+      </div>
+      <div class="pause-panel" data-pause-panel="settings" hidden>
+        <div class="pause-settings-grid" id="pause-graphics"></div>
+        <p id="pause-weather" hidden></p>
+        <div id="pause-motion"></div>
+      </div>
+      <footer class="pause-footer"><kbd>Esc</kbd> Resume <span><kbd>WASD</kbd> Move · <kbd>E</kbd> Interact</span></footer>
+    </div>
+  </section>
   <header class="header">
     <div class="brand">
       <span class="brand-mark" aria-hidden="true"><i></i></span>
@@ -18,15 +62,17 @@
     <div class="top-controls">
       <label class="top-field" for="light">Light<select id="light"><option value="daylight">Clear daylight</option><option value="afternoon">Late afternoon</option></select></label>
       <label class="top-field" for="quality">Quality<select id="quality"><option value="performance">Performance</option><option value="balanced" selected>Balanced</option><option value="fidelity">Fidelity</option></select></label>
+      <button id="open-title" type="button">Menu</button>
       <button id="toggle-diagnostics" class="square" type="button" aria-pressed="false">Stats</button>
     </div>
   </header>
   <aside class="inspector" aria-label="Asset inspector">
-    <div class="inspector-head"><span class="station-symbol" aria-hidden="true">◎</span><div><div class="section-label">Asset placement</div><h2 id="station-name">Survey Station</h2></div></div>
-    <div class="station-row"><span class="status-dot" aria-hidden="true"></span><span id="status" role="status">Loading survey fixture…</span></div>
+    <div class="inspector-head"><span class="station-symbol" aria-hidden="true">◎</span><div><div class="section-label">Asset placement</div><h2 id="station-name">Frontier Cabin</h2></div></div>
+    <div class="station-row"><span class="status-dot" aria-hidden="true"></span><span id="status" role="status">Loading scene…</span></div>
     <div id="selection" aria-live="polite" class="selection">
       <p id="selection-data">Select a component to inspect its material and dimensions.</p>
       <div class="selection-actions" id="selection-actions" hidden>
+        <button id="operate" type="button" hidden>Open</button>
         <button id="focus" type="button">Focus</button>
         <button id="isolate" type="button" aria-pressed="false">Isolate</button>
         <button id="clear" type="button">Clear</button>
@@ -57,10 +103,10 @@
         <label>Head bob <input id="bob" type="range" min="0" max="1" step=".01"><output id="bob-value"></output></label>
         <label>Field of view <input id="fov" type="range" min="42" max="100" step="1"><output id="fov-value"></output></label>
         <label>Flight speed <input id="flight-speed" type="range" min="2" max="55" step="1"><output id="flight-value"></output></label>
-        <label>Footstep volume <input id="audio-volume" type="range" min="0" max="1" step=".01"><output id="audio-value"></output></label>
+        <label>Master volume <input id="audio-volume" type="range" min="0" max="1" step=".01"><output id="audio-value"></output></label>
         <label class="check"><input id="reduced-motion" type="checkbox"> Reduce camera motion</label>
         <label class="check"><input id="disable-effects" type="checkbox"> Disable camera effects</label>
-        <label class="check"><input id="audio-muted" type="checkbox"> Mute footsteps</label>
+        <label class="check"><input id="audio-muted" type="checkbox"> Mute all sound</label>
       </div>
     </details>
     <nav class="navigation" aria-label="World navigation">
@@ -71,8 +117,13 @@
         <button id="orbit" type="button" aria-pressed="true">Director</button>
       </div>
       <div class="views">
+        <label for="avatar" class="sr">Player avatar</label>
+        <select id="avatar" title="Player avatar"><option value="human">Human</option><option value="cat">Silver tabby 3.0</option><option value="classic">Orange tabby</option><option value="bird">Bluebird</option></select>
         <label for="view" class="sr">Camera view</label>
         <select id="view"><option value="overview">Overview</option><option value="station">Station</option><option value="ridge">Ridge</option></select>
+        <button id="cat-close" type="button" hidden aria-pressed="false">Close-up</button>
+        <button id="roof-trip" type="button">Roof garden</button>
+        <button id="park" type="button" title="Take your cat to the playground">Cat park</button>
         <button id="reset" type="button">Reset</button>
         <button id="save-view" type="button">Save view</button>
         <button id="capture" type="button" hidden>Capture mouse</button>
@@ -80,7 +131,93 @@
     </nav>
     <p id="control-help">Drag to orbit · Scroll to zoom · Right-drag to pan</p>
   </div>
+  <button id="nearby-interaction" type="button" hidden></button>
+  <div id="stunt-ui" hidden>
+    <span id="stunt-title" role="status"></span>
+    <button id="skip-stunt" type="button">Esc · Skip</button>
+  </div>
+  <section id="chase" aria-label="Wildlife tag" hidden>
+    <div class="score-line">
+      <svg viewBox="0 0 40 40" width="28" height="28" fill="currentColor" aria-hidden="true"><ellipse cx="7" cy="16" rx="4" ry="6" transform="rotate(-24 7 16)"/><ellipse cx="15" cy="9" rx="4" ry="6"/><ellipse cx="25" cy="9" rx="4" ry="6"/><ellipse cx="33" cy="16" rx="4" ry="6" transform="rotate(24 33 16)"/><path d="M20 17C14 17 5 28 8 33S16 34 20 34S30 38 32 33S26 17 20 17"/></svg>
+      <strong id="score">0</strong><span id="combo">×1</span>
+      <small>Best <b id="personal-best">0</b></small>
+    </div>
+    <div class="combo-track"><div id="combo-fill"></div></div>
+    <div class="field-list"><span id="mark-rabbit">Rabbit</span><span id="mark-squirrel">Squirrel</span><span id="mark-bird">Bird</span></div>
+    <div class="tag-meta"><span id="tag-count">0 tags</span><span id="chase-note">All three +500</span></div>
+  </section>
+  <div id="park-course" aria-label="Tower course" hidden>
+    <div><strong>Tower Course</strong><span id="park-count">0 / 5</span></div>
+    <ul><li data-park-mark="spin">Pinwheel</li><li data-park-mark="bounce">Mushroom</li><li data-park-mark="summit">Climb</li>
+      <li data-park-mark="bell">Bell</li><li data-park-mark="park-slide">Slide</li></ul>
+    <small>Face the wall and press E to climb.</small>
+  </div>
+  <div id="lock-on" hidden><kbd>Space</kbd> Pounce</div>
+  <div id="reward" hidden role="status"><strong id="earned"></strong><span id="catch-kind"></span></div>
   <div id="aim" aria-hidden="true" hidden></div>
+  <section id="title-screen" aria-labelledby="game-title">
+    <h2 id="game-title"><span>Frontier</span><span>Ground</span></h2>
+    <div class="title-deck">
+      <button id="start-game" type="button" disabled><span class="play-shape" aria-hidden="true"></span> PLAY</button>
+      <button id="resume-game" type="button" hidden><span class="play-shape" aria-hidden="true"></span> RESUME</button>
+      <div class="cat-pick" aria-label="Choose your cat">
+        <button type="button" data-coat="cat" aria-pressed="true"><i aria-hidden="true"></i> Silver</button>
+        <button type="button" data-coat="classic" aria-pressed="false"><i aria-hidden="true"></i> Orange</button>
+        <select id="title-avatar" class="sr" tabindex="-1" aria-label="Avatar"><option value="cat">Silver tabby 3.0</option><option value="classic">Orange tabby</option></select>
+      </div>
+      <div class="title-modes" aria-label="Game modes">
+        <button id="title-versus" type="button" disabled><strong>Critter Clash</strong><span>Versus · 60 seconds</span></button>
+        <button id="title-bird" type="button" disabled><strong>Bird Flight</strong><span>Survive as a bluebird</span></button>
+      </div>
+      <details id="wildwood-picker">
+        <summary>Wildwood Escape</summary>
+        <div aria-label="Choose a wild critter">
+          <button id="escape-rabbit" type="button">Rabbit</button>
+          <button id="escape-squirrel" type="button">Squirrel</button>
+          <button id="escape-bird" type="button">Bluebird</button>
+        </div>
+      </details>
+      <div class="title-tools">
+        <button id="title-tour" type="button" disabled>Tour the map</button>
+        <details class="title-controls">
+          <summary>How to play</summary>
+          <dl><dt>WASD</dt><dd>Move</dd><dt>Mouse</dt><dd>Click to steer</dd>
+            <dt>Shift</dt><dd>Toggle sprint</dd><dt>Space</dt><dd>Pounce or jump</dd><dt>X</dt><dd>Paw swipe</dd><dt>E</dt><dd>Interact</dd></dl>
+        </details>
+      </div>
+    </div>
+  </section>
+  <span id="hud-sprint" hidden>SPRINT ON</span>
+  <div id="bird-guide"></div>
+  <div id="hunter-waypoints" role="group" aria-label="Hunter locations" hidden>
+    <div class="hunter-marker ash" id="hunter-ash">
+      <span class="hunter-label"><b>Ash</b> <span class="hunter-distance"></span></span>
+      <span class="hunter-triangle" aria-hidden="true"></span>
+    </div>
+    <div class="hunter-marker rusty" id="hunter-rusty">
+      <span class="hunter-label"><b>Rusty</b> <span class="hunter-distance"></span></span>
+      <span class="hunter-triangle" aria-hidden="true"></span>
+    </div>
+  </div>
+  <section id="escape-hud" aria-label="Wildwood Escape" hidden>
+    <div class="escape-head"><strong id="escape-avatar">Wildwood Escape</strong><span id="escape-count"></span></div>
+    <div id="escape-activity"></div>
+    <div id="escape-route"></div>
+    <div id="escape-action"></div>
+  </section>
+  <div id="escape-message" role="status" hidden></div>
+  <section id="versus-hud" aria-label="Critter Clash score" hidden>
+    <div><small>YOU</small><strong id="versus-you">0</strong></div>
+    <div class="versus-clock"><small>CRITTER CLASH</small><strong id="versus-clock">1:00</strong></div>
+    <div><small>RIVAL</small><strong id="versus-rival">0</strong></div>
+    <p>Rabbit 100 · Squirrel 150 · Bird 250</p>
+  </section>
+  <section id="versus-result" role="dialog" aria-modal="true" aria-labelledby="versus-outcome" hidden>
+    <div class="versus-card"><h2 id="versus-outcome"></h2><p id="versus-summary"></p>
+      <button id="versus-rematch" type="button">Rematch</button>
+      <button id="versus-title" type="button">Main menu</button>
+    </div>
+  </section>
   <section id="error" class="error" role="alert" hidden><h2>Renderer unavailable</h2><p id="error-message"></p><button id="reload" type="button">Reload</button></section>
 </main>
 <script>/*__BUNDLE__*/</script>

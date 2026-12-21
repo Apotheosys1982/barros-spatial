@@ -1,0 +1,52 @@
+{
+  "passed": [
+    {
+      "name": "3D model and first/third-person controls",
+      "detail": 62
+    },
+    {
+      "name": "Cat uses E and walks into the cabin",
+      "detail": [
+        0,
+        0.14,
+        1.3924999999999954
+      ]
+    },
+    {
+      "name": "Cabin climb and walkable actual roof slope",
+      "detail": {
+        "eave": [
+          2.451916666666659,
+          3.5877506721788768,
+          1.5
+        ],
+        "slope": [
+          0.9469166666666617,
+          4.376735520663725,
+          1.5
+        ]
+      }
+    },
+    {
+      "name": "Swimming, diving, surfacing and climbing out onto patio",
+      "detail": {
+        "surface": [
+          1.4320069444444492,
+          -0.45999999999999996,
+          -8.25
+        ],
+        "patio": [
+          -4.65991666666665,
+          0.11699999999999999,
+          -8.25
+        ]
+      }
+    }
+  ],
+  "errors": [
+    "page.waitForFunction: Timeout 5200ms exceeded.\n    at until (/private/tmp/frontier-cat.lbEK9y/cat-qa.mjs:26:21)\n    at /private/tmp/frontier-cat.lbEK9y/cat-qa.mjs:129:32\n    at hold (/private/tmp/frontier-cat.lbEK9y/cat-qa.mjs:32:22)\n    at async file:///private/tmp/frontier-cat.lbEK9y/cat-qa.mjs:129:3"
+  ],
+  "chrome": "158.0.8127.108",
+  "offline": true,
+  "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)"
+}

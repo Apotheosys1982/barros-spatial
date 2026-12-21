@@ -1,0 +1,101 @@
+{
+  "name": "@sparkjsdev/spark",
+  "version": "2.4.0",
+  "license": "MIT",
+  "licenseSHA256": "51829693e5dccd9ca1daa093991faac3aaa93238eb8fd5f5cb4130af85791d64",
+  "sourceSHA256": "5ae86ab35d4ceb655db486dcc336299775bb314c280d7e5b39f64e4539f8e0e9",
+  "three": "0.187.0",
+  "esbuild": "0.28.2",
+  "crownSHA256": "308efdb12a1ba73205cab709c8c85e77b64a4c16da4b40d08d6f063ee8540789",
+  "treeSHA256": "fe6d039022d7f1942211a808779891799c0d67b5bb6a49e9d7b49f00e9bbc973",
+  "sparkOnlyExcludingThree": {
+    "minifiedBytes": 2701673,
+    "gzipBytes": 945403
+  },
+  "camera": [
+    [
+      0.3,
+      1.4,
+      4.8
+    ],
+    [
+      0,
+      2.2,
+      15
+    ],
+    43
+  ],
+  "networkRequests": 0,
+  "warnings": [
+    "THREE.WARNING: Multiple instances of Three.js being imported."
+  ],
+  "build": {
+    "file": "Solstice.html",
+    "hash": "82cf3cf8f4b94f33207400ab1efcdaf9cef374172c1f17d687b84b984da029b6",
+    "chrome": "159.0.8154.108"
+  },
+  "native": {
+    "mode": "gaussian",
+    "state": "active",
+    "active": 8,
+    "templates": 32,
+    "mesh": 0,
+    "gaussian": 32,
+    "cellsPerTree": 7079,
+    "packedBytes": 70790,
+    "geometryBufferBytes": 495950,
+    "resumes": 2,
+    "evictions": 1,
+    "decodeMs": 23.700000047683716
+  },
+  "spark": {
+    "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+    "trees": 32,
+    "count": 226528,
+    "packedArrayBytes": 3637248,
+    "activeSplats": 226528,
+    "clipped": 0,
+    "groveMode": "off",
+    "glError": 0,
+    "expansions": 3,
+    "linearTarget": true
+  },
+  "comparison": {
+    "nativeOff": {
+      "pixels": 518400,
+      "changed": 92316,
+      "displayMAE": 12.470407664609024
+    },
+    "sparkOff": {
+      "pixels": 518400,
+      "changed": 92306,
+      "displayMAE": 12.925531764403205
+    },
+    "sparkNative": {
+      "pixels": 518400,
+      "changed": 66798,
+      "displayMAE": 0.5359921553497987
+    },
+    "sparkFenceOff": {
+      "pixels": 115200,
+      "changed": 271,
+      "displayMAE": 0.02405381944444444
+    },
+    "sparkLowerOff": {
+      "pixels": 86400,
+      "changed": 0,
+      "displayMAE": 0
+    },
+    "sparkNativeOnUnion": {
+      "union": 92468,
+      "intersection": 92154,
+      "iou": 0.9966042306527664,
+      "displayMAE": 2.999408804487333
+    }
+  },
+  "pngSHA256": {
+    "native": "79ed764b2f08d49f0788f478ee71e6793793071f41fe03d198429e1243ab1812",
+    "off": "da8e1d0adaa74e35be279d544c60645dda572f94c9f0ee9bfc2b9a607e55bec3",
+    "candidate": "67b2d622a96235262d9e357ef8d1bfeef4d7d2cdcfaee354f25bdb2f0329c999"
+  }
+}

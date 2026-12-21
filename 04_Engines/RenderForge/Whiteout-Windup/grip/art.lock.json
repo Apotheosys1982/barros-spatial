@@ -1,0 +1,129 @@
+[
+  {
+    "gate": 1,
+    "asset": "whiteout-ashera-poses-1",
+    "decision": {
+      "status": "pass",
+      "brief": "brief.md",
+      "decision": "decision.md",
+      "refinement": "release.png"
+    },
+    "files": {
+      "brief": "a079061702473ee438f2ca99d9c8877888a76f0e485b8b92d4ba1c5808630951",
+      "refinement": "07e1fb3678bc291ecd5e6b05331d9b9cf3ea4b2770d17888d3a49c4efb18fb78",
+      "decision": "3b078d7ff0350984bb59c8cec0fcbef70014c9b852000962dba4c38be21df392",
+      "candidate/A": "0590e161043b3fd08822b934a142b64beda020ed57a3c2474bd60da290187bb3",
+      "candidate/B": "0590e161043b3fd08822b934a142b64beda020ed57a3c2474bd60da290187bb3",
+      "candidate/C": "0590e161043b3fd08822b934a142b64beda020ed57a3c2474bd60da290187bb3"
+    },
+    "parent": null,
+    "candidates": {
+      "A": [
+        "options.png",
+        "left"
+      ],
+      "B": [
+        "options.png",
+        "center"
+      ],
+      "C": [
+        "options.png",
+        "right"
+      ]
+    },
+    "selected": "A",
+    "reviews": {
+      "flow_tone": "tone.md",
+      "flow_read": "read.md"
+    },
+    "reviewHashes": {
+      "flow_tone": "b0177ded6608090db8d71fa9b38f566e8c3cbc331123a438083f3177a78136de",
+      "flow_read": "6515e45ef22b4a03b21516391a535cd893148a18af55fc4903d0d9e27d0d10a6"
+    },
+    "corrections": [],
+    "sha256": "bf51f16c660d55ed7225a98e49c791090541a21ffa1d90c5a6d78f1ea63a2b5f"
+  },
+  {
+    "gate": 2,
+    "asset": "whiteout-ashera-poses-1",
+    "decision": {
+      "status": "pass",
+      "specification": "spec.md",
+      "front": "hold.png",
+      "side": "release.png",
+      "threeQuarter": "hold.png",
+      "closeup": "hold.png",
+      "construction": "release.png"
+    },
+    "files": {
+      "front": "175af9f6f0458d6359d3ef7e13049c2bd9d47fdb01cb9d424d8ad2a3841d5b51",
+      "side": "07e1fb3678bc291ecd5e6b05331d9b9cf3ea4b2770d17888d3a49c4efb18fb78",
+      "threeQuarter": "175af9f6f0458d6359d3ef7e13049c2bd9d47fdb01cb9d424d8ad2a3841d5b51",
+      "closeup": "175af9f6f0458d6359d3ef7e13049c2bd9d47fdb01cb9d424d8ad2a3841d5b51",
+      "construction": "07e1fb3678bc291ecd5e6b05331d9b9cf3ea4b2770d17888d3a49c4efb18fb78",
+      "specification": "e2b1d7b069d7db0f6881ba4d036c4c0cd1b2e6cee82fb936989901c7d329776e"
+    },
+    "parent": "bf51f16c660d55ed7225a98e49c791090541a21ffa1d90c5a6d78f1ea63a2b5f",
+    "corrections": [],
+    "sha256": "72a40cc7a4696307586face36405d47136d404e7f6b1e598d208b1dce2342aef"
+  },
+  {
+    "gate": 3,
+    "asset": "whiteout-ashera-poses-1",
+    "decision": {
+      "status": "pass",
+      "model": "pose.js",
+      "meshCheck": "mesh.json",
+      "comparison": "review.md"
+    },
+    "files": {
+      "model": "ad4b90df5018b5252b693cf2e5a12d1de92412492bc5abebd0a021fa0c9ef0ec",
+      "meshCheck": "78dbe3ec8f9a3764deb91f347b12a2f677bf52562846d2ba98ac8b71bb438d40",
+      "comparison": "3c3364d61c8c3ab47043b26c6a7d49dd3838907577915f4454659d4afd8bdd7d"
+    },
+    "parent": "72a40cc7a4696307586face36405d47136d404e7f6b1e598d208b1dce2342aef",
+    "corrections": [],
+    "sha256": "9c014d38c9436573398a0c90d9dbd9e3cd59d45d8caaaed5c1c33d67e8b65e03"
+  },
+  {
+    "gate": 4,
+    "asset": "whiteout-ashera-poses-1",
+    "decision": {
+      "status": "pass",
+      "texture": "hold.webp",
+      "detailRender": "pulse.jpg",
+      "channels": "pose.js",
+      "assessment": "review.md"
+    },
+    "files": {
+      "texture": "275a4de393634168fa8128abbba837f856f4fb167754bf20f5195ce7b702f292",
+      "channels": "ad4b90df5018b5252b693cf2e5a12d1de92412492bc5abebd0a021fa0c9ef0ec",
+      "detailRender": "2627bb92eed3c7630a075632f0737a1e4789fb8726754c011872dfe27da930af",
+      "assessment": "3c3364d61c8c3ab47043b26c6a7d49dd3838907577915f4454659d4afd8bdd7d"
+    },
+    "parent": "9c014d38c9436573398a0c90d9dbd9e3cd59d45d8caaaed5c1c33d67e8b65e03",
+    "corrections": [],
+    "sha256": "b866bc69efe883b65f6d1fd893f87b3dbfe0f0eb7f399f7dcaf485a706cdc9d9"
+  },
+  {
+    "gate": 5,
+    "asset": "whiteout-ashera-poses-1",
+    "decision": {
+      "status": "pass",
+      "hero": "cell.jpg",
+      "alternate": "pulse.jpg",
+      "comparison": "review.md",
+      "qa": "qa.md",
+      "qaReviewer": "flow_qa"
+    },
+    "files": {
+      "hero": "0b932f58c019cff33c78049e916e817261e860d655540ede0ca9feaa957ad7e6",
+      "alternate": "2627bb92eed3c7630a075632f0737a1e4789fb8726754c011872dfe27da930af",
+      "comparison": "3c3364d61c8c3ab47043b26c6a7d49dd3838907577915f4454659d4afd8bdd7d",
+      "qa": "fe0027a00f6c7ad0c637245a4cff3e31b958415402d4f31847e3feb7431f390b"
+    },
+    "parent": "b866bc69efe883b65f6d1fd893f87b3dbfe0f0eb7f399f7dcaf485a706cdc9d9",
+    "corrections": [],
+    "sha256": "6cb1c19f88bc46c4a28440bcbee88b4624ab684f1af5e53925eba8346d89fea7"
+  }
+]

@@ -1,0 +1,32 @@
+Sun Dec 20 15:11:43 PST 2026
+vm.swapusage: total = 3072.00M  used = 1766.75M  free = 1305.25M  (encrypted)
+The system has 8589934592 (524288 pages with a page size of 16384).
+System-wide memory free percentage: 65%
+Sun Dec 20 15:15:08 PST 2026
+vm.swapusage: total = 3072.00M  used = 1766.75M  free = 1305.25M  (encrypted)
+The system has 8589934592 (524288 pages with a page size of 16384).
+System-wide memory free percentage: 58%
+Sun Dec 20 15:18:45 PST 2026
+vm.swapusage: total = 3072.00M  used = 1766.75M  free = 1305.25M  (encrypted)
+The system has 8589934592 (524288 pages with a page size of 16384).
+System-wide memory free percentage: 57%
+Sun Dec 20 15:20:18 PST 2026
+vm.swapusage: total = 3072.00M  used = 1758.75M  free = 1313.25M  (encrypted)
+The system has 8589934592 (524288 pages with a page size of 16384).
+System-wide memory free percentage: 60%
+Sun Dec 20 15:21:15 PST 2026
+vm.swapusage: total = 3072.00M  used = 1758.75M  free = 1313.25M  (encrypted)
+The system has 8589934592 (524288 pages with a page size of 16384).
+System-wide memory free percentage: 62%
+local/before.err
+       12.24 real        12.92 user         1.19 sys
+          1024393216  maximum resident set size
+local/after.err
+       13.00 real        13.48 user         1.40 sys
+           849592320  maximum resident set size
+local/suite.err
+       37.92 real        34.04 user         4.85 sys
+          1202421760  maximum resident set size
+local/release.err
+       45.08 real        34.39 user         7.29 sys
+          1204633600  maximum resident set size

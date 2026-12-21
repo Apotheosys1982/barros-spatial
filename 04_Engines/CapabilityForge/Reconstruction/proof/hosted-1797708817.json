@@ -1,0 +1,8 @@
+{
+  "input": "e3e1ed5fa56a19a1244a61a551ba0f3b3304da505f534381003d1028cec88500",
+  "host": "https://microsoft-trellis-2.hf.space/",
+  "seed": 0,
+  "settings": "default 1024",
+  "failure": "The requested GPU duration (360s) is larger than the maximum allowed. Subscribe to Hugging Face PRO to allow GPU tasks up to 40 min - https://huggingface.co/subscribe/pro?from=ZeroGPU",
+  "elapsed": 2.448107832984533
+}

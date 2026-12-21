@@ -1,0 +1,308 @@
+{
+  "fps": 30,
+  "clips": [
+    {
+      "lens": "reveal",
+      "start": 1860,
+      "end": 2112,
+      "step": 4,
+      "frame": 0,
+      "max": 0.3821478618895568
+    },
+    {
+      "lens": "duel",
+      "start": 2112,
+      "end": 2472,
+      "step": 4,
+      "frame": 63,
+      "max": 0.37130726958437027
+    },
+    {
+      "lens": "low",
+      "start": 2472,
+      "end": 2692,
+      "step": 4,
+      "frame": 153,
+      "max": 0.5645057438832515
+    },
+    {
+      "lens": "chase",
+      "start": 2692,
+      "end": 3184,
+      "step": 4,
+      "frame": 208,
+      "max": 0.6701158886851707
+    },
+    {
+      "lens": "aerial",
+      "start": 2786,
+      "end": 3103,
+      "step": 2,
+      "frame": 331,
+      "max": 0.7529303638338082
+    },
+    {
+      "lens": "hero",
+      "start": 2758,
+      "end": 2894,
+      "step": 2,
+      "frame": 490,
+      "max": 0.8079022718990396
+    },
+    {
+      "lens": "hero",
+      "start": 2894,
+      "end": 2996,
+      "step": 1,
+      "frame": 558,
+      "max": 0.6954729502665418
+    },
+    {
+      "lens": "hero",
+      "start": 2996,
+      "end": 3132,
+      "step": 2,
+      "frame": 660,
+      "max": 0.7015975358690967
+    },
+    {
+      "lens": "chase",
+      "start": 3132,
+      "end": 3450,
+      "step": 4,
+      "frame": 728,
+      "max": 0.7239377081092243
+    },
+    {
+      "lens": "aerial",
+      "start": 3640,
+      "end": 3910,
+      "step": 2,
+      "frame": 808,
+      "max": 0.683470210676678
+    },
+    {
+      "lens": "chase",
+      "start": 3910,
+      "end": 3990,
+      "step": 4,
+      "frame": 943,
+      "max": 0.7384679785176146
+    }
+  ],
+  "events": [
+    {
+      "name": "DescentStarted",
+      "id": "0-1",
+      "tick": 1
+    },
+    {
+      "name": "RouteSelected",
+      "id": "0-2",
+      "tick": 1,
+      "mode": "gates"
+    },
+    {
+      "name": "ChallengeCompleted",
+      "id": "0-3",
+      "tick": 458,
+      "gate": 0
+    },
+    {
+      "name": "ChallengeCompleted",
+      "id": "0-4",
+      "tick": 692,
+      "gate": 1
+    },
+    {
+      "name": "JumpPreparation",
+      "id": "0-5",
+      "tick": 735,
+      "lip": 0
+    },
+    {
+      "name": "JumpStarted",
+      "id": "0-6",
+      "tick": 784,
+      "lip": 0,
+      "turns": 1
+    },
+    {
+      "name": "LandingCompleted",
+      "id": "0-7",
+      "tick": 950,
+      "lip": 0,
+      "turns": 1,
+      "grab": true,
+      "grabName": "Weddle",
+      "peak": 3.723875177170015,
+      "seconds": 1.3916666666666666,
+      "points": 460,
+      "chain": 0
+    },
+    {
+      "name": "ChallengeCompleted",
+      "id": "0-8",
+      "tick": 1015,
+      "gate": 2
+    },
+    {
+      "name": "ChallengeCompleted",
+      "id": "0-9",
+      "tick": 1269,
+      "gate": 3
+    },
+    {
+      "name": "ChallengeCompleted",
+      "id": "0-10",
+      "tick": 1559,
+      "gate": 4
+    },
+    {
+      "name": "ChallengeCompleted",
+      "id": "0-11",
+      "tick": 1766,
+      "gate": 5
+    },
+    {
+      "name": "JumpPreparation",
+      "id": "0-12",
+      "tick": 1826,
+      "lip": 1
+    },
+    {
+      "name": "JumpStarted",
+      "id": "0-13",
+      "tick": 1872,
+      "lip": 1,
+      "turns": -1
+    },
+    {
+      "name": "ChallengeCompleted",
+      "id": "0-14",
+      "tick": 1996,
+      "gate": 6
+    },
+    {
+      "name": "LandingCompleted",
+      "id": "0-15",
+      "tick": 2079,
+      "lip": 1,
+      "turns": -1,
+      "grab": false,
+      "grabName": "",
+      "peak": 6.036760807055746,
+      "seconds": 1.7333333333333334,
+      "points": 360,
+      "chain": 0
+    },
+    {
+      "name": "ChallengeCompleted",
+      "id": "0-16",
+      "tick": 2199,
+      "gate": 7
+    },
+    {
+      "name": "ChallengeCompleted",
+      "id": "0-17",
+      "tick": 2466,
+      "gate": 8
+    },
+    {
+      "name": "ChallengeCompleted",
+      "id": "0-18",
+      "tick": 2682,
+      "gate": 9
+    },
+    {
+      "name": "JumpPreparation",
+      "id": "0-19",
+      "tick": 2798,
+      "lip": 2
+    },
+    {
+      "name": "JumpStarted",
+      "id": "0-20",
+      "tick": 2842,
+      "lip": 2,
+      "turns": 2
+    },
+    {
+      "name": "ChallengeCompleted",
+      "id": "0-21",
+      "tick": 3030,
+      "gate": 10
+    },
+    {
+      "name": "LandingCompleted",
+      "id": "0-22",
+      "tick": 3046,
+      "lip": 2,
+      "turns": 2,
+      "grab": true,
+      "grabName": "Weddle",
+      "peak": 5.528435804678788,
+      "seconds": 1.7083333333333333,
+      "points": 820,
+      "chain": 0
+    },
+    {
+      "name": "ChallengeCompleted",
+      "id": "0-23",
+      "tick": 3266,
+      "gate": 11
+    },
+    {
+      "name": "ChallengeCompleted",
+      "id": "0-24",
+      "tick": 3519,
+      "gate": 12
+    },
+    {
+      "name": "JumpPreparation",
+      "id": "0-25",
+      "tick": 3659,
+      "lip": 3
+    },
+    {
+      "name": "ChallengeCompleted",
+      "id": "0-26",
+      "tick": 3668,
+      "gate": 13
+    },
+    {
+      "name": "JumpStarted",
+      "id": "0-27",
+      "tick": 3705,
+      "lip": 3,
+      "turns": 1
+    },
+    {
+      "name": "ChallengeCompleted",
+      "id": "0-28",
+      "tick": 3853,
+      "gate": 14
+    },
+    {
+      "name": "LandingCompleted",
+      "id": "0-29",
+      "tick": 3877,
+      "lip": 3,
+      "turns": 1,
+      "grab": true,
+      "grabName": "Indy",
+      "peak": 4.599632894803774,
+      "seconds": 1.4416666666666667,
+      "points": 460,
+      "chain": 0
+    },
+    {
+      "name": "RouteCompleted",
+      "id": "0-30",
+      "tick": 3932,
+      "score": 15
+    }
+  ],
+  "frames": 963,
+  "errors": []
+}

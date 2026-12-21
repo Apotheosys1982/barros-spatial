@@ -1,0 +1,21 @@
+{
+  "input": [
+    "pointer hold",
+    "touch triple tap",
+    "keyboard swipe, shield, bow, sling"
+  ],
+  "errors": [],
+  "actions": [
+    "swipe",
+    "rise",
+    "spin",
+    "swipe",
+    "rise",
+    "comet",
+    "swipe",
+    "guard",
+    "bow",
+    "sling"
+  ],
+  "count": 315
+}

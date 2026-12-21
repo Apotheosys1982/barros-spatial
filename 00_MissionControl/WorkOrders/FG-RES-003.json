@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "FG-RES-003",
+  "revision": "1.0.0",
+  "issuing_authority": "BARROS Mission Control",
+  "assigned_engine": "WorldForge",
+  "objective": "Rebuild roof garden and enclosed ride, correct residential placement",
+  "authorized_scope": [
+    "Frontier Ground private local engineering"
+  ],
+  "required_inputs": [
+    "10_Releases/FG-RES-003/before.html"
+  ],
+  "source_authority": [
+    "Operator FG-RES-003"
+  ],
+  "dependencies": [
+    "Chrome",
+    "esbuild",
+    "Playwright Core"
+  ],
+  "implementation_stages": [
+    "Preserve",
+    "Audit",
+    "Build",
+    "Integrate",
+    "Verify"
+  ],
+  "resource_constraints": [
+    "8 GiB serial"
+  ],
+  "acceptance_criteria": [
+    "Playable roof and enclosed slide",
+    "Ten successful rides",
+    "Fixture clearance checks",
+    "Operator review"
+  ],
+  "deliverables": [
+    "09_Verification/worldforge/FG-RES-003/Review.md",
+    "09_Verification/worldforge/FG-RES-003/ride.mp4",
+    "09_Verification/worldforge/FG-RES-003/garden/garden.mp4",
+    "09_Verification/worldforge/FG-RES-003/interior/walkthrough.mp4",
+    "09_Verification/worldforge/FG-RES-003/changes.json",
+    "09_Verification/worldforge/FG-RES-003/rides.json",
+    "09_Verification/worldforge/FG-RES-003/motion.json",
+    "09_Verification/worldforge/FG-RES-003/tube.json",
+    "09_Verification/worldforge/FG-RES-003/interior/placement.json",
+    "09_Verification/worldforge/FG-RES-003/modes/browser.json",
+    "09_Verification/worldforge/FG-RES-003/house/browser.json",
+    "10_Releases/FG-RES-003/source.tgz",
+    "04_Engines/WorldForge/dist/index.html"
+  ],
+  "verification_procedures": [
+    "Offline",
+    "Route",
+    "Swim",
+    "Reset",
+    "Fixture clearances",
+    "Gameplay regressions"
+  ],
+  "release_authorization": null,
+  "scope_approval": "FG-RES-003 operator directive",
+  "state": "verification_pending",
+  "history": [
+    {
+      "timestamp": "2026-12-16T19:41:40.246071+00:00",
+      "from": "draft",
+      "to": "authorized",
+      "reason": "FG-RES-003 retrospective record",
+      "evidence": [
+        {
+          "path": "10_Releases/FG-RES-003/before.html",
+          "sha256": "e6d95c28586b00d51eff09548492d5d268fee2c93484f431b08b49680394c86c"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-16T19:41:40.246071+00:00",
+      "from": "authorized",
+      "to": "in_progress",
+      "reason": "FG-RES-003 retrospective record",
+      "evidence": [
+        {
+          "path": "09_Verification/worldforge/FG-RES-003/changes.json",
+          "sha256": "b1a8fc8fe32f2ec40f912e3a12fd0b64b76482608024e797ce16bb5ba4dac4e7"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-16T19:41:40.246071+00:00",
+      "from": "in_progress",
+      "to": "verification_pending",
+      "reason": "FG-RES-003 retrospective record",
+      "evidence": [
+        {
+          "path": "09_Verification/receipts/FG-RES-003.json",
+          "sha256": "066cc7e01c4a997a1932feb0a753ea19cbb834ade87f2bb0ef9e258d912e6a76"
+        }
+      ]
+    }
+  ]
+}

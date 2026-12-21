@@ -1,0 +1,105 @@
+{
+  "cold": {
+    "ms": 20578.544958,
+    "miss": [
+      "mesh-house",
+      "mesh-rooms",
+      "mesh-garden",
+      "diffuse-oak",
+      "diffuse-walnut",
+      "diffuse-plaster",
+      "diffuse-travertine",
+      "diffuse-tile",
+      "diffuse-clay",
+      "diffuse-bronze",
+      "diffuse-iron",
+      "diffuse-boucle",
+      "diffuse-linen",
+      "diffuse-cedar",
+      "diffuse-cane",
+      "diffuse-gravel",
+      "diffuse-rock",
+      "diffuse-bark",
+      "diffuse-meadow",
+      "native-code",
+      "export-closed",
+      "GI-closed",
+      "export-open",
+      "GI-open",
+      "material-recipes",
+      "distribution"
+    ],
+    "output": "e7ffb1f401fd1d4e9dd8d82ce853d2e9d2d3f55a9bd514d52623418befa8e4c1"
+  },
+  "warm": {
+    "ms": 356.97962499999994,
+    "miss": [],
+    "output": "e7ffb1f401fd1d4e9dd8d82ce853d2e9d2d3f55a9bd514d52623418befa8e4c1"
+  },
+  "camera": {
+    "ms": 1645.3291250000002,
+    "miss": [
+      "distribution"
+    ],
+    "output": "5bc5c7bbd38a2a0c37dd0792bab45dd5140f391ddfc4fbc02599f0d42ef69076"
+  },
+  "corruption": {
+    "ms": 540.8813750000008,
+    "miss": [
+      "mesh-rooms"
+    ],
+    "output": "e7ffb1f401fd1d4e9dd8d82ce853d2e9d2d3f55a9bd514d52623418befa8e4c1"
+  },
+  "roughness": {
+    "ms": 1591.387917,
+    "miss": [
+      "material-recipes",
+      "distribution"
+    ],
+    "output": "480e44cd5ba4bf09930f8a0ab222f9010351a3d27a7b079a3bb548d5b222fb75"
+  },
+  "policy": {
+    "ms": 1680.732250000001,
+    "miss": [
+      "distribution"
+    ],
+    "output": "6ce3d5a645f70dd224100e85f1fff044c6bcd46bfe2a1031a26d593fed78ae16"
+  },
+  "material": {
+    "ms": 16511.138875000004,
+    "miss": [
+      "diffuse-iron",
+      "export-closed",
+      "GI-closed",
+      "export-open",
+      "GI-open",
+      "material-recipes",
+      "distribution"
+    ],
+    "output": "e826d6636c4cd8e6e66a046fc578ad67d4ccfd31e62ffa25ecb90163b1957596"
+  },
+  "geometry": {
+    "ms": 16640.630375,
+    "miss": [
+      "mesh-house",
+      "export-closed",
+      "GI-closed",
+      "export-open",
+      "GI-open",
+      "distribution"
+    ],
+    "output": "8b1d3cd71a89600ac26eae87e63fad71e24981621cd86d9f81f30cd08a8d224e"
+  },
+  "lighting": {
+    "ms": 17152.841708999993,
+    "miss": [
+      "mesh-garden",
+      "export-closed",
+      "GI-closed",
+      "export-open",
+      "GI-open",
+      "distribution"
+    ],
+    "output": "2514ec4b04e33e884a7b91fc29c498aab2ac51c1358215e38cc4abb983f62fe4"
+  }
+}

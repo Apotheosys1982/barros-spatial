@@ -1,0 +1,6 @@
+node_modules/
+__pycache__/
+.tracer
+geometry.bin
+Solace-Source.zip
+proof/f[0-9]*.jpg

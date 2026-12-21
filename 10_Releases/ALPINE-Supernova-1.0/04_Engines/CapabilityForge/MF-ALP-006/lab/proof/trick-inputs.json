@@ -1,0 +1,290 @@
+[
+  {
+    "k": 0,
+    "assist": true,
+    "minFlight": 1.3083333333333333,
+    "style": 1840
+  },
+  {
+    "k": 1,
+    "assist": true,
+    "minFlight": 1.3,
+    "style": 1840
+  },
+  {
+    "k": 2,
+    "assist": true,
+    "minFlight": 1.3083333333333333,
+    "style": 1840
+  },
+  {
+    "k": 3,
+    "assist": true,
+    "minFlight": 1.325,
+    "style": 1840
+  },
+  {
+    "k": 4,
+    "assist": true,
+    "minFlight": 1.3416666666666666,
+    "style": 1840
+  },
+  {
+    "k": 5,
+    "assist": true,
+    "minFlight": 1.35,
+    "style": 1840
+  },
+  {
+    "k": 6,
+    "assist": true,
+    "minFlight": 1.3416666666666666,
+    "style": 1840
+  },
+  {
+    "k": 7,
+    "assist": true,
+    "minFlight": 1.3416666666666666,
+    "style": 1840
+  },
+  {
+    "k": 8,
+    "assist": true,
+    "minFlight": 1.375,
+    "style": 1840
+  },
+  {
+    "k": 9,
+    "assist": true,
+    "minFlight": 1.3916666666666666,
+    "style": 1840
+  },
+  {
+    "k": 10,
+    "assist": true,
+    "minFlight": 1.3583333333333334,
+    "style": 1840
+  },
+  {
+    "k": 11,
+    "assist": true,
+    "minFlight": 1.3416666666666666,
+    "style": 1840
+  },
+  {
+    "k": 12,
+    "assist": true,
+    "minFlight": 1.3833333333333333,
+    "style": 1840
+  },
+  {
+    "k": 13,
+    "assist": true,
+    "minFlight": 1.4083333333333332,
+    "style": 1840
+  },
+  {
+    "k": 14,
+    "assist": true,
+    "minFlight": 1.3666666666666667,
+    "style": 1840
+  },
+  {
+    "k": 15,
+    "assist": true,
+    "minFlight": 1.35,
+    "style": 1840
+  },
+  {
+    "k": 16,
+    "assist": true,
+    "minFlight": 1.375,
+    "style": 1840
+  },
+  {
+    "k": 17,
+    "assist": true,
+    "minFlight": 1.4166666666666667,
+    "style": 1840
+  },
+  {
+    "k": 18,
+    "assist": true,
+    "minFlight": 1.4,
+    "style": 1840
+  },
+  {
+    "k": 19,
+    "assist": true,
+    "minFlight": 1.375,
+    "style": 1840
+  },
+  {
+    "k": 20,
+    "assist": true,
+    "minFlight": 1.3916666666666666,
+    "style": 1840
+  },
+  {
+    "k": 21,
+    "assist": true,
+    "minFlight": 1.425,
+    "style": 1840
+  },
+  {
+    "k": 22,
+    "assist": true,
+    "minFlight": 1.325,
+    "style": 1840
+  },
+  {
+    "k": 23,
+    "assist": true,
+    "minFlight": 1.425,
+    "style": 1840
+  },
+  {
+    "k": 0,
+    "assist": false,
+    "minFlight": 1.3083333333333333,
+    "style": 1840
+  },
+  {
+    "k": 1,
+    "assist": false,
+    "minFlight": 1.3,
+    "style": 1840
+  },
+  {
+    "k": 2,
+    "assist": false,
+    "minFlight": 1.3083333333333333,
+    "style": 1840
+  },
+  {
+    "k": 3,
+    "assist": false,
+    "minFlight": 1.325,
+    "style": 1840
+  },
+  {
+    "k": 4,
+    "assist": false,
+    "minFlight": 1.3416666666666666,
+    "style": 1840
+  },
+  {
+    "k": 5,
+    "assist": false,
+    "minFlight": 1.35,
+    "style": 1840
+  },
+  {
+    "k": 6,
+    "assist": false,
+    "minFlight": 1.3416666666666666,
+    "style": 1840
+  },
+  {
+    "k": 7,
+    "assist": false,
+    "minFlight": 1.3416666666666666,
+    "style": 1840
+  },
+  {
+    "k": 8,
+    "assist": false,
+    "minFlight": 1.375,
+    "style": 1840
+  },
+  {
+    "k": 9,
+    "assist": false,
+    "minFlight": 1.3916666666666666,
+    "style": 1840
+  },
+  {
+    "k": 10,
+    "assist": false,
+    "minFlight": 1.3583333333333334,
+    "style": 1840
+  },
+  {
+    "k": 11,
+    "assist": false,
+    "minFlight": 1.3416666666666666,
+    "style": 1840
+  },
+  {
+    "k": 12,
+    "assist": false,
+    "minFlight": 1.3833333333333333,
+    "style": 1840
+  },
+  {
+    "k": 13,
+    "assist": false,
+    "minFlight": 1.4083333333333332,
+    "style": 1840
+  },
+  {
+    "k": 14,
+    "assist": false,
+    "minFlight": 1.3666666666666667,
+    "style": 1840
+  },
+  {
+    "k": 15,
+    "assist": false,
+    "minFlight": 1.35,
+    "style": 1840
+  },
+  {
+    "k": 16,
+    "assist": false,
+    "minFlight": 1.375,
+    "style": 1840
+  },
+  {
+    "k": 17,
+    "assist": false,
+    "minFlight": 1.4166666666666667,
+    "style": 1840
+  },
+  {
+    "k": 18,
+    "assist": false,
+    "minFlight": 1.4,
+    "style": 1840
+  },
+  {
+    "k": 19,
+    "assist": false,
+    "minFlight": 1.375,
+    "style": 1840
+  },
+  {
+    "k": 20,
+    "assist": false,
+    "minFlight": 1.3916666666666666,
+    "style": 1840
+  },
+  {
+    "k": 21,
+    "assist": false,
+    "minFlight": 1.425,
+    "style": 1840
+  },
+  {
+    "k": 22,
+    "assist": false,
+    "minFlight": 1.325,
+    "style": 1840
+  },
+  {
+    "k": 23,
+    "assist": false,
+    "minFlight": 1.425,
+    "style": 1840
+  }
+]

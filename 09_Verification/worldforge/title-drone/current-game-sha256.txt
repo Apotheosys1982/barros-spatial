@@ -1,0 +1,3 @@
+860c74ed12328b9a31a1d5b82de36b86185a573f46e78e0542a0d8a03afa673f  dist/index.html
+504d54a06d883ff9c69e359a65ced804fc42400f4961b30ec7027e2639b7cdb9  ../../09_Verification/worldforge/title-drone/current-game.mp4
+2ce9a0b4efcbf409065eb5ad22980ea1b65f44c7ee46aa389a40b3b86c9b8083  ../../09_Verification/worldforge/title-drone/current-game.json

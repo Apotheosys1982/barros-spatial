@@ -1,0 +1,58 @@
+{
+  "id": "frontier-ground",
+  "label": "Frontier Ground",
+  "revision": "0.1.0",
+  "seed": 417229,
+  "size": [100, 100],
+  "terrain": {"segments": 104, "relief": 2.7, "meadow": "#819947", "shade": "#45604a", "path": "#a78f65"},
+  "atmosphere": {
+    "enabled": true, "zenith": "#4a94c6", "horizon": "#dae5d3", "fog": "#c6dacb",
+    "visibility": [32, 230], "cloudCoverage": 0.43, "cloudMotion": 0.00035,
+    "ridges": ["#587c87", "#7899a1", "#92b0b6"]
+  },
+  "lighting": {
+    "initial": "daylight",
+    "presets": {
+      "daylight": {"direction": [-0.72, 0.9, 0.48], "sun": "#fff0cb", "sunIntensity": 2.55,
+        "sky": "#bfdcfb", "ground": "#8f805b", "ambientIntensity": 1.34, "exposure": 1.03},
+      "afternoon": {"direction": [-0.82, 0.43, -0.34], "sun": "#ffbc79", "sunIntensity": 2.85,
+        "sky": "#b5d0ff", "ground": "#b77963", "ambientIntensity": 1.08, "exposure": 1.08}
+    }
+  },
+  "environment": {
+    "population": [
+      {"id": "fir", "count": 96, "minScale": 0.62, "maxScale": 1.33},
+      {"id": "aspen", "count": 38, "minScale": 0.7, "maxScale": 1.16},
+      {"id": "slate", "count": 115, "minScale": 0.22, "maxScale": 1.15},
+      {"id": "granite", "count": 74, "minScale": 0.23, "maxScale": 1.3},
+      {"id": "grass", "count": 6500, "minScale": 0.56, "maxScale": 1.34},
+      {"id": "wildflower", "count": 520, "minScale": 0.52, "maxScale": 1.11}
+    ],
+    "treeClearingRadius": 16,
+    "density": 1
+  },
+  "integration": {
+    "id": "survey-station", "position": [0, 0, 0], "radius": 3.05, "deckHeight": 0.27,
+    "asset": {"id": "frontier-fixture", "position": [0, 0.27, 0], "rotationDegrees": [0, 0, 0], "scale": [1, 1, 1], "groundRelative": true}
+  },
+  "camera": {
+    "initial": "overview",
+    "presets": {
+      "overview": {"position": [13, 7.5, 17], "target": [-1, 1.8, -4]},
+      "station": {"position": [6.2, 3.6, 8.6], "target": [0, 1.25, 0]},
+      "ridge": {"position": [-23, 10.2, 26], "target": [-4, 2.2, -15]}
+    },
+    "zoom": [2, 75]
+  },
+  "navigation": {"eyeHeight": 1.7, "speed": 5, "lookSensitivity": 0.004, "edgeInset": 1.25},
+  "quality": {
+    "initial": "balanced",
+    "profiles": {
+      "performance": {"label": "Performance", "resolution": 0.75, "dprCap": 1, "density": 0.45, "shadowSize": 768, "shadowRadius": 20},
+      "balanced": {"label": "Balanced", "resolution": 1, "dprCap": 1, "density": 1, "shadowSize": 1536, "shadowRadius": 35},
+      "fidelity": {"label": "Fidelity", "resolution": 1.15, "dprCap": 1.5, "density": 1.37, "shadowSize": 2048, "shadowRadius": 45}
+    }
+  },
+  "interaction": {"highlight": "#f9cd79", "focusOffset": [1, 0.65, 1]},
+  "dependencies": {"three": "0.187.0", "graphics": "WebGL2"}
+}

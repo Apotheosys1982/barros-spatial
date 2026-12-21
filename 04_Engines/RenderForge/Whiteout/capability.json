@@ -1,0 +1,13 @@
+{
+ "identifier": "renderforge.whiteout.interactive",
+ "version": "1.0.0",
+ "purpose": "Portable offline alpine arcade mission with landscape fullscreen touch controls",
+ "entry": "game.js",
+ "inputs": ["plan.json","assets","art.json","frost/art.json","lib","index.html"],
+ "output": "WHITEOUT.html",
+ "host": "Node 22, locked npm packages, optional C++17 rebuild, WebGL2 float render targets",
+ "rebuild": "npm ci --offline --no-audit --no-fund && node build.mjs",
+ "checks": ["node test.mjs","node phone.mjs","node standalone.mjs","node run.mjs --challenge","node run.mjs --phone","node run.mjs","node perf.mjs frames 20"],
+ "reuse": "Use mobile.js with a playfield wrapper, a canvas, a vector pad and callbacks for drag, fire, pulse and pause. Recheck HUD visibility, no mixed gestures, native touch capture, portrait lock and navigation at every new aspect ratio. Reuse the view rig only with the two calibrated masters. Instructions and input changes in README.md.",
+ "limits": ["Static indirect field","Two-view foreground","Browser fullscreen or standalone launch required on phones","Real phone performance and artistic sign-off remain open"]
+}

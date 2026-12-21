@@ -1,0 +1,9 @@
+set -e
+python3 package.py
+/usr/bin/time -l sh clean.sh >proof/clean.log 2>&1
+head -11 proof/clean.log
+sh pressure.sh >>proof/pressure.log
+python3 .tmp/receipt.py
+python3 flow-scope.py close
+../../../scope >proof/ledger.log || test $? -eq 2
+tail -12 proof/ledger.log

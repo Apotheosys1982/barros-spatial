@@ -1,3 +1,5 @@
+import {planBackyardPool} from './pool-site.js';
+
 export function seeded(seed) {
   let state = seed >>> 0;
   return () => {
@@ -24,10 +26,33 @@ export function loadConfig(source) {
     }
   }
   const integration = config.integration;
+  if(config.weather){
+    const {cycleSeconds,daySeconds,minChangeSeconds,maxChangeSeconds}=config.weather;
+    if(!range(cycleSeconds,12,3600)||(daySeconds!==undefined&&!range(daySeconds,1,cycleSeconds-1))||!range(minChangeSeconds,1,600)||!range(maxChangeSeconds,minChangeSeconds,900)||
+      !['daylight','afternoon','blue-hour'].every(name=>Object.hasOwn(config.lighting.presets,name)))
+      throw new Error('Automatic weather requires valid timing and daylight, afternoon and blue-hour presets.');
+  }
   if (!finiteVector(integration?.position, 3) || !range(integration.radius, 1, 10)
       || Math.abs(integration.position[0]) + integration.radius > config.size[0] / 2
       || Math.abs(integration.position[2]) + integration.radius > config.size[1] / 2) {
     throw new Error('Integration zone must fit inside the terrain.');
+  }
+  if (config.backyardPool) {
+    const pool = config.backyardPool;
+    const paths=pool.cabinPath?[pool.path,pool.cabinPath]:[pool.path];
+    if (!finiteVector(pool.center, 2) || !finiteVector(pool.size, 2)
+      || (Object.hasOwn(pool,'stunts')&&typeof pool.stunts!=='boolean')
+      || !range(pool.size[0], 5, 18) || !range(pool.size[1], 3, 9)
+      || !range(pool.depth, 1, 1.45) || !range(pool.patio, 1.4, 4)
+      || paths.some(path=>!finiteVector([path?.left,path?.right,path?.far,path?.near],4)
+        || !range(path.right-path.left, 1, 5) || !range(path.near-path.far, .5, 24))) {
+      throw new Error('Invalid backyard pool, deck or path dimensions.');
+    }
+    const {patio} = planBackyardPool(config);
+    if ([patio,...paths].some(rect => rect.left < -config.size[0]/2 || rect.right > config.size[0]/2
+      || rect.far < -config.size[1]/2 || rect.near > config.size[1]/2)) {
+      throw new Error('The pool, patio and path must fit inside the terrain.');
+    }
   }
   for (const profile of Object.values(config.quality.profiles)) {
     if (!range(profile.resolution, .25, 2) || !range(profile.dprCap, .5, 2) ||

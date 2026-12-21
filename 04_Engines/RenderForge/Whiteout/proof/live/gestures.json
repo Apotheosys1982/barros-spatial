@@ -1,0 +1,225 @@
+{
+  "url": "https://barros-whiteout.netlify.app/",
+  "screen": {
+    "w": 844,
+    "h": 390,
+    "center": [
+      422,
+      195
+    ],
+    "color": "rgb(255, 255, 255)",
+    "width": 4,
+    "visible": [
+      "aim"
+    ],
+    "surface": "playfield",
+    "render": [
+      1558,
+      720
+    ]
+  },
+  "dual": {
+    "grenades": 0,
+    "grenadeReady": true,
+    "burst": false,
+    "pad": {
+      "x": 0.06651901052377393,
+      "y": 0.9977851578566088
+    },
+    "mode": "play",
+    "stage": 0,
+    "seq": 0,
+    "hp": 100,
+    "charge": 100,
+    "cp": 0,
+    "elapsed": 0.9500000000000004,
+    "door": 0,
+    "repairs": 0,
+    "lost": 0,
+    "ready": false,
+    "zone": "yard",
+    "lock": false,
+    "yaw": 0.36055384615384617,
+    "pitch": 0.08238461538461539,
+    "simT": 1.5333999999523167,
+    "ads": 0,
+    "shots": 0,
+    "impact": -0.9500000000000004,
+    "pos": [
+      -0.2522199406913673,
+      0,
+      22.166927208985467
+    ],
+    "full": "playfield"
+  },
+  "crossed": {
+    "grenades": 0,
+    "grenadeReady": true,
+    "burst": false,
+    "pad": {
+      "x": 0.9795527298351914,
+      "y": 0.20118759771025815
+    },
+    "mode": "play",
+    "stage": 0,
+    "seq": 0,
+    "hp": 100,
+    "charge": 100,
+    "cp": 0,
+    "elapsed": 1.0666000000000004,
+    "door": 0,
+    "repairs": 0,
+    "lost": 0,
+    "ready": false,
+    "zone": "yard",
+    "lock": false,
+    "yaw": 1.0894153846153847,
+    "pitch": 0.013181538461538467,
+    "simT": 1.6499999999523167,
+    "ads": 0,
+    "shots": 0,
+    "impact": -1.0666000000000004,
+    "pos": [
+      -0.3293176057673441,
+      0,
+      21.699855782937647
+    ],
+    "full": "playfield"
+  },
+  "lift": {
+    "grenades": 0,
+    "grenadeReady": true,
+    "burst": false,
+    "pad": {
+      "x": 0,
+      "y": 0
+    },
+    "mode": "play",
+    "stage": 0,
+    "seq": 0,
+    "hp": 100,
+    "charge": 100,
+    "cp": 0,
+    "elapsed": 1.1999000000000002,
+    "door": 0,
+    "repairs": 0,
+    "lost": 0,
+    "ready": false,
+    "zone": "yard",
+    "lock": false,
+    "yaw": 1.0894153846153847,
+    "pitch": 0.013181538461538467,
+    "simT": 1.7832999999523165,
+    "ads": 0,
+    "shots": 0,
+    "impact": -1.1999000000000002,
+    "pos": [
+      -0.30910778658410726,
+      0,
+      21.26972771827513
+    ],
+    "full": "playfield"
+  },
+  "tap": {
+    "grenades": 1,
+    "grenadeReady": false,
+    "burst": true,
+    "pad": {
+      "x": 0,
+      "y": 0
+    },
+    "mode": "play",
+    "stage": 0,
+    "seq": 0,
+    "hp": 100,
+    "charge": 100,
+    "cp": 0,
+    "elapsed": 1.9833000000000016,
+    "door": 0,
+    "repairs": 0,
+    "lost": 0,
+    "ready": false,
+    "zone": "yard",
+    "lock": false,
+    "yaw": 1.0894153846153847,
+    "pitch": 0.013181538461538467,
+    "simT": 2.5666999999523155,
+    "ads": 0,
+    "shots": 1,
+    "impact": -1.9833000000000016,
+    "pos": [
+      -0.30464267224942004,
+      0,
+      21.179056265727933
+    ],
+    "full": "playfield"
+  },
+  "paused": {
+    "grenades": 1,
+    "grenadeReady": false,
+    "burst": false,
+    "pad": {
+      "x": 0,
+      "y": 0
+    },
+    "mode": "pause",
+    "stage": 0,
+    "seq": 0,
+    "hp": 89,
+    "charge": 100,
+    "cp": 0,
+    "elapsed": 2.816599999999998,
+    "door": 0,
+    "repairs": 0,
+    "lost": 0,
+    "ready": false,
+    "zone": "yard",
+    "lock": false,
+    "yaw": 1.0894153846153847,
+    "pitch": 0.013181538461538467,
+    "simT": 3.399999999952312,
+    "ads": 0,
+    "shots": 1,
+    "impact": -2.816599999999998,
+    "pos": [
+      -0.30464267224942004,
+      0,
+      21.179056265727933
+    ],
+    "full": "playfield"
+  },
+  "resumed": {
+    "grenades": 1,
+    "grenadeReady": false,
+    "burst": false,
+    "pad": {
+      "x": 0,
+      "y": 0
+    },
+    "mode": "play",
+    "stage": 0,
+    "seq": 0,
+    "hp": 89,
+    "charge": 100,
+    "cp": 0,
+    "elapsed": 3.249899999999997,
+    "door": 0,
+    "repairs": 0,
+    "lost": 0,
+    "ready": false,
+    "zone": "yard",
+    "lock": false,
+    "yaw": 1.0894153846153847,
+    "pitch": 0.013181538461538467,
+    "simT": 3.833299999952311,
+    "ads": 0,
+    "shots": 1,
+    "impact": -3.249899999999997,
+    "pos": [
+      -0.30464267224942004,
+      0,
+      21.179056265727933
+    ],
+    "full": "playfield"
+  }
+}

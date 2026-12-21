@@ -1,0 +1,64 @@
+{
+  "asset": "Ascendant-exterior-01",
+  "schema": 1,
+  "selected": "B",
+  "candidates": {
+    "A": [
+      "surface/exterior/candidates.png",
+      "column A"
+    ],
+    "B": [
+      "surface/exterior/candidates.png",
+      "column B"
+    ],
+    "C": [
+      "surface/exterior/candidates.png",
+      "column C"
+    ]
+  },
+  "reviews": {
+    "ArtLead": "surface/exterior/review.md",
+    "Director": "surface/exterior/selection.md"
+  },
+  "gates": [
+    {
+      "status": "pass",
+      "brief": "surface/exterior/candidates.txt",
+      "refinement": "surface/exterior/refined.png",
+      "decision": "surface/exterior/selection.md"
+    },
+    {
+      "status": "pass",
+      "front": "surface/exterior/refined.png",
+      "side": "surface/exterior/refined.png",
+      "threeQuarter": "surface/exterior/refined.png",
+      "closeup": "surface/exterior/refined.png",
+      "construction": "surface/exterior/refined.png",
+      "specification": "surface/exterior/spec.md"
+    },
+    {
+      "status": "pass",
+      "model": "crown.js",
+      "meshCheck": "surface/exterior/mesh.json",
+      "comparison": "surface/exterior/comparison.md"
+    },
+    {
+      "status": "pass",
+      "texture": "surface/maps/metal.png",
+      "channels": "surface.js",
+      "detailRender": "surface/exterior/detail.jpg",
+      "assessment": "surface/exterior/comparison.md"
+    },
+    {
+      "status": "pass",
+      "hero": "surface/exterior/hero.jpg",
+      "alternate": "surface/exterior/alternate.jpg",
+      "comparison": "surface/exterior/comparison.md",
+      "qa": "surface/exterior/qa.md",
+      "qaReviewer": "Suite reviewer"
+    },
+    {
+      "status": "pending"
+    }
+  ]
+}

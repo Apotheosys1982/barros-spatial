@@ -1,0 +1,9 @@
+# Interior translation • production notes
+
+Reference is refined.png. Model authority is spec.md. All JPGs in this directory are inspections of the furnished groups with their own textures in a neutral stage. Architecture, surroundings and actual lighting are checked separately.
+
+* Hero and detail recover the two-place dialogue between the sofa and stone pedestal table, with fired clay and olive on the white upholstery. In side view the upholstered arms are straighter than the concept, and the pillow gathers remain more regular. The object shell and seat envelope are separate. Chair backs use slim spindles and real woven seat maps.
+* In kitchen and cabinet, pale slab, warm ribbed fronts, tall stainless left unit, sink and right cooking bay follow the drawn alignment. Grain, sheen and light will vary on the site. Cabinet exposes the custom raised landscape composition and the passage-side wardrobe. The ceiling is absent in this view.
+* Alternate and quilt show the oak back, brass and opal sconces, two-tier pillow pair, lumbar and channel stitch blanket. The scaled bed uses less clearance at the sides than the illustrative view. Quilt corners exaggerate gathering, especially in the grazing view.
+* Bath and vanity retain the polished disk and cast spout, floating cabinet, glass return, rain head and glazed tile. Added a toilet where the drawing omits one. The disk uses scene lighting and cannot return an accurate planar mirror image on its own. The isolated bathroom has no wall between the sink and kitchen.
+* Revision evidence in first/ shows the blocked bedroom camera, exposed white holes through the quilt edges, wood through sink cavities and repeated tile motif. Revised views use an unobstructed eye, independently shaped cloth wrap radii, open carcasses and seeded placement offsets in the glaze. Horizontal turned stone now maps in XZ.

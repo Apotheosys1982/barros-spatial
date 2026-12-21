@@ -1,0 +1,23 @@
+{
+  "initial": "43a8047cb4b1cab2f75b2dec6d3cebf7c19a591238e66d86c3afc45b1399ca88",
+  "current": "70eec33854d2872427761280a89f1ce27ac8ea0566587ed3c15e45c43fc89532",
+  "same_physical_inputs": true,
+  "geometry": "d9a7a446c2b460c403773fdf6219972ecb6a17567a56c3547542e9a40ddf5b3e",
+  "shots": [
+    {
+      "shot": "street",
+      "identical_rt_pixels": false,
+      "latest_abs_mean_luma_32x18": 19.483308680555556
+    },
+    {
+      "shot": "living",
+      "identical_rt_pixels": false,
+      "latest_abs_mean_luma_32x18": 10.56824861111111
+    },
+    {
+      "shot": "bath",
+      "identical_rt_pixels": false,
+      "latest_abs_mean_luma_32x18": 15.657942013888889
+    }
+  ]
+}

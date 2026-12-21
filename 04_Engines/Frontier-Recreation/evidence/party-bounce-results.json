@@ -1,0 +1,34 @@
+{
+  "riders": [
+    "cat",
+    "kitten",
+    "bird",
+    "squirrel",
+    "rabbit",
+    "cat"
+  ],
+  "maxima": [
+    1.6978558276881102,
+    0.5653150667681301,
+    0.4004927276124093,
+    0.6947813447267903,
+    0.8739331985744695,
+    1.31399995900307
+  ],
+  "compression": 0.19633659674981335,
+  "minClear": 0.729122508205217,
+  "worstCrowd": 0,
+  "landings": 3044,
+  "safeLandings": 6,
+  "perches": 24,
+  "reactions": 160,
+  "points": 3200,
+  "sounds": {
+    "land": 887,
+    "bounce": 1844,
+    "party": 187,
+    "score": 160,
+    "splash": 160
+  },
+  "distinctInLast16": 7
+}

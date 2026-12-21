@@ -6,7 +6,12 @@
   "scripts": {
     "build": "node tools/build.mjs",
     "test": "node tools/motion-qa.mjs",
-    "test:smoke": "node tools/motion-regression.mjs"
+    "test:smoke": "node tools/motion-regression.mjs",
+    "test:cabin": "node tools/cabin-qa.mjs",
+    "test:cabin-access": "node tools/cabin-traversal.mjs",
+    "test:cat": "node tools/cat-qa.mjs",
+    "test:stunts": "node tools/cabin-and-stunts-qa.mjs",
+    "test:house": "node tools/house-and-ride-checks.mjs"
   },
   "dependencies": {"three": "0.187.0"},
   "devDependencies": {"esbuild": "0.28.2", "playwright-core": "1.65.2"}

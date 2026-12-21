@@ -1,0 +1,202 @@
+{
+  "version": 2,
+  "units": "m",
+  "axes": "Y up, south +Z",
+  "space": "linear sRGB",
+  "authority": "@@SurfaceInk;Activate",
+  "assemblies": {
+    "shell": {
+      "zone": "house",
+      "parent": "site",
+      "measure": "9 \u00d7 5.6 \u00d7 2.78 m",
+      "construction": "160 mm perimeter, 120 mm partitions and cut openings",
+      "material": "plaster",
+      "representation": "mesh + relief + roughness",
+      "test": "clear route from entry to both sleeping and wash areas"
+    },
+    "roof": {
+      "zone": "house",
+      "parent": "shell",
+      "measure": "10 m eave",
+      "construction": "standing seams behind dark knife edge, shaded timber lining",
+      "material": "iron",
+      "representation": "mesh + relief + roughness",
+      "test": "shadow breaks over both bays"
+    },
+    "floor": {
+      "zone": "house",
+      "parent": "shell",
+      "measure": "50.4 m\u00b2 gross slab",
+      "construction": "continuous datum at top stair",
+      "material": "oak",
+      "representation": "mesh + relief + roughness",
+      "test": "directional grain and perimeter trim"
+    },
+    "windows": {
+      "zone": "house",
+      "parent": "shell",
+      "measure": "2.91 m lounge opening",
+      "construction": "deep reveal, slim dark metal rails and inset panes",
+      "material": "glass",
+      "representation": "mesh + optical",
+      "test": "layered planting reflected against visible living space"
+    },
+    "fins": {
+      "zone": "house",
+      "parent": "shell",
+      "measure": "2.2 m bedroom light",
+      "construction": "continuous vertical spacing across sill and head",
+      "material": "cedar",
+      "representation": "mesh + relief + roughness",
+      "test": "fin edges cast occlusion"
+    },
+    "screen": {
+      "zone": "house",
+      "parent": "roof",
+      "measure": "three columns",
+      "construction": "perforated masonry between deck and roof",
+      "material": "travertine",
+      "representation": "mesh + relief + roughness",
+      "test": "see sky or shadows through circular voids"
+    },
+    "portal": {
+      "zone": "house",
+      "parent": "shell",
+      "measure": "1.4 m rough opening",
+      "construction": "paired lit returns and pivoting wood leaf",
+      "material": "oak",
+      "representation": "mesh + hinge",
+      "test": "door clears approach and reveals interior"
+    },
+    "deck": {
+      "zone": "house",
+      "parent": "shell",
+      "measure": "1.93 m depth",
+      "construction": "deck boards, stone treads, cane conversation pair",
+      "material": "cedar",
+      "representation": "mesh + relief + roughness",
+      "test": "stairs meet path on centre"
+    },
+    "kitchen": {
+      "zone": "rooms",
+      "parent": "shell",
+      "measure": "5.18 m run",
+      "construction": "fitted joinery, working top and backsplash",
+      "material": "tile",
+      "representation": "mesh + relief + roughness",
+      "test": "inspect counter and task strip"
+    },
+    "living": {
+      "zone": "rooms",
+      "parent": "floor",
+      "measure": "2.16 m seating",
+      "construction": "lounging and dining groups offset west of entry",
+      "material": "boucle",
+      "representation": "mesh + relief + roughness",
+      "test": "clear east bypass and fabric relief"
+    },
+    "bedroom": {
+      "zone": "rooms",
+      "parent": "floor",
+      "measure": "2.14 \u00d7 1.62 m",
+      "construction": "folded quilt, pillows at east wall and paired bedside units",
+      "material": "linen",
+      "representation": "sculpted mesh + relief",
+      "test": "no suspended bed, foot clearance"
+    },
+    "bath": {
+      "zone": "rooms",
+      "parent": "shell",
+      "measure": "1.21 m vanity",
+      "construction": "grouted wet bay, screen, vanity and taps",
+      "material": "tile",
+      "representation": "mesh + relief + roughness",
+      "test": "verify sightline past screen and metal fittings"
+    },
+    "terrain": {
+      "zone": "garden",
+      "parent": "site",
+      "measure": "18.2 \u00d7 19.2 m",
+      "construction": "gravel court bounded by privacy wall",
+      "material": "gravel",
+      "representation": "mesh + relief + roughness",
+      "test": "coherent edge at grade"
+    },
+    "path": {
+      "zone": "garden",
+      "parent": "terrain",
+      "measure": "2.36 m stair interface",
+      "construction": "paving aligned to entry",
+      "material": "travertine",
+      "representation": "mesh + relief + roughness",
+      "test": "legible continuous approach"
+    },
+    "planting": {
+      "zone": "garden",
+      "parent": "terrain",
+      "measure": "human to canopy",
+      "construction": "boulders, branching and herbaceous clusters framing walk",
+      "material": "bark",
+      "representation": "mesh + instances + vertex colour",
+      "test": "clear centre, varied foliage silhouettes"
+    }
+  },
+  "sun": [
+    -6,
+    6,
+    5,
+    16769465,
+    3.25
+  ],
+  "practicals": [
+    [
+      -1.76,
+      1.81,
+      -0.68,
+      2.3,
+      4
+    ],
+    [
+      -1.25,
+      1.32,
+      -2.13,
+      0.29,
+      1.83
+    ],
+    [
+      3.9,
+      1.34,
+      -0.1,
+      0.85,
+      2.3
+    ],
+    [
+      3.9,
+      1.34,
+      2.22,
+      0.85,
+      2.3
+    ],
+    [
+      2.15,
+      2.35,
+      -1.53,
+      2.6,
+      3.5
+    ],
+    [
+      -1,
+      1.68,
+      3.66,
+      0.36,
+      1.7
+    ],
+    [
+      0.88,
+      1.68,
+      3.66,
+      0.36,
+      1.7
+    ]
+  ]
+}

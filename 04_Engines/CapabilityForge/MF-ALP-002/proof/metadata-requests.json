@@ -1,0 +1,32 @@
+{
+  "errors": [
+    "Movement.mp4",
+    "Movement.mp4"
+  ],
+  "paths": [
+    {
+      "file": "Review.html",
+      "status": {
+        "art": 4,
+        "parts": 9,
+        "video": 49.666667
+      },
+      "counts": [
+        11,
+        4
+      ]
+    },
+    {
+      "file": "ALPINE \u2014 Rider Review.html",
+      "status": {
+        "art": 4,
+        "parts": 9,
+        "video": 49.666667
+      },
+      "counts": [
+        11,
+        4
+      ]
+    }
+  ]
+}

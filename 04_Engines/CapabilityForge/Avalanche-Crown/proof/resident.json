@@ -1,0 +1,836 @@
+[
+  {
+    "utc": "2026-12-21T03:17:37Z",
+    "processes": 9,
+    "rssKiB": 926624,
+    "maxProcessKiB": 350592
+  },
+  {
+    "utc": "2026-12-21T03:17:42Z",
+    "processes": 9,
+    "rssKiB": 935776,
+    "maxProcessKiB": 351120
+  },
+  {
+    "utc": "2026-12-21T03:17:47Z",
+    "processes": 9,
+    "rssKiB": 944224,
+    "maxProcessKiB": 348384
+  },
+  {
+    "utc": "2026-12-21T03:17:52Z",
+    "processes": 9,
+    "rssKiB": 937344,
+    "maxProcessKiB": 341344
+  },
+  {
+    "utc": "2026-12-21T03:17:57Z",
+    "processes": 9,
+    "rssKiB": 941136,
+    "maxProcessKiB": 338096
+  },
+  {
+    "utc": "2026-12-21T03:18:02Z",
+    "processes": 9,
+    "rssKiB": 930080,
+    "maxProcessKiB": 337120
+  },
+  {
+    "utc": "2026-12-21T03:18:07Z",
+    "processes": 9,
+    "rssKiB": 934400,
+    "maxProcessKiB": 341600
+  },
+  {
+    "utc": "2026-12-21T03:18:12Z",
+    "processes": 9,
+    "rssKiB": 936720,
+    "maxProcessKiB": 340448
+  },
+  {
+    "utc": "2026-12-21T03:18:17Z",
+    "processes": 9,
+    "rssKiB": 939744,
+    "maxProcessKiB": 341504
+  },
+  {
+    "utc": "2026-12-21T03:18:22Z",
+    "processes": 9,
+    "rssKiB": 945184,
+    "maxProcessKiB": 348416
+  },
+  {
+    "utc": "2026-12-21T03:18:27Z",
+    "processes": 9,
+    "rssKiB": 947232,
+    "maxProcessKiB": 349840
+  },
+  {
+    "utc": "2026-12-21T03:18:32Z",
+    "processes": 9,
+    "rssKiB": 947984,
+    "maxProcessKiB": 351328
+  },
+  {
+    "utc": "2026-12-21T03:18:37Z",
+    "processes": 9,
+    "rssKiB": 949744,
+    "maxProcessKiB": 352784
+  },
+  {
+    "utc": "2026-12-21T03:18:42Z",
+    "processes": 9,
+    "rssKiB": 929472,
+    "maxProcessKiB": 335936
+  },
+  {
+    "utc": "2026-12-21T03:18:47Z",
+    "processes": 9,
+    "rssKiB": 931360,
+    "maxProcessKiB": 336272
+  },
+  {
+    "utc": "2026-12-21T03:18:52Z",
+    "processes": 9,
+    "rssKiB": 932416,
+    "maxProcessKiB": 336880
+  },
+  {
+    "utc": "2026-12-21T03:18:57Z",
+    "processes": 9,
+    "rssKiB": 807632,
+    "maxProcessKiB": 280320
+  },
+  {
+    "utc": "2026-12-21T03:19:02Z",
+    "processes": 9,
+    "rssKiB": 779440,
+    "maxProcessKiB": 251728
+  },
+  {
+    "utc": "2026-12-21T03:19:07Z",
+    "processes": 9,
+    "rssKiB": 766160,
+    "maxProcessKiB": 234160
+  },
+  {
+    "utc": "2026-12-21T03:19:12Z",
+    "processes": 9,
+    "rssKiB": 785872,
+    "maxProcessKiB": 243200
+  },
+  {
+    "utc": "2026-12-21T03:19:17Z",
+    "processes": 9,
+    "rssKiB": 802688,
+    "maxProcessKiB": 253360
+  },
+  {
+    "utc": "2026-12-21T03:19:22Z",
+    "processes": 9,
+    "rssKiB": 852960,
+    "maxProcessKiB": 280320
+  },
+  {
+    "utc": "2026-12-21T03:19:27Z",
+    "processes": 9,
+    "rssKiB": 872992,
+    "maxProcessKiB": 299248
+  },
+  {
+    "utc": "2026-12-21T03:19:33Z",
+    "processes": 9,
+    "rssKiB": 898848,
+    "maxProcessKiB": 326752
+  },
+  {
+    "utc": "2026-12-21T03:19:38Z",
+    "processes": 9,
+    "rssKiB": 835216,
+    "maxProcessKiB": 301056
+  },
+  {
+    "utc": "2026-12-21T03:19:43Z",
+    "processes": 9,
+    "rssKiB": 841648,
+    "maxProcessKiB": 302880
+  },
+  {
+    "utc": "2026-12-21T03:19:48Z",
+    "processes": 9,
+    "rssKiB": 830400,
+    "maxProcessKiB": 290000
+  },
+  {
+    "utc": "2026-12-21T03:19:53Z",
+    "processes": 9,
+    "rssKiB": 852752,
+    "maxProcessKiB": 306000
+  },
+  {
+    "utc": "2026-12-21T03:19:58Z",
+    "processes": 9,
+    "rssKiB": 858160,
+    "maxProcessKiB": 310480
+  },
+  {
+    "utc": "2026-12-21T03:20:03Z",
+    "processes": 9,
+    "rssKiB": 830672,
+    "maxProcessKiB": 295040
+  },
+  {
+    "utc": "2026-12-21T03:20:08Z",
+    "processes": 9,
+    "rssKiB": 836896,
+    "maxProcessKiB": 298288
+  },
+  {
+    "utc": "2026-12-21T03:20:13Z",
+    "processes": 9,
+    "rssKiB": 848432,
+    "maxProcessKiB": 301712
+  },
+  {
+    "utc": "2026-12-21T03:20:18Z",
+    "processes": 9,
+    "rssKiB": 852144,
+    "maxProcessKiB": 301248
+  },
+  {
+    "utc": "2026-12-21T03:20:23Z",
+    "processes": 9,
+    "rssKiB": 854048,
+    "maxProcessKiB": 303056
+  },
+  {
+    "utc": "2026-12-21T03:20:28Z",
+    "processes": 9,
+    "rssKiB": 855360,
+    "maxProcessKiB": 303760
+  },
+  {
+    "utc": "2026-12-21T03:20:33Z",
+    "processes": 9,
+    "rssKiB": 861360,
+    "maxProcessKiB": 307584
+  },
+  {
+    "utc": "2026-12-21T03:20:38Z",
+    "processes": 9,
+    "rssKiB": 850816,
+    "maxProcessKiB": 306720
+  },
+  {
+    "utc": "2026-12-21T03:20:43Z",
+    "processes": 9,
+    "rssKiB": 843696,
+    "maxProcessKiB": 301136
+  },
+  {
+    "utc": "2026-12-21T03:20:48Z",
+    "processes": 9,
+    "rssKiB": 839440,
+    "maxProcessKiB": 295152
+  },
+  {
+    "utc": "2026-12-21T03:20:53Z",
+    "processes": 9,
+    "rssKiB": 836976,
+    "maxProcessKiB": 294976
+  },
+  {
+    "utc": "2026-12-21T03:20:58Z",
+    "processes": 9,
+    "rssKiB": 839536,
+    "maxProcessKiB": 296768
+  },
+  {
+    "utc": "2026-12-21T03:21:03Z",
+    "processes": 9,
+    "rssKiB": 870064,
+    "maxProcessKiB": 313008
+  },
+  {
+    "utc": "2026-12-21T03:21:08Z",
+    "processes": 9,
+    "rssKiB": 866032,
+    "maxProcessKiB": 312960
+  },
+  {
+    "utc": "2026-12-21T03:21:13Z",
+    "processes": 9,
+    "rssKiB": 865856,
+    "maxProcessKiB": 311216
+  },
+  {
+    "utc": "2026-12-21T03:21:18Z",
+    "processes": 9,
+    "rssKiB": 866704,
+    "maxProcessKiB": 311024
+  },
+  {
+    "utc": "2026-12-21T03:21:23Z",
+    "processes": 9,
+    "rssKiB": 863696,
+    "maxProcessKiB": 308960
+  },
+  {
+    "utc": "2026-12-21T03:21:28Z",
+    "processes": 9,
+    "rssKiB": 865984,
+    "maxProcessKiB": 311088
+  },
+  {
+    "utc": "2026-12-21T03:21:33Z",
+    "processes": 9,
+    "rssKiB": 864688,
+    "maxProcessKiB": 310320
+  },
+  {
+    "utc": "2026-12-21T03:21:38Z",
+    "processes": 9,
+    "rssKiB": 870192,
+    "maxProcessKiB": 313744
+  },
+  {
+    "utc": "2026-12-21T03:21:43Z",
+    "processes": 9,
+    "rssKiB": 847168,
+    "maxProcessKiB": 302224
+  },
+  {
+    "utc": "2026-12-21T03:21:48Z",
+    "processes": 9,
+    "rssKiB": 858832,
+    "maxProcessKiB": 312960
+  },
+  {
+    "utc": "2026-12-21T03:21:53Z",
+    "processes": 9,
+    "rssKiB": 860800,
+    "maxProcessKiB": 313712
+  },
+  {
+    "utc": "2026-12-21T03:21:58Z",
+    "processes": 9,
+    "rssKiB": 862272,
+    "maxProcessKiB": 314752
+  },
+  {
+    "utc": "2026-12-21T03:22:03Z",
+    "processes": 9,
+    "rssKiB": 850464,
+    "maxProcessKiB": 304912
+  },
+  {
+    "utc": "2026-12-21T03:22:08Z",
+    "processes": 9,
+    "rssKiB": 820864,
+    "maxProcessKiB": 275696
+  },
+  {
+    "utc": "2026-12-21T03:22:13Z",
+    "processes": 9,
+    "rssKiB": 825024,
+    "maxProcessKiB": 279168
+  },
+  {
+    "utc": "2026-12-21T03:22:18Z",
+    "processes": 9,
+    "rssKiB": 825392,
+    "maxProcessKiB": 280992
+  },
+  {
+    "utc": "2026-12-21T03:22:23Z",
+    "processes": 9,
+    "rssKiB": 850480,
+    "maxProcessKiB": 308080
+  },
+  {
+    "utc": "2026-12-21T03:22:28Z",
+    "processes": 9,
+    "rssKiB": 846736,
+    "maxProcessKiB": 307088
+  },
+  {
+    "utc": "2026-12-21T03:22:34Z",
+    "processes": 9,
+    "rssKiB": 842176,
+    "maxProcessKiB": 303424
+  },
+  {
+    "utc": "2026-12-21T03:22:39Z",
+    "processes": 9,
+    "rssKiB": 838096,
+    "maxProcessKiB": 299264
+  },
+  {
+    "utc": "2026-12-21T03:22:44Z",
+    "processes": 9,
+    "rssKiB": 838784,
+    "maxProcessKiB": 299360
+  },
+  {
+    "utc": "2026-12-21T03:22:49Z",
+    "processes": 9,
+    "rssKiB": 870384,
+    "maxProcessKiB": 316240
+  },
+  {
+    "utc": "2026-12-21T03:22:54Z",
+    "processes": 9,
+    "rssKiB": 875328,
+    "maxProcessKiB": 313664
+  },
+  {
+    "utc": "2026-12-21T03:22:59Z",
+    "processes": 9,
+    "rssKiB": 879568,
+    "maxProcessKiB": 313904
+  },
+  {
+    "utc": "2026-12-21T03:23:04Z",
+    "processes": 9,
+    "rssKiB": 873328,
+    "maxProcessKiB": 307616
+  },
+  {
+    "utc": "2026-12-21T03:23:09Z",
+    "processes": 9,
+    "rssKiB": 875520,
+    "maxProcessKiB": 306832
+  },
+  {
+    "utc": "2026-12-21T03:23:14Z",
+    "processes": 9,
+    "rssKiB": 823024,
+    "maxProcessKiB": 280928
+  },
+  {
+    "utc": "2026-12-21T03:23:19Z",
+    "processes": 9,
+    "rssKiB": 825184,
+    "maxProcessKiB": 280256
+  },
+  {
+    "utc": "2026-12-21T03:23:24Z",
+    "processes": 9,
+    "rssKiB": 849744,
+    "maxProcessKiB": 300000
+  },
+  {
+    "utc": "2026-12-21T03:23:29Z",
+    "processes": 9,
+    "rssKiB": 854480,
+    "maxProcessKiB": 301504
+  },
+  {
+    "utc": "2026-12-21T03:23:34Z",
+    "processes": 9,
+    "rssKiB": 854928,
+    "maxProcessKiB": 301728
+  },
+  {
+    "utc": "2026-12-21T03:23:39Z",
+    "processes": 9,
+    "rssKiB": 855296,
+    "maxProcessKiB": 301744
+  },
+  {
+    "utc": "2026-12-21T03:23:44Z",
+    "processes": 9,
+    "rssKiB": 874624,
+    "maxProcessKiB": 314752
+  },
+  {
+    "utc": "2026-12-21T03:23:49Z",
+    "processes": 9,
+    "rssKiB": 872112,
+    "maxProcessKiB": 314864
+  },
+  {
+    "utc": "2026-12-21T03:23:54Z",
+    "processes": 9,
+    "rssKiB": 856448,
+    "maxProcessKiB": 306112
+  },
+  {
+    "utc": "2026-12-21T03:23:59Z",
+    "processes": 9,
+    "rssKiB": 816832,
+    "maxProcessKiB": 286832
+  },
+  {
+    "utc": "2026-12-21T03:24:04Z",
+    "processes": 9,
+    "rssKiB": 796688,
+    "maxProcessKiB": 281072
+  },
+  {
+    "utc": "2026-12-21T03:24:09Z",
+    "processes": 9,
+    "rssKiB": 804048,
+    "maxProcessKiB": 282640
+  },
+  {
+    "utc": "2026-12-21T03:24:14Z",
+    "processes": 9,
+    "rssKiB": 795184,
+    "maxProcessKiB": 263824
+  },
+  {
+    "utc": "2026-12-21T03:24:19Z",
+    "processes": 9,
+    "rssKiB": 801568,
+    "maxProcessKiB": 269280
+  },
+  {
+    "utc": "2026-12-21T03:24:24Z",
+    "processes": 9,
+    "rssKiB": 821632,
+    "maxProcessKiB": 292880
+  },
+  {
+    "utc": "2026-12-21T03:24:29Z",
+    "processes": 9,
+    "rssKiB": 861312,
+    "maxProcessKiB": 309088
+  },
+  {
+    "utc": "2026-12-21T03:24:34Z",
+    "processes": 9,
+    "rssKiB": 866208,
+    "maxProcessKiB": 311328
+  },
+  {
+    "utc": "2026-12-21T03:24:39Z",
+    "processes": 9,
+    "rssKiB": 873264,
+    "maxProcessKiB": 314032
+  },
+  {
+    "utc": "2026-12-21T03:24:44Z",
+    "processes": 9,
+    "rssKiB": 878448,
+    "maxProcessKiB": 317776
+  },
+  {
+    "utc": "2026-12-21T03:24:49Z",
+    "processes": 9,
+    "rssKiB": 875616,
+    "maxProcessKiB": 318976
+  },
+  {
+    "utc": "2026-12-21T03:24:54Z",
+    "processes": 9,
+    "rssKiB": 881968,
+    "maxProcessKiB": 322640
+  },
+  {
+    "utc": "2026-12-21T03:24:59Z",
+    "processes": 9,
+    "rssKiB": 856960,
+    "maxProcessKiB": 310976
+  },
+  {
+    "utc": "2026-12-21T03:25:04Z",
+    "processes": 9,
+    "rssKiB": 846304,
+    "maxProcessKiB": 300368
+  },
+  {
+    "utc": "2026-12-21T03:25:09Z",
+    "processes": 9,
+    "rssKiB": 831728,
+    "maxProcessKiB": 299120
+  },
+  {
+    "utc": "2026-12-21T03:25:14Z",
+    "processes": 9,
+    "rssKiB": 839440,
+    "maxProcessKiB": 299728
+  },
+  {
+    "utc": "2026-12-21T03:25:19Z",
+    "processes": 9,
+    "rssKiB": 838704,
+    "maxProcessKiB": 299664
+  },
+  {
+    "utc": "2026-12-21T03:25:24Z",
+    "processes": 9,
+    "rssKiB": 842000,
+    "maxProcessKiB": 302352
+  },
+  {
+    "utc": "2026-12-21T03:25:29Z",
+    "processes": 9,
+    "rssKiB": 844672,
+    "maxProcessKiB": 304704
+  },
+  {
+    "utc": "2026-12-21T03:25:34Z",
+    "processes": 9,
+    "rssKiB": 833536,
+    "maxProcessKiB": 299264
+  },
+  {
+    "utc": "2026-12-21T03:25:39Z",
+    "processes": 9,
+    "rssKiB": 834064,
+    "maxProcessKiB": 299760
+  },
+  {
+    "utc": "2026-12-21T03:25:44Z",
+    "processes": 9,
+    "rssKiB": 841552,
+    "maxProcessKiB": 302544
+  },
+  {
+    "utc": "2026-12-21T03:25:50Z",
+    "processes": 9,
+    "rssKiB": 832624,
+    "maxProcessKiB": 297760
+  },
+  {
+    "utc": "2026-12-21T03:25:55Z",
+    "processes": 9,
+    "rssKiB": 840544,
+    "maxProcessKiB": 301296
+  },
+  {
+    "utc": "2026-12-21T03:26:00Z",
+    "processes": 9,
+    "rssKiB": 840832,
+    "maxProcessKiB": 301744
+  },
+  {
+    "utc": "2026-12-21T03:26:05Z",
+    "processes": 9,
+    "rssKiB": 837184,
+    "maxProcessKiB": 298640
+  },
+  {
+    "utc": "2026-12-21T03:26:10Z",
+    "processes": 9,
+    "rssKiB": 867920,
+    "maxProcessKiB": 313920
+  },
+  {
+    "utc": "2026-12-21T03:26:15Z",
+    "processes": 9,
+    "rssKiB": 863184,
+    "maxProcessKiB": 310464
+  },
+  {
+    "utc": "2026-12-21T03:26:20Z",
+    "processes": 9,
+    "rssKiB": 862368,
+    "maxProcessKiB": 309840
+  },
+  {
+    "utc": "2026-12-21T03:26:25Z",
+    "processes": 9,
+    "rssKiB": 861712,
+    "maxProcessKiB": 309296
+  },
+  {
+    "utc": "2026-12-21T03:26:30Z",
+    "processes": 9,
+    "rssKiB": 856256,
+    "maxProcessKiB": 306224
+  },
+  {
+    "utc": "2026-12-21T03:26:35Z",
+    "processes": 9,
+    "rssKiB": 836240,
+    "maxProcessKiB": 299664
+  },
+  {
+    "utc": "2026-12-21T03:26:40Z",
+    "processes": 9,
+    "rssKiB": 839952,
+    "maxProcessKiB": 302800
+  },
+  {
+    "utc": "2026-12-21T03:26:45Z",
+    "processes": 9,
+    "rssKiB": 852976,
+    "maxProcessKiB": 308352
+  },
+  {
+    "utc": "2026-12-21T03:26:50Z",
+    "processes": 9,
+    "rssKiB": 856144,
+    "maxProcessKiB": 310368
+  },
+  {
+    "utc": "2026-12-21T03:26:55Z",
+    "processes": 9,
+    "rssKiB": 861168,
+    "maxProcessKiB": 315280
+  },
+  {
+    "utc": "2026-12-21T03:27:00Z",
+    "processes": 9,
+    "rssKiB": 864000,
+    "maxProcessKiB": 318016
+  },
+  {
+    "utc": "2026-12-21T03:27:05Z",
+    "processes": 9,
+    "rssKiB": 870608,
+    "maxProcessKiB": 324512
+  },
+  {
+    "utc": "2026-12-21T03:27:10Z",
+    "processes": 9,
+    "rssKiB": 871072,
+    "maxProcessKiB": 324528
+  },
+  {
+    "utc": "2026-12-21T03:27:15Z",
+    "processes": 9,
+    "rssKiB": 872128,
+    "maxProcessKiB": 324688
+  },
+  {
+    "utc": "2026-12-21T03:27:20Z",
+    "processes": 9,
+    "rssKiB": 877440,
+    "maxProcessKiB": 324720
+  },
+  {
+    "utc": "2026-12-21T03:27:25Z",
+    "processes": 9,
+    "rssKiB": 877600,
+    "maxProcessKiB": 324864
+  },
+  {
+    "utc": "2026-12-21T03:27:30Z",
+    "processes": 9,
+    "rssKiB": 878192,
+    "maxProcessKiB": 325152
+  },
+  {
+    "utc": "2026-12-21T03:27:35Z",
+    "processes": 9,
+    "rssKiB": 878528,
+    "maxProcessKiB": 325296
+  },
+  {
+    "utc": "2026-12-21T03:27:40Z",
+    "processes": 9,
+    "rssKiB": 878352,
+    "maxProcessKiB": 325312
+  },
+  {
+    "utc": "2026-12-21T03:27:45Z",
+    "processes": 9,
+    "rssKiB": 875840,
+    "maxProcessKiB": 322528
+  },
+  {
+    "utc": "2026-12-21T03:27:50Z",
+    "processes": 9,
+    "rssKiB": 885504,
+    "maxProcessKiB": 321664
+  },
+  {
+    "utc": "2026-12-21T03:27:55Z",
+    "processes": 9,
+    "rssKiB": 906048,
+    "maxProcessKiB": 330064
+  },
+  {
+    "utc": "2026-12-21T03:28:00Z",
+    "processes": 9,
+    "rssKiB": 900320,
+    "maxProcessKiB": 328832
+  },
+  {
+    "utc": "2026-12-21T03:28:05Z",
+    "processes": 9,
+    "rssKiB": 900272,
+    "maxProcessKiB": 328912
+  },
+  {
+    "utc": "2026-12-21T03:28:10Z",
+    "processes": 9,
+    "rssKiB": 895552,
+    "maxProcessKiB": 324256
+  },
+  {
+    "utc": "2026-12-21T03:28:15Z",
+    "processes": 9,
+    "rssKiB": 899520,
+    "maxProcessKiB": 324784
+  },
+  {
+    "utc": "2026-12-21T03:28:20Z",
+    "processes": 9,
+    "rssKiB": 899152,
+    "maxProcessKiB": 324880
+  },
+  {
+    "utc": "2026-12-21T03:28:25Z",
+    "processes": 9,
+    "rssKiB": 900160,
+    "maxProcessKiB": 324976
+  },
+  {
+    "utc": "2026-12-21T03:28:30Z",
+    "processes": 9,
+    "rssKiB": 900240,
+    "maxProcessKiB": 325296
+  },
+  {
+    "utc": "2026-12-21T03:28:35Z",
+    "processes": 9,
+    "rssKiB": 900544,
+    "maxProcessKiB": 325408
+  },
+  {
+    "utc": "2026-12-21T03:28:40Z",
+    "processes": 9,
+    "rssKiB": 900656,
+    "maxProcessKiB": 325648
+  },
+  {
+    "utc": "2026-12-21T03:28:45Z",
+    "processes": 9,
+    "rssKiB": 902000,
+    "maxProcessKiB": 325824
+  },
+  {
+    "utc": "2026-12-21T03:28:50Z",
+    "processes": 9,
+    "rssKiB": 893344,
+    "maxProcessKiB": 321424
+  },
+  {
+    "utc": "2026-12-21T03:28:55Z",
+    "processes": 9,
+    "rssKiB": 864992,
+    "maxProcessKiB": 307344
+  },
+  {
+    "utc": "2026-12-21T03:29:00Z",
+    "processes": 9,
+    "rssKiB": 858416,
+    "maxProcessKiB": 303600
+  },
+  {
+    "utc": "2026-12-21T03:29:05Z",
+    "processes": 9,
+    "rssKiB": 858992,
+    "maxProcessKiB": 304656
+  },
+  {
+    "utc": "2026-12-21T03:29:11Z",
+    "processes": 9,
+    "rssKiB": 870640,
+    "maxProcessKiB": 316000
+  }
+]

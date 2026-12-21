@@ -1,0 +1,5 @@
+# BARROS Sonic • Glacier Radio
+
+Original ALPINE cue. The eight bars at 112.5 BPM share a 32-beat loop. Rhodes chords, a high answering line and circular delay carry the melody. Bass, soft kick and offbeats form an independent pulse. Run score.py here with the existing BARROS-SONIC/PhraseGenesis/.venv-basic-pitch/bin/python and ffmpeg to print WAV masters and compressed music stems. The local instrument is Jeff Learman's jRhodes3d from BARROS-SONIC/Samples/Authentic. See ../licenses/Rhodes.txt. The game embeds the composition only. No isolated instrument samples are included.
+
+The MF-ALP-007 lab/src/audio.js Web Audio mixer follows speed, snow type, tree density, edge, brake, contact, flight and impact. Trees soften wind, powder softens the high edge band, air removes contact and ducks rhythm. The finish adds a short resolution. Each browser context starts on a gesture and suspends when paused. Sound controls the master and Music controls the score. The portable recording uses the same mixer with a separate offline context, continuous music and the recorded state at each video frame. The cue plays at normal tempo through slow motion.

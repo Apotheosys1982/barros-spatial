@@ -1,0 +1,116 @@
+{
+  "order": "MF-ALP-005",
+  "build": {
+    "ALPINE-Kestrel05.html": "e9f6d3c65421ce07711ca9c6268ba1563d1733f6b54568d628424983062b845a",
+    "ALPINE-Kestrel05.mp4": "64abe4458f0baf97f33ec10ee8030c829f928913d74ce6022cfffe84219860bf",
+    "ALPINE-Grabs.mp4": "9992e0f9e4a1f959c3c64ed0ddfa272e24ba227f2fd21b4024117a81ea0ff1e9"
+  },
+  "unchangedRider": "ad6e046ad9813e96b85ce8ebf78bd0ec9bc37687fa4ae8fc549285c4c24f8e4b",
+  "gateScore": 10,
+  "style": 2100,
+  "landings": [
+    {
+      "name": "LandingCompleted",
+      "id": "1797778125770-7",
+      "tick": 901,
+      "lip": 0,
+      "turns": 1,
+      "grab": true,
+      "grabName": "Weddle",
+      "peak": 5.056373390074042,
+      "seconds": 1.525,
+      "points": 460
+    },
+    {
+      "name": "LandingCompleted",
+      "id": "1797778125770-13",
+      "tick": 1905,
+      "lip": 1,
+      "turns": -1,
+      "grab": false,
+      "grabName": "",
+      "peak": 5.876072984934834,
+      "seconds": 1.7166666666666666,
+      "points": 360
+    },
+    {
+      "name": "LandingCompleted",
+      "id": "1797778125770-19",
+      "tick": 2840,
+      "lip": 2,
+      "turns": 2,
+      "grab": true,
+      "grabName": "Weddle",
+      "peak": 5.893597643055487,
+      "seconds": 1.8,
+      "points": 820
+    },
+    {
+      "name": "LandingCompleted",
+      "id": "1797778125770-24",
+      "tick": 3660,
+      "lip": 3,
+      "turns": 1,
+      "grab": true,
+      "grabName": "Indy",
+      "peak": 3.8172417641155003,
+      "seconds": 1.3416666666666666,
+      "points": 460
+    }
+  ],
+  "gloveChecks": [
+    {
+      "force": "",
+      "data": {
+        "Weddle": {
+          "samples": 107,
+          "minDown": 0.988229273131733,
+          "maxDown": 0.9998992248677956,
+          "maxNearestVertexToNominalToeEdge": 0.013878329912122116,
+          "minAlong": 0.08808148533402493,
+          "maxAlong": 0.10013110401461629
+        },
+        "Indy": {
+          "samples": 43,
+          "minDown": 0.9878373021479692,
+          "maxDown": 0.9955260390710226,
+          "maxNearestVertexToNominalToeEdge": 0.011521622110001796,
+          "minAlong": -0.00532476069078868,
+          "maxAlong": -0.0025782694968988795
+        }
+      }
+    },
+    {
+      "force": "Weddle",
+      "data": {
+        "Weddle": {
+          "samples": 150,
+          "minDown": 0.988229273131733,
+          "maxDown": 0.9998992248677956,
+          "maxNearestVertexToNominalToeEdge": 0.013878329912122116,
+          "minAlong": 0.08808148533402493,
+          "maxAlong": 0.10054890751221732
+        }
+      }
+    },
+    {
+      "force": "Indy",
+      "data": {
+        "Indy": {
+          "samples": 150,
+          "minDown": 0.9871688168795276,
+          "maxDown": 0.9997831625892619,
+          "maxNearestVertexToNominalToeEdge": 0.011828381199355644,
+          "minAlong": -0.010240860912663897,
+          "maxAlong": -0.0017103265943677077
+        }
+      }
+    }
+  ],
+  "wristMaxStepRadians": {
+    "Weddle": 0.12311398277143186,
+    "Indy": 0.23275672142615447
+  },
+  "offlineSamples": 24,
+  "acceptance": "Operator review pending"
+}

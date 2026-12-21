@@ -38,7 +38,7 @@ try {
   browser = await chromium.launch({executablePath:'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
     args:['--disable-software-rasterizer'], ignoreDefaultArgs:['--disable-gpu']});
   const page = await browser.newPage({offline:true});
-  await page.goto(pathToFileURL(html).href);
+  await page.goto(pathToFileURL(html).href+'?quickplay=1');
   await page.waitForFunction(() => window.result);
   const {png, ...observed} = await page.evaluate(() => window.result);
   Object.assign(receipt, observed, {chrome:browser.version(), offline:true});

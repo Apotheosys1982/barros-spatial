@@ -1,0 +1,1647 @@
+{
+  "path": "Solstice.html",
+  "date": "2026-12-18T09:56:34.072Z",
+  "hash": "82cf3cf8f4b94f33207400ab1efcdaf9cef374172c1f17d687b84b984da029b6",
+  "hardware": "8589934592\nApple A18 Pro\n",
+  "startup": [
+    2619.7269589999996,
+    2494.7371669999998,
+    2453.3651250000003
+  ],
+  "samples": [
+    {
+      "seconds": 0.016700000000000274,
+      "interval": {
+        "n": 1,
+        "fps": 59.880239520957105,
+        "median": 16.700000000000273,
+        "p95": 16.700000000000273,
+        "p99": 16.700000000000273,
+        "max": 16.700000000000273,
+        "over50": 0,
+        "over100": 0
+      },
+      "cpuSubmitMS": 1.899999976158142,
+      "canopy": {
+        "mode": "hybrid",
+        "state": "active",
+        "active": 26,
+        "templates": 64,
+        "mesh": 32,
+        "gaussian": 32,
+        "cellsPerTree": 7079,
+        "packedBytes": 70790,
+        "geometryBufferBytes": 1044314,
+        "resumes": 1,
+        "evictions": 0,
+        "decodeMs": 29.80000001192093
+      },
+      "pane": {
+        "frames": 0,
+        "size": 320
+      },
+      "policy": {
+        "frames": 3,
+        "frustum": 4,
+        "occluded": 2,
+        "skips": 6,
+        "evicted": 0,
+        "restored": 0,
+        "geometry": 13749372,
+        "ms": 30.72256000175476,
+        "here": "garden",
+        "predicted": "garden",
+        "next": "garden",
+        "aux": false,
+        "active": 13440556,
+        "hotId": "terrain/1",
+        "hot": 2,
+        "forecast": true,
+        "demand": true,
+        "wall": false,
+        "pressure": false,
+        "dwell": 19200
+      },
+      "heap": 264887390,
+      "gl": 0,
+      "contextsLost": [],
+      "resource": {
+        "geometries": 149,
+        "textures": 62
+      },
+      "timings": {
+        "linkProgram": {
+          "count": 53,
+          "max": 0.10000002384185791,
+          "total": 0.10000002384185791
+        },
+        "compileShader": {
+          "count": 106,
+          "max": 0.10000002384185791,
+          "total": 0.19999998807907104
+        },
+        "getProgramParameter": {
+          "count": 159,
+          "max": 0.30000001192092896,
+          "total": 5.199999690055847
+        }
+      },
+      "system": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nChrome combined RSS KiB, may double count shared pages 1286096\ntotal = 2048.00M  used = 1348.94M  free = 699.06M  (encrypted)\nThe system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 58%\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t7%; charging; (no estimate) present: true\n lowpowermode         1\n"
+    },
+    {
+      "seconds": 15.016099999999998,
+      "interval": {
+        "n": 684,
+        "fps": 45.60182407296303,
+        "median": 16.700000000000728,
+        "p95": 33.40000000000009,
+        "p99": 33.400000000000546,
+        "max": 33.5,
+        "over50": 0,
+        "over100": 0
+      },
+      "cpuSubmitMS": 2.336666667461395,
+      "canopy": {
+        "mode": "hybrid",
+        "state": "active",
+        "active": 21,
+        "templates": 64,
+        "mesh": 32,
+        "gaussian": 32,
+        "cellsPerTree": 7079,
+        "packedBytes": 70790,
+        "geometryBufferBytes": 1044314,
+        "resumes": 1,
+        "evictions": 0,
+        "decodeMs": 29.80000001192093
+      },
+      "pane": {
+        "frames": 0,
+        "size": 320
+      },
+      "policy": {
+        "frames": 687,
+        "frustum": 58,
+        "occluded": 1,
+        "skips": 24,
+        "evicted": 0,
+        "restored": 0,
+        "geometry": 13749372,
+        "ms": 21.659330600166864,
+        "here": "living",
+        "predicted": "living",
+        "next": "living",
+        "aux": false,
+        "active": 9573308,
+        "hotId": "kitchen/1",
+        "hot": 2.5,
+        "forecast": false,
+        "demand": true,
+        "wall": false,
+        "pressure": false,
+        "dwell": 19200
+      },
+      "heap": 266557093,
+      "gl": 0,
+      "contextsLost": [],
+      "resource": {
+        "geometries": 149,
+        "textures": 62
+      },
+      "timings": {
+        "linkProgram": {
+          "count": 53,
+          "max": 0.10000002384185791,
+          "total": 0.10000002384185791
+        },
+        "compileShader": {
+          "count": 106,
+          "max": 0.10000002384185791,
+          "total": 0.19999998807907104
+        },
+        "getProgramParameter": {
+          "count": 159,
+          "max": 0.30000001192092896,
+          "total": 5.199999690055847
+        }
+      },
+      "system": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nChrome combined RSS KiB, may double count shared pages 1286016\ntotal = 2048.00M  used = 1348.94M  free = 699.06M  (encrypted)\nThe system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 60%\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t7%; charging; (no estimate) present: true\n lowpowermode         1\n"
+    },
+    {
+      "seconds": 60.0309,
+      "interval": {
+        "n": 2091,
+        "fps": 46.45138932084569,
+        "median": 16.700000000000728,
+        "p95": 33.400000000001455,
+        "p99": 33.400000000001455,
+        "max": 49.900000000001455,
+        "over50": 0,
+        "over100": 0
+      },
+      "cpuSubmitMS": 3.3299999982118607,
+      "canopy": {
+        "mode": "hybrid",
+        "state": "active",
+        "active": 17,
+        "templates": 64,
+        "mesh": 32,
+        "gaussian": 32,
+        "cellsPerTree": 7079,
+        "packedBytes": 70790,
+        "geometryBufferBytes": 1044314,
+        "resumes": 1,
+        "evictions": 0,
+        "decodeMs": 29.80000001192093
+      },
+      "pane": {
+        "frames": 329,
+        "size": 320
+      },
+      "policy": {
+        "frames": 2778,
+        "frustum": 57,
+        "occluded": 13,
+        "skips": 0,
+        "evicted": 0,
+        "restored": 0,
+        "geometry": 13749372,
+        "ms": 22.834334382585926,
+        "here": "living",
+        "predicted": "living",
+        "next": "living",
+        "aux": true,
+        "active": 6647656,
+        "hotId": "kitchen/1",
+        "hot": 2.5,
+        "forecast": false,
+        "demand": true,
+        "wall": false,
+        "pressure": false,
+        "dwell": 19200
+      },
+      "heap": 275508068,
+      "gl": 0,
+      "contextsLost": [],
+      "resource": {
+        "geometries": 149,
+        "textures": 64
+      },
+      "mirror": 609,
+      "timings": {
+        "linkProgram": {
+          "count": 53,
+          "max": 0.10000002384185791,
+          "total": 0.10000002384185791
+        },
+        "compileShader": {
+          "count": 106,
+          "max": 0.10000002384185791,
+          "total": 0.19999998807907104
+        },
+        "getProgramParameter": {
+          "count": 159,
+          "max": 0.30000001192092896,
+          "total": 5.199999690055847
+        }
+      },
+      "system": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nChrome combined RSS KiB, may double count shared pages 1308224\ntotal = 2048.00M  used = 1348.94M  free = 699.06M  (encrypted)\nThe system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 59%\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t7%; charging; (no estimate) present: true\n lowpowermode         1\n"
+    },
+    {
+      "seconds": 120.01180000000001,
+      "interval": {
+        "n": 2636,
+        "fps": 43.94732323122861,
+        "median": 16.69999999999709,
+        "p95": 33.40000000000873,
+        "p99": 33.40000000000873,
+        "max": 66.70000000000437,
+        "over50": 1,
+        "over100": 0
+      },
+      "cpuSubmitMS": 3.603333334128062,
+      "canopy": {
+        "mode": "hybrid",
+        "state": "active",
+        "active": 25,
+        "templates": 64,
+        "mesh": 32,
+        "gaussian": 32,
+        "cellsPerTree": 7079,
+        "packedBytes": 70790,
+        "geometryBufferBytes": 1044314,
+        "resumes": 1,
+        "evictions": 0,
+        "decodeMs": 29.80000001192093
+      },
+      "pane": {
+        "frames": 956,
+        "size": 320
+      },
+      "policy": {
+        "frames": 5414,
+        "frustum": 4,
+        "occluded": 3,
+        "skips": 7,
+        "evicted": 0,
+        "restored": 0,
+        "geometry": 13749372,
+        "ms": 27.789251910996146,
+        "here": "garden",
+        "predicted": "garden",
+        "next": "garden",
+        "aux": false,
+        "active": 13427356,
+        "hotId": "terrain/1",
+        "hot": 2,
+        "forecast": true,
+        "demand": true,
+        "wall": false,
+        "pressure": false,
+        "dwell": 19200
+      },
+      "heap": 173088101,
+      "gl": 0,
+      "contextsLost": [],
+      "resource": {
+        "geometries": 149,
+        "textures": 64
+      },
+      "mirror": 1668,
+      "timings": {
+        "linkProgram": {
+          "count": 53,
+          "max": 0.10000002384185791,
+          "total": 0.10000002384185791
+        },
+        "compileShader": {
+          "count": 106,
+          "max": 0.10000002384185791,
+          "total": 0.19999998807907104
+        },
+        "getProgramParameter": {
+          "count": 159,
+          "max": 0.30000001192092896,
+          "total": 5.199999690055847
+        }
+      },
+      "system": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nChrome combined RSS KiB, may double count shared pages 1202352\ntotal = 2048.00M  used = 1348.94M  free = 699.06M  (encrypted)\nThe system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 60%\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t8%; charging; (no estimate) present: true\n lowpowermode         1\n"
+    },
+    {
+      "seconds": 180.0095,
+      "interval": {
+        "n": 2643,
+        "fps": 44.05168864806483,
+        "median": 16.70000000001164,
+        "p95": 33.39999999999418,
+        "p99": 33.40000000002328,
+        "max": 83.39999999999418,
+        "over50": 1,
+        "over100": 0
+      },
+      "cpuSubmitMS": 6.3733333349227905,
+      "canopy": {
+        "mode": "hybrid",
+        "state": "active",
+        "active": 19,
+        "templates": 64,
+        "mesh": 32,
+        "gaussian": 32,
+        "cellsPerTree": 7079,
+        "packedBytes": 70790,
+        "geometryBufferBytes": 1044314,
+        "resumes": 1,
+        "evictions": 0,
+        "decodeMs": 29.80000001192093
+      },
+      "pane": {
+        "frames": 1261,
+        "size": 320
+      },
+      "policy": {
+        "frames": 8057,
+        "frustum": 41,
+        "occluded": 22,
+        "skips": 0,
+        "evicted": 0,
+        "restored": 0,
+        "geometry": 13749372,
+        "ms": 23.45264121011808,
+        "here": "living",
+        "predicted": "bedroom",
+        "next": "bedroom",
+        "aux": true,
+        "active": 8324800,
+        "hotId": "kitchen/1",
+        "hot": 2.5,
+        "forecast": false,
+        "demand": true,
+        "wall": false,
+        "pressure": false,
+        "dwell": 19200
+      },
+      "heap": 163394562,
+      "gl": 0,
+      "contextsLost": [],
+      "resource": {
+        "geometries": 149,
+        "textures": 64
+      },
+      "mirror": 2363,
+      "timings": {
+        "linkProgram": {
+          "count": 53,
+          "max": 0.10000002384185791,
+          "total": 0.10000002384185791
+        },
+        "compileShader": {
+          "count": 106,
+          "max": 0.10000002384185791,
+          "total": 0.19999998807907104
+        },
+        "getProgramParameter": {
+          "count": 159,
+          "max": 0.30000001192092896,
+          "total": 5.199999690055847
+        }
+      },
+      "system": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nChrome combined RSS KiB, may double count shared pages 1203136\ntotal = 2048.00M  used = 1348.94M  free = 699.06M  (encrypted)\nThe system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 60%\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t8%; charging; (no estimate) present: true\n lowpowermode         1\n"
+    },
+    {
+      "seconds": 240.00709999999998,
+      "interval": {
+        "n": 2499,
+        "fps": 41.65166606664268,
+        "median": 16.70000000001164,
+        "p95": 33.39999999999418,
+        "p99": 33.40000000002328,
+        "max": 66.69999999998254,
+        "over50": 1,
+        "over100": 0
+      },
+      "cpuSubmitMS": 3.808333338300387,
+      "canopy": {
+        "mode": "hybrid",
+        "state": "active",
+        "active": 24,
+        "templates": 64,
+        "mesh": 32,
+        "gaussian": 32,
+        "cellsPerTree": 7079,
+        "packedBytes": 70790,
+        "geometryBufferBytes": 1044314,
+        "resumes": 1,
+        "evictions": 0,
+        "decodeMs": 29.80000001192093
+      },
+      "pane": {
+        "frames": 1861,
+        "size": 320
+      },
+      "policy": {
+        "frames": 10556,
+        "frustum": 17,
+        "occluded": 5,
+        "skips": 0,
+        "evicted": 0,
+        "restored": 0,
+        "geometry": 13749372,
+        "ms": 28.399982780393596,
+        "here": "garden",
+        "predicted": "living",
+        "next": "garden",
+        "aux": true,
+        "active": 11328548,
+        "hotId": "terrain/1",
+        "hot": 2,
+        "forecast": true,
+        "demand": true,
+        "wall": false,
+        "pressure": false,
+        "dwell": 19200
+      },
+      "heap": 170047618,
+      "gl": 0,
+      "contextsLost": [],
+      "resource": {
+        "geometries": 149,
+        "textures": 64
+      },
+      "mirror": 3241,
+      "timings": {
+        "linkProgram": {
+          "count": 53,
+          "max": 0.10000002384185791,
+          "total": 0.10000002384185791
+        },
+        "compileShader": {
+          "count": 106,
+          "max": 0.10000002384185791,
+          "total": 0.19999998807907104
+        },
+        "getProgramParameter": {
+          "count": 159,
+          "max": 0.30000001192092896,
+          "total": 5.199999690055847
+        }
+      },
+      "system": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nChrome combined RSS KiB, may double count shared pages 1203584\ntotal = 2048.00M  used = 1340.94M  free = 707.06M  (encrypted)\nThe system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 59%\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t8%; charging; (no estimate) present: true\n lowpowermode         1\n"
+    },
+    {
+      "seconds": 300.0213,
+      "interval": {
+        "n": 2561,
+        "fps": 42.67323400128635,
+        "median": 16.70000000001164,
+        "p95": 33.40000000002328,
+        "p99": 33.40000000002328,
+        "max": 66.70000000001164,
+        "over50": 1,
+        "over100": 0
+      },
+      "cpuSubmitMS": 2.383333334326744,
+      "canopy": {
+        "mode": "hybrid",
+        "state": "active",
+        "active": 20,
+        "templates": 64,
+        "mesh": 32,
+        "gaussian": 32,
+        "cellsPerTree": 7079,
+        "packedBytes": 70790,
+        "geometryBufferBytes": 1044314,
+        "resumes": 1,
+        "evictions": 0,
+        "decodeMs": 29.80000001192093
+      },
+      "pane": {
+        "frames": 2156,
+        "size": 320
+      },
+      "policy": {
+        "frames": 13117,
+        "frustum": 63,
+        "occluded": 1,
+        "skips": 36,
+        "evicted": 0,
+        "restored": 0,
+        "geometry": 13749372,
+        "ms": 26.858867054138383,
+        "here": "bedroom",
+        "predicted": "bedroom",
+        "next": "bedroom",
+        "aux": false,
+        "active": 6494444,
+        "hotId": "bedroom/32",
+        "hot": 2.5,
+        "forecast": false,
+        "demand": true,
+        "wall": false,
+        "pressure": false,
+        "dwell": 19200
+      },
+      "heap": 173784135,
+      "gl": 0,
+      "contextsLost": [],
+      "resource": {
+        "geometries": 149,
+        "textures": 64
+      },
+      "mirror": 3975,
+      "timings": {
+        "linkProgram": {
+          "count": 53,
+          "max": 0.10000002384185791,
+          "total": 0.10000002384185791
+        },
+        "compileShader": {
+          "count": 106,
+          "max": 0.10000002384185791,
+          "total": 0.19999998807907104
+        },
+        "getProgramParameter": {
+          "count": 159,
+          "max": 0.30000001192092896,
+          "total": 5.199999690055847
+        }
+      },
+      "system": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nChrome combined RSS KiB, may double count shared pages 1204208\ntotal = 2048.00M  used = 1340.94M  free = 707.06M  (encrypted)\nThe system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 61%\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t8%; charging; (no estimate) present: true\n lowpowermode         1\n"
+    },
+    {
+      "seconds": 360.0023,
+      "interval": {
+        "n": 2466,
+        "fps": 41.11301912272219,
+        "median": 16.70000000001164,
+        "p95": 33.40000000002328,
+        "p99": 33.40000000002328,
+        "max": 66.70000000001164,
+        "over50": 1,
+        "over100": 0
+      },
+      "cpuSubmitMS": 2.6600000003973645,
+      "canopy": {
+        "mode": "hybrid",
+        "state": "active",
+        "active": 20,
+        "templates": 64,
+        "mesh": 32,
+        "gaussian": 32,
+        "cellsPerTree": 7079,
+        "packedBytes": 70790,
+        "geometryBufferBytes": 1044314,
+        "resumes": 1,
+        "evictions": 0,
+        "decodeMs": 29.80000001192093
+      },
+      "pane": {
+        "frames": 2749,
+        "size": 320
+      },
+      "policy": {
+        "frames": 15583,
+        "frustum": 41,
+        "occluded": 11,
+        "skips": 46,
+        "evicted": 0,
+        "restored": 0,
+        "geometry": 13749372,
+        "ms": 19.252370849967285,
+        "here": "living",
+        "predicted": "living",
+        "next": "living",
+        "aux": false,
+        "active": 9066176,
+        "hotId": "living/18",
+        "hot": 2.5,
+        "forecast": false,
+        "demand": true,
+        "wall": false,
+        "pressure": false,
+        "dwell": 19200
+      },
+      "heap": 164696989,
+      "gl": 0,
+      "contextsLost": [],
+      "resource": {
+        "geometries": 149,
+        "textures": 64
+      },
+      "mirror": 4784,
+      "timings": {
+        "linkProgram": {
+          "count": 53,
+          "max": 0.10000002384185791,
+          "total": 0.10000002384185791
+        },
+        "compileShader": {
+          "count": 106,
+          "max": 0.10000002384185791,
+          "total": 0.19999998807907104
+        },
+        "getProgramParameter": {
+          "count": 159,
+          "max": 0.30000001192092896,
+          "total": 5.199999690055847
+        }
+      },
+      "system": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nChrome combined RSS KiB, may double count shared pages 1160720\ntotal = 2048.00M  used = 1340.94M  free = 707.06M  (encrypted)\nThe system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 60%\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t8%; charging; (no estimate) present: true\n lowpowermode         1\n"
+    },
+    {
+      "seconds": 420.0332,
+      "interval": {
+        "n": 2530,
+        "fps": 42.14496201123087,
+        "median": 16.70000000001164,
+        "p95": 33.40000000002328,
+        "p99": 33.40000000002328,
+        "max": 50,
+        "over50": 0,
+        "over100": 0
+      },
+      "cpuSubmitMS": 2.3333333333333335,
+      "canopy": {
+        "mode": "hybrid",
+        "state": "active",
+        "active": 20,
+        "templates": 64,
+        "mesh": 32,
+        "gaussian": 32,
+        "cellsPerTree": 7079,
+        "packedBytes": 70790,
+        "geometryBufferBytes": 1044314,
+        "resumes": 1,
+        "evictions": 0,
+        "decodeMs": 29.80000001192093
+      },
+      "pane": {
+        "frames": 3043,
+        "size": 320
+      },
+      "policy": {
+        "frames": 18113,
+        "frustum": 68,
+        "occluded": 2,
+        "skips": 38,
+        "evicted": 0,
+        "restored": 0,
+        "geometry": 13749372,
+        "ms": 22.11540592930155,
+        "here": "bedroom",
+        "predicted": "bedroom",
+        "next": "bedroom",
+        "aux": false,
+        "active": 6153292,
+        "hotId": "bedroom/32",
+        "hot": 2.5,
+        "forecast": false,
+        "demand": true,
+        "wall": false,
+        "pressure": false,
+        "dwell": 19200
+      },
+      "heap": 155293934,
+      "gl": 0,
+      "contextsLost": [],
+      "resource": {
+        "geometries": 149,
+        "textures": 64
+      },
+      "mirror": 5523,
+      "timings": {
+        "linkProgram": {
+          "count": 53,
+          "max": 0.10000002384185791,
+          "total": 0.10000002384185791
+        },
+        "compileShader": {
+          "count": 106,
+          "max": 0.10000002384185791,
+          "total": 0.19999998807907104
+        },
+        "getProgramParameter": {
+          "count": 159,
+          "max": 0.30000001192092896,
+          "total": 5.199999690055847
+        }
+      },
+      "system": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nChrome combined RSS KiB, may double count shared pages 1186256\ntotal = 2048.00M  used = 1340.94M  free = 707.06M  (encrypted)\nThe system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 61%\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t8%; charging; (no estimate) present: true\n lowpowermode         1\n"
+    },
+    {
+      "seconds": 480.0308,
+      "interval": {
+        "n": 2456,
+        "fps": 40.93497073216263,
+        "median": 16.70000000001164,
+        "p95": 33.40000000002328,
+        "p99": 33.40000000002328,
+        "max": 50.100000000034925,
+        "over50": 2,
+        "over100": 0
+      },
+      "cpuSubmitMS": 2.919999994834264,
+      "canopy": {
+        "mode": "hybrid",
+        "state": "active",
+        "active": 20,
+        "templates": 64,
+        "mesh": 32,
+        "gaussian": 32,
+        "cellsPerTree": 7079,
+        "packedBytes": 70790,
+        "geometryBufferBytes": 1044314,
+        "resumes": 1,
+        "evictions": 0,
+        "decodeMs": 29.80000001192093
+      },
+      "pane": {
+        "frames": 3631,
+        "size": 320
+      },
+      "policy": {
+        "frames": 20569,
+        "frustum": 71,
+        "occluded": 0,
+        "skips": 0,
+        "evicted": 0,
+        "restored": 0,
+        "geometry": 13749372,
+        "ms": 25.863914894578443,
+        "here": "living",
+        "predicted": "living",
+        "next": "living",
+        "aux": true,
+        "active": 7214864,
+        "hotId": "kitchen/1",
+        "hot": 2.5,
+        "forecast": false,
+        "demand": true,
+        "wall": false,
+        "pressure": false,
+        "dwell": 19200
+      },
+      "heap": 168173887,
+      "gl": 0,
+      "contextsLost": [],
+      "resource": {
+        "geometries": 149,
+        "textures": 64
+      },
+      "mirror": 6325,
+      "timings": {
+        "linkProgram": {
+          "count": 53,
+          "max": 0.10000002384185791,
+          "total": 0.10000002384185791
+        },
+        "compileShader": {
+          "count": 106,
+          "max": 0.10000002384185791,
+          "total": 0.19999998807907104
+        },
+        "getProgramParameter": {
+          "count": 159,
+          "max": 0.30000001192092896,
+          "total": 5.199999690055847
+        }
+      },
+      "system": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nChrome combined RSS KiB, may double count shared pages 1181536\ntotal = 2048.00M  used = 1324.94M  free = 723.06M  (encrypted)\nThe system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 60%\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t8%; charging; (no estimate) present: true\n lowpowermode         1\n"
+    },
+    {
+      "seconds": 540.0284,
+      "interval": {
+        "n": 2504,
+        "fps": 41.735002733442684,
+        "median": 16.70000000006985,
+        "p95": 33.40000000002328,
+        "p99": 33.40000000002328,
+        "max": 83.29999999998836,
+        "over50": 1,
+        "over100": 0
+      },
+      "cpuSubmitMS": 7.643333334724108,
+      "canopy": {
+        "mode": "hybrid",
+        "state": "active",
+        "active": 18,
+        "templates": 64,
+        "mesh": 32,
+        "gaussian": 32,
+        "cellsPerTree": 7079,
+        "packedBytes": 70790,
+        "geometryBufferBytes": 1044314,
+        "resumes": 1,
+        "evictions": 0,
+        "decodeMs": 29.80000001192093
+      },
+      "pane": {
+        "frames": 3985,
+        "size": 320
+      },
+      "policy": {
+        "frames": 23073,
+        "frustum": 62,
+        "occluded": 13,
+        "skips": 0,
+        "evicted": 0,
+        "restored": 0,
+        "geometry": 13749372,
+        "ms": 24.832839678469462,
+        "here": "bedroom",
+        "predicted": "bath",
+        "next": "bath",
+        "aux": true,
+        "active": 4344656,
+        "hotId": "living/21",
+        "hot": 1.5625,
+        "forecast": false,
+        "demand": true,
+        "wall": false,
+        "pressure": false,
+        "dwell": 19200
+      },
+      "heap": 155958607,
+      "gl": 0,
+      "contextsLost": [],
+      "resource": {
+        "geometries": 149,
+        "textures": 64
+      },
+      "mirror": 7117,
+      "timings": {
+        "linkProgram": {
+          "count": 53,
+          "max": 0.10000002384185791,
+          "total": 0.10000002384185791
+        },
+        "compileShader": {
+          "count": 106,
+          "max": 0.10000002384185791,
+          "total": 0.19999998807907104
+        },
+        "getProgramParameter": {
+          "count": 159,
+          "max": 0.30000001192092896,
+          "total": 5.199999690055847
+        }
+      },
+      "system": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nChrome combined RSS KiB, may double count shared pages 1182832\ntotal = 2048.00M  used = 1316.94M  free = 731.06M  (encrypted)\nThe system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 60%\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t8%; charging; (no estimate) present: true\n lowpowermode         1\n"
+    },
+    {
+      "seconds": 600.0093,
+      "interval": {
+        "n": 2444,
+        "fps": 40.74630424018311,
+        "median": 16.70000000006985,
+        "p95": 33.40000000002328,
+        "p99": 33.5,
+        "max": 50.10000000009313,
+        "over50": 2,
+        "over100": 0
+      },
+      "cpuSubmitMS": 2.305000003178914,
+      "canopy": {
+        "mode": "hybrid",
+        "state": "active",
+        "active": 21,
+        "templates": 64,
+        "mesh": 32,
+        "gaussian": 32,
+        "cellsPerTree": 7079,
+        "packedBytes": 70790,
+        "geometryBufferBytes": 1044314,
+        "resumes": 1,
+        "evictions": 0,
+        "decodeMs": 29.80000001192093
+      },
+      "pane": {
+        "frames": 4498,
+        "size": 320
+      },
+      "policy": {
+        "frames": 25517,
+        "frustum": 58,
+        "occluded": 1,
+        "skips": 24,
+        "evicted": 0,
+        "restored": 0,
+        "geometry": 13749372,
+        "ms": 23.445919781241827,
+        "here": "living",
+        "predicted": "living",
+        "next": "living",
+        "aux": false,
+        "active": 9573308,
+        "hotId": "kitchen/1",
+        "hot": 2.5,
+        "forecast": false,
+        "demand": true,
+        "wall": false,
+        "pressure": false,
+        "dwell": 19200
+      },
+      "heap": 160113666,
+      "gl": 0,
+      "contextsLost": [],
+      "resource": {
+        "geometries": 149,
+        "textures": 64
+      },
+      "mirror": 7846,
+      "timings": {
+        "linkProgram": {
+          "count": 53,
+          "max": 0.10000002384185791,
+          "total": 0.10000002384185791
+        },
+        "compileShader": {
+          "count": 106,
+          "max": 0.10000002384185791,
+          "total": 0.19999998807907104
+        },
+        "getProgramParameter": {
+          "count": 159,
+          "max": 0.30000001192092896,
+          "total": 5.199999690055847
+        }
+      },
+      "system": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nChrome combined RSS KiB, may double count shared pages 1183392\ntotal = 2048.00M  used = 1316.94M  free = 731.06M  (encrypted)\nThe system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 61%\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t8%; charging; (no estimate) present: true\n lowpowermode         1\n"
+    },
+    {
+      "seconds": 660.007,
+      "interval": {
+        "n": 2501,
+        "fps": 41.68493125569817,
+        "median": 16.70000000006985,
+        "p95": 33.40000000002328,
+        "p99": 33.40000000002328,
+        "max": 83.40000000002328,
+        "over50": 1,
+        "over100": 0
+      },
+      "cpuSubmitMS": 8.239999998609225,
+      "canopy": {
+        "mode": "hybrid",
+        "state": "active",
+        "active": 18,
+        "templates": 64,
+        "mesh": 32,
+        "gaussian": 32,
+        "cellsPerTree": 7079,
+        "packedBytes": 70790,
+        "geometryBufferBytes": 1044314,
+        "resumes": 1,
+        "evictions": 0,
+        "decodeMs": 29.80000001192093
+      },
+      "pane": {
+        "frames": 4975,
+        "size": 320
+      },
+      "policy": {
+        "frames": 28018,
+        "frustum": 72,
+        "occluded": 6,
+        "skips": 0,
+        "evicted": 0,
+        "restored": 0,
+        "geometry": 13749372,
+        "ms": 25.083358449809747,
+        "here": "bath",
+        "predicted": "bath",
+        "next": "bath",
+        "aux": true,
+        "active": 4258712,
+        "hotId": "bath/53",
+        "hot": 2.5,
+        "forecast": false,
+        "demand": true,
+        "wall": false,
+        "pressure": false,
+        "dwell": 19200
+      },
+      "heap": 171792950,
+      "gl": 0,
+      "contextsLost": [],
+      "resource": {
+        "geometries": 149,
+        "textures": 64
+      },
+      "mirror": 8757,
+      "timings": {
+        "linkProgram": {
+          "count": 53,
+          "max": 0.10000002384185791,
+          "total": 0.10000002384185791
+        },
+        "compileShader": {
+          "count": 106,
+          "max": 0.10000002384185791,
+          "total": 0.19999998807907104
+        },
+        "getProgramParameter": {
+          "count": 159,
+          "max": 0.30000001192092896,
+          "total": 5.199999690055847
+        }
+      },
+      "system": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nChrome combined RSS KiB, may double count shared pages 1182912\ntotal = 2048.00M  used = 1308.94M  free = 739.06M  (encrypted)\nThe system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 60%\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t8%; charging; (no estimate) present: true\n lowpowermode         1\n"
+    },
+    {
+      "seconds": 720.0045,
+      "interval": {
+        "n": 2480,
+        "fps": 41.33505562731781,
+        "median": 16.70000000006985,
+        "p95": 33.40000000002328,
+        "p99": 33.40000000002328,
+        "max": 66.60000000009313,
+        "over50": 3,
+        "over100": 0
+      },
+      "cpuSubmitMS": 2.2266666680574416,
+      "canopy": {
+        "mode": "hybrid",
+        "state": "active",
+        "active": 18,
+        "templates": 64,
+        "mesh": 32,
+        "gaussian": 32,
+        "cellsPerTree": 7079,
+        "packedBytes": 70790,
+        "geometryBufferBytes": 1044314,
+        "resumes": 1,
+        "evictions": 0,
+        "decodeMs": 29.80000001192093
+      },
+      "pane": {
+        "frames": 5384,
+        "size": 320
+      },
+      "policy": {
+        "frames": 30498,
+        "frustum": 72,
+        "occluded": 1,
+        "skips": 28,
+        "evicted": 0,
+        "restored": 0,
+        "geometry": 13749372,
+        "ms": 21.243969815482107,
+        "here": "living",
+        "predicted": "living",
+        "next": "living",
+        "aux": false,
+        "active": 7167752,
+        "hotId": "kitchen/1",
+        "hot": 2.5,
+        "forecast": false,
+        "demand": true,
+        "wall": false,
+        "pressure": false,
+        "dwell": 19200
+      },
+      "heap": 176591417,
+      "gl": 0,
+      "contextsLost": [],
+      "resource": {
+        "geometries": 149,
+        "textures": 64
+      },
+      "mirror": 9388,
+      "timings": {
+        "linkProgram": {
+          "count": 53,
+          "max": 0.10000002384185791,
+          "total": 0.10000002384185791
+        },
+        "compileShader": {
+          "count": 106,
+          "max": 0.10000002384185791,
+          "total": 0.19999998807907104
+        },
+        "getProgramParameter": {
+          "count": 159,
+          "max": 0.30000001192092896,
+          "total": 5.199999690055847
+        }
+      },
+      "system": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nChrome combined RSS KiB, may double count shared pages 1185536\ntotal = 2048.00M  used = 1300.94M  free = 747.06M  (encrypted)\nThe system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 61%\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t8%; charging; 11:56 remaining present: true\n lowpowermode         1\n"
+    },
+    {
+      "seconds": 780.0022,
+      "interval": {
+        "n": 2503,
+        "fps": 41.71826586685818,
+        "median": 16.70000000006985,
+        "p95": 33.40000000002328,
+        "p99": 33.40000000002328,
+        "max": 66.70000000006985,
+        "over50": 1,
+        "over100": 0
+      },
+      "cpuSubmitMS": 7.9366666634877525,
+      "canopy": {
+        "mode": "hybrid",
+        "state": "active",
+        "active": 18,
+        "templates": 64,
+        "mesh": 32,
+        "gaussian": 32,
+        "cellsPerTree": 7079,
+        "packedBytes": 70790,
+        "geometryBufferBytes": 1044314,
+        "resumes": 1,
+        "evictions": 0,
+        "decodeMs": 29.80000001192093
+      },
+      "pane": {
+        "frames": 5973,
+        "size": 320
+      },
+      "policy": {
+        "frames": 33001,
+        "frustum": 74,
+        "occluded": 6,
+        "skips": 0,
+        "evicted": 0,
+        "restored": 0,
+        "geometry": 13749372,
+        "ms": 25.587016574101845,
+        "here": "bath",
+        "predicted": "bath",
+        "aux": true,
+        "active": 4237400,
+        "hotId": "bath/53",
+        "hot": 2.5,
+        "forecast": false,
+        "demand": true,
+        "wall": false,
+        "pressure": false,
+        "dwell": 19200
+      },
+      "heap": 176082280,
+      "gl": 0,
+      "contextsLost": [],
+      "resource": {
+        "geometries": 149,
+        "textures": 64
+      },
+      "mirror": 10418,
+      "timings": {
+        "linkProgram": {
+          "count": 53,
+          "max": 0.10000002384185791,
+          "total": 0.10000002384185791
+        },
+        "compileShader": {
+          "count": 106,
+          "max": 0.10000002384185791,
+          "total": 0.19999998807907104
+        },
+        "getProgramParameter": {
+          "count": 159,
+          "max": 0.30000001192092896,
+          "total": 5.199999690055847
+        }
+      },
+      "system": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nChrome combined RSS KiB, may double count shared pages 1186768\ntotal = 2048.00M  used = 1300.94M  free = 747.06M  (encrypted)\nThe system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 60%\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t8%; charging; 12:06 remaining present: true\n lowpowermode         1\n"
+    },
+    {
+      "seconds": 840.0164,
+      "interval": {
+        "n": 2504,
+        "fps": 41.72345878142176,
+        "median": 16.70000000006985,
+        "p95": 33.40000000002328,
+        "p99": 33.40000000002328,
+        "max": 66.59999999997672,
+        "over50": 3,
+        "over100": 0
+      },
+      "cpuSubmitMS": 3.9166666686534883,
+      "canopy": {
+        "mode": "hybrid",
+        "state": "active",
+        "active": 17,
+        "templates": 64,
+        "mesh": 32,
+        "gaussian": 32,
+        "cellsPerTree": 7079,
+        "packedBytes": 70790,
+        "geometryBufferBytes": 1044314,
+        "resumes": 1,
+        "evictions": 0,
+        "decodeMs": 29.80000001192093
+      },
+      "pane": {
+        "frames": 6267,
+        "size": 320
+      },
+      "policy": {
+        "frames": 35505,
+        "frustum": 57,
+        "occluded": 13,
+        "skips": 0,
+        "evicted": 0,
+        "restored": 0,
+        "geometry": 13749372,
+        "ms": 21.480876884236185,
+        "here": "living",
+        "predicted": "living",
+        "next": "living",
+        "aux": true,
+        "active": 6647656,
+        "hotId": "kitchen/1",
+        "hot": 2.5,
+        "forecast": false,
+        "demand": true,
+        "wall": false,
+        "pressure": false,
+        "dwell": 19200
+      },
+      "heap": 181624299,
+      "gl": 0,
+      "contextsLost": [],
+      "resource": {
+        "geometries": 149,
+        "textures": 64
+      },
+      "mirror": 10967,
+      "timings": {
+        "linkProgram": {
+          "count": 53,
+          "max": 0.10000002384185791,
+          "total": 0.10000002384185791
+        },
+        "compileShader": {
+          "count": 106,
+          "max": 0.10000002384185791,
+          "total": 0.19999998807907104
+        },
+        "getProgramParameter": {
+          "count": 159,
+          "max": 0.30000001192092896,
+          "total": 5.199999690055847
+        }
+      },
+      "system": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nChrome combined RSS KiB, may double count shared pages 1191648\ntotal = 2048.00M  used = 1300.94M  free = 747.06M  (encrypted)\nThe system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 60%\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t8%; charging; 12:16 remaining present: true\n lowpowermode         1\n"
+    },
+    {
+      "seconds": 900.014,
+      "interval": {
+        "n": 2468,
+        "fps": 41.13497873248265,
+        "median": 16.70000000006985,
+        "p95": 33.40000000002328,
+        "p99": 33.40000000002328,
+        "max": 66.59999999997672,
+        "over50": 1,
+        "over100": 0
+      },
+      "cpuSubmitMS": 3.633333331346512,
+      "canopy": {
+        "mode": "hybrid",
+        "state": "active",
+        "active": 25,
+        "templates": 64,
+        "mesh": 32,
+        "gaussian": 32,
+        "cellsPerTree": 7079,
+        "packedBytes": 70790,
+        "geometryBufferBytes": 1044314,
+        "resumes": 1,
+        "evictions": 0,
+        "decodeMs": 29.80000001192093
+      },
+      "pane": {
+        "frames": 6858,
+        "size": 320
+      },
+      "policy": {
+        "frames": 37973,
+        "frustum": 4,
+        "occluded": 3,
+        "skips": 7,
+        "evicted": 0,
+        "restored": 0,
+        "geometry": 13749372,
+        "ms": 28.0018694084157,
+        "here": "garden",
+        "predicted": "garden",
+        "next": "garden",
+        "aux": false,
+        "active": 13427356,
+        "hotId": "terrain/1",
+        "hot": 2,
+        "forecast": true,
+        "demand": true,
+        "wall": false,
+        "pressure": false,
+        "dwell": 19200
+      },
+      "heap": 161945200,
+      "gl": 0,
+      "contextsLost": [],
+      "resource": {
+        "geometries": 149,
+        "textures": 64
+      },
+      "mirror": 11966,
+      "timings": {
+        "linkProgram": {
+          "count": 53,
+          "max": 0.10000002384185791,
+          "total": 0.10000002384185791
+        },
+        "compileShader": {
+          "count": 106,
+          "max": 0.10000002384185791,
+          "total": 0.19999998807907104
+        },
+        "getProgramParameter": {
+          "count": 159,
+          "max": 0.30000001192092896,
+          "total": 5.199999690055847
+        }
+      },
+      "system": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nChrome combined RSS KiB, may double count shared pages 1192048\ntotal = 2048.00M  used = 1300.94M  free = 747.06M  (encrypted)\nThe system has 8589934592 (524288 pages with a page size of 16384).\nSystem-wide memory free percentage: 61%\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t8%; charging; 12:26 remaining present: true\n lowpowermode         1\n"
+    }
+  ],
+  "errors": [],
+  "tiers": {
+    "15": {
+      "n": 685,
+      "fps": 45.6177036647333,
+      "median": 16.700000000000728,
+      "p95": 33.40000000000009,
+      "p99": 33.400000000000546,
+      "max": 33.5,
+      "over50": 0,
+      "over100": 0
+    },
+    "60": {
+      "n": 2776,
+      "fps": 46.242851598093246,
+      "median": 16.700000000000728,
+      "p95": 33.400000000001455,
+      "p99": 33.400000000001455,
+      "max": 49.900000000001455,
+      "over50": 0,
+      "over100": 0
+    },
+    "120": {
+      "n": 5412,
+      "fps": 45.095565602717116,
+      "median": 16.700000000000728,
+      "p95": 33.400000000001455,
+      "p99": 33.40000000000873,
+      "max": 66.70000000000437,
+      "over50": 1,
+      "over100": 0
+    },
+    "180": {
+      "n": 8055,
+      "fps": 44.74763831908948,
+      "median": 16.700000000000728,
+      "p95": 33.400000000001455,
+      "p99": 33.40000000002328,
+      "max": 83.39999999999418,
+      "over50": 2,
+      "over100": 0
+    },
+    "240": {
+      "n": 10554,
+      "fps": 43.97369911140347,
+      "median": 16.70000000001164,
+      "p95": 33.40000000000009,
+      "p99": 33.40000000002328,
+      "max": 83.39999999999418,
+      "over50": 3,
+      "over100": 0
+    },
+    "300": {
+      "n": 13115,
+      "fps": 43.7135630036926,
+      "median": 16.70000000001164,
+      "p95": 33.400000000001455,
+      "p99": 33.40000000002328,
+      "max": 83.39999999999418,
+      "over50": 4,
+      "over100": 0
+    },
+    "360": {
+      "n": 15581,
+      "fps": 43.28027904265737,
+      "median": 16.70000000001164,
+      "p95": 33.400000000001455,
+      "p99": 33.40000000002328,
+      "max": 83.39999999999418,
+      "over50": 5,
+      "over100": 0
+    },
+    "420": {
+      "n": 18111,
+      "fps": 43.11802019459029,
+      "median": 16.70000000001164,
+      "p95": 33.40000000000873,
+      "p99": 33.40000000002328,
+      "max": 83.39999999999418,
+      "over50": 5,
+      "over100": 0
+    },
+    "480": {
+      "n": 20567,
+      "fps": 42.84516743508624,
+      "median": 16.70000000001164,
+      "p95": 33.40000000002328,
+      "p99": 33.40000000002328,
+      "max": 83.39999999999418,
+      "over50": 7,
+      "over100": 0
+    },
+    "540": {
+      "n": 23071,
+      "fps": 42.7218272224163,
+      "median": 16.70000000001164,
+      "p95": 33.40000000002328,
+      "p99": 33.40000000002328,
+      "max": 83.39999999999418,
+      "over50": 8,
+      "over100": 0
+    },
+    "600": {
+      "n": 25515,
+      "fps": 42.52434087271205,
+      "median": 16.70000000001164,
+      "p95": 33.40000000002328,
+      "p99": 33.40000000002328,
+      "max": 83.39999999999418,
+      "over50": 10,
+      "over100": 0
+    },
+    "660": {
+      "n": 28016,
+      "fps": 42.44803464205509,
+      "median": 16.70000000001164,
+      "p95": 33.40000000002328,
+      "p99": 33.40000000002328,
+      "max": 83.40000000002328,
+      "over50": 11,
+      "over100": 0
+    },
+    "720": {
+      "n": 30496,
+      "fps": 42.355290834986505,
+      "median": 16.70000000001164,
+      "p95": 33.40000000002328,
+      "p99": 33.40000000002328,
+      "max": 83.40000000002328,
+      "over50": 14,
+      "over100": 0
+    },
+    "780": {
+      "n": 32999,
+      "fps": 42.30629093097292,
+      "median": 16.70000000001164,
+      "p95": 33.40000000002328,
+      "p99": 33.40000000002328,
+      "max": 83.40000000002328,
+      "over50": 15,
+      "over100": 0
+    },
+    "840": {
+      "n": 35503,
+      "fps": 42.26465102347625,
+      "median": 16.70000000001164,
+      "p95": 33.40000000002328,
+      "p99": 33.40000000002328,
+      "max": 83.40000000002328,
+      "over50": 18,
+      "over100": 0
+    },
+    "900": {
+      "n": 37971,
+      "fps": 42.189343721313705,
+      "median": 16.70000000001164,
+      "p95": 33.40000000002328,
+      "p99": 33.40000000002328,
+      "max": 83.40000000002328,
+      "over50": 19,
+      "over100": 0
+    }
+  },
+  "browser": "159.0.8154.108",
+  "environment": [
+    1920,
+    1080,
+    1,
+    4,
+    "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+    [
+      {
+        "invalid": 15,
+        "blocked": 4388,
+        "filtered": 40312,
+        "nonfinite": 0,
+        "edges": 4197,
+        "repaired": 12,
+        "unresolved": 3
+      },
+      {
+        "invalid": 15,
+        "blocked": 4570,
+        "filtered": 40130,
+        "nonfinite": 0,
+        "edges": 4260,
+        "repaired": 12,
+        "unresolved": 3
+      }
+    ],
+    [
+      [
+        4050160,
+        1967733
+      ],
+      [
+        6852920,
+        3707943
+      ],
+      [
+        2846292,
+        1641027
+      ]
+    ]
+  ],
+  "result": {
+    "submissionTimeMS": {
+      "n": 37971,
+      "median": 3.099999964237213,
+      "p95": 8.5,
+      "p99": 9.100000023841858,
+      "max": 10.600000023841858,
+      "over50": 0,
+      "over100": 0
+    },
+    "zones": {
+      "porch": {
+        "n": 7291,
+        "fps": 39.01513408342006,
+        "median": 33.29999999993015,
+        "p95": 33.40000000002328,
+        "p99": 33.40000000002328,
+        "max": 83.39999999999418,
+        "over50": 10,
+        "over100": 0
+      },
+      "living": {
+        "n": 15477,
+        "fps": 44.84751930367296,
+        "median": 16.70000000001164,
+        "p95": 33.40000000002328,
+        "p99": 33.40000000002328,
+        "max": 83.40000000002328,
+        "over50": 5,
+        "over100": 0
+      },
+      "bed": {
+        "n": 8880,
+        "fps": 42.90709068664921,
+        "median": 16.70000000001164,
+        "p95": 33.40000000002328,
+        "p99": 33.40000000002328,
+        "max": 66.70000000001164,
+        "over50": 2,
+        "over100": 0
+      },
+      "bath": {
+        "n": 6323,
+        "fps": 39.25468861651269,
+        "median": 33.20000000006985,
+        "p95": 33.40000000002328,
+        "p99": 33.40000000002328,
+        "max": 66.60000000009313,
+        "over50": 2,
+        "over100": 0
+      }
+    },
+    "timings": {
+      "linkProgram": {
+        "count": 53,
+        "max": 0.10000002384185791,
+        "total": 0.10000002384185791
+      },
+      "compileShader": {
+        "count": 106,
+        "max": 0.10000002384185791,
+        "total": 0.19999998807907104
+      },
+      "getProgramParameter": {
+        "count": 159,
+        "max": 0.30000001192092896,
+        "total": 5.199999690055847
+      }
+    },
+    "frames": 37971,
+    "mirror": 11966
+  }
+}

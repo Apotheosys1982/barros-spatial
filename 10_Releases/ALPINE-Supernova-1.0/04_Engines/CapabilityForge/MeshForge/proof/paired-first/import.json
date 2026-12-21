@@ -1,0 +1,27 @@
+{
+  "sha256": "8b07bac3f6f0e5e38e0db807a12c76b348f1562cec4a3ded6ba25fad5b360b95",
+  "blender": "4.5.18 LTS",
+  "vertices": 14029,
+  "polygons": 18540,
+  "triangles": 18540,
+  "materials": [
+    "Supernova \u2022 reference transfer"
+  ],
+  "uv": 1,
+  "dimensions": [
+    0.4247196912765503,
+    0.27026039361953735,
+    0.9732906222343445
+  ],
+  "rig": false,
+  "splitEdges": 8804,
+  "virtualWeldVertices": 9272,
+  "nonmanifoldAfterVirtualWeld": 0,
+  "looseVertices": 0,
+  "textures": [
+    [
+      1024,
+      1024
+    ]
+  ]
+}

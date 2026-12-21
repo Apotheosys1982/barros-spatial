@@ -1,0 +1,364 @@
+{
+  "order": "RF-GAME-015",
+  "title": "WHITEOUT \u2014 Beyond the Ridge",
+  "baseline": {
+    "bytes": 7630537,
+    "sha256": "af8dfb65085d62c821b5ec1b348daecd2fadeb9b24f8cd65d738cc616b91c7db"
+  },
+  "isolated": true,
+  "network": "offline Chrome, no deployment",
+  "artifacts": {
+    "WHITEOUT.html": {
+      "bytes": 7654057,
+      "sha256": "7fcbdc7c0f1e4a55d9364e4ceb0daa508b94534c3996bca7aca15c4c6fa404c1"
+    },
+    "Map.svg": {
+      "bytes": 12415,
+      "sha256": "eacaa683b47d0e033bba969f86730aabd00e592de8042cb7e2a20571647d6152"
+    },
+    "Campaign.mp4": {
+      "bytes": 97772132,
+      "sha256": "e1b92e0d3095cbcd4935648fe3e850d25b89d77aca9ebfa58fadae71820d21b2"
+    },
+    "WHITEOUT-source.zip": {
+      "bytes": 82667584,
+      "sha256": "8414ef1af57aeaf7ddcc2a86c1d3cc24a165e6f57f90012fb8f7cce833f597e4"
+    },
+    "REVIEW.md": {
+      "bytes": 4447,
+      "sha256": "60b8e49c63569db8c4370e53814ac927b77fde8511668cbb359179464a2466fd"
+    },
+    "README.md": {
+      "bytes": 3921,
+      "sha256": "b6eca2bc85cbc9ff2ee1835e8847f16515abe19bd9b58d89d9d7eab2c27ba421"
+    }
+  },
+  "desktop": {
+    "chrome": "159.0.8154.108",
+    "startup": 1035,
+    "w": 960,
+    "h": 540,
+    "steps": 5098,
+    "mode": "win",
+    "elapsed": 210.87499999998695,
+    "objective": 19,
+    "repairs": 17,
+    "hp": 84,
+    "found": 1,
+    "preloads": 6,
+    "evictions": 5,
+    "lost": 0,
+    "error": 0
+  },
+  "touchEmulation": {
+    "chrome": "159.0.8154.108",
+    "startup": 1367,
+    "w": 844,
+    "h": 390,
+    "steps": 6233,
+    "mode": "win",
+    "elapsed": 258.16666666664435,
+    "objective": 19,
+    "repairs": 17,
+    "hp": 84,
+    "found": 1,
+    "preloads": 6,
+    "evictions": 5,
+    "lost": 0,
+    "error": 0
+  },
+  "touchPanel": {
+    "w": 844,
+    "h": 390,
+    "center": [
+      422,
+      195
+    ],
+    "color": "rgb(255, 255, 255)",
+    "width": 4,
+    "visible": [
+      "task",
+      "marker",
+      "aim",
+      "notice"
+    ],
+    "surface": "playfield",
+    "render": [
+      1558,
+      720
+    ]
+  },
+  "control": {
+    "key": "whiteout-beyond-v1",
+    "first": 1,
+    "reloaded": 2,
+    "retry": [
+      3,
+      0,
+      -12
+    ],
+    "doors": [
+      {
+        "step": 3,
+        "blocked": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "barrier": false,
+        "y": 0,
+        "lost": 0
+      },
+      {
+        "step": 4,
+        "blocked": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "barrier": false,
+        "y": 0,
+        "lost": 0
+      },
+      {
+        "step": 5,
+        "blocked": [
+          false,
+          true,
+          true,
+          true
+        ],
+        "barrier": true,
+        "y": 2.4,
+        "lost": 0
+      },
+      {
+        "step": 6,
+        "blocked": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "barrier": true,
+        "y": 2.4,
+        "lost": 0
+      },
+      {
+        "step": 9,
+        "blocked": [
+          false,
+          false,
+          false,
+          true
+        ],
+        "barrier": true,
+        "y": 0,
+        "lost": 0
+      },
+      {
+        "step": 13,
+        "blocked": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "barrier": true,
+        "y": 0,
+        "lost": 0
+      },
+      {
+        "step": 18,
+        "blocked": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "barrier": true,
+        "y": 0,
+        "lost": 0
+      },
+      {
+        "step": 19,
+        "blocked": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "barrier": true,
+        "y": 0,
+        "lost": 0
+      }
+    ],
+    "wave": [
+      0,
+      2,
+      0
+    ],
+    "newAndInvalid": "clear",
+    "prompt": "\u2191 / LINK FEED",
+    "swipes": {
+      "zoom": {
+        "stage": 0,
+        "ads": 1,
+        "grenades": 0
+      },
+      "normal": {
+        "stage": 0,
+        "ads": 0,
+        "grenades": 0
+      },
+      "interact": {
+        "stage": 1,
+        "ads": 0,
+        "grenades": 0
+      }
+    }
+  },
+  "opening": {
+    "sill": [
+      0,
+      0,
+      3.31
+    ],
+    "restore": [
+      2,
+      2,
+      100
+    ],
+    "repeat": 1,
+    "wrong": 0,
+    "corrected": 1
+  },
+  "coverage": [
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "video": [
+    {
+      "codec_name": "h264",
+      "width": 960,
+      "height": 540,
+      "duration": "212.416667",
+      "nb_frames": "2549",
+      "side_data_list": [
+        {}
+      ]
+    },
+    {
+      "codec_name": "aac",
+      "duration": "212.416009",
+      "nb_frames": "9150"
+    }
+  ],
+  "timingMethod": "Headless Chrome offline. Continuous yaw cycles in three post-encounter scenes. Real requestAnimationFrame timing with live draws, no capture.",
+  "timings": [
+    {
+      "resolution": [
+        1280,
+        720
+      ],
+      "device": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+      "samples": [
+        {
+          "name": "shore",
+          "frames": 1202,
+          "fps": 60.00249594409084,
+          "p95": 16.799999999999272,
+          "over33": 0,
+          "max": 16.80000000000291
+        },
+        {
+          "name": "generator",
+          "frames": 1201,
+          "fps": 60.00199840127897,
+          "p95": 16.700000000004366,
+          "over33": 0,
+          "max": 16.80000000000291
+        },
+        {
+          "name": "court",
+          "frames": 1201,
+          "fps": 60.00259794762137,
+          "p95": 16.79999999998836,
+          "over33": 0,
+          "max": 16.80000000000291
+        }
+      ]
+    },
+    {
+      "resolution": [
+        1920,
+        1080
+      ],
+      "device": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+      "samples": [
+        {
+          "name": "shore",
+          "frames": 1202,
+          "fps": 60.00249594409085,
+          "p95": 16.700000000000728,
+          "over33": 0,
+          "max": 16.80000000000291
+        },
+        {
+          "name": "generator",
+          "frames": 1202,
+          "fps": 60.00219641983567,
+          "p95": 16.799999999995634,
+          "over33": 0,
+          "max": 16.80000000000291
+        },
+        {
+          "name": "court",
+          "frames": 1201,
+          "fps": 60.00259794762139,
+          "p95": 16.799999999995634,
+          "over33": 0,
+          "max": 16.80000000000291
+        }
+      ]
+    }
+  ],
+  "tests": [
+    "gesture-test 0",
+    "test 0",
+    "collision-test 0",
+    "guide-check 0",
+    "kinetic-test 0",
+    "wreck-test 0",
+    "windup-test 0"
+  ],
+  "limits": [
+    "Scripted offline routes on Standard",
+    "Synthetic pointer campaign with separate wall-clock touch tests",
+    "No physical phone, human balance or artistic sign-off",
+    "Warm post-encounter sweeps only, no continuous 60 fps guarantee",
+    "Cell disposal releases geometry, shared textures and CPU data stay resident",
+    "Kestrel field only, new spaces use local lighting"
+  ]
+}

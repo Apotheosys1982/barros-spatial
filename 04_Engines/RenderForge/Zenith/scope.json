@@ -1,0 +1,1877 @@
+{
+  "order": "RF-SCOPE-007",
+  "continues": [
+    "RF-ART-005",
+    "RF-VIS-004",
+    "RF-GI-003"
+  ],
+  "build": "Aether.html",
+  "inventory": [
+    "sofa.1",
+    "sofa.2",
+    "sofa.3",
+    "sofa.4",
+    "sofa.5",
+    "sofa.6",
+    "sofa.7",
+    "sofa.8",
+    "sofa.9",
+    "chair.1",
+    "chair.2",
+    "chair.3",
+    "chair.4",
+    "chair.5",
+    "chair.6",
+    "chair.7",
+    "chair.8",
+    "chair.9",
+    "table.1",
+    "table.2",
+    "table.3",
+    "table.4",
+    "table.5",
+    "table.6",
+    "table.7",
+    "table.8",
+    "table.9",
+    "hearth.1",
+    "hearth.2",
+    "hearth.3",
+    "hearth.4",
+    "hearth.5",
+    "hearth.6",
+    "hearth.7",
+    "hearth.8",
+    "hearth.9",
+    "shelves.1",
+    "shelves.2",
+    "shelves.3",
+    "shelves.4",
+    "shelves.5",
+    "shelves.6",
+    "shelves.7",
+    "shelves.8",
+    "shelves.9",
+    "pendant.1",
+    "pendant.2",
+    "pendant.3",
+    "pendant.4",
+    "pendant.5",
+    "pendant.6",
+    "pendant.7",
+    "pendant.8",
+    "pendant.9",
+    "telescope.1",
+    "telescope.2",
+    "telescope.3",
+    "telescope.4",
+    "telescope.5",
+    "telescope.6",
+    "telescope.7",
+    "telescope.8",
+    "telescope.9",
+    "console.1",
+    "console.2",
+    "console.3",
+    "console.4",
+    "console.5",
+    "console.6",
+    "console.7",
+    "console.8",
+    "console.9",
+    "glazing.1",
+    "glazing.2",
+    "glazing.3",
+    "glazing.4",
+    "glazing.5",
+    "glazing.6",
+    "glazing.7",
+    "glazing.8",
+    "glazing.9",
+    "wall.1",
+    "wall.2",
+    "wall.3",
+    "wall.4",
+    "wall.5",
+    "wall.6",
+    "wall.7",
+    "wall.8",
+    "wall.9",
+    "system.1",
+    "system.2",
+    "system.3",
+    "system.4",
+    "system.5",
+    "system.6",
+    "system.7",
+    "system.8",
+    "system.9",
+    "system.10",
+    "system.11",
+    "system.12",
+    "system.13",
+    "system.14",
+    "system.15",
+    "system.16",
+    "system.17",
+    "system.18"
+  ],
+  "requirements": [
+    {
+      "RequirementId": "sofa.1",
+      "OriginalInstruction": "Develop three original concept candidates \u2014 Meridian sofa",
+      "AssignedResponsibility": "Meridian",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "art/A.png",
+        "art/B.png",
+        "art/C.png",
+        "art/brief.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "sofa.2",
+      "OriginalInstruction": "Evaluate independently and refine the selected design \u2014 Meridian sofa",
+      "AssignedResponsibility": "Meridian",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "art/refined.png",
+        "art/decision.md",
+        "art/review-1.md",
+        "art/review-2.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "sofa.3",
+      "OriginalInstruction": "Lock reconciled elevations, dimensions and construction details \u2014 Meridian sofa",
+      "AssignedResponsibility": "Meridian",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "art/views.png",
+        "art/details.png",
+        "art/spec.md",
+        "authority.lock.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "sofa.4",
+      "OriginalInstruction": "Reconstruct actual custom geometry and verify mesh \u2014 Meridian sofa",
+      "AssignedResponsibility": "Meridian",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "sofa.js",
+        "mesh.json",
+        "geometry.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "sofa.5",
+      "OriginalInstruction": "Develop and inspect mapped material channels \u2014 Meridian sofa",
+      "AssignedResponsibility": "Meridian",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "detail.jpg",
+        "cloth.js",
+        "material.md",
+        "art/textures.png"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "sofa.6",
+      "OriginalInstruction": "Inspect standalone from multiple angles \u2014 Meridian sofa",
+      "AssignedResponsibility": "Meridian",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "hero.jpg",
+        "alternate.jpg",
+        "detail.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "sofa.7",
+      "OriginalInstruction": "Compare with visual reference and obtain independent review \u2014 Meridian sofa",
+      "AssignedResponsibility": "Meridian",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "match.md",
+        "qa.md",
+        "art/refined.png"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "sofa.8",
+      "OriginalInstruction": "Integrate and verify in the playable environment \u2014 Meridian sofa",
+      "AssignedResponsibility": "Meridian",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "Aether.html",
+        "evidence/stations.json",
+        "evidence/key1.jpg",
+        "evidence/route.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "sofa.9",
+      "OriginalInstruction": "Obtain operator artistic acceptance \u2014 Meridian sofa",
+      "AssignedResponsibility": "Meridian",
+      "ImplementationStatus": "PendingArtisticAcceptance",
+      "VerificationStatus": "PendingArtisticAcceptance",
+      "EvidencePath": [
+        "authority.json",
+        "evidence/key1.jpg",
+        "hero.jpg"
+      ],
+      "OutstandingWork": "Operator decision open for Meridian sofa",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "chair.1",
+      "OriginalInstruction": "Develop three original concept candidates \u2014 Lounge chairs",
+      "AssignedResponsibility": "lounge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "design/lounge/candidates.png",
+        "design/lounge/candidates.prompt.txt"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "chair.2",
+      "OriginalInstruction": "Evaluate independently and refine the selected design \u2014 Lounge chairs",
+      "AssignedResponsibility": "lounge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "design/lounge/refined.png",
+        "design/lounge/selection.md",
+        "design/lounge/review.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "chair.3",
+      "OriginalInstruction": "Lock reconciled elevations, dimensions and construction details \u2014 Lounge chairs",
+      "AssignedResponsibility": "lounge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "design/lounge/refined.png",
+        "design/lounge/spec.md",
+        "chair.lock.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "chair.4",
+      "OriginalInstruction": "Reconstruct actual custom geometry and verify mesh \u2014 Lounge chairs",
+      "AssignedResponsibility": "lounge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "salon.js",
+        "evidence/mesh.json",
+        "standalone.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "chair.5",
+      "OriginalInstruction": "Develop and inspect mapped material channels \u2014 Lounge chairs",
+      "AssignedResponsibility": "lounge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/chair-2.jpg",
+        "evidence/mesh.json",
+        "standalone.md",
+        "design/lounge/hide.png"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "chair.6",
+      "OriginalInstruction": "Inspect standalone from multiple angles \u2014 Lounge chairs",
+      "AssignedResponsibility": "lounge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/chair-0.jpg",
+        "evidence/chair-1.jpg",
+        "evidence/chair-2.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "chair.7",
+      "OriginalInstruction": "Compare with visual reference and obtain independent review \u2014 Lounge chairs",
+      "AssignedResponsibility": "lounge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "standalone.md",
+        "design/lounge/qa.md",
+        "design/lounge/refined.png"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "chair.8",
+      "OriginalInstruction": "Integrate and verify in the playable environment \u2014 Lounge chairs",
+      "AssignedResponsibility": "lounge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "Aether.html",
+        "evidence/stations.json",
+        "evidence/key2.jpg",
+        "evidence/route.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "chair.9",
+      "OriginalInstruction": "Obtain operator artistic acceptance \u2014 Lounge chairs",
+      "AssignedResponsibility": "lounge",
+      "ImplementationStatus": "PendingArtisticAcceptance",
+      "VerificationStatus": "PendingArtisticAcceptance",
+      "EvidencePath": [
+        "chair.json",
+        "evidence/key2.jpg",
+        "evidence/chair-0.jpg"
+      ],
+      "OutstandingWork": "Operator decision open for Lounge chairs",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "table.1",
+      "OriginalInstruction": "Develop three original concept candidates \u2014 Coffee table",
+      "AssignedResponsibility": "lounge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "design/lounge/candidates.png",
+        "design/lounge/candidates.prompt.txt"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "table.2",
+      "OriginalInstruction": "Evaluate independently and refine the selected design \u2014 Coffee table",
+      "AssignedResponsibility": "lounge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "design/lounge/refined.png",
+        "design/lounge/selection.md",
+        "design/lounge/review.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "table.3",
+      "OriginalInstruction": "Lock reconciled elevations, dimensions and construction details \u2014 Coffee table",
+      "AssignedResponsibility": "lounge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "design/lounge/refined.png",
+        "design/lounge/spec.md",
+        "table.lock.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "table.4",
+      "OriginalInstruction": "Reconstruct actual custom geometry and verify mesh \u2014 Coffee table",
+      "AssignedResponsibility": "lounge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "salon.js",
+        "evidence/mesh.json",
+        "standalone.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "table.5",
+      "OriginalInstruction": "Develop and inspect mapped material channels \u2014 Coffee table",
+      "AssignedResponsibility": "lounge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/table-2.jpg",
+        "evidence/mesh.json",
+        "standalone.md",
+        "design/lounge/stone.png"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "table.6",
+      "OriginalInstruction": "Inspect standalone from multiple angles \u2014 Coffee table",
+      "AssignedResponsibility": "lounge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/table-0.jpg",
+        "evidence/table-1.jpg",
+        "evidence/table-2.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "table.7",
+      "OriginalInstruction": "Compare with visual reference and obtain independent review \u2014 Coffee table",
+      "AssignedResponsibility": "lounge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "standalone.md",
+        "design/lounge/qa.md",
+        "design/lounge/refined.png"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "table.8",
+      "OriginalInstruction": "Integrate and verify in the playable environment \u2014 Coffee table",
+      "AssignedResponsibility": "lounge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "Aether.html",
+        "evidence/stations.json",
+        "evidence/key3.jpg",
+        "evidence/route.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "table.9",
+      "OriginalInstruction": "Obtain operator artistic acceptance \u2014 Coffee table",
+      "AssignedResponsibility": "lounge",
+      "ImplementationStatus": "PendingArtisticAcceptance",
+      "VerificationStatus": "PendingArtisticAcceptance",
+      "EvidencePath": [
+        "table.json",
+        "evidence/key3.jpg",
+        "evidence/table-0.jpg"
+      ],
+      "OutstandingWork": "Operator decision open for Coffee table",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "hearth.1",
+      "OriginalInstruction": "Develop three original concept candidates \u2014 Fireplace",
+      "AssignedResponsibility": "library",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "design/library/candidates.png",
+        "design/library/candidates.prompt.txt"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "hearth.2",
+      "OriginalInstruction": "Evaluate independently and refine the selected design \u2014 Fireplace",
+      "AssignedResponsibility": "library",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "design/library/refined.png",
+        "design/library/selection.md",
+        "design/library/review.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "hearth.3",
+      "OriginalInstruction": "Lock reconciled elevations, dimensions and construction details \u2014 Fireplace",
+      "AssignedResponsibility": "library",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "design/library/refined.png",
+        "design/library/spec.md",
+        "hearth.lock.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "hearth.4",
+      "OriginalInstruction": "Reconstruct actual custom geometry and verify mesh \u2014 Fireplace",
+      "AssignedResponsibility": "library",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "library.js",
+        "evidence/mesh.json",
+        "standalone.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "hearth.5",
+      "OriginalInstruction": "Develop and inspect mapped material channels \u2014 Fireplace",
+      "AssignedResponsibility": "library",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/hearth-2.jpg",
+        "evidence/mesh.json",
+        "standalone.md",
+        "design/library/stone.png"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "hearth.6",
+      "OriginalInstruction": "Inspect standalone from multiple angles \u2014 Fireplace",
+      "AssignedResponsibility": "library",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/hearth-0.jpg",
+        "evidence/hearth-1.jpg",
+        "evidence/hearth-2.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "hearth.7",
+      "OriginalInstruction": "Compare with visual reference and obtain independent review \u2014 Fireplace",
+      "AssignedResponsibility": "library",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "standalone.md",
+        "design/library/qa.md",
+        "design/library/refined.png"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "hearth.8",
+      "OriginalInstruction": "Integrate and verify in the playable environment \u2014 Fireplace",
+      "AssignedResponsibility": "library",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "Aether.html",
+        "evidence/stations.json",
+        "evidence/key4.jpg",
+        "evidence/route.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "hearth.9",
+      "OriginalInstruction": "Obtain operator artistic acceptance \u2014 Fireplace",
+      "AssignedResponsibility": "library",
+      "ImplementationStatus": "PendingArtisticAcceptance",
+      "VerificationStatus": "PendingArtisticAcceptance",
+      "EvidencePath": [
+        "hearth.json",
+        "evidence/key4.jpg",
+        "evidence/hearth-0.jpg"
+      ],
+      "OutstandingWork": "Operator decision open for Fireplace",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "shelves.1",
+      "OriginalInstruction": "Develop three original concept candidates \u2014 Bookshelves",
+      "AssignedResponsibility": "library",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "design/library/candidates.png",
+        "design/library/candidates.prompt.txt"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "shelves.2",
+      "OriginalInstruction": "Evaluate independently and refine the selected design \u2014 Bookshelves",
+      "AssignedResponsibility": "library",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "design/library/refined.png",
+        "design/library/selection.md",
+        "design/library/review.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "shelves.3",
+      "OriginalInstruction": "Lock reconciled elevations, dimensions and construction details \u2014 Bookshelves",
+      "AssignedResponsibility": "library",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "design/library/refined.png",
+        "design/library/spec.md",
+        "shelves.lock.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "shelves.4",
+      "OriginalInstruction": "Reconstruct actual custom geometry and verify mesh \u2014 Bookshelves",
+      "AssignedResponsibility": "library",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "library.js",
+        "evidence/mesh.json",
+        "standalone.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "shelves.5",
+      "OriginalInstruction": "Develop and inspect mapped material channels \u2014 Bookshelves",
+      "AssignedResponsibility": "library",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/shelves-2.jpg",
+        "evidence/mesh.json",
+        "standalone.md",
+        "evidence/shelves-maps.png"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "shelves.6",
+      "OriginalInstruction": "Inspect standalone from multiple angles \u2014 Bookshelves",
+      "AssignedResponsibility": "library",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/shelves-0.jpg",
+        "evidence/shelves-1.jpg",
+        "evidence/shelves-2.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "shelves.7",
+      "OriginalInstruction": "Compare with visual reference and obtain independent review \u2014 Bookshelves",
+      "AssignedResponsibility": "library",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "standalone.md",
+        "design/library/qa.md",
+        "design/library/refined.png"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "shelves.8",
+      "OriginalInstruction": "Integrate and verify in the playable environment \u2014 Bookshelves",
+      "AssignedResponsibility": "library",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "Aether.html",
+        "evidence/stations.json",
+        "evidence/key5.jpg",
+        "evidence/route.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "shelves.9",
+      "OriginalInstruction": "Obtain operator artistic acceptance \u2014 Bookshelves",
+      "AssignedResponsibility": "library",
+      "ImplementationStatus": "PendingArtisticAcceptance",
+      "VerificationStatus": "PendingArtisticAcceptance",
+      "EvidencePath": [
+        "shelves.json",
+        "evidence/key5.jpg",
+        "evidence/shelves-0.jpg"
+      ],
+      "OutstandingWork": "Operator decision open for Bookshelves",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "pendant.1",
+      "OriginalInstruction": "Develop three original concept candidates \u2014 Pendant lighting",
+      "AssignedResponsibility": "library",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "design/library/candidates.png",
+        "design/library/candidates.prompt.txt"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "pendant.2",
+      "OriginalInstruction": "Evaluate independently and refine the selected design \u2014 Pendant lighting",
+      "AssignedResponsibility": "library",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "design/library/refined.png",
+        "design/library/selection.md",
+        "design/library/review.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "pendant.3",
+      "OriginalInstruction": "Lock reconciled elevations, dimensions and construction details \u2014 Pendant lighting",
+      "AssignedResponsibility": "library",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "design/library/refined.png",
+        "design/library/spec.md",
+        "pendant.lock.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "pendant.4",
+      "OriginalInstruction": "Reconstruct actual custom geometry and verify mesh \u2014 Pendant lighting",
+      "AssignedResponsibility": "library",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "library.js",
+        "evidence/mesh.json",
+        "standalone.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "pendant.5",
+      "OriginalInstruction": "Develop and inspect mapped material channels \u2014 Pendant lighting",
+      "AssignedResponsibility": "library",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/pendant-2.jpg",
+        "evidence/mesh.json",
+        "standalone.md",
+        "evidence/pendant-maps.png"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "pendant.6",
+      "OriginalInstruction": "Inspect standalone from multiple angles \u2014 Pendant lighting",
+      "AssignedResponsibility": "library",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/pendant-0.jpg",
+        "evidence/pendant-1.jpg",
+        "evidence/pendant-2.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "pendant.7",
+      "OriginalInstruction": "Compare with visual reference and obtain independent review \u2014 Pendant lighting",
+      "AssignedResponsibility": "library",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "standalone.md",
+        "design/library/qa.md",
+        "design/library/refined.png"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "pendant.8",
+      "OriginalInstruction": "Integrate and verify in the playable environment \u2014 Pendant lighting",
+      "AssignedResponsibility": "library",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "Aether.html",
+        "evidence/stations.json",
+        "evidence/key8.jpg",
+        "evidence/route.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "pendant.9",
+      "OriginalInstruction": "Obtain operator artistic acceptance \u2014 Pendant lighting",
+      "AssignedResponsibility": "library",
+      "ImplementationStatus": "PendingArtisticAcceptance",
+      "VerificationStatus": "PendingArtisticAcceptance",
+      "EvidencePath": [
+        "pendant.json",
+        "evidence/key8.jpg",
+        "evidence/pendant-0.jpg"
+      ],
+      "OutstandingWork": "Operator decision open for Pendant lighting",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "telescope.1",
+      "OriginalInstruction": "Develop three original concept candidates \u2014 Telescope",
+      "AssignedResponsibility": "instruments",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "design/instruments/candidates.png",
+        "design/instruments/candidates.txt"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "telescope.2",
+      "OriginalInstruction": "Evaluate independently and refine the selected design \u2014 Telescope",
+      "AssignedResponsibility": "instruments",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "design/instruments/refined.png",
+        "design/instruments/selection.md",
+        "design/instruments/review.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "telescope.3",
+      "OriginalInstruction": "Lock reconciled elevations, dimensions and construction details \u2014 Telescope",
+      "AssignedResponsibility": "instruments",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "design/instruments/refined.png",
+        "design/instruments/spec.md",
+        "telescope.lock.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "telescope.4",
+      "OriginalInstruction": "Reconstruct actual custom geometry and verify mesh \u2014 Telescope",
+      "AssignedResponsibility": "instruments",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "dome.js",
+        "evidence/mesh.json",
+        "standalone.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "telescope.5",
+      "OriginalInstruction": "Develop and inspect mapped material channels \u2014 Telescope",
+      "AssignedResponsibility": "instruments",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/telescope-2.jpg",
+        "evidence/mesh.json",
+        "standalone.md",
+        "evidence/telescope-maps.png"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "telescope.6",
+      "OriginalInstruction": "Inspect standalone from multiple angles \u2014 Telescope",
+      "AssignedResponsibility": "instruments",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/telescope-0.jpg",
+        "evidence/telescope-1.jpg",
+        "evidence/telescope-2.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "telescope.7",
+      "OriginalInstruction": "Compare with visual reference and obtain independent review \u2014 Telescope",
+      "AssignedResponsibility": "instruments",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "standalone.md",
+        "design/instruments/qa.md",
+        "design/instruments/refined.png"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "telescope.8",
+      "OriginalInstruction": "Integrate and verify in the playable environment \u2014 Telescope",
+      "AssignedResponsibility": "instruments",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "Aether.html",
+        "evidence/stations.json",
+        "evidence/key6.jpg",
+        "evidence/route.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "telescope.9",
+      "OriginalInstruction": "Obtain operator artistic acceptance \u2014 Telescope",
+      "AssignedResponsibility": "instruments",
+      "ImplementationStatus": "PendingArtisticAcceptance",
+      "VerificationStatus": "PendingArtisticAcceptance",
+      "EvidencePath": [
+        "telescope.json",
+        "evidence/key6.jpg",
+        "evidence/telescope-0.jpg"
+      ],
+      "OutstandingWork": "Operator decision open for Telescope",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "console.1",
+      "OriginalInstruction": "Develop three original concept candidates \u2014 Observatory console",
+      "AssignedResponsibility": "instruments",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "design/instruments/candidates.png",
+        "design/instruments/candidates.txt"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "console.2",
+      "OriginalInstruction": "Evaluate independently and refine the selected design \u2014 Observatory console",
+      "AssignedResponsibility": "instruments",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "design/instruments/refined.png",
+        "design/instruments/selection.md",
+        "design/instruments/review.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "console.3",
+      "OriginalInstruction": "Lock reconciled elevations, dimensions and construction details \u2014 Observatory console",
+      "AssignedResponsibility": "instruments",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "design/instruments/refined.png",
+        "design/instruments/spec.md",
+        "console.lock.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "console.4",
+      "OriginalInstruction": "Reconstruct actual custom geometry and verify mesh \u2014 Observatory console",
+      "AssignedResponsibility": "instruments",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "dome.js",
+        "evidence/mesh.json",
+        "standalone.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "console.5",
+      "OriginalInstruction": "Develop and inspect mapped material channels \u2014 Observatory console",
+      "AssignedResponsibility": "instruments",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/console-2.jpg",
+        "evidence/mesh.json",
+        "standalone.md",
+        "evidence/console-maps.png"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "console.6",
+      "OriginalInstruction": "Inspect standalone from multiple angles \u2014 Observatory console",
+      "AssignedResponsibility": "instruments",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/console-0.jpg",
+        "evidence/console-1.jpg",
+        "evidence/console-2.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "console.7",
+      "OriginalInstruction": "Compare with visual reference and obtain independent review \u2014 Observatory console",
+      "AssignedResponsibility": "instruments",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "standalone.md",
+        "design/instruments/qa.md",
+        "design/instruments/refined.png"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "console.8",
+      "OriginalInstruction": "Integrate and verify in the playable environment \u2014 Observatory console",
+      "AssignedResponsibility": "instruments",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "Aether.html",
+        "evidence/stations.json",
+        "evidence/key7.jpg",
+        "evidence/route.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "console.9",
+      "OriginalInstruction": "Obtain operator artistic acceptance \u2014 Observatory console",
+      "AssignedResponsibility": "instruments",
+      "ImplementationStatus": "PendingArtisticAcceptance",
+      "VerificationStatus": "PendingArtisticAcceptance",
+      "EvidencePath": [
+        "console.json",
+        "evidence/key7.jpg",
+        "evidence/console-0.jpg"
+      ],
+      "OutstandingWork": "Operator decision open for Observatory console",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "glazing.1",
+      "OriginalInstruction": "Develop three original concept candidates \u2014 Architectural glazing",
+      "AssignedResponsibility": "envelope",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "design/envelope/candidates.png",
+        "design/envelope/candidates.txt"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "glazing.2",
+      "OriginalInstruction": "Evaluate independently and refine the selected design \u2014 Architectural glazing",
+      "AssignedResponsibility": "envelope",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "design/envelope/refined.png",
+        "design/envelope/selection.md",
+        "design/envelope/review.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "glazing.3",
+      "OriginalInstruction": "Lock reconciled elevations, dimensions and construction details \u2014 Architectural glazing",
+      "AssignedResponsibility": "envelope",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "design/envelope/refined.png",
+        "design/envelope/spec.md",
+        "glazing.lock.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "glazing.4",
+      "OriginalInstruction": "Reconstruct actual custom geometry and verify mesh \u2014 Architectural glazing",
+      "AssignedResponsibility": "envelope",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "envelope.js",
+        "evidence/mesh.json",
+        "standalone.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "glazing.5",
+      "OriginalInstruction": "Develop and inspect mapped material channels \u2014 Architectural glazing",
+      "AssignedResponsibility": "envelope",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/glazing-2.jpg",
+        "evidence/mesh.json",
+        "standalone.md",
+        "evidence/glazing-maps.png"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "glazing.6",
+      "OriginalInstruction": "Inspect standalone from multiple angles \u2014 Architectural glazing",
+      "AssignedResponsibility": "envelope",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/glazing-0.jpg",
+        "evidence/glazing-1.jpg",
+        "evidence/glazing-2.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "glazing.7",
+      "OriginalInstruction": "Compare with visual reference and obtain independent review \u2014 Architectural glazing",
+      "AssignedResponsibility": "envelope",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "standalone.md",
+        "design/envelope/qa.md",
+        "design/envelope/refined.png"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "glazing.8",
+      "OriginalInstruction": "Integrate and verify in the playable environment \u2014 Architectural glazing",
+      "AssignedResponsibility": "envelope",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "Aether.html",
+        "evidence/stations.json",
+        "evidence/key9.jpg",
+        "evidence/route.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "glazing.9",
+      "OriginalInstruction": "Obtain operator artistic acceptance \u2014 Architectural glazing",
+      "AssignedResponsibility": "envelope",
+      "ImplementationStatus": "PendingArtisticAcceptance",
+      "VerificationStatus": "PendingArtisticAcceptance",
+      "EvidencePath": [
+        "glazing.json",
+        "evidence/key9.jpg",
+        "evidence/glazing-0.jpg"
+      ],
+      "OutstandingWork": "Operator decision open for Architectural glazing",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "wall.1",
+      "OriginalInstruction": "Develop three original concept candidates \u2014 Interior wall assemblies",
+      "AssignedResponsibility": "envelope",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "design/envelope/candidates.png",
+        "design/envelope/candidates.txt"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "wall.2",
+      "OriginalInstruction": "Evaluate independently and refine the selected design \u2014 Interior wall assemblies",
+      "AssignedResponsibility": "envelope",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "design/envelope/refined.png",
+        "design/envelope/selection.md",
+        "design/envelope/review.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "wall.3",
+      "OriginalInstruction": "Lock reconciled elevations, dimensions and construction details \u2014 Interior wall assemblies",
+      "AssignedResponsibility": "envelope",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "design/envelope/refined.png",
+        "design/envelope/spec.md",
+        "wall.lock.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "wall.4",
+      "OriginalInstruction": "Reconstruct actual custom geometry and verify mesh \u2014 Interior wall assemblies",
+      "AssignedResponsibility": "envelope",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "envelope.js",
+        "evidence/mesh.json",
+        "standalone.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "wall.5",
+      "OriginalInstruction": "Develop and inspect mapped material channels \u2014 Interior wall assemblies",
+      "AssignedResponsibility": "envelope",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/wall-2.jpg",
+        "evidence/mesh.json",
+        "standalone.md",
+        "textures/study.png"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "wall.6",
+      "OriginalInstruction": "Inspect standalone from multiple angles \u2014 Interior wall assemblies",
+      "AssignedResponsibility": "envelope",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/wall-0.jpg",
+        "evidence/wall-1.jpg",
+        "evidence/wall-2.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "wall.7",
+      "OriginalInstruction": "Compare with visual reference and obtain independent review \u2014 Interior wall assemblies",
+      "AssignedResponsibility": "envelope",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "standalone.md",
+        "design/envelope/qa.md",
+        "design/envelope/refined.png"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "wall.8",
+      "OriginalInstruction": "Integrate and verify in the playable environment \u2014 Interior wall assemblies",
+      "AssignedResponsibility": "envelope",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "Aether.html",
+        "evidence/stations.json",
+        "evidence/key0.jpg",
+        "evidence/route.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "wall.9",
+      "OriginalInstruction": "Obtain operator artistic acceptance \u2014 Interior wall assemblies",
+      "AssignedResponsibility": "envelope",
+      "ImplementationStatus": "PendingArtisticAcceptance",
+      "VerificationStatus": "PendingArtisticAcceptance",
+      "EvidencePath": [
+        "wall.json",
+        "evidence/key0.jpg",
+        "evidence/wall-0.jpg"
+      ],
+      "OutstandingWork": "Operator decision open for Interior wall assemblies",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "system.1",
+      "OriginalInstruction": "Production global illumination",
+      "AssignedResponsibility": "coordinator",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "bake.cpp",
+        "export.js",
+        "scene.json",
+        "lighting.f32",
+        "evidence/input.sha",
+        "evidence/rebake.log",
+        "evidence/orders.json",
+        "transport.glsl",
+        "transport.js",
+        "evidence/change.json",
+        "evidence/bounce.png",
+        "evidence/no-bounce.png",
+        "evidence/probes.png"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "system.2",
+      "OriginalInstruction": "Physically based material response",
+      "AssignedResponsibility": "coordinator",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "finish.js",
+        "evidence/mesh.json",
+        "standalone.md",
+        "evidence/stone.jpg",
+        "evidence/chair.jpg",
+        "evidence/fire.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "system.3",
+      "OriginalInstruction": "Texture fidelity",
+      "AssignedResponsibility": "coordinator",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/notes.txt",
+        "evidence/glazing-maps.png",
+        "evidence/console-maps.png",
+        "evidence/telescope-maps.png",
+        "evidence/shelves-maps.png",
+        "evidence/pendant-maps.png",
+        "textures/study.png",
+        "design/lounge/hide.png",
+        "design/lounge/stone.png",
+        "design/library/stone.png"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "system.4",
+      "OriginalInstruction": "Reflection quality",
+      "AssignedResponsibility": "coordinator",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "engine.js",
+        "localReflection.glsl",
+        "evidence/window.jpg",
+        "evidence/reverse.jpg",
+        "evidence/deck.jpg",
+        "evidence/reflections.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "system.5",
+      "OriginalInstruction": "HDR color management",
+      "AssignedResponsibility": "coordinator",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "hdr.js",
+        "evidence/radiance.json",
+        "evidence/offline.png",
+        "reference.js"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "system.6",
+      "OriginalInstruction": "Image clarity",
+      "AssignedResponsibility": "coordinator",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/run.log",
+        "evidence/radiance3840.png",
+        "evidence/change.json",
+        "evidence/radiance.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "system.7",
+      "OriginalInstruction": "Environmental composition",
+      "AssignedResponsibility": "coordinator",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/independent.md",
+        "evidence/old-front.jpg",
+        "evidence/front.jpg",
+        "evidence/east.jpg",
+        "evidence/unlit.jpg",
+        "evidence/shades.jpg",
+        "Review.html",
+        "evidence/review.log"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "system.8",
+      "OriginalInstruction": "Atmosphere and photographic presentation",
+      "AssignedResponsibility": "coordinator",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "hdr.js",
+        "evidence/ridge.jpg",
+        "evidence/old-summit.jpg",
+        "evidence/summit.jpg",
+        "sky.glsl"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "system.9",
+      "OriginalInstruction": "Navigation and machinery interactions",
+      "AssignedResponsibility": "coordinator",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/movement.json",
+        "evidence/stations.json",
+        "evidence/results.json",
+        "evidence/walk.txt",
+        "Walk.mp4"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "system.10",
+      "OriginalInstruction": "Performance measurement",
+      "AssignedResponsibility": "coordinator",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/tour-previous.json",
+        "evidence/tour-current.json",
+        "evidence/meter.json",
+        "REPORT.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "system.11",
+      "OriginalInstruction": "Preserve original playable builds",
+      "AssignedResponsibility": "coordinator",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/preserved.log",
+        "parts.sha"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "system.12",
+      "OriginalInstruction": "Standalone source reproducibility",
+      "AssignedResponsibility": "coordinator",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "compile.js",
+        "evidence/verify.log",
+        "evidence/clean.log",
+        "package-lock.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "system.13",
+      "OriginalInstruction": "Review complete execution scope with CLI",
+      "AssignedResponsibility": "coordinator",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "scope.py",
+        "scope-tests.py",
+        "evidence/scope-tests.log"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "system.14",
+      "OriginalInstruction": "Multi-agent production and independent review",
+      "AssignedResponsibility": "coordinator",
+      "BlockerWhereApplicable": "",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "design/library/qa.md",
+        "design/lounge/qa.md",
+        "design/instruments/qa.md",
+        "design/envelope/qa.md",
+        "evidence/independent.md"
+      ],
+      "OutstandingWork": ""
+    },
+    {
+      "RequirementId": "system.15",
+      "OriginalInstruction": "Universal completion rule and executable deployment",
+      "AssignedResponsibility": "coordinator",
+      "BlockerWhereApplicable": "",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "scope.py",
+        "evidence/rule.txt",
+        "evidence/scope-tests.log"
+      ],
+      "OutstandingWork": ""
+    },
+    {
+      "RequirementId": "system.16",
+      "OriginalInstruction": "Compare offline and interactive output at matched exposure",
+      "AssignedResponsibility": "coordinator",
+      "BlockerWhereApplicable": "",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "reference.js",
+        "evidence/bounce.png",
+        "evidence/offline.png",
+        "evidence/change.json"
+      ],
+      "OutstandingWork": ""
+    },
+    {
+      "RequirementId": "system.17",
+      "OriginalInstruction": "Inspect controlled material and illumination changes",
+      "AssignedResponsibility": "coordinator",
+      "BlockerWhereApplicable": "",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/reflections.json",
+        "evidence/material-on.jpg",
+        "evidence/material-off.jpg",
+        "evidence/no-bounce.png",
+        "evidence/bounce.png"
+      ],
+      "OutstandingWork": ""
+    },
+    {
+      "RequirementId": "system.18",
+      "OriginalInstruction": "Verify latest build, preserve evidence and report limitations",
+      "AssignedResponsibility": "coordinator",
+      "BlockerWhereApplicable": "",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/clean.log",
+        "REPORT.md",
+        "Review.html",
+        "Aether.html"
+      ],
+      "OutstandingWork": ""
+    }
+  ],
+  "pinned": {
+    "Aether.html": "8e10223097cecb56d965e11a5225b4cddfdd0a42349cc08beb1c6e81478efab3",
+    "REPORT.md": "2eece1b38e538089bdc34cf962fde2ce127aea223e9919a1e40061b640226488",
+    "Review.html": "5f3180cdda467d9c9acd877e6cf94e6b4497a02bf12ee6588962d7d613be2136",
+    "Walk.mp4": "e0b0f3f8c81cdad29616a051fe9e7f513ebcc74667a993885b98cf63e789411e",
+    "alternate.jpg": "9ab4f6bea3d840b5eedea212dccb6ba462ec8cf02d6207342d5ea4f527a943c2",
+    "art/A.png": "d30288c546ef42f849684ff492c7ec10cfdcb87c948cd526d6c22b27ba52d154",
+    "art/B.png": "63c9eaaca6265439e39ca01e8638c6b4a8f5344f1594728f400084edfd480850",
+    "art/C.png": "89510ba29c84daf411c3f2d6d8c1a2df94c8cd25e9f0e726d6085682d3d42a35",
+    "art/brief.md": "710c7549a904eff0d1b70924228435f961bc7363eebaaa8a7a103f414806fb2b",
+    "art/decision.md": "5e32589cacd3a498313e1472410927dbfd56868678f6f86e6fe6dd2ed5a78f91",
+    "art/details.png": "f858ad5908db8afc83538bfd60b7a85dcb312d2825dd143c4636995f68933d77",
+    "art/refined.png": "685a415cf705cf2df97e002945ea1789826ade4a688eb71f27190fa1fb6c1c84",
+    "art/review-1.md": "579b87a532b33c8cc0a25462d0bbfbff9d8c67a1449034287c902e42dd318ef2",
+    "art/review-2.md": "b987c3d120148a2ec997de8ce19f9294e1351a786353db7d612b5ff2ee426897",
+    "art/spec.md": "dd00dbeaee628aac1cb32fc1222b10acd42b8cd593d1235fe919e3ef0fcdcb4a",
+    "art/textures.png": "6c319683e72462897ab3a389439489f7dab8812b87eb9e77758bea5f2685d5bb",
+    "art/views.png": "8709d4bbbd32ab2257598b98e32fe41180679cfdce51bec5b3e5dbdef6181a65",
+    "authority.json": "8d59303e4d1c31c0cdf82f7750ec957beaa83f77514945c5a1bb11fbb341cb70",
+    "authority.lock.json": "69df4268407f01e4a33cff548ea6b6ae61a6560d4c27458e5ec40a9d6d1679dd",
+    "bake.cpp": "f94a8f7ad3ae2680502b1ace48465ebed42dcdbf5eac1aa9ddc2e0a28b77b76e",
+    "chair.json": "4772953dbfbdaf5de14e20b76d1fddb4be2e9f0b588227bc0e474e05d1d11757",
+    "chair.lock.json": "1b0f7f5d47b94264e744955feda28a5a090f9081d0ef344d2abd9e9573924072",
+    "cloth.js": "85e22b9f0c5ae862fb20394ca1f6741d47db797ca52dafe2af58fbf4accd5274",
+    "compile.js": "1bbc594ee91a917aa248f0b57c05489f56321ca67563fb437a253f7da668b4db",
+    "console.json": "5d9f22088431ef107ebe4b6d87839f419a51ce3bf82cdeb9f12e6c0d21d83508",
+    "console.lock.json": "8316c3f0870d3ca00df1fa9764a79ad28bb413cbcf76a77c8aa2a58c7dfa5a19",
+    "design/envelope/candidates.png": "9dbf0c47cbfce0b58ac3a8d7ca8e438405f87b789e40c398c17c39556598975f",
+    "design/envelope/candidates.txt": "267a2bc1b8ad0586a80bdf2d97fb75cdcb419d416d3b8c427256b43b41fec792",
+    "design/envelope/qa.md": "a2ffad29112eb2bf139986ea78c2a22370ecebc83ce9f3076d697134960bba11",
+    "design/envelope/refined.png": "15916857ba85096842a9649a3cf6de76a8fece2ca4e2333dc0926c47d12fef28",
+    "design/envelope/review.md": "9f029668c22127b8f9ed4160e1acbe4a034b780a6a668e5fb26d7611d9e558ae",
+    "design/envelope/selection.md": "455d354c43ff960c379a52dfb7bfbfebcb642222aaded40b741d7a2928786f80",
+    "design/envelope/spec.md": "58c813ef7b7f22f3590cd51bcd1b2647dc3786f73d6184d3c4a25bff42e723c7",
+    "design/instruments/candidates.png": "426f80e340bdaf222dd0a33ad0b32abbc393e530844b12add3ee487998daf790",
+    "design/instruments/candidates.txt": "99d3344ca902ff2b665e36a6cab06f0a51fb9330e5361a9e48abb8c625898a79",
+    "design/instruments/qa.md": "5aadd65e453f49ab2f9d8dbd21667af368c845026e746a594c4d1faf0c6496cd",
+    "design/instruments/refined.png": "79f94c3aef7440332f312cd2792b71efac9d714d26adec4ecf98824a152ca949",
+    "design/instruments/review.md": "91d72ed4025533607313078467278f1b839a0ce058ed4705645560b36ec6c0f5",
+    "design/instruments/selection.md": "814e7f7e89c7da426b50558c81d91482e7225901c33af5c644e3e75d86b70129",
+    "design/instruments/spec.md": "f1a3d859241142eeabbb5f372af6ccd1d5dd0ed521f9da7732b91ab28e9712fc",
+    "design/library/candidates.png": "e0508131b983e228b78bb2f824c81c37e31f44fb7be0e8c0aeba766da1ce3d73",
+    "design/library/candidates.prompt.txt": "25d016152b1c0dc5548434163fd20e238e69925a114dc797d3fe939b2d55255b",
+    "design/library/qa.md": "6465d90671f1466e0c301c736db7657add16e8aa0835fc2cb708e313053e3c40",
+    "design/library/refined.png": "df08dd18d7fb11e64630ac15ff3ba562d02b042e37efae6a10a5ada81c1be900",
+    "design/library/review.md": "109781b3e17a58fea41d9132022cbe40a67d194391258288b65897944889b8c8",
+    "design/library/selection.md": "3b8c685f350daef1e60c8420cf1aaff53f22189dd45bf87a059f5ebc9beed33d",
+    "design/library/spec.md": "90aa2e827295bf09d7af59c71cdad7bc9a9daf0d9d87ceef0cb65c828f3c826c",
+    "design/library/stone.png": "1d76111b87467225b0f68558b9c472ddf2963fe704266003499367d177d1bf7e",
+    "design/lounge/candidates.png": "3128186430f6235f43a8abed423c4957cfeec49d47a501f8ad53c3eebd828a54",
+    "design/lounge/candidates.prompt.txt": "c070372296b0069502caa97ba7509a77f5b1384fb8a99007eef7ded656ff6125",
+    "design/lounge/hide.png": "3a261c8eabe2dd4da4b87d18c13998026eafe42ad727b06896daab20980ffb5c",
+    "design/lounge/qa.md": "f714e55bf168c7ff959231486d46c49a5b4f9dca029e3b1201814504f20e2cf3",
+    "design/lounge/refined.png": "fcbbc05bbe6aee715771e2608dc8de9c539cb61b44052e6889ea9c5805753609",
+    "design/lounge/review.md": "7a47e2557efe6357bc8d176fe0f7e4ff7a508131d324d6bcd5af191db5165e15",
+    "design/lounge/selection.md": "e6e4f66c5fdda8d344b9c35c207352ae6687acbe3e2c519feebbc36ef8724a6c",
+    "design/lounge/spec.md": "52578a456d008f11d04fbf38ba54c2fdb9a1e135853b25ffaf9e34b4dd9bec3f",
+    "design/lounge/stone.png": "37cc3364f1a2cdb43b7fb392f52209d4c99221f1b81c18ec2dad040cbfed6678",
+    "detail.jpg": "35bb7d4ba44f5e4fc2aef37d1ec425dcc3ae792fa8c970fe4ae090b7561c3d50",
+    "dome.js": "3d74ebd5887a8d9ea490f41f4265fa46e02ce3171f9c685df65ae51b7f603bb1",
+    "engine.js": "7770d20e66279e822c279cc9fc02780f5c8dc895784f86a2be2e3c28199db321",
+    "envelope.js": "d465095ef25c55435bcbce723ba35dd9e73a2b6631b1aa3dfa92538f6890f2d0",
+    "evidence/bounce.png": "e3be1bc6f62c1f4af359d7fc8319b15d73776e6561347d03b0b27818e8421291",
+    "evidence/chair-0.jpg": "7b25bbba0ca307fef6047b02953f43db542cc0f4dea8b437f67ab953bf7c31fa",
+    "evidence/chair-1.jpg": "8c95175837577a8cf61d4c6d6005fe0137b934dcaa6f26fc7c8ef039d19fb32d",
+    "evidence/chair-2.jpg": "9da494c4bae34a8f641cdb812dc56b781d8bd606d9eca155cdf642674e4d95c6",
+    "evidence/chair.jpg": "80ea70518a3d3957b4ee751b64f39990a03d7a16dfe70877ac4952c96aa68307",
+    "evidence/change.json": "033003f60130e0477d9a0814b403b73f36a9077681fbf2f68b9b50cb6bdd0159",
+    "evidence/clean.log": "5ba069c35165955bfaa8e818fa841eeaafbad27fb3cbd9dff07f08a703a1d4cb",
+    "evidence/console-0.jpg": "4b47c669ec78dbff4bcb716222888045c5e8f0a1ef44b194f902411967becb92",
+    "evidence/console-1.jpg": "dfd9ad24c80b9e5ba7b8a791dc7b7f3bd0c615ebce4e843b21b2dd4e8e02e207",
+    "evidence/console-2.jpg": "f1007a04524f178b40220b66f1e5b21ce0927fd195cfe8d27582236c0d2260f1",
+    "evidence/console-maps.png": "3c16019104b9c771d553e526dc6754e412d9e0937967ef8a82a0ff904a665619",
+    "evidence/deck.jpg": "be93d630d9762b27540c0d0e4cae3f41d407574980e25fe545f733495d218e8f",
+    "evidence/east.jpg": "5c4554a4258789c9a7c849590858597f71086caddb215d9ffa97ca27e066b56c",
+    "evidence/fire.jpg": "64be214cde192cf32cd6ab385b71531d856d22b6c06b2d2e7a5de24b514404ad",
+    "evidence/front.jpg": "3da9c97eca8886b6493a78d8c3f81109960f65f152ef482fb4c10829b6c9bbae",
+    "evidence/glazing-0.jpg": "814c17f521b8b0d8007f7c25843f6fc569c9010d1f4e9fea4c296b59dd288e28",
+    "evidence/glazing-1.jpg": "52d4e775f9669044c37c0d24f583199575a5284da33388f2f7703df5180703e8",
+    "evidence/glazing-2.jpg": "3e3fb45cab54102c3d34245b57fd46bc2b8c8439f991c1af08e17f4ca5519302",
+    "evidence/glazing-maps.png": "abd6e43a90f91acef86dd1727869609f913cee7b27771efb13300864633d5f91",
+    "evidence/hearth-0.jpg": "707d6581f4b70519954dd9e11b124ba847759745e3963e3827712dc5e2b14dd7",
+    "evidence/hearth-1.jpg": "01d505a29361bbb0ca3a587e22e293c6ff699ab77b19b1e6034e0419fb0428b6",
+    "evidence/hearth-2.jpg": "9e7e208dead677cb63e3f343e9a0b0e21952469784d8a17b1334ea4d0566ac39",
+    "evidence/independent.md": "4f8dd5e013acf520fc349c71501d20cf384f94461d8415ae6e3a580259fc1702",
+    "evidence/input.sha": "6f4bbf7ac4654649c1edff8b634c13744307a0bc87ce77345eb86729b0d5029d",
+    "evidence/key0.jpg": "4af540e7adb6deea7aa3ae24420244b91c63ad564929bc4daf145ab1dd1d2648",
+    "evidence/key1.jpg": "eb1a8b2b9884e17f314cfe074c1224aaa5d79a93b61ed98225af7ba6ed8f48e3",
+    "evidence/key2.jpg": "86b2bfec4b3bd1dfd9d9abcbf5311cccfc3a42ecfb0b16f8c9a924cc86446c50",
+    "evidence/key3.jpg": "31c5396a43ce35eda7da280a7e3983021db845f0e70f95903371f98909ee4478",
+    "evidence/key4.jpg": "d947eaf00af771a78e6bbb7fe29e642e7fe6f6e35630959b691c382ae3e9a130",
+    "evidence/key5.jpg": "65b721d9a8d5be09d294e1f7ee3ee278b20328ef4434e4b244e5a11a0c7e68a4",
+    "evidence/key6.jpg": "d202cf49fb4b83153ac19fb0cc21ee5d12a11874d7b4f3c016a8833470657193",
+    "evidence/key7.jpg": "37e80e67758e2fd6cb94199a60b70fe4bc5891ef5a6ec9847655ab298ed7bb77",
+    "evidence/key8.jpg": "d378da28181d68c858850b8d6a64b9a1149f0aa1564d351c238caa1b0959eee7",
+    "evidence/key9.jpg": "a1721aad9b8b5a343b493a6e5348804eb474f3ee13f9685943de208aa74ed506",
+    "evidence/material-off.jpg": "001e31be99c1b9a37b8f228b1f329cc7171900b055d575daa061300520c19453",
+    "evidence/material-on.jpg": "4ab67f89345b5575edf56473d6a1eb500ed9ebb89cb6bbcb68ad07350679a514",
+    "evidence/mesh.json": "48470b07484b60140e2b659355fc0112e98fc9bb5425a0d35bb880ea5be230e7",
+    "evidence/meter.json": "990a971e73f768a2042caf34b3a6506dad34d1afaf5e228e8b72031c29e1f738",
+    "evidence/movement.json": "fa7c9dedb2fbdeadf32fb22a0e9e64af3fd030544d69e98ff0d585ce3b29c6e5",
+    "evidence/no-bounce.png": "31544414d1a29c3d75dc8be0a0c3aed61ec63f6376c5d3fbc5dd18a876fca741",
+    "evidence/notes.txt": "90129f045d7a6c30a22e691e00262c4c4d05637a11cd40b670d9ee5c19311d17",
+    "evidence/offline.png": "acd0b02eeadc27caaf5c8b16147be95ef44f553158ec6d7450a6fed995fd63a1",
+    "evidence/old-front.jpg": "208bfdb5252bdf22d1d0c578458181779ac04ddd42fc899a102f759b7536e3ca",
+    "evidence/old-summit.jpg": "3be2cefc930404dd95c94f99cea14dd8626e6dfaabff9d2fe469a0233db0291c",
+    "evidence/orders.json": "d91a471bb70018082df0111d7246f62ecfc812027ddd328ffe01904e64b3a45d",
+    "evidence/pendant-0.jpg": "fbb10346ff8e911a3fe8e32a5f599d9cb604baefc20ae673eb5f0ae86860fb99",
+    "evidence/pendant-1.jpg": "78e70425a56d286512f1fec8251af2a0a8ae01e1d8165daee44917f762bc8e7c",
+    "evidence/pendant-2.jpg": "37529d74fc7374d1d9d5dda61670894871f4589d49264d5788579dc9dcd68a22",
+    "evidence/pendant-maps.png": "e4282bf457ca93380ce19fba63ceb6db652decc4fdca9a1f969efce8dda6877d",
+    "evidence/preserved.log": "6d2fddc27379c0b7ebb38f2c99f1236015df3617bffe0c07d011347cb8b3affa",
+    "evidence/probes.png": "e19b3b620119b0fac6861f55f930b418f73f7354d35d5998f7f6a1269c728998",
+    "evidence/radiance.json": "d7f46d70371fa091fab1eed80ceccfa9607dea5d4ceec3254b14fbe7dbed6591",
+    "evidence/radiance3840.png": "ced2cfce81d24e0527736346fd1622acfa84a8254c145048fc8cd347836ef5e1",
+    "evidence/rebake.log": "cac9755afd70d144c3b2765b77aa0c9203a2de2e019cd40447ad3adfc48ea4e0",
+    "evidence/reflections.json": "e1eafce1908f77f56d6e4ac49c1ab00f27c88038d61cd00fbb9a14fa7f6a7c15",
+    "evidence/results.json": "a278e8ea2137925c90abcaa2787898288490bcdd734dd4b33acdfcf7b45d99dc",
+    "evidence/reverse.jpg": "ecfe2ed7c137127a2ff312a633b8bef5d76d10e9231aa7c09a3a8ea198b51dda",
+    "evidence/review.log": "3aae5fc58507a857cbd21a54cb18de410cbafce4abe69b2937f804fe2e8db291",
+    "evidence/ridge.jpg": "39466254ad25d6168ba47e5143b91a7dcaca44fa9a3fd5c8978d2feda2f33c9a",
+    "evidence/route.json": "19fe7d8a641bc39d81c43f5da89ae40d92bdf41755a9d144cf9f80faed9a7a58",
+    "evidence/rule.txt": "9458f3aa64fd733929e05ee545c3738a24d1021613727d909f5dc914cf578bd2",
+    "evidence/run.log": "bceccc1c5c02b01c53e6e5d498c1139e0bf481ec19c9561a841815f6d736f9da",
+    "evidence/scope-tests.log": "bb9b091ee13f93f37da903d3c48da79c51db5420c4bb85fdfa7a562655de2ec0",
+    "evidence/shades.jpg": "426cd91530f3dbc6c64480429d2049f423c63383d8677f12a0b816d8cd60c1c0",
+    "evidence/shelves-0.jpg": "0937c28567fd0e6e9d42745f44c2314793af2d303eae068030fb4c6c0dcd6c83",
+    "evidence/shelves-1.jpg": "b27c0623c194b07edf5813f066d42a0bad5a3d19f9cd24367f1704a590e7ad84",
+    "evidence/shelves-2.jpg": "bfc76dd494096383e3000de6ddb5abcd9de4642034e070fde4fabbbfdcb5f45a",
+    "evidence/shelves-maps.png": "ccda5690a976c86d82afa90d4db4632425c7398139b39f0b0300b5bda489a6d6",
+    "evidence/stations.json": "99730cf4c5917512788d502a27f909b9b2272d2f54d7c0f0619497881cfc9ee5",
+    "evidence/stone.jpg": "28ba296fcd937993b7bac34f1dd211b5bc64ec0b1242a2d7a243c71796c94d54",
+    "evidence/summit.jpg": "185bcca3826a8f84d8970e971973097bc94345442b8048855ba647746fcbfe60",
+    "evidence/table-0.jpg": "81c7920fa2fe18f9e9dce173bdb9fec2b3f8bd665560741cd31de04d17fd4f06",
+    "evidence/table-1.jpg": "91b62e65ded75722e3ef691cf3dd4ee84f9f7cc32b302fa2b12b5e45589efa48",
+    "evidence/table-2.jpg": "352de5dd574c8685cde327fc68c2437734092be6fd8cb8aef12dc6fed4ac25f0",
+    "evidence/telescope-0.jpg": "c701d1ba8cd7285008c9571d2de72efad513b23b1d115f864d10d9be24016f5b",
+    "evidence/telescope-1.jpg": "962dbc272ae2c858013cba8a40479810c85c4c6fbcb5fd79786bb506b01f0310",
+    "evidence/telescope-2.jpg": "6904af0590c980836a3c2cbaa27db81d16796fea329280cf436a8da77559ce37",
+    "evidence/telescope-maps.png": "19d34840a4acefed784bdffe61ea1d36e655775af9bb46e445fc0d93165abe68",
+    "evidence/tour-current.json": "19fe7d8a641bc39d81c43f5da89ae40d92bdf41755a9d144cf9f80faed9a7a58",
+    "evidence/tour-previous.json": "468408dd0ab1e775aa22b2acdf7ae7fc82e6c5061d98020a86d9cbd85fafc6bc",
+    "evidence/unlit.jpg": "1416a2ef4dfc3fe71bb59e9069a0edc70cd5f9ee8a21b66e6f0a0d929a606577",
+    "evidence/verify.log": "d8718241e6bfbc95c3b9e2e625168ba62dbeb231fbfda2ea865dd515eae32766",
+    "evidence/walk.txt": "6c8a5d82f51b80fd3d98f26e069e1868991ba494325baeb2e1c1dc5fdf798524",
+    "evidence/wall-0.jpg": "72c0b1077608225f4ed1e2d85276fd6efa911128608d7a34987ceaa5f912eab4",
+    "evidence/wall-1.jpg": "35870bd59da6c31c8dcb4213b7e74f47dbedef85a0ada614739599deffbe8f7f",
+    "evidence/wall-2.jpg": "fcf499e532f9d8debb4f66f998f1427f9df6a92033787007350421a040d39053",
+    "evidence/window.jpg": "8336bca9615de10e9fcc68e658bdb6032837e76815514830d6324a403513903a",
+    "export.js": "c3655af1145241cdec70324f7ae5d7a01fc47e5002bbbd37ef48968d46c004da",
+    "finish.js": "972eecc2260b35d824551e007bf5adad65ea93b354882e5e8b886e24a5816657",
+    "geometry.md": "d8f705b76d0678bc61b07027ce3986e45ad8ac43625687df09286ebb31faa955",
+    "glazing.json": "eba1d4f1b0befe6592f41e33666d43af6cebc697dbecca64dd8e545e33fd807c",
+    "glazing.lock.json": "4f484c82e7821bdac474a848341350281922678bfb6ee57f4606a21c33fbd38d",
+    "hdr.js": "aafca1351ffb3790567994d50e80de30e7e261b141a9dd46bf839e3261c31f50",
+    "hearth.json": "3bda1378f08b0bb8b4c9d36711948b8f2e4371b59072879be646397674208297",
+    "hearth.lock.json": "165657e27eb1947f891850ee0f50dbdf04b75530beee9c32b0c00b6be3e7db15",
+    "hero.jpg": "a1a1ea65ea554082fd7e11851b910a8298ecba46f90d28dcdeab86adc4b720b9",
+    "library.js": "9cab92ef4e3e50a876920238b91c933fb735a6e2044255799b4a7b1febb0c0c5",
+    "lighting.f32": "ad0f0a92c342b529138b8a52dbd7384288cac9fd9c374a29ef8756455b958d9f",
+    "localReflection.glsl": "28a9309e297180b7437da9357f57c71556478f1489047b422a66af8e778b55f0",
+    "match.md": "ac9b6614ad4447d7d320258d933139e42001a7de7d8909864b1882770fe76929",
+    "material.md": "89ab0a815c1369e4a24612cb563b04a491b07d00b20a8cad8cb57d26b7645259",
+    "mesh.json": "5ddac8109d94b350965d372f6ca89102f1394d7eb8dc6b25c4134325eef67a40",
+    "package-lock.json": "e2fef63a29f26abbe745e460bbe0f753d53342ed1888c9352b8468e01d2f2894",
+    "parts.sha": "e6e2095e12932ee559b7faab71d581211cfbdc9970431a20452d3b7e3fa0e65f",
+    "pendant.json": "251e6e1032a3dd0423a5f8e58ac2bdaf2583f7eb48f96af32420e085825e9a36",
+    "pendant.lock.json": "9344348dccb22810d18f6ce0a3093e9476b95490401be89175b88012cb55e8af",
+    "qa.md": "73b6db656c641bb4f7d3d02dc7043c80b204fb3dec0fa3654523e76fcd8eb603",
+    "reference.js": "005ab8c846f68137b453b3db3482b91ccec643ea120bfdead2b0f005fa9866ab",
+    "salon.js": "34a029dd45e1264ad90c0647e4da2a2412956a05d17d94a4752b0819d5bb3249",
+    "scene.json": "e7906eadfeff30b862c1b755d10022458232621eb294d18bad366fbc9cc6f4fa",
+    "scope-tests.py": "da92de38b2429659d54164f1fd1fcd4595a1daef738a857f573406a890cd3785",
+    "scope.py": "e72d5e4bf825d43e1e34763546fb15067373b0d174f6b01e32aa330a535b9f30",
+    "shelves.json": "84ecb07f5e0ecff4553bb69ce27fc9521fcec8fa63c405dca44a2ac630f1ee70",
+    "shelves.lock.json": "6778f0571b35bad1c42d0eaa63c5b9a5a60c4290d09b4b578b435aeb6d69c440",
+    "sky.glsl": "3c92a44a84151451678a72cf26da897c43afd1099970215c4f3ef3f15d37144c",
+    "sofa.js": "f59cf7de6c37db1a8926373f6903325cef820954f4f8cb02a5167efca9aa6809",
+    "standalone.md": "d1438275cdecfb9e09defd456f76ecbcc408f1bfe034d264883554772c63420b",
+    "table.json": "52eb308906597636540c048923f2e36dd9c6b390473745c0e0d3dfebfe0edf49",
+    "table.lock.json": "fd3592df5075e9b9a77fb5b952115f417b1b523751e1b7e8e952f5dedf365fd8",
+    "telescope.json": "013868bd9004c0899cb43616367a942d3c68b35f14c81c6541bc932a98405884",
+    "telescope.lock.json": "5d09b3287d2288d28152953fd9e53a3fe8106413f23ff9fdaf75a07bb2d6d353",
+    "textures/study.png": "7c76d4a9a61ced5d1e82c51fd3c07e0ee43f04f15b9c6400ed0fdcfb2f2d9f5f",
+    "transport.glsl": "d3cf8947971cdea73fd6017095589c1cf0bb5d4fb92db20c51090cfdbc5e669e",
+    "transport.js": "8e3b00765b67393e8287db91a343f524cf6423bbd6476ef6cce3a7fd1605525b",
+    "wall.json": "88244f89696d4dfa43ff5cd21c68f3d6624ed0c54d7599677f2ea1c3c1fc9ee4",
+    "wall.lock.json": "6c46dbe23608a8f1bbb197632d6f8289fbb5e5dde8a24a86a046b16459813997"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "sha256": "860c74ed12328b9a31a1d5b82de36b86185a573f46e78e0542a0d8a03afa673f",
+  "errors": [],
+  "passed": true,
+  "checks": [
+    "live rendering at title",
+    "keyboard input in live game",
+    "menu and resume",
+    "title returns on refresh",
+    "both cats",
+    "Director tour",
+    "mobile layout"
+  ]
+}

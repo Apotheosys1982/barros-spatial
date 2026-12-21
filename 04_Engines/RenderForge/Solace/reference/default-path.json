@@ -1,0 +1,49 @@
+{
+  "build": "c5ea35affacc5b8d8fec6c8cefbfeac56cd64722259a4da1b0da81e57901dbd3",
+  "renderer": "3.9.1",
+  "variant": "scalar_rgb",
+  "threads": 4,
+  "geometry": [
+    [
+      0,
+      "travertine",
+      12
+    ],
+    [
+      1,
+      "tile",
+      10712
+    ],
+    [
+      2,
+      "",
+      792
+    ]
+  ],
+  "omitted": [],
+  "settings": {
+    "shots": [],
+    "spp": 16,
+    "depth": 2,
+    "scale": 1.0,
+    "sun_only": true,
+    "suffix": "default-path",
+    "no_normals": false
+  },
+  "shots": [
+    {
+      "name": "calibration",
+      "seed": 92,
+      "resolution": [
+        640,
+        360
+      ],
+      "elapsed": 2.425,
+      "mean_ref": 121.03728832204857,
+      "mean_rt": 111.23432300520832,
+      "abs_mean_luma_32x18": 10.012074305555554,
+      "peak_rss": 177651712
+    }
+  ],
+  "setup_s": 0.181
+}

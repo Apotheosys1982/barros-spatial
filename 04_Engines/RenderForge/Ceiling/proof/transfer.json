@@ -1,0 +1,333 @@
+{
+  "source": "82cf3cf8f4b94f33207400ab1efcdaf9cef374172c1f17d687b84b984da029b6",
+  "capabilities": {
+    "renderforge.solstice.mesh2": {
+      "Identifier": "renderforge.solstice.mesh2",
+      "Version": "1.0.0",
+      "Purpose": "Encode reusable indexed geometry with exact split attributes",
+      "SourceImplementation": "core/layout.js",
+      "Dependencies": [
+        "package-lock.json",
+        "scenes/solstice.json",
+        "README.md"
+      ],
+      "InputContract": "Float32 buffers, little-endian RF Mesh 1 or 2",
+      "OutputContract": "Meshoptimizer streams, indexed triangles",
+      "ExecutionInstructions": "node tests/mesh.js",
+      "HardwareRequirements": "Tested A18 Pro, 8 GiB, macOS, WebGL2/Chrome. See README for offline toolchain.",
+      "KnownLimitations": "Cyclic triangle rotation allowed. No generalized geometry decimation.",
+      "Verification": {
+        "FunctionalTests": "proof/mesh.json",
+        "ComparativeTests": [
+          "proof/resources.json",
+          "proof/mesh.json",
+          "reference/holdout-results.json"
+        ],
+        "PerformanceEvidence": [
+          "proof/routes.json",
+          "proof/endurance.json"
+        ],
+        "VisualEvidence": "proof/latest/4K-detail.jpg",
+        "ReproductionInstructions": "README.md"
+      },
+      "Reuse": {
+        "ApplicableProductions": "Courtyard-compatible scenes",
+        "ConfigurationParameters": "scenes/schema.json",
+        "IntegrationProcedure": "Compile in a new directory under a new ID. See skill/SKILL.md.",
+        "RequiredAcceptanceChecks": [
+          "offline smoke",
+          "new visual comparison",
+          "off-axis motion",
+          "operator review"
+        ]
+      }
+    },
+    "renderforge.solstice.resident-canopy": {
+      "Identifier": "renderforge.solstice.resident-canopy",
+      "Version": "1.0.0",
+      "Purpose": "Predict and retire optional exterior vegetation",
+      "SourceImplementation": "core/residency.js",
+      "Dependencies": [
+        "package-lock.json",
+        "scenes/solstice.json",
+        "README.md"
+      ],
+      "InputContract": "IR resources, camera, guided route and occluders",
+      "OutputContract": "Scoped draw mask and resource counters",
+      "ExecutionInstructions": "node tests/residence.js",
+      "HardwareRequirements": "Tested A18 Pro, 8 GiB, macOS, WebGL2/Chrome. See README for offline toolchain.",
+      "KnownLimitations": "Only windbreak can be unloaded. Scene-specific opaque walls.",
+      "Verification": {
+        "FunctionalTests": "proof/resources.json",
+        "ComparativeTests": [
+          "proof/resources.json",
+          "proof/mesh.json",
+          "reference/holdout-results.json"
+        ],
+        "PerformanceEvidence": [
+          "proof/routes.json",
+          "proof/endurance.json"
+        ],
+        "VisualEvidence": "proof/latest/garden.jpg",
+        "ReproductionInstructions": "README.md"
+      },
+      "Reuse": {
+        "ApplicableProductions": "Courtyard-compatible scenes",
+        "ConfigurationParameters": "scenes/schema.json",
+        "IntegrationProcedure": "Compile in a new directory under a new ID. See skill/SKILL.md.",
+        "RequiredAcceptanceChecks": [
+          "offline smoke",
+          "new visual comparison",
+          "off-axis motion",
+          "operator review"
+        ]
+      }
+    },
+    "renderforge.solstice.packed-orchard": {
+      "Identifier": "renderforge.solstice.packed-orchard",
+      "Version": "1.0.0",
+      "Purpose": "Select explicit mesh, anisotropic field or hybrid",
+      "SourceImplementation": "gaussian/runtime.js",
+      "Dependencies": [
+        "package-lock.json",
+        "scenes/solstice.json",
+        "README.md"
+      ],
+      "InputContract": "CPU-fused six-view RGB and depth samples, 10-byte cells",
+      "OutputContract": "32 placed trees beyond the walking fence",
+      "ExecutionInstructions": "node gaussian/test.mjs Solstice.html",
+      "HardwareRequirements": "Tested A18 Pro, 8 GiB, macOS, WebGL2/Chrome. See README for offline toolchain.",
+      "KnownLimitations": "Single source crown. Fixed sort sectors. No general-purpose view synthesis.",
+      "Verification": {
+        "FunctionalTests": "gaussian/proof/runtime.json",
+        "ComparativeTests": [
+          "proof/resources.json",
+          "proof/mesh.json",
+          "reference/holdout-results.json"
+        ],
+        "PerformanceEvidence": [
+          "proof/routes.json",
+          "proof/endurance.json"
+        ],
+        "VisualEvidence": "gaussian/inspect.html",
+        "ReproductionInstructions": "README.md"
+      },
+      "Reuse": {
+        "ApplicableProductions": "Courtyard-compatible scenes",
+        "ConfigurationParameters": "scenes/schema.json",
+        "IntegrationProcedure": "Compile in a new directory under a new ID. See skill/SKILL.md.",
+        "RequiredAcceptanceChecks": [
+          "offline smoke",
+          "new visual comparison",
+          "off-axis motion",
+          "operator review"
+        ]
+      }
+    },
+    "renderforge.solstice.wet-room": {
+      "Identifier": "renderforge.solstice.wet-room",
+      "Version": "1.0.0",
+      "Purpose": "Render reflected views for a thin panel and mirror",
+      "SourceImplementation": "core/pane.js",
+      "Dependencies": [
+        "package-lock.json",
+        "scenes/solstice.json",
+        "README.md"
+      ],
+      "InputContract": "Transform, camera, material hooks and wet-room bounds",
+      "OutputContract": "Projected HDR reflection and local fallback",
+      "ExecutionInstructions": "node optics/runtime.mjs Solstice.html",
+      "HardwareRequirements": "Tested A18 Pro, 8 GiB, macOS, WebGL2/Chrome. See README for offline toolchain.",
+      "KnownLimitations": "Axis-aligned geometry, no recursive or refractive transport.",
+      "Verification": {
+        "FunctionalTests": "proof/edge.json",
+        "ComparativeTests": [
+          "proof/resources.json",
+          "proof/mesh.json",
+          "reference/holdout-results.json"
+        ],
+        "PerformanceEvidence": [
+          "proof/routes.json",
+          "proof/endurance.json"
+        ],
+        "VisualEvidence": "optics/Solstice-shower.png",
+        "ReproductionInstructions": "README.md"
+      },
+      "Reuse": {
+        "ApplicableProductions": "Courtyard-compatible scenes",
+        "ConfigurationParameters": "scenes/schema.json",
+        "IntegrationProcedure": "Compile in a new directory under a new ID. See skill/SKILL.md.",
+        "RequiredAcceptanceChecks": [
+          "offline smoke",
+          "new visual comparison",
+          "off-axis motion",
+          "operator review"
+        ]
+      }
+    },
+    "renderforge.solstice.surface-textile": {
+      "Identifier": "renderforge.solstice.surface-textile",
+      "Version": "1.0.0",
+      "Purpose": "Filter calibrated weave and pile while retaining sheen",
+      "SourceImplementation": "materials/look.js",
+      "Dependencies": [
+        "package-lock.json",
+        "scenes/solstice.json",
+        "README.md"
+      ],
+      "InputContract": "Fiber models, master art, metric span",
+      "OutputContract": "Prefiltered height gradients, roughness and surface response",
+      "ExecutionInstructions": "node textile/test.mjs",
+      "HardwareRequirements": "Tested A18 Pro, 8 GiB, macOS, WebGL2/Chrome. See README for offline toolchain.",
+      "KnownLimitations": "Inferred optical detail. Far texture flicker needs further work.",
+      "Verification": {
+        "FunctionalTests": "textile/solstice/report.json",
+        "ComparativeTests": [
+          "proof/resources.json",
+          "proof/mesh.json",
+          "reference/holdout-results.json"
+        ],
+        "PerformanceEvidence": [
+          "proof/routes.json",
+          "proof/endurance.json"
+        ],
+        "VisualEvidence": "textile/solstice/approach.mp4",
+        "ReproductionInstructions": "README.md"
+      },
+      "Reuse": {
+        "ApplicableProductions": "Courtyard-compatible scenes",
+        "ConfigurationParameters": "scenes/schema.json",
+        "IntegrationProcedure": "Compile in a new directory under a new ID. See skill/SKILL.md.",
+        "RequiredAcceptanceChecks": [
+          "offline smoke",
+          "new visual comparison",
+          "off-axis motion",
+          "operator review"
+        ]
+      }
+    },
+    "renderforge.solstice.boundary-probes": {
+      "Identifier": "renderforge.solstice.boundary-probes",
+      "Version": "1.0.0",
+      "Purpose": "Carry texture samples and pane loss into adaptive transport",
+      "SourceImplementation": "core/native.js",
+      "Dependencies": [
+        "package-lock.json",
+        "scenes/solstice.json",
+        "README.md"
+      ],
+      "InputContract": "18 numbers per triangle, two static configurations",
+      "OutputContract": "Six directional lobes per sample and contact validity",
+      "ExecutionInstructions": "node optics/transport.mjs Solstice",
+      "HardwareRequirements": "Tested A18 Pro, 8 GiB, macOS, WebGL2/Chrome. See README for offline toolchain.",
+      "KnownLimitations": "Three unresolved samples per state. Approximate transmission.",
+      "Verification": {
+        "FunctionalTests": "optics/transport.json",
+        "ComparativeTests": [
+          "proof/resources.json",
+          "proof/mesh.json",
+          "reference/holdout-results.json"
+        ],
+        "PerformanceEvidence": [
+          "proof/routes.json",
+          "proof/endurance.json"
+        ],
+        "VisualEvidence": "proof/latest/living.jpg",
+        "ReproductionInstructions": "README.md"
+      },
+      "Reuse": {
+        "ApplicableProductions": "Courtyard-compatible scenes",
+        "ConfigurationParameters": "scenes/schema.json",
+        "IntegrationProcedure": "Compile in a new directory under a new ID. See skill/SKILL.md.",
+        "RequiredAcceptanceChecks": [
+          "offline smoke",
+          "new visual comparison",
+          "off-axis motion",
+          "operator review"
+        ]
+      }
+    },
+    "renderforge.solstice.streamed-zone": {
+      "Identifier": "renderforge.solstice.streamed-zone",
+      "Version": "1.0.0",
+      "Purpose": "Transfer independently encoded local packages",
+      "SourceImplementation": "core/streams.js",
+      "Dependencies": [
+        "package-lock.json",
+        "scenes/solstice.json",
+        "README.md"
+      ],
+      "InputContract": "Standalone inline gzip or three local script resources",
+      "OutputContract": "Sequential CPU decode for all three startup zones",
+      "ExecutionInstructions": "node compile.js --modular",
+      "HardwareRequirements": "Tested A18 Pro, 8 GiB, macOS, WebGL2/Chrome. See README for offline toolchain.",
+      "KnownLimitations": "All core zones still required for startup probes.",
+      "Verification": {
+        "FunctionalTests": "proof/resources.json",
+        "ComparativeTests": [
+          "proof/resources.json",
+          "proof/mesh.json",
+          "reference/holdout-results.json"
+        ],
+        "PerformanceEvidence": [
+          "proof/routes.json",
+          "proof/endurance.json"
+        ],
+        "VisualEvidence": "Review.html",
+        "ReproductionInstructions": "README.md"
+      },
+      "Reuse": {
+        "ApplicableProductions": "Courtyard-compatible scenes",
+        "ConfigurationParameters": "scenes/schema.json",
+        "IntegrationProcedure": "Compile in a new directory under a new ID. See skill/SKILL.md.",
+        "RequiredAcceptanceChecks": [
+          "offline smoke",
+          "new visual comparison",
+          "off-axis motion",
+          "operator review"
+        ]
+      }
+    },
+    "renderforge.solstice.detail-reference": {
+      "Identifier": "renderforge.solstice.detail-reference",
+      "Version": "1.0.0",
+      "Purpose": "Compare repeated independent accumulations and unseen perspectives",
+      "SourceImplementation": "reference/trace.py",
+      "Dependencies": [
+        "package-lock.json",
+        "scenes/solstice.json",
+        "README.md"
+      ],
+      "InputContract": "Canonical scene export and locked cameras",
+      "OutputContract": "Display statistics and linear RGB residuals",
+      "ExecutionInstructions": "python3 reference/suite.py development",
+      "HardwareRequirements": "Tested A18 Pro, 8 GiB, macOS, WebGL2/Chrome. See README for offline toolchain.",
+      "KnownLimitations": "No convergence guarantee. Mesh proxy for radiance field.",
+      "Verification": {
+        "FunctionalTests": "reference/holdout-results.json",
+        "ComparativeTests": [
+          "proof/resources.json",
+          "proof/mesh.json",
+          "reference/holdout-results.json"
+        ],
+        "PerformanceEvidence": [
+          "proof/routes.json",
+          "proof/endurance.json"
+        ],
+        "VisualEvidence": "proof/independent.md",
+        "ReproductionInstructions": "README.md"
+      },
+      "Reuse": {
+        "ApplicableProductions": "Courtyard-compatible scenes",
+        "ConfigurationParameters": "scenes/schema.json",
+        "IntegrationProcedure": "Compile in a new directory under a new ID. See skill/SKILL.md.",
+        "RequiredAcceptanceChecks": [
+          "offline smoke",
+          "new visual comparison",
+          "off-axis motion",
+          "operator review"
+        ]
+      }
+    }
+  }
+}

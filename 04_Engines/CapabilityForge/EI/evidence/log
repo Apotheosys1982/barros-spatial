@@ -1,0 +1,24 @@
+{
+  date: 2026-12-17T22:22:58.384Z,
+  chrome: '159.0.8154.108',
+  bytes: 5345271,
+  bloom: {
+    hits: 21,
+    particles: 29,
+    peak: -19.757417123389224,
+    bloom: true,
+    frames: 175,
+    fps: 60.06006006006006,
+    p95ms: 18.80000001192093
+  },
+  direct: {
+    hits: 42,
+    particles: 43,
+    peak: -19.757417123389224,
+    bloom: false,
+    frames: 336,
+    fps: 59.996000268079214,
+    p95ms: 18.30000001192093
+  },
+  errors: []
+}

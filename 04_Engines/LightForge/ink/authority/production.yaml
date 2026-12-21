@@ -1,0 +1,62 @@
+BARROSSpatial:
+  WorkOrder: LF-AI-003
+  Revision: "1.1"
+  Subject: Salt Hall
+  Authority:
+    Activation: "@@ArcadeInk"
+    Text: macro.txt
+    Source: Operator-supplied macro relayed by coordinating agent
+    ApprovedIllustration: null
+    GeometryReference: ../../scene.json
+    StructuralGenerator: ../../runtime.js
+    CameraReference: ../../qa/Fidelity.png
+    Scope: Rendering transfer only
+    CharacterFields: Inapplicable to unoccupied architecture
+  SourceLocks:
+    Coordinates: RH Y-up metres
+    Seed: 174
+    HallWidthHeightDepth: [14, 7, 30]
+    PoolWidthLength: [8, 20]
+    WaterHeight: -0.11
+    StairCount: 6
+    Preserve: [shell, mass, silhouette, glazing, pool, deck, stairway, columns, navigation]
+    Additions: Removable fixtures only
+    Camera:
+      Eye: [-2, 1.62, 13]
+      YawPitchRadians: [0.16, -0.19]
+      VerticalFocalRatio: 1.54
+      ComparisonPixels: [1120, 700]
+      Projection: Preserve baseline perspective and player controls
+  Composition:
+    Primary: Long pool axis and reflected window rhythm
+    Secondary: Silhouettes of rails and repeated structural bays
+    NegativeSpace: Leave the water surface and deck routes clearly legible
+  Style:
+    BlendPercent:
+      BARROSOriginalInk: 55
+      CapcomStreetFighterMarvelMidwayGraphicLanguage: 45
+    ShapeSurfacePercent: [80, 20]
+    PaletteRoles:
+      navy: silhouette and shadow
+      teal: water and ceramic
+      ivory: plaster and lit deck
+      vermilion: accent and corroded metal
+      gold: window light and glints
+    Contours: Bold tapered outer edges, selective thinner internal joins and distance-sensitive taper
+    Surface: Group chips and stains into economical shapes with sparse material accents
+    Reject: [gradients, pores, airbrush, photo-overpaint, CGI finish, texture clutter, silhouette drift]
+  Lighting:
+    Sun: [1, 0.66, 0.38]
+    Bounce: true
+    ValuesPerMaterial: [2, 4]
+    Shadows: Connected hard cel masses
+    Highlights: Graphic specular shapes and selective rim light
+    Atmosphere: Group shafts into discrete readable shapes
+    Water: Preserve moving planar reflections with restrained glint shapes
+  Controls: [blend, ink, color, shadow, highlight, abstraction]
+  QA:
+    Compare: [matched spawn, deck closeup, stair landing, reverse view, continuous movement]
+    Verify: [geometry identity, perspective, ink stability, silhouette hierarchy, clean color separation, light toggle, water response, collision, offline Chrome]
+    Reject: [triangle wireframe, noisy distant outlines, false seam shadows, blocked routes, camera drift]
+    HumanVisualApproval: pending
+    ApprovedArtworkComparison: outstanding

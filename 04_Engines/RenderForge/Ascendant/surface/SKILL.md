@@ -1,0 +1,10 @@
+---
+name: surface-ink
+description: Apply the authorized BARROS Surface Ink branch to physical 3D projects. Use for @@SurfaceInk activation, commissioning original material scans, compiling PBR channels, and comparing playable renderings against locked concepts.
+---
+Start at 04_Engines/RenderForge/Ascendant. Read surface/authority.md, surface/macro.txt and the active project brief. Keep style unchanged outside explicitly commissioned projects. Use the artistic-authority skill and ./scope from the repository root.
+
+1. Treat 80 surface and 20 graphic as artistic priorities. Choose a structural motif and repeat it sparingly at different scales. Produce three real candidates for each major zone and commission independent critiques. Resolve views and dimensions before modeling. Lock references and record deviations.
+2. Commission orthographic unlit masters separately from illustrated concepts. Use surface/maps/*.txt for prompt examples. Inspect for shadows, borders, seams and orientation. Establish physical repeat spans. For metals separate conductor, oxidation and paint. For cloth separate fiber orientation, folds and weave. Keep albedo in sRGB and normal, AO, roughness, metal and relief linear. Calibrate relief with material-specific evidence. A single photograph does not provide measured channels.
+3. Adapt surface.js and the UVs to the asset. Use prepareInk before finishInk. Inspect node gallery.js contact sheets including grazing reflection, channel extrema and masks. Review real silhouettes in independent studio views. Seal the review package before staging. Create a separate revision for any changed dependency.
+4. Run ./surfaceink '@@SurfaceInk;Activate' to emit YAML 1.2 for this edition. For new projects substitute their own locks, scales and approved sources. Run the project's build and verification, review matched native frames including occluded or rear views, test collisions and moving assemblies, and check the entire ledger. Never present the concept as real-time evidence. Require operator review.

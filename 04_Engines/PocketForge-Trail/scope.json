@@ -1,0 +1,468 @@
+{
+  "order": "PF-TRAIL-003",
+  "continues": "PF-ROAM-002 and PF-PIXELDIORAMA-001 local adventure",
+  "build": "dist/Lanternwood.html",
+  "inventory": [
+    "PF.Trail.01",
+    "PF.Trail.02",
+    "PF.Trail.03",
+    "PF.Trail.04",
+    "PF.Trail.05",
+    "PF.Trail.06",
+    "PF.Trail.07",
+    "PF.Trail.08",
+    "PF.Trail.09",
+    "PF.Trail.10",
+    "PF.Trail.11",
+    "PF.Trail.12",
+    "PF.Trail.13",
+    "PF.Trail.14",
+    "PF.Trail.15",
+    "PF.Trail.16",
+    "PF.Trail.17",
+    "PF.Trail.18",
+    "PF.Trail.19"
+  ],
+  "requirements": [
+    {
+      "RequirementId": "PF.Trail.01",
+      "OriginalInstruction": "Open the full playable map to walking, wading and click travel",
+      "Section": "Roam",
+      "AssignedResponsibility": "Roam",
+      "ImplementationLocation": [
+        "src/traversal.js",
+        "src/scene.js"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/edge.jpg",
+        "evidence/river.jpg",
+        "evidence/paths.json",
+        "evidence/checked.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "PF.Trail.02",
+      "OriginalInstruction": "Jump and climb props, rooftops and trees",
+      "Section": "Roam",
+      "AssignedResponsibility": "Roam",
+      "ImplementationLocation": [
+        "src/traversal.js"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/atop.jpg",
+        "evidence/roof.jpg",
+        "evidence/treetop.jpg",
+        "evidence/roam.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "PF.Trail.03",
+      "OriginalInstruction": "Keep Pip out of solid props including Ribbon Mill crates",
+      "Section": "Collision",
+      "AssignedResponsibility": "Collision",
+      "ImplementationLocation": [
+        "src/traversal.js",
+        "src/game.js"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/blocked.jpg",
+        "evidence/atop.jpg",
+        "evidence/restored.jpg",
+        "evidence/inputs.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "PF.Trail.04",
+      "OriginalInstruction": "Turn foreground obstructions into outlines and restore when clear",
+      "Section": "Visibility",
+      "AssignedResponsibility": "Visibility",
+      "ImplementationLocation": [
+        "src/reveal.js",
+        "src/scene.js"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/canopy.jpg",
+        "evidence/cleared.jpg",
+        "evidence/building.jpg",
+        "evidence/roam.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "PF.Trail.05",
+      "OriginalInstruction": "Resident separation at arrival, on the move and after loading",
+      "Section": "Residents",
+      "AssignedResponsibility": "Residents",
+      "ImplementationLocation": [
+        "src/residents.js",
+        "src/game.js",
+        "src/traversal.js"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/traffic.json",
+        "evidence/trail.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "PF.Trail.06",
+      "OriginalInstruction": "Pip and villagers carry items",
+      "Section": "Equipment",
+      "AssignedResponsibility": "Equipment",
+      "ImplementationLocation": [
+        "src/gear.js",
+        "direction/kit.png"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/village.jpg",
+        "evidence/inside-berry.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "PF.Trail.07",
+      "OriginalInstruction": "Sword sweep and distinct chopping animation",
+      "Section": "Equipment",
+      "AssignedResponsibility": "Equipment",
+      "ImplementationLocation": [
+        "src/gear.js",
+        "src/game.js"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/swipe.jpg",
+        "evidence/chop.jpg",
+        "evidence/continuous.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "PF.Trail.08",
+      "OriginalInstruction": "Shield and timed guard",
+      "Section": "Equipment",
+      "AssignedResponsibility": "Equipment",
+      "ImplementationLocation": [
+        "src/gear.js",
+        "src/game.js"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/guard.jpg",
+        "evidence/continuous.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "PF.Trail.09",
+      "OriginalInstruction": "Bow and arrow and berry slingshot",
+      "Section": "Equipment",
+      "AssignedResponsibility": "Equipment",
+      "ImplementationLocation": [
+        "src/gear.js",
+        "src/game.js"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/sling.jpg",
+        "evidence/bow.jpg",
+        "evidence/lit.jpg",
+        "evidence/trail.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "PF.Trail.10",
+      "OriginalInstruction": "Accessible item inventory and saved equipment",
+      "Section": "Satchel",
+      "AssignedResponsibility": "Satchel",
+      "ImplementationLocation": [
+        "src/kit.js",
+        "src/game.js"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/pack.jpg",
+        "evidence/pack-390.jpg",
+        "evidence/trail.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "PF.Trail.11",
+      "OriginalInstruction": "Two playable training stages",
+      "Section": "World",
+      "AssignedResponsibility": "World",
+      "ImplementationLocation": [
+        "data/world.json",
+        "tools/trails.mjs"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/yard.jpg",
+        "evidence/range.jpg",
+        "evidence/continuous.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "PF.Trail.12",
+      "OriginalInstruction": "Prepare quest mode with tracked objectives and reward",
+      "Section": "Quest",
+      "AssignedResponsibility": "Quest",
+      "ImplementationLocation": [
+        "src/game.js"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/quests.jpg",
+        "evidence/continuous.json",
+        "evidence/trail.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "PF.Trail.13",
+      "OriginalInstruction": "Match objectives, place names, menu, journal and pause to the world",
+      "Section": "Art",
+      "AssignedResponsibility": "Art",
+      "ImplementationLocation": [
+        "src/trail.css",
+        "src/kit.css",
+        "authority.json"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/journal.jpg",
+        "evidence/hud-844.jpg",
+        "evidence/pack-320.jpg",
+        "evidence/art.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "PF.Trail.14",
+      "OriginalInstruction": "Discover hidden items by trimming bushes",
+      "Section": "Gathering",
+      "AssignedResponsibility": "Gathering",
+      "ImplementationLocation": [
+        "src/game.js",
+        "src/art.js",
+        "src/reveal.js"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/continuous.json",
+        "evidence/trail.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "PF.Trail.15",
+      "OriginalInstruction": "Enter two shops to buy, sell and trade",
+      "Section": "Markets",
+      "AssignedResponsibility": "Markets",
+      "ImplementationLocation": [
+        "src/game.js",
+        "src/kit.js",
+        "data/world.json"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/berry.jpg",
+        "evidence/quill.jpg",
+        "evidence/inside-berry.jpg",
+        "evidence/inside-quill.jpg",
+        "evidence/trail.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "PF.Trail.16",
+      "OriginalInstruction": "Retain story, prior saves and offline play",
+      "Section": "Regression",
+      "AssignedResponsibility": "Regression",
+      "ImplementationLocation": [
+        "src/game.js"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/inputs.json",
+        "evidence/regression.json",
+        "evidence/play.json",
+        "evidence/checked.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "PF.Trail.17",
+      "OriginalInstruction": "Touch navigation and inventory",
+      "Section": "Touch",
+      "AssignedResponsibility": "Touch",
+      "ImplementationLocation": [
+        "src/game.js",
+        "src/trail.css"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/trail-touch.json",
+        "evidence/touch-jump.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "PF.Trail.18",
+      "OriginalInstruction": "Update existing launcher, preserve rollback",
+      "Section": "Access",
+      "AssignedResponsibility": "Access",
+      "ImplementationLocation": [
+        "dist/Lanternwood.html"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/launcher.log",
+        "evidence/backup.txt",
+        "evidence/baseline.sha",
+        "evidence/integrity.log"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "PF.Trail.19",
+      "OriginalInstruction": "Operator play review and physical device qualification",
+      "Section": "Review",
+      "AssignedResponsibility": "Review",
+      "ImplementationLocation": [
+        "README.md"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "evidence/trail-touch.json",
+        "evidence/journal.jpg"
+      ],
+      "OutstandingWork": "Operator aesthetic and gameplay review remains open. Touch is emulated. No physical phone was tested.",
+      "BlockerWhereApplicable": ""
+    }
+  ],
+  "pinned": {
+    "dist/Lanternwood.html": "9f2237267a51a2b38d4921c3812a2428c0de4f5d747c34c0fcbc28ce0edeb233",
+    "src/traversal.js": "87ce4740f7114554eb61f9a796077c2ccc506417c559e1217ef8b67bd2ad0b2e",
+    "src/scene.js": "130a063a6e470d4a1d4f3bf992b70e9a6c1a82d3fb4c109a41383b9ae5385a6b",
+    "evidence/edge.jpg": "4a82c5003796d53153d2e195a33d6d36ccf0a4ddd517c8ec6d5acd1e1a5127a5",
+    "evidence/river.jpg": "80d398db51708a51c24302a9d702a862ad1c2b182298d458b604f7a3aaa4e4eb",
+    "evidence/paths.json": "fabc6f9f9570a43894f5fa2c8f76c7edf2e90edd9fab49a1c7ddad4182377961",
+    "evidence/checked.json": "b7b1b49964c510adc65097a92175fb88795bcbce86772381c2842401c78a2621",
+    "evidence/atop.jpg": "149c2340174d491383819498c3cca873ce1546c67ef94da4c1cc10d3e3720490",
+    "evidence/roof.jpg": "589eee0adc585d19e52a1a1be17bb1b4e4bcc48b8c298635ca03ccba01d0f158",
+    "evidence/treetop.jpg": "20365ebc61ab92ff1997bdb6def3b2175bf1cb85c989b92387aad8b10322d389",
+    "evidence/roam.json": "95d3496a2104b79cca307a3994a56783c97d25337e5321a1144d5dc40e622fbb",
+    "src/game.js": "f4cf248176fe4f7926c40b1e75472a07c76db58de2e710309ba547575d8dcce9",
+    "evidence/blocked.jpg": "2a9c4419e25e934f901a74af71952a6dc92f52346a36d54c0f501c7b933d971c",
+    "evidence/restored.jpg": "77834673ac1b0ebe48f46fbf77e701000beee3f9492c7032f0d8da71480ff35f",
+    "evidence/inputs.json": "7c7b0527e1fa1d1713def72f965e408ca499d055f3c31996e6b76c073d821f1f",
+    "src/reveal.js": "cddf525714ead7758d4b198a35d82fc2a1d59cc7c6410e94b83dfc676d9fb3bf",
+    "evidence/canopy.jpg": "c531034fdf15a8791915bc11b67cf9ff6919c847b5d9272573e89273d4f020d3",
+    "evidence/cleared.jpg": "12704bdbbdea41a0fc6a5e44f5d5c736656e3099ce4c2f8879cd7809140d6e7a",
+    "evidence/building.jpg": "f179d11b834cace99a825a891182a27d0e2b1e1cc0525208b01d0d0069150e21",
+    "src/residents.js": "f5ab9cf8bdf65c493b225a4358172d368b34b8cdaac2821127580462f6ae9fca",
+    "evidence/traffic.json": "5429b316d6c708d9f171ba8880a95cbed9484643689bb86b14672c014c815309",
+    "evidence/trail.json": "836830ac712b5bd8a0c1e584a468794ebaa441401643f817402d4dcd68e1598d",
+    "src/gear.js": "14eca9cde682a2f24e43de7ec6e49953bab28a50b876f6f33839b869599b509e",
+    "direction/kit.png": "2f5899326f5aa873ce00be64418d3b1f1c44a09661728056b0f3dc2b3e30ebf8",
+    "evidence/village.jpg": "0cb0046e7a4e655fb570c3e790ae9240e0fb618f1178858bbedc5ebf9876c2b9",
+    "evidence/inside-berry.jpg": "65d8db355093bf2f5cc6a47e934bd9d4a26249cd68116eb160639c1e1310c157",
+    "evidence/swipe.jpg": "fee54b342a5158448f1bd4d7ce08060f81fbafed43651f25f9e060641e6823b8",
+    "evidence/chop.jpg": "42417c03b910d8f55b7cae22f16105cc04aef926e84092084f28d926a2f6e020",
+    "evidence/continuous.json": "6b1d9a3b16cd06f670c91a463d926a6d9d39fbe6563cf1ca8ba77dd362458859",
+    "evidence/guard.jpg": "d8982be51bcab4ae1ef820bd5e7a236874b8cd253d78e53e6468ed302e4b1b17",
+    "evidence/sling.jpg": "f0ce50e784225efba41cdfd20b3fc8a7571084f47e653502ff041573d72244c8",
+    "evidence/bow.jpg": "c1bc678d43bb27bd988c30e3a54e266ebede7f195703493344702d6693aa6b8e",
+    "evidence/lit.jpg": "160e0b9ff5e9a75908fea6dc4296de05b3d0d206762790a772862823765386ba",
+    "src/kit.js": "b4b9f3be8cc273e7dffb6b31f9d2dc331f5b223358e6ec40a6b972fef3c64ff9",
+    "evidence/pack.jpg": "8140469b7f4bf3f42add8c43c98a5184f0e3bbc02d7750e975002ec34e9a1da7",
+    "evidence/pack-390.jpg": "8ec32bba47bafbb634097730bacdb8640d3ee744e4bce55c24ad8124afa08352",
+    "data/world.json": "8845c93d43775a4a3799cec108bd4d89668198af60abbbb4c1751642b3d917c9",
+    "tools/trails.mjs": "7747d6c4a69c93ced512d04a874f2cbb4bd21b032000f9391e4e811f1d37ddf3",
+    "evidence/yard.jpg": "309000a742f260dc65ee44e7a02fbfac3146d034f679eca1fa2aa1af784c4bb3",
+    "evidence/range.jpg": "53667eb8b7e313939d7bfa97a19002b2eea561751d124f992e77698e5fadbfbd",
+    "evidence/quests.jpg": "49ba04ef0cb3058b466eebdf1ae9bdb4d73c6c84748bbd99ac0d309e9988ba78",
+    "src/trail.css": "476a92fddde10f7138ff89d9388e0a08ba094e4a70a52109eb4267564111c4ed",
+    "src/kit.css": "cc3110cbb5128b1d2976715c28ed93cb608af97df897bf405317a1dbcdb7c1d3",
+    "authority.json": "b885942c9716d23c4c45d9adbe1ae2508e9059ea0a5fc69b082d3a62892d0120",
+    "evidence/journal.jpg": "f25cbe15ab8385d65e97d9222219ee23ba880fe3b343811a1a7d19f75e9485da",
+    "evidence/hud-844.jpg": "fbad25c9d4f590e36e4b902a9676b6a634b77c92e2daceba1d2a53f31b572374",
+    "evidence/pack-320.jpg": "0951101e6d6946ba754402e6426f20696bae7d4b85c2ec7a161b4acec466f8f8",
+    "evidence/art.json": "1d25429a4efc90d87bd29328b38057db5009c2f49a9699a7dcdf305d6f8e55cc",
+    "src/art.js": "92b4152e13eb661c290538b0074d18eb97a81fec539fd12ac5c1e1e8181f823c",
+    "evidence/berry.jpg": "ff1d77122679870f5919f1293d675247efe2b8463cee4f3a8dc67c93cd2ca050",
+    "evidence/quill.jpg": "8473e1da703ba0c64c0795bf0e1b7f3401bd5eacf1c38f559bc67faa3bdeeff4",
+    "evidence/inside-quill.jpg": "ced3b18e6f80c5406abc583b85e50566e3f339e67e25f105e7d1ccd96a1fbffa",
+    "evidence/regression.json": "4825fab7dd233329737160e3bf1247dfe6be1ec6a76b596576f9653daee32c80",
+    "evidence/play.json": "2160205b26a60add03c06b407bec2d9d2e45a14a2455f7936568d38276791c4c",
+    "evidence/trail-touch.json": "6751f4df296219980176de4ea5b6223a696032b8aa30b58195e8f1733349123d",
+    "evidence/touch-jump.jpg": "0e357e1c04ce9dcd56714b4f87e58f2a22d01d166ebc464c0ba5103e2eea4d00",
+    "evidence/launcher.log": "0001f0696e341ee9400d8fd4486060e05be94568d19908795e7bf6b6bc281a0d",
+    "evidence/backup.txt": "7b70c1e4fd38d29f3f715304d71b1d2078e8152783384040aa20bc6d61558c8c",
+    "evidence/baseline.sha": "95a870f29fe9fd94cb6f468aaa045625b451dba73394cf9a2f3f1263565e196e",
+    "evidence/integrity.log": "3f2c483264d365a973f943fe30327d833e7605fa689f44a6bbd4211bd63c6f4b",
+    "README.md": "eb60665ee165cb672615f06a9279ed953840922ed143387b53e91dacb723167c",
+    "src/world.js": "a25b0639e3a7bc3cd2cc48f5805b0407ffd2fe761f62c507402315783db3fea6",
+    "src/sprites.js": "7e719435ac9654fd5a5ff4c1d2d88639e01ebcbd7577515f8d0b5b2a02c52b0d",
+    "src/editor.js": "fd46799756cc7b7941acc4d5bdb7432be4a097da20333c096fe5e65f885c5096",
+    "src/audio.js": "4add776b1c842278be32a7b07f8eeab59f4fed3e4fa02aace221e3fee5e4bd64",
+    "src/lab.js": "e4fb1e821276abec1415c017e47c0adaac8cdc46ddc36ca9214314d5b4eb39e3",
+    "src/app.js": "de8550a46c01f80614b92f3458efe359f70f57d3395497b46655bccc658f9aaa",
+    "tools/trail-test.mjs": "ae73d54926e6af327a5fbb7e362fbc38f7c6c82c0fbd847105b0ef025a4d261a",
+    "tools/continuous-trial.mjs": "2938ce7ef05562621c31cd4c3e88eaf7e37bd0683b487547f04afa40457d600c",
+    "tools/trail-touch.mjs": "cf2f0b754babcef85926b91040bbe43bcd7607060bbee76e6220ac8185751b8f",
+    "tools/traffic.mjs": "46f9628a00466ea5fa5dbc5050672326f273038c087c83971b8ee38bcbb7b23f",
+    "tools/roam.mjs": "6fa59849964e3d907c634e13c2fbbebc886e65764559190a4e66dcb025bbc618",
+    "tools/inputs.mjs": "a3348406c66fd5dc62a7d9e5ec8f99f38dbff1b606e92466090446f268911206",
+    "tools/surfaces.mjs": "1f0497a671acc3563bbe6da9fe64b72aa1e8e1a13db77ad346e5e802da5719e1"
+  }
+}

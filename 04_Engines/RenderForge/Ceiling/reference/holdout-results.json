@@ -1,0 +1,82 @@
+[
+  {
+    "id": "blind-A",
+    "cacheHit": false,
+    "key": "1472f5631e68540c5d9d17e44057aceb90d90f87fcc89b5231d31620552bbd7d",
+    "build": "82cf3cf8f4b94f33207400ab1efcdaf9cef374172c1f17d687b84b984da029b6",
+    "path_origin": "82cf3cf8f4b94f33207400ab1efcdaf9cef374172c1f17d687b84b984da029b6",
+    "seconds": 49.66519112500828,
+    "tier": "preview",
+    "geometry": "6558f3ccc280393179f1756c3fd58b39d76942efc01bfe3c688e59f1a6b41d38",
+    "spp": 49,
+    "seed_convergence": {
+      "coarse": true,
+      "fine": false
+    },
+    "linear_delta": 0.06853616237640381,
+    "display_delta": {
+      "coarse": 20.533810763888887,
+      "fine": 27.094574644965277
+    }
+  },
+  {
+    "id": "blind-B",
+    "cacheHit": false,
+    "key": "7986210701df9319734898ebde11006444beee8d37981f1c065c5da0d955914e",
+    "build": "82cf3cf8f4b94f33207400ab1efcdaf9cef374172c1f17d687b84b984da029b6",
+    "path_origin": "82cf3cf8f4b94f33207400ab1efcdaf9cef374172c1f17d687b84b984da029b6",
+    "seconds": 48.19282141700387,
+    "tier": "preview",
+    "geometry": "6558f3ccc280393179f1756c3fd58b39d76942efc01bfe3c688e59f1a6b41d38",
+    "spp": 49,
+    "seed_convergence": {
+      "coarse": true,
+      "fine": false
+    },
+    "linear_delta": 0.03398505225777626,
+    "display_delta": {
+      "coarse": 11.143323611111109,
+      "fine": 18.456736240451388
+    }
+  },
+  {
+    "id": "blind-C",
+    "cacheHit": false,
+    "key": "c08fa6129777bc8ed5d27b50ae8c07bb71dd3985be5df2fda06b07628153f7b1",
+    "build": "82cf3cf8f4b94f33207400ab1efcdaf9cef374172c1f17d687b84b984da029b6",
+    "path_origin": "82cf3cf8f4b94f33207400ab1efcdaf9cef374172c1f17d687b84b984da029b6",
+    "seconds": 48.632086832949426,
+    "tier": "preview",
+    "geometry": "6558f3ccc280393179f1756c3fd58b39d76942efc01bfe3c688e59f1a6b41d38",
+    "spp": 49,
+    "seed_convergence": {
+      "coarse": true,
+      "fine": false
+    },
+    "linear_delta": 0.24072127044200897,
+    "display_delta": {
+      "coarse": 18.44082673611111,
+      "fine": 31.222921373263887
+    }
+  },
+  {
+    "id": "blind-D",
+    "cacheHit": false,
+    "key": "9206f3f6b9fd1153faa704decb1de42f7cda8f00010a0c1636a1c81c3fad01e4",
+    "build": "82cf3cf8f4b94f33207400ab1efcdaf9cef374172c1f17d687b84b984da029b6",
+    "path_origin": "82cf3cf8f4b94f33207400ab1efcdaf9cef374172c1f17d687b84b984da029b6",
+    "seconds": 38.78725516697159,
+    "tier": "preview",
+    "geometry": "6558f3ccc280393179f1756c3fd58b39d76942efc01bfe3c688e59f1a6b41d38",
+    "spp": 49,
+    "seed_convergence": {
+      "coarse": true,
+      "fine": false
+    },
+    "linear_delta": 0.10128939896821976,
+    "display_delta": {
+      "coarse": 15.804252430555554,
+      "fine": 19.308619586805552
+    }
+  }
+]

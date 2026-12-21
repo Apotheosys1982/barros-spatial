@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-20T22:20:03.798666+00:00",
+  "work_order_id": "MF-ALP-019",
+  "operation": "ALPINE 1.2.5 Touch-down jump",
+  "method": "Chrome stacking and touch checks on offline web build and installed desktop resources",
+  "input_references": [
+    "04_Engines/CapabilityForge/MF-ALP-018/README.md"
+  ],
+  "artifacts": [
+    "04_Engines/CapabilityForge/MF-ALP-019/README.md",
+    "04_Engines/CapabilityForge/MF-ALP-019/web/index.html",
+    "04_Engines/CapabilityForge/MF-ALP-019/proof/web.json",
+    "04_Engines/CapabilityForge/MF-ALP-019/proof/app.json",
+    "04_Engines/CapabilityForge/MF-ALP-019/proof/app-views.json",
+    "04_Engines/CapabilityForge/MF-ALP-019/proof/app-clean.jpg",
+    "04_Engines/CapabilityForge/MF-ALP-019/proof/app-chain.jpg",
+    "04_Engines/CapabilityForge/MF-ALP-019/proof/app-pad.json"
+  ],
+  "observed_results": [
+    "Topmost overlay across 22 view checks per target plus nine alternate desktop checks",
+    "Jump preparation on all nine contacts before release. Three linked tricks and independent two-finger steering."
+  ],
+  "errors": [],
+  "corrective_actions": [],
+  "next_authorized_action": "Retain previous build and await operator feedback.",
+  "environment": "macOS Apple Silicon, headless Chrome and Playwright touch emulation",
+  "status": "passed",
+  "work_order_revision": "1.2.5",
+  "checks": [
+    "Static release checks and browser tests only",
+    "No artistic or sustained final-build FPS certification"
+  ]
+}

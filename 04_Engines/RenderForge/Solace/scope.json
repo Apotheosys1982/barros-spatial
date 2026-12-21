@@ -1,0 +1,1177 @@
+{
+  "order": "RF-ARCH-009",
+  "continues": [
+    "RF-SURFACE-008 engineering only"
+  ],
+  "build": "Solace.html",
+  "inventory": [
+    "preservation",
+    "research",
+    "heroConcepts",
+    "critique",
+    "construction",
+    "orthographic",
+    "semanticCompiler",
+    "featureTraceability",
+    "canonicalScene",
+    "canonicalMaterials",
+    "originalMaps",
+    "multiscale",
+    "macro",
+    "meso",
+    "micro",
+    "channelPacking",
+    "opticalResponse",
+    "shaderScale",
+    "exterior",
+    "roof",
+    "foundation",
+    "entrance",
+    "glazing",
+    "deck",
+    "outdoorLighting",
+    "garden",
+    "vegetation",
+    "terrain",
+    "living",
+    "kitchen",
+    "bedroom",
+    "bathroom",
+    "storage",
+    "lighting",
+    "shadows",
+    "indirectLight",
+    "reflections",
+    "HDR",
+    "independentRenderer",
+    "cameraParity",
+    "defectMatrix",
+    "comparisons",
+    "methodChange",
+    "benchmarkLibrary",
+    "externalQualification",
+    "instancing",
+    "batching",
+    "mipmaps",
+    "resources",
+    "profiles",
+    "startup",
+    "swap",
+    "fps720",
+    "fps1080",
+    "native4K",
+    "movement",
+    "collision",
+    "tour",
+    "continuousVideo",
+    "offline",
+    "cleanRebuild",
+    "source",
+    "receipt",
+    "operatorApproval"
+  ],
+  "requirements": [
+    {
+      "RequirementId": "preservation",
+      "OriginalInstruction": "preservation • Retain the prior releases and validate the Aether baseline against its receipt",
+      "AssignedResponsibility": "Coordinator",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/preservation.log",
+        "REPORT.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "research",
+      "OriginalInstruction": "research • Screen residential precedents and qualify only production-relevant tools",
+      "AssignedResponsibility": "Art direction",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "QUALIFICATION.md",
+        "reference/calibration-benchmark.json",
+        "reference/README.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "heroConcepts",
+      "OriginalInstruction": "heroConcepts • Explore three concepts per zone, review independently and seal the selected construction studies",
+      "AssignedResponsibility": "Art direction",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "art/refined.png",
+        "art/rooms/refined.png",
+        "art/garden/refined.png",
+        "house.lock.json",
+        "garden.lock.json",
+        "rooms.lock.json",
+        "proof/peer.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "critique",
+      "OriginalInstruction": "critique • Explore three concepts per zone, review independently and seal the selected construction studies",
+      "AssignedResponsibility": "Art direction",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "art/refined.png",
+        "art/rooms/refined.png",
+        "art/garden/refined.png",
+        "house.lock.json",
+        "garden.lock.json",
+        "rooms.lock.json",
+        "proof/peer.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "construction",
+      "OriginalInstruction": "construction • Explore three concepts per zone, review independently and seal the selected construction studies",
+      "AssignedResponsibility": "Art direction",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "art/refined.png",
+        "art/rooms/refined.png",
+        "art/garden/refined.png",
+        "house.lock.json",
+        "garden.lock.json",
+        "rooms.lock.json",
+        "proof/peer.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "orthographic",
+      "OriginalInstruction": "orthographic • Recover aligned elevations and roof-off plan from actual model",
+      "AssignedResponsibility": "Asset production",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/south.jpg",
+        "proof/east-elevation.jpg",
+        "proof/plan-section.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "semanticCompiler",
+      "OriginalInstruction": "semanticCompiler • Compile referenced metric assemblies, cameras, roles, surface contracts and verify Chrome bindings",
+      "AssignedResponsibility": "Renderer",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "production.py",
+        "contract.json",
+        "compile.js",
+        "compiled.json",
+        "proof/benchmark.json",
+        "reference/snapshot.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "featureTraceability",
+      "OriginalInstruction": "featureTraceability • Compile referenced metric assemblies, cameras, roles, surface contracts and verify Chrome bindings",
+      "AssignedResponsibility": "Renderer",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "production.py",
+        "contract.json",
+        "compile.js",
+        "compiled.json",
+        "proof/benchmark.json",
+        "reference/snapshot.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "canonicalScene",
+      "OriginalInstruction": "canonicalScene • Compile referenced metric assemblies, cameras, roles, surface contracts and verify Chrome bindings",
+      "AssignedResponsibility": "Renderer",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "production.py",
+        "contract.json",
+        "compile.js",
+        "compiled.json",
+        "proof/benchmark.json",
+        "reference/snapshot.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "canonicalMaterials",
+      "OriginalInstruction": "canonicalMaterials • Compile referenced metric assemblies, cameras, roles, surface contracts and verify Chrome bindings",
+      "AssignedResponsibility": "Renderer",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "production.py",
+        "contract.json",
+        "compile.js",
+        "compiled.json",
+        "proof/benchmark.json",
+        "reference/snapshot.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "originalMaps",
+      "OriginalInstruction": "originalMaps • Author metric colour, relief, normal and optical layers with physical construction detail",
+      "AssignedResponsibility": "SurfaceInk",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "maps/recipes.json",
+        "maps/woven.jpg",
+        "maps/oak.jpg",
+        "maps/mineral.jpg",
+        "maps/garden.jpg",
+        "src/materials.js",
+        "proof/4K-detail.jpg",
+        "proof/benchmark.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "multiscale",
+      "OriginalInstruction": "multiscale • Author metric colour, relief, normal and optical layers with physical construction detail",
+      "AssignedResponsibility": "SurfaceInk",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "maps/recipes.json",
+        "maps/woven.jpg",
+        "maps/oak.jpg",
+        "maps/mineral.jpg",
+        "maps/garden.jpg",
+        "src/materials.js",
+        "proof/4K-detail.jpg",
+        "proof/benchmark.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "macro",
+      "OriginalInstruction": "macro • Author metric colour, relief, normal and optical layers with physical construction detail",
+      "AssignedResponsibility": "SurfaceInk",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "maps/recipes.json",
+        "maps/woven.jpg",
+        "maps/oak.jpg",
+        "maps/mineral.jpg",
+        "maps/garden.jpg",
+        "src/materials.js",
+        "proof/4K-detail.jpg",
+        "proof/benchmark.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "meso",
+      "OriginalInstruction": "meso • Author metric colour, relief, normal and optical layers with physical construction detail",
+      "AssignedResponsibility": "SurfaceInk",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "maps/recipes.json",
+        "maps/woven.jpg",
+        "maps/oak.jpg",
+        "maps/mineral.jpg",
+        "maps/garden.jpg",
+        "src/materials.js",
+        "proof/4K-detail.jpg",
+        "proof/benchmark.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "micro",
+      "OriginalInstruction": "micro • Author metric colour, relief, normal and optical layers with physical construction detail",
+      "AssignedResponsibility": "SurfaceInk",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "maps/recipes.json",
+        "maps/woven.jpg",
+        "maps/oak.jpg",
+        "maps/mineral.jpg",
+        "maps/garden.jpg",
+        "src/materials.js",
+        "proof/4K-detail.jpg",
+        "proof/benchmark.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "channelPacking",
+      "OriginalInstruction": "channelPacking • Author metric colour, relief, normal and optical layers with physical construction detail",
+      "AssignedResponsibility": "SurfaceInk",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "maps/recipes.json",
+        "maps/woven.jpg",
+        "maps/oak.jpg",
+        "maps/mineral.jpg",
+        "maps/garden.jpg",
+        "src/materials.js",
+        "proof/4K-detail.jpg",
+        "proof/benchmark.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "opticalResponse",
+      "OriginalInstruction": "opticalResponse • Author metric colour, relief, normal and optical layers with physical construction detail",
+      "AssignedResponsibility": "SurfaceInk",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "maps/recipes.json",
+        "maps/woven.jpg",
+        "maps/oak.jpg",
+        "maps/mineral.jpg",
+        "maps/garden.jpg",
+        "src/materials.js",
+        "proof/4K-detail.jpg",
+        "proof/benchmark.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "shaderScale",
+      "OriginalInstruction": "shaderScale • Author metric colour, relief, normal and optical layers with physical construction detail",
+      "AssignedResponsibility": "SurfaceInk",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "maps/recipes.json",
+        "maps/woven.jpg",
+        "maps/oak.jpg",
+        "maps/mineral.jpg",
+        "maps/garden.jpg",
+        "src/materials.js",
+        "proof/4K-detail.jpg",
+        "proof/benchmark.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "exterior",
+      "OriginalInstruction": "exterior • Build and inspect the shaded residential envelope and terrace",
+      "AssignedResponsibility": "House",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "src/house.js",
+        "art/qa.md",
+        "art/mesh.json",
+        "proof/4K-street.jpg",
+        "proof/rear.jpg",
+        "proof/porch.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "roof",
+      "OriginalInstruction": "roof • Build and inspect the shaded residential envelope and terrace",
+      "AssignedResponsibility": "House",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "src/house.js",
+        "art/qa.md",
+        "art/mesh.json",
+        "proof/4K-street.jpg",
+        "proof/rear.jpg",
+        "proof/porch.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "foundation",
+      "OriginalInstruction": "foundation • Build and inspect the shaded residential envelope and terrace",
+      "AssignedResponsibility": "House",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "src/house.js",
+        "art/qa.md",
+        "art/mesh.json",
+        "proof/4K-street.jpg",
+        "proof/rear.jpg",
+        "proof/porch.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "entrance",
+      "OriginalInstruction": "entrance • Build and inspect the shaded residential envelope and terrace",
+      "AssignedResponsibility": "House",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "src/house.js",
+        "art/qa.md",
+        "art/mesh.json",
+        "proof/4K-street.jpg",
+        "proof/rear.jpg",
+        "proof/porch.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "glazing",
+      "OriginalInstruction": "glazing • Build and inspect the shaded residential envelope and terrace",
+      "AssignedResponsibility": "House",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "src/house.js",
+        "art/qa.md",
+        "art/mesh.json",
+        "proof/4K-street.jpg",
+        "proof/rear.jpg",
+        "proof/porch.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "deck",
+      "OriginalInstruction": "deck • Build and inspect the shaded residential envelope and terrace",
+      "AssignedResponsibility": "House",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "src/house.js",
+        "art/qa.md",
+        "art/mesh.json",
+        "proof/4K-street.jpg",
+        "proof/rear.jpg",
+        "proof/porch.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "outdoorLighting",
+      "OriginalInstruction": "outdoorLighting • Build and inspect the shaded residential envelope and terrace",
+      "AssignedResponsibility": "House",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "src/house.js",
+        "art/qa.md",
+        "art/mesh.json",
+        "proof/4K-street.jpg",
+        "proof/rear.jpg",
+        "proof/porch.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "garden",
+      "OriginalInstruction": "garden • Integrate a bounded California landscape, shaded approach and planted court",
+      "AssignedResponsibility": "Garden",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "src/garden.js",
+        "art/garden/mesh.json",
+        "art/garden/qa.md",
+        "proof/garden.jpg",
+        "proof/east.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "vegetation",
+      "OriginalInstruction": "vegetation • Integrate a bounded California landscape, shaded approach and planted court",
+      "AssignedResponsibility": "Garden",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "src/garden.js",
+        "art/garden/mesh.json",
+        "art/garden/qa.md",
+        "proof/garden.jpg",
+        "proof/east.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "terrain",
+      "OriginalInstruction": "terrain • Integrate a bounded California landscape, shaded approach and planted court",
+      "AssignedResponsibility": "Garden",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "src/garden.js",
+        "art/garden/mesh.json",
+        "art/garden/qa.md",
+        "proof/garden.jpg",
+        "proof/east.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "living",
+      "OriginalInstruction": "living • Build and inspect furnished rooms, cabinetry and circulation",
+      "AssignedResponsibility": "Rooms",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "src/rooms.js",
+        "art/rooms/mesh.json",
+        "art/rooms/qa.md",
+        "proof/4K-living.jpg",
+        "proof/4K-bath.jpg",
+        "proof/4K-bedroom.jpg",
+        "proof/kitchen.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "kitchen",
+      "OriginalInstruction": "kitchen • Build and inspect furnished rooms, cabinetry and circulation",
+      "AssignedResponsibility": "Rooms",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "src/rooms.js",
+        "art/rooms/mesh.json",
+        "art/rooms/qa.md",
+        "proof/4K-living.jpg",
+        "proof/4K-bath.jpg",
+        "proof/4K-bedroom.jpg",
+        "proof/kitchen.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "bedroom",
+      "OriginalInstruction": "bedroom • Build and inspect furnished rooms, cabinetry and circulation",
+      "AssignedResponsibility": "Rooms",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "src/rooms.js",
+        "art/rooms/mesh.json",
+        "art/rooms/qa.md",
+        "proof/4K-living.jpg",
+        "proof/4K-bath.jpg",
+        "proof/4K-bedroom.jpg",
+        "proof/kitchen.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "bathroom",
+      "OriginalInstruction": "bathroom • Build and inspect furnished rooms, cabinetry and circulation",
+      "AssignedResponsibility": "Rooms",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "src/rooms.js",
+        "art/rooms/mesh.json",
+        "art/rooms/qa.md",
+        "proof/4K-living.jpg",
+        "proof/4K-bath.jpg",
+        "proof/4K-bedroom.jpg",
+        "proof/kitchen.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "storage",
+      "OriginalInstruction": "storage • Build and inspect furnished rooms, cabinetry and circulation",
+      "AssignedResponsibility": "Rooms",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "src/rooms.js",
+        "art/rooms/mesh.json",
+        "art/rooms/qa.md",
+        "proof/4K-living.jpg",
+        "proof/4K-bath.jpg",
+        "proof/4K-bedroom.jpg",
+        "proof/kitchen.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "lighting",
+      "OriginalInstruction": "lighting • Bake closed-door volumetric irradiance, sample in linear HDR, inspect direct and bounced results",
+      "AssignedResponsibility": "Rendering",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "bake.cpp",
+        "field.raw",
+        "proof/finalbake.log",
+        "src/lighting.js",
+        "proof/input.sha",
+        "proof/no-bounce.jpg",
+        "proof/living.jpg",
+        "hdr.js"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "shadows",
+      "OriginalInstruction": "shadows • Bake closed-door volumetric irradiance, sample in linear HDR, inspect direct and bounced results",
+      "AssignedResponsibility": "Rendering",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "bake.cpp",
+        "field.raw",
+        "proof/finalbake.log",
+        "src/lighting.js",
+        "proof/input.sha",
+        "proof/no-bounce.jpg",
+        "proof/living.jpg",
+        "hdr.js"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "indirectLight",
+      "OriginalInstruction": "indirectLight • Bake closed-door volumetric irradiance, sample in linear HDR, inspect direct and bounced results",
+      "AssignedResponsibility": "Rendering",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "bake.cpp",
+        "field.raw",
+        "proof/finalbake.log",
+        "src/lighting.js",
+        "proof/input.sha",
+        "proof/no-bounce.jpg",
+        "proof/living.jpg",
+        "hdr.js"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "reflections",
+      "OriginalInstruction": "reflections • Bake closed-door volumetric irradiance, sample in linear HDR, inspect direct and bounced results",
+      "AssignedResponsibility": "Rendering",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "bake.cpp",
+        "field.raw",
+        "proof/finalbake.log",
+        "src/lighting.js",
+        "proof/input.sha",
+        "proof/no-bounce.jpg",
+        "proof/living.jpg",
+        "hdr.js"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "HDR",
+      "OriginalInstruction": "HDR • Bake closed-door volumetric irradiance, sample in linear HDR, inspect direct and bounced results",
+      "AssignedResponsibility": "Rendering",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "bake.cpp",
+        "field.raw",
+        "proof/finalbake.log",
+        "src/lighting.js",
+        "proof/input.sha",
+        "proof/no-bounce.jpg",
+        "proof/living.jpg",
+        "hdr.js"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "independentRenderer",
+      "OriginalInstruction": "independentRenderer • Compare matched independent transport, classify failures, change method and recheck",
+      "AssignedResponsibility": "Reference and peer review",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "reference/README.md",
+        "reference/trace.py",
+        "reference/ref.json",
+        "reference/rechecked.json",
+        "reference/zones.json",
+        "REPORT.md",
+        "proof/peer.md",
+        "Review.html"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "cameraParity",
+      "OriginalInstruction": "cameraParity • Compare matched independent transport, classify failures, change method and recheck",
+      "AssignedResponsibility": "Reference and peer review",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "reference/README.md",
+        "reference/trace.py",
+        "reference/ref.json",
+        "reference/rechecked.json",
+        "reference/zones.json",
+        "REPORT.md",
+        "proof/peer.md",
+        "Review.html"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "defectMatrix",
+      "OriginalInstruction": "defectMatrix • Compare matched independent transport, classify failures, change method and recheck",
+      "AssignedResponsibility": "Reference and peer review",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "reference/README.md",
+        "reference/trace.py",
+        "reference/ref.json",
+        "reference/rechecked.json",
+        "reference/zones.json",
+        "REPORT.md",
+        "proof/peer.md",
+        "Review.html"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "comparisons",
+      "OriginalInstruction": "comparisons • Compare matched independent transport, classify failures, change method and recheck",
+      "AssignedResponsibility": "Reference and peer review",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "reference/README.md",
+        "reference/trace.py",
+        "reference/ref.json",
+        "reference/rechecked.json",
+        "reference/zones.json",
+        "REPORT.md",
+        "proof/peer.md",
+        "Review.html"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "methodChange",
+      "OriginalInstruction": "methodChange • Compare matched independent transport, classify failures, change method and recheck",
+      "AssignedResponsibility": "Reference and peer review",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "reference/README.md",
+        "reference/trace.py",
+        "reference/ref.json",
+        "reference/rechecked.json",
+        "reference/zones.json",
+        "REPORT.md",
+        "proof/peer.md",
+        "Review.html"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "benchmarkLibrary",
+      "OriginalInstruction": "benchmarkLibrary • Screen residential precedents and qualify only production-relevant tools",
+      "AssignedResponsibility": "Art direction",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "QUALIFICATION.md",
+        "reference/calibration-benchmark.json",
+        "reference/README.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "externalQualification",
+      "OriginalInstruction": "externalQualification • Screen residential precedents and qualify only production-relevant tools",
+      "AssignedResponsibility": "Art direction",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "QUALIFICATION.md",
+        "reference/calibration-benchmark.json",
+        "reference/README.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "instancing",
+      "OriginalInstruction": "instancing • Test the interactive routes at native resolution and measure memory, startup and frame-time distribution",
+      "AssignedResponsibility": "BLACKBOX",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "verify.js",
+        "proof/benchmark.json",
+        "proof/visit.json",
+        "REPORT.md",
+        "proof/4K-street.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "batching",
+      "OriginalInstruction": "batching • Test the interactive routes at native resolution and measure memory, startup and frame-time distribution",
+      "AssignedResponsibility": "BLACKBOX",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "verify.js",
+        "proof/benchmark.json",
+        "proof/visit.json",
+        "REPORT.md",
+        "proof/4K-street.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "mipmaps",
+      "OriginalInstruction": "mipmaps • Author metric colour, relief, normal and optical layers with physical construction detail",
+      "AssignedResponsibility": "SurfaceInk",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "maps/recipes.json",
+        "maps/woven.jpg",
+        "maps/oak.jpg",
+        "maps/mineral.jpg",
+        "maps/garden.jpg",
+        "src/materials.js",
+        "proof/4K-detail.jpg",
+        "proof/benchmark.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "resources",
+      "OriginalInstruction": "resources • Test the interactive routes at native resolution and measure memory, startup and frame-time distribution",
+      "AssignedResponsibility": "BLACKBOX",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "verify.js",
+        "proof/benchmark.json",
+        "proof/visit.json",
+        "REPORT.md",
+        "proof/4K-street.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "profiles",
+      "OriginalInstruction": "profiles • Test the interactive routes at native resolution and measure memory, startup and frame-time distribution",
+      "AssignedResponsibility": "BLACKBOX",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "verify.js",
+        "proof/benchmark.json",
+        "proof/visit.json",
+        "REPORT.md",
+        "proof/4K-street.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "startup",
+      "OriginalInstruction": "startup • Test the interactive routes at native resolution and measure memory, startup and frame-time distribution",
+      "AssignedResponsibility": "BLACKBOX",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "verify.js",
+        "proof/benchmark.json",
+        "proof/visit.json",
+        "REPORT.md",
+        "proof/4K-street.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "swap",
+      "OriginalInstruction": "swap • Test the interactive routes at native resolution and measure memory, startup and frame-time distribution",
+      "AssignedResponsibility": "BLACKBOX",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "verify.js",
+        "proof/benchmark.json",
+        "proof/visit.json",
+        "REPORT.md",
+        "proof/4K-street.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "fps720",
+      "OriginalInstruction": "fps720 • Test the interactive routes at native resolution and measure memory, startup and frame-time distribution",
+      "AssignedResponsibility": "BLACKBOX",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "verify.js",
+        "proof/benchmark.json",
+        "proof/visit.json",
+        "REPORT.md",
+        "proof/4K-street.jpg"
+      ],
+      "OutstandingWork": "30 FPS minimum met on sampled route. Preferred sustained 60 FPS not established.",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "fps1080",
+      "OriginalInstruction": "fps1080 • Test the interactive routes at native resolution and measure memory, startup and frame-time distribution",
+      "AssignedResponsibility": "BLACKBOX",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "verify.js",
+        "proof/benchmark.json",
+        "proof/visit.json",
+        "REPORT.md",
+        "proof/4K-street.jpg"
+      ],
+      "OutstandingWork": "30 FPS minimum met on sampled route. Preferred sustained 60 FPS not established.",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "native4K",
+      "OriginalInstruction": "native4K • Test the interactive routes at native resolution and measure memory, startup and frame-time distribution",
+      "AssignedResponsibility": "BLACKBOX",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "verify.js",
+        "proof/benchmark.json",
+        "proof/visit.json",
+        "REPORT.md",
+        "proof/4K-street.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "movement",
+      "OriginalInstruction": "movement • Exercise actual walk controls, all five navigation stops, route clearance and continuous encoded walkthrough",
+      "AssignedResponsibility": "BLACKBOX",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/visit.json",
+        "proof/check.json",
+        "proof/video.json",
+        "proof/film.jpg",
+        "Walk.mp4",
+        "src/tour.js"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "collision",
+      "OriginalInstruction": "collision • Exercise actual walk controls, all five navigation stops, route clearance and continuous encoded walkthrough",
+      "AssignedResponsibility": "BLACKBOX",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/visit.json",
+        "proof/check.json",
+        "proof/video.json",
+        "proof/film.jpg",
+        "Walk.mp4",
+        "src/tour.js"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "tour",
+      "OriginalInstruction": "tour • Exercise actual walk controls, all five navigation stops, route clearance and continuous encoded walkthrough",
+      "AssignedResponsibility": "BLACKBOX",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/visit.json",
+        "proof/check.json",
+        "proof/video.json",
+        "proof/film.jpg",
+        "Walk.mp4",
+        "src/tour.js"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "continuousVideo",
+      "OriginalInstruction": "continuousVideo • Exercise actual walk controls, all five navigation stops, route clearance and continuous encoded walkthrough",
+      "AssignedResponsibility": "BLACKBOX",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/visit.json",
+        "proof/check.json",
+        "proof/video.json",
+        "proof/film.jpg",
+        "Walk.mp4",
+        "src/tour.js"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "offline",
+      "OriginalInstruction": "offline • Test the interactive routes at native resolution and measure memory, startup and frame-time distribution",
+      "AssignedResponsibility": "BLACKBOX",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "verify.js",
+        "proof/benchmark.json",
+        "proof/visit.json",
+        "REPORT.md",
+        "proof/4K-street.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "cleanRebuild",
+      "OriginalInstruction": "cleanRebuild • Package editable sources and reproduce byte-identical distribution offline with populated dependency cache",
+      "AssignedResponsibility": "Build",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "README.md",
+        "package-lock.json",
+        "clean.sh",
+        "proof/clean.log",
+        "source-manifest.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "source",
+      "OriginalInstruction": "source • Package editable sources and reproduce byte-identical distribution offline with populated dependency cache",
+      "AssignedResponsibility": "Build",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "README.md",
+        "package-lock.json",
+        "clean.sh",
+        "proof/clean.log",
+        "source-manifest.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "receipt",
+      "OriginalInstruction": "receipt • Record checks and remaining limits in the project",
+      "AssignedResponsibility": "Coordinator",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/receipt.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "operatorApproval",
+      "OriginalInstruction": "operatorApproval • Separate artistic decision and external release authority from technical review",
+      "AssignedResponsibility": "John",
+      "ImplementationStatus": "PendingArtisticAcceptance",
+      "VerificationStatus": "PendingArtisticAcceptance",
+      "EvidencePath": [
+        "Review.html",
+        "proof/peer.md"
+      ],
+      "OutstandingWork": "No operator sign-off or commercial certification",
+      "BlockerWhereApplicable": ""
+    }
+  ],
+  "pinned": {
+    "Solace.html": "b211997d52c97d2f625c701279436d9b2b15205483ce6cf67bdbfddd9b4121d2",
+    "Walk.mp4": "430ccb63d417749411f2476860f16a224d0131a4f46cec2cb81bbe580271e82e",
+    "field.raw": "8aef9ba870b3de39065c4ddc4a3cfe281d79fd2d6306f22b7db89f4cb3360a73",
+    "compiled.json": "85e674a9845fe2f2da811c990bb0080cc56039e5b7c7faf3c08a09c3d060ecc6",
+    "proof/benchmark.json": "f06acdea5af5925f862293cf16073a25736237191c01613772419549a2b86b6e",
+    "Review.html": "ecbd135d5f4c95d43e550f24242c39f0df22e8c5f42600d6792d6ae2fabb7bd4"
+  }
+}

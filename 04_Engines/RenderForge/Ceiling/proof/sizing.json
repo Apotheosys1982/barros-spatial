@@ -1,0 +1,47 @@
+{
+  "build": "82cf3cf8f4b94f33207400ab1efcdaf9cef374172c1f17d687b84b984da029b6",
+  "bytes": {
+    "native": 35135316,
+    "local": 35135201,
+    "compact": 14859004
+  },
+  "baseline": 44513314,
+  "sourceArchive": 57025699,
+  "sourceBytes": 59056755,
+  "modularZip": 24989108,
+  "geometry": {
+    "bytesBefore": 11781979,
+    "bytesAfter": 7393222,
+    "decodedBefore": 20631596,
+    "decodedAfter": 13749372
+  },
+  "streamedGzip": 3161427,
+  "GIFields": 3041280,
+  "conservativeVisibleMeshBytesExcludingCanopyAndPortal": [
+    3171492,
+    13440556
+  ],
+  "plantBuffers": {
+    "off": 0,
+    "mesh": 1643484,
+    "gaussian": 495950,
+    "hybrid": 1044314
+  },
+  "heapAfterStartup": 261814247,
+  "heapAfter4K": 198334097,
+  "geometryArrayEstimate": 15837194,
+  "mapRGBA8WithMipsEstimate": 119727120,
+  "targets": {
+    "mirror": 9437184,
+    "showerColorDepth": 1228800,
+    "shadowDepth32": 67108864,
+    "cubeBaseColor": 12582912,
+    "nativeHDR": {
+      "1280": 55296000,
+      "1920": 124416000,
+      "2560": 221184000,
+      "3840": 497664000
+    }
+  },
+  "notes": "Array estimates include shared/interleaved aliases. Targets assume 4-byte depth and the HDR estimate includes resolve and MSAA color plus depth. These overlap in lifetimes and are not a measurement of unique unified memory or a sum of vendor allocations. Excludes PMREM, driver overhead, compositor, binaries and auxiliary scratch."
+}

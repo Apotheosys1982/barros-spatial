@@ -1,0 +1,23 @@
+{
+  "before": {
+    "output": "82cf3cf8f4b94f33207400ab1efcdaf9cef374172c1f17d687b84b984da029b6",
+    "miss": [],
+    "seconds": 0.31674149999999995
+  },
+  "mutation": "New metadata before IEND. Identical decoded color. Encoded PNG and manifest differ. Re-export identical lighting inputs so GI can be reused.",
+  "changed": {
+    "output": "284832206f5941051ed42fcdc265057499ed27871c1e0552e33e5451f30e1048",
+    "miss": [
+      "diffuse-boucle",
+      "export-closed",
+      "export-open",
+      "distribution"
+    ],
+    "seconds": 1.875348542
+  },
+  "restored": {
+    "output": "82cf3cf8f4b94f33207400ab1efcdaf9cef374172c1f17d687b84b984da029b6",
+    "miss": [],
+    "seconds": 0.402391209
+  }
+}

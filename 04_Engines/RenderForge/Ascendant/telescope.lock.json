@@ -1,0 +1,129 @@
+[
+  {
+    "gate": 1,
+    "asset": "Zenith-telescope-01",
+    "decision": {
+      "status": "pass",
+      "brief": "design/instruments/candidates.txt",
+      "refinement": "design/instruments/refined.png",
+      "decision": "design/instruments/selection.md"
+    },
+    "files": {
+      "brief": "99d3344ca902ff2b665e36a6cab06f0a51fb9330e5361a9e48abb8c625898a79",
+      "refinement": "79f94c3aef7440332f312cd2792b71efac9d714d26adec4ecf98824a152ca949",
+      "decision": "814e7f7e89c7da426b50558c81d91482e7225901c33af5c644e3e75d86b70129",
+      "candidate/A": "426f80e340bdaf222dd0a33ad0b32abbc393e530844b12add3ee487998daf790",
+      "candidate/B": "426f80e340bdaf222dd0a33ad0b32abbc393e530844b12add3ee487998daf790",
+      "candidate/C": "426f80e340bdaf222dd0a33ad0b32abbc393e530844b12add3ee487998daf790"
+    },
+    "parent": null,
+    "candidates": {
+      "A": [
+        "design/instruments/candidates.png",
+        "row 1 col A"
+      ],
+      "B": [
+        "design/instruments/candidates.png",
+        "row 1 col B"
+      ],
+      "C": [
+        "design/instruments/candidates.png",
+        "row 1 col C"
+      ]
+    },
+    "selected": "A",
+    "reviews": {
+      "peer": "design/instruments/review.md",
+      "coordinator": "design/instruments/selection.md"
+    },
+    "reviewHashes": {
+      "peer": "91d72ed4025533607313078467278f1b839a0ce058ed4705645560b36ec6c0f5",
+      "coordinator": "814e7f7e89c7da426b50558c81d91482e7225901c33af5c644e3e75d86b70129"
+    },
+    "corrections": [],
+    "sha256": "43a61b2e19fc00ce206fe666c1325694c5de327414cf633cf908e6d8afad04f3"
+  },
+  {
+    "gate": 2,
+    "asset": "Zenith-telescope-01",
+    "decision": {
+      "status": "pass",
+      "front": "design/instruments/refined.png",
+      "side": "design/instruments/refined.png",
+      "threeQuarter": "design/instruments/refined.png",
+      "closeup": "design/instruments/refined.png",
+      "construction": "design/instruments/refined.png",
+      "specification": "design/instruments/spec.md"
+    },
+    "files": {
+      "front": "79f94c3aef7440332f312cd2792b71efac9d714d26adec4ecf98824a152ca949",
+      "side": "79f94c3aef7440332f312cd2792b71efac9d714d26adec4ecf98824a152ca949",
+      "threeQuarter": "79f94c3aef7440332f312cd2792b71efac9d714d26adec4ecf98824a152ca949",
+      "closeup": "79f94c3aef7440332f312cd2792b71efac9d714d26adec4ecf98824a152ca949",
+      "construction": "79f94c3aef7440332f312cd2792b71efac9d714d26adec4ecf98824a152ca949",
+      "specification": "f1a3d859241142eeabbb5f372af6ccd1d5dd0ed521f9da7732b91ab28e9712fc"
+    },
+    "parent": "43a61b2e19fc00ce206fe666c1325694c5de327414cf633cf908e6d8afad04f3",
+    "corrections": [],
+    "sha256": "c692fc4098ab1324fc72b72ccdc892965c2172332a2eb136ba9cb7c7acdf0576"
+  },
+  {
+    "gate": 3,
+    "asset": "Zenith-telescope-01",
+    "decision": {
+      "status": "pass",
+      "model": "dome.js",
+      "meshCheck": "evidence/mesh.json",
+      "comparison": "standalone.md"
+    },
+    "files": {
+      "model": "3d74ebd5887a8d9ea490f41f4265fa46e02ce3171f9c685df65ae51b7f603bb1",
+      "meshCheck": "48470b07484b60140e2b659355fc0112e98fc9bb5425a0d35bb880ea5be230e7",
+      "comparison": "d1438275cdecfb9e09defd456f76ecbcc408f1bfe034d264883554772c63420b"
+    },
+    "parent": "c692fc4098ab1324fc72b72ccdc892965c2172332a2eb136ba9cb7c7acdf0576",
+    "corrections": [],
+    "sha256": "f644613aaeced17d492e1c8e2e2aac7cd297eba3448a4009b5870d73ab52ca8c"
+  },
+  {
+    "gate": 4,
+    "asset": "Zenith-telescope-01",
+    "decision": {
+      "status": "pass",
+      "texture": "textures/study.png",
+      "channels": "evidence/mesh.json",
+      "detailRender": "evidence/telescope-2.jpg",
+      "assessment": "standalone.md"
+    },
+    "files": {
+      "texture": "7c76d4a9a61ced5d1e82c51fd3c07e0ee43f04f15b9c6400ed0fdcfb2f2d9f5f",
+      "channels": "48470b07484b60140e2b659355fc0112e98fc9bb5425a0d35bb880ea5be230e7",
+      "detailRender": "6904af0590c980836a3c2cbaa27db81d16796fea329280cf436a8da77559ce37",
+      "assessment": "d1438275cdecfb9e09defd456f76ecbcc408f1bfe034d264883554772c63420b"
+    },
+    "parent": "f644613aaeced17d492e1c8e2e2aac7cd297eba3448a4009b5870d73ab52ca8c",
+    "corrections": [],
+    "sha256": "68bd9c4f2a11c515afaf120be3608952d2d40ebd35d9920b2afee37275995903"
+  },
+  {
+    "gate": 5,
+    "asset": "Zenith-telescope-01",
+    "decision": {
+      "status": "pass",
+      "hero": "evidence/telescope-0.jpg",
+      "alternate": "evidence/telescope-1.jpg",
+      "comparison": "standalone.md",
+      "qa": "design/instruments/qa.md",
+      "qaReviewer": "seating"
+    },
+    "files": {
+      "hero": "c701d1ba8cd7285008c9571d2de72efad513b23b1d115f864d10d9be24016f5b",
+      "alternate": "962dbc272ae2c858013cba8a40479810c85c4c6fbcb5fd79786bb506b01f0310",
+      "comparison": "d1438275cdecfb9e09defd456f76ecbcc408f1bfe034d264883554772c63420b",
+      "qa": "5aadd65e453f49ab2f9d8dbd21667af368c845026e746a594c4d1faf0c6496cd"
+    },
+    "parent": "68bd9c4f2a11c515afaf120be3608952d2d40ebd35d9920b2afee37275995903",
+    "corrections": [],
+    "sha256": "713d1b9cb52e412bf078462c9a617c0d89641ee9a0a302aa076ad7d5b49307c2"
+  }
+]

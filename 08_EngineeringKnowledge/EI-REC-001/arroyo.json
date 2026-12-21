@@ -1,0 +1,26 @@
+{
+  "project": "arroyo",
+  "status": "passed",
+  "checked_at": "2026-12-21T01:48:11.513313+00:00",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "node": "v22.22.3",
+  "npm": "10.9.8",
+  "lock_sha256": "23eca3e33fbb4b4495e9f6966191720e2f4cce3c1c8668bcf974112b89df4ce2",
+  "input_manifest": "84f1ca0995df5592c55e75facafe3a7f8df994d04c269710fff42026fde955f9",
+  "offline_install": true,
+  "used_saved_lighting": true,
+  "checks": "Tour clearance, mirrors, material bindings, probes, GL errors, desktop and web editions",
+  "matched_outputs": {
+    "Arroyo.html": "54756b9e689b28a7fdfc2f622cc29db99bd9bdbd3f9f33f2120799b62654d8b8",
+    "Arroyo-compact.html": "4bf40cf79ce623fcff5b538f28a06626c9d601795fd01b37ffd07b2537fece42",
+    "public/index.html": "1457818acbadb29452cf6363978580fabf2d4a52d75d8f061c03a4ca76e0c74c"
+  },
+  "elapsed_seconds": 14.51,
+  "max_child_rss_native_units": 530317312,
+  "limit": "Peak is the largest child reported by getrusage, bytes on macOS. No visual approval, external deployment or sustained performance test.",
+  "source_commit": "852d5de4185f347c00057c23616e0eafebc33655",
+  "method": "Git archive into a fresh directory, isolated npm cache, build, project checks, SHA-256 comparison",
+  "reference": "Preserved local product",
+  "artistic_approval": "not assessed",
+  "history": null
+}

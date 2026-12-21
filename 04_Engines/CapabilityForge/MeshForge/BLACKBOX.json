@@ -1,0 +1,228 @@
+{
+  "order": "MeshForgeLocalDeployment V0.1",
+  "production": "ALPINE",
+  "primary": "SF3D code installed. Gated checkpoint HTTP 401. 8 GiB fit unknown.",
+  "fallback": "TripoSR offline CPU inference passed",
+  "inference": {
+    "rearInitial": {
+      "seconds": 20.22,
+      "peakResidentBytes": 2291744768,
+      "lowFreePct": 34,
+      "swapSamples": [
+        "636.31M",
+        "636.31M",
+        "636.31M",
+        "636.31M",
+        "737.81M",
+        "737.81M",
+        "737.81M",
+        "737.81M",
+        "737.81M",
+        "737.81M",
+        "737.81M"
+      ]
+    },
+    "rear": {
+      "seconds": 18.97,
+      "peakResidentBytes": 2336456704,
+      "lowFreePct": 42,
+      "swapSamples": [
+        "737.81M",
+        "737.81M",
+        "737.81M",
+        "780.44M",
+        "780.44M",
+        "780.44M",
+        "780.44M",
+        "780.44M",
+        "780.44M",
+        "780.44M"
+      ],
+      "triangles": 17984,
+      "bytes": 1320148
+    },
+    "front": {
+      "seconds": 17.75,
+      "peakResidentBytes": 2363392000,
+      "lowFreePct": 37,
+      "swapSamples": [
+        "780.44M",
+        "780.44M",
+        "780.44M",
+        "784.19M",
+        "813.25M",
+        "813.25M",
+        "813.25M",
+        "813.25M",
+        "813.25M",
+        "813.25M"
+      ],
+      "triangles": 18540,
+      "bytes": 1326904
+    }
+  },
+  "rawRearRepeatIdentical": true,
+  "asset": {
+    "sha256": "e3778683fa810171445010df6ef22b084964fbd2d4a6d45cf2f99f4eb19245b5",
+    "vertices": 12491,
+    "polygons": 16472,
+    "materials": [
+      "Supernova • reference transfer"
+    ],
+    "textures": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "rig": "MotionTargets",
+    "bones": 24,
+    "fps": 30.0,
+    "start": 1,
+    "end": 481,
+    "framesMovingOver1cm": 479,
+    "finite": true,
+    "unchanged": true
+  },
+  "skin": {
+    "vertices": 22310,
+    "badNormals": 0,
+    "weightError": 3.934837877750397e-08,
+    "bindError": 2.078544967618154e-07,
+    "markerError": 1.3911790101122449e-15,
+    "triangles": 28596,
+    "bones": 24,
+    "primitives": 12,
+    "surfaceBounds": [
+      -0.0014759749712162304,
+      0.0020000000949949026
+    ]
+  },
+  "comparisonChecks": 9,
+  "movementChecks": 18,
+  "automatedGateScore": 10,
+  "mcp": "Codex registration enabled. SDK tested read-only live Blender inspections. No arbitrary code tool.",
+  "browser": "159.0.8154.108",
+  "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+  "hardware": "Apple A18 Pro",
+  "os": "26.5.2",
+  "memoryBytes": 8589934592,
+  "benchmark": {
+    "count": 42245,
+    "seconds": 901.0473000002561,
+    "fps": 46.88433115552091,
+    "interval": {
+      "mean": 21.329087465978365,
+      "p50": 16.700000000000728,
+      "p95": 33.40000000000873,
+      "p99": 33.40000000002328,
+      "max": 50,
+      "over50": 0
+    },
+    "logic": {
+      "mean": 0.06529293409648457,
+      "p50": 0.09999996423721313,
+      "p95": 0.19999998807907104,
+      "p99": 0.20000004768371582,
+      "max": 0.8999999761581421,
+      "over50": 0
+    },
+    "updateAndSubmit": {
+      "mean": 1.596065806622956,
+      "p50": 1.600000023841858,
+      "p95": 2.100000023841858,
+      "p99": 2.5,
+      "max": 6.900000035762787,
+      "over50": 0
+    }
+  },
+  "meetsPreferredP95": false,
+  "control": [
+    {
+      "label": "blank",
+      "start": "2026-12-19T20:01:59.743Z",
+      "power": [
+        " lowpowermode         1"
+      ],
+      "sha256": null,
+      "frames": 1801,
+      "ms": 30015.5,
+      "fps": 60.002332128400326,
+      "p50": 16.699999999999818,
+      "p95": 16.799999999999272,
+      "p99": 16.80000000000109,
+      "over50": 0
+    },
+    {
+      "label": "baseline",
+      "start": "2026-12-19T20:02:33.220Z",
+      "power": [
+        " lowpowermode         1"
+      ],
+      "sha256": "a6fb1d2e856a760c7b5f258baf0560020d54ac826dce8e3a62f42ec5c1e15584",
+      "frames": 1801,
+      "ms": 30015.499999999996,
+      "fps": 60.00233212840033,
+      "p50": 16.69999999999891,
+      "p95": 16.700000000004366,
+      "p99": 16.80000000000109,
+      "over50": 0,
+      "active": true
+    },
+    {
+      "label": "trial",
+      "start": "2026-12-19T20:03:05.747Z",
+      "power": [
+        " lowpowermode         1"
+      ],
+      "sha256": "8f7f42da5575b5557f21188feab3c56ef259bf6fd2d1d4b44017a96ce63346a8",
+      "frames": 1801,
+      "ms": 30015.5,
+      "fps": 60.002332128400326,
+      "p50": 16.699999999999818,
+      "p95": 16.700000000000728,
+      "p99": 16.80000000000109,
+      "over50": 0,
+      "active": true
+    },
+    {
+      "label": "blank-end",
+      "start": "2026-12-19T20:03:35.896Z",
+      "power": [
+        " lowpowermode         1"
+      ],
+      "sha256": null,
+      "frames": 1801,
+      "ms": 30015.4,
+      "fps": 60.00253203355611,
+      "p50": 16.69999999999891,
+      "p95": 16.799999999999272,
+      "p99": 16.80000000000109,
+      "over50": 0
+    }
+  ],
+  "recordedInputMs": {
+    "samples": 61,
+    "logicP95": 18,
+    "drawP95": 18.19999998807907
+  },
+  "physicalMobile": "untested",
+  "visual": "Rejected for production. Test only.",
+  "independentReview": "pending",
+  "operatorAcceptance": "pending",
+  "promotion": false,
+  "files": {
+    "Supernova.html": "78c5fa44a8d10a28f001de4abd7d7d66924333ab1302c2dc8914f41187be0e43",
+    "trial/ALPINE.html": "8f7f42da5575b5557f21188feab3c56ef259bf6fd2d1d4b44017a96ce63346a8",
+    "trial/control/Supernova.glb": "b025522904aefae0962fb9bfc208d868eeb561b0d847493023352a4f2b9a274f",
+    "trial/control/Supernova.blend": "e3778683fa810171445010df6ef22b084964fbd2d4a6d45cf2f99f4eb19245b5",
+    "trial/proof/Movement.mp4": "fac678abb4f0530803b0f9154aab0bc7551770c197e7ccc28b57f964523d8ff7",
+    "trial/proof/run-1280-901.json": "0aa6087b4a5bbf68ad0efef61c9076f65d6a971cc2114efc4a52af7ec211b71e",
+    "proof/cadence.json": "6d67e67a9d2ebdd70b212b89393f0d668d24a047984da892f4854af37e87ec8a",
+    "front.png": "e3e1ed5fa56a19a1244a61a551ba0f3b3304da505f534381003d1028cec88500",
+    "rear.png": "4aabc402a058d1e45c8ad038eb7878dfc77dac9492e6a9f2e6379926c8c73f4c",
+    "results/rear/Supernova.glb": "fe0d0c14b68b12e520e672be63df9f1a2f74e183b8bf6d3e18524c176b804d1b",
+    "results/front/Supernova.glb": "fe5465ad29c71e095fffaeaa5063cc8d895541d36cbca4aee08ede456bcd4cce",
+    "results/paired/Supernova.glb": "fee411eda91498c288dc41e4331286f1a0201c6a8b6cd91abec73225360a4d9b"
+  }
+}

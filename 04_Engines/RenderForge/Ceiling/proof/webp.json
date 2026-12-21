@@ -1,0 +1,68 @@
+{
+  "maps/oak.png": {
+    "seconds": 0.8277469580061734,
+    "source": "d906aeea7861a857ace865acdf171da6192c8b8635dc058324748aab48264879",
+    "output": "6cf2c1f122213b7d805e7dc7136249a59a47283151473fa16061077ac04371a3",
+    "encoder": "1.5.0",
+    "bytes": 2824426,
+    "encoded": 608092,
+    "psnr": 42.323028564453125,
+    "mae": 1.4552210569381714,
+    "peak": 21.0
+  },
+  "maps/garden.png": {
+    "seconds": 0.33345775003544986,
+    "source": "a7bf7ab6194fcbb71b1c239892e6fa12a0154c6447de0d34a2305511495cae4b",
+    "output": "ead82319b60fabbcce596ceab96380caee6adc11fe5a8388637a6f15043744b2",
+    "encoder": "1.5.0",
+    "bytes": 4471970,
+    "encoded": 1047352,
+    "psnr": 38.75320816040039,
+    "mae": 2.15104341506958,
+    "peak": 24.0
+  },
+  "maps/woven.png": {
+    "seconds": 0.31172349996631965,
+    "source": "812b07f735587ed6f0a4d2b6d24760c7530a72eb0cd6ae6a95d3a0d9c240c366",
+    "output": "a864c2e2a34cd5bc9a4ebc7e0ebd6bdb3280d4ff7a19c38aecc18e23d4dff64a",
+    "encoder": "1.5.0",
+    "bytes": 3392637,
+    "encoded": 820698,
+    "psnr": 38.82575988769531,
+    "mae": 2.1426446437835693,
+    "peak": 25.0
+  },
+  "maps/mineral.png": {
+    "seconds": 0.35344420903129503,
+    "source": "ce87b23e6f68d0bc46634d80af8617fd4ef8c2a8e47e92a3ee58b2be8cc73462",
+    "output": "459f1e7ee192395cdd8878e4395a9c4823d3a182bb6444c0afb4c2a4e51348dd",
+    "encoder": "1.5.0",
+    "bytes": 2770990,
+    "encoded": 541352,
+    "psnr": 42.51920700073242,
+    "mae": 1.3826723098754883,
+    "peak": 30.0
+  },
+  "materials/oak.png": {
+    "seconds": 0.2673483749968,
+    "source": "322d2fea82fdc77dc33e53ee85f2293899ac1e17046e08fdf1b0b969a32b9b96",
+    "output": "b19b48ba15c37a974626cb817462bb76b3cd272898942aa7f54575acc961df97",
+    "encoder": "1.5.0",
+    "bytes": 2659839,
+    "encoded": 569872,
+    "psnr": 42.747528076171875,
+    "mae": 1.424329161643982,
+    "peak": 12.0
+  },
+  "materials/boucle.png": {
+    "seconds": 0.2958848750567995,
+    "source": "320cd90014a78632d8bfe56e6231543f19d3c83ff485c601ee28256414c4e288",
+    "output": "abe78dad7ed561d03e3056919c48f33e5c387dfed54ae628aded1262466a7af1",
+    "encoder": "1.5.0",
+    "bytes": 3466912,
+    "encoded": 792172,
+    "psnr": 41.99705123901367,
+    "mae": 1.5371192693710327,
+    "peak": 15.0
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "archiveCount": 2532,
+  "baseline": "6b281161aa169bc0906066a1",
+  "previousFiles": 8,
+  "backup": "/Users/johnbarros/Library/Application Support/BARROS/ALPINE-frozen-MF-ALP-012/ALPINE.app",
+  "release": {
+    "THREE-LICENSE.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+    "_headers": "2ade9b54ebb44c086487f9a3a83b3d4725f07e76f13f415835a778755f1cc165",
+    "alpine-6a511b8451ab.js": "6a511b8451ab5e444d50acb8b806e0471cd57c097a8073106daf6876b5ff09da",
+    "alpine-card.jpg": "947f14733d9c8f2c9a7953e2e1216369e4afda2fd0dda4787111319424ac63c5",
+    "alpine.png": "0389ceda6cc4471c0b0b6b4ffc2d4a114d0a389088c2e3262c3df1eb22636936",
+    "descent.mp4": "6fdec337be1e57573794e661bc75b0d71e7a0eee3880af9dc995ef8f528d779f",
+    "index.html": "1d545140a8698ecaa4034aca60b2b40650d2e0ba83953b616238eec1eb635aea",
+    "summit.jpg": "14b8e4449f79af670357c43255f66a9e7df9167022ab490b871686f08fd88dcf"
+  },
+  "bytes": 105788441
+}

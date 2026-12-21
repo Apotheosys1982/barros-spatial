@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-20T21:49:59.497155+00:00",
+  "work_order_id": "MF-ALP-015",
+  "operation": "ALPINE 1.2.1 tap-to-toggle tuck and drag steering",
+  "method": "Chrome touch events and two-pointer tests on local build, desktop resources and Netlify",
+  "input_references": [
+    "04_Engines/CapabilityForge/MF-ALP-014/README.md"
+  ],
+  "artifacts": [
+    "09_Verification/receipts/MF-ALP-015.json",
+    "04_Engines/CapabilityForge/MF-ALP-015/README.md",
+    "04_Engines/CapabilityForge/MF-ALP-015/web/index.html",
+    "04_Engines/CapabilityForge/MF-ALP-015/proof/web.json",
+    "04_Engines/CapabilityForge/MF-ALP-015/proof/app.json",
+    "04_Engines/CapabilityForge/MF-ALP-015/proof/live.json",
+    "04_Engines/CapabilityForge/MF-ALP-015/proof/deploy.json"
+  ],
+  "observed_results": [
+    "21 input checks on each target",
+    "Tuck changed on tap release and survived steering, hold, cancellation and trick input",
+    "Published 6b284d6f14c69c7962bb6751"
+  ],
+  "errors": [],
+  "corrective_actions": [],
+  "next_authorized_action": "Retain previous build and await operator feedback.",
+  "execution_environment": "macOS Apple Silicon, headless Chrome and Playwright touch emulation",
+  "verification_status": "passed"
+}

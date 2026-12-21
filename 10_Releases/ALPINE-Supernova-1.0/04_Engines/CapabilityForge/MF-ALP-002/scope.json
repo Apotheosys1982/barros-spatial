@@ -1,0 +1,768 @@
+{
+  "order": "MF-ALP-002 \u2022 Supernova",
+  "continues": "MeshForge V0.4 Trial01",
+  "build": "lab/ALPINE.html",
+  "inventory": [
+    "MF02.01",
+    "MF02.02",
+    "MF02.03",
+    "MF02.04",
+    "MF02.05",
+    "MF02.06",
+    "MF02.07",
+    "MF02.08",
+    "MF02.09",
+    "MF02.10",
+    "MF02.11",
+    "MF02.12",
+    "MF02.13",
+    "MF02.14",
+    "MF02.15",
+    "MF02.16",
+    "MF02.17",
+    "MF02.18",
+    "MF02.19",
+    "MF02.20",
+    "MF02.21",
+    "MF02.22",
+    "MF02.23",
+    "MF02.24",
+    "MF02.25",
+    "MF02.26",
+    "MF02.27",
+    "MF02.28",
+    "MF02.29"
+  ],
+  "requirements": [
+    {
+      "RequirementId": "MF02.01",
+      "Section": "01\u201302",
+      "OriginalInstruction": "Recover architecture and preserve prior builds, previous trial and controls",
+      "AssignedResponsibility": "MeshForge",
+      "ImplementationLocation": [
+        "src/baseline.py",
+        "knowledge/contract.md"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "BLACKBOX.json",
+        "proof/C-fit.json",
+        "proof/base.txt"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF02.02",
+      "Section": "03",
+      "OriginalInstruction": "Archive immutable rider, equipment, component and anatomy sources",
+      "AssignedResponsibility": "MeshForge",
+      "ImplementationLocation": [
+        "authority.md"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "Assets.json",
+        "proof/lock"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF02.03",
+      "Section": "04",
+      "OriginalInstruction": "Separate and inspect native crops, record orientation, derivation and pose consistency",
+      "AssignedResponsibility": "MeshForge",
+      "ImplementationLocation": [
+        "src/crops.cjs",
+        "src/previous.cjs",
+        "src/print.cjs"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "manifest.json",
+        "Assets.json",
+        "proof/crops.txt"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF02.04",
+      "Section": "05",
+      "OriginalInstruction": "Confirm live H3.5 support and produce four-view anatomy through Studio MCP",
+      "AssignedResponsibility": "MeshForge",
+      "ImplementationLocation": [
+        "src/jobs.py",
+        "src/check.py"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/catalog.json",
+        "proof/inventory.json",
+        "proof/body.json",
+        "inspection/body-import.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF02.05",
+      "Section": "05",
+      "OriginalInstruction": "Review anatomy and deformation topology before fitting a joint-controlled body",
+      "AssignedResponsibility": "MeshForge",
+      "ImplementationLocation": [
+        "src/topology.py",
+        "src/base.py"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "proof/topology.json",
+        "ART.md",
+        "inspection/body-rear.png"
+      ],
+      "OutstandingWork": "Refine local joint topology for production",
+      "BlockerWhereApplicable": "Residual edge incidence and uncalibrated input poses"
+    },
+    {
+      "RequirementId": "MF02.06",
+      "Section": "06",
+      "OriginalInstruction": "Independently reconstruct, inspect and preserve helmet",
+      "AssignedResponsibility": "MeshForge",
+      "ImplementationLocation": [
+        "src/jobs.py",
+        "src/inspect.py"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "archive/helmet.glb",
+        "inspection/helmet-front.png",
+        "proof/helmet.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF02.07",
+      "Section": "06",
+      "OriginalInstruction": "Independently reconstruct, inspect and preserve goggles",
+      "AssignedResponsibility": "MeshForge",
+      "ImplementationLocation": [
+        "src/jobs.py",
+        "src/inspect.py"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "archive/goggles.glb",
+        "inspection/goggles-front.png",
+        "proof/goggles.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF02.08",
+      "Section": "06",
+      "OriginalInstruction": "Independently reconstruct, inspect and preserve jacket",
+      "AssignedResponsibility": "MeshForge",
+      "ImplementationLocation": [
+        "src/jobs.py",
+        "src/inspect.py"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "archive/jacket.glb",
+        "inspection/jacket-front.png",
+        "proof/jacket.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF02.09",
+      "Section": "06",
+      "OriginalInstruction": "Independently reconstruct, inspect and preserve pants",
+      "AssignedResponsibility": "MeshForge",
+      "ImplementationLocation": [
+        "src/jobs.py",
+        "src/inspect.py"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "archive/pants.glb",
+        "inspection/pants-front.png",
+        "proof/pants.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF02.10",
+      "Section": "06",
+      "OriginalInstruction": "Independently reconstruct, inspect and preserve glove",
+      "AssignedResponsibility": "MeshForge",
+      "ImplementationLocation": [
+        "src/jobs.py",
+        "src/inspect.py"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "archive/glove.glb",
+        "inspection/glove-front.png",
+        "proof/glove.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF02.11",
+      "Section": "06",
+      "OriginalInstruction": "Independently reconstruct, inspect and preserve boot",
+      "AssignedResponsibility": "MeshForge",
+      "ImplementationLocation": [
+        "src/jobs.py",
+        "src/inspect.py"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "archive/boot.glb",
+        "inspection/boot-front.png",
+        "proof/boot.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF02.12",
+      "Section": "06",
+      "OriginalInstruction": "Independently reconstruct, inspect and preserve binding",
+      "AssignedResponsibility": "MeshForge",
+      "ImplementationLocation": [
+        "src/jobs.py",
+        "src/inspect.py"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "archive/binding.glb",
+        "inspection/binding-front.png",
+        "proof/binding.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF02.13",
+      "Section": "06",
+      "OriginalInstruction": "Transfer supplied print to curved snowboard and fit handed variants",
+      "AssignedResponsibility": "MeshForge",
+      "ImplementationLocation": [
+        "src/print.cjs",
+        "src/gear.py"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "masters/Snowboard.glb",
+        "lab/proof/deck.png"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF02.14",
+      "Section": "07",
+      "OriginalInstruction": "Record entitlement, observed credit delta, task durations and qualified versions",
+      "AssignedResponsibility": "MeshForge",
+      "ImplementationLocation": [
+        "src/acquisition.py"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/credits.json",
+        "proof/processing.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF02.15",
+      "Section": "08",
+      "OriginalInstruction": "Shared armature, garment skinning, rigid equipment anchors and editable source maps",
+      "AssignedResponsibility": "BlenderForge",
+      "ImplementationLocation": [
+        "src/base.py",
+        "src/assemble.py",
+        "src/pack.py"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "masters/Supernova.blend",
+        "proof/reopen.json",
+        "proof/contact.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF02.16",
+      "Section": "08",
+      "OriginalInstruction": "Correct intersections and garment clearance",
+      "AssignedResponsibility": "MeshForge",
+      "ImplementationLocation": [
+        "src/slices.py",
+        "src/contact.py"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "ART.md",
+        "proof/contact.json",
+        "proof/sleeves/D-left.png",
+        "lab/proof/D-left.png"
+      ],
+      "OutstandingWork": "Inspect and refine remaining closures and waist under compression",
+      "BlockerWhereApplicable": "Joint overlap and intersections require artistic review"
+    },
+    {
+      "RequirementId": "MF02.17",
+      "Section": "09",
+      "OriginalInstruction": "Continuous turn depths, cruise, tuck, brake, jump, balance, compression and recovery",
+      "AssignedResponsibility": "MeshForge",
+      "ImplementationLocation": [
+        "lab/src/kinematics.js",
+        "lab/src/state.js"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/reopen.json",
+        "lab/proof/kinematics.json",
+        "lab/proof/skin.json",
+        "masters/Supernova-Motion.glb"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF02.18",
+      "Section": "09",
+      "OriginalInstruction": "Interrupt turns, steer, take over demo, save and restore and finish gate mode",
+      "AssignedResponsibility": "MeshForge",
+      "ImplementationLocation": [
+        "lab/src/main.js"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "lab/proof/browser.json",
+        "lab/proof/inputs.json",
+        "lab/proof/state.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF02.19",
+      "Section": "10",
+      "OriginalInstruction": "Trailing downhill camera and independent horizon, both steering directions",
+      "AssignedResponsibility": "MeshForge",
+      "ImplementationLocation": [
+        "lab/src/view.js"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "lab/proof/comparison.json",
+        "lab/proof/D-right.png",
+        "lab/proof/D-left.png"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF02.20",
+      "Section": "11",
+      "OriginalInstruction": "Preserve original textures and test separate runtime material response",
+      "AssignedResponsibility": "MeshForge",
+      "ImplementationLocation": [
+        "src/pack.py",
+        "lab/src/athlete.js"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "proof/source-textures.json",
+        "lab/proof/D-warm.png",
+        "lab/proof/D-glide.png"
+      ],
+      "OutstandingWork": "Review textile, lens and fastener fidelity",
+      "BlockerWhereApplicable": "Small details share maps and the visor uses an approximation"
+    },
+    {
+      "RequirementId": "MF02.21",
+      "Section": "12",
+      "OriginalInstruction": "Export skinned GLB and verify all clip markers and runtime bounds",
+      "AssignedResponsibility": "MeshForge",
+      "ImplementationLocation": [
+        "src/normalize.py",
+        "lab/tools/exchange.mjs"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "lab/proof/exchange.json",
+        "lab/proof/skin.json",
+        "proof/geometry.json",
+        "proof/assembly-notes.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF02.22",
+      "Section": "12\u201313",
+      "OriginalInstruction": "Offline interactive RenderForge specimen, four matching riders, orbit, components and review",
+      "AssignedResponsibility": "RenderForge",
+      "ImplementationLocation": [
+        "lab/ALPINE.html",
+        "Review.html"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "lab/proof/variants.json",
+        "lab/proof/review.json",
+        "lab/proof/part-Jacket.png"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF02.23",
+      "Section": "14",
+      "OriginalInstruction": "Measure time, hardware, load, memory estimates, disposal, draw cost and sustained frame statistics",
+      "AssignedResponsibility": "MeshForge",
+      "ImplementationLocation": [
+        "src/benchmark.py",
+        "lab/tools/bench.mjs"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "Performance.md",
+        "lab/proof/host-905.jsonl",
+        "lab/proof/run-1280-905.json",
+        "proof/performance.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF02.24",
+      "Section": "14",
+      "OriginalInstruction": "Provisional mean 60 FPS objective",
+      "AssignedResponsibility": "MeshForge",
+      "ImplementationLocation": [
+        "lab/src/renderforge.js"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "Performance.md"
+      ],
+      "OutstandingWork": "Retain measured shortfall",
+      "BlockerWhereApplicable": "Measured mean below 60 FPS"
+    },
+    {
+      "RequirementId": "MF02.25",
+      "Section": "15",
+      "OriginalInstruction": "Supply directly comparable views and continuous recordings",
+      "AssignedResponsibility": "MeshForge",
+      "ImplementationLocation": [
+        "lab/tools/record.mjs",
+        "lab/tools/quartet.mjs"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "lab/proof/Movement.mp4",
+        "lab/proof/Four-riders.mp4",
+        "proof/matched-0.png",
+        "proof/matched-4.png"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF02.26",
+      "Section": "15",
+      "OriginalInstruction": "John reviews and accepts the visual result before production use",
+      "AssignedResponsibility": "Operator",
+      "ImplementationLocation": [
+        "Review.html"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "ART.md"
+      ],
+      "OutstandingWork": "Await explicit artistic decision",
+      "BlockerWhereApplicable": "Operator review pending"
+    },
+    {
+      "RequirementId": "MF02.27",
+      "Section": "16",
+      "OriginalInstruction": "Preserve the local package, launchers, receipts and rehydration evidence",
+      "AssignedResponsibility": "MeshForge",
+      "ImplementationLocation": [
+        "src/offline.sh",
+        "src/selftest.sh"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/replay.json",
+        "BLACKBOX.json",
+        "README.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF02.28",
+      "Section": "17",
+      "OriginalInstruction": "Register reusable production, assembly and verification knowledge",
+      "AssignedResponsibility": "MeshForge",
+      "ImplementationLocation": [
+        "knowledge/contract.md",
+        "knowledge/meshforge-athlete/SKILL.md"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/skill.txt",
+        "proof/registration.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF02.29",
+      "Section": "18",
+      "OriginalInstruction": "Retain the private qualification scope and recording of open limitations",
+      "AssignedResponsibility": "MeshForge",
+      "ImplementationLocation": [
+        "authority.md"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "ART.md",
+        "BLACKBOX.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    }
+  ],
+  "pinned": {
+    "ART.md": "4eadb82f733f8920120e40630293bc08dd8f003b7d76a730c6df7a207945495c",
+    "Assets.json": "ada85316925bc9cd4d71f69ec40762b4720af66d4ea75b8375f44e7c81d69588",
+    "BLACKBOX.json": "68f389b1a3788dc9d4e5bacc56c15fd1c050785c02db7a8f864cba4c8a2a1df7",
+    "Performance.md": "6ad3b4ddc2f3374bb8eebd7f6c7d231a6a270f5201cf098b7103358f8a3e53e1",
+    "README.md": "40286bfbe45055bcf54a3ee23040507437379ad941d0e0f820d37c424e0b3d08",
+    "Review.html": "13fdb8b6ea79f7a9d52b0247f60fefe45c6347fcc63b72662bab116fbea756a6",
+    "archive/binding.glb": "3f88c269abbdd2ff69866f519bae9b6ef425b36f6c3927515a7f459e4e9de6e2",
+    "archive/boot.glb": "6d1ce10fed57ea35d0d0a377a1fc7dd30e2be5ef40470064ea20bcd7489c7414",
+    "archive/glove.glb": "e665e68a8693f68ee95c20cba0240dcd4386b014e42d7a97cb80c225378a455a",
+    "archive/goggles.glb": "990714ef5b4f37cb7706cc76076a7a2fd8747a4e16dca7add5370099ad3e7484",
+    "archive/helmet.glb": "71a5f29bf96fd72b140f811a2464854227f71746f5f098dc831e2701e3189cdf",
+    "archive/jacket.glb": "aed943c7c29471677b2f9b00399eb8f3e497d6c0fbc97e349079fffeb5f44c95",
+    "archive/pants.glb": "6fb9a555a6ec789e2c7f78ce1557daf966b3dc53c5eb1c3569d04191f05fc141",
+    "authority.md": "69099d219c53795b26ae74a04bd71d9e78b98954fbb1c93d9a1122fc400e728c",
+    "components/binding.glb": "794fe867f12f6ea9495e54c1af5536e9e6f21ecae5b073ad5e9f157d6f1d7acf",
+    "components/body.glb": "ca7abc57d65a35168630ee8451e6d084c5ce6ad6002360941f78abec323b857d",
+    "components/boot.glb": "b67987041ac707b52890133e2a15adaa9579a8ec1d7b0ce71d8c7d9b6c6ab41f",
+    "components/deck.glb": "6bee0ad1c3a31a2a19dd1c301d1e8417614d7a6c7309a2e37b37e6498b875c02",
+    "components/glove.glb": "d53ef0499ececfbc6fd1071f5ae5fd682c2b3f76feaef326748c7dbac4a6a5f5",
+    "components/goggles.glb": "95c91912d337a85b2eca02b8a059635ea9e26b2a73da22e3ab6215d367e7d048",
+    "components/helmet.glb": "9136ee239fe7e9de5c97e99b3a56db1f75d9f9bfb88aaff80cde0f9da23cf31e",
+    "components/jacket.glb": "8db66bada972f194c5f3464c24d7c5af1a85be7f89bf9a32e09cb95dffc7736c",
+    "components/pants.glb": "6148b037ea30ee3b2cdd876eb5deda7bd9c52d51c910d9ae753289c3c9b5ab65",
+    "crops/01 Rider turnaround.png": "ea090dbafb6e38d3c9de25da6f457e87ea7e1fafec3bf99549c23c56c19c590d",
+    "crops/02 Board and bindings.png": "fa6b256a6b31cc735962786ff87fcfc16e8d7b65b18cf0bcdf2e88826642a893",
+    "crops/Gear - Binding.png": "920551cab1b9fcd0db8e38e89b0dfbac7493fd423ed507f5537fdbe59e9edc00",
+    "crops/Gear - Boot.png": "59ade2de7f034c0eb1bb191df2a5eb2118d77cdd14b602a66a9d78862b4d907e",
+    "crops/Gear - Heel.png": "20eceba19ea2fd0455048ed93597a14a67196a0916cf9bffc6417ac1ade6851a",
+    "crops/Gear - Snowboard.png": "13d5be4b3c2069f391b04de27c01f0a5f8f60d8bfb0233df2a5c5d13162ab73b",
+    "crops/Rider - Front three-quarter.png": "3af0d29e5615b6b4631afea0d8d9d8a39b2dba80e4ccd5952235e70def6e48c7",
+    "crops/Rider - Front.png": "32ef745c8bde256902ec576dbdc32c211c1afa2887da63811db406442a83ba77",
+    "crops/Rider - Left profile.png": "ce1b883e4d22299e55f79d560a36b8cbf12ea360d5125afc8bae3f75ceedda9e",
+    "crops/Rider - Rear.png": "eed5fc7aa5dd849e6e929bf0074b7e553c549464da08363d182cffad21e3c545",
+    "crops/back.png": "88928426f38e99468a8e76f6c9166ea71ef197e4924c7d407bfe2279b8da0e08",
+    "crops/binding.png": "11e907783375f7c601ebb2680e07afe844997d35362383b2e72fdd5887f0a970",
+    "crops/boot.png": "bb46450330a2739b70d1a1c10f5f2e64bf0108c34b1d1b399fee05b91be95898",
+    "crops/deck-registered.png": "e735ed3f36a009875298271778bc8179bf573afb439759eb2af52f3275920f9d",
+    "crops/deck.png": "9fb096432c34e17e905dc02f5c578ac8b000685012a39d54e893db7a00801581",
+    "crops/front.png": "3a5b0f3596c98c923dc5ad48c82a9d21c0de8d5ca49c58696f26a589a98378af",
+    "crops/glove.png": "a6fbaf9fb135238337c4bbd5be729a76f97b14a24a0a1a638006eeee1569a3ba",
+    "crops/goggles.png": "378f603f8a9613a8902ebc8dc3377ea9159e1e022f8c35b61304c353b21cd682",
+    "crops/helmet.png": "813c0b68bd0a6e876cdf4048869ba93360d1b3536f10dee5568ed2ad21cec3ec",
+    "crops/jacket.png": "63d84c4136ddabcca12e225dfc8819d2e31013643707fbf258e62726461cb873",
+    "crops/left.png": "e11dffebd3cecefe7930d99d14639f2b561ff3a196507f83638f9347b791d0ff",
+    "crops/palm.png": "e5096dcab99263de4620baa4dee8bac356ce6e46ee178ed7d261e87634b8431f",
+    "crops/pants.png": "17b1c3096a67b8e11e141263979435d8545dd33bd33074fc9111a7ce2e0a4070",
+    "crops/right.png": "3453f7740be894148533872488aafad1bbddc51fe097f1ac3d454e3497e1e845",
+    "inputs/TripoSR.blend": "e3778683fa810171445010df6ef22b084964fbd2d4a6d45cf2f99f4eb19245b5",
+    "inputs/previous.glb": "54c63f2e6d684e5c8247bbcde5b21d6ac93fab973570651355ab6670b78d4188",
+    "inputs/rig.blend": "4e87e0403c7d0d9d60b584900b6985051c52777851fe11157c5b3ef9a2eb81d9",
+    "inspection/binding-front.png": "a80a86796131c37e22b041991cb3af08a21b00b228b39a8e56080bdae4614434",
+    "inspection/body-import.json": "657383880fc9c6fc725f70a1cf384f1f9b32b37334b7b8ea4da53f1a5dedd629",
+    "inspection/body-rear.png": "b21be416049c7c287404c7d4fbe254ab97ba6883e252ee517047ec963133cdcc",
+    "inspection/boot-front.png": "1ff1c2101f29c206c48cd32465c56eac37d776df0d1b19733fb77d4064d8b5ad",
+    "inspection/glove-front.png": "2454182b6c4736668ac9c9d873907c5f26ba545559d20ca962caa5e74136d3ab",
+    "inspection/goggles-front.png": "1b0842f1b9cafb99b078294ec2fe2494ac83131dfa9c679903a8411837ef66b0",
+    "inspection/helmet-front.png": "eca24941f4a067a0f1cb4e8c6714f67521e1890a8f037d20913b3b8dc82f7915",
+    "inspection/jacket-front.png": "25e02f3d11681eea27a78a21a21f1b246809fd17bdaef86dbc2f6cc2f6b4bb7a",
+    "inspection/pants-front.png": "64ca588168ae57c9607c272cd76d5ad9a8204b437968d2a46494087355c9a5c9",
+    "knowledge/contract.md": "9dc98b0d58795d7661ceb24a71661a947a5d37c45621c3e4b8982ee25b030a40",
+    "knowledge/meshforge-athlete/SKILL.md": "6cf7821fdcc6f8392c47ba2de34508fe95d644e3c4c55c5efa4123ed26906b19",
+    "knowledge/meshforge-athlete/agents/openai.yaml": "f2758f453a1c6b8be6685f2d383678ea05c8c18601c3c8ad2bd56c1b15c18695",
+    "knowledge/scope.py": "e72d5e4bf825d43e1e34763546fb15067373b0d174f6b01e32aa330a535b9f30",
+    "lab/ALPINE.html": "6801e1b43688a2dd850a106fe497fd5e46b92c05135d20280c32bbcfee16fd85",
+    "lab/control/A.glb": "9fae35ebd288e0c9d54567852048b9a4f93a315a010e951c9268b5d694eefbb6",
+    "lab/control/B.glb": "b025522904aefae0962fb9bfc208d868eeb561b0d847493023352a4f2b9a274f",
+    "lab/control/C.glb": "ef165bcecf0f35637ac948b70ed848baf83618286e3b8dec1322944e77d4ec3e",
+    "lab/control/D.glb": "2e356e7061226dfcde8628a395be2f2a15a63e8daa5239f148d790662b363201",
+    "lab/control/motion.json": "de1b040fda829fc426c4e748331d504b4a7d6fe2f5c0e0fb0d4703814a4a6608",
+    "lab/proof/D-glide.png": "4619c7f69416baaa5d370cc12c89f5862bcdec9efb41f71448dc465ab58818c2",
+    "lab/proof/D-left.png": "28695d07251bc8fba72695b0821009bd50eef5c921492e5d36badc35b8990458",
+    "lab/proof/D-right.png": "aadb9bb58195455f23a251f4c7ee6714a0e1efe1da230932c39b4fe7d6790169",
+    "lab/proof/D-warm.png": "6b35b7aedb02e3992cac3ec8245076bdbe1de603602e31ccbb6da552ead9422a",
+    "lab/proof/Four-riders.mp4": "7dec2bd9278ba5f53a7c0626644c1aa84ac3104b018a2e4f131f3e609118fd97",
+    "lab/proof/Movement.mp4": "c57a1b5519f5d25c341e5de4508cc20d6e276c029f95ee7a400766c1fc6f1e55",
+    "lab/proof/browser.json": "4fd02a0586f0dea469d323155a004acb7dd5414b300afa8443ba10bb009ff58e",
+    "lab/proof/comparison.json": "d9109054282f3bc67eb3a5aa3c57fffb5f91a2dbf8b6138488b02c9eb1879c13",
+    "lab/proof/deck.png": "bf258e2ab14bb26b81afd4e4d8aa7a9d23facde9c9fd909f28d0459af98ac271",
+    "lab/proof/exchange.json": "18e7ce39b562ac90de7b907a7f0ec8a4d0b87959758d77408ee8156fcbfb0bd8",
+    "lab/proof/host-905.jsonl": "8eba2c62b16072037bd3125038a4afb2a248a0887e9db3598c10afe47eff7a4a",
+    "lab/proof/inputs.json": "7f6afafb0744b7774fb75e18a922392ba07c6650180b387c62129dc8a7e84bd1",
+    "lab/proof/kinematics.json": "40465438897718f1ea2c42564627efbb7d2faf7776960a96fc39b74a21ef7b1c",
+    "lab/proof/part-Jacket.png": "065419939202843b04ab5afb588914f3d014635b81491c5fbac0f80865b0bf7e",
+    "lab/proof/review.json": "133a8a435ad16c0a44e6af74cc3093733db7d3e701de76ae917d41858a9446c5",
+    "lab/proof/run-1280-905.json": "264d418e048fdb36c30801730fd2b1fc76773504f6377ec346a44be3a95fd470",
+    "lab/proof/skin.json": "6ba55901ddf2b6a80f7b31cbbc4891685fae735b257fd2d1a02590a5771d4d56",
+    "lab/proof/state.json": "47f299169d9d5221585961f44b98fb627ef0ca32df569cb19a860b9086748b43",
+    "lab/proof/variants.json": "8e2669210464e600de922c2296babcaddbcc5ee39dfa25760cf5f0b5ceaee782",
+    "lab/src/athlete.js": "cbbb9078c851445c51899a8cd1e1ef0c05d3eb2ecd25689918fcf41b6dfbf9b1",
+    "lab/src/audio.js": "15eeb3df48a165f511ed0ffcb6ab83b2aa0bd6f9124530f2a0b6fd5afe9f8cb8",
+    "lab/src/index.html": "e914b4296f787c90479d9a2cad6d8509e5b4a7d6d3caa9f59bc8d256f5d5a9bc",
+    "lab/src/kinematics.js": "5e16d2de11930ab22c364c32c541bf71d15516598bc30f03c203b91c013053ed",
+    "lab/src/main.js": "8f08ddc0415695ead1c029349ceffb39e02dd1f3a7634795f8cc0dbafc53efd1",
+    "lab/src/renderforge.js": "04cabf372861789837a9315214cc36b5ffc121b2d1af06fbb2e3a6007741d69f",
+    "lab/src/state.js": "6f54201c7ba8569ce245dce85b0b3a180acc7c4e910078a155e094fd3fe7ae35",
+    "lab/src/view.js": "24fe5d17f3d2261ddb6ab98c2ec07959854f2182c55618da105594d3d6debe7c",
+    "lab/tools/bench.mjs": "d54606fb0c50002d6c063c722811e2c2b2812d53da888d2bfeab36097a7f2ea3",
+    "lab/tools/browser.mjs": "8525471361759ac4be0928fca7854a59579cca6de0e9bb04351706186ef18656",
+    "lab/tools/build.mjs": "154c5d5e2c8f4ee188404610b24940be356464356c7ecccadf0697a410768d89",
+    "lab/tools/check.mjs": "351f55cfddc1e0abd3ec3bb925751b6f6ab141356adfa411e0bf1d3faf285a99",
+    "lab/tools/compare.mjs": "33bf45db1f0a6cd9784e3712656dfaced0b83a168ccc7db9da909da91d43f8f5",
+    "lab/tools/controls.mjs": "18c104dd3868a072207f37f1d1380aa89f58e79a3246c5ef5462bfb8861d34ab",
+    "lab/tools/exchange.mjs": "a73aec74f54bd436ed27e214e20f371afb971e10d444b08c9803f78fab8e9912",
+    "lab/tools/quartet.mjs": "d96507a03bd3ecb3c25eaf816dba152a1e57e4adc76ac6d405b53028a4225ff1",
+    "lab/tools/record.mjs": "20ed00f3dfb5377ef621dcb225e50a756f2e3808c3eb5963eb49535a9be506f3",
+    "lab/tools/review.mjs": "659af930eafbf8ee1c1507e19046dca494e807bd955e4a7c219d6c0051176184",
+    "lab/tools/skin.mjs": "bcf73d78409e74065d67ef30e6dedf89adf1ea9b02bd2699b6b3e24fd8bb0fff",
+    "lab/tools/views.mjs": "709fda5caafe8995f69bf8c564f3f97fe2852c38bfc3fa7a494c4a726376606d",
+    "manifest.json": "52fdf018ff3e9ee0479ccfaca9e1bc0028c1125d2f3292726d78e7fd01071632",
+    "masters/Snowboard.glb": "6bee0ad1c3a31a2a19dd1c301d1e8417614d7a6c7309a2e37b37e6498b875c02",
+    "masters/Supernova-Motion.glb": "c7c0155c5989caf83c99df7463e7597782ee250a1bdaad1e5e45bcc3ebdc87fe",
+    "masters/Supernova.blend": "d976a257bb024ea7f98273115d16da9367e1766814f494146553d7395d969210",
+    "proof/C-fit.json": "62e36adb4383f25190bb3eddc44b6b9dd73dffbb320d94a16fe3f848562eb865",
+    "proof/assembly-notes.json": "c439ce7b67726f89c1704512406ed0ae8fe13898c39fa7a76aa7107d03fda2e2",
+    "proof/base.txt": "cfb92414b0643edd3d67824ea2ea52aa05bd2f470ea26a202de5addbf617cccf",
+    "proof/binding.json": "d9cc1a3d3ac87b058c4b28288115eec692c70864f982bdee6af0f9205b89b837",
+    "proof/body.json": "cf567d13ba12999c3ef9b8f17919fa71b5f8defb9329257807b7bfd50be1bc06",
+    "proof/boot.json": "8d4e118390e03ac0d8bb8cbcdd2abb8ead108eee2d48eaf18b8650a49fffe63c",
+    "proof/catalog.json": "23dd20264418a5b764f0dced45c67ff53ccd0cc2a4bd07e75c732e41156a5c79",
+    "proof/contact.json": "6c1798f63a9cb3ec9dd0c17789ee1ac804179c60343e25d1e0922ed8d67d694e",
+    "proof/credits.json": "219b93c3c726c8651ec38de2cebbe46b81e126079c41b323a536dbf57da9fd27",
+    "proof/crops.txt": "51c9e28caf96b96cdf86786412b92ed9cca0b69ffc86d2703f31b0b1e005cdbc",
+    "proof/geometry.json": "40debbfa55fc1785b84b7064586548f6312dad18c6e3a1da788312e8cb9eab03",
+    "proof/glove.json": "d8d6d8fee7e6c774ddda46f31782ad7e5beb3e699c4ee53ec76cb47e0bb3bb17",
+    "proof/goggles.json": "4e5984f5c2e258d80a884475be6012f28497fb3f50a7e9cf3f4899aa8ac62dfb",
+    "proof/helmet.json": "8692b9d9b95f531ca086bd123614272e516a5b6f55b3b76b605973bf2bf37d39",
+    "proof/inventory.json": "f412ce2babd9ecfc8c09c19faa6b848b943dd88c2ebfa4033c38962ffa48b895",
+    "proof/jacket.json": "e14552682325b620a38d3ccb8253a7721b7044f8ff280187ec13eab96c5bcd04",
+    "proof/lock": "fd0f50e5aacc4403efba0d23926ff6b80140a8b82104ec13e0ad284d226c0968",
+    "proof/matched-0.png": "13e74cae516ffdbdf59ba4cc10eb8da471f949c989c7edb0b4483dd44b3d21e9",
+    "proof/matched-4.png": "b23cd50af4f2ad8c105e6f773b69d78a133c546fc3a0e60001ec353a1422cac8",
+    "proof/pants.json": "155a07fc65524a677a0336f1529c1c4357c849f6b9d0f721948fb103d71fc1ed",
+    "proof/performance.json": "54427cec9971efb8d41bae191ab35df5126365df958055ca0105672f71f14cce",
+    "proof/processing.json": "3a9442c859d886bbac4f26019a99cb28675248d750e493d2acd699bb6280e650",
+    "proof/registration.json": "83dc534916294aa1dedf3ce7527994bb1fb5fa41c89e2d8dab3b1edec67a4535",
+    "proof/reopen.json": "0c1a2071e7daf0ff3b9318cfbb635300e3fbd0aff86da3ee7d62e8820fee2877",
+    "proof/replay.json": "74687f4054630a0fd6b96785cb043c50a038fcd9bc6d31ff35753f96df203818",
+    "proof/skill.txt": "db349825903d66adffea3ecf1bd8e1803043e8a71cf1a051235dabc5371f5bb0",
+    "proof/sleeves/D-left.png": "d8b60439d91a174f8d1809b2e3c341837a26f11a7248e719d195992f2ee273c5",
+    "proof/source-textures.json": "18f949a9e8665de810937556c0d65107f554007546eadd27696586ca0ad457f0",
+    "proof/topology.json": "a430098b72a6f7ccaae4eb265f8e9f5480868b63f226543fced9aac2303ecbaa",
+    "sources/A.jpg": "002cbed5985946e026802812d4114bee506b3952a07984f92cda03ee09c31419",
+    "sources/B.jpg": "8730f56b31c9ef7b8d778bad97abf39bfb4817bd2f41b13373b880ec30401206",
+    "sources/C.jpg": "e8e87a9b775b2bbeab8c8d72c83959541299a86903272a73e2ac39b31d453e36",
+    "sources/D.jpg": "fd9235e451cb570936f24fb1f83f4c2c973ba978a7d31bd10ba299f3a7da2e68",
+    "src/acquisition.py": "f83b4b709c7241c7a6b17c7931cb406f6617f7ac1b440f54b4ab8f89d37adf1b",
+    "src/assemble": "ce6b6110f3c9b64960c4525592176d1f36eb0579eb19b9044ed3c4724ea7113c",
+    "src/assemble.py": "40c1051f22506bc63277f8e7d854969de965e65b3cbd7eb321fe5b580a597781",
+    "src/base.py": "f86227008b080c3a2cd6c688ef7c63eb72ca436c443f4a650fcf9f6b5a268888",
+    "src/baseline.py": "463d778e611a6d1ad9992ab2e189798a23a76d9cb753ea726469f4895c8be061",
+    "src/benchmark.py": "7bbe580887c68d079019a902b16b3a4400a09fd421f1ae04e157589f0cb3cd9f",
+    "src/blender": "a6e3e46da3639b9e643db973492d30d4de75f10ff462c290ce68653f7203ec0c",
+    "src/check.py": "284856e4da4ef25d2e6dae258783f3b51f9bdda0a55519da5d405a2089ba9199",
+    "src/contact.cjs": "b39a0d90c16c34d5c99aa77a1d1b62d99f1a476c152e7391475e998af81e41de",
+    "src/contact.py": "8ef1586bb6ef39450b659e0197dea8daba78619b54e8923e298dd99e62abd0e2",
+    "src/crops.cjs": "b89030ac916a7968c1089226087ab6ad94b229a0c70709a0eb0d722c36d56cf6",
+    "src/decode.mjs": "020f561c25742d489ad07b01031de5a939e3a21c3f46ed4ba7583d58b5e10a63",
+    "src/gear.py": "667bc097edccec18ce00c27429bd3539485aaf1f9ec7814d728487a13a42a88f",
+    "src/inspect.py": "2540da3388d7cde7357df21357a0737b7d341285a236a6f03155b205bc3568b8",
+    "src/jobs.py": "ed2a7f7e0a8ea520561abcd1ce61a9ee4c87a291193d46fd4469fa53e4db9338",
+    "src/levels.py": "4a323ef006ffb210e8a204e0c9cfd82a3f3f91b259804444dde864bc4d891af6",
+    "src/measure.py": "b8451ab5dc0951b418138a2f4ec4c0907e4c3f020f02b1262767e059c1eb1248",
+    "src/normalize.py": "62bdb2e525e381cec4b73b239bf5c29433bf87b661ee71fd8c6aef0a0e771e7e",
+    "src/offline.sh": "9c4df5bef07a337b552cfb93f945c8080e4b5717673e242c9445072d4c182594",
+    "src/pack.py": "1a5f612f124b2b72d42d37c7e51cb7f680f1a49a3aff6b96aa4f07aa1124d746",
+    "src/package.py": "050f4f7fcd6c55990361e0998a4f785acb9ecc493abacbb2d87e27be62cd78b3",
+    "src/performance.py": "20aaf2881622b4aaaacff3e33924c73033257381889d465ee3156bb963b53b68",
+    "src/postrun.sh": "5e164d80566393d190972895de017d697dc15582c6abcb84eaaef32bcffed49e",
+    "src/previous.cjs": "64fed9af4fb690ae46b9a8f87b0c75df5f0fbdca5733d9d69965f387f69efa8f",
+    "src/print.cjs": "8fe5fd83776a548e6974b2083117159472a240f82d38befe912f592adee6abb1",
+    "src/profile.py": "af99dd350d2270f7eb4d7d8beeef8193b31325b44069ba44af3c8df71c1cad7d",
+    "src/queue.py": "3d0a55516143c33b41cf6abfecc54158aa0c7d75b4498197fc83c92aa679e214",
+    "src/receipt.py": "1853e8ebbbc337ef7a63924a3e8a9196476ba48e7ffafb39ac2f25a0a403de2b",
+    "src/reduce.mjs": "3a704fbbd34857c5470fff4ae51e10b41adf256c985a73984ef45c3132f707e4",
+    "src/reduce.sh": "baa20778184bd936bb2aa095f05afbd9a298950da692221be30c4485dc1687a5",
+    "src/register.py": "c573aa8d46a87be0c5b6cfeb8ae784ba4005abe32b7b4435906009ee2a841cda",
+    "src/reopen.py": "720e81568d8be0f4614025253e00c30c36cef2503178a9134626a6c23d112d25",
+    "src/review.sh": "ee77a05b6de991891e5995682cd511fdfbcc4c7cd2e1fa614788c6c9713e2343",
+    "src/riginfo.py": "52f0023910017f6fe2cdd350c0794d639a9337518f59df3de30c32f66b2a2887",
+    "src/selftest.sh": "90f4fcda87148dcee1be2e5949de708130ef2976227920846d67ab78754ffab0",
+    "src/session.py": "28cc0b6f975bc1b772ede02e34bd4f9cb071b6d6108e4a66f39ddaef9b06a03f",
+    "src/sharp.cjs": "49d935744b2805a0f205aa9a7f1d69f7d122bfcb0795730269c2393f50febec2",
+    "src/slices.py": "223afd9052248d82d9289d4607d1b85a8aa2c9878523febaeced5868669f74f8",
+    "src/test.sh": "75be8aa5aca7b19439dfe19e43a3e67b8d8c9771c5aa0d7d8188482c1597d4e5",
+    "src/topology.py": "d1ea5b2cac5ab42b1becb9f0b0e9a29be6d0e0fd54c58f03cc1636a2272209ea"
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "BARROS · PerceptualForge"
+  short_description: "Choose environmental or athlete representations by viewpoint, "
+  default_prompt: "Use $barros-v1-perceptual to review the current work and apply the verified PerceptualForge procedure."

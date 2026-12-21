@@ -1,0 +1,85 @@
+{
+  "errors": [],
+  "metrics": [
+    {
+      "version": "A",
+      "load": 11.800000011920929,
+      "bones": 24,
+      "triangles": 78452,
+      "phase": 2,
+      "heading": 0,
+      "bounds": [
+        -0.059942869901159775,
+        -0.7241914290382268,
+        0.12186417981109798,
+        0.2811123519282337
+      ],
+      "history": 0,
+      "particles": 0,
+      "shadow": true,
+      "calls": 38,
+      "textures": 5,
+      "geometry": 22
+    },
+    {
+      "version": "B",
+      "load": 27.80000001192093,
+      "bones": 24,
+      "triangles": 28596,
+      "phase": 2,
+      "heading": 0,
+      "bounds": [
+        -0.059942869901159775,
+        -0.7241914290382268,
+        0.12186417981109798,
+        0.2811123519282337
+      ],
+      "history": 0,
+      "particles": 0,
+      "shadow": true,
+      "calls": 32,
+      "textures": 6,
+      "geometry": 19
+    },
+    {
+      "version": "C",
+      "load": 191.10000002384186,
+      "bones": 24,
+      "triangles": 34312,
+      "phase": 2,
+      "heading": 0,
+      "bounds": [
+        -0.059942869901159775,
+        -0.7241914290382268,
+        0.12186417981109798,
+        0.2811123519282337
+      ],
+      "history": 0,
+      "particles": 0,
+      "shadow": true,
+      "calls": 32,
+      "textures": 8,
+      "geometry": 19
+    },
+    {
+      "version": "D",
+      "load": 76.69999998807907,
+      "bones": 24,
+      "triangles": 110260,
+      "phase": 2,
+      "heading": 0,
+      "bounds": [
+        -0.059942869901159775,
+        -0.7241914290382268,
+        0.12186417981109798,
+        0.2811123519282337
+      ],
+      "history": 0,
+      "particles": 0,
+      "shadow": true,
+      "calls": 32,
+      "textures": 24,
+      "geometry": 19
+    }
+  ]
+}

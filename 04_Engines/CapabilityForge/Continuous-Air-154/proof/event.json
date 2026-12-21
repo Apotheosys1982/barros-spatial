@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-21T04:49:36.628245+00:00",
+  "work_order_id": "ALPINE-AIR-154",
+  "operation": "ALPINE 1.5.4 continuous rotations and female Melon refinement",
+  "method": "Simulate repeated commands and replay seeks, then use Chromium touch events on desktop resources and Netlify",
+  "input_references": [
+    "00_MissionControl/Approvals/ALPINE-Netlify-standing.md",
+    "04_Engines/CapabilityForge/Continuous-Air-154/brief.md"
+  ],
+  "artifacts": [
+    "09_Verification/receipts/ALPINE-AIR-154.json",
+    "04_Engines/CapabilityForge/Continuous-Air-154/brief.md",
+    "04_Engines/CapabilityForge/Continuous-Air-154/README.md",
+    "04_Engines/CapabilityForge/Continuous-Air-154/web/index.html",
+    "04_Engines/CapabilityForge/Continuous-Air-154/web/alpine-f2463f6a8db3.js",
+    "04_Engines/CapabilityForge/Continuous-Air-154/proof/deploy.json",
+    "04_Engines/CapabilityForge/Continuous-Air-154/proof/regression.json",
+    "04_Engines/CapabilityForge/Continuous-Air-154/proof/live-touch.json",
+    "04_Engines/CapabilityForge/Continuous-Air-154/proof/app-touch.json",
+    "04_Engines/CapabilityForge/Continuous-Air-154/proof/pad-trials.json",
+    "04_Engines/CapabilityForge/Continuous-Air-154/proof/overlap.json",
+    "04_Engines/CapabilityForge/Continuous-Air-154/proof/live-chain.jpg",
+    "04_Engines/CapabilityForge/Continuous-Air-154/proof/inspection.jpg",
+    "04_Engines/CapabilityForge/Continuous-Air-154/proof/heel-trials.json",
+    "04_Engines/CapabilityForge/Continuous-Air-154/proof/continuity.json",
+    "04_Engines/CapabilityForge/Continuous-Air-154/proof/web-touch.json"
+  ],
+  "observed_results": [
+    "1134 spinning flights with 0 stationary ticks, including 828 multi-turn flights.",
+    "909 held Melon samples with grip point error under 1 mm.",
+    "16 overlapping combinations, 1710 ramp approaches, 1854 replay seeks, 6 courses and 4 archived imports.",
+    "Published 6b28afbf298839ce4fc454f0"
+  ],
+  "errors": [
+    "Prior controller eased to zero between turns. Initial reach adjustment missed the edge by up to 46 mm in short hop samples."
+  ],
+  "corrective_actions": [
+    "Carry angular velocity through revolutions. Redistribute shoulder and pelvis offsets before solving the elbow."
+  ],
+  "next_authorized_action": "Collect physical-device feedback.",
+  "execution_environment": "Apple Silicon, Chrome 844 × 390 touch emulation on Netlify and offline",
+  "verification_status": "passed"
+}

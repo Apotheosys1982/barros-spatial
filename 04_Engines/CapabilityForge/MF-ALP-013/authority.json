@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "asset": "SupernovaFemale001-r1",
+  "selected": "C",
+  "candidates": {
+    "A": [
+      "art/option-A.png",
+      "whole"
+    ],
+    "B": [
+      "art/option-B.png",
+      "whole"
+    ],
+    "C": [
+      "art/Turnaround.png",
+      "whole"
+    ]
+  },
+  "reviews": {
+    "concept_direction": "art/direction.md",
+    "concept_pixels": "art/technical.md"
+  },
+  "gates": [
+    {
+      "status": "pass",
+      "brief": "art/brief.md",
+      "refinement": "art/Riding.png",
+      "decision": "art/decision.md"
+    },
+    {
+      "status": "pass",
+      "front": "art/rider-front.png",
+      "side": "art/rider-left.png",
+      "threeQuarter": "art/Riding.png",
+      "closeup": "art/Equipment.png",
+      "construction": "art/Underlay.png",
+      "specification": "art/spec.md"
+    },
+    {
+      "status": "pass",
+      "model": "assets/Canonical.blend",
+      "meshCheck": "proof/mesh.json",
+      "comparison": "geometry.md"
+    },
+    {
+      "status": "pass",
+      "texture": "art/deck.png",
+      "channels": "src/master.py",
+      "detailRender": "proof/run--23-197.jpg",
+      "assessment": "material.md"
+    },
+    {
+      "status": "pass",
+      "hero": "proof/Turnaround.jpg",
+      "alternate": "proof/Sequence.jpg",
+      "comparison": "match.md",
+      "qaReviewer": "independent_qa",
+      "qa": "art/qa.md"
+    },
+    {
+      "status": "pending"
+    }
+  ],
+  "corrections": []
+}

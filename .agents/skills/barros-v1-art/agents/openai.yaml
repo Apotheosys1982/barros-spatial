@@ -1,0 +1,4 @@
+interface:
+  display_name: "BARROS · ArtisticAuthority"
+  short_description: "Preserve approved artwork and distinguish a technical pass fro"
+  default_prompt: "Use $barros-v1-art to review the current work and apply the verified ArtisticAuthority procedure."

@@ -1,0 +1,55 @@
+{
+  "reason": "Previously sealed views replayed as regressions",
+  "rows": [
+    {
+      "id": "blind-A",
+      "mirror": 0,
+      "glError": 0,
+      "rt": {
+        "displayMAE": 0,
+        "peak": 0,
+        "changed": 0
+      },
+      "path": {
+        "displayMAE": 26.722226769965193,
+        "peak": 220.5852,
+        "changed": 230382
+      }
+    },
+    {
+      "id": "blind-B",
+      "mirror": 0,
+      "glError": 0,
+      "rt": {
+        "displayMAE": 0,
+        "peak": 0,
+        "changed": 0
+      },
+      "path": {
+        "displayMAE": 21.650221192708248,
+        "peak": 234.84759999999997,
+        "changed": 230357
+      }
+    },
+    {
+      "id": "blind-C",
+      "mirror": 1,
+      "glError": 0,
+      "rt": {
+        "displayMAE": 0,
+        "peak": 0,
+        "changed": 0
+      },
+      "path": {
+        "displayMAE": 30.400042499999568,
+        "peak": 190.3904,
+        "changed": 230344
+      }
+    }
+  ],
+  "build": {
+    "file": "Continuity.html",
+    "hash": "82a936417bf221c9b848f94762af53f319dc260267e4b8c3f0e7063843e72678",
+    "chrome": "159.0.8154.108"
+  }
+}

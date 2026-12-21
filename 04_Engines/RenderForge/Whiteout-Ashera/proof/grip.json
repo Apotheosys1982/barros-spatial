@@ -1,0 +1,16 @@
+{
+  "heldOrb": [
+    165,
+    188
+  ],
+  "heldBank": [
+    35,
+    72
+  ],
+  "separateForegroundOverlay": false,
+  "firstFree": 189,
+  "baseHand": 200,
+  "prism": 83,
+  "closed": 98,
+  "ammoReset": 100
+}

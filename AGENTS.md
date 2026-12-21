@@ -1,3 +1,14 @@
+# Recovery preflight · BS-REPOSITORY-001
+
+1. Read QUICKSTART.md, ARCHITECTURE.md, 13_Archive/README.md and the current work order. Run `./barros doctor`, `./barros catalog` and `python3 -B lab.py resume`. Compare the older checkpoint with the latest work orders, local changes, receipts and BLACKBOX events. Do not reset the worktree.
+2. Read the relevant original skill in .agents/skills and the technology inventory before adding tools. Resolve paths against the chosen snapshot. Hydrate the selected profile into an empty workspace. Keep installations local to that workspace and check license terms.
+3. Preserve production freezes, rejected attempts and control recordings. Verify source and asset digests, reproduce the selected tests and record failures and untested cases. Record actual operator decisions separately. A private snapshot never authorizes deployment, spending or cleanup.
+4. Keep Git pushes explicit and small. Do not stage the whole workspace. Follow SECURITY.md and the deletion gates in CONTRIBUTING.md. A release listing alone cannot justify deleting the last working copy.
+
+The original commissioning rules follow.
+
+---
+
 # TERMINUS Spatial
 
 BARROS Mission Control commissions this repository as the local spatial engineering lab for EducationGenesis and BioSphere Kids. ComputeNode-001 is the execution host. Codex implements. The TERMINUS Dot may supervise and review when authorized access becomes available. Local validation, production tooling, Git, and manual exchange operate without the Dot.
@@ -13,3 +24,19 @@ The repository root is the writable engineering workspace. Mission Control owns 
 Specify ambitious targets, build in controlled work packages, measure, correct, verify, then extract reusable capability. Keep source and semantic components editable. Treat raw neural output as an intermediate. Keep work ordered serially for heavy jobs. Record system pressure and swap before, during, and after load, wall time, and attributable memory peaks. Current hardware evidence is in `09_Verification/receipts/environment.json`. Authorization is required for large downloads, privileged installs, substantive inference, derivations beyond the work order, public exposure, and distribution. Bootstrap authorizes local verification and the initialization tag. Preserve failures and avoid credentials, unrelated directories, and system setting changes.
 
 Independent checks precede passage. Distinguish mathematical evidence, rendering evidence, visual authority correspondence, runtime performance, and human approval. Record limitations and retain rejection history. Locally staged, versioned exports are separate from mission-approved external release. See `11_ComputeBridge/README.md` for manual transfer.
+
+## CapabilityAcquisitionDoctrine
+
+Before building a substantial new capability, follow the [reuse decision](01_Protocols/capability-acquisition.md). Check verified BARROS implementations first, then credible open-source alternatives. Reuse a verified implementation whenever it meets the acceptance criteria more effectively over the expected production run. Record the gap before custom engineering. Prefer isolated, scriptable production tools and portable outputs. Require measured evidence for time or credit savings.
+
+## BARROSArtisticAuthorityFirst • RF-ART-005
+
+For any new or replacement prominent production asset across BARROS Spatial, including RenderForge, LightForge, Frontier Ground, CharacterForge and ImageForge, use [artistic-authority](.agents/skills/artistic-authority/SKILL.md) and the [six-gate production contract](01_Protocols/art-authority.md). Preserve each project's chosen style. Keep existing builds and artistic authority intact. Verify the gate 2 lock before modeling and gate 5 before local environment staging. Stage separately from accepted builds. Operator artistic approval, technical verification and external release are distinct decisions. Never invent reviews or sign-off.
+
+## CompleteAuthorizedExecutionScope • RF-SCOPE-007
+
+For each BARROS work order maintain a persistent inventory of the entire authorized scope. Point 00_MissionControl/latest-scope at its project-relative ledger. Follow the field format in 04_Engines/RenderForge/Zenith/scope.json. Retain prior ledgers. Separate audit, implementation, technical verification and operator decisions per requirement. On a milestone continue all remaining authorized production. Document any actual blocker and the resumable state and continue unrelated work. Before every delivery run ./scope, inspect the current build and review every alert against its evidence. Use ./scope --review with the printed digest to record review. Exit 2 means review required, 1 means still outstanding, 0 means the ledger has no alerts. This checks declarations and files only. Never infer visual approval from this command, coverage metrics, a specimen, or a regression video.
+
+## Surface Ink • RF-SURFACE-008
+
+Use [surface-ink](.agents/skills/surface-ink/SKILL.md) for explicitly authorized Surface Ink work. Recover the edition-specific references, technical status and outstanding operator decisions. Preserve other projects' artistic systems.

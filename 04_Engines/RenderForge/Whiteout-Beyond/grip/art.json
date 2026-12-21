@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "asset": "whiteout-ashera-poses-1",
+  "selected": "A",
+  "candidates": {
+    "A": [
+      "options.png",
+      "left"
+    ],
+    "B": [
+      "options.png",
+      "center"
+    ],
+    "C": [
+      "options.png",
+      "right"
+    ]
+  },
+  "reviews": {
+    "flow_tone": "tone.md",
+    "flow_read": "read.md"
+  },
+  "gates": [
+    {
+      "status": "pass",
+      "brief": "brief.md",
+      "decision": "decision.md",
+      "refinement": "release.png"
+    },
+    {
+      "status": "pass",
+      "specification": "spec.md",
+      "front": "hold.png",
+      "side": "release.png",
+      "threeQuarter": "hold.png",
+      "closeup": "hold.png",
+      "construction": "release.png"
+    },
+    {
+      "status": "pass",
+      "model": "pose.js",
+      "meshCheck": "mesh.json",
+      "comparison": "review.md"
+    },
+    {
+      "status": "pass",
+      "texture": "hold.webp",
+      "detailRender": "pulse.jpg",
+      "channels": "pose.js",
+      "assessment": "review.md"
+    },
+    {
+      "status": "pass",
+      "hero": "cell.jpg",
+      "alternate": "pulse.jpg",
+      "comparison": "review.md",
+      "qa": "qa.md",
+      "qaReviewer": "flow_qa"
+    },
+    {
+      "status": "pending"
+    }
+  ],
+  "corrections": []
+}

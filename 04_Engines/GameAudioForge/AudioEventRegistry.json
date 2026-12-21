@@ -1,0 +1,11 @@
+{
+ "ui":["tap","Interface",0.22,0.09,3],"begin":["start","Interface",0.39,0.45,4],
+ "grass":["grass","Player",0.39,0.07,2],"wood":["wood","Player",0.34,0.07,2],"tile":["tile","Player",0.38,0.07,2],"sand":["sand","Player",0.39,0.07,2],
+ "thump":["wood","Player",0.42,0.16,3],"rush":["grass","Player",0.39,0.14,3],"claw":["wood","Player",0.28,0.28,2],
+ "slide":["sand","Player",0.54,0.7,3],"spring":["wood","Player",0.63,0.6,3],"launch":["start","Player",0.27,1,3],
+ "purr":["purr","Animals",0.36,8,2],"meow":["mew","Animals",0.42,7,3],"bird":["chirp","Animals",0.34,2.3,1],"hop":["grass","Animals",0.33,0.42,1],"scurry":["sand","Animals",0.38,0.35,1],
+ "impact":["splash","Player",0.66,0.24,5],"swim":["stroke","Player",0.38,0.38,3],"drip":["drop","Environment",0.29,0.42,2],"npcSplash":["splash","Animals",0.61,0.32,2],"paddle":["stroke","Animals",0.25,0.61,1],
+ "door":["latch","Environment",0.59,0.18,3],"hinge":["wood","Environment",0.64,0.18,2],"switch":["latch","Environment",0.31,0.12,3],"pour":["splash","Environment",0.61,0.46,3],"toy":["tag","Environment",0.35,0.4,3],"scratch":["sand","Environment",0.48,0.24,2],
+ "pop":["drop","Rewards",0.62,0.12,4],"paper":["grass","Rewards",0.66,0.12,4],"points":["tag","Rewards",0.46,0.13,5],"win":["win","Rewards",0.56,1,5],
+ "count":["tick","MiniGames",0.33,0.6,4],"go":["start","MiniGames",0.49,0.6,5],"finish":["end","MiniGames",0.42,0.8,5]
+}

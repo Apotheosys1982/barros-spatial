@@ -1,0 +1,89 @@
+{
+  "order": "MeshForge V0.4",
+  "publisherCommit": "8db363ae8ef705a4c58870181ac9c3aac85dc4a1",
+  "verifiedSkillFiles": 4,
+  "account": {
+    "server": "tripo",
+    "authStatus": "oAuth",
+    "tools": [
+      "tripo_list_active_model_tasks",
+      "tripo_get_model_export",
+      "tripo_remesh_model",
+      "tripo_generate_pbr",
+      "tripo_get_model_asset",
+      "tripo_copy_model",
+      "tripo_list_motion_assets",
+      "tripo_create_image_upload_grant",
+      "tripo_get_image_asset",
+      "tripo_retarget_model",
+      "tripo_get_model_task_progress",
+      "tripo_create_model_upload_grant",
+      "tripo_smart_low_poly_model",
+      "tripo_upscale_image",
+      "tripo_image_to_model",
+      "tripo_get_image_task",
+      "tripo_complete_model",
+      "tripo_rig_model",
+      "tripo_segment_model",
+      "tripo_get_motion_asset",
+      "tripo_list_model_tasks",
+      "tripo_get_model_task_by_idempotency_key",
+      "tripo_list_motion_presets",
+      "tripo_texture_upscale",
+      "tripo_get_model_task",
+      "tripo_cancel_model_task",
+      "tripo_multiview_to_model",
+      "tripo_generate_multiview_images",
+      "tripo_import_model",
+      "tripo_get_image_task_by_idempotency_key",
+      "tripo_list_model_assets",
+      "tripo_export_model",
+      "tripo_list_model_exports",
+      "tripo_texture_model",
+      "tripo_text_to_model",
+      "tripo_text_to_motion",
+      "tripo_upload_image",
+      "tripo_list_image_assets",
+      "tripo_uv_unwrap",
+      "tripo_split_image"
+    ]
+  },
+  "registered": true,
+  "advertisedVersions": {
+    "tripo_image_to_model": "v3.5-20261108",
+    "tripo_multiview_to_model": "v3.5-20261108",
+    "tripo_smart_low_poly_model": "P-v4.0-20261209"
+  },
+  "verifiedTaskVersions": [],
+  "accountReads": {
+    "tripo_list_model_assets": {
+      "page_size": 2,
+      "responseKeys": [
+        "models"
+      ],
+      "success": true
+    },
+    "tripo_list_model_tasks": {
+      "page_size": 2,
+      "responseKeys": [
+        "tasks"
+      ],
+      "success": true
+    }
+  },
+  "balance": {
+    "observed": "2026-12-20",
+    "source": "Tripo Studio signed-in 3D Workspace header in Chrome",
+    "displayedCredits": 3150,
+    "planVerified": false,
+    "accountQuote": null
+  },
+  "submittedTasks": 0,
+  "artworkUploads": 0,
+  "creditsSpent": 0,
+  "master": null,
+  "runtime": null,
+  "previousBaselinesVerified": true,
+  "legacyProduction": false,
+  "artisticAcceptance": "pending"
+}

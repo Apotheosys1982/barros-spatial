@@ -1,0 +1,14 @@
+{
+  "lab/index.html": "f43070f11ba88364fcb288488afa7188d1aa7929a5e1549c964d92ea09182ead",
+  "lab/demo.js": "cc2bc66820c362d5edd7a32b8f33b0dd5c6049fe74d480a88f5e566df56e998a",
+  "lab/test.js": "ebae50e6764fc4f98c9ac1d680302fdf0844ba78cadd509e5284febe350a684d",
+  "hyper/demo/index.html": "bc46aef7a844b0fadcf0518f95c5aa4c5c4b93c2255d8202a4b6c6b9ef692849",
+  "hyper/demo.mp4": "030bda01240d95c21b9b0ad4568aabc445380071a3b02893772c0297ceac14ca",
+  "evidence/run.json": "1e2ebabdea778ebd915512dc61b6f28a7ac4e8a3c03b448b6109ca818618b224",
+  "evidence/bloom.png": "c7dd556379e61b1345a0ad8368031a5954243602f9d5883fad9ea0c016b22917",
+  "evidence/direct.png": "8afd6aed9755fc548b523774d22141145c14544870fdb0a186f65a626e35ca73",
+  "registry.json": "349c9d1e49aa9b17dde1ef11d9ba21d08d1670f83f59ad6c782a83030e9ae52e",
+  "manifest.json": "d5934ed979633174c8175f5f0de0d8ab3854bdcb09437692c4bb3b4f28f6faeb",
+  "graph.json": "cc6357ae88b91f626d51c4a1668db1a121bbe2f230ef5eb154518b950697aea5",
+  "acquire.py": "2313fe38b52f6655c5fed4b47783f735fa631db9bfca596c32081820f72cfaab"
+}

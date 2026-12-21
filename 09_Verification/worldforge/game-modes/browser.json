@@ -1,0 +1,58 @@
+{
+  "sha256": "2f22a3d74506e5bc5dee12c441d1ee872c6e706147b33b12b6e92e6c454aac2d",
+  "checks": [
+    {
+      "label": "Tap Shift on and off during continuous movement",
+      "detail": true
+    },
+    {
+      "label": "Actual X key triggers animated paw swipe and opens then closes the villa door",
+      "detail": true
+    },
+    {
+      "label": "Third-person bluebird pecks, takes off, translates, glides and lands",
+      "detail": {
+        "start": [
+          0,
+          -0.04597531054059551,
+          7.4
+        ],
+        "glide": [
+          0,
+          2.382760258033986,
+          4.653964977438109
+        ],
+        "landed": [
+          0,
+          0.15600000000000003,
+          3.067568666793738
+        ]
+      }
+    },
+    {
+      "label": "Main menu launches live rival AI with actual catches and a pausable countdown timer",
+      "detail": {
+        "state": "running",
+        "left": 59.40000000000002,
+        "player": 0,
+        "opponent": 150,
+        "catches": [
+          0,
+          1
+        ],
+        "rival": [
+          1.687799462585777,
+          0,
+          5.096565865690884
+        ],
+        "target": "rabbit-0"
+      }
+    },
+    {
+      "label": "Full timed match ends with a result and rematch resets scores",
+      "detail": true
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

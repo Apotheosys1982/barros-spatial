@@ -1,0 +1,1 @@
+Seating agent independent review. B top maintains an uninterrupted horizon with tension hardware tying into dome. A fasteners work but flutes obscure views. C lancets suggest a chapel. Wall A supports the observatory narrative with restrained cornice and rays. B's fossils read as a geology exhibit, C backlit stone risks highlight clipping and competing with fire.

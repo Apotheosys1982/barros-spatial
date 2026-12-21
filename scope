@@ -1,0 +1,9 @@
+#!/usr/bin/env python3
+"""BARROS completion check. Resolve the active ledger relative to Mission Control."""
+from pathlib import Path
+import subprocess,sys
+root=Path(__file__).resolve().parent
+pointer=root/'00_MissionControl/latest-scope'
+ledger=(root/pointer.read_text().strip()).resolve(strict=True)
+if root not in ledger.parents: raise SystemExit('Ledger outside the project')
+raise SystemExit(subprocess.call([sys.executable,str(root/'09_Verification/scope.py'),str(ledger),*sys.argv[1:]]))

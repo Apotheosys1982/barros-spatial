@@ -1,0 +1,3 @@
+HTTP/2 401 
+x-error-code: GatedRepo
+x-error-message: Access to model stabilityai/stable-fast-3d is restricted. You must have access to it and be authenticated to access it. Please log in.

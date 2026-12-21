@@ -1,0 +1,50 @@
+{
+  "test_build": "82cf3cf8f4b94f33207400ab1efcdaf9cef374172c1f17d687b84b984da029b6",
+  "independent_source": "3a9d5da93fa2b90976562afa3a5b914bda24312adaedc3def8f5ae55027d2d4e",
+  "geometry": "6558f3ccc280393179f1756c3fd58b39d76942efc01bfe3c688e59f1a6b41d38",
+  "matches": false,
+  "renderer": "Mitsuba on explicit tree geometry",
+  "spp": 49,
+  "seed_stability": {
+    "coarse": true,
+    "fine": false
+  },
+  "pixels": 41139,
+  "camera": [
+    "orchard",
+    [
+      0.3,
+      1.4,
+      4.8
+    ],
+    [
+      0,
+      2.2,
+      15
+    ],
+    43
+  ],
+  "mesh_rt_difference": 0.0,
+  "results": {
+    "off": {
+      "masked_rgb_mae": 98.28026580810547,
+      "display_rgb_mae": 36.791534423828125,
+      "linear_32x18_mae": 0.11264968663454056
+    },
+    "mesh": {
+      "masked_rgb_mae": 25.953596115112305,
+      "display_rgb_mae": 23.877273559570312,
+      "linear_32x18_mae": 0.08848734945058823
+    },
+    "gaussian": {
+      "masked_rgb_mae": 33.66460037231445,
+      "display_rgb_mae": 25.253368377685547,
+      "linear_32x18_mae": 0.0894879624247551
+    },
+    "hybrid": {
+      "masked_rgb_mae": 28.697586059570312,
+      "display_rgb_mae": 24.366487503051758,
+      "linear_32x18_mae": 0.08852174878120422
+    }
+  }
+}

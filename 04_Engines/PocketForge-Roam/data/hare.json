@@ -1,0 +1,1 @@
+{"n":48,"cols":35,"dirs":8,"frames":{"idle":{"start":0,"count":4,"ms":260},"walk":{"start":4,"count":6,"ms":116},"run":{"start":10,"count":6,"ms":76},"turn":{"start":16,"count":3,"ms":70},"sit":{"start":19,"count":4,"ms":290},"jump":{"start":23,"count":4,"ms":143},"interact":{"start":27,"count":4,"ms":155},"react":{"start":31,"count":4,"ms":165}},"id":"hare","anchor":[0.5,0]}

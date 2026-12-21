@@ -1,0 +1,71 @@
+{
+  "scene": {
+    "title": "Salt Hall",
+    "units": "m",
+    "axes": "RH Y-up",
+    "seed": 174,
+    "hall": [
+      7,
+      7,
+      15
+    ],
+    "pool": [
+      4,
+      10
+    ],
+    "spawn": [
+      -2,
+      1.62,
+      13,
+      0.16,
+      -0.19
+    ],
+    "materials": [
+      "porcelain",
+      "lime",
+      "oxide",
+      "bronze",
+      "glass",
+      "water",
+      "chalk",
+      "navy"
+    ],
+    "sun": [
+      1,
+      0.66,
+      0.38
+    ],
+    "bounce": 1,
+    "sound": true,
+    "stairs": 6,
+    "debris": 140,
+    "interaction": [
+      "walk",
+      "look",
+      "bounce",
+      "capture",
+      "reset"
+    ],
+    "budgets": [
+      13,
+      64,
+      96,
+      256,
+      1024
+    ]
+  },
+  "atlas": "267150484e44a41c22ea328d24fe6392ed39fd5c26b10e183e07156007439676",
+  "slots": [
+    "emblem",
+    "cracks",
+    "peel",
+    "oxide"
+  ],
+  "profiles": {
+    "Slice": {
+      "bytes": 1486967,
+      "gzip": 1089055,
+      "sha256": "1f375162b84a07be1c8261b69fb05a0417b5a119a53220a36bb290b7feb78627"
+    }
+  }
+}

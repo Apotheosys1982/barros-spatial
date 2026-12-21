@@ -1,0 +1,10 @@
+Passed reversible steering, landing, snapshot replay, four gate runs [
+  { dir: -1, tuck: false, target: 0, ms: 800 },
+  { dir: -1, tuck: false, target: 1, ms: 241.66666666666666 },
+  { dir: -1, tuck: true, target: 0, ms: 800 },
+  { dir: -1, tuck: true, target: 1, ms: 241.66666666666666 },
+  { dir: 1, tuck: false, target: 0, ms: 800 },
+  { dir: 1, tuck: false, target: -1, ms: 241.66666666666666 },
+  { dir: 1, tuck: true, target: 0, ms: 800 },
+  { dir: 1, tuck: true, target: -1, ms: 241.66666666666666 }
+]

@@ -1,0 +1,44 @@
+{
+  "archive": "f53bb5ac7b696a50a72f1d6f5d72a7d2a178af1dfd8b991dece4a5f121d1df7e",
+  "reuse": "Read-only locked local Node installation and two content-verified native light fields, plus encoded WebP inputs. No application cache, assembled models or earlier distributions supplied. This is a warm transport rehydration.",
+  "entries": 272,
+  "Arroyo": {
+    "seconds": 5.662084583949763,
+    "sha256": "54756b9e689b28a7fdfc2f622cc29db99bd9bdbd3f9f33f2120799b62654d8b8",
+    "hits": [
+      "GI-closed",
+      "GI-open"
+    ]
+  },
+  "Arroyo-compact": {
+    "seconds": 1.1357198750483803,
+    "sha256": "4bf40cf79ce623fcff5b538f28a06626c9d601795fd01b37ffd07b2537fece42",
+    "hits": [
+      "mesh-house",
+      "mesh-rooms",
+      "mesh-garden",
+      "diffuse-oak",
+      "diffuse-walnut",
+      "diffuse-plaster",
+      "diffuse-travertine",
+      "diffuse-tile",
+      "diffuse-clay",
+      "diffuse-bronze",
+      "diffuse-iron",
+      "diffuse-boucle",
+      "diffuse-linen",
+      "diffuse-cedar",
+      "diffuse-cane",
+      "diffuse-gravel",
+      "diffuse-rock",
+      "diffuse-bark",
+      "diffuse-meadow",
+      "native-code",
+      "export-closed",
+      "GI-closed",
+      "export-open",
+      "GI-open",
+      "material-recipes"
+    ]
+  }
+}

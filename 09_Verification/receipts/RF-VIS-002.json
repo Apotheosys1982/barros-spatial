@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-17T23:44:46.893269+00:00",
+  "work_order_id": "RF-VIS-002",
+  "work_order_revision": "1.0.0",
+  "operation": "Summit technical checks only",
+  "environment": "Chrome ANGLE Metal Apple A18 Pro 8 GiB",
+  "method": "Offline tests, matched frames, path tracing, clean compilation and FFprobe",
+  "input_references": [
+    "04_Engines/RenderForge/Summit/world.json",
+    "04_Engines/RenderForge/Summit/evidence/design.png"
+  ],
+  "artifacts": [
+    "04_Engines/RenderForge/Summit/README.md",
+    "04_Engines/RenderForge/Summit/evidence/results.json",
+    "04_Engines/RenderForge/Summit/evidence/route.json",
+    "04_Engines/RenderForge/Summit/evidence/SHA256",
+    "04_Engines/RenderForge/Summit/Summit-Offline.zip",
+    "04_Engines/RenderForge/Summit/Summit-Source.zip"
+  ],
+  "observed_results": [
+    "58.70 FPS on sampled tour",
+    "672 walkthrough frames",
+    "600 trailer frames",
+    "Identical fresh build"
+  ],
+  "errors": [],
+  "corrective_actions": [
+    "Closed chair caps and revised key light"
+  ],
+  "status": "passed",
+  "checks": [
+    "Local technical scope only"
+  ],
+  "next_authorized_action": "Operator visual review"
+}

@@ -1,0 +1,129 @@
+[
+  {
+    "gate": 1,
+    "asset": "Ascendant-alpine-01",
+    "decision": {
+      "status": "pass",
+      "brief": "surface/alpine/candidates.txt",
+      "refinement": "surface/alpine/refined.png",
+      "decision": "surface/alpine/selection.md"
+    },
+    "files": {
+      "brief": "091f4074389e582b40a0d39e7b6ee780153bd75a85737d549fdcab75d7c0dba5",
+      "refinement": "03050c200acdef3ec9f2b64cc87e9c4d7235c5b35c2210d65b9c05b5dce8d073",
+      "decision": "4ed8d8de8e2b735e5bec5e854edbfd962c643bbf66d6453dafe965a0dab332da",
+      "candidate/A": "f9aee052aa4c488cbc92bb216d0d53eb71e612de625ab5402c203468ddf010d3",
+      "candidate/B": "f9aee052aa4c488cbc92bb216d0d53eb71e612de625ab5402c203468ddf010d3",
+      "candidate/C": "f9aee052aa4c488cbc92bb216d0d53eb71e612de625ab5402c203468ddf010d3"
+    },
+    "parent": null,
+    "candidates": {
+      "A": [
+        "surface/alpine/candidates.png",
+        "row A"
+      ],
+      "B": [
+        "surface/alpine/candidates.png",
+        "row B"
+      ],
+      "C": [
+        "surface/alpine/candidates.png",
+        "row C"
+      ]
+    },
+    "selected": "B",
+    "reviews": {
+      "ArtLead": "surface/alpine/review.md",
+      "Director": "surface/alpine/selection.md"
+    },
+    "reviewHashes": {
+      "ArtLead": "762f85dfbaf966372c74b94777ac0975cc0d4071ffcd961bab17290e56f765b1",
+      "Director": "4ed8d8de8e2b735e5bec5e854edbfd962c643bbf66d6453dafe965a0dab332da"
+    },
+    "corrections": [],
+    "sha256": "ad2f773f6147932ad94398802933e79dfe3108eacf937149abbe2d6309060eb4"
+  },
+  {
+    "gate": 2,
+    "asset": "Ascendant-alpine-01",
+    "decision": {
+      "status": "pass",
+      "front": "surface/alpine/refined.png",
+      "side": "surface/alpine/refined.png",
+      "threeQuarter": "surface/alpine/refined.png",
+      "closeup": "surface/alpine/refined.png",
+      "construction": "surface/alpine/refined.png",
+      "specification": "surface/alpine/spec.md"
+    },
+    "files": {
+      "front": "03050c200acdef3ec9f2b64cc87e9c4d7235c5b35c2210d65b9c05b5dce8d073",
+      "side": "03050c200acdef3ec9f2b64cc87e9c4d7235c5b35c2210d65b9c05b5dce8d073",
+      "threeQuarter": "03050c200acdef3ec9f2b64cc87e9c4d7235c5b35c2210d65b9c05b5dce8d073",
+      "closeup": "03050c200acdef3ec9f2b64cc87e9c4d7235c5b35c2210d65b9c05b5dce8d073",
+      "construction": "03050c200acdef3ec9f2b64cc87e9c4d7235c5b35c2210d65b9c05b5dce8d073",
+      "specification": "bbf860fd25a26d5d05a35c72aa4a36c513ed9c388c510c22c4082b753836a710"
+    },
+    "parent": "ad2f773f6147932ad94398802933e79dfe3108eacf937149abbe2d6309060eb4",
+    "corrections": [],
+    "sha256": "3dffb184bc975d7465ab47877153ece37002aa300b8e5af79c40e5effdeb4adf"
+  },
+  {
+    "gate": 3,
+    "asset": "Ascendant-alpine-01",
+    "decision": {
+      "status": "pass",
+      "model": "alpine.js",
+      "meshCheck": "surface/alpine/mesh.json",
+      "comparison": "surface/alpine/comparison.md"
+    },
+    "files": {
+      "model": "75a4dad8c88f8e169d68406ba07c52dd018731ef2a5c4eeb356b764b942234fa",
+      "meshCheck": "cc091191ee50d414f096da1a90e73f94763baf5aa2372afdfafec950ed3d1465",
+      "comparison": "6fec468fcf97bf894f6689c700b674026d344e6731ede7281ec1442af5292e6f"
+    },
+    "parent": "3dffb184bc975d7465ab47877153ece37002aa300b8e5af79c40e5effdeb4adf",
+    "corrections": [],
+    "sha256": "baf2406041ad33ba2019d39e14f284426e150973f3430fbf7b10d8c600259b1e"
+  },
+  {
+    "gate": 4,
+    "asset": "Ascendant-alpine-01",
+    "decision": {
+      "status": "pass",
+      "texture": "surface/maps/mineral.png",
+      "channels": "surface.js",
+      "detailRender": "surface/alpine/deposit.jpg",
+      "assessment": "surface/alpine/comparison.md"
+    },
+    "files": {
+      "texture": "25e3ad98f9dcf2f80c80dfb7ba814f74d61f0ca1eae399815584ddf65668fa54",
+      "channels": "477e84e3850b1ba81b0572701c48d41d0157b2b3ca186d3afe1b642f568e9ad4",
+      "detailRender": "eb4127e5850c19277813603013237a25013fef51e80f6330129360723b862323",
+      "assessment": "6fec468fcf97bf894f6689c700b674026d344e6731ede7281ec1442af5292e6f"
+    },
+    "parent": "baf2406041ad33ba2019d39e14f284426e150973f3430fbf7b10d8c600259b1e",
+    "corrections": [],
+    "sha256": "64437b795b8377556e804adca7f0060e379faedd36989e7d196695ec3bb52cc7"
+  },
+  {
+    "gate": 5,
+    "asset": "Ascendant-alpine-01",
+    "decision": {
+      "status": "pass",
+      "hero": "surface/alpine/hero.jpg",
+      "alternate": "surface/alpine/alternate.jpg",
+      "comparison": "surface/alpine/comparison.md",
+      "qa": "surface/alpine/qa.md",
+      "qaReviewer": "Crown reviewer"
+    },
+    "files": {
+      "hero": "2c0bee6af37e2d0f5fd3890b784a2d828aba975f4f7cf9801a9af0fdc75376df",
+      "alternate": "e400202cd819e1252f4846cbb29e077043e45674f0f008f5003756bb2f44a45a",
+      "comparison": "6fec468fcf97bf894f6689c700b674026d344e6731ede7281ec1442af5292e6f",
+      "qa": "73744a0b2679c3b3aeb9f39f41fbc576b7af28365060e66e41551aaca69e5074"
+    },
+    "parent": "64437b795b8377556e804adca7f0060e379faedd36989e7d196695ec3bb52cc7",
+    "corrections": [],
+    "sha256": "5f24a6c4104eb45a05f8c98982ee2912ccf295c74f9136c87f9827f811edfa2d"
+  }
+]

@@ -1,0 +1,45 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1">
+<title>Aether • Visual review 07</title>
+<style>
+*{box-sizing:border-box}body{color:#f2ecdf;background:#151615;margin:auto;max-width:1460px;padding:3vw;font:15px/1.5 system-ui}header,nav,.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{justify-content:space-between;border-bottom:1px solid #ffffff26;padding-bottom:18px}small,.meta{font:12px monospace;letter-spacing:2px;color:#ddba89}h1,h2{font:normal clamp(38px,5vw,75px)/1.1 Georgia;margin:28px 0 14px}h2{font-size:33px}p{color:#c1b8ac;margin:8px 0 18px;max-width:850px}a{color:inherit;text-underline-offset:4px}button,.play{background:#262825;color:#f8eddc;border:1px solid #ffffff20;border-radius:4px;padding:9px 13px;font:inherit;cursor:pointer;text-decoration:none}button[aria-pressed=true],.play{color:#1b1611;background:#e7c396}button:hover{border-color:#edc28c}nav{gap:6px;margin-bottom:15px}#pair{position:relative;overflow:hidden;aspect-ratio:5/3;background:#29231c}img{width:100%;display:block}#pair img{position:absolute;inset:0}#pair span{position:absolute;top:12px;background:#151615ce;padding:5px 10px;font-size:13px}#division{position:absolute;top:0;bottom:0;width:2px;background:#fff8e2;left:36%}input{width:100%;margin:15px auto;accent-color:#ffcf91;cursor:ew-resize}#cards,.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.tile{background:#242321;padding:12px;min-width:0}.tile img{margin-top:9px}section{margin-top:46px}footer{padding:32px 0}#cards img{cursor:zoom-in}figure{margin:0}figcaption{color:#d8cdbd;margin:6px 0 12px}@media(max-width:650px){#cards,.grid{grid-template-columns:1fr}body{font-size:13px;padding:16px}button{padding:7px}small{font-size:10px}}
+</style>
+<header><small>BARROS　/　RENDERFORGE　　07</small><a class=play href="Aether.html">Open playable ↗</a></header>
+<h1>Aether Observatory</h1>
+<p>Meridian and Zenith, from the same camera. Move the divider to inspect each change. These are frames from the offline builds. Artistic approval remains open.</p>
+<nav id="rooms"></nav>
+<div id="pair"><img id="now" alt="Zenith"><img id="then" alt="Meridian"><span style="left:12px">Meridian</span><span style="right:12px">Zenith</span><div id="division"></div></div>
+<input type=range id="split" aria-label="Meridian share of image" value=36>
+<section><small>01　/　ASSET INSPECTION</small><h2>From concept to construction</h2>
+<p>Each selection pairs a reference sheet with the actual model, two studio angles and a close view. The matching number key opens its in-room camera after Explore. Select an image to view it at full size.</p>
+<nav id="assets"></nav><div id="cards"></div></section>
+<section><small>02　/　LIGHT TRANSPORT</small><h2>Fixed camera and exposure</h2>
+<p>Both views use the same direct light and reflection captures. G switches the baked diffuse bounce contribution in the playable. The supersampled reference uses the same scene and bake.</p>
+<div class="grid" id="light"></div></section>
+<footer class="row"><a href="REPORT.md">Measurements and limitations</a> · <a href="scope.json">Execution ledger</a> · <a href="Walk.mp4">Navigation test</a></footer>
+<script>
+const by=id=>document.getElementById(id)
+const select=(id,list,fn)=>{
+ let nav=by(id)
+ for(let item of list){
+  let b=document.createElement('button');b.textContent=item[0];nav.append(b)
+  b.onclick=()=>{for(let x of nav.children)x.setAttribute('aria-pressed',x===b);fn(...item)}
+ }
+ nav.firstChild.click()
+}
+select("rooms",[['Lounge','front'],['Library','case'],['Hearth','fire'],['Sling','chair'],['Marble','stone'],['Copper','shades'],['Terrace','reverse'],['Wall','east'],['Telescope','scope'],['Console','console'],['Exterior','deck']],(_,id)=>{
+ by('now').src='evidence/'+id+'.jpg';by('then').src='evidence/old-'+id+'.jpg'
+})
+const move=()=>{by('then').style.clipPath='inset(0 '+(100-by('split').value)+'% 0 0)';by('division').style.left=by('split').value+'%'}
+by('split').oninput=move;move()
+by('pair').onpointerdown=e=>{e.currentTarget.setPointerCapture(e.pointerId);drag(e)}
+function drag(e){const r=by('pair').getBoundingClientRect();by('split').value=100*(e.clientX-r.left)/r.width;move()}
+by('pair').onpointermove=e=>{if(e.buttons)drag(e)}
+by('pair').ondragstart=()=>false
+const pic=(src,title)=>'<figure><a href="'+src+'"><img src="'+src+'" alt="'+title+'"></a><figcaption>'+title+'</figcaption></figure>'
+select('assets',[['1 Sofa','sofa','',1],['2 Chairs','chair','lounge',1],['3 Table','table','lounge',2],['4 Fireplace','hearth','library',1],['5 Shelves','shelves','library',2],['6 Telescope','telescope','instruments',1],['7 Console','console','instruments',2],['8 Pendant','pendant','library',3],['9 Glazing','glazing','envelope',1],['0 Wall','wall','envelope',2]],(title,id,team,row)=>{
+ const dir=team?'design/'+team+'/':'art/',a='evidence/'+id+'-'
+ by('cards').innerHTML='<div class=tile>'+pic(dir+'refined.png',team?'Design reference • row '+row:'Preserved Meridian design')+'<a href="'+dir+'spec.md">Construction brief</a>　<a href="'+(team?dir:'')+'qa.md">Independent review</a></div><div class=tile>'+pic(team?a+'0.jpg':'hero.jpg','Standalone render')+'</div>'+pic(team?a+'1.jpg':'alternate.jpg','Alternate angle')+pic(team?a+'2.jpg':'detail.jpg','Construction detail')+pic('evidence/key'+title[0]+'.jpg','Zenith • in the playable')+pic(team?dir+'candidates.png':'art/A.png',team?'Three concepts • row '+row:'Meridian • chosen direction')
+})
+by('light').innerHTML=[['no-bounce','Diffuse bounce off'],['bounce','Diffuse bounce on'],['atlas','Indirect lightmap'],['probes','Directional probes'],['offline','16-offset reference'],['radiance3840','Native 3840 × 2160']].map(([s,t])=>pic('evidence/'+s+'.png',t)).join('')
+by('light').innerHTML+=[['glass-off','West glazing • reflection contribution muted'],['glass-on','West glazing • final'],['glassEast-off','East glazing • reflection contribution muted'],['glassEast-on','East glazing • final'],['material-off','Table • maps removed and roughness raised'],['material-on','Table • mapped surfaces'],['instrument-off','Console • capture muted'],['instrument-on','Console • final']].map(([s,t])=>pic('evidence/'+s+'.jpg',t)).join('')
+</script></html>

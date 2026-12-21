@@ -1,0 +1,17 @@
+Latest authorized order: MF-ALP-003 • Supernova / Timberline continues MF-ALP-002
+Inspect the latest playable at /Users/johnbarros/Documents/Codex/2026-12-06/exactly-we-don-t-need-to/BARROS-Spatial/04_Engines/CapabilityForge/MF-ALP-003/lab/ALPINE.html
+MF03.01 Preserve the existing Supernova assembly and baseline without new reconstruction | MeshForge Implemented Verified | BLACKBOX.json masters/Supernova.blend
+MF03.02 Press jump to crouch, push off on the snow, open in flight, absorb and recover. Preserve steer and save. | MeshForge Implemented Verified | lab/proof/jump.json lab/proof/state.json proof/Jump.mp4
+MF03.03 Adjust the hem, knee weights, upper body, asymmetric arm balance and board attitude | MeshForge Implemented Verified | proof/contact.json lab/proof/skin.json lab/proof/exchange.json masters/Supernova-Motion.glb
+MF03.04 Show a short daytime run with moving nearby landmarks and distant alpine scenery | MeshForge Implemented Verified | lab/proof/D-glide.png lab/proof/inputs.json proof/Timberline.mp4
+MF03.05 Check the chase view, ground contact, cut tracks, spray and returned shadow | MeshForge Implemented Verified | lab/proof/D-air.png lab/proof/D-land.png lab/proof/browser.json
+MF03.06 Retain local playable, video and performance evidence | MeshForge Implemented Verified | proof/Timberline.json proof/Jump.json lab/proof/run-1280-60.json lab/proof/host-60.jsonl README.md
+MF03.07 Evaluate the study for artistic acceptance | Operator Partial Pending | lab/proof/comparison.json lab/proof/D-crouch.png lab/proof/D-spring.png lab/proof/D-air.png proof/Jump.mp4
+Outstanding
+1
+MF03.07 Partial Pending Independent review and John Barros approval pending Preserve the existing artistic baseline until accepted
+Missing or stale
+0
+Artistic authority requires an explicit operator decision. Measurements cannot provide it.
+ALERT. Review these items before reporting. Repeat with --review 9c3467acd15f9f72fa5f112c39c4563b9a826e871ab5d7585983d6f9a0b044a9
+Alerts acknowledged. Outstanding scope remains open.

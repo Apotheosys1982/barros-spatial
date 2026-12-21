@@ -1,0 +1,50 @@
+{
+  "input": "4aabc402a058d1e45c8ad038eb7878dfc77dac9492e6a9f2e6379926c8c73f4c",
+  "view": "rear",
+  "device": "cpu",
+  "threads": 3,
+  "pythonSocketGuard": true,
+  "grid": 160,
+  "bake": 768,
+  "stages": {
+    "imports": {
+      "elapsed": 1.1431282499688677,
+      "peakRSS": 268124160
+    },
+    "load": {
+      "elapsed": 4.473380166979041,
+      "peakRSS": 932773888
+    },
+    "triplanes": {
+      "elapsed": 13.26412695797626,
+      "peakRSS": 2068447232
+    },
+    "mesh": {
+      "elapsed": 16.774089999962598,
+      "peakRSS": 2291744768
+    },
+    "export": {
+      "elapsed": 19.83303858299041,
+      "peakRSS": 2291744768
+    }
+  },
+  "vertices": 8994,
+  "faces": 17984,
+  "bounds": [
+    [
+      -0.10390377044677734,
+      -0.22318202257156372,
+      -0.4868412911891937
+    ],
+    [
+      0.14220094680786133,
+      0.22136354446411133,
+      0.4976811408996582
+    ]
+  ],
+  "watertight": true,
+  "components": 1,
+  "sha256": "ae711e8e45b581aea2a1b622bf91a2eabb017df1ec5396593e518461de23cf91",
+  "bytes": 1320148,
+  "bakedPixels": 357226
+}

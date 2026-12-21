@@ -1,0 +1,185 @@
+{
+  "sha256": "94e286e581092b29df2945447057224fe880531a1d3c54b85101844ac687c182",
+  "checks": [
+    {
+      "label": "Tap Shift on and off during continuous movement",
+      "detail": true
+    }
+  ],
+  "errors": [
+    "page.waitForFunction: Timeout 12000ms exceeded."
+  ],
+  "state": {
+    "motion": {
+      "mode": "third",
+      "avatar": "cat",
+      "coat": "lynx",
+      "sprinting": false,
+      "swipe": 0,
+      "bird": null,
+      "critter": null,
+      "critterHidden": false,
+      "titleAnimals": [],
+      "following": true,
+      "targetAnimal": null,
+      "pounce": null,
+      "behavior": {
+        "action": "groom",
+        "idleTime": 11.599499999999983,
+        "phase": 0.4499375,
+        "sit": 1,
+        "groom": 1,
+        "lick": 0,
+        "wipe": 0.2758323950028761,
+        "inspect": 0,
+        "look": 0,
+        "sniff": 0,
+        "yarn": 0,
+        "nap": 0,
+        "load": 0,
+        "reach": 0,
+        "catchWeight": 0,
+        "settle": 0,
+        "dig": 0
+      },
+      "climbTarget": null,
+      "closeUp": false,
+      "player": {
+        "position": [
+          0,
+          0.14,
+          3.76
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "height": 0.59,
+        "grounded": true,
+        "crouched": false,
+        "gait": "idle",
+        "duration": 12.141666666666618,
+        "ticks": 1457,
+        "groundDistance": 0,
+        "gaitPhase": 0,
+        "landings": 0,
+        "jumps": 0,
+        "impacts": 0,
+        "steps": 0,
+        "climbYaw": null,
+        "swimEffort": 0,
+        "swimPhase": 0,
+        "pouncing": false,
+        "climbMantle": 0
+      },
+      "camera": [
+        0.12237372560479005,
+        0.7776743335993818,
+        4.581236052056154
+      ],
+      "rotation": [
+        -0.1268784720280664,
+        0.05801743895494201,
+        0.007434076042886685,
+        0.9901921857025137
+      ],
+      "yaw": 0,
+      "pitch": -0.06981317007977318,
+      "fov": 68,
+      "cameraContact": false,
+      "cameraCatClearance": 0.2344450217882017,
+      "flightSpeed": 10,
+      "flightVelocity": [
+        0,
+        0,
+        0
+      ],
+      "obstruction": 0.5562442072945003,
+      "transitioning": false,
+      "cameraEffects": {
+        "eye": 0.47,
+        "bob": 0,
+        "lateral": 0,
+        "roll": 0,
+        "landing": 0,
+        "fov": 68
+      },
+      "settings": {
+        "intensity": 0.58,
+        "fov": 68,
+        "reducedMotion": false,
+        "enabled": true,
+        "sprintFov": true
+      },
+      "audio": {
+        "flumeNodes": 0,
+        "volume": 0.86,
+        "muted": false,
+        "state": "running",
+        "ready": true,
+        "theme": "IndoorComfort",
+        "counts": {
+          "ui": 2,
+          "meow": 1,
+          "rush": 1,
+          "npcSplash": 2,
+          "drip": 4,
+          "paddle": 11,
+          "hop": 1,
+          "bird": 1,
+          "purr": 1,
+          "grass": 4
+        },
+        "errors": [],
+        "gains": {
+          "Master": 0.8600000143051147,
+          "Music": 0.5199999809265137,
+          "Ambience": 0.5799999833106995,
+          "Player": 0.7799999713897705,
+          "Animals": 0.6800000071525574,
+          "Environment": 0.800000011920929,
+          "MiniGames": 0.7200000286102295,
+          "Rewards": 0.800000011920929,
+          "Interface": 0.6600000262260437
+        },
+        "highWater": 5,
+        "voices": 1,
+        "mix": {
+          "Master": 0.86,
+          "Music": 0.52,
+          "Ambience": 0.58,
+          "Player": 0.78,
+          "Animals": 0.68,
+          "Environment": 0.8,
+          "MiniGames": 0.72,
+          "Rewards": 0.8,
+          "Interface": 0.66
+        },
+        "decoded": 49,
+        "played": 28
+      },
+      "captured": false,
+      "lookCapture": "released",
+      "solids": 798,
+      "attachmentVisible": true,
+      "proxyVisible": false,
+      "catVisible": true,
+      "stunt": null,
+      "lastStunt": null
+    },
+    "activity": {
+      "state": "idle",
+      "left": 0,
+      "player": 0,
+      "opponent": 0,
+      "catches": [
+        0,
+        0
+      ],
+      "rival": null,
+      "target": null
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "asset": "Lanternwood-courier-kit-01",
+  "selected": "B",
+  "candidates": {
+    "A": [
+      "direction/concepts.png",
+      "left"
+    ],
+    "B": [
+      "direction/concepts.png",
+      "center"
+    ],
+    "C": [
+      "direction/concepts.png",
+      "right"
+    ]
+  },
+  "reviews": {
+    "concept_direction": "direction/review-direction.md",
+    "concept_pixels": "direction/review-pixels.md"
+  },
+  "gates": [
+    {
+      "status": "pass",
+      "brief": "direction/brief.md",
+      "refinement": "direction/kit.png",
+      "decision": "direction/decision.md"
+    },
+    {
+      "status": "pass",
+      "front": "direction/kit.png",
+      "side": "direction/kit.png",
+      "threeQuarter": "direction/kit.png",
+      "closeup": "direction/kit.png",
+      "construction": "direction/kit.png",
+      "specification": "direction/spec.md"
+    },
+    {
+      "status": "pass",
+      "model": "src/kit.js",
+      "meshCheck": "direction/check.json",
+      "comparison": "direction/check.md"
+    },
+    {
+      "status": "pass",
+      "texture": "direction/kit.png",
+      "channels": "src/kit.css",
+      "detailRender": "direction/desktop.png",
+      "assessment": "direction/check.md"
+    },
+    {
+      "status": "pass",
+      "hero": "direction/desktop.png",
+      "alternate": "direction/compact.png",
+      "comparison": "direction/check.md",
+      "qaReviewer": "independent_qa",
+      "qa": "direction/review-qa.md"
+    },
+    {
+      "status": "pending",
+      "playable": "Aether.html",
+      "room": "room.jpg",
+      "performance": "performance.json",
+      "assessment": "environment.md",
+      "operatorApproval": "operator.md"
+    }
+  ],
+  "corrections": []
+}

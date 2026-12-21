@@ -1,0 +1,409 @@
+{
+  "host": "Apple A18 Pro 8 GB · Chrome headless · 844 × 390 at 1x · offline desktop resources",
+  "runs": [
+    {
+      "id": "reversal",
+      "time": 102.364937667,
+      "summary": "AUTOPILOT / AVALANCHE CROWN\nRUN COMPLETE\nRACE TIME\n1:36.79\nGATES\n42 / 42\nSTYLE PTS\n7,300\n\n+0 s penalties · Practice · 21 boosts\n\nMain menu\nRetry"
+    },
+    {
+      "id": "duelFilm",
+      "time": 102.26103366699999,
+      "summary": "EXPERT DUEL / AVALANCHE CROWN\nRUN COMPLETE\nRACE TIME\n1:36.79\nGATES\n42 / 42\nSTYLE PTS\n7,300\n\n+0 s penalties · Male wins by 0.63 s\n\nMain menu\nWatch again\nReview finish"
+    },
+    {
+      "id": "duelFilm",
+      "time": 102.19212808399999,
+      "summary": "EXPERT DUEL / AVALANCHE CROWN\nRUN COMPLETE\nRACE TIME\n1:36.79\nGATES\n42 / 42\nSTYLE PTS\n7,300\n\n+0 s penalties · Male wins by 0.63 s\n\nMain menu\nWatch again\nReview finish"
+    },
+    {
+      "id": "reversal",
+      "time": 102.12489816699998,
+      "summary": "AUTOPILOT / AVALANCHE CROWN\nRUN COMPLETE\nRACE TIME\n1:36.79\nGATES\n42 / 42\nSTYLE PTS\n7,300\n\n+0 s penalties · Practice · 21 boosts\n\nMain menu\nRetry"
+    },
+    {
+      "id": "duelFilm",
+      "time": 102.21706679100002,
+      "summary": "EXPERT DUEL / AVALANCHE CROWN\nRUN COMPLETE\nRACE TIME\n1:36.79\nGATES\n42 / 42\nSTYLE PTS\n7,300\n\n+0 s penalties · Male wins by 0.63 s\n\nMain menu\nWatch again\nReview finish"
+    },
+    {
+      "id": "duelFilm",
+      "time": 102.29239650000004,
+      "summary": "EXPERT DUEL / AVALANCHE CROWN\nRUN COMPLETE\nRACE TIME\n1:36.79\nGATES\n42 / 42\nSTYLE PTS\n7,300\n\n+0 s penalties · Male wins by 0.63 s\n\nMain menu\nWatch again\nReview finish"
+    },
+    {
+      "id": "reversal",
+      "time": 102.14764566699998,
+      "summary": "AUTOPILOT / AVALANCHE CROWN\nRUN COMPLETE\nRACE TIME\n1:36.79\nGATES\n42 / 42\nSTYLE PTS\n7,300\n\n+0 s penalties · Practice · 21 boosts\n\nMain menu\nRetry"
+    },
+    {
+      "id": "duelFilm",
+      "time": 102.273294292,
+      "summary": "EXPERT DUEL / AVALANCHE CROWN\nRUN COMPLETE\nRACE TIME\n1:36.79\nGATES\n42 / 42\nSTYLE PTS\n7,300\n\n+0 s penalties · Male wins by 0.63 s\n\nMain menu\nWatch again\nReview finish"
+    }
+  ],
+  "samples": [
+    {
+      "elapsed": 1.3209545830000002,
+      "id": "reversal",
+      "s": 25.093363765115935,
+      "t": 151,
+      "heap": 410000000,
+      "system": "Mon Dec 21 03:14:14 UTC 2026\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t82%; charging; 2:40 remaining present: true\nNote: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nvm.swapusage: total = 2048.00M  used = 1097.12M  free = 950.88M  (encrypted)\nSystem-wide memory free percentage: 36%\n"
+    },
+    {
+      "elapsed": 30.179221665999997,
+      "id": "reversal",
+      "s": 1197.833762457931,
+      "t": 3613,
+      "heap": 410000000,
+      "system": "Mon Dec 21 03:14:43 UTC 2026\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t82%; charging; 2:50 remaining present: true\nNote: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nvm.swapusage: total = 2048.00M  used = 1097.12M  free = 950.88M  (encrypted)\nSystem-wide memory free percentage: 41%\n"
+    },
+    {
+      "elapsed": 60.176478916,
+      "id": "reversal",
+      "s": 2460.321307030877,
+      "t": 7213,
+      "heap": 410000000,
+      "system": "Mon Dec 21 03:15:13 UTC 2026\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t82%; charging; 2:50 remaining present: true\nNote: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nvm.swapusage: total = 2048.00M  used = 1097.12M  free = 950.88M  (encrypted)\nSystem-wide memory free percentage: 42%\n"
+    },
+    {
+      "elapsed": 90.132082083,
+      "id": "reversal",
+      "s": 3703.8681784059045,
+      "t": 10809,
+      "heap": 410000000,
+      "system": "Mon Dec 21 03:15:43 UTC 2026\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t83%; charging; 3:00 remaining present: true\nNote: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nvm.swapusage: total = 2048.00M  used = 1097.12M  free = 950.88M  (encrypted)\nSystem-wide memory free percentage: 42%\n"
+    },
+    {
+      "elapsed": 120.37514070799999,
+      "id": "duelFilm",
+      "s": 708.7852080642898,
+      "t": 2144,
+      "heap": 410000000,
+      "system": "Mon Dec 21 03:16:13 UTC 2026\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t83%; charging; 3:00 remaining present: true\nNote: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nvm.swapusage: total = 2048.00M  used = 1097.12M  free = 950.88M  (encrypted)\nSystem-wide memory free percentage: 40%\n"
+    },
+    {
+      "elapsed": 150.319634041,
+      "id": "duelFilm",
+      "s": 1919.5211616743104,
+      "t": 5742,
+      "heap": 410000000,
+      "system": "Mon Dec 21 03:16:43 UTC 2026\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t83%; charging; 3:10 remaining present: true\nNote: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nvm.swapusage: total = 2048.00M  used = 1097.12M  free = 950.88M  (encrypted)\nSystem-wide memory free percentage: 41%\n"
+    },
+    {
+      "elapsed": 180.271039583,
+      "id": "duelFilm",
+      "s": 3178.7889362310957,
+      "t": 9336,
+      "heap": 410000000,
+      "system": "Mon Dec 21 03:17:13 UTC 2026\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t83%; charging; 3:10 remaining present: true\nNote: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nvm.swapusage: total = 2048.00M  used = 1097.12M  free = 950.88M  (encrypted)\nSystem-wide memory free percentage: 38%\n"
+    },
+    {
+      "elapsed": 210.348186166,
+      "id": "duelFilm",
+      "s": 209.57142623162264,
+      "t": 670,
+      "heap": 410000000,
+      "system": "Mon Dec 21 03:17:43 UTC 2026\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t83%; charging; 3:20 remaining present: true\nNote: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nvm.swapusage: total = 2048.00M  used = 1097.12M  free = 950.88M  (encrypted)\nSystem-wide memory free percentage: 40%\n"
+    },
+    {
+      "elapsed": 240.297110625,
+      "id": "duelFilm",
+      "s": 1421.5364390085524,
+      "t": 4264,
+      "heap": 410000000,
+      "system": "Mon Dec 21 03:18:13 UTC 2026\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t83%; charging; 3:20 remaining present: true\nNote: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nvm.swapusage: total = 2048.00M  used = 1097.12M  free = 950.88M  (encrypted)\nSystem-wide memory free percentage: 41%\n"
+    },
+    {
+      "elapsed": 270.245714166,
+      "id": "duelFilm",
+      "s": 2686.113847309939,
+      "t": 7858,
+      "heap": 410000000,
+      "system": "Mon Dec 21 03:18:43 UTC 2026\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t83%; charging; 3:30 remaining present: true\nNote: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nvm.swapusage: total = 2048.00M  used = 1097.12M  free = 950.88M  (encrypted)\nSystem-wide memory free percentage: 40%\n"
+    },
+    {
+      "elapsed": 300.209345791,
+      "id": "duelFilm",
+      "s": 3940.3982232751273,
+      "t": 11454,
+      "heap": 410000000,
+      "system": "Mon Dec 21 03:19:13 UTC 2026\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t83%; charging; 3:30 remaining present: true\nNote: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nvm.swapusage: total = 2048.00M  used = 1097.12M  free = 950.88M  (encrypted)\nSystem-wide memory free percentage: 39%\n"
+    },
+    {
+      "elapsed": 330.28245870800004,
+      "id": "reversal",
+      "s": 913.7351150410898,
+      "t": 2792,
+      "heap": 410000000,
+      "system": "Mon Dec 21 03:19:43 UTC 2026\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t83%; charging; 3:40 remaining present: true\nNote: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nvm.swapusage: total = 2048.00M  used = 1097.12M  free = 950.88M  (encrypted)\nSystem-wide memory free percentage: 37%\n"
+    },
+    {
+      "elapsed": 360.23777750000005,
+      "id": "reversal",
+      "s": 2159.668285169574,
+      "t": 6388,
+      "heap": 410000000,
+      "system": "Mon Dec 21 03:20:13 UTC 2026\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t83%; charging; 3:40 remaining present: true\nNote: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nvm.swapusage: total = 2048.00M  used = 1097.12M  free = 950.88M  (encrypted)\nSystem-wide memory free percentage: 36%\n"
+    },
+    {
+      "elapsed": 390.209310875,
+      "id": "reversal",
+      "s": 3395.5775705408837,
+      "t": 9984,
+      "heap": 410000000,
+      "system": "Mon Dec 21 03:20:43 UTC 2026\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t83%; charging; 3:43 remaining present: true\nNote: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nvm.swapusage: total = 2048.00M  used = 1097.12M  free = 950.88M  (encrypted)\nSystem-wide memory free percentage: 41%\n"
+    },
+    {
+      "elapsed": 420.331364833,
+      "id": "duelFilm",
+      "s": 457.3011311605378,
+      "t": 1338,
+      "heap": 410000000,
+      "system": "Mon Dec 21 03:21:13 UTC 2026\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t83%; charging; 3:43 remaining present: true\nNote: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nvm.swapusage: total = 2048.00M  used = 1097.12M  free = 950.88M  (encrypted)\nSystem-wide memory free percentage: 42%\n"
+    },
+    {
+      "elapsed": 450.272446833,
+      "id": "duelFilm",
+      "s": 1621.4911698272836,
+      "t": 4930,
+      "heap": 410000000,
+      "system": "Mon Dec 21 03:21:43 UTC 2026\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t83%; charging; 3:33 remaining present: true\nNote: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nvm.swapusage: total = 2048.00M  used = 1097.12M  free = 950.88M  (encrypted)\nSystem-wide memory free percentage: 41%\n"
+    },
+    {
+      "elapsed": 480.233075541,
+      "id": "duelFilm",
+      "s": 2906.5970643470423,
+      "t": 8526,
+      "heap": 410000000,
+      "system": "Mon Dec 21 03:22:13 UTC 2026\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t83%; charging; 3:33 remaining present: true\nNote: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nvm.swapusage: total = 2048.00M  used = 1097.12M  free = 950.88M  (encrypted)\nSystem-wide memory free percentage: 43%\n"
+    },
+    {
+      "elapsed": 510.184900333,
+      "id": "duelFilm",
+      "s": 4074.724301288456,
+      "t": 11615,
+      "heap": 410000000,
+      "system": "Mon Dec 21 03:22:43 UTC 2026\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t83%; charging; 3:23 remaining present: true\nNote: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nvm.swapusage: total = 2048.00M  used = 1097.12M  free = 950.88M  (encrypted)\nSystem-wide memory free percentage: 43%\n"
+    },
+    {
+      "elapsed": 540.301554583,
+      "id": "duelFilm",
+      "s": 1141.208762457931,
+      "t": 3462,
+      "heap": 410000000,
+      "system": "Mon Dec 21 03:23:13 UTC 2026\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t83%; charging; 3:23 remaining present: true\nNote: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nvm.swapusage: total = 2048.00M  used = 1097.12M  free = 950.88M  (encrypted)\nSystem-wide memory free percentage: 38%\n"
+    },
+    {
+      "elapsed": 570.25716125,
+      "id": "duelFilm",
+      "s": 2409.4415424225917,
+      "t": 7056,
+      "heap": 410000000,
+      "system": "Mon Dec 21 03:23:43 UTC 2026\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t83%; charging; 3:13 remaining present: true\nNote: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nvm.swapusage: total = 2048.00M  used = 1097.12M  free = 950.88M  (encrypted)\nSystem-wide memory free percentage: 41%\n"
+    },
+    {
+      "elapsed": 600.280257291,
+      "id": "duelFilm",
+      "s": 3647.5355667659965,
+      "t": 10660,
+      "heap": 410000000,
+      "system": "Mon Dec 21 03:24:13 UTC 2026\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t83%; charging; 3:13 remaining present: true\nNote: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nvm.swapusage: total = 2048.00M  used = 1097.12M  free = 950.88M  (encrypted)\nSystem-wide memory free percentage: 40%\n"
+    },
+    {
+      "elapsed": 630.431171708,
+      "id": "reversal",
+      "s": 666.2014714469643,
+      "t": 1996,
+      "heap": 410000000,
+      "system": "Mon Dec 21 03:24:43 UTC 2026\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t83%; charging; 3:23 remaining present: true\nNote: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nvm.swapusage: total = 2048.00M  used = 1097.12M  free = 950.88M  (encrypted)\nSystem-wide memory free percentage: 40%\n"
+    },
+    {
+      "elapsed": 660.39327925,
+      "id": "reversal",
+      "s": 1864.261731807865,
+      "t": 5592,
+      "heap": 410000000,
+      "system": "Mon Dec 21 03:25:13 UTC 2026\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t83%; charging; 3:23 remaining present: true\nNote: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nvm.swapusage: total = 2048.00M  used = 1097.12M  free = 950.88M  (encrypted)\nSystem-wide memory free percentage: 38%\n"
+    },
+    {
+      "elapsed": 690.3595547909999,
+      "id": "reversal",
+      "s": 3130.851869165935,
+      "t": 9188,
+      "heap": 410000000,
+      "system": "Mon Dec 21 03:25:43 UTC 2026\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t83%; charging; 3:33 remaining present: true\nNote: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nvm.swapusage: total = 2048.00M  used = 1097.12M  free = 950.88M  (encrypted)\nSystem-wide memory free percentage: 40%\n"
+    },
+    {
+      "elapsed": 720.461803875,
+      "id": "duelFilm",
+      "s": 161.26641156122795,
+      "t": 536,
+      "heap": 410000000,
+      "system": "Mon Dec 21 03:26:13 UTC 2026\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t83%; charging; 3:33 remaining present: true\nNote: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nvm.swapusage: total = 2048.00M  used = 1097.12M  free = 950.88M  (encrypted)\nSystem-wide memory free percentage: 41%\n"
+    },
+    {
+      "elapsed": 750.447998125,
+      "id": "duelFilm",
+      "s": 1376.9139484814236,
+      "t": 4134,
+      "heap": 410000000,
+      "system": "Mon Dec 21 03:26:43 UTC 2026\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t83%; charging; 3:41 remaining present: true\nNote: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nvm.swapusage: total = 2048.00M  used = 1097.12M  free = 950.88M  (encrypted)\nSystem-wide memory free percentage: 40%\n"
+    },
+    {
+      "elapsed": 780.394749666,
+      "id": "duelFilm",
+      "s": 2637.9523073142736,
+      "t": 7728,
+      "heap": 410000000,
+      "system": "Mon Dec 21 03:27:13 UTC 2026\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t84%; charging; 3:51 remaining present: true\nNote: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nvm.swapusage: total = 2048.00M  used = 1097.12M  free = 950.88M  (encrypted)\nSystem-wide memory free percentage: 40%\n"
+    },
+    {
+      "elapsed": 810.3862445,
+      "id": "duelFilm",
+      "s": 3894.1681784059674,
+      "t": 11328,
+      "heap": 410000000,
+      "system": "Mon Dec 21 03:27:43 UTC 2026\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t84%; charging; 3:51 remaining present: true\nNote: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nvm.swapusage: total = 2048.00M  used = 1097.12M  free = 950.88M  (encrypted)\nSystem-wide memory free percentage: 41%\n"
+    },
+    {
+      "elapsed": 840.502824208,
+      "id": "duelFilm",
+      "s": 872.7980896856761,
+      "t": 2666,
+      "heap": 410000000,
+      "system": "Mon Dec 21 03:28:13 UTC 2026\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t84%; charging; 3:41 remaining present: true\nNote: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nvm.swapusage: total = 2048.00M  used = 1097.12M  free = 950.88M  (encrypted)\nSystem-wide memory free percentage: 42%\n"
+    },
+    {
+      "elapsed": 870.4532565000001,
+      "id": "duelFilm",
+      "s": 2111.746788969396,
+      "t": 6260,
+      "heap": 410000000,
+      "system": "Mon Dec 21 03:28:43 UTC 2026\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t84%; charging; 3:41 remaining present: true\nNote: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nvm.swapusage: total = 2048.00M  used = 1097.12M  free = 950.88M  (encrypted)\nSystem-wide memory free percentage: 42%\n"
+    },
+    {
+      "elapsed": 900.4225182499999,
+      "id": "duelFilm",
+      "s": 3351.0104226675962,
+      "t": 9856,
+      "heap": 410000000,
+      "system": "Mon Dec 21 03:29:13 UTC 2026\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t84%; charging; 3:51 remaining present: true\nNote: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nvm.swapusage: total = 2048.00M  used = 1097.12M  free = 950.88M  (encrypted)\nSystem-wide memory free percentage: 40%\n"
+    }
+  ],
+  "frames": {
+    "frames": 53987,
+    "seconds": 900.3972,
+    "fps": 59.95909360890949,
+    "p50": 16.699999999953434,
+    "p95": 16.70000000006985,
+    "p99": 16.800000000046566,
+    "worst": 150
+  },
+  "bins": {
+    "Sun shelf": {
+      "frames": 1,
+      "seconds": 0.01659999999999991,
+      "fps": 60.24096385542202,
+      "p50": 16.59999999999991,
+      "p95": 16.59999999999991,
+      "p99": 16.59999999999991,
+      "worst": 16.59999999999991
+    },
+    "Summit Overlook": {
+      "frames": 5343,
+      "seconds": 89.56310000000005,
+      "fps": 59.65626468936423,
+      "p50": 16.699999999953434,
+      "p95": 16.79999999993015,
+      "p99": 16.800000000046566,
+      "worst": 150
+    },
+    "Serpent’s Spine": {
+      "frames": 9353,
+      "seconds": 155.99390000000008,
+      "fps": 59.9574726960477,
+      "p50": 16.699999999953434,
+      "p95": 16.70000000006985,
+      "p99": 16.800000000046566,
+      "worst": 50.10000000000582
+    },
+    "Glacier Divide": {
+      "frames": 7568,
+      "seconds": 126.12849999999992,
+      "fps": 60.0022992424393,
+      "p50": 16.699999999953434,
+      "p95": 16.70000000006985,
+      "p99": 16.800000000046566,
+      "worst": 16.800000000046566
+    },
+    "Thunder Basin": {
+      "frames": 8847,
+      "seconds": 147.44359999999998,
+      "fps": 60.002604385676975,
+      "p50": 16.699999999953434,
+      "p95": 16.70000000006985,
+      "p99": 16.800000000046566,
+      "worst": 16.800000000046566
+    },
+    "Timberfall": {
+      "frames": 12600,
+      "seconds": 209.99190000000007,
+      "fps": 60.00231437498301,
+      "p50": 16.699999999953434,
+      "p95": 16.70000000006985,
+      "p99": 16.800000000046566,
+      "worst": 16.800000000046566
+    },
+    "The Crown Drop": {
+      "frames": 4389,
+      "seconds": 73.14699999999995,
+      "fps": 60.0024607981189,
+      "p50": 16.699999999953434,
+      "p95": 16.70000000006985,
+      "p99": 16.800000000046566,
+      "worst": 16.800000000046566
+    },
+    "drop": {
+      "frames": 2615,
+      "seconds": 43.58129999999999,
+      "fps": 60.00279936578305,
+      "p50": 16.699999999953434,
+      "p95": 16.70000000006985,
+      "p99": 16.800000000046566,
+      "worst": 16.800000000046566
+    },
+    "Victory Runout": {
+      "frames": 1638,
+      "seconds": 27.31589999999995,
+      "fps": 59.96507528582265,
+      "p50": 16.699999999953434,
+      "p95": 16.79999999993015,
+      "p99": 16.800000000046566,
+      "worst": 33.30000000000291
+    },
+    "deceleration": {
+      "frames": 1353,
+      "seconds": 22.549099999999946,
+      "fps": 60.00239477407094,
+      "p50": 16.699999999953434,
+      "p95": 16.70000000006985,
+      "p99": 16.800000000046566,
+      "worst": 16.800000000046566
+    },
+    "powder": {
+      "frames": 280,
+      "seconds": 4.666300000000017,
+      "fps": 60.00471465615133,
+      "p50": 16.699999999953434,
+      "p95": 16.79999999998836,
+      "p99": 16.800000000046566,
+      "worst": 16.800000000046566
+    }
+  },
+  "before": "Mon Dec 21 03:14:11 UTC 2026\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t82%; charging; 2:40 remaining present: true\nNote: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nvm.swapusage: total = 2048.00M  used = 1097.12M  free = 950.88M  (encrypted)\nSystem-wide memory free percentage: 45%\n",
+  "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+  "elapsed": 900.499708416,
+  "after": "Mon Dec 21 03:29:13 UTC 2026\nNow drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t84%; charging; 3:51 remaining present: true\nNote: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded\nvm.swapusage: total = 2048.00M  used = 1097.12M  free = 950.88M  (encrypted)\nSystem-wide memory free percentage: 40%\n"
+}

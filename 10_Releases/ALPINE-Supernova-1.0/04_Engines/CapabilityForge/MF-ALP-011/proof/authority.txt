@@ -1,0 +1,6 @@
+{
+  "asset": "Supernova-Weddle-held-008",
+  "verifiedThrough": 5,
+  "sha256": "f0240eb8ce2a3b7ebbb68f4f1e4aa757cb3064a2a1658306cbf95b11a8dee00b",
+  "scope": "Local evidence integrity only. No release or artistic authority conferred."
+}

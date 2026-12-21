@@ -1,0 +1,36 @@
+{
+  "order": "RF-GAME-014C",
+  "hashes": {
+    "WHITEOUT.html": "ffaf3ad66d83ff9f95303b61a19512ed48cff24b31faf0daad3fb4c58ee9d8cc",
+    "WHITEOUT-source.zip": "79e0d2397d840efd8f2b7ab248294b5b9b78a98e9f94b2892c5b85ffaf62df9a",
+    "proof/hosting.json": "e3cc2597db77b2426c16d78335f179a7a1c88dccc85ce59029b28484ca3abc01",
+    "foley/shot.bin": "bbeaaac4e9971a6849e61db0a0ddf0ef7a9e0be9fbf82dcb62a1e60afed92bb1",
+    "foley/snow.bin": "4ab2f2f056e57bdea26206ee114a8772d6557d98c422c89fa37b27c41a1edf74",
+    "foley/sources.json": "703c139d0f7416d3adf0c8ce9a25ad6fdaa22df90262fe73a9188cfbb9b512a3",
+    "proof/cases.jpg": "de8baf6c4102ccd6c4383ea9c6a8967bd1da375f0aba2ea579b1d524bac2eecf",
+    "proof/clean.log": "fb0111cfe81e7531aabb26b12e046aea9125edf2153ac201477fc08096717a9b",
+    "proof/collision.json": "756b71a6c27b82d8e06a1bca49c2d0b7165ebaab3b71d7d92000f5ae536f5ad1",
+    "proof/cycle.json": "72a6e763ecd48235087d8975dc7c76dbc0f4a818211bd4cff135bd55282f2996",
+    "proof/demo.mp3": "6dca77ea0712dee167e53d0271375e5846392a59168c8dda75aae8e0bbed1c23",
+    "proof/desktop-check.log": "d2c6622a59241c6055fc6edc44c355628e5fc9bbb02476e3e5e6a8b0fab231b7",
+    "proof/flash.jpg": "4450372d05a885407290293e18cb66a92c8cdab1c78cea4f6b3a347740fb2939",
+    "proof/hand.jpg": "a8d8203ac13be409100a81f64bb6f7c68e14dc4f52f10ea81228488a9cc96739",
+    "proof/hip.jpg": "e609c0f6e931a2c277794ddd939f874f738c6c2ee6efff0ef5464ce746e1ec2a",
+    "proof/impact.jpg": "152a2e7f7abc0e9c84adaa4e7efa827313d8aa28ef4e7ea6b55c7c4d8c499a1f",
+    "proof/legacy-check.json": "a7f0979c474d18426e33f7af92e637e9338db8c7fae8e397c7ae51ceacbe7c8e",
+    "proof/live.log": "2807903301c7a26287f3cd4750c7c5179c57fd80e73b1a7e57151cf320189e23",
+    "proof/live/game.jpg": "36c6f9d6525d59caa669f896ce7e62188079e93a307ccf955acb9a1084b56021",
+    "proof/live/gestures.json": "41b85fc3c1988d06725e5f5a4a98ce670224107c7add08bd93582c5e0c41cabe",
+    "proof/live/zoom.jpg": "9c23625ada4f0770f7b96e85acac9a310269147a1304f6198fc29bb116d39a5d",
+    "proof/other-preserved.log": "bdb37fa1931f6c49b6b1cefc5c9eb3bd01e5cb19971c5f0b5330426733afd59f",
+    "proof/phone/mission.json": "5bfd4b9a3807b41d674a899e9bfecdc43dcf9955b48a490e7848fe70069191a8",
+    "proof/reload.jpg": "bafccaf9aaed7dd120d2225aad67d896bce5d69300a396ba27e4845f7e243a47",
+    "ridge/art.lock.json": "ad6f44f3e3e24c4e4ebb22be70d057ef7c5eeef925fe71332bdce8523cc22a6c"
+  },
+  "deployment": "https://6b2546ee9fc53a1f64e37d9e--barros-whiteout.netlify.app",
+  "limitations": [
+    "Chrome emulation, no physical phone test",
+    "A prior shared capabilities registry differs from its Solstice digest. Legacy production file digests match.",
+    "Artistic review pending."
+  ]
+}

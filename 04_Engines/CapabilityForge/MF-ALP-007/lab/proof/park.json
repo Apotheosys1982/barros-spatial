@@ -1,0 +1,1012 @@
+{
+  "tests": [
+    {
+      "surface": "Mountain",
+      "tuck": false,
+      "score": 10,
+      "seconds": 31.516666666666666,
+      "drop": 126.96926738820055,
+      "angles": [
+        360,
+        360,
+        720,
+        360
+      ],
+      "preload": [
+        0.9990129786846732,
+        0.999933422399412,
+        0.9999422833082204,
+        0.9993727769462825
+      ],
+      "fullGrabTicks": 150,
+      "maxGripProxyErrorMetres": 1.802243283025095e-15,
+      "trackSamples": 2888,
+      "landings": [
+        {
+          "name": "LandingCompleted",
+          "id": "1-7",
+          "tick": 898,
+          "lip": 0,
+          "turns": 1,
+          "grab": true,
+          "grabName": "Weddle",
+          "peak": 5.04409786028648,
+          "seconds": 1.5166666666666666,
+          "points": 460,
+          "chain": 0,
+          "s": 86.70899948232457
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1-13",
+          "tick": 1900,
+          "lip": 1,
+          "turns": -1,
+          "grab": false,
+          "grabName": "",
+          "peak": 5.815913973273874,
+          "seconds": 1.7083333333333333,
+          "points": 360,
+          "chain": 0,
+          "s": 215.8936464401262
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1-19",
+          "tick": 2836,
+          "lip": 2,
+          "turns": 2,
+          "grab": true,
+          "grabName": "Weddle",
+          "peak": 5.8860091885853985,
+          "seconds": 1.8,
+          "points": 820,
+          "chain": 0,
+          "s": 338.8123282436012
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1-24",
+          "tick": 3656,
+          "lip": 3,
+          "turns": 1,
+          "grab": true,
+          "grabName": "Indy",
+          "peak": 3.802250802311232,
+          "seconds": 1.3416666666666666,
+          "points": 460,
+          "chain": 0,
+          "s": 442.7120870053046
+        }
+      ]
+    },
+    {
+      "surface": "Mountain",
+      "tuck": true,
+      "score": 10,
+      "seconds": 23.825,
+      "drop": 126.96926738820055,
+      "angles": [
+        360,
+        360,
+        720,
+        360
+      ],
+      "preload": [
+        0.9999684865613387,
+        0.9994100484608197,
+        0.9991752434556469,
+        0.9997568809979698
+      ],
+      "fullGrabTicks": 174,
+      "maxGripProxyErrorMetres": 2.6769475686543874e-15,
+      "trackSamples": 2417,
+      "landings": [
+        {
+          "name": "LandingCompleted",
+          "id": "1-7",
+          "tick": 779,
+          "lip": 0,
+          "turns": 1,
+          "grab": true,
+          "grabName": "Weddle",
+          "peak": 6.0237132081462965,
+          "seconds": 1.6666666666666667,
+          "points": 460,
+          "chain": 0,
+          "s": 96.10040240105003
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1-13",
+          "tick": 1574,
+          "lip": 1,
+          "turns": -1,
+          "grab": false,
+          "grabName": "",
+          "peak": 7.530676847065454,
+          "seconds": 2.125,
+          "points": 360,
+          "chain": 0,
+          "s": 234.5673447758341
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1-19",
+          "tick": 2283,
+          "lip": 2,
+          "turns": 2,
+          "grab": true,
+          "grabName": "Weddle",
+          "peak": 6.536908630626749,
+          "seconds": 2.2333333333333334,
+          "points": 820,
+          "chain": 0,
+          "s": 358.2802498190548
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1-24",
+          "tick": 2830,
+          "lip": 3,
+          "turns": 1,
+          "grab": true,
+          "grabName": "Indy",
+          "peak": 4.965129958618261,
+          "seconds": 1.4916666666666667,
+          "points": 460,
+          "chain": 0,
+          "s": 453.73561997610665
+        }
+      ]
+    },
+    {
+      "surface": "Groomed",
+      "tuck": false,
+      "score": 10,
+      "seconds": 30.483333333333334,
+      "drop": 126.96926738820055,
+      "angles": [
+        360,
+        360,
+        720,
+        360
+      ],
+      "preload": [
+        0.999267811418521,
+        0.9991450246036506,
+        0.9999819525852917,
+        0.999568526872127
+      ],
+      "fullGrabTicks": 154,
+      "maxGripProxyErrorMetres": 1.7826341206874e-15,
+      "trackSamples": 2840,
+      "landings": [
+        {
+          "name": "LandingCompleted",
+          "id": "1-7",
+          "tick": 899,
+          "lip": 0,
+          "turns": 1,
+          "grab": true,
+          "grabName": "Weddle",
+          "peak": 5.075538014850643,
+          "seconds": 1.525,
+          "points": 460,
+          "chain": 0,
+          "s": 87.05990266240241
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1-13",
+          "tick": 1875,
+          "lip": 1,
+          "turns": -1,
+          "grab": false,
+          "grabName": "",
+          "peak": 5.8480032386027485,
+          "seconds": 1.7166666666666666,
+          "points": 360,
+          "chain": 0,
+          "s": 216.20701217821062
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1-19",
+          "tick": 2801,
+          "lip": 2,
+          "turns": 2,
+          "grab": true,
+          "grabName": "Weddle",
+          "peak": 6.108957063658613,
+          "seconds": 1.8916666666666666,
+          "points": 820,
+          "chain": 0,
+          "s": 343.22264997914425
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1-24",
+          "tick": 3540,
+          "lip": 3,
+          "turns": 1,
+          "grab": true,
+          "grabName": "Indy",
+          "peak": 3.8904677920043262,
+          "seconds": 1.35,
+          "points": 460,
+          "chain": 0,
+          "s": 443.411784567884
+        }
+      ]
+    },
+    {
+      "surface": "Groomed",
+      "tuck": true,
+      "score": 10,
+      "seconds": 23.208333333333332,
+      "drop": 126.96926738820055,
+      "angles": [
+        360,
+        360,
+        720,
+        360
+      ],
+      "preload": [
+        0.9999914611431374,
+        0.99995910373582,
+        0.9988432230860601,
+        0.9989386816896743
+      ],
+      "fullGrabTicks": 180,
+      "maxGripProxyErrorMetres": 2.667605396515084e-15,
+      "trackSamples": 2344,
+      "landings": [
+        {
+          "name": "LandingCompleted",
+          "id": "1-7",
+          "tick": 780,
+          "lip": 0,
+          "turns": 1,
+          "grab": true,
+          "grabName": "Weddle",
+          "peak": 6.048696595947682,
+          "seconds": 1.675,
+          "points": 460,
+          "chain": 0,
+          "s": 96.52189299842098
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1-13",
+          "tick": 1563,
+          "lip": 1,
+          "turns": -1,
+          "grab": false,
+          "grabName": "",
+          "peak": 7.579308689220605,
+          "seconds": 2.1416666666666666,
+          "points": 360,
+          "chain": 0,
+          "s": 235.1936710805587
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1-19",
+          "tick": 2272,
+          "lip": 2,
+          "turns": 2,
+          "grab": true,
+          "grabName": "Weddle",
+          "peak": 6.689772460367572,
+          "seconds": 2.3583333333333334,
+          "points": 820,
+          "chain": 0,
+          "s": 365.1760242315434
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1-24",
+          "tick": 2763,
+          "lip": 3,
+          "turns": 1,
+          "grab": true,
+          "grabName": "Indy",
+          "peak": 5.062935975717178,
+          "seconds": 1.5083333333333333,
+          "points": 460,
+          "chain": 0,
+          "s": 454.764340663831
+        }
+      ]
+    },
+    {
+      "surface": "Powder",
+      "tuck": false,
+      "score": 10,
+      "seconds": 40.78333333333333,
+      "drop": 126.96926738820055,
+      "angles": [
+        360,
+        360,
+        720,
+        360
+      ],
+      "preload": [
+        0.999447170445454,
+        0.9999965685494445,
+        0.9994057039329752,
+        0.9999699535643273
+      ],
+      "fullGrabTicks": 138,
+      "maxGripProxyErrorMetres": 1.7832822334594722e-15,
+      "trackSamples": 3133,
+      "landings": [
+        {
+          "name": "LandingCompleted",
+          "id": "1-6",
+          "tick": 1071,
+          "lip": 0,
+          "turns": 1,
+          "grab": true,
+          "grabName": "Weddle",
+          "peak": 4.041877933968785,
+          "seconds": 1.4166666666666667,
+          "points": 460,
+          "chain": 0,
+          "s": 80.43434710695907
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1-13",
+          "tick": 2340,
+          "lip": 1,
+          "turns": -1,
+          "grab": false,
+          "grabName": "",
+          "peak": 4.209042835101367,
+          "seconds": 1.5083333333333333,
+          "points": 360,
+          "chain": 0,
+          "s": 206.225250388598
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1-19",
+          "tick": 3571,
+          "lip": 2,
+          "turns": 2,
+          "grab": true,
+          "grabName": "Weddle",
+          "peak": 5.141780293195715,
+          "seconds": 1.6583333333333332,
+          "points": 820,
+          "chain": 0,
+          "s": 331.33943729901034
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1-24",
+          "tick": 4627,
+          "lip": 3,
+          "turns": 1,
+          "grab": true,
+          "grabName": "Indy",
+          "peak": 2.4307305756910993,
+          "seconds": 1.2166666666666666,
+          "points": 460,
+          "chain": 0,
+          "s": 435.3149928013182
+        }
+      ]
+    },
+    {
+      "surface": "Powder",
+      "tuck": true,
+      "score": 10,
+      "seconds": 30.45,
+      "drop": 126.96926738820055,
+      "angles": [
+        360,
+        360,
+        720,
+        360
+      ],
+      "preload": [
+        0.9999063800533103,
+        0.9986773423193607,
+        0.9992389895383897,
+        0.9999606152391658
+      ],
+      "fullGrabTicks": 154,
+      "maxGripProxyErrorMetres": 1.780958737705997e-15,
+      "trackSamples": 2838,
+      "landings": [
+        {
+          "name": "LandingCompleted",
+          "id": "1-7",
+          "tick": 902,
+          "lip": 0,
+          "turns": 1,
+          "grab": true,
+          "grabName": "Weddle",
+          "peak": 5.078992770985024,
+          "seconds": 1.525,
+          "points": 460,
+          "chain": 0,
+          "s": 86.98061792045644
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1-13",
+          "tick": 1874,
+          "lip": 1,
+          "turns": -1,
+          "grab": false,
+          "grabName": "",
+          "peak": 5.889715168956892,
+          "seconds": 1.7249999999999999,
+          "points": 360,
+          "chain": 0,
+          "s": 216.41410416477396
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1-19",
+          "tick": 2796,
+          "lip": 2,
+          "turns": 2,
+          "grab": true,
+          "grabName": "Weddle",
+          "peak": 6.112691649734931,
+          "seconds": 1.8916666666666666,
+          "points": 820,
+          "chain": 0,
+          "s": 343.2685456777056
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1-24",
+          "tick": 3534,
+          "lip": 3,
+          "turns": 1,
+          "grab": true,
+          "grabName": "Indy",
+          "peak": 3.8720207417365446,
+          "seconds": 1.35,
+          "points": 460,
+          "chain": 0,
+          "s": 443.2723252721027
+        }
+      ]
+    },
+    {
+      "surface": "Packed",
+      "tuck": false,
+      "score": 10,
+      "seconds": 28.508333333333333,
+      "drop": 126.96926738820055,
+      "angles": [
+        360,
+        360,
+        720,
+        360
+      ],
+      "preload": [
+        0.9996472242086205,
+        0.999415463450977,
+        0.9999919765512117,
+        0.9991253205453173
+      ],
+      "fullGrabTicks": 161,
+      "maxGripProxyErrorMetres": 0.00000454665039506935,
+      "trackSamples": 2747,
+      "landings": [
+        {
+          "name": "LandingCompleted",
+          "id": "1-7",
+          "tick": 866,
+          "lip": 0,
+          "turns": 1,
+          "grab": true,
+          "grabName": "Weddle",
+          "peak": 5.3105731652531265,
+          "seconds": 1.5583333333333333,
+          "points": 460,
+          "chain": 0,
+          "s": 89.06046108117035
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1-13",
+          "tick": 1785,
+          "lip": 1,
+          "turns": -1,
+          "grab": false,
+          "grabName": "",
+          "peak": 6.237165791790359,
+          "seconds": 1.775,
+          "points": 360,
+          "chain": 0,
+          "s": 219.1934095140656
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1-19",
+          "tick": 2657,
+          "lip": 2,
+          "turns": 2,
+          "grab": true,
+          "grabName": "Weddle",
+          "peak": 6.2617664945510585,
+          "seconds": 1.9916666666666667,
+          "points": 820,
+          "chain": 0,
+          "s": 347.5676739256988
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1-24",
+          "tick": 3329,
+          "lip": 3,
+          "turns": 1,
+          "grab": true,
+          "grabName": "Indy",
+          "peak": 4.1922878711207865,
+          "seconds": 1.3833333333333333,
+          "points": 460,
+          "chain": 0,
+          "s": 445.7464130494625
+        }
+      ]
+    },
+    {
+      "surface": "Packed",
+      "tuck": true,
+      "score": 10,
+      "seconds": 22.066666666666666,
+      "drop": 126.96926738820055,
+      "angles": [
+        360,
+        360,
+        720,
+        360
+      ],
+      "preload": [
+        0.999475883234327,
+        0.9988399437794458,
+        0.9990007002426367,
+        0.9995521845491543
+      ],
+      "fullGrabTicks": 185,
+      "maxGripProxyErrorMetres": 9.724088031254922e-7,
+      "trackSamples": 2220,
+      "landings": [
+        {
+          "name": "LandingCompleted",
+          "id": "1-7",
+          "tick": 757,
+          "lip": 0,
+          "turns": 1,
+          "grab": true,
+          "grabName": "Weddle",
+          "peak": 6.254318816567356,
+          "seconds": 1.7166666666666666,
+          "points": 460,
+          "chain": 0,
+          "s": 99.40251122506702
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1-13",
+          "tick": 1512,
+          "lip": 1,
+          "turns": -1,
+          "grab": false,
+          "grabName": "",
+          "peak": 7.924858011672282,
+          "seconds": 2.308333333333333,
+          "points": 360,
+          "chain": 0,
+          "s": 242.07034021011808
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1-20",
+          "tick": 2178,
+          "lip": 2,
+          "turns": 2,
+          "grab": true,
+          "grabName": "Weddle",
+          "peak": 6.75209796334431,
+          "seconds": 2.4166666666666665,
+          "points": 820,
+          "chain": 0,
+          "s": 368.4911481231978
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1-24",
+          "tick": 2641,
+          "lip": 3,
+          "turns": 1,
+          "grab": true,
+          "grabName": "Indy",
+          "peak": 5.275712950031409,
+          "seconds": 1.5333333333333332,
+          "points": 460,
+          "chain": 0,
+          "s": 457.56956947608165
+        }
+      ]
+    },
+    {
+      "surface": "Rippled",
+      "tuck": false,
+      "score": 10,
+      "seconds": 32.21666666666667,
+      "drop": 126.96926738820055,
+      "angles": [
+        360,
+        360,
+        720,
+        360
+      ],
+      "preload": [
+        0.9995642425100822,
+        0.9991748535101848,
+        0.9987572566039754,
+        0.9993023462922661
+      ],
+      "fullGrabTicks": 151,
+      "maxGripProxyErrorMetres": 0.0000010410010204155683,
+      "trackSamples": 2908,
+      "landings": [
+        {
+          "name": "LandingCompleted",
+          "id": "1-7",
+          "tick": 928,
+          "lip": 0,
+          "turns": 1,
+          "grab": true,
+          "grabName": "Weddle",
+          "peak": 4.883800254817771,
+          "seconds": 1.5,
+          "points": 460,
+          "chain": 0,
+          "s": 85.5848311147773
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1-13",
+          "tick": 1953,
+          "lip": 1,
+          "turns": -1,
+          "grab": false,
+          "grabName": "",
+          "peak": 5.531188559875109,
+          "seconds": 1.6666666666666667,
+          "points": 360,
+          "chain": 0,
+          "s": 213.84132344686148
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1-19",
+          "tick": 2931,
+          "lip": 2,
+          "turns": 2,
+          "grab": true,
+          "grabName": "Weddle",
+          "peak": 5.972313134001679,
+          "seconds": 1.8333333333333333,
+          "points": 820,
+          "chain": 0,
+          "s": 340.44253342077303
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1-24",
+          "tick": 3724,
+          "lip": 3,
+          "turns": 1,
+          "grab": true,
+          "grabName": "Indy",
+          "peak": 3.647294015293253,
+          "seconds": 1.325,
+          "points": 460,
+          "chain": 0,
+          "s": 441.5845318610871
+        }
+      ]
+    },
+    {
+      "surface": "Rippled",
+      "tuck": true,
+      "score": 10,
+      "seconds": 24.425,
+      "drop": 126.96926738820055,
+      "angles": [
+        360,
+        360,
+        720,
+        360
+      ],
+      "preload": [
+        0.9997307901993677,
+        0.9998339070710697,
+        0.9987512846329623,
+        0.9987002120710488
+      ],
+      "fullGrabTicks": 174,
+      "maxGripProxyErrorMetres": 1.7882971432776504e-15,
+      "trackSamples": 2462,
+      "landings": [
+        {
+          "name": "LandingCompleted",
+          "id": "1-7",
+          "tick": 800,
+          "lip": 0,
+          "turns": 1,
+          "grab": true,
+          "grabName": "Weddle",
+          "peak": 5.872547635763554,
+          "seconds": 1.6416666666666666,
+          "points": 460,
+          "chain": 0,
+          "s": 94.31657605087722
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1-13",
+          "tick": 1610,
+          "lip": 1,
+          "turns": -1,
+          "grab": false,
+          "grabName": "",
+          "peak": 7.235400035268251,
+          "seconds": 2.0166666666666666,
+          "points": 360,
+          "chain": 0,
+          "s": 230.06297688603016
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1-19",
+          "tick": 2361,
+          "lip": 2,
+          "turns": 2,
+          "grab": true,
+          "grabName": "Weddle",
+          "peak": 6.570420438703455,
+          "seconds": 2.275,
+          "points": 820,
+          "chain": 0,
+          "s": 360.5662296043072
+        },
+        {
+          "name": "LandingCompleted",
+          "id": "1-24",
+          "tick": 2892,
+          "lip": 3,
+          "turns": 1,
+          "grab": true,
+          "grabName": "Indy",
+          "peak": 4.845857016920702,
+          "seconds": 1.475,
+          "points": 460,
+          "chain": 0,
+          "s": 452.1779186726961
+        }
+      ]
+    }
+  ],
+  "assistOff": [
+    {
+      "name": "DescentStarted",
+      "id": "1-1",
+      "tick": 1,
+      "s": 0
+    },
+    {
+      "name": "RouteSelected",
+      "id": "1-2",
+      "tick": 1,
+      "mode": "gates",
+      "s": 0
+    },
+    {
+      "name": "ChallengeCompleted",
+      "id": "1-3",
+      "tick": 536,
+      "gate": 0,
+      "s": 40.055420822964415
+    },
+    {
+      "name": "JumpPreparation",
+      "id": "1-4",
+      "tick": 672,
+      "lip": 0,
+      "s": 57.08788393357265
+    },
+    {
+      "name": "JumpStarted",
+      "id": "1-5",
+      "tick": 717,
+      "lip": 0,
+      "turns": 0,
+      "s": 63.053465285094134
+    },
+    {
+      "name": "ChallengeCompleted",
+      "id": "1-6",
+      "tick": 854,
+      "gate": 1,
+      "s": 81.0891764409936
+    },
+    {
+      "name": "LandingCompleted",
+      "id": "1-7",
+      "tick": 898,
+      "lip": 0,
+      "turns": 0,
+      "grab": false,
+      "grabName": "",
+      "peak": 5.04409786028648,
+      "seconds": 1.5166666666666666,
+      "points": 0,
+      "chain": 0,
+      "s": 86.70899948232457
+    },
+    {
+      "name": "ChallengeCompleted",
+      "id": "1-8",
+      "tick": 1183,
+      "gate": 2,
+      "s": 122.0148238776851
+    },
+    {
+      "name": "ChallengeCompleted",
+      "id": "1-9",
+      "tick": 1499,
+      "gate": 3,
+      "s": 163.05115208837813
+    },
+    {
+      "name": "JumpPreparation",
+      "id": "1-10",
+      "tick": 1651,
+      "lip": 1,
+      "s": 183.05770564696
+    },
+    {
+      "name": "JumpStarted",
+      "id": "1-11",
+      "tick": 1696,
+      "lip": 1,
+      "turns": 0,
+      "s": 189.11431465190412
+    },
+    {
+      "name": "ChallengeCompleted",
+      "id": "1-12",
+      "tick": 1809,
+      "gate": 4,
+      "s": 204.07923535708704
+    },
+    {
+      "name": "LandingCompleted",
+      "id": "1-13",
+      "tick": 1900,
+      "lip": 1,
+      "turns": 0,
+      "grab": false,
+      "grabName": "",
+      "peak": 5.815913973273874,
+      "seconds": 1.7083333333333333,
+      "points": 0,
+      "chain": 0,
+      "s": 215.8936464401262
+    },
+    {
+      "name": "ChallengeCompleted",
+      "id": "1-14",
+      "tick": 2117,
+      "gate": 5,
+      "s": 245.11381447590583
+    },
+    {
+      "name": "ChallengeCompleted",
+      "id": "1-15",
+      "tick": 2419,
+      "gate": 6,
+      "s": 286.0108042974687
+    },
+    {
+      "name": "JumpPreparation",
+      "id": "1-16",
+      "tick": 2574,
+      "lip": 2,
+      "s": 307.15870451188397
+    },
+    {
+      "name": "JumpStarted",
+      "id": "1-17",
+      "tick": 2621,
+      "lip": 2,
+      "turns": 0,
+      "s": 313.0968746633587
+    },
+    {
+      "name": "ChallengeCompleted",
+      "id": "1-18",
+      "tick": 2737,
+      "gate": 7,
+      "s": 327.09086568144414
+    },
+    {
+      "name": "LandingCompleted",
+      "id": "1-19",
+      "tick": 2836,
+      "lip": 2,
+      "turns": 0,
+      "grab": false,
+      "grabName": "",
+      "peak": 5.8860091885853985,
+      "seconds": 1.8,
+      "points": 0,
+      "chain": 0,
+      "s": 338.8123282436012
+    },
+    {
+      "name": "ChallengeCompleted",
+      "id": "1-20",
+      "tick": 3088,
+      "gate": 8,
+      "s": 368.12062603571815
+    },
+    {
+      "name": "ChallengeCompleted",
+      "id": "1-21",
+      "tick": 3399,
+      "gate": 9,
+      "s": 409.11358848719254
+    },
+    {
+      "name": "JumpPreparation",
+      "id": "1-22",
+      "tick": 3451,
+      "lip": 3,
+      "s": 416.0874183285619
+    },
+    {
+      "name": "JumpStarted",
+      "id": "1-23",
+      "tick": 3496,
+      "lip": 3,
+      "turns": 0,
+      "s": 422.0485296008725
+    },
+    {
+      "name": "LandingCompleted",
+      "id": "1-24",
+      "tick": 3656,
+      "lip": 3,
+      "turns": 0,
+      "grab": false,
+      "grabName": "",
+      "peak": 3.802250802311232,
+      "seconds": 1.3416666666666666,
+      "points": 0,
+      "chain": 0,
+      "s": 442.7120870053046
+    },
+    {
+      "name": "RouteCompleted",
+      "id": "1-25",
+      "tick": 3782,
+      "score": 10,
+      "s": 459
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "app": "/Users/johnbarros/Desktop/Lanternwood.app",
+  "file": "/Users/johnbarros/Documents/Codex/2026-12-06/exactly-we-don-t-need-to/BARROS-Spatial/04_Engines/PocketForge/dist/Lanternwood.html",
+  "title": "Lanternwood · PocketForge",
+  "menu": [
+    "New adventure",
+    "Continue",
+    "Settings",
+    "Credits"
+  ],
+  "map": "village",
+  "offline": true,
+  "errors": []
+}

@@ -1,0 +1,1284 @@
+BARROS Spatial — PocketForge V1.0
+
+SpatialCouncil-approved production synthesis
+
+This work order incorporates the council’s deliberation, Codex’s inspection of Luminati, our established BARROS rendering philosophy and the engineering lessons learned from Frontier Ground.
+
+The authorized production is PocketForge — PixelDiorama, accompanied by Lanternwood, its first independently playable qualification game.
+
+Griffon Covenant remains a downstream RPG production that will inherit these capabilities once they have been qualified.
+
+01 — Production hierarchy
+
+BARROSSpatial:
+  Production:
+    WorkOrder: PF-PIXELDIORAMA-001
+    Architecture: PocketForge
+    ArchitectureVersion: "1.0"
+    RenderingProfile: PixelDiorama
+    ReferenceProduction: Lanternwood
+    Classification: OriginalHybridRenderingGameRuntime
+    ProductionAuthority: SpatialCouncil
+    ExecutionEnvironment: Codex
+    BlueprintFormat: PascalCaseHierarchicalInstructions
+    PrimaryObjective:
+      Establish a reusable hybrid-rendering game architecture
+      combining animated pixel-art characters, intentionally
+      stylized three-dimensional environments, spatial lighting,
+      cinematic diorama presentation and data-driven world
+      construction.
+    SecondaryObjective:
+      Produce a complete independently playable original adventure
+      named Lanternwood that demonstrates and qualifies the initial
+      PocketForge architecture.
+    StrategicObjective:
+      Establish reusable capabilities for subsequent BARROS Spatial
+      productions, including Griffon Covenant, independently
+      distributable PocketForge games and future PURRBOY integration
+      within Frontier Ground.
+    ExecutionDoctrine:
+      ExecuteAuthorizedProductionScope: true
+      FollowDependencyGraph: true
+      EstablishRecoverableCheckpoints: true
+      PreserveCompletedWorkAcrossExecutionInterruptions: true
+      AvoidUnnecessaryReconstruction: true
+  GoverningInvariants:
+    BARROSArtisticAuthorityFirst: true
+    CompleteAuthorizedExecutionScope: true
+    OriginalIntellectualPropertyDevelopment: true
+    ImageGenerationFirstForHeroAssets: true
+    IndependentArtisticReview: true
+    EvidenceBasedEngineering: true
+    RehydratableProductionIntelligence: true
+    ModularGameDistribution: true
+    PerformanceAwareArchitecture: true
+    PreserveExistingBARROSProductions: true
+    PreserveOfflineExecution: true
+    ProhibitedApproaches:
+      - ReproduceLuminatiOrEmberfallAssets
+      - ReproduceExistingGameMaps
+      - IncorporateUnlicensedSourceCode
+      - SubstitutePlaceholderArtworkForFinalAssets
+      - ConstructAnUnnecessaryReplacementRenderingEngine
+      - ExpandInfrastructureWithoutDemonstratedNeed
+      - SacrificeArtisticIdentityForArbitraryPerformanceGains
+      - ConfuseTechnicalVerificationWithArtisticAcceptance
+      - ClaimUnimplementedCapabilitiesAsOperational
+  ResearchAuthority:
+    PrimaryTechnicalReference:
+      Name: Luminati
+      Purpose: HybridRenderingArchitectureResearch
+      Repository: https://github.com/Leemonztuff/SoulDolls-Lumina
+      LiveReference: https://soul-dolls-lumina.vercel.app/
+    ResearchBoundary:
+      ArchitecturalPrinciplesOnly: true
+      OriginalImplementationRequired: true
+      OriginalArtworkRequired: true
+      OriginalWorldDesignRequired: true
+      LicenseStatusRequiresVerification: true
+    RecoveredReferenceSpecifications:
+      SpriteResolution:
+        Width: 32
+        Height: 32
+      CharacterDirections: 4
+      EnvironmentalTextureDensity: 16PixelsPerWorldUnit
+      CameraFieldOfView: 28Degrees
+      CameraElevation: 32Degrees
+      DepthOfFieldProcessing: HalfResolution
+      ActivePointLightBudget: 12
+      DrawCallTarget: 300
+      CharacterRendering:
+        CameraFacingSprite: true
+        IndependentDirectionalShadow: true
+        IndependentContactShadow: true
+    SpecificationDoctrine:
+      TreatReferenceValuesAsExperimentalBaselines: true
+      DoNotAutomaticallyAdoptReferenceValues: true
+      RequireIndependentVisualAndPerformanceQualification: true
+  ProductionAuthority:
+    ExecutiveProductionDirector:
+      Responsibilities:
+        - CoordinateProductionDependencies
+        - MaintainAuthorizedScope
+        - EstablishProductionCheckpoints
+        - ResolveCrossDisciplinaryConflicts
+    IndependentArtDirector:
+      Responsibilities:
+        - EstablishOriginalVisualIdentity
+        - ApproveEnvironmentalConcepts
+        - ApproveCharacterDesign
+        - ApproveMaterialLanguage
+        - ApproveLightingAndComposition
+        - RejectIncongruousProductionAssets
+      Authority:
+        RequireAssetReconstruction: true
+        RequireAdditionalVisualStudies: true
+        RejectVisuallyInferiorImplementation: true
+    PrincipalEngineArchitect:
+      Responsibilities:
+        - RecoverExistingBARROSArchitecture
+        - EstablishPocketForgeRuntimeContracts
+        - DefineReusableServices
+        - PreventUnnecessaryEngineDuplication
+    RenderingDirector:
+      Responsibilities:
+        - DevelopHybridRenderingPipeline
+        - QualifySpriteIntegration
+        - QualifyEnvironmentalRendering
+        - InvestigateLightingAndShadowRepresentations
+        - EstablishRenderingPerformanceBudgets
+    PixelArtDirector:
+      Responsibilities:
+        - EstablishPixelArtVisualDoctrine
+        - MaintainCharacterIdentity
+        - ApproveSpriteResolution
+        - ApprovePaletteAndSilhouette
+        - InspectDirectionalAndAnimatedConsistency
+    GameplayDirector:
+      Responsibilities:
+        - DevelopCompletePlayableExperience
+        - EstablishProgressionAndInteraction
+        - PreventTechnologyDemoOnlyDelivery
+        - EvaluateEntertainmentAndDiscovery
+    WorldDesignDirector:
+      Responsibilities:
+        - EstablishOriginalWorldArchitecture
+        - DesignNavigableEnvironments
+        - IntegrateEnvironmentalStorytelling
+        - MaintainSpatialComposition
+    PerformanceDirector:
+      Responsibilities:
+        - EstablishReproducibleBenchmarks
+        - IdentifySubsystemCosts
+        - MaintainResourceBudgets
+        - QualifySustainedPerformance
+    QualityAssuranceDirector:
+      Responsibilities:
+        - MaintainRequirementRegistry
+        - VerifyImplementationEvidence
+        - InspectRegressionResults
+        - DocumentOutstandingQualifications
+  Phase00_ArchitectureRecovery:
+    Objective:
+      Determine the actual capabilities available within the existing
+      BARROS Spatial ecosystem before creating additional infrastructure.
+    Inspect:
+      RenderForge:
+        - SpatialGeometryCompilation
+        - MaterialSystems
+        - LightingSystems
+        - ShadowSystems
+        - EnvironmentalRendering
+        - BrowserDistribution
+      LightForge:
+        - StylizedRendering
+        - ArtisticPostProcessing
+        - IllustratedMaterialResponse
+        - ArcadeInkResearch
+      MotionForge:
+        - CharacterMovement
+        - CameraServices
+        - CollisionHandling
+        - InputManagement
+      SimulationForge:
+        - AutonomousActivityScheduling
+        - SimulationLevelOfDetail
+        - BackgroundSimulation
+        - ResourceActivation
+      GameAudioForge:
+        - SpatialAudio
+        - EnvironmentalAudio
+        - AudioResourceManagement
+      HabitatForge:
+        - DataPersistence
+        - InteractiveEditingPatterns
+        - ObjectPlacementValidation
+      BLACKBOX:
+        - AutomatedVerification
+        - RequirementTracking
+        - ReproductionTesting
+        - PerformanceMeasurement
+    RequiredClassifications:
+      - VerifiedReusable
+      - ExistingButRequiresAdaptation
+      - ExistingButUnqualified
+      - NewImplementationRequired
+      - ExplicitlyDeferred
+    RequiredDeliverables:
+      ExistingCapabilityInventory: true
+      IntegrationCompatibilityMatrix: true
+      ProposedPocketForgeModuleBoundaries: true
+      BaselinePreservationReceipt: true
+    AcceptanceGate:
+      RequireActualSourceInspection: true
+      ProhibitAssumedCapabilityAvailability: true
+  Phase01_OriginalArtisticIdentity:
+    VisualDoctrine:
+      Name: BARROSPixelDiorama
+      Philosophy:
+        Combine the handcrafted visual language of pixel art
+        with the spatial richness, atmospheric depth and material
+        craftsmanship of three-dimensional miniature environments.
+      PhotorealismRequired: false
+      ArtisticFidelityRequired: true
+      IntentionalVisualAbstraction: true
+      VisualCharacteristics:
+        - DisciplinedPixelStructure
+        - ExpressiveCharacterSilhouettes
+        - CohesiveEnvironmentalPalettes
+        - MiniatureArchitecturalComposition
+        - LayeredEnvironmentalDepth
+        - RichSpatialLighting
+        - OrganicLandscaping
+        - HandcraftedMaterialAppearance
+        - AtmosphericWeather
+        - CinematicVisualDiscovery
+    IndependentArtDirection:
+      ProduceOriginalConceptStudies:
+        - DaytimeWoodlandSettlement
+        - GoldenHourWaterfront
+        - LanternLitBotanicalConservatory
+        - AncientTreeResidence
+        - ElevatedWoodenBridge
+        - NighttimeObservatory
+        - ExpressiveAnimalCharacterCollection
+      ImageGenerationFirst: true
+      EstablishConceptAuthorityBeforeHeroAssetConstruction: true
+      PreserveApprovedConceptsAsReferenceArtifacts: true
+    VisualConsistency:
+      EstablishCanonicalColorPalette: true
+      EstablishMaterialStylizationRules: true
+      EstablishCharacterScaleRules: true
+      EstablishArchitecturalScaleRules: true
+      EstablishEnvironmentalPixelDensityRules: true
+    AcceptanceGate:
+      IndependentArtisticConceptReview: required
+      RepresentativeVisualStudies: required
+      DocumentArtisticSelectionReasons: true
+      RetainOperatorArtisticAcceptanceAsSeparateQualification: true
+  Phase02_PocketForgeRuntimeFoundation:
+    Architecture:
+      Classification: HybridRenderingGameRuntime
+      RenderingStrategy:
+        ReuseCompatibleRenderForgeCapabilities: true
+        ReuseCompatibleLightForgeCapabilities: true
+        DevelopOnlyMissingHybridRenderingCapabilities: true
+        AvoidUnnecessaryRendererReplacement: true
+    RenderingProfiles:
+      PixelDiorama:
+        Status: AuthorizedForProduction
+        Environment: StylizedThreeDimensionalGeometry
+        Characters: DirectionalPixelSprites
+        Camera: ElevatedDiorama
+        Lighting: SpatialHybridLighting
+      ArcadePlatformer:
+        Status: Deferred
+        Environment: LayeredThreeDimensionalScenery
+        Movement: ConstrainedPlatforming
+        ArtisticDirection: BARROSArcadeInk
+      ClassicPixel:
+        Status: Deferred
+        Environment: TwoDimensionalTileBasedWorld
+        Rendering: PixelPerfectOrthographic
+    SharedRuntimeServices:
+      AssetRegistry: true
+      InputRouter: true
+      AudioManagement: true
+      GameStateManagement: true
+      Persistence: true
+      ResourceOwnership: true
+      ModuleLifecycle: true
+      VerificationInstrumentation: true
+    ProfileSpecificServices:
+      CameraRules: true
+      MovementRules: true
+      NavigationRules: true
+      CollisionRepresentation: true
+      SpriteRenderingRules: true
+      EnvironmentalRenderingRules: true
+    GameModuleContract:
+      Lifecycle:
+        - Initialize
+        - Activate
+        - Suspend
+        - Resume
+        - Serialize
+        - Restore
+        - Dispose
+      Requirements:
+        ExplicitResourceOwnership: true
+        IndependentSaveNamespace: true
+        IndependentGameState: true
+        IndependentInputRegistration: true
+        IndependentAudioLifecycle: true
+        HostAgnosticGameplayImplementation: true
+      HostAdapters:
+        StandaloneBrowser:
+          Status: Authorized
+        FrontierGroundPURRBOY:
+          Status: FutureIntegration
+          PreserveCompatibilityContract: true
+    AcceptanceGate:
+      RunnableMinimalRuntime: true
+      VerifiedModuleActivation: true
+      VerifiedModuleSuspension: true
+      VerifiedResourceDisposal: true
+  Phase03_PixelCharacterProduction:
+    Objective:
+      Establish a reproducible character-production pipeline rather
+      than independently generating disconnected sprite images.
+    CharacterAuthority:
+      CanonicalCharacterManifest:
+        - Identity
+        - Species
+        - BodyProportions
+        - ColorPalette
+        - FurOrCostumeMarkings
+        - Silhouette
+        - FacialCharacteristics
+        - Scale
+        - AnimationSet
+      IdentityContinuity: mandatory
+    CompetingProductionMethods:
+      MethodA:
+        OriginalImageGeneratedCharacterReferences
+      MethodB:
+        ControlledDirectionalRenderingFromApprovedGeometry
+      MethodC:
+        HybridReferenceGenerationAndPixelArtReconstruction
+      SelectionCriteria:
+        - CharacterIdentityConsistency
+        - ExpressiveSilhouette
+        - AnimationQuality
+        - ProductionEfficiency
+        - Reproducibility
+        - FinalArtisticQuality
+    SpriteResolutionStudies:
+      - 32x32
+      - 48x48
+      - 64x64
+    DirectionalRepresentationStudies:
+      - FourDirections
+      - EightDirections
+    ProcessingPipeline:
+      Step01:
+        EstablishCanonicalCharacterReference
+      Step02:
+        ProduceConsistentDirectionalViews
+      Step03:
+        ReconstructRequiredAnimationFrames
+      Step04:
+        NormalizeSpriteRegistrationAndGroundContact
+      Step05:
+        PerformControlledPixelArtConversion
+      Step06:
+        RefinePaletteSilhouetteAndAlphaBoundaries
+      Step07:
+        AssembleProductionSpriteSheets
+      Step08:
+        GenerateAnimationMetadata
+      Step09:
+        InspectFinalAnimatedSequences
+    InitialAnimationStates:
+      - Idle
+      - Walk
+      - Run
+      - Turn
+      - Sit
+      - Jump
+      - Interact
+      - ExpressiveReaction
+    RenderingMetadata:
+      SpriteDimensions: true
+      FrameCoordinates: true
+      AnimationFrameTiming: true
+      DirectionalMappings: true
+      GroundContactReference: true
+      OptionalNormalInformation: true
+      OptionalEmissiveInformation: true
+      OptionalShadowRepresentation: true
+    AcceptanceGate:
+      ConsistentCharacterIdentity: true
+      CorrectDirectionalTransitions: true
+      StableGroundContact: true
+      NoUnintentionalFrameJitter: true
+      IndependentMotionInspection: true
+  Phase04_HybridRenderingPipeline:
+    Objective:
+      Integrate pixel-art characters into spatial environments
+      without producing the appearance of disconnected flat images
+      pasted onto three-dimensional scenery.
+    CharacterRendering:
+      VisibleRepresentation:
+        CameraFacingOrDirectionAwareSprite: true
+        IntentionalPixelFiltering: true
+        SpatialLightingIntegration: true
+        CorrectDepthOcclusion: true
+      DirectionalShadowRepresentation:
+        IndependentFromVisibleSprite: true
+        EvaluateLightOrientedShadowProxy: true
+        PreserveBelievableCharacterSilhouette: true
+      ContactShadowRepresentation:
+        GroundAligned: true
+        CharacterScaleAware: true
+        StableDuringMovement: true
+        PreventFloatingAppearance: true
+    PixelSampling:
+      PreserveIntentionalPixelEdges: true
+      CompareTextureFilteringStrategies: true
+      PreventUnwantedTextureBlur: true
+      EvaluateCameraMotionStability: true
+      EvaluateViewportScalingBehavior: true
+      PreventExcessiveTemporalShimmer: true
+    EnvironmentalRendering:
+      MaterialLibrary:
+        - StylizedWood
+        - StylizedStone
+        - PixelStructuredBrick
+        - DecorativeCeramic
+        - MiniatureRoofing
+        - WovenTextiles
+        - OrganicGroundCover
+        - StylizedMetal
+        - Water
+        - Glass
+        - EmissiveLanternMaterials
+      TextureDensityStudies:
+        - 8PixelsPerWorldUnit
+        - 16PixelsPerWorldUnit
+        - 32PixelsPerWorldUnit
+      Requirements:
+        CohesiveMaterialScale: true
+        IntentionalSurfaceAbstraction: true
+        AvoidUnnecessaryPhotographicNoise: true
+        PreserveEnvironmentalCraftsmanship: true
+    Lighting:
+      DirectionalDaylight: true
+      SpatialAmbientIllumination: true
+      AppropriateDirectionalShadows: true
+      LocalEmissiveLighting: true
+      PerformanceAwarePointLights: true
+      DayNightTransition: true
+    AtmosphericEffects:
+      OptionalBloom: true
+      OptionalDepthOfField: true
+      AtmosphericHaze: true
+      Rain: true
+      WindAffectedVegetation: true
+      LightweightEnvironmentalParticles: true
+    PostProcessingDoctrine:
+      EvaluateEffectsIndividually: true
+      EvaluateCombinedEffects: true
+      PreservePixelArtLegibility: true
+      AvoidUnnecessaryFullResolutionProcessing: true
+  Phase05_DioramaCameraArchitecture:
+    CameraStudies:
+      Orthographic:
+        EvaluateStableScale: true
+        EvaluateMiniatureReadability: true
+      ControlledPerspective:
+        EvaluateSpatialDepth: true
+        EvaluateArchitecturalComposition: true
+      PerspectiveFieldOfViewStudies:
+        - 22Degrees
+        - 28Degrees
+        - 35Degrees
+      CameraElevationStudies:
+        - 28Degrees
+        - 32Degrees
+        - 40Degrees
+    Movement:
+      SmoothCharacterFollow: true
+      ControlledCameraZoom: true
+      EnvironmentalBoundaryAwareness: true
+      OcclusionManagement: true
+      StableDefaultOrientation: true
+    FreeCameraOrbit:
+      InitialReleaseRequired: false
+      FutureSupportDependentOnSpriteCompatibility: true
+    MobileRequirements:
+      PreserveCharacterReadability: true
+      MaintainViewportComposition: true
+      AvoidMandatoryConstantCameraManipulation: true
+    AcceptanceGate:
+      MatchedCameraComparisonGallery: true
+      IndependentArtDirectorSelection: true
+      RecordSelectedCameraParameters: true
+  Phase06_CanonicalWorldRepresentation:
+    Objective:
+      Establish a single authoritative world-data representation
+      shared by the runtime, coding agents and future visual editor.
+    WorldSchema:
+      Metadata:
+        - WorldIdentifier
+        - SchemaVersion
+        - DisplayName
+        - Dimensions
+        - EnvironmentalProfile
+        - RequiredAssetReferences
+      Terrain:
+        - TileCoordinates
+        - Elevation
+        - SurfaceMaterial
+        - Walkability
+        - NavigationConnections
+        - WaterRegions
+      SpatialObjects:
+        - ObjectIdentifier
+        - AssetReference
+        - Position
+        - Rotation
+        - Scale
+        - CollisionRepresentation
+        - InteractionReference
+      Lighting:
+        - EnvironmentalLightingProfile
+        - DirectionalLightSettings
+        - LocalLightPlacements
+        - EmissiveObjectReferences
+      Characters:
+        - CharacterReference
+        - InitialPosition
+        - NavigationRegion
+        - ActivitySchedule
+        - DialogueReference
+        - PersistentStateIdentifier
+      WorldConnections:
+        - EntranceMarkers
+        - ExitMarkers
+        - DestinationWorldIdentifiers
+        - InteriorConnections
+        - ArrivalTransforms
+      Progression:
+        - QuestReferences
+        - EnvironmentalStateChanges
+        - ConditionalInteractions
+        - PersistentDiscoveries
+    WorldCompiler:
+      Responsibilities:
+        - ValidateWorldDescription
+        - ResolveAssetDependencies
+        - ConstructSpatialEnvironment
+        - GenerateNavigationRepresentation
+        - InstantiateInteractiveObjects
+        - InitializeCharacterPlacement
+        - RegisterWorldConnections
+      DeterministicCompilation: true
+      VersionedSchema: true
+      ActionableValidationErrors: true
+      AgentCompatibleAuthoring: true
+    EnvironmentalDoctrine:
+      TileBasedConstructionDoesNotRequireVisibleTileGrid: true
+      SupportOrganicObjectPlacement: true
+      SupportIrregularEnvironmentalComposition: true
+      SupportDistinctVisualAndCollisionRepresentations: true
+    AcceptanceGate:
+      ProgrammaticallyGeneratedWorld: true
+      ValidatedWorldData: true
+      ReproducibleCompilation: true
+      EditableWithoutRuntimeSourceModification: true
+  Phase07_VisualQualificationSpecimen:
+    Name: LanternwoodVisualLaboratory
+    Purpose:
+      Establish whether the intended visual identity is achievable
+      before committing substantial resources to full-world production.
+    RepresentativeEnvironment:
+      Components:
+        - AncientTreeResidence
+        - IlluminatedBotanicalGreenhouse
+        - FlowingWaterChannel
+        - WoodenBridge
+        - ElevatedTerrain
+        - StoneAndWoodenPathways
+        - DenseStylizedVegetation
+        - AnimatedAnimalCharacters
+        - InteriorEntrance
+        - LocalLanternLighting
+    RequiredLightingStates:
+      - Morning
+      - Midday
+      - GoldenHour
+      - Dusk
+      - Night
+      - Rain
+    ComparativeStudies:
+      SpriteResolutionComparison: true
+      DirectionalSpriteComparison: true
+      CameraProjectionComparison: true
+      TextureDensityComparison: true
+      ShadowRepresentationComparison: true
+      DepthOfFieldComparison: true
+      EnvironmentalLightingComparison: true
+    MotionInspection:
+      CharacterTraversal: true
+      DirectionChanges: true
+      BridgeCrossing: true
+      ForegroundOcclusion: true
+      InteriorApproach: true
+      CameraFollowing: true
+    AcceptanceGate:
+      Artistic:
+        CohesiveCharacterAndEnvironmentIdentity: required
+        ApprovedVisualComposition: required
+        IndependentArtisticInspection: required
+        MatchedRenderedEvidence: required
+      Technical:
+        CorrectOcclusion: required
+        StableSpriteAnimation: required
+        BelievableGroundContact: required
+        RepeatableWorldCompilation: required
+      Performance:
+        MeasuredCPUAndGPUCostsWhereSupported: required
+        QualifiedFrameTimeBudget: required
+        DocumentedHardwareConfiguration: required
+    ExpansionPolicy:
+      ResolveMaterialVisualAndPerformanceDeficiencies
+      before expanding into the complete Lanternwood world.
+  Phase08_LanternwoodProduction:
+    ProductionIdentity:
+      Title: Lanternwood
+      Genre: OriginalMiniatureFantasyExplorationAdventure
+      RenderingProfile: PixelDiorama
+      Distribution: IndependentBrowserGame
+    CreativePremise:
+      An original woodland settlement inhabited by expressive
+      animal characters who maintain a network of illuminated
+      gardens, unusual workshops, elevated residences and
+      magical waterways.
+    PlayerExperience:
+      Exploration
+      EnvironmentalDiscovery
+      SocialInteraction
+      RecreationalActivities
+      GradualWorldAccessExpansion
+      AtmosphericStorytelling
+    WorldArchitecture:
+      CentralSettlement:
+        Functions:
+          - InitialArrival
+          - CharacterIntroductions
+          - PrimaryNavigationHub
+          - QuestDiscovery
+        Environment:
+          - MiniatureResidentialArchitecture
+          - CommunityGatheringArea
+          - LanternLitPaths
+          - DecorativeGardenSpaces
+      AncientTreeDistrict:
+        Environment:
+          - TreeIntegratedResidences
+          - ElevatedWoodenWalkways
+          - ConnectedTreePlatforms
+          - DiscoverableInteriors
+        Activities:
+          - CharacterInteraction
+          - EnvironmentalExploration
+          - OptionalDiscoveries
+      BotanicalConservatory:
+        Environment:
+          - IlluminatedGreenhouses
+          - UnusualPlants
+          - DecorativeWaterFeatures
+          - GardeningWorkspaces
+        Activities:
+          - EnvironmentalPuzzles
+          - BotanicalDiscoveries
+          - RestorationObjectives
+      WatermillDistrict:
+        Environment:
+          - FunctioningWatermill
+          - WoodenBridges
+          - FlowingWaterChannels
+          - MiniatureWorkshops
+        Activities:
+          - InteractiveMachinery
+          - EnvironmentalRestoration
+          - ConnectedNavigation
+      SecretGarden:
+        Environment:
+          - HiddenWoodlandPaths
+          - RareBotanicalFeatures
+          - IlluminatedPonds
+          - QuietRestingAreas
+        Activities:
+          - OptionalExploration
+          - HiddenCollectibles
+          - EnvironmentalStorytelling
+      HilltopObservatory:
+        Environment:
+          - OriginalMiniatureObservatory
+          - ScenicOverlook
+          - AstronomicalEquipment
+          - NighttimeAtmosphericLighting
+        Function:
+          PrimaryAdventureDestination
+    WorldDesignRequirements:
+      IndependentLocationIdentity: true
+      CoherentTravelConnections: true
+      DiscoverableEnvironmentalLandmarks: true
+      DistinctLightingCompositions: true
+      AppropriateCharacterScale: true
+      MeaningfulInteriorAccess: true
+      AvoidDecorativeEmptyWorld: true
+    OriginalAssetProduction:
+      HeroAssets:
+        ImageGenerationFirst: true
+        ApprovedConceptReconstruction: true
+        IndependentArtisticInspection: true
+      RepeatedEnvironmentalAssets:
+        ControlledProceduralGeneration: true
+        SharedMaterialLibrary: true
+        GeometryAndTextureReuse: true
+      QualityStandard:
+        HandcraftedAppearance: required
+        EnvironmentalCongruity: required
+        OriginalDesignIdentity: required
+  Phase09_CharacterIntelligenceAndGameplay:
+    PlayerController:
+      DirectionalMovement: true
+      CharacterAnimationIntegration: true
+      StableCollisionHandling: true
+      EnvironmentalInteraction: true
+      ContextualActionPrompts: true
+    AutonomousInhabitants:
+      IntelligenceArchitecture:
+        StructuredActivitySelection: true
+        EventDrivenBehavior: true
+        IndividualPreferences: true
+        ActivitySchedules: true
+        SocialInteraction: true
+        NavigationAwareness: true
+      Activities:
+        - LeaveResidence
+        - TravelToWorkshop
+        - VisitCommunityLocations
+        - TendGarden
+        - RestNearWater
+        - InteractWithOtherInhabitants
+        - ReturnToResidence
+      RuntimeLanguageModelRequired: false
+      SimulationIntegration:
+        ReuseCompatibleSimulationForgeCapabilities: true
+        SeparateDecisionFrequencyFromRendering: true
+        PreserveLogicalActivityState: true
+        SimplifyDistantSimulation: true
+    DialogueSystem:
+      OriginalWrittenDialogue: true
+      CharacterSpecificVoices: true
+      ConditionalDialogue: true
+      ContextualConversation: true
+      PersistentConversationState: true
+    AdventureProgression:
+      Opening:
+        ArriveInLanternwood
+        DiscoverCentralSettlement
+        MeetPrincipalInhabitants
+      Development:
+        DiscoverEnvironmentalProblem
+        ExploreAvailableDistricts
+        CompleteRestorationActivities
+        EstablishAccessToAdditionalLocations
+      Resolution:
+        RestoreConnectedEnvironmentalSystems
+        UnlockHilltopObservatory
+        CompleteOriginalAdventureSequence
+      OptionalActivities:
+        - DiscoverHiddenGardens
+        - CollectOriginalEnvironmentalArtifacts
+        - ParticipateInRecreationalInteractions
+        - ExploreOptionalInteriors
+    ProgressionSystems:
+      ObjectiveTracking: true
+      InteractionStateManagement: true
+      CollectibleRegistry: true
+      ConditionalWorldAccess: true
+      CheckpointRecovery: true
+      PersistentAdventureProgress: true
+    GameplayAcceptance:
+      CompleteBeginningMiddleAndConclusion: required
+      MeaningfulPlayerObjectives: required
+      EnvironmentalDiscovery: required
+      IndependentPlayability: required
+    DeferredGameplay:
+      - FullPartyBasedRPGFramework
+      - ExtensiveCharacterClassSystems
+      - LargeScaleEquipmentEconomy
+      - GriffonCovenantCampaign
+  Phase10_AudioAndMusicalIdentity:
+    ProductionAuthority: BARROSSonic
+    OriginalMusic:
+      EstablishLanternwoodMusicalTheme: true
+      ProduceEnvironmentAppropriateArrangements: true
+      PreserveCoherentMusicalIdentity: true
+    EnvironmentalAudio:
+      - FlowingWater
+      - WoodlandAmbience
+      - Wind
+      - Rain
+      - WoodenStructures
+      - CharacterFootsteps
+      - Machinery
+      - InteractiveObjects
+    AudioArchitecture:
+      ReuseCompatibleGameAudioForgeServices: true
+      SpatialAudioWhereAppropriate: true
+      DistanceAttenuation: true
+      ContextualMusicTransitions: true
+      PerformanceAwareAudioEmitters: true
+    AssetDoctrine:
+      OriginalOrProperlyLicensedAudio: true
+      RecordAudioProvenance: true
+      AvoidRepetitiveAudioFatigue: true
+  Phase11_StandaloneDistribution:
+    Objective:
+      Qualify Lanternwood as an independent game without requiring
+      Frontier Ground or the PURRBOY host application.
+    RequiredFeatures:
+      OriginalTitleScreen: true
+      StartNewGame: true
+      ContinueGame: true
+      Settings: true
+      PauseAndResume: true
+      PersistentProgress: true
+      CompleteAdventure: true
+      CreditsAndAssetProvenance: true
+    PlatformSupport:
+      DesktopBrowser: true
+      MobileBrowser: true
+      KeyboardAndMouse: true
+      TouchControls: true
+      ResponsiveViewport: true
+    Distribution:
+      StandaloneWebApplication: true
+      OfflineDistribution: true
+      EditableSource: true
+      LockedDependencies: true
+      ReproductionInstructions: true
+    RequiredCheckpoint:
+      ProduceStandaloneBuildAsSoonAsCoreAdventureLoopIsFunctional
+  Phase12_PocketForgeWorldEditor:
+    Objective:
+      Establish a visual and agent-accessible world-authoring
+      environment operating on the canonical world representation.
+    ArchitecturalInvariant:
+      RuntimeAndEditorMustShareTheSameWorldDataModel
+    EditingCapabilities:
+      TerrainPainting: true
+      ElevationEditing: true
+      WaterRegionPlacement: true
+      ObjectPlacement: true
+      ObjectSelection: true
+      ObjectTranslation: true
+      ObjectRotation: true
+      ObjectScaling: true
+      CharacterPlacement: true
+      LightPlacement: true
+      InteriorConnectionEditing: true
+      InteractionPlacement: true
+    Interface:
+      WorldMap:
+        TwoDimensionalEditingView: true
+      SpatialPreview:
+        ThreeDimensionalDioramaPreview: true
+      ObjectCatalog:
+        AssetThumbnails: true
+        CategoryOrganization: true
+        SearchAndSelection: true
+      PropertyInspector:
+        TransformEditing: true
+        AssetReferenceEditing: true
+        InteractionMetadataEditing: true
+      Workflow:
+        Undo: true
+        Redo: true
+        GridSnapping: true
+        FreePlacement: true
+        DuplicateObjects: true
+        SaveWorld: true
+        LoadWorld: true
+        ExportWorld: true
+        ImportWorld: true
+        LaunchPlaytest: true
+    AgentAuthoring:
+      DocumentWorldSchema: true
+      ProgrammaticWorldGeneration: true
+      ProgrammaticWorldModification: true
+      AssetManifestIntegration: true
+      ValidationCLI: true
+      DeterministicCompilation: true
+    EditorDesign:
+      OriginalInterfaceDesign: true
+      PreserveBARROSDesignLanguage: true
+      DoNotReplicateLuminatiEditorInterface: true
+    AcceptanceGate:
+      ConstructOriginalLevelUsingEditor: true
+      ConstructOriginalLevelUsingAgentDataAuthoring: true
+      CompileBothThroughSameWorldCompiler: true
+      VerifySaveLoadRoundTrip: true
+      VerifyImmediatePlayableResult: true
+  Phase13_PURRBOYIntegrationPreparation:
+    Classification: DownstreamHostCompatibility
+    CurrentScope:
+      DefineHostAdapterContract: true
+      VerifyModuleIndependence: true
+      PrepareIntegrationDocumentation: true
+      ModifyAcceptedFrontierGroundProduction: false
+    FutureHostAdapterRequirements:
+      Activation:
+        RetrieveHandheldConsole
+        SelectLanternwood
+        ExpandConsoleScreenToViewport
+        TransferInputOwnership
+        ActivatePocketForgeModule
+      RuntimeIsolation:
+        SuspendUnnecessaryHostRendering
+        SuspendUnnecessaryHostPhysics
+        PreserveLogicalHostState
+        ActivateIndependentGameAudio
+      ReturnTransition:
+        SerializeLanternwoodProgress
+        SuspendOrDisposeGameModule
+        RestoreFrontierGroundCamera
+        RestoreOriginalCharacterState
+        RestoreHostInputOwnership
+    FutureIntegrationAuthorization: required
+  Phase14_PerformanceEngineering:
+    ContinuousApplication: true
+    TargetHardware:
+      PrimaryDevelopmentDevice: AppleA18Pro
+      UnifiedMemory: 8GB
+      PrimaryDesktopBrowser: Chrome
+    PerformanceObjectives:
+      PreferredFrameRate: 60FPS
+      PreferredFrameBudget: 16.67Milliseconds
+    BenchmarkResolutionProfiles:
+      - 720p
+      - 1080p
+      - 1440pWherePractical
+    Instrumentation:
+      - CPUFrameTime
+      - GPUFrameTimeWhereSupported
+      - DrawCalls
+      - VisibleTriangles
+      - ActiveSprites
+      - ActiveLights
+      - ShadowPasses
+      - TextureMemory
+      - GeometryMemory
+      - ResourceAllocation
+      - GarbageCollectionStalls
+      - NPCSimulationCost
+      - AudioSimulationCost
+    Optimization:
+      SpatialCulling: true
+      CompatibleStaticGeometryBatching: true
+      RepeatedObjectInstancing: true
+      SharedTextureAtlases: true
+      SharedMaterialRegistry: true
+      AdaptiveShadowManagement: true
+      SelectiveLightingActivation: true
+      PerformanceAwarePostProcessing: true
+      BackgroundSimulationLOD: true
+      SelectiveInteriorActivation: true
+      ExplicitResourceEviction: true
+      TemporaryEffectPooling: true
+    BenchmarkDoctrine:
+      RecordActualDeviceAndBrowserConfiguration: true
+      InvestigateFrameRateCapsBeforeOptimization: true
+      MeasureIndividualSubsystemCosts: true
+      MeasureCombinedSubsystemCosts: true
+      MeasureWorstCaseEnvironmentalDensity: true
+      CompareMatchedVisualConfigurations: true
+      AvoidUnqualifiedPerformanceSuperiorityClaims: true
+    SustainedQualification:
+      MinimumDuration: 15Minutes
+      AverageFrameRate: required
+      MedianFrameTime: required
+      P95FrameTime: required
+      P99FrameTime: required
+      LongFrameEvents: required
+      ObservedMemoryBehavior: required
+    PhysicalMobileQualification:
+      SeparateFromTouchEmulation: true
+      RecordActualDeviceResultsWhenAvailable: true
+      DiscloseUnperformedPhysicalDeviceTesting: true
+  Phase15_BLACKBOX:
+    VerificationDoctrine:
+      RegisterEveryAuthorizedRequirement: true
+      AssignRequirementIdentifiers: true
+      RecordImplementationEvidence: true
+      RecordVerificationEvidence: true
+      RecordOutstandingQualifications: true
+      DetectMissingEvidence: true
+      DetectStaleEvidence: true
+    HardGate:
+      ImplementScopeInspectionCLI: true
+      RemindAgentToInspectEveryRequirement: true
+      RequireActualRequirementEvidence: true
+      DoNotTreatCLICompletionAsArtisticAcceptance: true
+    RequiredVerification:
+      Rendering:
+        - PixelArtSampling
+        - CharacterShadowIntegration
+        - ContactShadowContinuity
+        - SpriteDepthOcclusion
+        - CameraMotionStability
+        - DayNightTransitions
+        - EnvironmentalMaterialConsistency
+      Animation:
+        - CharacterIdentityAcrossDirections
+        - AnimationStateTransitions
+        - StableSpriteRegistration
+        - GroundContactContinuity
+      WorldArchitecture:
+        - SchemaValidation
+        - DeterministicWorldCompilation
+        - TerrainNavigation
+        - InteriorTransitions
+        - WorldConnectionResolution
+      Gameplay:
+        - CompleteAdventurePlaythrough
+        - AutonomousCharacterActivities
+        - EnvironmentalInteractions
+        - DialogueProgression
+        - ObjectiveCompletion
+        - SaveAndRestore
+      Editor:
+        - ObjectPlacement
+        - TerrainEditing
+        - WorldSerialization
+        - SaveLoadRoundTrip
+        - AgentAuthoredWorldCompilation
+        - EditorAuthoredWorldCompilation
+      Runtime:
+        - ModuleInitialization
+        - ModuleActivation
+        - ModuleSuspension
+        - ModuleRestoration
+        - ResourceDisposal
+        - RepeatableStandaloneExecution
+      Performance:
+        - ReproducibleBenchmarks
+        - SustainedGameplay
+        - MemoryStability
+        - WorstCaseEnvironmentalDensity
+      Regression:
+        - ExistingBARROSProductionPreservation
+        - SharedEngineCompatibility
+        - OfflineDistribution
+        - ExistingCapabilityIntegrity
+    SeparateQualificationCategories:
+      TechnicalVerification: required
+      IndependentArtisticReview: required
+      GameplayReview: required
+      ReproducibilityVerification: required
+      OperatorAcceptance: pending
+  Phase16_ProductionDelivery:
+    RequiredArtifacts:
+      Interactive:
+        - LanternwoodPlayableStandalone
+        - PocketForgeVisualLaboratory
+        - PocketForgeWorldEditor
+        - MatchedRenderingComparisonGallery
+      Engineering:
+        - CompleteEditableSource
+        - DependencyLockfiles
+        - CanonicalWorldSchema
+        - AssetManifest
+        - CharacterSpritePipelineDocumentation
+        - RenderingProfileDocumentation
+        - ModuleLifecycleDocumentation
+        - WorldCompilerDocumentation
+        - HostAdapterSpecifications
+        - AgentAuthoringInstructions
+      VisualEvidence:
+        - ApprovedConceptArtwork
+        - NativeInGameScreenshots
+        - SpriteAnimationInspection
+        - CameraComparisonGallery
+        - LightingStateComparison
+        - ContinuousGameplayWalkthrough
+        - WorldEditorDemonstration
+      Verification:
+        - BLACKBOXReceipt
+        - ScopeLedger
+        - PerformanceReport
+        - IndependentArtisticReview
+        - ReproductionInstructions
+        - AssetProvenanceRegistry
+        - OutstandingQualificationRegister
+    RehydrationPackage:
+      Objective:
+        Enable an independent coding agent to recover and extend
+        PocketForge without requiring undocumented architectural
+        knowledge from the original production conversation.
+      Include:
+        - ProductionBlueprint
+        - ArchitectureDocumentation
+        - WorkingReferenceProduction
+        - ActualSourceCode
+        - ValidatedWorldExamples
+        - AssetProductionInstructions
+        - VerificationProcedures
+        - ExtensionContracts
+        - KnownLimitations
+    ReleasePolicy:
+      PreserveOriginalBARROSProductions: true
+      MaintainRecoverableCheckpoints: true
+      ExternalPublication: deferred
+      OperatorAcceptance: required
+  DownstreamProductionRegistry:
+    GriffonCovenant:
+      Classification: OriginalPartyBasedFantasyRPG
+      Dependency: QualifiedPocketForgePixelDiorama
+      CurrentExecutionAuthorization: false
+    PURRBOY:
+      Classification: EmbeddedHandheldGamePlatform
+      Dependency: QualifiedPocketForgeModuleRuntime
+      CurrentExecutionAuthorization: false
+    PURRCOREPocket:
+      Classification: OriginalHybridPlatformingGame
+      Dependency: FutureArcadePlatformerProfile
+      CurrentExecutionAuthorization: false
+  FinalCompletionDirective:
+    DeliverActualPlayableProduction: true
+    DeliverReusableArchitecture: true
+    DeliverIndependentWorldAuthoringCapability: true
+    DeliverRehydratableAgentIntelligence: true
+    PreserveCouncilDissent:
+      DoNotAutomaticallyFavorOrthographicCamera: true
+      DoNotAutomaticallyFavorGeometryDerivedSprites: true
+      DoNotAutomaticallyFavorMaximumSpriteResolution: true
+      DoNotAutomaticallyImplementAllRenderingProfiles: true
+      ResolveContestedDecisionsThroughExperimentalEvidence: true
+    UnsupportedCompletionClaims: prohibited
+
+02 — Production dependency graph
+
+This is the actual critical path. It prevents Codex from trying to construct a massive fantasy world, a level editor and three rendering engines before the foundational visual architecture has been demonstrated.
+
+flowchart TD
+    A["Existing BARROS Architecture"] --> B["Architecture Recovery"]
+    R["Luminati Technical Research"] --> B
+    C["SpatialCouncil Deliberation"] --> B
+    B --> D["Original Artistic Identity"]
+    B --> E["PocketForge Runtime"]
+    B --> F["Canonical World Schema"]
+    D --> G["Pixel Character Pipeline"]
+    D --> H["Environmental Material Library"]
+    E --> I["Hybrid Rendering"]
+    E --> J["Diorama Camera"]
+    G --> I
+    H --> I
+    F --> K["World Compiler"]
+    I --> L["Visual Qualification Laboratory"]
+    J --> L
+    K --> L
+    L --> M{"Artistic and Technical Gate"}
+    M -->|Requires Correction| D
+    M -->|Qualified| N["Lanternwood World Production"]
+    N --> O["Gameplay and Character Intelligence"]
+    N --> P["Original Audio Production"]
+    O --> Q["Playable Adventure"]
+    P --> Q
+    Q --> S["Standalone Distribution"]
+    K --> T["PocketForge World Editor"]
+    L --> T
+    T --> U["Agent-Compatible World Authoring"]
+    S --> V["Integrated BLACKBOX Verification"]
+    U --> V
+    V --> W["PocketForge V1.0 and Lanternwood Release Candidate"]
+    W --> X["Future Griffon Covenant"]
+    W --> Y["Future PURRBOY Integration"]
+    W --> Z["Future ArcadePlatformer Profile"]
+
+Continuous engineering dependencies
+
+Performance and verification are not isolated final stages. They operate throughout production.
+
+flowchart LR
+    A["Artistic Development"] --> B["Runtime Development"]
+    B --> C["World Production"]
+    C --> D["Gameplay"]
+    D --> E["Distribution"]
+    P["Performance Engineering"] -.-> A
+    P -.-> B
+    P -.-> C
+    P -.-> D
+    P -.-> E
+    Q["BLACKBOX Verification"] -.-> A
+    Q -.-> B
+    Q -.-> C
+    Q -.-> D
+    Q -.-> E
+
+03 — Independently recoverable production checkpoints
+
+Given your Codex credit constraints, these are the specific points at which development can stop and resume without losing architectural progress.
+
+CP-00
+
+Architecture recovered
+
+Existing capabilities inspected, reference research archived and runtime boundaries established.
+
+CP-01
+
+Artistic identity established
+
+Original concept studies, character direction, environmental palette and material language.
+
+CP-02
+
+Hybrid rendering operational
+
+Directional pixel characters inhabiting a spatially illuminated three-dimensional environment.
+
+CP-03
+
+Visual laboratory qualified
+
+Matched lighting, camera, sprite and performance comparisons with actual playable motion.
+
+CP-04
+
+Lanternwood playable world
+
+Connected environments, navigable characters, autonomous inhabitants and environmental interactions.
+
+CP-05
+
+Complete standalone adventure
+
+Progression, original audio, persistent saves and an independently playable distribution.
+
+CP-06
+
+World authoring architecture
+
+Operational editor and agent-generated worlds compiled through the same validated runtime.
+
+CP-07
+
+PocketForge V1.0 release candidate
+
+Verified production, applicable performance qualifications, source package and rehydration documentation.
+
+04 — Architectural relationship to future productions
+
+Capability developed now	Lanternwood	Griffon Covenant	PURRBOY
+Pixel sprite pipeline	Uses	Inherits	Displays
+Diorama rendering	Uses	Inherits	Hosts
+Environmental lighting	Uses	Inherits	Hosts
+Data-driven world compiler	Uses	Inherits	Not directly required
+World editor	Uses	Inherits	Not directly required
+Autonomous characters	Uses	Extends	Hosts
+Dialogue and progression	Uses	Extends	Hosts
+Standalone runtime	Qualifies	Inherits	Embeds
+Module lifecycle	Qualifies	Inherits	Integrates
+
+The principal scope decision I’ve made is to fully prioritize PixelDiorama and Lanternwood, rather than authorize all three rendering profiles, Griffon Covenant and live PURRBOY integration simultaneously.
+
+Those downstream productions remain explicitly represented in the architecture, so we aren’t abandoning them or forcing their eventual developers to reconstruct our intentions.
+
+This blueprint is based on the completed simulated SpatialCouncil deliberation and Codex’s reported research, not on newly executed engineering tests.

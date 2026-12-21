@@ -1,0 +1,93 @@
+{
+  "app": "bf23be7c3969ed6ff3ada57813c0a0420a1cc1dfc0899701edcab05b37e9cd24",
+  "width": 1280,
+  "height": 720,
+  "duration": 901,
+  "start": "2026-12-19T18:59:40.740Z",
+  "version": "159.0.8154.108",
+  "cpu": "Apple A18 Pro",
+  "memoryBytes": 8589934592,
+  "os": "26.5.2",
+  "scenario": "Headless offline Chrome, direct file, automated reversal, no input after start. rAF intervals and JS step-to-submit only.",
+  "samples": [
+    {
+      "at": 2339.800000011921,
+      "ticks": 241,
+      "geometry": 9,
+      "textures": 2,
+      "active": true,
+      "heap": 10000000,
+      "frames": 121,
+      "swap": "total = 2048.00M  used = 652.31M  free = 1395.69M  (encrypted)",
+      "pressure": "System-wide memory free percentage: 40%"
+    },
+    {
+      "at": 32362.400000035763,
+      "ticks": 3845,
+      "geometry": 12,
+      "textures": 2,
+      "active": true,
+      "heap": 10000000,
+      "frames": 1923,
+      "swap": "total = 2048.00M  used = 652.31M  free = 1395.69M  (encrypted)",
+      "pressure": "System-wide memory free percentage: 44%"
+    },
+    {
+      "at": 62387.40000003576,
+      "ticks": 7447,
+      "geometry": 12,
+      "textures": 2,
+      "active": true,
+      "heap": 10000000,
+      "frames": 3724,
+      "swap": "total = 2048.00M  used = 652.31M  free = 1395.69M  (encrypted)",
+      "pressure": "System-wide memory free percentage: 44%"
+    },
+    {
+      "at": 92413.60000002384,
+      "ticks": 11051,
+      "geometry": 12,
+      "textures": 2,
+      "active": true,
+      "heap": 10000000,
+      "frames": 5526,
+      "swap": "total = 2048.00M  used = 652.31M  free = 1395.69M  (encrypted)",
+      "pressure": "System-wide memory free percentage: 44%"
+    },
+    {
+      "at": 122434.20000004768,
+      "ticks": 14653,
+      "geometry": 12,
+      "textures": 2,
+      "active": true,
+      "heap": 10000000,
+      "frames": 7327,
+      "swap": "total = 2048.00M  used = 644.31M  free = 1403.69M  (encrypted)",
+      "pressure": "System-wide memory free percentage: 44%"
+    },
+    {
+      "at": 152454.90000003576,
+      "ticks": 18257,
+      "geometry": 12,
+      "textures": 2,
+      "active": true,
+      "heap": 10000000,
+      "frames": 9129,
+      "swap": "total = 2048.00M  used = 644.31M  free = 1403.69M  (encrypted)",
+      "pressure": "System-wide memory free percentage: 44%"
+    },
+    {
+      "at": 182468.5,
+      "ticks": 21857,
+      "geometry": 12,
+      "textures": 2,
+      "active": true,
+      "heap": 10000000,
+      "frames": 10929,
+      "swap": "total = 2048.00M  used = 644.31M  free = 1403.69M  (encrypted)",
+      "pressure": "System-wide memory free percentage: 43%"
+    }
+  ],
+  "errors": [],
+  "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)"
+}

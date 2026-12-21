@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "asset": "Zenith-chair-01",
+  "selected": "B",
+  "candidates": {
+    "A": [
+      "design/lounge/candidates.png",
+      "row 1 col A"
+    ],
+    "B": [
+      "design/lounge/candidates.png",
+      "row 1 col B"
+    ],
+    "C": [
+      "design/lounge/candidates.png",
+      "row 1 col C"
+    ]
+  },
+  "reviews": {
+    "peer": "design/lounge/review.md",
+    "coordinator": "design/lounge/selection.md"
+  },
+  "gates": [
+    {
+      "status": "pass",
+      "brief": "design/lounge/candidates.prompt.txt",
+      "refinement": "design/lounge/refined.png",
+      "decision": "design/lounge/selection.md"
+    },
+    {
+      "status": "pass",
+      "front": "design/lounge/refined.png",
+      "side": "design/lounge/refined.png",
+      "threeQuarter": "design/lounge/refined.png",
+      "closeup": "design/lounge/refined.png",
+      "construction": "design/lounge/refined.png",
+      "specification": "design/lounge/spec.md"
+    },
+    {
+      "status": "pass",
+      "model": "salon.js",
+      "meshCheck": "evidence/mesh.json",
+      "comparison": "standalone.md"
+    },
+    {
+      "status": "pass",
+      "texture": "design/lounge/hide.png",
+      "channels": "evidence/mesh.json",
+      "detailRender": "evidence/chair-2.jpg",
+      "assessment": "standalone.md"
+    },
+    {
+      "status": "pass",
+      "hero": "evidence/chair-0.jpg",
+      "alternate": "evidence/chair-1.jpg",
+      "comparison": "standalone.md",
+      "qa": "design/lounge/qa.md",
+      "qaReviewer": "library"
+    },
+    {
+      "status": "pending",
+      "playable": "Aether.html",
+      "room": "evidence/key2.jpg",
+      "performance": "evidence/route.json",
+      "assessment": "REPORT.md",
+      "operatorApproval": "operator.md"
+    }
+  ]
+}

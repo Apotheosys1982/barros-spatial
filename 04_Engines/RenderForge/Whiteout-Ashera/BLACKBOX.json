@@ -1,0 +1,192 @@
+{
+  "order": "RF-GAME-014D-Ashera",
+  "release": "local only",
+  "operator": "pending",
+  "physicalPhone": "untested",
+  "hashes": {
+    "WHITEOUT.html": {
+      "bytes": 7466930,
+      "sha256": "4f8bbc2cea64fca5cce87adffc0f20126d57dff6d14acece40381b14396e15da"
+    },
+    "WHITEOUT-source.zip": {
+      "bytes": 71849463,
+      "sha256": "907ca52dc6e16ae899640308d2ebc6764a194bad4cbfe55c40c90841dff1ae24"
+    },
+    "Motion.mp4": {
+      "bytes": 7562016,
+      "sha256": "e1e46157074d975ad97f8860075721ec584e86643306f34f55e30e8dc1c0e621"
+    },
+    "REVIEW.md": {
+      "bytes": 3327,
+      "sha256": "e412bbd8b38696b7b07d1e60ca83a921e17c1819f1df0de80c458603ded4cff4"
+    },
+    "Slow.mp4": {
+      "bytes": 12554217,
+      "sha256": "1785778171bb88200ab1147aa40768e2952773c14711ea82af5469926c313780"
+    },
+    "Throw.mp4": {
+      "bytes": 3175793,
+      "sha256": "4b629dcc1b14fc0222c3ff0a2cf840dd5cc016c74a2100bf3f74473073532e80"
+    },
+    "proof/throw-strip.jpg": {
+      "bytes": 227961,
+      "sha256": "46e00981a3d33c612409e03c6f483970b62816b5fb56f67b2de4a1d4164c718b"
+    },
+    "proof/before-after.jpg": {
+      "bytes": 123440,
+      "sha256": "c911fd8daf97d3285cb26c3cb4361a137dc6ed75d8d68ed261e1067e2006d524"
+    },
+    "proof/overview.jpg": {
+      "bytes": 363476,
+      "sha256": "b33054e705935835e901a81e71e9353a352b51c1d98a5ef433c106c7b5bb583e"
+    }
+  },
+  "mobileBytes": 7573421,
+  "offlineRoutes": {
+    "loop": {
+      "info": {
+        "chrome": "159.0.8154.108",
+        "startup": 988,
+        "w": 960,
+        "h": 540
+      },
+      "frames": 1092,
+      "results": {
+        "mode": "win",
+        "jumps": 2,
+        "repairs": 7,
+        "lost": 0,
+        "wrecks": 7
+      }
+    },
+    "phone/mission": {
+      "info": {
+        "chrome": "159.0.8154.108",
+        "startup": 1045,
+        "w": 844,
+        "h": 390
+      },
+      "frames": 1774,
+      "results": {
+        "mode": "win",
+        "jumps": 2,
+        "repairs": 7,
+        "lost": 0,
+        "wrecks": 7
+      }
+    }
+  },
+  "mesh": {
+    "orientation": "source",
+    "triangles": 8704,
+    "steps": 101,
+    "minSignedAreaRatio": 0.16613908434283076
+  },
+  "field": {
+    "result": {
+      "affected": [
+        0,
+        1
+      ],
+      "bridge": false,
+      "grenades": 1,
+      "grenadeReady": false,
+      "burst": false
+    },
+    "events": [
+      "throw",
+      "nova"
+    ],
+    "excluded": [
+      "far",
+      "occluded",
+      "inactive",
+      "hidden"
+    ],
+    "reset": true
+  },
+  "animation": {
+    "jointRanges": [
+      0.32,
+      0.40499999999999997,
+      0.23399999999999999,
+      0.40800000000000003,
+      0.35800000000000004,
+      0.241,
+      0.424,
+      0.372,
+      0.249,
+      0.441,
+      0.386,
+      0.257,
+      0.458,
+      0.401
+    ],
+    "elbowSwing": 0.7898953515440145,
+    "release": 189,
+    "affected": [
+      0
+    ],
+    "info": {
+      "chrome": "159.0.8154.108",
+      "startup": 1000,
+      "w": 1152,
+      "h": 540
+    },
+    "palm": {
+      "open": 78,
+      "fist": 98,
+      "curl": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0.01831441045544491,
+        0.07486151954433083,
+        0.16180519556112724,
+        0.2711623082064563,
+        0.39494972718094024,
+        0.5251843221852012,
+        0.6538829629198611,
+        0.7730625190855426,
+        0.8747398603828673,
+        0.9509318565124576,
+        0.9936553771749359,
+        1
+      ],
+      "return": 0.4983388731481072
+    },
+    "lockout": {
+      "start": 293,
+      "refill": 374,
+      "finish": 397,
+      "early": false,
+      "shots": 37,
+      "interval": 1.7333333333333334,
+      "error": 0
+    }
+  },
+  "grips": {
+    "heldOrb": [
+      165,
+      188
+    ],
+    "heldBank": [
+      35,
+      72
+    ],
+    "separateForegroundOverlay": false,
+    "firstFree": 189,
+    "baseHand": 200,
+    "prism": 83,
+    "closed": 98,
+    "ammoReset": 100
+  },
+  "upperViewsIdentical": true,
+  "clean": true
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Jacket",
+  "verts": 12960,
+  "faces": 25958,
+  "weights": {
+    "Pelvis": [
+      5672,
+      1464
+    ],
+    "Chest": [
+      8417,
+      2684
+    ],
+    "LeftShoulder": [
+      2850,
+      273
+    ],
+    "LeftElbow": [
+      1602,
+      692
+    ],
+    "RightShoulder": [
+      2397,
+      198
+    ],
+    "RightElbow": [
+      1640,
+      734
+    ]
+  },
+  "modifiers": [
+    [
+      "ALPINE",
+      "ARMATURE",
+      false
+    ]
+  ],
+  "boneCount": 24,
+  "keys": false
+}

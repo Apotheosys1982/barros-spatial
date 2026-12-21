@@ -1,0 +1,15 @@
+Latest authorized order: MF-ALP-012 • ALPINE 1.0 freeze and release continues MF-ALP-011
+Inspect the latest playable at /Users/johnbarros/Documents/Codex/2026-12-06/exactly-we-don-t-need-to/BARROS-Spatial/04_Engines/CapabilityForge/MF-ALP-012/web/index.html
+MF12.01 Desktop launcher first, offline play | BARROS Spatial Implemented Verified | proof/app.json proof/touch.json
+MF12.02 Menu video overlaid with usable game controls | BARROS Spatial Implemented Verified | proof/live-desktop.jpg proof/live-mobile.jpg proof/app.json
+MF12.03 Publish through the Netlify CLI, alpine unavailable so use alpine-supernova | BARROS Spatial Implemented Verified | proof/deploy.json proof/live.json
+MF12.04 Publish large social preview image and metadata | BARROS Spatial Implemented Verified | proof/social.json
+MF12.05 Freeze artwork, models, settings and prior experiments privately | BARROS Spatial Implemented Verified | proof/archive.json ../../../10_Releases/ALPINE-Supernova-1.0/inventory.json
+MF12.06 Document pose transitions, deferred defects and no further Tripo expenditure | BARROS Spatial Implemented Verified | BLACKBOX.json
+MF12.07 Record capabilities and evidence | BARROS Spatial Implemented Verified | ../../../09_Verification/receipts/MF-ALP-012.json
+MF12.08 Extract 13 BARROS Spatial skills | BARROS Spatial Implemented Verified | proof/skills.json
+Outstanding
+0
+Missing or stale
+0
+Artistic authority requires an explicit operator decision. Measurements cannot provide it.

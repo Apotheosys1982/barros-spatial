@@ -1,0 +1,129 @@
+#!/usr/bin/env python3
+"""Read the lab's existing registries and hydrate an explicitly selected private snapshot."""
+import argparse,os,sys,json,hashlib,subprocess,shutil
+from pathlib import Path as P
+sys.dont_write_bytecode=True
+ROOT=P(__file__).resolve().parent
+D=ROOT/'13_Archive'
+sys.path.insert(0,str(D))
+def read(name):return json.loads((D/(name+'.json')).read_text())
+def fail(reason):raise SystemExit(reason)
+def sha(p):
+ with p.open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
+def manifest():
+ if not (D/'full-recovery.json').is_file():fail('Snapshot not sealed. Check the migration receipt.')
+ if sha(D/'manifest.json')!=read('full-recovery')['manifest_sha256']:fail('Manifest hash mismatch')
+ return read('manifest')
+projects=read('productions')
+cli=argparse.ArgumentParser(description=__doc__)
+cli.add_argument('command',choices=['doctor','catalog','hydrate','verify','build','storage','archive','asset'])
+cli.add_argument('project',nargs='?',choices=list(projects))
+cli.add_argument('--prefix',help='One original file or subtree')
+cli.add_argument('--profile',choices=['production','development','research','minimal'],default='production')
+cli.add_argument('--to',type=P,help='New destination on the recovery host')
+cli.add_argument('--workspace',type=P,help='Previously hydrated directory')
+cli.add_argument('--install',action='store_true',help='Allow npm ci in a hydrated build workspace')
+cli.add_argument('--all',action='store_true',help='Explicit full archive selection')
+cli.add_argument('--plan',action='store_true',help='Show requirements without downloading')
+args=cli.parse_args()
+c=args.command;key=args.project
+if c=='doctor':
+ print(json.dumps(dict(root=str(ROOT),python=sys.version.split()[0],zstd=sys.version_info>=(3,14),free=shutil.disk_usage(ROOT).free,tools={k:shutil.which(k) for k in ('gh','git','node','npm','ffmpeg')},snapshot=(D/'full-recovery.json').exists(),skills=len(list((ROOT/'.agents/skills').glob('barros-v1-*/SKILL.md')))),indent=2));sys.exit()
+if c=='catalog':
+ if key:print(json.dumps(projects[key],indent=2,ensure_ascii=False))
+ else:
+  for k,v in projects.items():print(f"{k:18} {v['title']}")
+  print('Capabilities:',', '.join(read('capabilities')))
+ sys.exit()
+if c=='storage':
+ print('Available bytes',shutil.disk_usage(ROOT).free)
+ for f in ['storage.json','full-recovery.json']:
+  if (D/f).exists():print((D/f).read_text())
+ sys.exit()
+if c=='archive':
+ print('Private archive inventory • no upload or deletion')
+ print(json.dumps(read('full-recovery'),indent=2) if (D/'full-recovery.json').exists() else 'Migration not yet sealed')
+ print('See CONTRIBUTING.md for controlled archival.');sys.exit()
+if args.profile=='minimal':
+ print('Minimal profile is the canonical Git checkout. No asset download.');sys.exit()
+m=manifest()
+cf='04_Engines/CapabilityForge/'
+al=cf+'Continuous-Air-154'
+world='04_Engines/WorldForge'
+zen='04_Engines/RenderForge/Zenith'
+light='04_Engines/LightForge'
+runtime='04_Engines/PerceptualForge/ALPINE'
+def subset(paths):
+ def keep(k):return any(k==p or k.startswith(p+'/') for p in paths)
+ return {**m,'files':{k:v for k,v in m['files'].items() if keep(k)},'dirs':[k for k in m['dirs'] if keep(k)],'links':{k:v for k,v in m['links'].items() if keep(k)}}
+def choose():
+ if args.all and (key or args.prefix):fail('Choose one target')
+ if args.all:return m
+ if args.prefix:
+  p=args.prefix.rstrip('/')
+  if not p or key:fail('Specify one exact path or project')
+  return subset([p])
+ if not key:fail('Select a named project, --prefix or explicit --all')
+ entry=projects[key]
+ if args.profile=='research':return subset([entry['history']])
+ if args.profile=='production':return subset([entry['production']])
+ if key=='alpine':
+  roots=[al+'/'+r for r in ('lab','src','assets','web','README.md')]+[cf+n+'/local/sim.mjs' for n in ('Heel-Grabs-153','Trick-Pad-151','Trick-Pad-152')]
+  roots += [runtime+'/package.json',runtime+'/package-lock.json','04_Engines/ReplayForge','04_Engines/MotionForge/FinishForge']
+  roots += [k for k in m['files'] if k.startswith('04_Engines/MotionForge/') and k.count('/')==2]
+  i=al+'/node_modules'
+  while i in m['links']:
+   roots.append(i);i=os.path.normpath(os.path.join(os.path.dirname(i),m['links'][i]))
+  return subset(roots)
+ if key=='aether':return subset([zen,'01_Protocols','09_Verification/art_gate.py'])
+ if key=='salt-hall':return subset([light,world+'/package.json',world+'/package-lock.json'])
+ return subset(entry['roots']+[entry['production']])
+def build():
+ if not args.workspace or not key:fail('Choose a hydrated development workspace and project')
+ path=args.workspace.resolve()
+ if path==ROOT or path.is_relative_to(ROOT) or not (path/'.barros-recovered.json').is_file():fail('Require a separate recovered workspace')
+ meta=json.loads((path/'.barros-recovered.json').read_text())
+ if meta['project']!=key or meta['profile']!='development':fail('Wrong profile')
+ recipe={'alpine':(runtime,al,['src/sim.mjs','src/build.mjs','src/continuity.mjs','src/heels-test.mjs','src/pad-test.mjs','src/overlap.mjs']),'aether':(zen,zen,['compile.js']),'salt-hall':(world,light,['build.mjs']),'frontier-ground':(world,world,['tools/build.mjs']),'motionforge':(world,world,['tools/build.mjs','tools/motion-qa.mjs'])}
+ if key not in recipe:fail('Manual project workflow. Read its preserved README before installing anything.')
+ dep,work,steps=recipe[key]
+ if args.install:
+  if (path/dep/'node_modules').exists():fail('Dependencies already present. Omit --install.')
+  for f in ['package.json','package-lock.json']:
+   if sha(path/dep/f)!=m['files'][dep+'/'+f][1]:fail('Dependency digest mismatch')
+  subprocess.run(['npm','ci','--ignore-scripts','--no-audit','--no-fund'],cwd=path/dep,check=True)
+ if key=='alpine':
+  for d in ('proof','local'):(path/work/d).mkdir(exist_ok=True)
+ for step in steps:subprocess.run(['node',step],cwd=path/work,check=True)
+ return
+if c=='build':build();sys.exit()
+if c=='asset':
+ from records import records
+ for item in records(m,args.prefix or ''):print(json.dumps(item,ensure_ascii=False))
+ sys.exit()
+data=choose()
+if not data['files']:fail('Nothing selected')
+wanted={v[1] for v in data['files'].values()}
+parts=[p for p in data['assets'] if any(h in wanted for h in p['members'])]
+logical=sum(v[0] for v in data['files'].values())
+print('files',len(data['files']),'write bytes',logical,'parts',len(parts),'transfer bytes',sum(p['size'] for p in parts))
+if args.plan:sys.exit()
+if c=='verify' and args.workspace:
+ for k,(n,h,_) in data['files'].items():
+  p=args.workspace/k
+  if p.is_symlink() or p.stat().st_size!=n or sha(p)!=h:fail('Mismatch '+k)
+ for k,t in data['links'].items():
+  if os.readlink(args.workspace/k)!=t:fail('Link mismatch '+k)
+ print('Compared all selected paths to the manifest.');sys.exit()
+if c=='hydrate':
+ if not args.to:fail('Use --to with an empty destination')
+ path=args.to.resolve()
+ if path.is_relative_to(ROOT):fail('Use a separate workspace')
+ exists=next(a for a in [path,*path.parents] if a.exists())
+ if shutil.disk_usage(exists).free<logical+512*1024**2:fail('Insufficient free space on destination')
+else:path=None
+if sys.version_info<(3,14):fail('Python 3.14 or newer required for streamed Zstandard')
+import restore
+result=restore.restore(data,path)
+if path:(path/'.barros-recovered.json').write_text(json.dumps(dict(project=key,profile=args.profile,prefix=args.prefix,report=result)))
+print(json.dumps(result))

@@ -1,0 +1,6 @@
+{
+  "asset": "whiteout-r1",
+  "verifiedThrough": 5,
+  "sha256": "756efd9a340ec18462f32005c02dbbbf3e68565180d0635215d1123a74074107",
+  "scope": "Local evidence integrity only. No release or artistic authority conferred."
+}

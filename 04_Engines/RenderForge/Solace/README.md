@@ -1,0 +1,36 @@
+# Solace • RF-ARCH-009
+
+Open **Solace.html** directly in Chrome. It contains all rendering code, source textures and lighting data. No server or account required. Review.html is the side-by-side gallery and needs the adjacent folders. Walk.mp4 follows the actual tour at fixed 24 fps without the control overlay. It carries no audio.
+
+Select Explore home, drag to look and use WASD or arrows. Shift accelerates movement. On touch devices use the pad and drag. Approach the entry along the centre of the path. The door swings automatically. H toggles the interface. Use Esc or the brand to return. Floor plan jumps to five spaces and offers a lower rendering resolution. Guided tour supports pause, seeking and switching to free walking.
+
+One bedroom, one bathroom. Enclosed gross footprint 9 × 5.6 m, approximately 543 square feet. The porch is additional. The single level, rectangular slab, consolidated plumbing zone and short spans are design choices for a compact project. This is an original property visualization. No construction price, site, structural design, accessibility, permit, code, egress or commercial certification is implied. The internal passages are open, with no working interior privacy doors. The gate stays shut. The visit is restricted to the garden lot.
+
+## Art and physical translation
+
+[Samara's ADU collection](https://www.samara.com/adus/) and [SnapADU's San Diego one-bedroom project](https://snapadu.com/projects/semi-custom-one-bedroom-adu-for-dad-in-san-diego/) informed the scale and residential brief. [Modern Palm Blend](https://finecraftsmanshipinc.com/500sqft-modern-palm-blend-style) informed the relationship between a compact house and its outdoor living space. No listing photography, commercial floor plan, property mesh or other external artwork was incorporated. See art/authority.md and art/macro.txt for the inherited creative guidance. Physical surfaces carry the graphic rhythms of the screen, fins and fluted cabinets. There is no global outline effect.
+
+Three original generated concept families per zone, generation prompts, review, refined construction boards and dimensions live in art, art/rooms and art/garden. The original generated four-quadrant surface masters and prompts are in maps. Source art is distinct from every Chrome capture. Generated views are approximate. Use the metre specifications and the model elevations for dimensions. Studio images omit adjoining rooms, garden or roof to inspect assemblies. Sealed production reviews cover the house, rooms and landscape separately. Reviewers are simulated roles. Gate six remains open for John.
+
+## Rebuild and inspect
+
+Use Node 22, npm, Python 3, Chrome and the pinned lockfile. In a fresh copy run the following.
+
+```sh
+npm ci --ignore-scripts --no-audit --no-fund
+npm run build
+npm test
+node inspect.js
+npm run measure
+sh clean.sh
+```
+
+clean.sh uses a populated npm cache and compares a second isolated build. The shipped field.raw is a production bake. With Apple Clang, use **./bake.sh 160** to re-export the scene and rebake whenever geometry, material means or luminaires change. Keep a copy before rebaking. The process uses geometry.bin as a temporary stream. Run **sh release.sh** to validate the input hash, resample performance, regenerate the tour and inspect with FFprobe. FFmpeg must include libx264. See [independent reproduction](reference/README.md) for the separate CPU workflow. Use a copy for experiments because evidence files are regenerated. Run python3 scope.py for the evidence check. Pending artistic approval intentionally produces an alert.
+
+## Replaceable production stages
+
+* production.py records the human/agent decomposition. contract.json is the editable input. A new feature names its parent, zone, dimensional intent, required finish, construction, representation and visual test. src/house.js, rooms.js and garden.js use the shared tag, mat and block API. compile.js checks dependency cycles, finish references and geometric requirements, resolves locked artwork, source hashes, map metadata and cameras, and specializes the offline application. It rejects three deliberately broken inputs. The browser rejects missing named assemblies, required finishes and missing mapped UVs. The manifest and the resulting bounds and bindings can be compared in compiled.json and proof/benchmark.json. Dimensions and artistic correspondence still require human inspection. This workflow does not infer geometry automatically from pixels.
+* src/materials.js adapts SurfaceInk to sixteen image regions. Metre-scale assignments are in maps/recipes.json, with local UV overrides on smaller details and landscaping. Macro board variation, joints, perforations, edge profiles, fabric and bedding shape come from geometry and tint. Albedo maps use sRGB. Relief functions for fibres, timber, metal, mineral and plaster generate tangent-space normals and packed occlusion, roughness, metal and relief data. Height guides normals and remains in alpha. It does not displace meshes. These are authored approximations. Mirrored wrap and offset seeds reduce repetition but cannot eliminate it. Optical glass uses Fresnel-weighted coverage and local environment captures. Directional bronze uses the physical material shader. A new compiler can supply equivalent maps without changing navigation.
+* src/main.js assembles a Y-up metre scene and a named camera registry. src/tour.js uses oriented obstacles and a sliding cylinder footprint for level walkable spaces. The guided camera uses continuous Hermite curves. Walk logic is specific to this site. No physics runtime is needed. The original RenderForge HDR backend is adapted in hdr.js. Quality defaults to native DPR with a selectable balanced profile. A single ACES output conversion follows a half-float colour pass. Static geometry is merged by finish and zone. Repeated plants are instanced. The application suspends redraws while idle.
+* export.js resolves world triangles and mean linear diffuse material properties. bake.cpp adapts RenderForge's native BVH transport to a 36 × 10 × 22 volume with six directions, 160 samples per direction and up to four bounces. The 223,984 opaque triangles, seven practical lights, sun and analytical sky are used for a fixed closed-door bake. Transparent glazing and outdoor landscaping do not participate in the indirect solve. Material textures contribute means, not per-hit UVs. Direct sun shadows include foliage. src/lighting.js filters across same-room samples and interpolates half-float sky and bounce fields with squared normal weights. Direct light is evaluated separately. Door movement refreshes shadows, not the static bounce or reflection cubes. Narrow occluders can leak light. The enclosure, opal and foliage corrections are approximations for this site.
+* reference/export.mjs reads the actual Chrome scene separately. The resulting binary and descriptor preserve all 535,274 triangles including instances, 45 material maps, 91 exported materials, transforms and cameras. reference/trace.py implements a Mitsuba adapter with its own light transport. It never loads field.raw. The analytic sky, emitter models, glazing, material approximations and noise limit parity. Recreate the temporary stream on demand. No duplicate 87 MB cache is needed in the source package.

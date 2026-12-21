@@ -14,8 +14,11 @@ try{
   const page=await browser.newPage({viewport:{width:1440,height:900},offline:true,reducedMotion:'reduce'});
   const errors=[];
   page.on('pageerror',e=>errors.push(e.message));
-  await page.goto(pathToFileURL(artifact).href);
+  const surveyScene=JSON.parse(await readFile(new URL('../fixtures/survey-scene.json',import.meta.url)));
+  const restoreSurvey=()=>page.evaluate(config=>worldShell.configure(config),surveyScene);
+  await page.goto(pathToFileURL(artifact).href+'?quickplay=1');
   await page.waitForFunction(()=>window.worldShell?.motion);
+  await restoreSurvey();
   const stats=()=>page.evaluate(()=>worldShell.stats());
   const snapshot=()=>page.evaluate(()=>worldShell.motion.snapshot());
   const norm=(a,b)=>Math.hypot(...a.map((v,i)=>v-b[i]));
@@ -125,7 +128,7 @@ try{
   await page.setViewportSize({width:1440,height:900});
   const movement={};
   for(const [mode,button] of [['first','explore'],['third','third'],['flight','flight'],['director','orbit']]){
-    await page.evaluate(()=>worldShell.restore());
+    await restoreSurvey();
     await page.click('#'+button);
     if(mode!=='director'){
       await page.mouse.click(680,420);

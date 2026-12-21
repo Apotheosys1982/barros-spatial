@@ -1,0 +1,484 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>ALPINE — Supernova Edition</title>
+<link rel="canonical" href="https://alpine-supernova.netlify.app/"><link rel="icon" href="./alpine.png">
+<meta name="theme-color" content="#07182b">
+<meta name="description" content="Choose your rider, race a rival and your ghost down five trails, and link flips, grabs and spins in ALPINE.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="BARROS Spatial">
+<meta property="og:title" content="ALPINE — Supernova Edition"><meta property="og:url" content="https://alpine-supernova.netlify.app/">
+<meta property="og:description" content="Choose your rider, race a rival and your ghost down five trails, and link flips, grabs and spins in ALPINE."><meta property="og:image" content="https://alpine-supernova.netlify.app/alpine-card.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="Supernova holding a Weddle grab above Switchback Ridge in ALPINE">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="ALPINE — Supernova Edition">
+<meta name="twitter:description" content="Choose your rider, race a rival and your ghost down five trails, and link flips, grabs and spins in ALPINE."><meta name="twitter:image" content="https://alpine-supernova.netlify.app/alpine-card.jpg">
+<meta name="twitter:image:alt" content="Supernova in flight over a snowy alpine forest">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#061323;color:#fff;font:15px -apple-system,BlinkMacSystemFont,Arial,sans-serif;overflow:hidden;touch-action:none;user-select:none}
+body,canvas,#menu,#ride{position:absolute;inset:0;width:100%;height:100%}
+[hidden]{display:none!important}button,select{font:inherit;cursor:pointer;color:inherit;background:#192e47;border:0;border-radius:10px;padding:13px 18px;font-weight:650}button:hover,button:focus-visible{background:#245381;outline:2px solid #78e0fe}button:active,.on{background:#137ba3}
+#menu{display:flex;flex-direction:column;justify-content:center;align-items:start;background:linear-gradient(90deg,#061426fa,#061426db 31%,#06142611 82%),linear-gradient(0deg,#061426a6,transparent 50%);padding:5vw;overflow:auto;touch-action:pan-y;z-index:2}
+#menu.title{background-color:#0d2037}
+#cover{position:fixed;inset:0;z-index:-2;overflow:hidden}#cover img{position:absolute;width:204%;height:224%;object-fit:cover;object-position:100% 50%;right:-1%;top:-10%}
+#menu.title:before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(90deg,#061423fa,#091933b8 32%,transparent 75%),linear-gradient(0deg,#04112cb3,transparent 45%)}
+#menu:not(.title) #cover{display:none}
+#panel{max-width:min(435px,95%);margin:auto 0}
+small,.tag{font:700 11px ui-monospace,Menlo,monospace;letter-spacing:2px;text-transform:uppercase;color:#93e4fc}
+#brand{display:flex;align-items:center;gap:14px}.mark{display:inline-block;background:#ff752e;clip-path:polygon(0 100%,34% 7%,54% 59%,66% 26%,100% 100%,84% 100%,67% 60%,54% 94%,34% 42%,14% 100%);width:45px;height:31px}
+h1{font:italic 1000 clamp(64px,9vw,150px)/.91 Arial,sans-serif;letter-spacing:-.074em;margin:22px 0 8px -4px}
+h2{margin:10px 0;color:#ff8b4a;letter-spacing:.23em;font-size:clamp(16px,1.8vw,26px);text-transform:uppercase}
+p{color:#dfebf5;line-height:1.5;margin:22px 0}button.primary{background:#ff752e;color:#081729}
+.actions{display:flex;flex-wrap:wrap;gap:9px}#summary{font-weight:700}
+.mini{font-size:13px;padding:12px 0;background:none;color:#abdef2;margin-right:22px}
+#options{padding:10px 0;font-size:14px;line-height:2}label{display:inline-flex;align-items:center;gap:6px;margin-right:12px}select{padding:5px}input{accent-color:#ff752e}
+
+.glass{background:rgba(4,19,39,.84);border:1px solid #d4fcff40;color:white;backdrop-filter:blur(10px);border-radius:12px}
+.glass{padding:13px 18px}
+
+@media(pointer:coarse),(max-width:760px){.glass{padding:10px}small,.tag{font-size:10px;letter-spacing:1px}#panel{max-width:100%}#menu.title:before{background:linear-gradient(0deg,#041125fa,#061426a3 65%,#07122555)}#cover img{width:204%;height:224%;object-position:76% center}#panel{margin:auto 0 0}#menu{padding:28px 6vw}p{margin:16px 0}}
+@media(max-height:520px){#menu{padding:14px 4vw;justify-content:flex-start}#panel{margin:0;max-width:470px}h1{font-size:49px;margin:5px 0}h2{font-size:14px}p{font-size:13px;margin:9px 0}}
+@media(min-width:761px){#cover{left:25%}#cover img{object-position:84% 50%}#menu.title:before{background:linear-gradient(90deg,#061423 0%,#061423 25%,#091933ab 45%,transparent 85%),linear-gradient(0deg,#04112ca1,transparent 50%)}}
+
+#studio{position:absolute;inset:0;pointer-events:none;display:flex;justify-content:space-between;align-items:center;flex-direction:column;padding:3vh 4vw}
+#studio .glass{pointer-events:auto;display:flex;gap:16px;align-items:center;justify-content:center;flex-wrap:wrap}
+#studio button{pointer-events:auto;padding:9px 14px}
+#studio #exitStudio{background:#f96b2a;color:#08172b}
+@media(max-width:720px),(max-height:510px){
+#studio .glass{gap:6px;font-size:12px;padding:6px 10px}#studio input{width:65px}#studio label{margin-right:3px}
+#studio small{font-size:9px}#studio button{font-size:12px}
+}
+
+.pick{display:flex;gap:12px;align-items:center;margin:20px 0 10px;flex-wrap:wrap}.pick label,#modelStats{font-size:11px;letter-spacing:.08em;font-weight:700;color:#add5e6}.pick select,#samplePose,#part{background:#153146;color:#fff;border:1px solid #5b8499;padding:9px 11px;font-size:14px}#studio .glass{flex-wrap:wrap;justify-content:center}#part{pointer-events:auto}#studio .glass small{white-space:normal}#menu{overflow-y:auto}#panel{max-height:95vh}#menu.title{padding-top:2vh;padding-bottom:2vh}
+@media(max-width:600px){#panel h1{font-size:54px}#panel p{font-size:13px;margin:8px 0}#menu{justify-content:safe center}.pick{margin:7px 0}.pick select{padding:6px}#part{max-width:42vw}.pick label{display:none}}
+
+#trails{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+#trails button{padding:11px 13px;text-align:left;font-size:16px;background:#102336c9;color:white;border:1px solid #ffffff40}
+#trails svg{display:block;width:87px;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;margin-bottom:7px;color:#9ceaff}
+#trails small{display:block;font-size:10px;letter-spacing:1px;margin-top:5px}
+#trails [aria-pressed=true]{background:#113952e8;border-color:#79e9ff;box-shadow:inset 0 -3px 0 #79e9ff}
+#bestrow{display:flex;justify-content:space-between;align-items:center;font:600 13px Arial;color:#bdf3ff;margin:13px 0}
+
+#note{font-size:14px;margin:12px 0}#guide p{font-size:13px;margin:6px 0}
+#panel{width:min(435px,94vw)}h1{font-size:clamp(58px,9vh,108px);margin-top:10px}
+@media(max-width:610px),(max-height:530px){#trails button{padding:9px;font-size:14px}#trails small{letter-spacing:.3px}#menu{padding:14px 3vw;justify-content:flex-start}#panel{max-width:94vw}}
+#panel{margin:auto 0;max-height:none;width:min(455px,94vw)}
+#menu{padding-block:16px;justify-content:flex-start}
+#trails button{display:grid;grid-template-columns:1fr auto;align-items:center;padding:10px 12px;font-size:15px}
+#trails svg{width:45px;grid-column:2;grid-row:1/3;margin:0}
+#trails small{font-size:9px}
+.actions button{padding:12px 16px}
+#film{display:flex;gap:10px;margin-top:12px;align-items:center;flex-wrap:wrap}
+#film button{font-size:14px;background:#0b3949;color:#9cf3ff;border:1px solid #5b98a8;padding:10px 14px}
+#film button:hover{background:#1b5065}
+#cinema{position:fixed;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:2vh 2vw;touch-action:none;overflow:hidden}
+#cinema .cutbar{transition:transform 230ms cubic-bezier(.22,.75,.22,1)}
+#cinema.unobstructed .cutbar{pointer-events:none}
+#cinema.unobstructed .cutbar:first-child{transform:translateY(calc(-100% - 2vh - 8px))}
+#cinema.unobstructed .cutbar:last-child{transform:translateY(calc(100% + 2vh + 8px))}
+#cinema.steady .cutbar{transition:none}
+@media(prefers-reduced-motion:reduce){#cinema .cutbar{transition:none}}
+.cutbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;pointer-events:auto;align-self:center;font-variant-numeric:tabular-nums}
+.cutbar button,.cutbar select{padding:8px 11px;font-size:14px}
+.cutbar button:hover{background:#26668a}
+#scrub{width:min(41vw,640px);accent-color:#f68136}
+#stamp{font-size:13px}#move{font-weight:700;color:#adefff}
+#roll{min-width:66px;background:#f4762c;color:#07192b}
+#options select{padding:5px 9px}
+@media(max-height:750px){.pick{margin:8px 0}#panel h1{font-size:53px;margin:7px 0}#guide p{font-size:12px}#guide small{display:none}}
+@media(max-width:660px){.cutbar{gap:4px;padding:6px;justify-content:center}.cutbar button,.cutbar select{font-size:12px;padding:7px}#move,#exportLap{display:none}#scrub{width:100%;order:-1}#trails svg{display:none}#trails button{display:block;font-size:13px}.actions button,#film button{font-size:13px;padding:10px}.mini{margin-right:12px}}
+#studio .glass{flex-wrap:wrap;max-width:95vw;justify-content:center}#samplePose{pointer-events:auto}#studio [hidden]{display:none!important}#move{min-width:8em}
+@media(max-width:700px){.cutbar{max-width:96vw;gap:4px}.cutbar select{max-width:40vw}#studio .glass{padding:7px;gap:5px}#studio input[type=range]{width:86px}}
+#menu{--ink:#05152a;--ice:#a2eaff;--sun:#ff803f;padding:26px clamp(25px,5.4vw,104px);overscroll-behavior:contain}
+#menu.title{background:#07182b}
+#menu.title #cover{inset:0 0 0 28%;background:#061527 url(summit.jpg) center / cover no-repeat}
+#cover video{display:block;object-fit:cover;width:100%;height:100%}
+#menu.title:before{background:linear-gradient(90deg,#07182b 0%,#07182b 28%,rgba(7,24,43,.87) 34%,rgba(7,24,43,.22) 53%,transparent 74%),linear-gradient(0deg,#03162a82,transparent 38%)}
+#panel{width:min(430px,43vw);max-width:100%;margin-block:auto}
+#panel h1{font:italic 1000 clamp(72px,min(9.5vw,13.5vh),133px)/.88 Arial,sans-serif;letter-spacing:-.082em;margin:clamp(12px,2.4vh,30px) 0 5px -.045em}
+#panel h2{font:800 clamp(13px,1.9vh,20px)/1.4 Arial,sans-serif;color:var(--sun);margin:9px 0 clamp(18px,3.5vh,38px);letter-spacing:.29em}
+#brand{gap:10px}#brand .mark{width:33px;height:23px}#brand small{letter-spacing:2.7px;color:#d6edfb}
+#trails{gap:8px}#trails button{font-size:15px;min-height:64px;background:#0a223add;position:relative;display:block;overflow:hidden;border-radius:9px;padding:12px 10px;border:1px solid #b3dcf236;transition:.2s background}
+#trails button[aria-pressed=true]{background:#104664eb;box-shadow:inset 3px 0 #8ae4ff;border-color:#8ae4ff}
+#trails button:hover{background:#1c5270}#trails svg{width:40px;position:absolute;right:10px;bottom:12px}
+#trails button small{letter-spacing:.05em;color:#b0dbf2;font-size:10px;margin:6px 0 0}
+#bestrow{color:#c3dfef;font-weight:500;margin:14px 0}#raceGhost{width:16px;height:16px;margin:0 4px 0 0}
+#note{font-size:13px;color:#d1e2ef;line-height:1.45;min-height:37px}
+.actions{gap:7px}.actions button{padding:15px 7px;flex:1 auto;font-size:15px;letter-spacing:-.02em;background:#193952ef}
+.actions button.primary{color:#07182b;background:#ff813d}.actions button:hover{filter:brightness(1.16)}#resume{flex-basis:100%}
+#film{gap:16px;margin-top:18px}#film button,.mini{font-size:13px;padding:7px 0;color:#b9e9fe;background:transparent;border:none}
+#film button:hover,.mini:hover{color:#fff;background:none;text-decoration:underline}
+.mini{margin-right:16px}#options{background:#06182cec;padding:12px;border-radius:10px}
+#guide{color:#def5ff}#guide p{font-size:12px;margin:7px 0}
+#movie{position:fixed;right:max(19px,env(safe-area-inset-right));bottom:max(20px,env(safe-area-inset-bottom));background:#06182bca;display:flex;align-items:center;gap:10px;border:1px solid #fff4;font:700 11px Menlo,monospace;letter-spacing:1px;padding:12px 15px;border-radius:30px}
+#movie svg{width:14px;height:14px;fill:white}#movie .play,#movie[data-paused] .stop{display:none}#movie[data-paused] .play{display:block}
+#menu:not(.title) #movie{display:none}
+#loading{color:#a4e7ff;font:700 12px Menlo,monospace;letter-spacing:.09em;margin:16px 0;text-transform:uppercase}
+#loading progress{display:block;width:100%;height:6px;accent-color:var(--sun);margin:10px 0}
+#panel[aria-busy=true] #trails,#panel[aria-busy=true] #bestrow,#panel[aria-busy=true] #note,#panel[aria-busy=true] .actions,#panel[aria-busy=true] #film,#panel[aria-busy=true] .mini{display:none}
+@media(max-width:980px){#trails svg{width:30px;right:6px}#trails button small{font-size:9px}#trails button{font-size:14px}.actions button{font-size:14px}}
+@media(max-width:800px) and (min-aspect-ratio:1/1){#panel{width:365px}#menu.title #cover{left:36%}#menu.title:before{background:linear-gradient(90deg,#07182b 36%,transparent 85%)}}
+@media(max-aspect-ratio:1/1),(max-width:620px){
+ #menu{padding:max(16px,env(safe-area-inset-top)) 5vw max(18px,env(safe-area-inset-bottom))}
+ #menu.title{padding-top:max(155px,calc(100dvh - 480px))}
+ #menu.title #cover{inset:0 0 auto;height:max(230px,calc(100dvh - 390px))}
+ #menu.title:before{background:linear-gradient(0deg,#07182b 0,#07182b min(390px,55dvh),transparent min(590px,81dvh))}
+ #panel{width:100%;max-width:500px;margin:auto auto 0}
+ #panel h1{font-size:clamp(60px,15vw,87px);margin:9px 0 4px}
+ #panel h2{margin:4px 0 14px;font-size:13px}#brand small{font-size:9px}
+ #movie{bottom:auto;top:max(12px,env(safe-area-inset-top));right:12px}
+ #trails button{min-height:53px;padding:9px;font-size:14px}#trails button small{margin-top:4px}
+ #note{font-size:12px;min-height:0;margin:10px 0}#bestrow{font-size:12px;margin:10px 0}
+ #film{margin-top:10px}.mini{margin-right:12px}#film button,.mini{font-size:12px}
+ #menu.title:has(#options:not([hidden])) #panel{background:#06192bea;border-radius:12px;padding:10px}
+}
+@media(max-height:600px) and (min-aspect-ratio:1/1){#menu{padding:12px 3vw}#panel h1{font-size:46px}#panel h2{margin:3px 0 10px;font-size:12px}#brand{display:none}#trails button{min-height:45px;padding:7px}#trails button small{margin-top:2px}#bestrow,#note{margin:6px 0}#note{font-size:12px;min-height:0}.actions button{padding:11px 6px}#film{margin:4px 0 0}#movie{bottom:12px}}
+@media(max-width:370px){#trails svg{display:none}#trails button{font-size:12px}.actions button,.mini{font-size:12px}}
+#guide summary{cursor:pointer;font-size:13px;font-weight:600;color:#bbe9ff;padding:7px 0}
+#guide summary:hover{color:white}
+#guide .touchHelp{display:none}
+@media(pointer:coarse){#guide .touchHelp{display:block}#guide .keyboardHelp{display:none}}
+@media(max-aspect-ratio:1/1),(max-width:620px){
+ #menu.title{padding-top:max(142px,calc(100dvh - 512px))}
+ #panel{margin-top:0}
+ #menu.title #cover{height:max(221px,calc(100dvh - 406px))}
+}
+#roster,.casting #cover,.casting #movie,#menu.casting #panel>*:not(h1,h2,#brand,#roster){display:none}
+#menu.casting{background:linear-gradient(90deg,#061426 0%,#07182bf0 28%,#07182b00 63%)}
+#menu.casting:before{background:none}
+#menu.casting #roster{display:block;max-width:310px}
+#change{font-size:13px;color:#a4ecff;padding:6px 0;background:none;margin-bottom:8px}
+#roster .rosterRow{display:flex;gap:9px;margin:12px 0}
+.rosterRow button{flex:1;border:1px solid #759dbb;background:#0e2942;color:white}
+.rosterRow button[aria-pressed=true]{background:#154866;border-color:#80ecff;box-shadow:inset 0 -3px #80ecff}
+#confirm{width:100%;color:#061426;background:#ff853e}
+#rotate{position:fixed;inset:0 0 0 44%;cursor:grab;touch-action:none}
+#turn{display:flex;position:fixed;bottom:4%;left:69%;transform:translateX(-50%);align-items:center;gap:8px;background:#07182bd9;border-radius:40px;padding:4px;white-space:nowrap}
+#turn button{border-radius:50%;padding:0;width:32px;height:32px;font:26px/28px Arial}
+@media(max-width:719px) and (orientation:portrait){
+#menu.casting{background:linear-gradient(#07182b 0%,transparent 17%,transparent 58%,#07182b 78%)}
+#menu.casting #panel{margin-top:auto;margin-bottom:0;width:100%}
+#menu.casting #roster{margin:auto;max-width:420px}
+#menu.casting #brand{display:none}
+#menu.casting #panel h1{position:fixed;top:3%;left:6%;font-size:40px;margin:0}
+#menu.casting #panel h2{position:fixed;top:4%;right:5%;font-size:10px;width:108px;margin:0;text-align:right}
+#turn{left:50%;bottom:29%}#rotate{inset:10% 0 29%}
+}
+#raceSetup{display:flex;align-items:center;gap:12px;margin-top:10px}
+#paceMode{padding:6px 9px;color:#a9eeff;background:#153451}
+#raceSetup small{letter-spacing:1px;margin-left:auto}
+#panel .actions{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+#panel .actions button{min-height:37px;padding:9px 4px;font-size:14px}
+#panel #versus{background:#61e9f2;color:#06162a}
+#panel #resume{grid-column:1/-1}
+@media(max-width:760px){#extras{flex-wrap:wrap;width:206px;justify-content:end;gap:5px}#extras button{font-size:13px;padding:10px}}
+@media(max-height:800px){#panel h1{font-size:64px;margin-block:8px}#panel h2{margin-block:6px}#trails button{min-height:51px;padding:8px}#note{margin:6px 0}#bestrow{margin:6px 0}}
+@media(max-width:600px) and (orientation:portrait){
+ #extras{width:auto;left:3vw;bottom:max(84px,calc(env(safe-area-inset-bottom) + 70px));display:grid;grid-template-columns:1.6fr 1.6fr .8fr 1.2fr 1fr .8fr;gap:4px}
+ #ride #extras button{padding:10px 1px;font-size:clamp(10px,3vw,14px);min-height:42px;background:#0a2542d9}
+ #ride #extras .on{background:#d5541c}
+ #menu.title:not(.casting){padding-top:max(106px,calc(100dvh - 592px))}
+ #menu.title #cover{height:max(207px,calc(100dvh - 480px))}
+}
+@media(pointer:coarse) and (orientation:landscape),(max-height:520px) and (orientation:landscape){
+ #extras{width:217px;flex-wrap:wrap;justify-content:flex-end;bottom:max(80px,calc(env(safe-area-inset-bottom) + 68px))}
+ #ride #extras button{font-size:12px;padding:10px 8px}
+ #menu:not(.casting) #panel h1{font-size:42px}
+ #menu:not(.casting) #panel h2{font-size:10px}
+ #menu:not(.casting) #trails button{min-height:42px;padding:5px 8px;font-size:13px}
+ #menu:not(.casting) #note{font-size:11px}
+ #menu:not(.casting) #panel .actions button{min-height:32px;padding:7px 3px}
+}
+
+/* One course frame, rendered from the corresponding expert run. */
+#trails{display:block;position:relative;isolation:isolate;overflow:hidden;border-radius:15px;border:1px solid #86c5df82;background:#183954;height:clamp(152px,22vh,199px);touch-action:pan-y;cursor:grab}
+#trails:focus-visible{outline:2px solid var(--ice);outline-offset:3px}
+#hero,#trails:before{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;object-fit:cover;z-index:-2}
+#trails:before{content:"";background:linear-gradient(90deg,#061b36b0,transparent 76%),linear-gradient(0deg,#04172cfa,#062146aa 19%,transparent 70%);z-index:-1}
+#trails #slideInfo{position:absolute;inset:12px 16px 19px;display:flex;flex-flow:column;align-items:flex-start;justify-content:flex-end;pointer-events:none;text-align:left}
+#trailCount{margin-bottom:auto;background:#07182bdf;color:#e7faff;letter-spacing:1.5px;padding:5px 8px;border-radius:5px;font-size:10px}
+#trailName{font:italic 900 clamp(22px,3.1vw,31px)/1.1 Arial,sans-serif;letter-spacing:-.045em;text-shadow:0 1px 5px #07182bb0}
+#trailDetails{font-weight:600;font-size:12px;white-space:pre;color:#d6f5ff;margin-top:4px}
+#marks{height:3px;position:absolute;left:16px;right:16px;bottom:8px;background:linear-gradient(90deg,#fff5 95%,transparent 95%) 0 0/20% 100%}
+#marks:after{content:"";display:block;width:19%;margin-left:calc(20% * var(--slide));height:100%;background:#ff823f;transition:margin-left .2s}
+#menu #panel #trails button{position:absolute;display:grid;place-items:center;right:9px;top:calc(45% - 20px);min-height:0;width:39px;height:39px;font:400 32px/1 Arial;padding:0 0 4px;border-radius:50%;background:#041830ab;border:1px solid #ffffff70}
+#menu #panel #trails #prevTrail{right:auto;left:9px}
+#menu #panel #trails button:hover{background:#082543}
+#panel #note{min-height:0;margin-block:8px}
+#menu:not(.casting) h1{font-size:clamp(46px,9vh,91px);margin-block:7px}
+#menu:not(.casting) h2{margin-block:6px}
+#menu:not(.casting) #film{margin-top:7px;gap:12px;flex-wrap:wrap}
+#menu:not(.casting) #film button{padding:6px 0}
+#menu:not(.casting) #panel{padding-bottom:6px}
+#panel #guide p{line-height:1.5}
+#menu:not(.title):not(.casting){background:linear-gradient(90deg,#06152bf7,#06152bc9 38%,#06152b11)}
+@media(orientation:portrait) and (max-width:720px){
+ #menu.title:not(.casting){padding-top:max(84px,calc(100dvh - 632px))}
+ #menu.title:not(.casting) #cover{height:max(197px,calc(100dvh - 482px))}
+ #menu:not(.casting) #brand{display:none}
+ #menu:not(.casting) #panel h1{font-size:55px}
+ #menu:not(.casting) #panel h2{font-size:11px}
+ #menu:not(.casting) #panel{background:linear-gradient(0deg,#07182bf0 80%,transparent);margin:auto auto 0}
+ #trails{height:clamp(146px,20vh,206px)}
+ #trailName{font-size:24px}
+ #trails #slideInfo{inset:9px 12px 17px}
+ #menu #panel #trails button{top:calc(43% - 20px)}
+}
+@media(max-height:560px) and (orientation:landscape){
+ #menu:not(.casting) #panel{width:min(100%,720px);max-width:94vw;display:grid;grid-template-columns:1.07fr 1fr;gap:4px 20px;align-content:center;margin:auto 0;background:#06192be0;border-radius:18px;padding:13px}
+ #menu:not(.casting) #panel>*{grid-column:2}
+ #menu:not(.casting) #panel h1,#menu:not(.casting) #panel h2,#menu:not(.casting) #panel #trails,#menu:not(.casting) #panel #change,#menu:not(.casting) #panel #note{grid-column:1}
+ #panel #trails{grid-row:4/8;height:143px}
+ #menu:not(.casting) #panel #note{grid-row:8/10}
+ #menu:not(.casting) #panel #raceSetup{grid-row:1;margin-top:0}
+ #panel #bestrow{grid-row:2;font-size:12px}
+ #panel .actions{grid-row:3/5}
+ #menu:not(.casting) #panel #film{grid-row:5;margin:0;gap:8px}
+ #menu:not(.casting) .mini{margin:0;padding:4px;text-align:left}
+ #menu:not(.casting) #panel h1,#menu:not(.casting) #panel h2,#menu:not(.casting) #change{margin:0}
+ #menu:not(.casting) #panel h1{grid-row:1}
+ #menu:not(.casting) #panel h2{grid-row:2}
+ #menu:not(.casting) #panel #change{grid-row:3}
+ #movie{right:6px;bottom:5px;padding:7px}
+ #movie span{display:none}
+}
+/* Keep the film readable behind the title and the drag pad reachable on hybrid displays. */
+@media(orientation:portrait) and (max-width:720px){
+ #menu.title:not(.casting) #panel{background:none}
+ #menu.title:not(.casting) #cover:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#07182b 0%,#07182bce 21%,transparent 58%)}
+ #menu.title:not(.casting) #panel h1{text-shadow:0 2px 16px #00102f}
+}
+/* Keep the rider and route clear. Readouts sit directly against the image. */
+#ride {
+ --left:max(2.6vw,16px,env(safe-area-inset-left));
+ --right:max(2.6vw,16px,env(safe-area-inset-right));
+ --top:max(3vh,12px,env(safe-area-inset-top));
+ --base:max(4vh,18px,env(safe-area-inset-bottom));
+ --ink:#071e38;
+ --blue:#005875;
+ pointer-events:none;
+ color:var(--ink);
+ font:700 clamp(13px,1.18vw,17px)/1.25 -apple-system,BlinkMacSystemFont,Arial,sans-serif;
+ font-variant-numeric:tabular-nums;
+ text-shadow:0 1px 2px #ffffffed,0 0 4px #ffffffdf,0 0 9px #ffffffa8;
+}
+#ride small{color:inherit;font:800 .75em/1.15 Arial;letter-spacing:.09em}
+#telemetry,#results,#actions,#moves{position:absolute;opacity:.87}
+#telemetry,#results{left:var(--left);width:min(26vw,270px)}
+#telemetry{top:var(--top);display:grid;gap:5px}
+#stats{display:flex;gap:10px;align-items:baseline}
+#stats:has(#dial[hidden]):has(#stance[hidden]){display:none}
+#dial{white-space:nowrap}
+#speed{font:italic 900 clamp(26px,2.8vw,41px)/.97 Arial;letter-spacing:-.05em}
+#ride #stance,#ride #sector,#split{color:var(--blue)}
+#ride #stance[data-brake],#vsGap{color:#8d3406}
+#dial.boosting{color:#006187}
+#goal{font-weight:800}
+#pace{display:grid;gap:2px}
+#time{font-variant-numeric:tabular-nums;font-weight:700}
+#split,#vsGap{font-size:.88em}
+#lean{margin-top:4px}
+#meter{height:2px;width:96px;background:#15365040;position:relative;margin-top:5px}
+#meter b{height:4px;width:7px;background:var(--blue);position:absolute;top:-1px}
+#debug{font:10px/1.3 Menlo,monospace;white-space:pre}
+#actions{right:var(--right);top:calc(var(--top) - 9px);display:flex;flex-direction:column;align-items:end;margin-right:-9px}
+#ride button{
+ pointer-events:auto;touch-action:none;display:flex;align-items:center;justify-content:end;gap:7px;
+ background:none;border:0;border-radius:0;min-height:44px;padding:0 9px;
+ font:inherit;color:inherit;text-shadow:inherit
+}
+#ride button:hover:not(:focus-visible){outline:0}
+#ride button:active{opacity:.55}
+#pause svg{filter:drop-shadow(0 1px 2px white)}
+#results,#moves{bottom:var(--base)}
+#results{display:grid;gap:12px}
+#feedback,#air{font:italic 800 1.12em/1.2 Arial;overflow-wrap:anywhere;text-wrap:balance}
+#route{width:min(100%,200px)}
+#height{float:right;font-size:.86em}
+#points{display:block;font:italic 800 1.15em Arial;margin-top:3px}
+#profile{margin-top:6px;background:#15365035;height:2px}
+#progress{display:block;background:var(--blue);height:100%}
+#moves{right:var(--right);max-width:45vw;text-align:right}
+#combo{margin:0 0 8px auto;max-width:100%;font-size:.92em}
+#swipe{
+ pointer-events:auto;touch-action:none;cursor:crosshair;
+ width:min(45vw,225px);height:clamp(126px,22vh,159px);
+ display:grid;grid-template:1fr 1.4fr 1fr / 1fr 1fr 1fr;
+ align-items:center;justify-items:center;
+ font-size:clamp(10px,2.8vw,13px);opacity:.86
+}
+#swipe>*{white-space:nowrap;pointer-events:none}
+#swipe b{color:var(--blue);font-weight:850}
+#swipe.dragging{opacity:1;background:radial-gradient(circle at var(--x) var(--y),#36d6ed88,transparent 55px)}
+#hints{display:none}
+@media(pointer:fine) and (min-width:1100px) and (min-height:600px){
+ #hints{display:block;position:absolute;bottom:12px;width:100%;text-align:center;font-size:12px;opacity:.7}
+ #results,#moves{bottom:max(var(--base),44px)}
+}
+@media(pointer:coarse),(max-width:850px),(max-height:540px){#lean{display:none}}
+@media(max-height:540px),(max-width:600px){#route{display:none}}
+@media(max-height:540px){
+ #ride{font-size:13px}
+ #telemetry{gap:3px}
+ #swipe{width:min(46vw,212px);font-size:12px}
+ #results{bottom:calc(var(--base) + 7px)}
+}
+@media(max-width:600px){
+ #telemetry,#results{width:40vw}
+ #moves{max-width:48vw}
+ #swipe{width:48vw;font-size:clamp(9px,2.7vw,12px)}
+ #results{bottom:calc(var(--base) + 9px)}
+}
+#popCue{font-weight:850;color:#753203;font-size:1.06em}
+#swipe.ready b{color:#5a2305;text-shadow:0 0 3px #fff,0 0 8px #ffbf36;transform:scale(1.18)}
+/* Top-level sibling of all scenes, including the boot screen and clean replay. */
+#watermark{
+ position:fixed;
+ z-index:2147483647;
+ right:calc(16px + env(safe-area-inset-right));
+ bottom:calc(14px + env(safe-area-inset-bottom));
+ display:flex;
+ align-items:center;
+ gap:.48em;
+ pointer-events:none;
+ user-select:none;
+ -webkit-user-select:none;
+ white-space:nowrap;
+ color:white;
+ opacity:.82;
+ filter:drop-shadow(0 1px 1px #041637) drop-shadow(0 0 1.6px #06172dba);
+ font:600 clamp(12px,1.2vw,16px)/1 Arial,sans-serif;
+ letter-spacing:.12em;
+ text-transform:uppercase
+}
+#watermark .mark{background:currentColor;width:1.7em;height:1.17em}
+#watermark strong{font-weight:900;letter-spacing:.045em}
+#watermark span:last-child{font-size:.93em}
+#ride #moves{bottom:max(var(--base),calc(env(safe-area-inset-bottom) + 35px))}
+#cinema{padding-bottom:max(2vh,calc(env(safe-area-inset-bottom) + 36px))}
+#cinema.unobstructed .cutbar:last-child{transform:translateY(calc(100% + max(2vh,env(safe-area-inset-bottom)) + 48px))}
+@media (orientation:landscape){
+ #menu #movie{bottom:max(25px,calc(env(safe-area-inset-bottom) + 36px))}
+}
+@media(pointer:fine) and (min-width:1100px) and (min-height:600px){
+ #ride #moves{bottom:max(var(--base),44px)}
+}
+</style></head><body>
+<section id="menu" class="title"><div id="cover"><video id="intro" muted loop playsinline preload="auto" poster="summit.jpg" src="descent.mp4" aria-hidden="true"></video></div>
+<button id="movie" type="button" aria-label="Pause intro video"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="stop" d="M2 1h4v14H2zM10 1h4v14h-4z"/><path class="play" d="M3 1l11 7-11 7z"/></svg><span id="movieLabel">PAUSE</span></button>
+<div id="panel" aria-busy="true">
+<div id="brand"><span class="mark"></span><small>BARROS Spatial</small></div>
+<h1>ALPINE</h1><h2>Supernova Edition</h2><div id="loading" role="status"><span id="bootPhase">Loading mountain…</span><progress id="bar" max="100"></progress><button hidden id="retry">Retry</button></div>
+<section id="roster" aria-label="Choose your rider">
+<small>Choose your rider</small>
+<div class="rosterRow"><button id="female">Female</button><button id="male">Male</button></div>
+<button class="primary" id="confirm">Choose trail &nbsp; →</button>
+<div id="rotate" aria-hidden="true"></div>
+<div id="turn"><button id="orbitLeft" aria-label="Rotate left">‹</button><small>Drag to rotate</small><button id="orbitRight" aria-label="Rotate right">›</button></div>
+</section>
+<button id="change">Change rider</button>
+<div id="trails" role="region" aria-roledescription="carousel" aria-label="Choose a trail" tabindex="0">
+<img id="hero" draggable="false" alt="">
+<div id="slideInfo" aria-live="polite"><small id="trailCount"></small><strong id="trailName"></strong><span id="trailDetails"></span></div>
+<i id="marks"></i>
+<button id="prevTrail" aria-label="Previous trail">‹</button>
+<button id="nextTrail" aria-label="Next trail">›</button>
+</div>
+<div id="raceSetup"><label for="paceMode">Pace</label><select id="paceMode"><option value="cruise">Cruise</option><option selected value="sport">Sport</option><option value="expert">Expert</option></select><small id="boostCount">21 boosts</small></div>
+<div id="bestrow"><label><input type="checkbox" id="raceGhost" checked> Race my ghost</label><span id="pb"></span></div>
+
+<p id="note">Choose a run or inspect each posture in 3D.</p>
+<div class="actions"><button id="resume" hidden class="primary">Resume</button><button class="primary" id="gates">Start race</button><button id="versus">Versus</button><button id="freestyle">Freestyle</button><button id="free">Free descent</button></div>
+<div id="film"><button id="lastRun" hidden>▶ Replay last run</button><button id="cinemaDemo">▶ Expert film</button><button id="loadLap">Open run</button><input id="fileLap" type="file" accept=".json" hidden></div>
+<button class="mini" id="reversal">Ride with autopilot</button><button class="mini" id="inspect">Inspect 3D rider</button><button class="mini" id="prefs">Ride settings</button>
+<div id="options" hidden><div class="pick"><label for="variant">RIDER</label><select id="variant"><option selected value="atlas">Identity · Blended</option><option value="cut">Identity · Direct</option><option value="base">Previous rig</option></select><span id="modelStats"></span></div><label><input type="checkbox" id="assist" checked>Auto tricks on jumps</label><br><label>Surface <select id="surface"><option>Mountain</option><option>Groomed</option><option>Powder</option><option>Packed</option><option>Rippled</option></select></label>
+<label>Sensitivity <input id="sensitivity" type="range" min=".5" max="1.5" step=".05" value="1"></label><br>
+<label><input type="checkbox" id="steady">Reduced motion</label><label><input type="checkbox" id="warm">Warm light</label>
+<label><input type="checkbox" id="sound" checked>Sound</label><label><input type="checkbox" id="speedOn" checked>Speed</label>
+<label><input type="checkbox" id="music" checked>Music</label><br>
+<label>Camera <select id="lensLive"><option value="chase">Chase</option><option value="low">Low pursuit</option></select></label>
+<label>Distance <input id="distance" type="range" min=".95" max="1.27" value="1" step=".04"></label><br>
+<label><input type="checkbox" id="diag">Telemetry</label></div>
+<details id="guide"><summary>Controls</summary><p>Expert film and replays · Swipe up on the picture to hide controls. Swipe down to bring them back. The ↑ and ↓ keys work too.</p><p>Ride over turquoise arrows for speed. Press jump once on the gold ramp stripe for 0.35 seconds of extra airtime. Holding jump early does not count. Versus adds the other rider and keeps your best ghost. Missed gates cost two seconds. Tap Z for a front flip or X for a back flip before takeoff. Tap G or F to add a grab. W or ↑ toggles tuck. Hold S or ↓ to brake.</p><p class="swipeHelp">Tap and release on the left to toggle tuck. It stays on until your next tap. Hold or drag sideways to steer without changing tuck. Pull down and hold to brake, then slide back up or lift to release. Touch anywhere on the trick pad to jump. Slide immediately or lift and swipe again in the air. Swipe up or down for front or back flips, sideways to spin, diagonally left for Weddle or diagonally right for Indy. Link directions without lifting, or use quick swipes. Repeat a spin for 720° on big ramps. Start on approach or at takeoff.</p><p class="keyboardHelp">A / D or ← → steer &nbsp; · &nbsp; W toggle tuck &nbsp; · &nbsp; S brake<br>Space jump &nbsp; · &nbsp; G Weddle · F Indy &nbsp; · &nbsp; Q / E spin left or right<br>Esc pause &nbsp; · &nbsp; R restart &nbsp; · &nbsp; Hold V to look back<br>Link clean landings for freestyle bonuses. Brake on landing or hit the boundary and the chain resets.</p></details>
+</div></section>
+<section id="cinema" hidden>
+<div class="glass cutbar"><select aria-label="Pose study" id="method"><option selected value="atlas">Atlas · Blended</option><option value="cut">Atlas · Direct</option><option value="base">Previous rig</option></select><select aria-label="Replay camera"  id="lens"><option value="director">Auto director</option><option value="reverse">Reverse</option><option value="chase">Signature chase</option><option value="low">Low pursuit</option><option value="aerial">Aerial tracking</option><option value="hero">Hero</option><option value="reveal">Geographic reveal</option><option id="duel" value="duel">Competitive</option></select>
+<span id="move"></span><button id="apex">Freeze grab</button><button title="Replay top trick" id="bestAir"></button><button id="exportLap">Save run</button><button id="closeCut">Exit</button></div>
+<div class="glass cutbar"><button id="roll">Pause</button><input id="scrub" type="range" aria-label="Replay position" min="0" step="1"><span id="stamp"></span><select aria-label="Playback speed" id="rate"><option value=".2">0.2×</option><option value=".35">0.35×</option><option value=".5">0.5×</option><option value="1">1×</option><option value="2">2×</option></select></div></section>
+<section id="ride" hidden>
+ <div id="telemetry">
+  <div id="stats"><div id="dial"><span id="speed"></span> <small>mph</small></div><small id="stance" hidden></small></div>
+  <div id="goal"></div>
+  <div id="pace" hidden><b id="time"></b><span id="split"></span><span id="vsGap" hidden></span></div>
+  <div id="lean"><small id="phase">Neutral</small><div id="meter"><b></b></div></div>
+  <div id="debug" hidden></div>
+ </div>
+ <div id="actions"><button id="pause"><svg width="11" height="13" viewBox="0 0 11 13" aria-hidden="true"><path d="M1 0h3v13H1zm6 0h3v13H7z" fill="currentColor"/></svg>Pause</button><button id="look">Look back</button></div>
+ <div id="results">
+  <div id="popCue" hidden></div><div id="air" hidden></div><div id="feedback" hidden></div>
+  <div id="route"><small id="sector"></small><b id="height"></b><span id="points"></span><div id="profile"><i id="progress"></i></div></div>
+ </div>
+ <div id="moves">
+  <div id="combo" hidden></div>
+  <div id="swipe" aria-label="Trick pad. Touch anywhere to jump, then slide to link tricks.">
+   <span>↖︎ Weddle</span><span>↑ Flip</span><span>Indy ↗︎</span>
+   <span>← 360</span><b>Jump</b><span>360 →</span>
+   <span></span><span>↓ Backflip</span><span></span>
+  </div>
+ </div>
+ <div id="hints">← → Steer　 W Tuck　 Space Jump　 G Weddle　 F Indy　 Q / E Spin　 Z / X Flips　 Esc Pause</div>
+</section>
+<section id="studio" hidden><div class="glass"><small><span id="variantName">Supernova</span> · DRAG TO ROTATE</small><select id="samplePose" aria-label="Full athlete posture"></select><select aria-label="Component" id="part"><option value="">Whole rider</option></select><button id="exitStudio">Back</button></div>
+<div class="glass"><label>Angle<input id="az" type="range" min="-180" max="180" value="-36"></label>
+<label>Turn<input id="bank" type="range" min="-100" max="100" value="0"></label>
+<label>Tuck<input id="load" type="range" min="0" max="100" value="12"></label>
+<button id="wrist">Right wrist</button><button id="deck">Deck view</button></div></section>
+<div id="watermark" aria-hidden="true"><span class="mark"></span><strong>BARROS</strong> <span>Spatial</span></div>
+<script>(()=>{
+ const $=id=>document.getElementById(id),video=$('intro'),toggle=$('movie'),menu=$('menu')
+ const motion=matchMedia('(prefers-reduced-motion: reduce)')
+ let paused=motion.matches
+ function label(){
+  toggle.toggleAttribute('data-paused',video.paused)
+  toggle.setAttribute('aria-label',video.paused?'Play intro video':'Pause intro video')
+  $('movieLabel').textContent=video.paused?'PLAY':'PAUSE'
+ }
+ function sync(){
+  if(paused||menu.classList.contains('casting')||document.hidden||menu.hidden||!menu.classList.contains('title')||$('steady').checked)video.pause()
+  else video.play().catch(label)
+  label()
+ }
+ toggle.onclick=()=>{paused=!video.paused;if(!paused)video.play().catch(label);else video.pause();label()}
+ video.onplay=video.onpause=label
+ new MutationObserver(sync).observe(menu,{attributes:true,attributeFilter:['hidden','class']})
+ document.addEventListener('visibilitychange',sync)
+ motion.onchange=()=>{paused=motion.matches;sync()}
+ $('steady').addEventListener('change',sync)
+ sync()
+ const fail=()=>{$('bootPhase').textContent='Could not start ALPINE. Check your connection and WebGL support.';$('retry').hidden=false;$('bar').hidden=true}
+ $('retry').onclick=()=>location.reload()
+ window.gameReady=()=>{$('panel').setAttribute('aria-busy','false');$('loading').hidden=true;sync()}
+ window.gameFailed=fail
+ function start(src){
+  const js=document.createElement('script');js.src=src;js.onerror=fail
+  js.onload=()=>{if(src.startsWith('blob:'))URL.revokeObjectURL(src)}
+  document.body.append(js)
+ }
+ async function boot(){
+  const src='alpine-583dbacd3cf0.js'
+  if(location.protocol==='file:'||!window.ReadableStream)return start(src)
+  const res=await fetch(src)
+  if(!res.ok)throw Error('Load failed')
+  if(!res.body)return start(src)
+  const reader=res.body.getReader(),parts=[]
+  let bytes=0
+  for(;;){
+   const {value,done}=await reader.read()
+   if(done)break
+   parts.push(value);bytes+=value.length
+   const n=Math.min(99,Math.floor(100*bytes/96365975))
+   $('bar').value=n;$('bootPhase').textContent='Loading mountain · '+n+'%'
+  }
+  $('bootPhase').textContent='Preparing rider…'
+  start(URL.createObjectURL(new Blob(parts,{type:'text/javascript'})))
+ }
+ boot().catch(fail)
+})()
+</script></body></html>

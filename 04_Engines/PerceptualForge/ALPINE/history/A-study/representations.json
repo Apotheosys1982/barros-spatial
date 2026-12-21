@@ -1,0 +1,23 @@
+{
+ "schema": 1,
+ "id": "PERCEPTUALFORGE-ALPINE-002",
+ "active": "reference-A",
+ "engine": "RenderForge WebGL2 HDR backend adapted for lab",
+ "camera": {"axis": "travel", "verticalFOV":49, "trailMetres":[4.3,5.45], "translation":"local chase only", "orbit":false, "headingScale":0.32, "maximumHeadingRadians":0.173},
+ "authority":{"distance":"positive down the practice lane", "lateral":"positive right", "tickHz":120, "events":"run-sequence", "effectsMayCommitProgress":false},
+ "entries":[
+  {"id":"reference-A","type":"image reference windows","asset":"references/directional.jpg","registration":"references/anchors.json","status":"movement study",
+   "view":"trailing only, whole rider, normalized steering phase clamped to five distinct samples",
+   "interaction":"steering, speed, contact and flight translation, no distinct tuck or jump art",
+   "depth":"composited over reference snow after world pass, no foreground occlusion",
+   "lighting":"fixed source illumination","encodedBytes":80720,"decodedRGBAEstimate":3025920,
+   "failures":["phone screenshot softness","pose stepping","hidden nose and front binding inferred","halo or scenery at some cut edges","no camera orbit","no independent garment deformation"],
+   "resources":"shared source map, one visible pose, dispose map and geometry on teardown"},
+  {"id":"B","type":"pre-rendered athlete","status":"waiting for locked model and Mission Control captures"},
+  {"id":"C","type":"real time skeleton","status":"control points only, no character skin","asset":"control/motion.json"},
+  {"id":"D","type":"hybrid articulated","status":"unqualified"},
+  {"id":"practice-plane","type":"local plane with state-driven shading","view":"restricted downhill test","interaction":"free and gate run","materials":["Groomed","Powder","Packed","Rippled"],"lighting":["cool","warm"],"resources":"maximum 210 trace sections, 170 spray particles","limitations":"planar, no terrain relief or authored snow maps"}
+ ],
+ "lifecycle":["prepare via view()","activate by user","update via state snapshot","suspend on blur or pause","restore checkpoint","dispose on pagehide unless cached"],
+ "productionComparisons":{"spatial":"pending","cameraRelative":"pending","perceptualHybrid":"pending","cinematicReference":"pending"}
+}

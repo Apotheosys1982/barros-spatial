@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-15T23:43:34.527027+00:00",
+  "work_order_id": "BS-ARCH-001",
+  "operation": "Residential architectural reconstruction",
+  "method": "Fixed-step human and cat traversal in the actual collision scene, offline Chrome gameplay and clipped model renders, continuous replay of sampled human route",
+  "input_references": [
+    "10_Releases/BS-ARCH-001-baseline/index.html",
+    "09_Verification/worldforge/BS-ARCH-001/manifest.sha256"
+  ],
+  "artifacts": [
+    "04_Engines/WorldForge/dist/index.html",
+    "09_Verification/worldforge/BS-ARCH-001/Review.md",
+    "09_Verification/worldforge/BS-ARCH-001/comparison.png",
+    "09_Verification/worldforge/BS-ARCH-001/ground.png",
+    "09_Verification/worldforge/BS-ARCH-001/upper.png",
+    "09_Verification/worldforge/BS-ARCH-001/cutaway.png",
+    "09_Verification/worldforge/BS-ARCH-001/rear.png",
+    "09_Verification/worldforge/BS-ARCH-001/walkthrough.mp4",
+    "09_Verification/worldforge/BS-ARCH-001/routes.json",
+    "09_Verification/worldforge/BS-ARCH-001/browser.json",
+    "09_Verification/worldforge/BS-ARCH-001/playable/browser.json"
+  ],
+  "observed_results": [
+    "Ground footprint increased from about 35.6 to 74.7 square metres within wall centerlines.",
+    "Human and cat passed stair, room, terrace, and rooftop routes. Both pool stunt trajectories still trigger and end in swimming.",
+    "Offline Chrome verified the rebuilt environment, refrigerator, cat nook and weather.",
+    "The rendered walkthrough used 948 sampled controller positions."
+  ],
+  "errors": [
+    "Early bedroom door and bathroom vanity placement blocked circulation. The initial video capture reused an active game document and produced detached UI errors."
+  ],
+  "corrective_actions": [
+    "Reversed the bedroom hinge, relocated the vanity, increased counter access and ran the visual review in a separate document."
+  ],
+  "next_authorized_action": "Review the rebuilt playable residence and BS-ARCH-001 evidence.",
+  "work_order_revision": "1.0.0",
+  "environment": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+  "status": "passed",
+  "checks": [
+    "Human and cat collision routes",
+    "Fixture and rooftop interactions",
+    "Terrace slide and springboard",
+    "Offline Chrome runtime",
+    "Overhead, cutaway, exterior renders",
+    "Player-height replay"
+  ]
+}

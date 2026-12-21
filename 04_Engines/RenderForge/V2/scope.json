@@ -1,0 +1,1868 @@
+{
+  "order": "RF-CORE-010",
+  "continues": [
+    "RF-ARCH-009 isolated only"
+  ],
+  "build": "Continuity.html",
+  "inventory": [
+    "recovery",
+    "duplication",
+    "shared-interfaces",
+    "compatibility",
+    "preservation",
+    "IR-version",
+    "authority",
+    "validation",
+    "dependency-propagation",
+    "canonical-targets",
+    "DAG",
+    "CAS",
+    "invalidation",
+    "atomic-replace",
+    "cold",
+    "unchanged",
+    "material-edit",
+    "geometry-edit",
+    "lighting-edit",
+    "camera-edit",
+    "corruption",
+    "parity",
+    "acceleration",
+    "annotations",
+    "segmentation",
+    "correspondence",
+    "feature-registry",
+    "visibility",
+    "missing-feature-localization",
+    "review",
+    "SurfaceInk",
+    "hero-artwork",
+    "multiscale",
+    "optical-materials",
+    "packing",
+    "light-sweep",
+    "grazing-angle",
+    "distances",
+    "licensed-fixture",
+    "Mitsuba",
+    "progressive",
+    "tiers",
+    "convergence",
+    "independent-seeds",
+    "linear-color",
+    "detail-crop",
+    "development",
+    "held-out-poses",
+    "held-out-light",
+    "held-out-motion",
+    "diagnostics",
+    "artistic-QA",
+    "validity",
+    "probe-visibility",
+    "leaks",
+    "boundary-density",
+    "texture-transport",
+    "light-states",
+    "direct-indirect",
+    "mirror",
+    "parallax",
+    "local-probes",
+    "glazing",
+    "classification",
+    "gltf",
+    "meshoptimizer",
+    "KTX2",
+    "Basis",
+    "secondary-candidates",
+    "WebGPU",
+    "TSL",
+    "kit",
+    "dimension",
+    "window",
+    "finish",
+    "furniture",
+    "terrace",
+    "dependency-rebuild",
+    "stairs",
+    "second-storey",
+    "Solace-revision",
+    "daylight",
+    "bedding",
+    "cabinets",
+    "bath",
+    "landscape",
+    "controls",
+    "guided",
+    "offline",
+    "comparisons",
+    "startup",
+    "rapid-15",
+    "route-60",
+    "sustained-300",
+    "stability-900",
+    "percentiles",
+    "memory",
+    "swap",
+    "GPU",
+    "native4K",
+    "rehydration",
+    "variants",
+    "skill",
+    "timing",
+    "reuse",
+    "package",
+    "scope",
+    "receipt",
+    "acceptance"
+  ],
+  "requirements": [
+    {
+      "RequirementId": "recovery",
+      "OriginalInstruction": "RF-CORE-010 phase 1 / recovery",
+      "AssignedResponsibility": "Core",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "README.md",
+        "engine.js",
+        "core/ir.js",
+        "tests/library.js",
+        "proof/catalog.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "duplication",
+      "OriginalInstruction": "RF-CORE-010 phase 1 / duplication",
+      "AssignedResponsibility": "Core",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "README.md",
+        "engine.js",
+        "core/ir.js",
+        "tests/library.js",
+        "proof/catalog.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "shared-interfaces",
+      "OriginalInstruction": "RF-CORE-010 phase 1 / shared-interfaces",
+      "AssignedResponsibility": "Core",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "README.md",
+        "engine.js",
+        "core/ir.js",
+        "tests/library.js",
+        "proof/catalog.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "compatibility",
+      "OriginalInstruction": "RF-CORE-010 phase 1 / compatibility",
+      "AssignedResponsibility": "Core",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "README.md",
+        "engine.js",
+        "core/ir.js",
+        "tests/library.js",
+        "proof/catalog.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "preservation",
+      "OriginalInstruction": "RF-CORE-010 phase 1 / preservation",
+      "AssignedResponsibility": "Preservation",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/immutable.sha",
+        "proof/preserved.log"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "IR-version",
+      "OriginalInstruction": "RF-CORE-010 phase 2 / IR-version",
+      "AssignedResponsibility": "Spatial IR",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "scenes/schema.json",
+        "scenes/continuity.json",
+        "core/ir.js",
+        "studio/kit-check.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "authority",
+      "OriginalInstruction": "RF-CORE-010 phase 2 / authority",
+      "AssignedResponsibility": "Spatial IR",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "scenes/schema.json",
+        "scenes/continuity.json",
+        "core/ir.js",
+        "studio/kit-check.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "validation",
+      "OriginalInstruction": "RF-CORE-010 phase 2 / validation",
+      "AssignedResponsibility": "Spatial IR",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "scenes/schema.json",
+        "scenes/continuity.json",
+        "core/ir.js",
+        "studio/kit-check.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "dependency-propagation",
+      "OriginalInstruction": "RF-CORE-010 phase 2 / dependency-propagation",
+      "AssignedResponsibility": "Spatial IR",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "compile.js",
+        "core/native.js",
+        "core/kit.js",
+        "proof/Courtyard-smoke.json",
+        "reference/holdout-results.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "canonical-targets",
+      "OriginalInstruction": "RF-CORE-010 phase 2 / canonical-targets",
+      "AssignedResponsibility": "Spatial IR",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "compile.js",
+        "core/native.js",
+        "core/kit.js",
+        "proof/Courtyard-smoke.json",
+        "reference/holdout-results.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "DAG",
+      "OriginalInstruction": "RF-CORE-010 phase 3 / DAG",
+      "AssignedResponsibility": "Build",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/cache.js",
+        "compile.js",
+        "proof/cache.json",
+        "proof/captures.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "CAS",
+      "OriginalInstruction": "RF-CORE-010 phase 3 / CAS",
+      "AssignedResponsibility": "Build",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/cache.js",
+        "compile.js",
+        "proof/cache.json",
+        "proof/captures.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "invalidation",
+      "OriginalInstruction": "RF-CORE-010 phase 3 / invalidation",
+      "AssignedResponsibility": "Build",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/cache.js",
+        "compile.js",
+        "proof/cache.json",
+        "proof/captures.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "atomic-replace",
+      "OriginalInstruction": "RF-CORE-010 phase 3 / atomic-replace",
+      "AssignedResponsibility": "Build",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/cache.js",
+        "compile.js",
+        "proof/cache.json",
+        "proof/captures.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "cold",
+      "OriginalInstruction": "RF-CORE-010 phase 3 / cold",
+      "AssignedResponsibility": "Build",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "tests/cache.js",
+        "proof/cache.json",
+        "proof/parity.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "unchanged",
+      "OriginalInstruction": "RF-CORE-010 phase 3 / unchanged",
+      "AssignedResponsibility": "Build",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "tests/cache.js",
+        "proof/cache.json",
+        "proof/parity.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "material-edit",
+      "OriginalInstruction": "RF-CORE-010 phase 3 / material-edit",
+      "AssignedResponsibility": "Build",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "tests/cache.js",
+        "proof/cache.json",
+        "proof/parity.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "geometry-edit",
+      "OriginalInstruction": "RF-CORE-010 phase 3 / geometry-edit",
+      "AssignedResponsibility": "Build",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "tests/cache.js",
+        "proof/cache.json",
+        "proof/parity.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "lighting-edit",
+      "OriginalInstruction": "RF-CORE-010 phase 3 / lighting-edit",
+      "AssignedResponsibility": "Build",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "tests/cache.js",
+        "proof/cache.json",
+        "proof/parity.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "camera-edit",
+      "OriginalInstruction": "RF-CORE-010 phase 3 / camera-edit",
+      "AssignedResponsibility": "Build",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "tests/cache.js",
+        "proof/cache.json",
+        "proof/parity.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "corruption",
+      "OriginalInstruction": "RF-CORE-010 phase 3 / corruption",
+      "AssignedResponsibility": "Build",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "tests/cache.js",
+        "proof/cache.json",
+        "proof/parity.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "parity",
+      "OriginalInstruction": "RF-CORE-010 phase 3 / parity",
+      "AssignedResponsibility": "Build",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "tests/cache.js",
+        "proof/cache.json",
+        "proof/parity.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "acceleration",
+      "OriginalInstruction": "RF-CORE-010 phase 3 / acceleration",
+      "AssignedResponsibility": "Build",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "tests/cache.js",
+        "proof/cache.json",
+        "proof/parity.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "annotations",
+      "OriginalInstruction": "RF-CORE-010 phase 4 / annotations",
+      "AssignedResponsibility": "Correspondence",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "tests/semantic.md",
+        "tests/semantic.js",
+        "tests/semantic-lattice.js",
+        "proof/semantic/correspondence.json",
+        "proof/semantic/index.html"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "segmentation",
+      "OriginalInstruction": "RF-CORE-010 phase 4 / segmentation",
+      "AssignedResponsibility": "Correspondence",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "tests/semantic.md",
+        "tests/semantic.js",
+        "tests/semantic-lattice.js",
+        "proof/semantic/correspondence.json",
+        "proof/semantic/index.html"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "correspondence",
+      "OriginalInstruction": "RF-CORE-010 phase 4 / correspondence",
+      "AssignedResponsibility": "Correspondence",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "tests/semantic.md",
+        "tests/semantic.js",
+        "tests/semantic-lattice.js",
+        "proof/semantic/correspondence.json",
+        "proof/semantic/index.html"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "feature-registry",
+      "OriginalInstruction": "RF-CORE-010 phase 4 / feature-registry",
+      "AssignedResponsibility": "Correspondence",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "tests/semantic.md",
+        "tests/semantic.js",
+        "tests/semantic-lattice.js",
+        "proof/semantic/correspondence.json",
+        "proof/semantic/index.html"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "visibility",
+      "OriginalInstruction": "RF-CORE-010 phase 4 / visibility",
+      "AssignedResponsibility": "Correspondence",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "tests/semantic.md",
+        "tests/semantic.js",
+        "tests/semantic-lattice.js",
+        "proof/semantic/correspondence.json",
+        "proof/semantic/index.html"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "missing-feature-localization",
+      "OriginalInstruction": "RF-CORE-010 phase 4 / missing-feature-localization",
+      "AssignedResponsibility": "Correspondence",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "tests/semantic.md",
+        "tests/semantic.js",
+        "tests/semantic-lattice.js",
+        "proof/semantic/correspondence.json",
+        "proof/semantic/index.html"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "review",
+      "OriginalInstruction": "RF-CORE-010 phase 4 / review",
+      "AssignedResponsibility": "Correspondence",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "tests/semantic.md",
+        "tests/semantic.js",
+        "tests/semantic-lattice.js",
+        "proof/semantic/correspondence.json",
+        "proof/semantic/index.html"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "SurfaceInk",
+      "OriginalInstruction": "RF-CORE-010 phase 5 / SurfaceInk",
+      "AssignedResponsibility": "LookForge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "materials/tiers.json",
+        "materials/oak.png",
+        "materials/boucle.png",
+        "materials/look.js",
+        "materials/README.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "hero-artwork",
+      "OriginalInstruction": "RF-CORE-010 phase 5 / hero-artwork",
+      "AssignedResponsibility": "LookForge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "materials/tiers.json",
+        "materials/oak.png",
+        "materials/boucle.png",
+        "materials/look.js",
+        "materials/README.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "multiscale",
+      "OriginalInstruction": "RF-CORE-010 phase 5 / multiscale",
+      "AssignedResponsibility": "LookForge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "materials/tiers.json",
+        "materials/oak.png",
+        "materials/boucle.png",
+        "materials/look.js",
+        "materials/README.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "optical-materials",
+      "OriginalInstruction": "RF-CORE-010 phase 5 / optical-materials",
+      "AssignedResponsibility": "LookForge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "src/materials.js",
+        "src/lighting.js",
+        "proof/latest/benchmark.json",
+        "materials/metrics.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "packing",
+      "OriginalInstruction": "RF-CORE-010 phase 5 / packing",
+      "AssignedResponsibility": "LookForge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "src/materials.js",
+        "src/lighting.js",
+        "proof/latest/benchmark.json",
+        "materials/metrics.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "light-sweep",
+      "OriginalInstruction": "RF-CORE-010 phase 5 / light-sweep",
+      "AssignedResponsibility": "LookForge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "materials/native-raking.jpg",
+        "materials/native-right.jpg",
+        "materials/native-boucle-grazing.jpg",
+        "materials/native-distant.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "grazing-angle",
+      "OriginalInstruction": "RF-CORE-010 phase 5 / grazing-angle",
+      "AssignedResponsibility": "LookForge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "materials/native-raking.jpg",
+        "materials/native-right.jpg",
+        "materials/native-boucle-grazing.jpg",
+        "materials/native-distant.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "distances",
+      "OriginalInstruction": "RF-CORE-010 phase 5 / distances",
+      "AssignedResponsibility": "LookForge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "materials/native-raking.jpg",
+        "materials/native-right.jpg",
+        "materials/native-boucle-grazing.jpg",
+        "materials/native-distant.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "licensed-fixture",
+      "OriginalInstruction": "RF-CORE-010 phase 5 / licensed-fixture",
+      "AssignedResponsibility": "LookForge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "THREE-LICENSE.txt",
+        "materials/testbed.mjs",
+        "reference/calibration-bias.json",
+        "reference/swatch-results.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Mitsuba",
+      "OriginalInstruction": "RF-CORE-010 phase 6 / Mitsuba",
+      "AssignedResponsibility": "Mitsuba",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "reference/README.md",
+        "reference/trace.py",
+        "reference/suite.json",
+        "reference/development-results.json",
+        "reference/weave-path.json",
+        "reference/millwork-path.json",
+        "proof/challenge/joinery-path.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "progressive",
+      "OriginalInstruction": "RF-CORE-010 phase 6 / progressive",
+      "AssignedResponsibility": "Mitsuba",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "reference/README.md",
+        "reference/trace.py",
+        "reference/suite.json",
+        "reference/development-results.json",
+        "reference/weave-path.json",
+        "reference/millwork-path.json",
+        "proof/challenge/joinery-path.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "tiers",
+      "OriginalInstruction": "RF-CORE-010 phase 6 / tiers",
+      "AssignedResponsibility": "Mitsuba",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "reference/README.md",
+        "reference/trace.py",
+        "reference/suite.json",
+        "reference/development-results.json",
+        "reference/weave-path.json",
+        "reference/millwork-path.json",
+        "proof/challenge/joinery-path.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "convergence",
+      "OriginalInstruction": "RF-CORE-010 phase 6 / convergence",
+      "AssignedResponsibility": "Mitsuba",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Audited",
+      "EvidencePath": [
+        "reference/README.md",
+        "reference/trace.py",
+        "reference/suite.json",
+        "reference/development-results.json",
+        "reference/weave-path.json",
+        "reference/millwork-path.json",
+        "proof/challenge/joinery-path.json"
+      ],
+      "OutstandingWork": "Coarse convergence passed for the three blind views. Native pixel noise still exceeds the threshold. Restrict interpretation to stable scales.",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "independent-seeds",
+      "OriginalInstruction": "RF-CORE-010 phase 6 / independent-seeds",
+      "AssignedResponsibility": "Mitsuba",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "reference/README.md",
+        "reference/trace.py",
+        "reference/suite.json",
+        "reference/development-results.json",
+        "reference/weave-path.json",
+        "reference/millwork-path.json",
+        "proof/challenge/joinery-path.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "linear-color",
+      "OriginalInstruction": "RF-CORE-010 phase 6 / linear-color",
+      "AssignedResponsibility": "Mitsuba",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "reference/README.md",
+        "reference/trace.py",
+        "reference/suite.json",
+        "reference/development-results.json",
+        "reference/weave-path.json",
+        "reference/millwork-path.json",
+        "proof/challenge/joinery-path.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "detail-crop",
+      "OriginalInstruction": "RF-CORE-010 phase 6 / detail-crop",
+      "AssignedResponsibility": "Mitsuba",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "reference/README.md",
+        "reference/trace.py",
+        "reference/suite.json",
+        "reference/development-results.json",
+        "reference/weave-path.json",
+        "reference/millwork-path.json",
+        "proof/challenge/joinery-path.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "development",
+      "OriginalInstruction": "RF-CORE-010 phase 6 / development",
+      "AssignedResponsibility": "Mitsuba",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "reference/README.md",
+        "reference/trace.py",
+        "reference/suite.json",
+        "reference/development-results.json",
+        "reference/weave-path.json",
+        "reference/millwork-path.json",
+        "proof/challenge/joinery-path.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "held-out-poses",
+      "OriginalInstruction": "RF-CORE-010 phase 6 / held-out-poses",
+      "AssignedResponsibility": "Blind evaluation",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "reference/holdout.lock",
+        "reference/holdout.sha",
+        "reference/holdout-results.json",
+        "reference/holdout-regions.json",
+        "proof/latest/regression.json",
+        "proof/challenge/plan.sha",
+        "proof/challenge/reflection-path.json",
+        "proof/refine/center-path.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "held-out-light",
+      "OriginalInstruction": "RF-CORE-010 phase 6 / held-out-light",
+      "AssignedResponsibility": "Blind evaluation",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "reference/holdout.lock",
+        "reference/holdout.sha",
+        "reference/holdout-results.json",
+        "reference/holdout-regions.json",
+        "proof/latest/regression.json",
+        "proof/challenge/plan.sha",
+        "proof/challenge/reflection-path.json",
+        "proof/refine/center-path.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "held-out-motion",
+      "OriginalInstruction": "RF-CORE-010 phase 6 / held-out-motion",
+      "AssignedResponsibility": "Blind evaluation",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "reference/flight.json",
+        "reference/blind-flight.png",
+        "proof/mirror-path.sha",
+        "proof/smooth-optics.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "diagnostics",
+      "OriginalInstruction": "RF-CORE-010 phase 6 / diagnostics",
+      "AssignedResponsibility": "Verification",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "tests/passes.js",
+        "proof/passes/manifest.json",
+        "proof/passes/final.png",
+        "Review.html"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "artistic-QA",
+      "OriginalInstruction": "RF-CORE-010 phase 6 / artistic-QA",
+      "AssignedResponsibility": "Independent review",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "reference/independent-review.md",
+        "proof/latest/visual-review.md",
+        "Review.html"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "validity",
+      "OriginalInstruction": "RF-CORE-010 phase 7 / validity",
+      "AssignedResponsibility": "Native transport",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "bake.cpp",
+        "core/native.js",
+        "core/probes.js",
+        "src/lighting.js",
+        "proof/Continuity-smoke.json",
+        "proof/probe-audit.json",
+        "proof/latest/no-bounce.jpg",
+        "proof/latest/living.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "probe-visibility",
+      "OriginalInstruction": "RF-CORE-010 phase 7 / visibility",
+      "AssignedResponsibility": "Native transport",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "bake.cpp",
+        "core/native.js",
+        "core/probes.js",
+        "src/lighting.js",
+        "proof/Continuity-smoke.json",
+        "proof/probe-audit.json",
+        "proof/latest/no-bounce.jpg",
+        "proof/latest/living.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "leaks",
+      "OriginalInstruction": "RF-CORE-010 phase 7 / leaks",
+      "AssignedResponsibility": "Native transport",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Audited",
+      "EvidencePath": [
+        "bake.cpp",
+        "core/native.js",
+        "core/probes.js",
+        "src/lighting.js",
+        "proof/Continuity-smoke.json",
+        "proof/probe-audit.json",
+        "proof/latest/no-bounce.jpg",
+        "proof/latest/living.jpg"
+      ],
+      "OutstandingWork": "Opaque partition constraints were tested. Thin surfaces, doors and unmodeled occlusion still need wider validation.",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "boundary-density",
+      "OriginalInstruction": "RF-CORE-010 phase 7 / boundary-density",
+      "AssignedResponsibility": "Native transport",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "bake.cpp",
+        "core/native.js",
+        "core/probes.js",
+        "src/lighting.js",
+        "proof/Continuity-smoke.json",
+        "proof/probe-audit.json",
+        "proof/latest/no-bounce.jpg",
+        "proof/latest/living.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "texture-transport",
+      "OriginalInstruction": "RF-CORE-010 phase 7 / texture-transport",
+      "AssignedResponsibility": "Native transport",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "bake.cpp",
+        "core/native.js",
+        "core/probes.js",
+        "src/lighting.js",
+        "proof/Continuity-smoke.json",
+        "proof/probe-audit.json",
+        "proof/latest/no-bounce.jpg",
+        "proof/latest/living.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "light-states",
+      "OriginalInstruction": "RF-CORE-010 phase 7 / light-states",
+      "AssignedResponsibility": "Native transport",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "bake.cpp",
+        "core/native.js",
+        "core/probes.js",
+        "src/lighting.js",
+        "proof/Continuity-smoke.json",
+        "proof/probe-audit.json",
+        "proof/latest/no-bounce.jpg",
+        "proof/latest/living.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "direct-indirect",
+      "OriginalInstruction": "RF-CORE-010 phase 7 / direct-indirect",
+      "AssignedResponsibility": "Native transport",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "bake.cpp",
+        "core/native.js",
+        "core/probes.js",
+        "src/lighting.js",
+        "proof/Continuity-smoke.json",
+        "proof/probe-audit.json",
+        "proof/latest/no-bounce.jpg",
+        "proof/latest/living.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "mirror",
+      "OriginalInstruction": "RF-CORE-010 phase 7 / mirror",
+      "AssignedResponsibility": "Optics",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/fade.js",
+        "core/optics.js",
+        "proof/optics.json",
+        "proof/smooth-optics.json",
+        "proof/passes/offAxis-new.png",
+        "proof/challenge/reflection-path.json",
+        "proof/refine/center-path.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "parallax",
+      "OriginalInstruction": "RF-CORE-010 phase 7 / parallax",
+      "AssignedResponsibility": "Optics",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "src/lighting.js",
+        "core/optics.js",
+        "proof/captures.json",
+        "reference/independent-review.md",
+        "RESULTS.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "local-probes",
+      "OriginalInstruction": "RF-CORE-010 phase 7 / local-probes",
+      "AssignedResponsibility": "Optics",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "src/lighting.js",
+        "core/optics.js",
+        "proof/captures.json",
+        "reference/independent-review.md",
+        "RESULTS.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "glazing",
+      "OriginalInstruction": "RF-CORE-010 phase 7 / glazing",
+      "AssignedResponsibility": "Optics",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Audited",
+      "EvidencePath": [
+        "src/lighting.js",
+        "core/optics.js",
+        "proof/captures.json",
+        "reference/independent-review.md",
+        "RESULTS.md"
+      ],
+      "OutstandingWork": "Thin-pane transmission and box projection remain approximations. Reference glass and reflected brightness differ.",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "classification",
+      "OriginalInstruction": "RF-CORE-010 phase 7 / classification",
+      "AssignedResponsibility": "Optics",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "src/lighting.js",
+        "core/optics.js",
+        "proof/captures.json",
+        "reference/independent-review.md",
+        "RESULTS.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "gltf",
+      "OriginalInstruction": "RF-CORE-010 phase 8 / gltf",
+      "AssignedResponsibility": "Interchange",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/encode.js",
+        "core/decode.js",
+        "proof/interop/windows.glb",
+        "proof/interop/report.json",
+        "proof/endurance.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "meshoptimizer",
+      "OriginalInstruction": "RF-CORE-010 phase 8 / meshoptimizer",
+      "AssignedResponsibility": "Interchange",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/encode.js",
+        "core/decode.js",
+        "proof/interop/windows.glb",
+        "proof/interop/report.json",
+        "proof/endurance.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "KTX2",
+      "OriginalInstruction": "RF-CORE-010 phase 8 / KTX2",
+      "AssignedResponsibility": "Interchange",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "tests/interchange.js",
+        "proof/interop/report.json",
+        "proof/interop/oak.ktx2"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Basis",
+      "OriginalInstruction": "RF-CORE-010 phase 8 / Basis",
+      "AssignedResponsibility": "Interchange",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "tests/interchange.js",
+        "proof/interop/report.json",
+        "proof/interop/oak.ktx2"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "secondary-candidates",
+      "OriginalInstruction": "RF-CORE-010 phase 8 / secondary-candidates",
+      "AssignedResponsibility": "Interchange",
+      "ImplementationStatus": "Audited",
+      "VerificationStatus": "Audited",
+      "EvidencePath": [
+        "RESULTS.md"
+      ],
+      "OutstandingWork": "MaterialX, OpenUSD, OpenImageIO and xatlas screened only. No adoption or runtime qualification.",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "WebGPU",
+      "OriginalInstruction": "RF-CORE-010 phase 8 / WebGPU",
+      "AssignedResponsibility": "Interchange",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "tests/backends.js",
+        "proof/interop/backends.json",
+        "proof/interop/webgpu.png"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "TSL",
+      "OriginalInstruction": "RF-CORE-010 phase 8 / TSL",
+      "AssignedResponsibility": "Interchange",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "tests/backends.js",
+        "proof/interop/backends.json",
+        "proof/interop/webgpu.png"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "kit",
+      "OriginalInstruction": "RF-CORE-010 phase 9 / kit",
+      "AssignedResponsibility": "Assembly kit",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "engine.js",
+        "studio/kit-review.md",
+        "studio/kit-check.json",
+        "proof/catalog.json",
+        "scenes/courtyard.json",
+        "proof/Courtyard-compile.json",
+        "proof/court-check.json",
+        "Courtyard.html"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "dimension",
+      "OriginalInstruction": "RF-CORE-010 phase 9 / dimension",
+      "AssignedResponsibility": "Assembly kit",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "engine.js",
+        "studio/kit-review.md",
+        "studio/kit-check.json",
+        "proof/catalog.json",
+        "scenes/courtyard.json",
+        "proof/Courtyard-compile.json",
+        "proof/court-check.json",
+        "Courtyard.html"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "window",
+      "OriginalInstruction": "RF-CORE-010 phase 9 / window",
+      "AssignedResponsibility": "Assembly kit",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "engine.js",
+        "studio/kit-review.md",
+        "studio/kit-check.json",
+        "proof/catalog.json",
+        "scenes/courtyard.json",
+        "proof/Courtyard-compile.json",
+        "proof/court-check.json",
+        "Courtyard.html"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "finish",
+      "OriginalInstruction": "RF-CORE-010 phase 9 / finish",
+      "AssignedResponsibility": "Assembly kit",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "engine.js",
+        "studio/kit-review.md",
+        "studio/kit-check.json",
+        "proof/catalog.json",
+        "scenes/courtyard.json",
+        "proof/Courtyard-compile.json",
+        "proof/court-check.json",
+        "Courtyard.html"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "furniture",
+      "OriginalInstruction": "RF-CORE-010 phase 9 / furniture",
+      "AssignedResponsibility": "Assembly kit",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "engine.js",
+        "studio/kit-review.md",
+        "studio/kit-check.json",
+        "proof/catalog.json",
+        "scenes/courtyard.json",
+        "proof/Courtyard-compile.json",
+        "proof/court-check.json",
+        "Courtyard.html"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "terrace",
+      "OriginalInstruction": "RF-CORE-010 phase 9 / terrace",
+      "AssignedResponsibility": "Assembly kit",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "engine.js",
+        "studio/kit-review.md",
+        "studio/kit-check.json",
+        "proof/catalog.json",
+        "scenes/courtyard.json",
+        "proof/Courtyard-compile.json",
+        "proof/court-check.json",
+        "Courtyard.html"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "dependency-rebuild",
+      "OriginalInstruction": "RF-CORE-010 phase 9 / dependency-rebuild",
+      "AssignedResponsibility": "Assembly kit",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "engine.js",
+        "studio/kit-review.md",
+        "studio/kit-check.json",
+        "proof/catalog.json",
+        "scenes/courtyard.json",
+        "proof/Courtyard-compile.json",
+        "proof/court-check.json",
+        "Courtyard.html"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "stairs",
+      "OriginalInstruction": "RF-CORE-010 phase 9 / stairs",
+      "AssignedResponsibility": "Assembly kit",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/levels.js",
+        "tests/loft.js",
+        "proof/levels.json",
+        "proof/section.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "second-storey",
+      "OriginalInstruction": "RF-CORE-010 phase 9 / second-storey",
+      "AssignedResponsibility": "Assembly kit",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/levels.js",
+        "tests/loft.js",
+        "proof/levels.json",
+        "proof/section.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Solace-revision",
+      "OriginalInstruction": "RF-CORE-010 phase 10 / Solace-revision",
+      "AssignedResponsibility": "Integration",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Audited",
+      "EvidencePath": [
+        "Continuity.html",
+        "Review.html",
+        "proof/latest/street.jpg",
+        "proof/latest/bedroom.jpg",
+        "proof/latest/kitchen.jpg",
+        "proof/latest/bath.jpg",
+        "proof/latest/living.jpg"
+      ],
+      "OutstandingWork": "Screen openings show UV stretch at native 4K. Retain tested release and require a fresh evaluation on any geometry edits.",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "daylight",
+      "OriginalInstruction": "RF-CORE-010 phase 10 / daylight",
+      "AssignedResponsibility": "Integration",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Audited",
+      "EvidencePath": [
+        "Continuity.html",
+        "Review.html",
+        "proof/latest/street.jpg",
+        "proof/latest/bedroom.jpg",
+        "proof/latest/kitchen.jpg",
+        "proof/latest/bath.jpg",
+        "proof/latest/living.jpg"
+      ],
+      "OutstandingWork": "Reference comparisons still show opposite entry and bathroom biases. No lighting parity claim.",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "bedding",
+      "OriginalInstruction": "RF-CORE-010 phase 10 / bedding",
+      "AssignedResponsibility": "Integration",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "Continuity.html",
+        "Review.html",
+        "proof/latest/street.jpg",
+        "proof/latest/bedroom.jpg",
+        "proof/latest/kitchen.jpg",
+        "proof/latest/bath.jpg",
+        "proof/latest/living.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "cabinets",
+      "OriginalInstruction": "RF-CORE-010 phase 10 / cabinets",
+      "AssignedResponsibility": "Integration",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "Continuity.html",
+        "Review.html",
+        "proof/latest/street.jpg",
+        "proof/latest/bedroom.jpg",
+        "proof/latest/kitchen.jpg",
+        "proof/latest/bath.jpg",
+        "proof/latest/living.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "bath",
+      "OriginalInstruction": "RF-CORE-010 phase 10 / bath",
+      "AssignedResponsibility": "Integration",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "Continuity.html",
+        "Review.html",
+        "proof/latest/street.jpg",
+        "proof/latest/bedroom.jpg",
+        "proof/latest/kitchen.jpg",
+        "proof/latest/bath.jpg",
+        "proof/latest/living.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "landscape",
+      "OriginalInstruction": "RF-CORE-010 phase 10 / landscape",
+      "AssignedResponsibility": "Integration",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Audited",
+      "EvidencePath": [
+        "Continuity.html",
+        "Review.html",
+        "proof/latest/street.jpg",
+        "proof/latest/bedroom.jpg",
+        "proof/latest/kitchen.jpg",
+        "proof/latest/bath.jpg",
+        "proof/latest/living.jpg"
+      ],
+      "OutstandingWork": "Fine grasses still look stiff. Inspect planting silhouettes at close range.",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "controls",
+      "OriginalInstruction": "RF-CORE-010 phase 10 / controls",
+      "AssignedResponsibility": "Interaction",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "check.js",
+        "proof/latest-check.json",
+        "proof/latest-plan.jpg",
+        "proof/Continuity-smoke.json",
+        "Walk.mp4",
+        "proof/film.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "guided",
+      "OriginalInstruction": "RF-CORE-010 phase 10 / guided",
+      "AssignedResponsibility": "Interaction",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "check.js",
+        "proof/latest-check.json",
+        "proof/latest-plan.jpg",
+        "proof/Continuity-smoke.json",
+        "Walk.mp4",
+        "proof/film.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "offline",
+      "OriginalInstruction": "RF-CORE-010 phase 10 / offline",
+      "AssignedResponsibility": "Interaction",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "check.js",
+        "proof/latest-check.json",
+        "proof/latest-plan.jpg",
+        "proof/Continuity-smoke.json",
+        "Walk.mp4",
+        "proof/film.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "comparisons",
+      "OriginalInstruction": "RF-CORE-010 phase 10 / comparisons",
+      "AssignedResponsibility": "Integration",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "Continuity.html",
+        "Review.html",
+        "proof/latest/street.jpg",
+        "proof/latest/bedroom.jpg",
+        "proof/latest/kitchen.jpg",
+        "proof/latest/bath.jpg",
+        "proof/latest/living.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "startup",
+      "OriginalInstruction": "RF-CORE-010 phase 11 / startup",
+      "AssignedResponsibility": "Performance",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "tests/endurance.js",
+        "proof/endurance.json",
+        "proof/resources.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "rapid-15",
+      "OriginalInstruction": "RF-CORE-010 phase 11 / rapid-15",
+      "AssignedResponsibility": "Performance",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Audited",
+      "EvidencePath": [
+        "tests/endurance.js",
+        "proof/endurance.json",
+        "proof/resources.json"
+      ],
+      "OutstandingWork": "27.41 FPS at 1080p below 30 FPS requirement on this interval.",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "route-60",
+      "OriginalInstruction": "RF-CORE-010 phase 11 / route-60",
+      "AssignedResponsibility": "Performance",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Audited",
+      "EvidencePath": [
+        "tests/endurance.js",
+        "proof/endurance.json",
+        "proof/resources.json"
+      ],
+      "OutstandingWork": "29.89 FPS at 1080p below 30 FPS requirement on this interval.",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "sustained-300",
+      "OriginalInstruction": "RF-CORE-010 phase 11 / sustained-300",
+      "AssignedResponsibility": "Performance",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "tests/endurance.js",
+        "proof/endurance.json",
+        "proof/resources.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "stability-900",
+      "OriginalInstruction": "RF-CORE-010 phase 11 / stability-900",
+      "AssignedResponsibility": "Performance",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "tests/endurance.js",
+        "proof/endurance.json",
+        "proof/resources.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "percentiles",
+      "OriginalInstruction": "RF-CORE-010 phase 11 / percentiles",
+      "AssignedResponsibility": "Performance",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "tests/endurance.js",
+        "proof/endurance.json",
+        "proof/resources.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "memory",
+      "OriginalInstruction": "RF-CORE-010 phase 11 / memory",
+      "AssignedResponsibility": "Performance",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "tests/endurance.js",
+        "proof/endurance.json",
+        "proof/resources.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "swap",
+      "OriginalInstruction": "RF-CORE-010 phase 11 / swap",
+      "AssignedResponsibility": "Performance",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "tests/endurance.js",
+        "proof/endurance.json",
+        "proof/resources.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "GPU",
+      "OriginalInstruction": "RF-CORE-010 phase 11 / GPU",
+      "AssignedResponsibility": "Performance",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "tests/endurance.js",
+        "proof/endurance.json",
+        "proof/resources.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "native4K",
+      "OriginalInstruction": "RF-CORE-010 phase 11 / native4K",
+      "AssignedResponsibility": "Performance",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "verify.js",
+        "proof/latest/benchmark.json",
+        "proof/latest/4K-street.jpg",
+        "proof/latest/4K-living.jpg",
+        "proof/latest/4K-detail.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "rehydration",
+      "OriginalInstruction": "RF-CORE-010 phase 12 / rehydration",
+      "AssignedResponsibility": "Rehydration",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/rehydration/geometry-check.json",
+        "proof/rehydration/retry-check.json",
+        "proof/final-restore/archive.sha256",
+        "proof/restore.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "variants",
+      "OriginalInstruction": "RF-CORE-010 phase 12 / variants",
+      "AssignedResponsibility": "Rehydration",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/rehydration/geometry-check.json",
+        "proof/rehydration/retry-check.json",
+        "proof/final-restore/archive.sha256",
+        "proof/restore.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "skill",
+      "OriginalInstruction": "RF-CORE-010 phase 12 / skill",
+      "AssignedResponsibility": "Rehydration",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "README.md",
+        "skill/SKILL.md",
+        "proof/source.sha",
+        "RenderForge-V2.zip"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "timing",
+      "OriginalInstruction": "RF-CORE-010 phase 12 / timing",
+      "AssignedResponsibility": "Rehydration",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/rehydration/geometry-check.json",
+        "proof/rehydration/retry-check.json",
+        "proof/final-restore/archive.sha256",
+        "proof/restore.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "reuse",
+      "OriginalInstruction": "RF-CORE-010 phase 12 / reuse",
+      "AssignedResponsibility": "Rehydration",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/rehydration/geometry-check.json",
+        "proof/rehydration/retry-check.json",
+        "proof/final-restore/archive.sha256",
+        "proof/restore.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "package",
+      "OriginalInstruction": "RF-CORE-010 phase 12 / package",
+      "AssignedResponsibility": "Rehydration",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "README.md",
+        "skill/SKILL.md",
+        "proof/source.sha",
+        "RenderForge-V2.zip"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "scope",
+      "OriginalInstruction": "RF-CORE-010 phase 12 / scope",
+      "AssignedResponsibility": "Verification",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "BLACKBOX.json",
+        "RESULTS.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "receipt",
+      "OriginalInstruction": "RF-CORE-010 phase 12 / receipt",
+      "AssignedResponsibility": "Verification",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "BLACKBOX.json",
+        "RESULTS.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "acceptance",
+      "OriginalInstruction": "RF-CORE-010 phase 12 / acceptance",
+      "AssignedResponsibility": "Operator",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "PendingArtisticAcceptance",
+      "EvidencePath": [
+        "Review.html",
+        "Continuity.html"
+      ],
+      "OutstandingWork": "Awaiting operator visual decision on Continuity.",
+      "BlockerWhereApplicable": ""
+    }
+  ],
+  "pinned": {
+    "Continuity.html": "82a936417bf221c9b848f94762af53f319dc260267e4b8c3f0e7063843e72678",
+    "Solace-V2.html": "bfe60ba73f8188ef46e8c5c5f24a5cb4970d59d7da0314159d09d95dda0c8dda",
+    "Courtyard.html": "ef3ffea5dd36228eeca258096486cc61eabe5c59b3979b7530f598c2512012ab",
+    "RenderForge-V2.zip": "e237a94643143cbd6ebbd283990b1c0c95268c144adfe7d8f4ada0d5ba66f54d"
+  }
+}

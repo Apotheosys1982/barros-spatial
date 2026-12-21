@@ -1,0 +1,14 @@
+{
+  "before": {
+    "views": 362,
+    "count": 331200,
+    "worst": 5.8576929150182195,
+    "indexDrift": 200
+  },
+  "after": {
+    "views": 362,
+    "count": 745200,
+    "worst": 0.000003793579821831372,
+    "indexDrift": 0
+  }
+}

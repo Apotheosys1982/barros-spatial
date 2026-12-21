@@ -1,0 +1,4 @@
+interface:
+  display_name: "BARROS · CinematicDirection"
+  short_description: "Direct replay cameras and a HUD-free menu film from an existin"
+  default_prompt: "Use $barros-v1-cinema to review the current work and apply the verified CinematicDirection procedure."

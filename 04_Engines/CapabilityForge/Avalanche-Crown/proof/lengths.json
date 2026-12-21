@@ -1,0 +1,55 @@
+{
+  "comparison": [
+    {
+      "name": "Switchback Ridge",
+      "previous": 2115,
+      "metres": 2115,
+      "change": 0,
+      "gates": 66,
+      "jumps": 18
+    },
+    {
+      "name": "Kestrel Pass",
+      "previous": 2115,
+      "metres": 2030,
+      "change": -85,
+      "gates": 48,
+      "jumps": 17
+    },
+    {
+      "name": "Phantom Basin",
+      "previous": 2115,
+      "metres": 1920,
+      "change": -195,
+      "gates": 45,
+      "jumps": 16
+    },
+    {
+      "name": "Supernova Park",
+      "previous": 2115,
+      "metres": 2240,
+      "change": 125,
+      "gates": 53,
+      "jumps": 19
+    },
+    {
+      "name": "Big Air",
+      "previous": 2115,
+      "metres": 2325,
+      "change": 210,
+      "gates": 45,
+      "jumps": 15
+    },
+    {
+      "name": "Avalanche Crown",
+      "previous": null,
+      "metres": 4000,
+      "change": null,
+      "gates": 42,
+      "jumps": 10
+    }
+  ],
+  "loss": 967,
+  "minimum": 1.6,
+  "actual": 1.7204301075268817
+}

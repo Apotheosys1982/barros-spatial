@@ -1,0 +1,40 @@
+ async function use(expected,point){
+  await hold(.52,{point})
+  const a=await tick({use:true});await hold(.46)
+  const q=trace.at(-1)
+  console.log('use',expected,q.objective,q.pos,q.hp,q.repairs)
+  if(expected!=null)assert.equal(q.objective,expected)
+ }
+ async function engage(...ids){await hold(.48);await tune(...ids);await hold(.62)}
+ async function iris(expected){
+  for(let i=0;i<fps*11;i++){
+   const q=await tick({point:[0,-173,3.7],iris:true})
+   if(q.objective===expected){await hold(.82);return}
+  }
+  throw Error('iris '+JSON.stringify(trace.at(-1)))
+ }
+ await move(0,6.6);await move(0,-.5,1.5);await move(3,-4);await move(3,-12.5);await move(6,-13.5)
+ await use(1,[6,-15])
+ await move(-8,-11.45);await use(2,[-8,-12.8])
+ await move(-3,-12.4);await move(-3,-4);await move(8,-3.96);await use(3,[8,-2.5])
+ await move(3,-4);await move(3,-12.45);await move(6,-13.77);await use(4,[6,-15])
+ await hold(.7);await move(6,-20);await snap('passage')
+ await move(6.3,-27.8);await use(4,[7.7,-28]);await hold(2)
+ await move(6,-33.4);await use(6,[6,-35,4]);await hold(.84)
+ await move(6,-41);await hold(.7,{point:[0,-93,10]});await snap('valley')
+ await move(6,-60.5);await move(-4,-62);await engage(1,0)
+ await move(-13,-65.9);await use(7,[-14,-67]);await move(-15,-78);await move(-19.7,-80);await use(7,[-21,-80])
+ await move(0,-80);await engage(0,1,2);await move(13.56,-86.4);await use(8,[15,-87])
+ await move(0,-104);await snap('dam');await move(0,-110.4);await use(9,[0,-112]);await hold(.67)
+ await move(0,-116);await engage(0,1);await snap('plant')
+ await move(-7.48,-123);await use(9,[-9,-123]);await move(0,-127.48);await use(10,[0,-129])
+ await move(-7.6,-123);await use(11,[-9,-123])
+ await move(-4,-132);await engage(0,2,1);await move(7.64,-138.85);await use(12,[9,-139])
+ await move(0,-149.45);await use(13,[0,-151]);await hold(.69)
+ await move(0,-158);await hold(.75,{point:[0,-173,3.7]});await snap('reactor')
+ await move(-8.66,-163);await use(14,[-10,-163]);await iris(15)
+ await move(8.45,-174);await use(16,[10,-174]);await iris(17)
+ await move(0,-183.6);await use(18,[0,-185]);await iris(19);await snap('asleep')
+ await move(0,-157.4);await use(19,[0,-156])
+ const q=await hold(1);await snap('complete')
+ assert.equal(q.mode,'win');assert(q.repairs>=17);assert.equal(q.lost,0);assert.equal(q.found,1)

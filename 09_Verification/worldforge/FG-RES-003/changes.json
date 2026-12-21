@@ -1,0 +1,106 @@
+{
+  "../GameAudioForge/GameAudioManager.js": {
+    "before": "1d14dabbb2b1996c7956702f78069f34b7126aac2fabb2eb63649eb93ab78de4",
+    "after": "51702e9a3679ab4095fce8ba8373632ad7c7559e84ad0288d20feab0345bc5ce"
+  },
+  "dist/index.html": {
+    "before": "e6d95c28586b00d51eff09548492d5d268fee2c93484f431b08b49680394c86c",
+    "after": "94e286e581092b29df2945447057224fe880531a1d3c54b85101844ac687c182"
+  },
+  "index.template.html": {
+    "before": "814bf33e983b8db5edb7937c91c0e38444d176de46446bd20374dd60f447c4dd",
+    "after": "dce16e2b089c220073321f2d101249d26af3fcc4dfd6d667d103717f3fdf4eef"
+  },
+  "src/cabin.js": {
+    "before": "e93b0cf4cfda3cd21c06972b8e300056711bf458a1b531e957e75d4131efb897",
+    "after": "ed4100cee4c6300b58aeb9e44b68a64a71f95a16944f3a7835949482733e04ad"
+  },
+  "src/flume.js": {
+    "before": null,
+    "after": "78eedef507176029e66ec0c1612df1d78ba68ca2cc81b15a7912b3f5ab9436d2"
+  },
+  "src/functional-placement.js": {
+    "before": null,
+    "after": "6311aca9cf545282b8d9bfe311f8ebc700292d76a17e139698509529d3fe6d7b"
+  },
+  "src/garden-assets.js": {
+    "before": null,
+    "after": "4ecccfa41f193f3453bb72661f113c4790bf8d1c907bcadf34ffb5914a6658de"
+  },
+  "src/house-interior.js": {
+    "before": "c56dc63419371d3ec1eeaa09f4fcae0a749a76b96bb7849b54cf6230c7c7c26e",
+    "after": "2d0aa9128dfe2bab623122e732005080af3d7d8f4db31f62da789e9db44af348"
+  },
+  "src/interaction.js": {
+    "before": "2a09a9d7788940e1b72fe334246c5ce504d512389be6d320ecefc8f5a9988cb7",
+    "after": "7e3926429c838f3a90e056847f8c85b4890cf357afc9cad3f295ada161c9f160"
+  },
+  "src/main.js": {
+    "before": "429c8a1e70811efef9917e364863c9399b01f67874d9d6590ccdfb47bfeb31c0",
+    "after": "b729377789aa13e5f5b6313811e9bf0b97c4f256b241f8d680628c628829eb79"
+  },
+  "src/navigation.js": {
+    "before": "26e5863e3ef2c64c530e26c4353738a0357c6d9144c60750266520741ada10b2",
+    "after": "e9b78578abf124098445c1a2cb385a092ac87e85ec41902cee43744101a0a268"
+  },
+  "src/pause-menu.js": {
+    "before": "f2bbd6fe43633ca771e5abfaa45b8204648e4cd74aa6ee2806ad7e563a3fabfe",
+    "after": "e1fd9aab2d8f1399172b977e7cb6f68c2a348b728ed72ad2a22d9302e8fe75e5"
+  },
+  "src/roof-garden.js": {
+    "before": "90f8ad68c0720466b3d31cefbe86c664af74ad83932dff2b201f942bd886e711",
+    "after": "681513ea09ecac2e96335e00228b6e172d40ee87d1c3c1c80d9a772b16de7497"
+  },
+  "src/tube.js": {
+    "before": null,
+    "after": "ec293d121ea3abc92e43031ba0f5dc46459b60e2e368a84c58b4157015831c53"
+  },
+  "src/world.js": {
+    "before": "128852d9111418077c181c4ce6ed13100c951dc56a9998ab45974577a5e3687b",
+    "after": "cffde7f7a61f2e968edc1c381535998f2d19ac91d81b1c0126a1ae4240ceb57f"
+  },
+  "tools/check-placement.mjs": {
+    "before": null,
+    "after": "2770eac5fe17e6172a63affea7ac617453d97314486ea85fe4f62cfd32b72980"
+  },
+  "tools/fg-roof.mjs": {
+    "before": null,
+    "after": "2d77e947db69fb08800fe29f6efa9c8540c6f7b45675e57e3e7c16bfaa9df8d6"
+  },
+  "tools/fixture-review.mjs": {
+    "before": null,
+    "after": "3a40819c38014ca943fcca9f965f8f215d3734e9a79b605de7aefe12caa95693"
+  },
+  "tools/fixture-view.js": {
+    "before": null,
+    "after": "f6961779bd92cc1e53c6a1294e66e661a224a66eb9954553241cfc255b6d97e2"
+  },
+  "tools/flume-motion.mjs": {
+    "before": null,
+    "after": "e204935067c56080445638bc12f79982e143363799888246b7ea062bfb7010ae"
+  },
+  "tools/flume-qa.mjs": {
+    "before": null,
+    "after": "e3fe53814aa1f86e15192d06a675417c9e21d831328aa504af76022592dc99d0"
+  },
+  "tools/game-modes-qa.mjs": {
+    "before": "5d4f61f071cf178d51650df642fae45e5ca3b892f8f68f9fce1e8a564df724fe",
+    "after": "c14dbd9f6c320484b08d598646151154b1edd4e5fc57250d03f3e24651b10dcc"
+  },
+  "tools/garden-tour.mjs": {
+    "before": null,
+    "after": "1900af00e917e07af72449557b448e2a1d5b1ef02bc423a5161df3c6273f90fe"
+  },
+  "tools/house-and-ride-checks.mjs": {
+    "before": "3034e368a0f82ec67bd0b25767c815d223573c815e44d28322d5d6013622b839",
+    "after": "272ff492f9cb963c6288231e4bfb8a66ad52434b3f2c50d43a2ce447684c537a"
+  },
+  "tools/resort-menu.mjs": {
+    "before": null,
+    "after": "9fe3958ceb7b30e727a85b4cfbe7659f5ef77f22938d6e5218a736b2a00c1620"
+  },
+  "tools/tube-geometry.mjs": {
+    "before": null,
+    "after": "58265507368e8d56951ae532819163b00eeff885c06f6088cb90e3affb466a09"
+  }
+}

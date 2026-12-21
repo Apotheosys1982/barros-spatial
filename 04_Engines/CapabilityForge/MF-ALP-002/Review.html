@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Supernova • Character review</title>
+<style>
+:root{color-scheme:dark;--ink:#09182a;--muted:#abd0e3;--cyan:#58e1ea;--orange:#ff823c}
+*{box-sizing:border-box}body{background:linear-gradient(145deg,#142d4a,#071627 47%);color:#f6faff;font:16px/1.5 -apple-system,BlinkMacSystemFont,sans-serif;margin:auto;min-height:100vh}header,main,footer{width:min(1230px,94vw);margin:auto}header,nav,footer,.line{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+header{padding:26px 0;border-bottom:1px solid #3d516a;justify-content:space-between}
+small,h2,figcaption{font:700 12px/1.38 ui-monospace,monospace;letter-spacing:.09em;text-transform:uppercase}small{color:var(--cyan)}h1{font:italic 900 clamp(40px,6vw,90px)/1 -apple-system,Arial,sans-serif;margin:30px 0 12px;letter-spacing:-.065em}
+h2{font-size:15px;color:var(--cyan);margin:42px 0 12px}p{color:var(--muted);max-width:76ch;margin:8px 0 20px}button,.play{display:inline-block;cursor:pointer;font:650 14px -apple-system,sans-serif;color:#fff;background:#1a3856;border:1px solid #345470;border-radius:7px;padding:11px 16px;text-decoration:none}button:hover,a:hover{color:var(--cyan)}.play,[aria-pressed=true],.play:hover{color:#131f31;background:var(--orange);border-color:var(--orange)}a{color:#b6e1ff;text-underline-offset:3px}
+#grid,.ref,.feature{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:16px 0}
+figure{margin:0;background:#142c46;overflow:hidden;border-radius:10px}figure img,video{width:100%;display:block}figure img{background:#fff}figcaption{padding:10px 12px;color:#dbeeff}figcaption span{float:right;color:#accde2}#grid img{object-fit:cover;aspect-ratio:1.46}#grid.close img{object-fit:contain;aspect-ratio:648/620;background:#11223a}
+.feature{grid-template-columns:1.5fr 1fr;align-items:center;gap:24px}video{border-radius:10px}#parts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}#parts a{display:block}#parts img{object-fit:contain;aspect-ratio:1/1;background:#071220}
+footer{margin-top:40px;border-top:1px solid #3d516a;padding:24px 0 46px}footer a{margin-right:18px}#grid figure:last-child figcaption{color:var(--orange)}
+@media(max-width:730px){.feature,.ref{grid-template-columns:1fr}#parts{grid-template-columns:repeat(2,minmax(0,1fr))}figcaption span{display:none}#grid{gap:5px}button{padding:8px}figcaption{font-size:10px;padding:8px}}
+</style></head><body>
+<header><small>BARROS Spatial &nbsp; / &nbsp; ALPINE • Descent &nbsp; / &nbsp; MF-ALP-002</small><a class="play" href="lab/ALPINE.html">Ride Supernova ↗</a></header>
+<main><h1>SUPERNOVA</h1><small>Character review &nbsp; / &nbsp; Awaiting John's decision</small>
+<section class="feature"><video controls playsinline preload="metadata" poster="lab/proof/D-left.png" src="lab/proof/Movement.mp4"></video>
+<div><strong>D &nbsp;•&nbsp; Component build</strong><p>Watch the orbit, deck inspection, turn reversal and jump. The final section shows a ten-gate run driven by keyboard events. This silent recording comes from the offline browser build.</p>
+<p>Look at the waistband in a deep tuck, the shoulder seams during the jump and the glove angle at full extension. The goggle lens and boot straps are easiest to see in the 3D inspector.</p>
+<a href="lab/proof/Movement.mp4">Open recording</a> &nbsp; <a href="masters/Supernova-Motion.glb" download>Animated GLB</a></div></section>
+<h2>01 &nbsp; Compare the four riders</h2><p>Choose one view for all four riders. Each uses the same skeleton targets, camera and light. Open any still to see its full frame.</p>
+<nav id="states"></nav><div id="grid"></div>
+<h2>Motion • Matched 12-second replay</h2>
+<p>Top row, left to right — A original and B TripoSR. Bottom row — C full rider and D components. All four panels use the same simulation ticks at 30 frames per second. This replay isolates the rider and excludes accumulated snow tracks. Use the recording above to judge live play.</p>
+<video controls loop playsinline preload="none" src="lab/proof/Four-riders.mp4"></video>
+<h2>02 &nbsp; Compare with Mission Control</h2>
+<div class="ref"><figure><img src="crops/01 Rider turnaround.png" alt="Original dressed views"><figcaption>Rider turnaround</figcaption></figure><figure><img src="sources/C.jpg" alt="Supplied equipment"><figcaption>Equipment • V2</figcaption></figure>
+<figure><img src="crops/02 Board and bindings.png" alt="Original hardware"><figcaption>Board and binding details</figcaption></figure><figure><img src="sources/D.jpg" alt="Supplied anatomy"><figcaption>Athlete • V1</figcaption></figure></div>
+<h2>03 &nbsp; Inspect the original meshes</h2><p>Select an angle to compare the unmodified exports. These views use a fixed studio camera around each asset's import axes. The fitted models have their own orientation in Blender. The deck uses the supplied print on the curved ALPINE board.</p>
+<nav id="angles"></nav><div id="parts"></div>
+<h2>04 &nbsp; Inspect the fit corrections</h2><div class="ref"><figure><img src="proof/sleeves/D--65--88.png" alt="Previous sleeve"><figcaption>Early pass • Sleeve stretching</figcaption></figure><figure><img src="lab/proof/D--65--88.png" alt="Current sleeve"><figcaption>Revised • Same turn and tuck</figcaption></figure></div>
+</main><footer><a href="masters/Supernova.blend" download>Blender master</a><a href="README.md">Rebuild guide</a><a href="ART.md">Art review</a><a href="Performance.md">Performance</a><a href="proof/credits.json">Credits</a><a href="BLACKBOX.json">Verification</a></footer>
+<script>
+function tabs(id,options,display){
+ const bar=document.getElementById(id)
+ for(const [label,key] of Object.entries(options)){
+  const b=document.createElement('button');b.textContent=label
+  b.onclick=()=>{for(const s of bar.children)s.setAttribute('aria-pressed',String(s===b));display(key)}
+  bar.appendChild(b)
+ }
+ bar.firstChild.click()
+}
+const cell=(url,label,side='')=>'<figure><a target="_blank" href="'+url+'"><img src="'+url+'" alt="'+label+'"></a><figcaption>'+label+'<span>'+side+'</span></figcaption></figure>'
+tabs('states',{'Rear':'0-0','Front ¾':'115-0','Deep carve':'-65--88','Glide':'glide','Left':'left','Right':'right','Tuck':'tuck','Brake':'brake','Air':'air','Landing':'land','Warm light':'warm'},key=>{
+ const grid=document.getElementById('grid');grid.className=key.includes('-')?'close':''
+ grid.innerHTML=['A · Original','B · TripoSR','C · Full rider','D · Components'].map((x,i)=>cell('lab/proof/'+x[0]+'-'+key+'.png',x,['78,452','28,596','34,312','110,260'][i]+' tris')).join('')
+})
+tabs('angles',{'90°':'front','180°':'side','270°':'rear','360°':'other'},key=>{
+ document.getElementById('parts').innerHTML=['body','helmet','goggles','jacket','pants','glove','boot','binding'].map(x=>cell('inspection/'+x+'-'+key+'.png',x)).join('')+cell('lab/proof/deck.png','Deck')
+})
+</script></body></html>

@@ -1,0 +1,5 @@
+#!/bin/bash
+set -eu
+node src/labels.cjs
+ffmpeg -loglevel error -y -i local/base.mp4 -i local/volume.mp4 -i local/triple.mp4 -i local/labels.png -filter_complex "[0][1][2]hstack=inputs=3,scale=1920:480,pad=1920:544:0:64:0x07182b[triptych];[triptych][3]overlay=0:0,drawbox=x=1280:y=58:w=640:h=6:color=0xff7e23:t=fill:enable='between(mod(n,194),62,116)'" -threads 3 -c:v libx264 -preset fast -crf 19 -maxrate 3300k -bufsize 4800k -pix_fmt yuv420p -movflags +faststart proof/Weddle-Comparison.mp4
+ffmpeg -loglevel error -y -i local/base.mp4 -i local/volume.mp4 -i local/triple.mp4 -i local/phone.png -filter_complex "[0]scale=720:540,pad=720:588:0:48[a];[1]scale=720:540,pad=720:588:0:48[b];[2]scale=720:540,pad=720:588:0:48[c];[a][b][c]vstack=inputs=3[stack];[stack][3]overlay=0:0,drawbox=x=0:y=1218:w=720:h=6:color=0xff7e23:t=fill:enable='between(mod(n,194),62,116)'" -threads 3 -c:v libx264 -preset fast -crf 19 -maxrate 3900k -bufsize 6200k -pix_fmt yuv420p -movflags +faststart proof/Weddle-Phone.mp4

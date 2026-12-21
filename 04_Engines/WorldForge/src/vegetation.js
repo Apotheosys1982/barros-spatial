@@ -1,3 +1,4 @@
+import {treeSites} from './critters-habitat.js';
 import * as T from 'three';
 import {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js';
 import {seeded} from './config.js';
@@ -83,9 +84,12 @@ export function populateEnvironment(config,terrain,profile,registry=environmentA
     const locations=[];
     for(let attempt=0;locations.length<count&&attempt<count*14;attempt++){
       const x=(random()-.5)*(width-2), z=(random()-.5)*(depth-2);
+      const scaleToMap=Math.min(width,depth)/100;
+      if(config.environment.wildlife&&kind==='tree'&&treeSites.some(([a,b])=>Math.hypot(x-a*scaleToMap,z-b*scaleToMap-1)<3.65))continue;
       const distance=terrain.zoneDistance(x,z);
       const clearance=kind==='tree'?config.environment.treeClearingRadius:config.integration.radius+.51;
       if(distance<clearance || terrain.pathDistance(x,z)<(kind==='tree'?2.6:1.48)) continue;
+      if(terrain.backyardDistance(x,z)<(kind==='tree'?2.25:.38)) continue;
       if(kind==='tree' && x>-.5 && x<16 && z>0 && z<21) continue;
       if(kind==='cover' && distance>31 && random()>.38) continue;
       const scale=T.MathUtils.lerp(spec.minScale,spec.maxScale,random());
@@ -99,6 +103,14 @@ export function populateEnvironment(config,terrain,profile,registry=environmentA
       mesh.userData.environmentalAssetId=spec.id;
       mesh.castShadow=kind!=='cover';
       mesh.receiveShadow=true;
+      if(part.tint){
+        const v=part.geometry.attributes.position,colors=[];
+        for(let i=0;i<v.count;i++){
+          const y=v.getY(i),tone=kind==='tree'?.76+.05*y:.92+.12*y+.065*Math.sin(14*v.getX(i)+5*y);
+          colors.push(tone, tone+.015, .96*tone);
+        }
+        part.geometry.setAttribute('color',new T.Float32BufferAttribute(colors,3));part.material.vertexColors=true;
+      }
       locations.forEach(({position,yaw,scale,tint:variation},i)=>{
         quaternion.setFromAxisAngle(yAxis,yaw);
         matrix.compose(new T.Vector3(...position),quaternion,new T.Vector3(scale,scale,scale));

@@ -1,0 +1,66 @@
+{
+  "cat": {
+    "blend": {
+      "meshes": 1,
+      "images": 0,
+      "missing": [],
+      "bones": 20,
+      "actions": 1
+    },
+    "glb": {
+      "meshes": 2,
+      "images": 0,
+      "missing": [],
+      "bones": 20,
+      "actions": 1
+    }
+  },
+  "sofa": {
+    "blend": {
+      "meshes": 1,
+      "images": 0,
+      "missing": [],
+      "bones": 0,
+      "actions": 0
+    },
+    "glb": {
+      "meshes": 1,
+      "images": 0,
+      "missing": [],
+      "bones": 0,
+      "actions": 0
+    }
+  },
+  "house": {
+    "blend": {
+      "meshes": 78,
+      "images": 10,
+      "missing": [],
+      "bones": 0,
+      "actions": 0
+    },
+    "glb": {
+      "meshes": 1,
+      "images": 10,
+      "missing": [],
+      "bones": 0,
+      "actions": 0
+    }
+  },
+  "quilt": {
+    "blend": {
+      "meshes": 6,
+      "images": 3,
+      "missing": [],
+      "bones": 0,
+      "actions": 0
+    },
+    "glb": {
+      "meshes": 6,
+      "images": 3,
+      "missing": [],
+      "bones": 0,
+      "actions": 0
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "server": "MCP for Blender",
+  "protocol": "2025-11-25",
+  "scene": {
+    "name": "Scene",
+    "object_count": 2,
+    "objects": [
+      {
+        "name": "MotionTargets",
+        "type": "ARMATURE",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "Supernova",
+        "type": "MESH",
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "materials_count": 16
+  },
+  "rider": {
+    "name": "Supernova",
+    "type": "MESH",
+    "location": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "visible": true,
+    "materials": [
+      "Tangerine",
+      "Sunlit",
+      "Burnt",
+      "Cobalt",
+      "Azure",
+      "Ink",
+      "Storm",
+      "Turquoise",
+      "DeepTeal",
+      "Graphite",
+      "Rubber",
+      "Metal",
+      "Lens",
+      "Shell",
+      "Ice",
+      "Piping"
+    ],
+    "world_bounding_box": [
+      [
+        -0.2806225121021271,
+        -0.7897999882698059,
+        0.0020000000949949026
+      ],
+      [
+        0.4496774673461914,
+        0.7897999882698059,
+        1.6676477193832397
+      ]
+    ],
+    "mesh": {
+      "vertices": 40068,
+      "edges": 77240,
+      "polygons": 37659
+    }
+  },
+  "rig": {
+    "name": "MotionTargets",
+    "type": "ARMATURE",
+    "location": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "visible": true,
+    "materials": []
+  },
+  "repeat": true,
+  "sha256": "4e87e0403c7d0d9d60b584900b6985051c52777851fe11157c5b3ef9a2eb81d9",
+  "unchanged": true,
+  "listenerClosed": true,
+  "seconds": 16.057918458012864,
+  "package": "2.6.7",
+  "addon": "d3af9b040e480123739e98208411fe4e1f172a8b567f409fbb3b017f002616ad"
+}

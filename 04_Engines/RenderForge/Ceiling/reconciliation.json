@@ -1,0 +1,539 @@
+[
+  {
+    "workstream": "W01 Reconciliation",
+    "existing": "V2/README.md",
+    "status": "verified",
+    "evidence": "V2/proof/parity.json",
+    "advance": [
+      "recover",
+      "compare",
+      "reconcile"
+    ],
+    "dependsOn": [
+      "RF-CORE-010"
+    ],
+    "preserve": "Original artifacts plus V2 behavior and project art locks"
+  },
+  {
+    "workstream": "W02 Preservation",
+    "existing": "V2/BLACKBOX.json",
+    "status": "verified",
+    "evidence": "V2/proof/immutable.sha",
+    "advance": [
+      "pin",
+      "thaw-free-recheck"
+    ],
+    "dependsOn": [
+      "RF-CORE-010"
+    ],
+    "preserve": "Original artifacts plus V2 behavior and project art locks"
+  },
+  {
+    "workstream": "W03 Spatial-IR",
+    "existing": "V2/core/ir.js",
+    "status": "partial",
+    "evidence": "V2/proof/catalog.json",
+    "advance": [
+      "zones",
+      "materials",
+      "visibility",
+      "dependencies",
+      "representation",
+      "feature-registration"
+    ],
+    "dependsOn": [
+      "IR 1.0",
+      "WebGL2",
+      "V2 asset locks"
+    ],
+    "preserve": "Original artifacts plus V2 behavior and project art locks"
+  },
+  {
+    "workstream": "W04 Compilation",
+    "existing": "V2/compile.js",
+    "status": "partial",
+    "evidence": "V2/proof/cache.json",
+    "advance": [
+      "camera",
+      "roughness",
+      "structural",
+      "artwork",
+      "corruption",
+      "deterministic-bake"
+    ],
+    "dependsOn": [
+      "IR 1.0",
+      "WebGL2",
+      "V2 asset locks"
+    ],
+    "preserve": "Original artifacts plus V2 behavior and project art locks"
+  },
+  {
+    "workstream": "W05 Platform",
+    "existing": "V2/core/decode.js",
+    "status": "partial",
+    "evidence": "V2/proof/interop/backends.json",
+    "advance": [
+      "typed-data",
+      "ownership",
+      "JS-native",
+      "WASM",
+      "GLSL",
+      "backend-decision"
+    ],
+    "dependsOn": [
+      "IR 1.0",
+      "WebGL2",
+      "V2 asset locks"
+    ],
+    "preserve": "Original artifacts plus V2 behavior and project art locks"
+  },
+  {
+    "workstream": "W06 Differential",
+    "existing": "V2/tests/passes.js",
+    "status": "partial",
+    "evidence": "V2/proof/interop/report.json",
+    "advance": [
+      "exact-artifacts",
+      "floats",
+      "geometry",
+      "interaction",
+      "images",
+      "circuit-breaker"
+    ],
+    "dependsOn": [
+      "IR 1.0",
+      "WebGL2",
+      "V2 asset locks"
+    ],
+    "preserve": "Original artifacts plus V2 behavior and project art locks"
+  },
+  {
+    "workstream": "W07 Residency",
+    "existing": "V2/src/main.js",
+    "status": "absent",
+    "evidence": "V2/proof/resources.json",
+    "advance": [
+      "encoded",
+      "decode",
+      "upload",
+      "active",
+      "dormant",
+      "evict",
+      "restore"
+    ],
+    "dependsOn": [
+      "IR 1.0",
+      "WebGL2",
+      "V2 asset locks"
+    ],
+    "preserve": "Original artifacts plus V2 behavior and project art locks"
+  },
+  {
+    "workstream": "W08 Visibility",
+    "existing": "V2/src/tour.js",
+    "status": "partial",
+    "evidence": "V2/proof/Continuity-smoke.json",
+    "advance": [
+      "frustum",
+      "bounds",
+      "occlusion",
+      "portal",
+      "cells",
+      "instances",
+      "contributor-safety"
+    ],
+    "dependsOn": [
+      "IR 1.0",
+      "WebGL2",
+      "V2 asset locks"
+    ],
+    "preserve": "Original artifacts plus V2 behavior and project art locks"
+  },
+  {
+    "workstream": "W09 Prediction",
+    "existing": "V2/src/tour.js",
+    "status": "absent",
+    "evidence": "V2/proof/latest-check.json",
+    "advance": [
+      "heading",
+      "history",
+      "adjacent",
+      "guide",
+      "transitions"
+    ],
+    "dependsOn": [
+      "IR 1.0",
+      "WebGL2",
+      "V2 asset locks"
+    ],
+    "preserve": "Original artifacts plus V2 behavior and project art locks"
+  },
+  {
+    "workstream": "W10 Perceptual",
+    "existing": "V2/hdr.js",
+    "status": "partial",
+    "evidence": "V2/proof/resources.json",
+    "advance": [
+      "coverage",
+      "priorities",
+      "time",
+      "memory",
+      "shadow",
+      "reflection"
+    ],
+    "dependsOn": [
+      "IR 1.0",
+      "WebGL2",
+      "V2 asset locks"
+    ],
+    "preserve": "Original artifacts plus V2 behavior and project art locks"
+  },
+  {
+    "workstream": "W11 Compression",
+    "existing": "V2/core/encode.js",
+    "status": "partial",
+    "evidence": "V2/proof/interop/report.json",
+    "advance": [
+      "meshopt",
+      "indexing",
+      "quantization",
+      "KTX",
+      "Basis",
+      "GLB",
+      "trims",
+      "packed",
+      "offline-modules",
+      "bytes"
+    ],
+    "dependsOn": [
+      "IR 1.0",
+      "WebGL2",
+      "V2 asset locks"
+    ],
+    "preserve": "Original artifacts plus V2 behavior and project art locks"
+  },
+  {
+    "workstream": "W12 SurfaceInk",
+    "existing": "V2/materials/README.md",
+    "status": "partial",
+    "evidence": "V2/materials/metrics.json",
+    "advance": [
+      "lineage",
+      "artwork",
+      "hierarchy",
+      "artistic-locks"
+    ],
+    "dependsOn": [
+      "IR 1.0",
+      "WebGL2",
+      "V2 asset locks"
+    ],
+    "preserve": "Original artifacts plus V2 behavior and project art locks"
+  },
+  {
+    "workstream": "W13 Materials",
+    "existing": "V2/materials/look.js",
+    "status": "partial",
+    "evidence": "V2/reference/swatch-results.json",
+    "advance": [
+      "macro",
+      "meso",
+      "micro",
+      "optics",
+      "multi-angle"
+    ],
+    "dependsOn": [
+      "IR 1.0",
+      "WebGL2",
+      "V2 asset locks"
+    ],
+    "preserve": "Original artifacts plus V2 behavior and project art locks"
+  },
+  {
+    "workstream": "W14 Textiles",
+    "existing": "V2/src/rooms.js",
+    "status": "partial",
+    "evidence": "V2/reference/weave-path.json",
+    "advance": [
+      "source",
+      "attribution",
+      "drape",
+      "seams",
+      "compression",
+      "weave",
+      "sheen",
+      "sweep",
+      "motion",
+      "aliasing",
+      "cost"
+    ],
+    "dependsOn": [
+      "IR 1.0",
+      "WebGL2",
+      "V2 asset locks"
+    ],
+    "preserve": "Original artifacts plus V2 behavior and project art locks"
+  },
+  {
+    "workstream": "W15 Construction",
+    "existing": "V2/core/kit.js",
+    "status": "partial",
+    "evidence": "V2/studio/kit-check.json",
+    "advance": [
+      "screen",
+      "joints",
+      "garden",
+      "terrain",
+      "parametric",
+      "high-low"
+    ],
+    "dependsOn": [
+      "IR 1.0",
+      "WebGL2",
+      "V2 asset locks"
+    ],
+    "preserve": "Original artifacts plus V2 behavior and project art locks"
+  },
+  {
+    "workstream": "W16 Illumination",
+    "existing": "V2/bake.cpp",
+    "status": "partial",
+    "evidence": "V2/proof/probe-audit.json",
+    "advance": [
+      "native",
+      "diffuse",
+      "validity",
+      "visibility",
+      "adaptive",
+      "hybrid",
+      "leakage",
+      "dynamic",
+      "localized"
+    ],
+    "dependsOn": [
+      "IR 1.0",
+      "WebGL2",
+      "V2 asset locks"
+    ],
+    "preserve": "Original artifacts plus V2 behavior and project art locks"
+  },
+  {
+    "workstream": "W17 Reflections",
+    "existing": "V2/core/fade.js",
+    "status": "partial",
+    "evidence": "V2/proof/smooth-optics.json",
+    "advance": [
+      "perspective",
+      "clipping",
+      "correction",
+      "roughness",
+      "resolution",
+      "selective",
+      "glass",
+      "cost"
+    ],
+    "dependsOn": [
+      "IR 1.0",
+      "WebGL2",
+      "V2 asset locks"
+    ],
+    "preserve": "Original artifacts plus V2 behavior and project art locks"
+  },
+  {
+    "workstream": "W18 Imaging",
+    "existing": "V2/hdr.js",
+    "status": "partial",
+    "evidence": "V2/proof/latest/benchmark.json",
+    "advance": [
+      "HDR",
+      "MSAA",
+      "color",
+      "filtering",
+      "movement",
+      "camera"
+    ],
+    "dependsOn": [
+      "IR 1.0",
+      "WebGL2",
+      "V2 asset locks"
+    ],
+    "preserve": "Original artifacts plus V2 behavior and project art locks"
+  },
+  {
+    "workstream": "W19 Reference",
+    "existing": "V2/reference/trace.py",
+    "status": "partial",
+    "evidence": "V2/reference/holdout-results.json",
+    "advance": [
+      "progressive",
+      "convergence",
+      "shared-inputs",
+      "independent-light",
+      "classification"
+    ],
+    "dependsOn": [
+      "IR 1.0",
+      "WebGL2",
+      "V2 asset locks"
+    ],
+    "preserve": "Original artifacts plus V2 behavior and project art locks"
+  },
+  {
+    "workstream": "W20 Holdout",
+    "existing": "V2/reference/suite.py",
+    "status": "partial",
+    "evidence": "V2/reference/flight.json",
+    "advance": [
+      "sealed",
+      "interior",
+      "exterior",
+      "oblique",
+      "light",
+      "motion",
+      "independent-review"
+    ],
+    "dependsOn": [
+      "IR 1.0",
+      "WebGL2",
+      "V2 asset locks"
+    ],
+    "preserve": "Original artifacts plus V2 behavior and project art locks"
+  },
+  {
+    "workstream": "W21 Hardware",
+    "existing": "V2/tests/endurance.js",
+    "status": "partial",
+    "evidence": "V2/proof/endurance.json",
+    "advance": [
+      "startup",
+      "pressure",
+      "pacing",
+      "thermal",
+      "sustained",
+      "CPU",
+      "GPU",
+      "720",
+      "1080",
+      "1440",
+      "4K"
+    ],
+    "dependsOn": [
+      "IR 1.0",
+      "WebGL2",
+      "V2 asset locks"
+    ],
+    "preserve": "Original artifacts plus V2 behavior and project art locks"
+  },
+  {
+    "workstream": "W22 Integration",
+    "existing": "V2/check.js",
+    "status": "partial",
+    "evidence": "V2/proof/latest-check.json",
+    "advance": [
+      "exterior",
+      "interior",
+      "kitchen",
+      "bathroom",
+      "vegetation",
+      "ground",
+      "walkthrough",
+      "offline",
+      "profile-controls"
+    ],
+    "dependsOn": [
+      "IR 1.0",
+      "WebGL2",
+      "V2 asset locks"
+    ],
+    "preserve": "Original artifacts plus V2 behavior and project art locks"
+  },
+  {
+    "workstream": "W23 Capabilities",
+    "existing": "V2/engine.js",
+    "status": "partial",
+    "evidence": "V2/proof/catalog.json",
+    "advance": [
+      "interfaces",
+      "registry",
+      "limitations",
+      "handoff",
+      "reuse"
+    ],
+    "dependsOn": [
+      "IR 1.0",
+      "WebGL2",
+      "V2 asset locks"
+    ],
+    "preserve": "Original artifacts plus V2 behavior and project art locks"
+  },
+  {
+    "workstream": "W24 Rehydration",
+    "existing": "V2/source.py",
+    "status": "verified",
+    "evidence": "V2/proof/restore.json",
+    "advance": [
+      "package",
+      "restore",
+      "edit",
+      "reproduction",
+      "instructions"
+    ],
+    "dependsOn": [
+      "IR 1.0",
+      "WebGL2",
+      "V2 asset locks"
+    ],
+    "preserve": "Original artifacts plus V2 behavior and project art locks"
+  },
+  {
+    "workstream": "W25 Acceptance",
+    "existing": "V2/scope.json",
+    "status": "partial",
+    "evidence": "V2/RESULTS.md",
+    "advance": [
+      "gallery",
+      "receipt",
+      "report",
+      "review",
+      "operator"
+    ],
+    "dependsOn": [
+      "IR 1.0",
+      "WebGL2",
+      "V2 asset locks"
+    ],
+    "preserve": "Original artifacts plus V2 behavior and project art locks"
+  },
+  {
+    "workstream": "G01 Gaussian",
+    "existing": "V2/src/garden.js",
+    "status": "absent",
+    "evidence": "V2/proof/latest/garden.jpg",
+    "advance": [
+      "Spark",
+      "SuperSplat",
+      "Apple-silicon",
+      "synthetic-multiview",
+      "original",
+      "reconstruction",
+      "compression",
+      "hybrid",
+      "depth",
+      "collision",
+      "relight",
+      "mirrors",
+      "mesh-control",
+      "independent",
+      "motion",
+      "cost",
+      "decision"
+    ],
+    "dependsOn": [
+      "IR 1.0",
+      "WebGL2",
+      "V2 asset locks"
+    ],
+    "preserve": "Original artifacts plus V2 behavior and project art locks"
+  }
+]

@@ -1,0 +1,313 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML+RDFa 1.0//EN"
+  "http://www.w3.org/MarkUp/DTD/xhtml-rdfa-1.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" version="XHTML+RDFa 1.0" dir="ltr"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:dc="http://purl.org/dc/terms/"
+  xmlns:foaf="http://xmlns.com/foaf/0.1/"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+  xmlns:sioc="http://rdfs.org/sioc/ns#"
+  xmlns:sioct="http://rdfs.org/sioc/types#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+  xmlns:xsd="http://www.w3.org/2001/XMLSchema#">
+
+<head profile="http://www.w3.org/1999/xhtml/vocab">
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<link rel="shortcut icon" href="https://opengameart.org/sites/all/themes/oga/opengameart2_favicon.ico" type="image/vnd.microsoft.icon" />
+<meta content="IE=edge,chrome=1" http-equiv="X-UA-Compatible" />
+<meta name="description" content="Left, right, left, right" />
+<meta name="generator" content="Drupal 7 (http://drupal.org)" />
+<link rel="canonical" href="https://opengameart.org/content/footstep-sounds" />
+<link rel="shortlink" href="https://opengameart.org/node/86792" />
+<meta property="og:site_name" content="OpenGameArt.org" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://opengameart.org/content/footstep-sounds" />
+<meta property="og:title" content="Footstep Sounds" />
+<meta property="og:description" content="Left, right, left, right" />
+<meta property="og:updated_time" content="2018-08-14T01:38:44-07:00" />
+<meta property="article:published_time" content="2018-07-29T08:01:31-07:00" />
+<meta property="article:modified_time" content="2018-08-14T01:38:44-07:00" />
+<meta name="dcterms.title" content="Footstep Sounds" />
+<meta name="dcterms.creator" content="OwlishMedia" />
+<meta name="dcterms.description" content="Left, right, left, right" />
+<meta name="dcterms.publisher" content="OpenGameArt.org" />
+<meta name="dcterms.date" content="2018-07-29T08:01-07:00" />
+<meta name="dcterms.type" content="Text" />
+<meta name="dcterms.format" content="text/html" />
+  <title>Footstep Sounds | OpenGameArt.org</title>
+  <link type="text/css" rel="stylesheet" href="https://opengameart.org/sites/default/files/css/css_xE-rWrJf-fncB6ztZfd2huxqgxu4WO-qwma6Xer30m4.css" media="all" />
+<link type="text/css" rel="stylesheet" href="https://opengameart.org/sites/default/files/css/css_ff3tJc71Z402cxcrQprs7GRkOQJuOqgs2LWeSWIHHR0.css" media="all" />
+<link type="text/css" rel="stylesheet" href="https://opengameart.org/sites/default/files/css/css_x948h1uWFbFHWwQCIXWh-_Se-te9lvVJ9t4tDzEy4Sc.css" media="all" />
+<link type="text/css" rel="stylesheet" href="https://opengameart.org/sites/default/files/css/css_DpPSwOUahIN501Tkx7RCYYisjKtlXuIdaBhbg-oobO0.css" media="all" />
+  <script type="text/javascript" src="https://opengameart.org/sites/default/files/js/js_YD9ro0PAqY25gGWrTki6TjRUG8TdokmmxjfqpNNfzVU.js"></script>
+<script type="text/javascript" src="https://opengameart.org/sites/default/files/js/js_OleKOf9_B3i8KMuL1Hw42y0CdgVBVJBkK2f0bnCIGKY.js"></script>
+<script type="text/javascript" src="https://opengameart.org/sites/default/files/js/js_THpgTs0gwHaRk1L-4jiO93chzbsgFlOcQRf4T2qCfQs.js"></script>
+<script type="text/javascript" src="https://opengameart.org/sites/default/files/js/js_jwai69zwdB9Qz-q0kcsnfT2Df4NNJlR6KJelpWjH4NU.js"></script>
+<script type="text/javascript" src="https://opengameart.org/sites/default/files/js/js_WNcjX9C7AzUw-N1abXrdZLpLq71PtBe1dISODcGzqx8.js"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+jQuery.extend(Drupal.settings, {"basePath":"\/","pathPrefix":"","setHasJsCookie":0,"ajaxPageState":{"theme":"oga_theme_no_side_bar","theme_token":"S_OzO9_nHzu783sGaAof7k2OcwQSRSTQkjod2rxYC2o","js":{"misc\/jquery.js":1,"misc\/jquery-extend-3.4.0.js":1,"misc\/jquery-html-prefilter-3.5.0-backport.js":1,"misc\/jquery.once.js":1,"misc\/drupal.js":1,"misc\/jquery.cookie.js":1,"misc\/form-single-submit.js":1,"sites\/all\/modules\/oga\/ajax_dlcount\/ajax_dlcount.js":1,"sites\/all\/modules\/entityreference\/js\/entityreference.js":1,"sites\/all\/modules\/authcache\/authcache.js":1,"sites\/all\/modules\/compact_forms\/compact_forms.js":1,"sites\/all\/themes\/oga\/oga_theme.js":1},"css":{"modules\/system\/system.base.css":1,"modules\/system\/system.menus.css":1,"modules\/system\/system.messages.css":1,"modules\/system\/system.theme.css":1,"sites\/all\/modules\/comment_notify\/comment_notify.css":1,"modules\/comment\/comment.css":1,"modules\/field\/theme\/field.css":1,"sites\/all\/modules\/logintoboggan\/logintoboggan.css":1,"modules\/node\/node.css":1,"modules\/search\/search.css":1,"modules\/user\/user.css":1,"modules\/forum\/forum.css":1,"sites\/all\/modules\/views\/css\/views.css":1,"sites\/all\/modules\/ctools\/css\/ctools.css":1,"sites\/all\/modules\/compact_forms\/compact_forms.css":1,"sites\/all\/modules\/ds\/layouts\/ds_3col_stacked_fluid\/ds_3col_stacked_fluid.css":1,"sites\/all\/modules\/ds\/layouts\/ds_2col_stacked\/ds_2col_stacked.css":1,"sites\/all\/themes\/oga\/oga_theme.css":1,"sites\/all\/themes\/oga\/oga_no_side_bar\/oga_theme_no_side_bar.css":1}},"authcache":{"q":"node\/86792","cp":{"path":"\/","domain":".opengameart.org","secure":true},"cl":23.148148148148},"compactForms":{"forms":["user-login-form"],"stars":2},"urlIsAjaxTrusted":{"\/art-search":true,"\/content\/footstep-sounds?destination=node\/86792":true}});
+//--><!]]>
+</script>
+</head>
+<body class="html not-front not-logged-in no-sidebars page-node page-node- page-node-86792 node-type-art-collection domain-opengameart-org" >
+  <div id="skip-link">
+    <a href="#main-content" class="element-invisible element-focusable">Skip to main content</a>
+  </div>
+    
+<noscript><style>
+node_art_form_group_author_information {
+  display: block !important;
+}
+</style></noscript>
+
+<div id='page'>
+  <div id='topright'>  <div class="region region-topright">
+    <div id="block-user-login" class="block block-user">
+
+    <h2>User login</h2>
+  
+  <div class="content">
+    <form action="/content/footstep-sounds?destination=node/86792" method="post" id="user-login-form" accept-charset="UTF-8"><div><div class="form-item form-type-textfield form-item-name">
+  <label for="edit-name">Username or e-mail <span class="form-required" title="This field is required.">*</span></label>
+ <input type="text" id="edit-name" name="name" value="" size="15" maxlength="60" class="form-text required" />
+</div>
+<div class="form-item form-type-password form-item-pass">
+  <label for="edit-pass">Password <span class="form-required" title="This field is required.">*</span></label>
+ <input type="password" id="edit-pass" name="pass" size="15" maxlength="128" class="form-text required" />
+</div>
+<div class="item-list"><ul><li class="first"><a href="/user/register" title="Create a new user account.">Create new account</a></li>
+<li class="last"><a href="/user/password" title="Request new password via e-mail.">Request new password</a></li>
+</ul></div><input type="hidden" name="form_build_id" value="form-3v4MNPZ9TfZm22Svm_VOvYos4CP7B2FWodKxbg-ziKI" />
+<input type="hidden" name="form_id" value="user_login_block" />
+<div class="form-actions form-wrapper" id="edit-actions"><input type="submit" id="edit-submit" name="op" value="Log in" class="form-submit" /></div></div></form>  </div>
+</div>
+<div id="block-oga-register" class="block block-oga">
+
+    
+  <div class="content">
+    <a href='#' onclick='window.location="/user/register?human=1"'>Register</a>  </div>
+</div>
+  </div>
+</div>
+  <a href='/' id='maintitle'></a>
+
+  <div id='menubar'>
+      <div class="region region-menubar">
+    <div id="block-menu-block-menubar" class="block block-menu-block">
+
+    
+  <div class="content">
+    <div class="menu-block-wrapper menu-block-menubar menu-name-main-menu parent-mlid-0 menu-level-1">
+  <ul class="menu"><li class="first leaf menu-mlid-173"><a href="/">Home</a></li>
+<li class="expanded menu-mlid-486"><a href="/latest" title="">Browse</a><ul class="menu"><li class="first leaf menu-mlid-487"><a href="/art-search-advanced?keys=&amp;field_art_type_tid%5B%5D=9&amp;sort_by=count&amp;sort_order=DESC" title="Browse Popular 2d Art">2D Art</a></li>
+<li class="leaf menu-mlid-488"><a href="/art-search-advanced?keys=&amp;field_art_type_tid%5B%5D=10&amp;sort_by=count&amp;sort_order=DESC" title="Browse popular 3D art">3D Art</a></li>
+<li class="leaf menu-mlid-1819"><a href="/art-search-advanced?keys=&amp;field_art_type_tid%5B%5D=7273&amp;sort_by=count&amp;sort_order=DESC" title="Browse popular concept art">Concept Art</a></li>
+<li class="leaf menu-mlid-492"><a href="/art-search-advanced?keys=&amp;field_art_type_tid%5B%5D=14&amp;sort_by=count&amp;sort_order=DESC" title="Browse popular textures">Textures</a></li>
+<li class="leaf menu-mlid-490"><a href="/art-search-advanced?keys=&amp;field_art_type_tid%5B%5D=12&amp;sort_by=count&amp;sort_order=DESC" title="Browse popular music">Music</a></li>
+<li class="leaf menu-mlid-491"><a href="/art-search-advanced?keys=&amp;field_art_type_tid%5B%5D=13&amp;sort_by=count&amp;sort_order=DESC" title="Browse popular sound effects">Sound Effects</a></li>
+<li class="leaf menu-mlid-489"><a href="/art-search-advanced?keys=&amp;field_art_type_tid%5B%5D=11&amp;sort_by=count&amp;sort_order=DESC" title="Browse popular documents">Documents</a></li>
+<li class="last leaf menu-mlid-1464"><a href="/forums/featured-tutorials" title="">Featured Tutorials</a></li>
+</ul></li>
+<li class="leaf menu-mlid-485"><a href="/node/add/art" title="">Submit Art</a></li>
+<li class="expanded menu-mlid-1059"><a href="/collections">Collect</a><ul class="menu"><li class="first leaf menu-mlid-1060"><a href="/my-collections">My Collections</a></li>
+<li class="last leaf menu-mlid-1062"><a href="/collections" title="">Art Collections</a></li>
+</ul></li>
+<li class="expanded menu-mlid-322"><a href="/forums/art-discussion">Forums</a></li>
+<li class="leaf menu-mlid-673"><a href="/content/faq" title="Frequently Asked Questions">FAQ</a></li>
+<li class="expanded menu-mlid-2335"><a href="/leaderboards/total" title="">Leaderboards</a><ul class="menu"><li class="first expanded menu-mlid-2343"><a href="/leaderboards/total" title="">All Time</a><ul class="menu"><li class="first leaf menu-mlid-2336"><a href="/leaderboards/total" title="">Total Points</a></li>
+<li class="leaf menu-mlid-2338"><a href="/leaderboards/comments" title="">Comments</a></li>
+<li class="leaf menu-mlid-2337"><a href="/leaderboards/favorites" title="">Favorites (All)</a></li>
+<li class="leaf menu-mlid-2344"><a href="/leaderboards/2d" title="">Favorites (2D)</a></li>
+<li class="leaf menu-mlid-2345"><a href="/leaderboards/3d" title="">Favorites (3D)</a></li>
+<li class="leaf menu-mlid-2346"><a href="/leaderboards/concept" title="">Favorites (Concept Art)</a></li>
+<li class="leaf menu-mlid-2347"><a href="/leaderboards/music" title="">Favorites (Music)</a></li>
+<li class="leaf menu-mlid-2348"><a href="/leaderboards/sound" title="">Favorites (Sound)</a></li>
+<li class="last leaf menu-mlid-2349"><a href="/leaderboards/textures" title="">Favorites (Textures)</a></li>
+</ul></li>
+<li class="last expanded menu-mlid-2350"><a href="/weekly-leaderboards/total" title="">Weekly</a><ul class="menu"><li class="first leaf menu-mlid-2351"><a href="/weekly-leaderboards/total" title="">Total Points</a></li>
+<li class="leaf menu-mlid-2352"><a href="/weekly-leaderboards/comments" title="">Comments</a></li>
+<li class="leaf menu-mlid-2353"><a href="/weekly-leaderboards/favorites" title="">Favorites (All)</a></li>
+<li class="leaf menu-mlid-2354"><a href="/weekly-leaderboards/2d" title="">Favorites (2D)</a></li>
+<li class="leaf menu-mlid-2355"><a href="/weekly-leaderboards/3d" title="">Favorites (3D)</a></li>
+<li class="leaf menu-mlid-2356"><a href="/weekly-leaderboards/concept" title="">Favorites (Concept Art)</a></li>
+<li class="leaf menu-mlid-2357"><a href="/weekly-leaderboards/music" title="">Favorites (Music)</a></li>
+<li class="leaf menu-mlid-2358"><a href="/weekly-leaderboards/sound" title="">Favorites (Sound)</a></li>
+<li class="last leaf menu-mlid-2359"><a href="/weekly-leaderboards/textures" title="">Favorites (Textures)</a></li>
+</ul></li>
+</ul></li>
+<li class="last leaf menu-mlid-3683"><a href="https://www.patreon.com/opengameart" title="">❤ Donate</a></li>
+</ul></div>
+  </div>
+</div>
+<div id="block-block-5" class="block block-block">
+
+    
+  <div class="content">
+    <a href='/'><img src='/sites/default/files/archive/sara-logo.png' title='Sara' /></a>  </div>
+</div>
+  </div>
+    <div id='menubar-right'>
+        <div class="region region-menubar-right">
+    <div id="block-views-exp-art-search-art" class="block block-views">
+
+    
+  <div class="content">
+    <form action="/art-search" method="get" id="views-exposed-form-art-search-art" accept-charset="UTF-8"><div><div class="views-exposed-form">
+  <div class="views-exposed-widgets clearfix">
+          <div id="edit-keys-wrapper" class="views-exposed-widget views-widget-filter-keys">
+                  <label for="edit-keys">
+            Search          </label>
+                        <div class="views-widget">
+          <div class="form-item form-type-textfield form-item-keys">
+ <input title="Enter the terms you wish to search for." type="text" id="edit-keys" name="keys" value="" size="15" maxlength="128" class="form-text" />
+</div>
+        </div>
+              </div>
+                    <div class="views-exposed-widget views-submit-button">
+      <input type="submit" id="edit-submit-art" value="Search" class="form-submit" />    </div>
+      </div>
+</div>
+</div></form>  </div>
+</div>
+  </div>
+    </div>
+  </div>
+
+  <div id='maincontent'>
+    <div id='right' class='nosidebar'>
+            
+            <div class='tabs'></div>
+            
+                    <div class="region region-content">
+    <div id="block-system-main" class="block block-system">
+
+    
+  <div class="content">
+    <div class="ds-2col-stacked node node-art-collection view-mode-full clearfix">
+
+  
+      <div class="group-header">
+      <div class="field field-name-title field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even" property="dc:title"><h2>Footstep Sounds</h2></div></div></div>    </div>
+  
+      <div class="group-left left-column">
+      <div class="field field-name-author field-type-ds field-label-above"><div class="field-label">Author:&nbsp;</div><div class="field-items"><div class="field-item even"><a href="/users/owlishmedia" title="View user profile." class="username" xml:lang="" about="/users/owlishmedia" typeof="sioc:UserAccount" property="foaf:name" datatype="">OwlishMedia</a></div></div></div><div class="field field-name-post-date field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even">Sunday, July 29, 2018 - 08:01</div></div></div><div class="field field-name-favorites field-type-ds field-label-inline clearfix"><div class="field-label">Favorites:&nbsp;</div><div class="field-items"><div class="field-item even">7</div></div></div>    </div>
+  
+      <div class="group-right right-column">
+      <div class="field field-name-body field-type-text-with-summary field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded"><p>Left, right, left, right</p>
+</div></div></div><div class="field field-name-field-collected-art field-type-node-reference field-label-above"><div class="field-label">Collected Art:&nbsp;</div><div class="field-items"><div class="field-item even"><div class="ds-1col node node-art view-mode-art_preview clearfix ">
+
+  
+  <div class="field field-name-title field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even" property="dc:title"><span class="art-preview-title"><a href="/content/different-steps-on-wood-stone-leaves-gravel-and-mud">Different steps on wood, stone, leaves, gravel and mud</a></span></div></div></div><div class="field field-name-field-art-preview field-type-file field-label-hidden"><div class="field-items"><div class="field-item even"><div class='art_preview_small audio-preview' data-display-type='art_preview_small'><div class='audio-preview-container display-type-thumbnail'><img class='audio-image' src='https://opengameart.org/sites/default/files/styles/thumbnail/public/audio_preview/steps_preview.mp3.png'><div class='play-button' data-ogg-url='https://opengameart.org/sites/default/files/audio_preview/steps_preview.mp3.ogg' data-mp3-url='https://opengameart.org/sites/default/files/steps_preview.mp3'></div></div></div></div></div></div></div></div><div class="field-item odd"><div class="ds-1col node node-art view-mode-art_preview clearfix ">
+
+  
+  <div class="field field-name-title field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even" property="dc:title"><span class="art-preview-title"><a href="/content/foot-walking-step-sounds-on-stone-water-snow-wood-and-dirt">Foot walking step sounds on stone, water, snow, wood and dirt</a></span></div></div></div><div class="field field-name-field-art-preview field-type-file field-label-hidden"><div class="field-items"><div class="field-item even"><div class='art_preview_small audio-preview' data-display-type='art_preview_small'><div class='audio-preview-container display-type-thumbnail'><img class='audio-image' src='https://opengameart.org/sites/default/files/styles/thumbnail/public/audio_preview/montageAudio-20120408%40143711.mp3.png'><div class='play-button' data-ogg-url='https://opengameart.org/sites/default/files/audio_preview/montageAudio-20120408%40143711.mp3.ogg' data-mp3-url='https://opengameart.org/sites/default/files/montageAudio-20120408%40143711.mp3'></div></div></div></div></div></div></div></div><div class="field-item even"><div class="ds-1col node node-art view-mode-art_preview clearfix ">
+
+  
+  <div class="field field-name-title field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even" property="dc:title"><span class="art-preview-title"><a href="/content/grass-foot-step-sounds-yo-frankie">Grass Foot Step Sounds (Yo Frankie!)</a></span></div></div></div><div class="field field-name-field-art-preview field-type-file field-label-hidden"><div class="field-items"><div class="field-item even"><div class='art_preview_small audio-preview' data-display-type='art_preview_small'><div class='audio-preview-container display-type-thumbnail'><img class='audio-image' src='https://opengameart.org/sites/default/files/styles/thumbnail/public/audio_preview/grass.mp3.png'><div class='play-button' data-ogg-url='https://opengameart.org/sites/default/files/audio_preview/grass.mp3.ogg' data-mp3-url='https://opengameart.org/sites/default/files/grass.mp3'></div></div></div></div></div></div></div></div><div class="field-item odd"><div class="ds-1col node node-art view-mode-art_preview clearfix ">
+
+  
+  <div class="field field-name-title field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even" property="dc:title"><span class="art-preview-title"><a href="/content/42-snow-and-gravel-footsteps">42 Snow and Gravel Footsteps</a></span></div></div></div><div class="field field-name-field-art-preview field-type-file field-label-hidden"><div class="field-items"><div class="field-item even"><div class='art_preview_small audio-preview' data-display-type='art_preview_small'><div class='audio-preview-container display-type-thumbnail'><img class='audio-image' src='https://opengameart.org/sites/default/files/styles/thumbnail/public/audio_preview/montageAudio-20120408%40150929.mp3.png'><div class='play-button' data-ogg-url='https://opengameart.org/sites/default/files/audio_preview/montageAudio-20120408%40150929.mp3.ogg' data-mp3-url='https://opengameart.org/sites/default/files/montageAudio-20120408%40150929.mp3'></div></div></div></div></div></div></div></div><div class="field-item even"><div class="ds-1col node node-art view-mode-art_preview clearfix ">
+
+  
+  <div class="field field-name-title field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even" property="dc:title"><span class="art-preview-title"><a href="/content/9-wet-snow-steps">9 wet snow steps</a></span></div></div></div><div class="field field-name-field-art-preview field-type-file field-label-hidden"><div class="field-items"><div class="field-item even"><div class='art_preview_small audio-preview' data-display-type='art_preview_small'><div class='audio-preview-container display-type-thumbnail'><img class='audio-image' src='https://opengameart.org/sites/default/files/styles/thumbnail/public/audio_preview/montageAudio-20120408%40150750.mp3.png'><div class='play-button' data-ogg-url='https://opengameart.org/sites/default/files/audio_preview/montageAudio-20120408%40150750.mp3.ogg' data-mp3-url='https://opengameart.org/sites/default/files/montageAudio-20120408%40150750.mp3'></div></div></div></div></div></div></div></div><div class="field-item odd"><div class="ds-1col node node-art view-mode-art_preview clearfix ">
+
+  
+  <div class="field field-name-title field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even" property="dc:title"><span class="art-preview-title"><a href="/content/4-dry-snow-steps">4 dry snow steps</a></span></div></div></div><div class="field field-name-field-art-preview field-type-file field-label-hidden"><div class="field-items"><div class="field-item even"><div class='art_preview_small audio-preview' data-display-type='art_preview_small'><div class='audio-preview-container display-type-thumbnail'><img class='audio-image' src='https://opengameart.org/sites/default/files/styles/thumbnail/public/audio_preview/ssd.mp3.png'><div class='play-button' data-ogg-url='https://opengameart.org/sites/default/files/audio_preview/ssd.mp3.ogg' data-mp3-url='https://opengameart.org/sites/default/files/ssd.mp3'></div></div></div></div></div></div></div></div><div class="field-item even"><div class="ds-1col node node-art view-mode-art_preview clearfix ">
+
+  
+  <div class="field field-name-title field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even" property="dc:title"><span class="art-preview-title"><a href="/content/step-sound-walking">Step sound (walking)</a></span></div></div></div><div class="field field-name-field-art-preview field-type-file field-label-hidden"><div class="field-items"><div class="field-item even"><div class='art_preview_small audio-preview' data-display-type='art_preview_small'><div class='audio-preview-container display-type-thumbnail'><img class='audio-image' src='https://opengameart.org/sites/default/files/styles/thumbnail/public/audio_preview/Ejimas1.ogg.png'><div class='play-button' data-ogg-url='https://opengameart.org/sites/default/files/Ejimas1.ogg' data-mp3-url='https://opengameart.org/sites/default/files/audio_preview/Ejimas1.ogg.mp3'></div></div></div></div></div></div></div></div><div class="field-item odd"><div class="ds-1col node node-art view-mode-art_preview clearfix ">
+
+  
+  <div class="field field-name-title field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even" property="dc:title"><span class="art-preview-title"><a href="/content/walking-on-snow-sound">Walking on snow sound</a></span></div></div></div><div class="field field-name-field-art-preview field-type-file field-label-hidden"><div class="field-items"><div class="field-item even"><div class='art_preview_small audio-preview' data-display-type='art_preview_small'><div class='audio-preview-container display-type-thumbnail'><img class='audio-image' src='https://opengameart.org/sites/default/files/styles/thumbnail/public/audio_preview/SnowWalk.ogg.png'><div class='play-button' data-ogg-url='https://opengameart.org/sites/default/files/SnowWalk.ogg' data-mp3-url='https://opengameart.org/sites/default/files/audio_preview/SnowWalk.ogg.mp3'></div></div></div></div></div></div></div></div><div class="field-item even"><div class="ds-1col node node-art view-mode-art_preview clearfix ">
+
+  
+  <div class="field field-name-title field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even" property="dc:title"><span class="art-preview-title"><a href="/content/rock-walk-step-sound-yo-frankie">Rock Walk Step Sound (Yo Frankie!)</a></span></div></div></div><div class="field field-name-field-art-preview field-type-file field-label-hidden"><div class="field-items"><div class="field-item even"><div class='art_preview_small audio-preview' data-display-type='art_preview_small'><div class='audio-preview-container display-type-thumbnail'><img class='audio-image' src='https://opengameart.org/sites/default/files/styles/thumbnail/public/audio_preview/rock.mp3.png'><div class='play-button' data-ogg-url='https://opengameart.org/sites/default/files/audio_preview/rock.mp3.ogg' data-mp3-url='https://opengameart.org/sites/default/files/rock.mp3'></div></div></div></div></div></div></div></div><div class="field-item odd"><div class="ds-1col node node-art view-mode-art_preview clearfix ">
+
+  
+  <div class="field field-name-title field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even" property="dc:title"><span class="art-preview-title"><a href="/content/water-step-splashes-yo-frankie">Water Step Splashes (Yo Frankie!)</a></span></div></div></div><div class="field field-name-field-art-preview field-type-file field-label-hidden"><div class="field-items"><div class="field-item even"><div class='art_preview_small audio-preview' data-display-type='art_preview_small'><div class='audio-preview-container display-type-thumbnail'><img class='audio-image' src='https://opengameart.org/sites/default/files/styles/thumbnail/public/audio_preview/w.mp3.png'><div class='play-button' data-ogg-url='https://opengameart.org/sites/default/files/audio_preview/w.mp3.ogg' data-mp3-url='https://opengameart.org/sites/default/files/w.mp3'></div></div></div></div></div></div></div></div><div class="field-item even"><div class="ds-1col node node-art view-mode-art_preview clearfix ">
+
+  
+  <div class="field field-name-title field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even" property="dc:title"><span class="art-preview-title"><a href="/content/41-snow-shoe-steps">41 snow shoe steps</a></span></div></div></div><div class="field field-name-field-art-preview field-type-file field-label-hidden"><div class="field-items"><div class="field-item even"><div class='art_preview_small audio-preview' data-display-type='art_preview_small'><div class='audio-preview-container display-type-thumbnail'><img class='audio-image' src='https://opengameart.org/sites/default/files/styles/thumbnail/public/audio_preview/montageAudio-20120408%40150444.mp3.png'><div class='play-button' data-ogg-url='https://opengameart.org/sites/default/files/audio_preview/montageAudio-20120408%40150444.mp3.ogg' data-mp3-url='https://opengameart.org/sites/default/files/montageAudio-20120408%40150444.mp3'></div></div></div></div></div></div></div></div><div class="field-item odd"><div class="ds-1col node node-art view-mode-art_preview clearfix ">
+
+  
+  <div class="field field-name-title field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even" property="dc:title"><span class="art-preview-title"><a href="/content/sand-step-movement-sounds-yo-frankie">Sand Step Movement Sounds (Yo Frankie!)</a></span></div></div></div><div class="field field-name-field-art-preview field-type-file field-label-hidden"><div class="field-items"><div class="field-item even"><div class='art_preview_small audio-preview' data-display-type='art_preview_small'><div class='audio-preview-container display-type-thumbnail'><img class='audio-image' src='https://opengameart.org/sites/default/files/styles/thumbnail/public/audio_preview/sand.mp3.png'><div class='play-button' data-ogg-url='https://opengameart.org/sites/default/files/audio_preview/sand.mp3.ogg' data-mp3-url='https://opengameart.org/sites/default/files/sand.mp3'></div></div></div></div></div></div></div></div><div class="field-item even"><div class="ds-1col node node-art view-mode-art_preview clearfix ">
+
+  
+  <div class="field field-name-title field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even" property="dc:title"><span class="art-preview-title"><a href="/content/mech-stomp-step-sound">Mech Stomp / Step Sound</a></span></div></div></div><div class="field field-name-field-art-preview field-type-file field-label-hidden"><div class="field-items"><div class="field-item even"><div class='art_preview_small audio-preview' data-display-type='art_preview_small'><div class='audio-preview-container display-type-thumbnail'><img class='audio-image' src='https://opengameart.org/sites/default/files/styles/thumbnail/public/audio_preview/stomp.ogg.png'><div class='play-button' data-ogg-url='https://opengameart.org/sites/default/files/stomp.ogg' data-mp3-url='https://opengameart.org/sites/default/files/audio_preview/stomp.ogg.mp3'></div></div></div></div></div></div></div></div><div class="field-item odd"><div class="ds-1col node node-art view-mode-art_preview clearfix ">
+
+  
+  <div class="field field-name-title field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even" property="dc:title"><span class="art-preview-title"><a href="/content/footsteps">Footsteps</a></span></div></div></div><div class="field field-name-field-art-preview field-type-file field-label-hidden"><div class="field-items"><div class="field-item even"><div class='art_preview_small audio-preview' data-display-type='art_preview_small'><div class='audio-preview-container display-type-thumbnail'><img class='audio-image' src='https://opengameart.org/sites/default/files/styles/thumbnail/public/audio_preview/Footsteps.wav.png'><div class='play-button' data-ogg-url='https://opengameart.org/sites/default/files/audio_preview/Footsteps.wav.ogg' data-mp3-url='https://opengameart.org/sites/default/files/audio_preview/Footsteps.wav.mp3'></div></div></div></div></div></div></div></div><div class="field-item even"><div class="ds-1col node node-art view-mode-art_preview clearfix ">
+
+  
+  <div class="field field-name-title field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even" property="dc:title"><span class="art-preview-title"><a href="/content/sound-effects-pack">Sound Effects Pack</a></span></div></div></div><div class="field field-name-field-art-preview field-type-file field-label-hidden"><div class="field-items"><div class="field-item even"><div class='art_preview_small audio-preview' data-display-type='art_preview_small'><div class='audio-preview-container display-type-thumbnail'><img class='audio-image' src='https://opengameart.org/sites/default/files/styles/thumbnail/public/audio_preview/Samples.mp3.png'><div class='play-button' data-ogg-url='https://opengameart.org/sites/default/files/audio_preview/Samples.mp3.ogg' data-mp3-url='https://opengameart.org/sites/default/files/Samples.mp3'></div></div></div></div></div></div></div></div><div class="field-item odd"><div class="ds-1col node node-art view-mode-art_preview clearfix ">
+
+  
+  <div class="field field-name-title field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even" property="dc:title"><span class="art-preview-title"><a href="/content/walking-in-and-out-through-wooden-stairs">Walking in and out through wooden stairs</a></span></div></div></div><div class="field field-name-field-art-preview field-type-file field-label-hidden"><div class="field-items"><div class="field-item even"><div class='art_preview_small audio-preview' data-display-type='art_preview_small'><div class='audio-preview-container display-type-thumbnail'><img class='audio-image' src='https://opengameart.org/sites/default/files/styles/thumbnail/public/audio_preview/wooden-stairs-preview.ogg.png'><div class='play-button' data-ogg-url='https://opengameart.org/sites/default/files/wooden-stairs-preview.ogg' data-mp3-url='https://opengameart.org/sites/default/files/audio_preview/wooden-stairs-preview.ogg.mp3'></div></div></div></div></div></div></div></div><div class="field-item even"><div class="ds-1col node node-art view-mode-art_preview clearfix ">
+
+  
+  <div class="field field-name-title field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even" property="dc:title"><span class="art-preview-title"><a href="/content/stone-stair-steps">Stone stair steps</a></span></div></div></div><div class="field field-name-field-art-preview field-type-file field-label-hidden"><div class="field-items"><div class="field-item even"><div class='art_preview_small audio-preview' data-display-type='art_preview_small'><div class='audio-preview-container display-type-thumbnail'><img class='audio-image' src='https://opengameart.org/sites/default/files/styles/thumbnail/public/audio_preview/stairs.ogg.png'><div class='play-button' data-ogg-url='https://opengameart.org/sites/default/files/stairs.ogg' data-mp3-url='https://opengameart.org/sites/default/files/audio_preview/stairs.ogg.mp3'></div></div></div></div></div></div></div></div><div class="field-item odd"><div class="ds-1col node node-art view-mode-art_preview clearfix ">
+
+  
+  <div class="field field-name-title field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even" property="dc:title"><span class="art-preview-title"><a href="/content/footsteps-leather-cloth-armor">Footsteps Leather, Cloth, Armor</a></span></div></div></div><div class="field field-name-field-art-preview field-type-file field-label-hidden"><div class="field-items"><div class="field-item even"><div class='art_preview_small audio-preview' data-display-type='art_preview_small'><div class='audio-preview-container display-type-thumbnail'><img class='audio-image' src='https://opengameart.org/sites/default/files/styles/thumbnail/public/audio_preview/preview_1_1.mp3.png'><div class='play-button' data-ogg-url='https://opengameart.org/sites/default/files/audio_preview/preview_1_1.mp3.ogg' data-mp3-url='https://opengameart.org/sites/default/files/preview_1_1.mp3'></div></div></div></div></div></div></div></div><div class="field-item even"><div class="ds-1col node node-art view-mode-art_preview clearfix ">
+
+  
+  <div class="field field-name-title field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even" property="dc:title"><span class="art-preview-title"><a href="/content/platformer-sounds-terminal-interaction-door-shots-bang-and-footsteps">Platformer Sounds: Terminal, Interaction, Door, Shots, Bang and Footsteps</a></span></div></div></div><div class="field field-name-field-art-preview field-type-file field-label-hidden"><div class="field-items"><div class="field-item even"><div class='art_preview_small audio-preview' data-display-type='art_preview_small'><div class='audio-preview-container display-type-thumbnail'><img class='audio-image' src='https://opengameart.org/sites/default/files/styles/thumbnail/public/audio_preview/montage-sfx-20121205%40005411.ogg.png'><div class='play-button' data-ogg-url='https://opengameart.org/sites/default/files/montage-sfx-20121205%40005411.ogg' data-mp3-url='https://opengameart.org/sites/default/files/audio_preview/montage-sfx-20121205%40005411.ogg.mp3'></div></div></div></div></div></div></div></div><div class="field-item odd"><div class="ds-1col node node-art view-mode-art_preview clearfix ">
+
+  
+  <div class="field field-name-title field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even" property="dc:title"><span class="art-preview-title"><a href="/content/fantozzis-footsteps-grasssand-stone">Fantozzi&#039;s Footsteps (Grass/Sand &amp; Stone)</a></span></div></div></div><div class="field field-name-field-art-preview field-type-file field-label-hidden"><div class="field-items"><div class="field-item even"><div class='art_preview_small audio-preview' data-display-type='art_preview_small'><div class='audio-preview-container display-type-thumbnail'><img class='audio-image' src='https://opengameart.org/sites/default/files/styles/thumbnail/public/audio_preview/fallfantozi.ogg.png'><div class='play-button' data-ogg-url='https://opengameart.org/sites/default/files/fallfantozi.ogg' data-mp3-url='https://opengameart.org/sites/default/files/audio_preview/fallfantozi.ogg.mp3'></div></div></div></div></div></div></div></div><div class="field-item even"><div class="ds-1col node node-art view-mode-art_preview clearfix ">
+
+  
+  <div class="field field-name-title field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even" property="dc:title"><span class="art-preview-title"><a href="/content/random-sounds-samples">Random Sounds Samples</a></span></div></div></div><div class="field field-name-field-art-preview field-type-file field-label-hidden"><div class="field-items"><div class="field-item even"><div class='art_preview_small audio-preview' data-display-type='art_preview_small'><div class='audio-preview-container display-type-thumbnail'><img class='audio-image' src='https://opengameart.org/sites/default/files/styles/thumbnail/public/audio_preview/cricket%20ambienc276.ogg.png'><div class='play-button' data-ogg-url='https://opengameart.org/sites/default/files/cricket%20ambienc276.ogg' data-mp3-url='https://opengameart.org/sites/default/files/audio_preview/cricket%20ambienc276.ogg.mp3'></div></div></div></div></div></div></div></div><div class="field-item odd"><div class="ds-1col node node-art view-mode-art_preview clearfix ">
+
+  
+  <div class="field field-name-title field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even" property="dc:title"><span class="art-preview-title"><a href="/content/25-cc0-mud-sfx">25 CC0 mud sfx</a></span></div></div></div><div class="field field-name-field-art-preview field-type-file field-label-hidden"><div class="field-items"><div class="field-item even"><div class='art_preview_small audio-preview' data-display-type='art_preview_small'><div class='audio-preview-container display-type-thumbnail'><img class='audio-image' src='https://opengameart.org/sites/default/files/styles/thumbnail/public/audio_preview/mud_sfx_prev.ogg.png'><div class='play-button' data-ogg-url='https://opengameart.org/sites/default/files/mud_sfx_prev.ogg' data-mp3-url='https://opengameart.org/sites/default/files/audio_preview/mud_sfx_prev.ogg.mp3'></div></div></div></div></div></div></div></div></div></div><div class="field field-name-download-credits-file field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><script>
+(function ($) {
+  $(function() {
+    $('#download-credits-link').click(function() {
+      $('#download-credits-hidden').slideDown();
+      $('#download-credits-link-div').slideUp();
+    });
+  });
+})(jQuery)
+</script>
+<div id='download-credits-link-div' style='margin-bottom: 1em;'><strong><a href='javascript:void(0)' id='download-credits-link'>Download Credits File</a></strong></div>
+<div id='download-credits-hidden' style='display: none'><p>OpenGameArt.org can automatically generate a single credits file for all of the art in this collection.  Please note that, while we tried our best, this file is in no way guaranteed to be accurate, and properly attributing the work you distribute with your project remains <strong>your responsibility</strong>.  You'll want to load up this file in a text editor, check to make sure everything looks good (and that any special attribution instructions are followed), and then <strong>delete the notice at the top of the file, as the notice is designed to make you look very silly if you don't check over the file and remove it</strong>.</p>
+
+<p><strong><a href='/collection/86792/CREDITS.TXT'>I understand that I'll end up looking really stupid if I didn't read the above paragraph, and want to download the credits file.</a></strong></p></div></div></div></div><ul class="links inline"><li class="comment_forbidden first last"><span><a href="/user/login?destination=node/86792%23comment-form">Log in</a> or <a href="/user/register?destination=node/86792%23comment-form">register</a> to post comments</span></li>
+</ul>    </div>
+  
+      <div class="group-footer">
+      <div id="comments" class="comment-wrapper">
+          <h2 class="title">Comments</h2>
+      
+  <a id="comment-107032"></a>
+<div class="ds-3col-stacked-fluid comment view-mode-full group-two-sidebars group-sidebar-left group-sidebar-right clearfix">
+
+  
+  
+      <div class="group-left left-side-left">
+      <span rel="sioc:has_creator"><a href="/users/mehrajali" title="View user profile." class="username" xml:lang="" about="/users/mehrajali" typeof="sioc:UserAccount" property="foaf:name" datatype="">MehrajAli</a></span><div class="field field-name-date-joined field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><small><em>joined 2 years 3 months ago</em></small></div></div></div><div class="field field-name-post-date field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even">Sunday, September 15, 2024 - 07:06</div></div></div>    </div>
+  
+      <div class="group-middle left-side-right">
+      <div class="field field-name-art-comment-type-icon field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_64x64/public/comment_type_images/oga-icon-comment.png?itok=Yw-R2vKM" alt="" /></div></div></div>    </div>
+  
+      <div class="group-right right-side">
+      <div class="field field-name-comment-body field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded"><p>ok</p>
+</div></div></div>    </div>
+  
+      <div class="group-footer">
+      <ul class="links inline"><li class="comment_forbidden first last"><span><a href="/user/login?destination=node/86792%23comment-form">Log in</a> or <a href="/user/register?destination=node/86792%23comment-form">register</a> to post comments</span></li>
+</ul>    </div>
+  </div>
+
+  </div>
+    </div>
+  </div>
+  </div>
+</div>
+  </div>
+    </div>
+  </div>
+</div>
+  </body>
+</html>

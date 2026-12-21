@@ -1,0 +1,238 @@
+{
+  "cases": [
+    "keyboard walks across deck",
+    "sit",
+    "pause cancels frame loop",
+    "lost focus",
+    "continued from post room",
+    "five independent restores",
+    "locked hill exit",
+    "module unmounted",
+    "tap action",
+    "touch drag and cancellation",
+    "touch journal travel",
+    "portrait canvas fits",
+    "walk and idle baselines",
+    "comparison images and animation inspector",
+    "no external requests or runtime errors observed"
+  ],
+  "errors": [],
+  "external": [],
+  "cycles": [
+    {
+      "npc": 0,
+      "audio": 0,
+      "cpu": 0.40000003576278687,
+      "calls": 47,
+      "triangles": 14080,
+      "textures": 17,
+      "geometry": 11,
+      "actors": 1,
+      "lights": 4,
+      "shadow": 1,
+      "load": 1.4000000357627869,
+      "total": 0.40000003576278687,
+      "t": 306.1,
+      "frame": 4
+    },
+    {
+      "npc": 0,
+      "audio": 0,
+      "cpu": 0.30000001192092896,
+      "calls": 47,
+      "triangles": 14080,
+      "textures": 17,
+      "geometry": 11,
+      "actors": 1,
+      "lights": 4,
+      "shadow": 1,
+      "load": 1.600000023841858,
+      "total": 0.3999999761581421,
+      "t": 356.1,
+      "frame": 5
+    },
+    {
+      "npc": 0,
+      "audio": 0,
+      "cpu": 0.30000001192092896,
+      "calls": 47,
+      "triangles": 14080,
+      "textures": 17,
+      "geometry": 11,
+      "actors": 1,
+      "lights": 4,
+      "shadow": 1,
+      "load": 1.2999999523162842,
+      "total": 0.30000001192092896,
+      "t": 389.5,
+      "frame": 6
+    },
+    {
+      "npc": 0,
+      "audio": 0,
+      "cpu": 0.30000001192092896,
+      "calls": 47,
+      "triangles": 14080,
+      "textures": 17,
+      "geometry": 11,
+      "actors": 1,
+      "lights": 4,
+      "shadow": 1,
+      "load": 1.100000023841858,
+      "total": 0.3999999761581421,
+      "t": 439.4,
+      "frame": 7
+    },
+    {
+      "npc": 0,
+      "audio": 0,
+      "cpu": 0.2999999523162842,
+      "calls": 47,
+      "triangles": 14080,
+      "textures": 17,
+      "geometry": 11,
+      "actors": 1,
+      "lights": 4,
+      "shadow": 1,
+      "load": 1.399999976158142,
+      "total": 0.2999999523162842,
+      "t": 472.8,
+      "frame": 8
+    }
+  ],
+  "afterDispose": [
+    0,
+    0,
+    0
+  ],
+  "registration": {
+    "tabby": {
+      "idle": [
+        47,
+        47
+      ],
+      "walk": [
+        47,
+        47
+      ],
+      "run": [
+        47,
+        47
+      ],
+      "turn": [
+        47,
+        47
+      ],
+      "sit": [
+        47,
+        47
+      ],
+      "jump": [
+        45,
+        45
+      ],
+      "interact": [
+        47,
+        47
+      ],
+      "react": [
+        47,
+        47
+      ]
+    },
+    "otter": {
+      "idle": [
+        47,
+        47
+      ],
+      "walk": [
+        47,
+        47
+      ],
+      "run": [
+        47,
+        47
+      ],
+      "turn": [
+        47,
+        47
+      ],
+      "sit": [
+        47,
+        47
+      ],
+      "jump": [
+        45,
+        45
+      ],
+      "interact": [
+        47,
+        47
+      ],
+      "react": [
+        47,
+        47
+      ]
+    },
+    "hare": {
+      "idle": [
+        47,
+        47
+      ],
+      "walk": [
+        47,
+        47
+      ],
+      "run": [
+        47,
+        47
+      ],
+      "turn": [
+        47,
+        47
+      ],
+      "sit": [
+        47,
+        47
+      ],
+      "jump": [
+        45,
+        45
+      ],
+      "interact": [
+        47,
+        47
+      ],
+      "react": [
+        47,
+        47
+      ]
+    }
+  },
+  "crossing": [
+    [
+      2.56,
+      89
+    ],
+    [
+      2.48,
+      89
+    ],
+    [
+      1.98,
+      89
+    ],
+    [
+      1.13,
+      89
+    ],
+    [
+      0.57,
+      89
+    ],
+    [
+      0.44,
+      89
+    ]
+  ]
+}

@@ -1,0 +1,3189 @@
+{
+  "order": "RF-CEILING-011",
+  "revision": "4.0",
+  "continues": [
+    "RF-CORE-010",
+    "Gaussian addendum"
+  ],
+  "build": "Solstice.html",
+  "inventory": [
+    "W01.recover",
+    "W01.compare",
+    "W01.reconcile",
+    "W02.pin",
+    "W02.thaw-free-recheck",
+    "W03.zones",
+    "W03.materials",
+    "W03.visibility",
+    "W03.dependencies",
+    "W03.representation",
+    "W03.feature-registration",
+    "W04.camera",
+    "W04.roughness",
+    "W04.structural",
+    "W04.artwork",
+    "W04.corruption",
+    "W04.deterministic-bake",
+    "W05.typed-data",
+    "W05.ownership",
+    "W05.JS-native",
+    "W05.WASM",
+    "W05.GLSL",
+    "W05.backend-decision",
+    "W06.exact-artifacts",
+    "W06.floats",
+    "W06.geometry",
+    "W06.interaction",
+    "W06.images",
+    "W06.circuit-breaker",
+    "W07.encoded",
+    "W07.decode",
+    "W07.upload",
+    "W07.active",
+    "W07.dormant",
+    "W07.evict",
+    "W07.restore",
+    "W08.frustum",
+    "W08.bounds",
+    "W08.occlusion",
+    "W08.portal",
+    "W08.cells",
+    "W08.instances",
+    "W08.contributor-safety",
+    "W09.heading",
+    "W09.history",
+    "W09.adjacent",
+    "W09.guide",
+    "W09.transitions",
+    "W10.coverage",
+    "W10.priorities",
+    "W10.time",
+    "W10.memory",
+    "W10.shadow",
+    "W10.reflection",
+    "W11.meshopt",
+    "W11.indexing",
+    "W11.quantization",
+    "W11.KTX",
+    "W11.Basis",
+    "W11.GLB",
+    "W11.trims",
+    "W11.packed",
+    "W11.offline-modules",
+    "W11.bytes",
+    "W12.lineage",
+    "W12.artwork",
+    "W12.hierarchy",
+    "W12.artistic-locks",
+    "W13.macro",
+    "W13.meso",
+    "W13.micro",
+    "W13.optics",
+    "W13.multi-angle",
+    "W14.source",
+    "W14.attribution",
+    "W14.drape",
+    "W14.seams",
+    "W14.compression",
+    "W14.weave",
+    "W14.sheen",
+    "W14.sweep",
+    "W14.motion",
+    "W14.aliasing",
+    "W14.cost",
+    "W15.screen",
+    "W15.joints",
+    "W15.garden",
+    "W15.terrain",
+    "W15.parametric",
+    "W15.high-low",
+    "W16.native",
+    "W16.diffuse",
+    "W16.validity",
+    "W16.visibility",
+    "W16.adaptive",
+    "W16.hybrid",
+    "W16.leakage",
+    "W16.dynamic",
+    "W16.localized",
+    "W17.perspective",
+    "W17.clipping",
+    "W17.correction",
+    "W17.roughness",
+    "W17.resolution",
+    "W17.selective",
+    "W17.glass",
+    "W17.cost",
+    "W18.HDR",
+    "W18.MSAA",
+    "W18.color",
+    "W18.filtering",
+    "W18.movement",
+    "W18.camera",
+    "W19.progressive",
+    "W19.convergence",
+    "W19.shared-inputs",
+    "W19.independent-light",
+    "W19.classification",
+    "W20.sealed",
+    "W20.interior",
+    "W20.exterior",
+    "W20.oblique",
+    "W20.light",
+    "W20.motion",
+    "W20.independent-review",
+    "W21.startup",
+    "W21.pressure",
+    "W21.pacing",
+    "W21.thermal",
+    "W21.sustained",
+    "W21.CPU",
+    "W21.GPU",
+    "W21.720",
+    "W21.1080",
+    "W21.1440",
+    "W21.4K",
+    "W22.exterior",
+    "W22.interior",
+    "W22.kitchen",
+    "W22.bathroom",
+    "W22.vegetation",
+    "W22.ground",
+    "W22.walkthrough",
+    "W22.offline",
+    "W22.profile-controls",
+    "W23.interfaces",
+    "W23.registry",
+    "W23.limitations",
+    "W23.handoff",
+    "W23.reuse",
+    "W24.package",
+    "W24.restore",
+    "W24.edit",
+    "W24.reproduction",
+    "W24.instructions",
+    "W25.gallery",
+    "W25.receipt",
+    "W25.report",
+    "W25.review",
+    "W25.operator",
+    "G01.Spark",
+    "G01.SuperSplat",
+    "G01.Apple-silicon",
+    "G01.synthetic-multiview",
+    "G01.original",
+    "G01.reconstruction",
+    "G01.compression",
+    "G01.hybrid",
+    "G01.depth",
+    "G01.collision",
+    "G01.relight",
+    "G01.mirrors",
+    "G01.mesh-control",
+    "G01.independent",
+    "G01.motion",
+    "G01.cost",
+    "G01.decision",
+    "carry.convergence",
+    "carry.leaks",
+    "carry.glazing",
+    "carry.secondary-candidates",
+    "carry.Solace-revision",
+    "carry.daylight",
+    "carry.landscape",
+    "carry.rapid-15",
+    "carry.route-60",
+    "carry.acceptance"
+  ],
+  "pinned": {
+    "Solstice.html": "82cf3cf8f4b94f33207400ab1efcdaf9cef374172c1f17d687b84b984da029b6",
+    "Solstice-compact.html": "554607c22563e3a602bffeaa9c68ae7c878c1df7746275cbda9bc1b4791d45b6",
+    "RenderForge-Solstice.zip": "b3730efeb8461abf4abf4930683a30307aa25e067d5a949f678a2f5c6554027c",
+    "Solstice-modular.zip": "feb340b9e005253569b780bb3e4dced5f2009b6d1b923636511832d96c7b4226",
+    "Walk.mp4": "3f6a99ad761d6d8eef3451adaf3abced27dcf4090a6865469c07cab2376a0833",
+    "proof/restore.json": "29ae31181be419aa9df8e5a1113a38d22729dbe58d9d9e4a8b7b747d62ab2621",
+    "reference/holdout.lock": "6ccf694ccabfb47b0bff4bb986d2a3663112a4071525ba6880ff6369e27199f3",
+    "Review.html": "01c22b147677c326c876b8be3b35d004e894d3df01775b6ff09225fec75860bd",
+    "RESULTS.md": "2a03b17a9b68522a70e9c94be5105e3ee5a6a10dc8acb3d67131d003a390bfe0",
+    "proof/endurance.json": "456b0d7d2bfe52b21eb58cf0710e882e573b7b84bf307e6409df2df97568b218",
+    "proof/routes.json": "595475e01b9482cf588871717d367ee21392386f975b9abf5ed99d2efaa56e05"
+  },
+  "requirements": [
+    {
+      "RequirementId": "W01.recover",
+      "OriginalInstruction": "W01 Reconciliation / recover",
+      "AssignedResponsibility": "W01 Reconciliation",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "reconciliation.json",
+        "proof/baseline.sha",
+        "../V2/BLACKBOX.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W01.compare",
+      "OriginalInstruction": "W01 Reconciliation / compare",
+      "AssignedResponsibility": "W01 Reconciliation",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "reconciliation.json",
+        "proof/baseline.sha",
+        "../V2/BLACKBOX.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W01.reconcile",
+      "OriginalInstruction": "W01 Reconciliation / reconcile",
+      "AssignedResponsibility": "W01 Reconciliation",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "reconciliation.json",
+        "proof/baseline.sha",
+        "../V2/BLACKBOX.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W02.pin",
+      "OriginalInstruction": "W02 Preservation / pin",
+      "AssignedResponsibility": "W02 Preservation",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/baseline.sha",
+        "proof/immutable.sha",
+        "proof/preservation.log",
+        "proof/receipt-recheck.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W02.thaw-free-recheck",
+      "OriginalInstruction": "W02 Preservation / thaw-free-recheck",
+      "AssignedResponsibility": "W02 Preservation",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/baseline.sha",
+        "proof/immutable.sha",
+        "proof/preservation.log",
+        "proof/receipt-recheck.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W03.zones",
+      "OriginalInstruction": "W03 Spatial-IR / zones",
+      "AssignedResponsibility": "W03 Spatial-IR",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/ir.js",
+        "scenes/schema.json",
+        "scenes/solstice.json",
+        "generated/Solstice.json",
+        "proof/semantic/correspondence.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W03.materials",
+      "OriginalInstruction": "W03 Spatial-IR / materials",
+      "AssignedResponsibility": "W03 Spatial-IR",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/ir.js",
+        "scenes/schema.json",
+        "scenes/solstice.json",
+        "generated/Solstice.json",
+        "proof/semantic/correspondence.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W03.visibility",
+      "OriginalInstruction": "W03 Spatial-IR / visibility",
+      "AssignedResponsibility": "W03 Spatial-IR",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/ir.js",
+        "scenes/schema.json",
+        "scenes/solstice.json",
+        "generated/Solstice.json",
+        "proof/semantic/correspondence.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W03.dependencies",
+      "OriginalInstruction": "W03 Spatial-IR / dependencies",
+      "AssignedResponsibility": "W03 Spatial-IR",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/ir.js",
+        "scenes/schema.json",
+        "scenes/solstice.json",
+        "generated/Solstice.json",
+        "proof/semantic/correspondence.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W03.representation",
+      "OriginalInstruction": "W03 Spatial-IR / representation",
+      "AssignedResponsibility": "W03 Spatial-IR",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/ir.js",
+        "scenes/schema.json",
+        "scenes/solstice.json",
+        "generated/Solstice.json",
+        "proof/semantic/correspondence.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W03.feature-registration",
+      "OriginalInstruction": "W03 Spatial-IR / feature-registration",
+      "AssignedResponsibility": "W03 Spatial-IR",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/ir.js",
+        "scenes/schema.json",
+        "scenes/solstice.json",
+        "generated/Solstice.json",
+        "proof/semantic/correspondence.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W04.camera",
+      "OriginalInstruction": "W04 Compilation / camera",
+      "AssignedResponsibility": "W04 Compilation",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/cache.json",
+        "tests/isolate.sh",
+        "compile.js",
+        "proof/restore.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W04.roughness",
+      "OriginalInstruction": "W04 Compilation / roughness",
+      "AssignedResponsibility": "W04 Compilation",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/cache.json",
+        "tests/isolate.sh",
+        "compile.js",
+        "proof/restore.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W04.structural",
+      "OriginalInstruction": "W04 Compilation / structural",
+      "AssignedResponsibility": "W04 Compilation",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/cache.json",
+        "tests/isolate.sh",
+        "compile.js",
+        "proof/restore.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W04.artwork",
+      "OriginalInstruction": "W04 Compilation / artwork",
+      "AssignedResponsibility": "W04 Compilation",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "compile.js",
+        "materials/pack.py",
+        "proof/art-invalidation.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W04.corruption",
+      "OriginalInstruction": "W04 Compilation / corruption",
+      "AssignedResponsibility": "W04 Compilation",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/cache.json",
+        "tests/isolate.sh",
+        "compile.js",
+        "proof/restore.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W04.deterministic-bake",
+      "OriginalInstruction": "W04 Compilation / deterministic-bake",
+      "AssignedResponsibility": "W04 Compilation",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/cache.json",
+        "tests/isolate.sh",
+        "compile.js",
+        "proof/restore.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W05.typed-data",
+      "OriginalInstruction": "W05 Platform / typed-data",
+      "AssignedResponsibility": "W05 Platform",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/layout.js",
+        "core/native.js",
+        "proof/interop/backends.json",
+        "proof/mesh.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W05.ownership",
+      "OriginalInstruction": "W05 Platform / ownership",
+      "AssignedResponsibility": "W05 Platform",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/layout.js",
+        "core/native.js",
+        "proof/interop/backends.json",
+        "proof/mesh.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W05.JS-native",
+      "OriginalInstruction": "W05 Platform / JS-native",
+      "AssignedResponsibility": "W05 Platform",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/layout.js",
+        "core/native.js",
+        "proof/interop/backends.json",
+        "proof/mesh.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W05.WASM",
+      "OriginalInstruction": "W05 Platform / WASM",
+      "AssignedResponsibility": "W05 Platform",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/layout.js",
+        "core/native.js",
+        "proof/interop/backends.json",
+        "proof/mesh.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W05.GLSL",
+      "OriginalInstruction": "W05 Platform / GLSL",
+      "AssignedResponsibility": "W05 Platform",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/layout.js",
+        "core/native.js",
+        "proof/interop/backends.json",
+        "proof/mesh.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W05.backend-decision",
+      "OriginalInstruction": "W05 Platform / backend-decision",
+      "AssignedResponsibility": "W05 Platform",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/layout.js",
+        "core/native.js",
+        "proof/interop/backends.json",
+        "proof/mesh.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W06.exact-artifacts",
+      "OriginalInstruction": "W06 Differential / exact-artifacts",
+      "AssignedResponsibility": "W06 Differential",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/mesh.json",
+        "optics/slab.json",
+        "proof/latest-check.json",
+        "proof/latest/regression.json",
+        "proof/decisions.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W06.floats",
+      "OriginalInstruction": "W06 Differential / floats",
+      "AssignedResponsibility": "W06 Differential",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/mesh.json",
+        "optics/slab.json",
+        "proof/latest-check.json",
+        "proof/latest/regression.json",
+        "proof/decisions.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W06.geometry",
+      "OriginalInstruction": "W06 Differential / geometry",
+      "AssignedResponsibility": "W06 Differential",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/mesh.json",
+        "optics/slab.json",
+        "proof/latest-check.json",
+        "proof/latest/regression.json",
+        "proof/decisions.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W06.interaction",
+      "OriginalInstruction": "W06 Differential / interaction",
+      "AssignedResponsibility": "W06 Differential",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/mesh.json",
+        "optics/slab.json",
+        "proof/latest-check.json",
+        "proof/latest/regression.json",
+        "proof/decisions.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W06.images",
+      "OriginalInstruction": "W06 Differential / images",
+      "AssignedResponsibility": "W06 Differential",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/mesh.json",
+        "optics/slab.json",
+        "proof/latest-check.json",
+        "proof/latest/regression.json",
+        "proof/decisions.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W06.circuit-breaker",
+      "OriginalInstruction": "W06 Differential / circuit-breaker",
+      "AssignedResponsibility": "W06 Differential",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/mesh.json",
+        "optics/slab.json",
+        "proof/latest-check.json",
+        "proof/latest/regression.json",
+        "proof/decisions.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W07.encoded",
+      "OriginalInstruction": "W07 Residency / encoded",
+      "AssignedResponsibility": "W07 Residency",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/streams.js",
+        "core/residency.js",
+        "proof/resources.json",
+        "gaussian/proof/runtime.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W07.decode",
+      "OriginalInstruction": "W07 Residency / decode",
+      "AssignedResponsibility": "W07 Residency",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/streams.js",
+        "core/residency.js",
+        "proof/resources.json",
+        "gaussian/proof/runtime.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W07.upload",
+      "OriginalInstruction": "W07 Residency / upload",
+      "AssignedResponsibility": "W07 Residency",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/streams.js",
+        "core/residency.js",
+        "proof/resources.json",
+        "gaussian/proof/runtime.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W07.active",
+      "OriginalInstruction": "W07 Residency / active",
+      "AssignedResponsibility": "W07 Residency",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/streams.js",
+        "core/residency.js",
+        "proof/resources.json",
+        "gaussian/proof/runtime.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W07.dormant",
+      "OriginalInstruction": "W07 Residency / dormant",
+      "AssignedResponsibility": "W07 Residency",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/streams.js",
+        "core/residency.js",
+        "proof/resources.json",
+        "gaussian/proof/runtime.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W07.evict",
+      "OriginalInstruction": "W07 Residency / evict",
+      "AssignedResponsibility": "W07 Residency",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/streams.js",
+        "core/residency.js",
+        "proof/resources.json",
+        "gaussian/proof/runtime.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W07.restore",
+      "OriginalInstruction": "W07 Residency / restore",
+      "AssignedResponsibility": "W07 Residency",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/streams.js",
+        "core/residency.js",
+        "proof/resources.json",
+        "gaussian/proof/runtime.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W08.frustum",
+      "OriginalInstruction": "W08 Visibility / frustum",
+      "AssignedResponsibility": "W08 Visibility",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/residency.js",
+        "proof/resources.json",
+        "proof/always-resident.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W08.bounds",
+      "OriginalInstruction": "W08 Visibility / bounds",
+      "AssignedResponsibility": "W08 Visibility",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/residency.js",
+        "proof/resources.json",
+        "proof/always-resident.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W08.occlusion",
+      "OriginalInstruction": "W08 Visibility / occlusion",
+      "AssignedResponsibility": "W08 Visibility",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/residency.js",
+        "proof/resources.json",
+        "proof/always-resident.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W08.portal",
+      "OriginalInstruction": "W08 Visibility / portal",
+      "AssignedResponsibility": "W08 Visibility",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/resources.json",
+        "core/residency.js"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W08.cells",
+      "OriginalInstruction": "W08 Visibility / cells",
+      "AssignedResponsibility": "W08 Visibility",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/residency.js",
+        "proof/resources.json",
+        "proof/always-resident.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W08.instances",
+      "OriginalInstruction": "W08 Visibility / instances",
+      "AssignedResponsibility": "W08 Visibility",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/residency.js",
+        "proof/resources.json",
+        "proof/always-resident.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W08.contributor-safety",
+      "OriginalInstruction": "W08 Visibility / contributor-safety",
+      "AssignedResponsibility": "W08 Visibility",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/residency.js",
+        "proof/resources.json",
+        "proof/always-resident.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W09.heading",
+      "OriginalInstruction": "W09 Prediction / heading",
+      "AssignedResponsibility": "W09 Prediction",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "src/tour.js",
+        "core/residency.js",
+        "proof/resources.json",
+        "gaussian/proof/runtime.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W09.history",
+      "OriginalInstruction": "W09 Prediction / history",
+      "AssignedResponsibility": "W09 Prediction",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "src/tour.js",
+        "core/residency.js",
+        "proof/resources.json",
+        "gaussian/proof/runtime.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W09.adjacent",
+      "OriginalInstruction": "W09 Prediction / adjacent",
+      "AssignedResponsibility": "W09 Prediction",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "src/tour.js",
+        "core/residency.js",
+        "proof/resources.json",
+        "gaussian/proof/runtime.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W09.guide",
+      "OriginalInstruction": "W09 Prediction / guide",
+      "AssignedResponsibility": "W09 Prediction",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "src/tour.js",
+        "core/residency.js",
+        "proof/resources.json",
+        "gaussian/proof/runtime.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W09.transitions",
+      "OriginalInstruction": "W09 Prediction / transitions",
+      "AssignedResponsibility": "W09 Prediction",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Implemented",
+      "EvidencePath": [
+        "proof/resources.json",
+        "proof/edge.json"
+      ],
+      "OutstandingWork": "The forced canopy eviction and restore passed the image test. Synchronous decode can still miss a frame when the camera turns unexpectedly. No room texture streaming is qualified.",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W10.coverage",
+      "OriginalInstruction": "W10 Perceptual / coverage",
+      "AssignedResponsibility": "W10 Perceptual",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/residency.js",
+        "proof/resources.json",
+        "optics/differential.json",
+        "gaussian/proof/detail.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W10.priorities",
+      "OriginalInstruction": "W10 Perceptual / priorities",
+      "AssignedResponsibility": "W10 Perceptual",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/residency.js",
+        "proof/resources.json",
+        "optics/differential.json",
+        "gaussian/proof/detail.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W10.time",
+      "OriginalInstruction": "W10 Perceptual / time",
+      "AssignedResponsibility": "W10 Perceptual",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/residency.js",
+        "proof/resources.json",
+        "optics/differential.json",
+        "gaussian/proof/detail.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W10.memory",
+      "OriginalInstruction": "W10 Perceptual / memory",
+      "AssignedResponsibility": "W10 Perceptual",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/residency.js",
+        "proof/resources.json",
+        "optics/differential.json",
+        "gaussian/proof/detail.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W10.shadow",
+      "OriginalInstruction": "W10 Perceptual / shadow",
+      "AssignedResponsibility": "W10 Perceptual",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/residency.js",
+        "proof/resources.json",
+        "optics/differential.json",
+        "gaussian/proof/detail.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W10.reflection",
+      "OriginalInstruction": "W10 Perceptual / reflection",
+      "AssignedResponsibility": "W10 Perceptual",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/residency.js",
+        "proof/resources.json",
+        "optics/differential.json",
+        "gaussian/proof/detail.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W11.meshopt",
+      "OriginalInstruction": "W11 Compression / meshopt",
+      "AssignedResponsibility": "W11 Compression",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/mesh.json",
+        "proof/interop/report.json",
+        "proof/webp.json",
+        "proof/resources.json",
+        "proof/decisions.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W11.indexing",
+      "OriginalInstruction": "W11 Compression / indexing",
+      "AssignedResponsibility": "W11 Compression",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/mesh.json",
+        "proof/interop/report.json",
+        "proof/webp.json",
+        "proof/resources.json",
+        "proof/decisions.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W11.quantization",
+      "OriginalInstruction": "W11 Compression / quantization",
+      "AssignedResponsibility": "W11 Compression",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/packing.json",
+        "tests/trim.mjs",
+        "proof/mesh.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W11.KTX",
+      "OriginalInstruction": "W11 Compression / KTX",
+      "AssignedResponsibility": "W11 Compression",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/mesh.json",
+        "proof/interop/report.json",
+        "proof/webp.json",
+        "proof/resources.json",
+        "proof/decisions.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W11.Basis",
+      "OriginalInstruction": "W11 Compression / Basis",
+      "AssignedResponsibility": "W11 Compression",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/mesh.json",
+        "proof/interop/report.json",
+        "proof/webp.json",
+        "proof/resources.json",
+        "proof/decisions.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W11.GLB",
+      "OriginalInstruction": "W11 Compression / GLB",
+      "AssignedResponsibility": "W11 Compression",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/mesh.json",
+        "proof/interop/report.json",
+        "proof/webp.json",
+        "proof/resources.json",
+        "proof/decisions.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W11.trims",
+      "OriginalInstruction": "W11 Compression / trims",
+      "AssignedResponsibility": "W11 Compression",
+      "ImplementationStatus": "Audited",
+      "VerificationStatus": "Audited",
+      "EvidencePath": [
+        "proof/packing.json",
+        "tests/trim.mjs",
+        "proof/decisions.md",
+        "src/house.js"
+      ],
+      "OutstandingWork": "Quarter-sheet UV feasibility was measured. Production trim atlasing was withheld to avoid splitting faces and changing scale.",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W11.packed",
+      "OriginalInstruction": "W11 Compression / packed",
+      "AssignedResponsibility": "W11 Compression",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/mesh.json",
+        "proof/interop/report.json",
+        "proof/webp.json",
+        "proof/resources.json",
+        "proof/decisions.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W11.offline-modules",
+      "OriginalInstruction": "W11 Compression / offline-modules",
+      "AssignedResponsibility": "W11 Compression",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "modular/index.html",
+        "modular/garden.js",
+        "modular/house.js",
+        "modular/rooms.js",
+        "proof/resources.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W11.bytes",
+      "OriginalInstruction": "W11 Compression / bytes",
+      "AssignedResponsibility": "W11 Compression",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/sizing.json",
+        "proof/resources.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W12.lineage",
+      "OriginalInstruction": "W12 SurfaceInk / lineage",
+      "AssignedResponsibility": "W12 SurfaceInk",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "../Ascendant/surface/authority.md",
+        "art/rooms/refined.png",
+        "materials/look.js",
+        "textile/design.md",
+        "proof/semantic/correspondence.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W12.artwork",
+      "OriginalInstruction": "W12 SurfaceInk / artwork",
+      "AssignedResponsibility": "W12 SurfaceInk",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "../Ascendant/surface/authority.md",
+        "art/rooms/refined.png",
+        "materials/look.js",
+        "textile/design.md",
+        "proof/semantic/correspondence.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W12.hierarchy",
+      "OriginalInstruction": "W12 SurfaceInk / hierarchy",
+      "AssignedResponsibility": "W12 SurfaceInk",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "../Ascendant/surface/authority.md",
+        "art/rooms/refined.png",
+        "materials/look.js",
+        "textile/design.md",
+        "proof/semantic/correspondence.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W12.artistic-locks",
+      "OriginalInstruction": "W12 SurfaceInk / artistic-locks",
+      "AssignedResponsibility": "W12 SurfaceInk",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "../Ascendant/surface/authority.md",
+        "art/rooms/refined.png",
+        "materials/look.js",
+        "textile/design.md",
+        "proof/semantic/correspondence.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W13.macro",
+      "OriginalInstruction": "W13 Materials / macro",
+      "AssignedResponsibility": "W13 Materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "materials/look.js",
+        "src/materials.js",
+        "textile/calibration.json",
+        "textile/solstice/report.json",
+        "proof/independent.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W13.meso",
+      "OriginalInstruction": "W13 Materials / meso",
+      "AssignedResponsibility": "W13 Materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "materials/look.js",
+        "src/materials.js",
+        "textile/calibration.json",
+        "textile/solstice/report.json",
+        "proof/independent.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W13.micro",
+      "OriginalInstruction": "W13 Materials / micro",
+      "AssignedResponsibility": "W13 Materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "materials/look.js",
+        "src/materials.js",
+        "textile/calibration.json",
+        "textile/solstice/report.json",
+        "proof/independent.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W13.optics",
+      "OriginalInstruction": "W13 Materials / optics",
+      "AssignedResponsibility": "W13 Materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "materials/look.js",
+        "src/materials.js",
+        "textile/calibration.json",
+        "textile/solstice/report.json",
+        "proof/independent.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W13.multi-angle",
+      "OriginalInstruction": "W13 Materials / multi-angle",
+      "AssignedResponsibility": "W13 Materials",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "materials/look.js",
+        "src/materials.js",
+        "textile/calibration.json",
+        "textile/solstice/report.json",
+        "proof/independent.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W14.source",
+      "OriginalInstruction": "W14 Textiles / source",
+      "AssignedResponsibility": "W14 Textiles",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "textile/origin.json",
+        "textile/origin.mjs"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W14.attribution",
+      "OriginalInstruction": "W14 Textiles / attribution",
+      "AssignedResponsibility": "W14 Textiles",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Implemented",
+      "EvidencePath": [
+        "textile/origin.json",
+        "textile/README.md"
+      ],
+      "OutstandingWork": "The supplied photos show garden examples. The saved olive-linen capture is traced, but an exact match to the absent phone close-up is unconfirmed.",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W14.drape",
+      "OriginalInstruction": "W14 Textiles / drape",
+      "AssignedResponsibility": "W14 Textiles",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "textile/contact.json",
+        "textile/solstice/hem.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W14.seams",
+      "OriginalInstruction": "W14 Textiles / seams",
+      "AssignedResponsibility": "W14 Textiles",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "textile/origin.json",
+        "textile/contact.json",
+        "textile/solstice/report.json",
+        "textile/solstice/approach.mp4",
+        "textile/README.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W14.compression",
+      "OriginalInstruction": "W14 Textiles / compression",
+      "AssignedResponsibility": "W14 Textiles",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "textile/origin.json",
+        "textile/contact.json",
+        "textile/solstice/report.json",
+        "textile/solstice/approach.mp4",
+        "textile/README.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W14.weave",
+      "OriginalInstruction": "W14 Textiles / weave",
+      "AssignedResponsibility": "W14 Textiles",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "textile/origin.json",
+        "textile/contact.json",
+        "textile/solstice/report.json",
+        "textile/solstice/approach.mp4",
+        "textile/README.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W14.sheen",
+      "OriginalInstruction": "W14 Textiles / sheen",
+      "AssignedResponsibility": "W14 Textiles",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "textile/origin.json",
+        "textile/contact.json",
+        "textile/solstice/report.json",
+        "textile/solstice/approach.mp4",
+        "textile/README.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W14.sweep",
+      "OriginalInstruction": "W14 Textiles / sweep",
+      "AssignedResponsibility": "W14 Textiles",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "textile/origin.json",
+        "textile/contact.json",
+        "textile/solstice/report.json",
+        "textile/solstice/approach.mp4",
+        "textile/README.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W14.motion",
+      "OriginalInstruction": "W14 Textiles / motion",
+      "AssignedResponsibility": "W14 Textiles",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "textile/origin.json",
+        "textile/contact.json",
+        "textile/solstice/report.json",
+        "textile/solstice/approach.mp4",
+        "textile/README.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W14.aliasing",
+      "OriginalInstruction": "W14 Textiles / aliasing",
+      "AssignedResponsibility": "W14 Textiles",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Implemented",
+      "EvidencePath": [
+        "textile/solstice/report.json",
+        "textile/README.md"
+      ],
+      "OutstandingWork": "Linen improved at close range. Room-distance average temporal variation increased slightly.",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W14.cost",
+      "OriginalInstruction": "W14 Textiles / cost",
+      "AssignedResponsibility": "W14 Textiles",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "textile/origin.json",
+        "textile/contact.json",
+        "textile/solstice/report.json",
+        "textile/solstice/approach.mp4",
+        "textile/README.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W15.screen",
+      "OriginalInstruction": "W15 Construction / screen",
+      "AssignedResponsibility": "W15 Construction",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "src/house.js",
+        "src/rooms.js",
+        "src/garden.js",
+        "core/kit.js",
+        "proof/catalog.json",
+        "proof/levels.json",
+        "proof/latest/4K-detail.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W15.joints",
+      "OriginalInstruction": "W15 Construction / joints",
+      "AssignedResponsibility": "W15 Construction",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "src/house.js",
+        "src/rooms.js",
+        "src/garden.js",
+        "core/kit.js",
+        "proof/catalog.json",
+        "proof/levels.json",
+        "proof/latest/4K-detail.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W15.garden",
+      "OriginalInstruction": "W15 Construction / garden",
+      "AssignedResponsibility": "W15 Construction",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "src/house.js",
+        "src/rooms.js",
+        "src/garden.js",
+        "core/kit.js",
+        "proof/catalog.json",
+        "proof/levels.json",
+        "proof/latest/4K-detail.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W15.terrain",
+      "OriginalInstruction": "W15 Construction / terrain",
+      "AssignedResponsibility": "W15 Construction",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "src/house.js",
+        "src/rooms.js",
+        "src/garden.js",
+        "core/kit.js",
+        "proof/catalog.json",
+        "proof/levels.json",
+        "proof/latest/4K-detail.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W15.parametric",
+      "OriginalInstruction": "W15 Construction / parametric",
+      "AssignedResponsibility": "W15 Construction",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "src/house.js",
+        "src/rooms.js",
+        "src/garden.js",
+        "core/kit.js",
+        "proof/catalog.json",
+        "proof/levels.json",
+        "proof/latest/4K-detail.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W15.high-low",
+      "OriginalInstruction": "W15 Construction / high-low",
+      "AssignedResponsibility": "W15 Construction",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "src/house.js",
+        "src/rooms.js",
+        "src/garden.js",
+        "core/kit.js",
+        "proof/catalog.json",
+        "proof/levels.json",
+        "proof/latest/4K-detail.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W16.native",
+      "OriginalInstruction": "W16 Illumination / native",
+      "AssignedResponsibility": "W16 Illumination",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "bake.cpp",
+        "optics/slab.json",
+        "optics/transport.json",
+        "core/probes.js",
+        "reference/holdout-results.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W16.diffuse",
+      "OriginalInstruction": "W16 Illumination / diffuse",
+      "AssignedResponsibility": "W16 Illumination",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "bake.cpp",
+        "optics/slab.json",
+        "optics/transport.json",
+        "core/probes.js",
+        "reference/holdout-results.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W16.validity",
+      "OriginalInstruction": "W16 Illumination / validity",
+      "AssignedResponsibility": "W16 Illumination",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "bake.cpp",
+        "optics/slab.json",
+        "optics/transport.json",
+        "core/probes.js",
+        "reference/holdout-results.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W16.visibility",
+      "OriginalInstruction": "W16 Illumination / visibility",
+      "AssignedResponsibility": "W16 Illumination",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "bake.cpp",
+        "optics/slab.json",
+        "optics/transport.json",
+        "core/probes.js",
+        "reference/holdout-results.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W16.adaptive",
+      "OriginalInstruction": "W16 Illumination / adaptive",
+      "AssignedResponsibility": "W16 Illumination",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "bake.cpp",
+        "optics/slab.json",
+        "optics/transport.json",
+        "core/probes.js",
+        "reference/holdout-results.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W16.hybrid",
+      "OriginalInstruction": "W16 Illumination / hybrid",
+      "AssignedResponsibility": "W16 Illumination",
+      "ImplementationStatus": "Audited",
+      "VerificationStatus": "Audited",
+      "EvidencePath": [
+        "bake.cpp",
+        "optics/slab.json",
+        "optics/transport.json",
+        "core/probes.js",
+        "reference/holdout-results.json"
+      ],
+      "OutstandingWork": "Screened the lightmap alternative. A new atlas and dual door-state baking were deferred. Current output uses the probe volume and contact filtering.",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W16.leakage",
+      "OriginalInstruction": "W16 Illumination / leakage",
+      "AssignedResponsibility": "W16 Illumination",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "bake.cpp",
+        "optics/slab.json",
+        "optics/transport.json",
+        "core/probes.js",
+        "reference/holdout-results.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W16.dynamic",
+      "OriginalInstruction": "W16 Illumination / dynamic",
+      "AssignedResponsibility": "W16 Illumination",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Implemented",
+      "EvidencePath": [
+        "bake.cpp",
+        "optics/slab.json",
+        "optics/transport.json",
+        "core/probes.js",
+        "reference/holdout-results.json"
+      ],
+      "OutstandingWork": "Two door states were exercised. Fully dynamic indirect lighting remains outside the qualified model.",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W16.localized",
+      "OriginalInstruction": "W16 Illumination / localized",
+      "AssignedResponsibility": "W16 Illumination",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "bake.cpp",
+        "optics/slab.json",
+        "optics/transport.json",
+        "core/probes.js",
+        "reference/holdout-results.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W17.perspective",
+      "OriginalInstruction": "W17 Reflections / perspective",
+      "AssignedResponsibility": "W17 Reflections",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/pane.js",
+        "core/optics.js",
+        "optics/geometry.json",
+        "optics/differential.json",
+        "optics/Solstice-shower.png",
+        "proof/edge.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W17.clipping",
+      "OriginalInstruction": "W17 Reflections / clipping",
+      "AssignedResponsibility": "W17 Reflections",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/pane.js",
+        "core/optics.js",
+        "optics/geometry.json",
+        "optics/differential.json",
+        "optics/Solstice-shower.png",
+        "proof/edge.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W17.correction",
+      "OriginalInstruction": "W17 Reflections / correction",
+      "AssignedResponsibility": "W17 Reflections",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/pane.js",
+        "core/optics.js",
+        "optics/geometry.json",
+        "optics/differential.json",
+        "optics/Solstice-shower.png",
+        "proof/edge.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W17.roughness",
+      "OriginalInstruction": "W17 Reflections / roughness",
+      "AssignedResponsibility": "W17 Reflections",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/pane.js",
+        "core/optics.js",
+        "optics/geometry.json",
+        "optics/differential.json",
+        "optics/Solstice-shower.png",
+        "proof/edge.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W17.resolution",
+      "OriginalInstruction": "W17 Reflections / resolution",
+      "AssignedResponsibility": "W17 Reflections",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/pane.js",
+        "core/optics.js",
+        "optics/geometry.json",
+        "optics/differential.json",
+        "optics/Solstice-shower.png",
+        "proof/edge.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W17.selective",
+      "OriginalInstruction": "W17 Reflections / selective",
+      "AssignedResponsibility": "W17 Reflections",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/pane.js",
+        "core/optics.js",
+        "optics/geometry.json",
+        "optics/differential.json",
+        "optics/Solstice-shower.png",
+        "proof/edge.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W17.glass",
+      "OriginalInstruction": "W17 Reflections / glass",
+      "AssignedResponsibility": "W17 Reflections",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/pane.js",
+        "core/optics.js",
+        "optics/geometry.json",
+        "optics/differential.json",
+        "optics/Solstice-shower.png",
+        "proof/edge.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W17.cost",
+      "OriginalInstruction": "W17 Reflections / cost",
+      "AssignedResponsibility": "W17 Reflections",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "core/pane.js",
+        "core/optics.js",
+        "optics/geometry.json",
+        "optics/differential.json",
+        "optics/Solstice-shower.png",
+        "proof/edge.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W18.HDR",
+      "OriginalInstruction": "W18 Imaging / HDR",
+      "AssignedResponsibility": "W18 Imaging",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "hdr.js",
+        "proof/latest/benchmark.json",
+        "proof/edge.json",
+        "reference/flight.json",
+        "proof/profile-motion.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W18.MSAA",
+      "OriginalInstruction": "W18 Imaging / MSAA",
+      "AssignedResponsibility": "W18 Imaging",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "hdr.js",
+        "proof/latest/benchmark.json",
+        "proof/edge.json",
+        "reference/flight.json",
+        "proof/profile-motion.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W18.color",
+      "OriginalInstruction": "W18 Imaging / color",
+      "AssignedResponsibility": "W18 Imaging",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "hdr.js",
+        "proof/latest/benchmark.json",
+        "proof/edge.json",
+        "reference/flight.json",
+        "proof/profile-motion.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W18.filtering",
+      "OriginalInstruction": "W18 Imaging / filtering",
+      "AssignedResponsibility": "W18 Imaging",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "hdr.js",
+        "proof/latest/benchmark.json",
+        "proof/edge.json",
+        "reference/flight.json",
+        "proof/profile-motion.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W18.movement",
+      "OriginalInstruction": "W18 Imaging / movement",
+      "AssignedResponsibility": "W18 Imaging",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "hdr.js",
+        "proof/latest/benchmark.json",
+        "proof/edge.json",
+        "reference/flight.json",
+        "proof/profile-motion.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W18.camera",
+      "OriginalInstruction": "W18 Imaging / camera",
+      "AssignedResponsibility": "W18 Imaging",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "hdr.js",
+        "proof/latest/benchmark.json",
+        "proof/edge.json",
+        "reference/flight.json",
+        "proof/profile-motion.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W19.progressive",
+      "OriginalInstruction": "W19 Reference / progressive",
+      "AssignedResponsibility": "W19 Reference",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "reference/suite.json",
+        "proof/development-first.json",
+        "reference/trace.py",
+        "reference/development-results.json",
+        "reference/holdout-results.json",
+        "proof/independent.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W19.convergence",
+      "OriginalInstruction": "W19 Reference / convergence",
+      "AssignedResponsibility": "W19 Reference",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Implemented",
+      "EvidencePath": [
+        "reference/suite.json",
+        "proof/development-first.json",
+        "reference/trace.py",
+        "reference/development-results.json",
+        "reference/holdout-results.json",
+        "proof/independent.md"
+      ],
+      "OutstandingWork": "The two-step fine convergence criterion was not reached in the two 8192-sample detail crops.",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W19.shared-inputs",
+      "OriginalInstruction": "W19 Reference / shared-inputs",
+      "AssignedResponsibility": "W19 Reference",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "reference/suite.json",
+        "proof/development-first.json",
+        "reference/trace.py",
+        "reference/development-results.json",
+        "reference/holdout-results.json",
+        "proof/independent.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W19.independent-light",
+      "OriginalInstruction": "W19 Reference / independent-light",
+      "AssignedResponsibility": "W19 Reference",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "reference/suite.json",
+        "proof/development-first.json",
+        "reference/trace.py",
+        "reference/development-results.json",
+        "reference/holdout-results.json",
+        "proof/independent.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W19.classification",
+      "OriginalInstruction": "W19 Reference / classification",
+      "AssignedResponsibility": "W19 Reference",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "reference/suite.json",
+        "proof/development-first.json",
+        "reference/trace.py",
+        "reference/development-results.json",
+        "reference/holdout-results.json",
+        "proof/independent.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W20.sealed",
+      "OriginalInstruction": "W20 Holdout / sealed",
+      "AssignedResponsibility": "W20 Holdout",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "reference/holdout.lock",
+        "reference/holdout.sha",
+        "reference/flight.json",
+        "reference/holdout-results.json",
+        "proof/latest/regression.json",
+        "proof/independent.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W20.interior",
+      "OriginalInstruction": "W20 Holdout / interior",
+      "AssignedResponsibility": "W20 Holdout",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "reference/holdout.lock",
+        "reference/holdout.sha",
+        "reference/flight.json",
+        "reference/holdout-results.json",
+        "proof/latest/regression.json",
+        "proof/independent.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W20.exterior",
+      "OriginalInstruction": "W20 Holdout / exterior",
+      "AssignedResponsibility": "W20 Holdout",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "reference/holdout.lock",
+        "reference/holdout.sha",
+        "reference/flight.json",
+        "reference/holdout-results.json",
+        "proof/latest/regression.json",
+        "proof/independent.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W20.oblique",
+      "OriginalInstruction": "W20 Holdout / oblique",
+      "AssignedResponsibility": "W20 Holdout",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "reference/holdout.lock",
+        "reference/holdout.sha",
+        "reference/flight.json",
+        "reference/holdout-results.json",
+        "proof/latest/regression.json",
+        "proof/independent.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W20.light",
+      "OriginalInstruction": "W20 Holdout / light",
+      "AssignedResponsibility": "W20 Holdout",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "reference/holdout.lock",
+        "reference/holdout.sha",
+        "reference/flight.json",
+        "reference/holdout-results.json",
+        "proof/latest/regression.json",
+        "proof/independent.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W20.motion",
+      "OriginalInstruction": "W20 Holdout / motion",
+      "AssignedResponsibility": "W20 Holdout",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "reference/holdout.lock",
+        "reference/holdout.sha",
+        "reference/flight.json",
+        "reference/holdout-results.json",
+        "proof/latest/regression.json",
+        "proof/independent.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W20.independent-review",
+      "OriginalInstruction": "W20 Holdout / independent-review",
+      "AssignedResponsibility": "W20 Holdout",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "reference/holdout.lock",
+        "reference/holdout.sha",
+        "reference/flight.json",
+        "reference/holdout-results.json",
+        "proof/latest/regression.json",
+        "proof/independent.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W21.startup",
+      "OriginalInstruction": "W21 Hardware / startup",
+      "AssignedResponsibility": "W21 Hardware",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/latest/benchmark.json",
+        "proof/routes.json",
+        "proof/endurance.json",
+        "proof/sizing.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W21.pressure",
+      "OriginalInstruction": "W21 Hardware / pressure",
+      "AssignedResponsibility": "W21 Hardware",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/latest/benchmark.json",
+        "proof/routes.json",
+        "proof/endurance.json",
+        "proof/sizing.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W21.pacing",
+      "OriginalInstruction": "W21 Hardware / pacing",
+      "AssignedResponsibility": "W21 Hardware",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/latest/benchmark.json",
+        "proof/routes.json",
+        "proof/endurance.json",
+        "proof/sizing.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W21.thermal",
+      "OriginalInstruction": "W21 Hardware / thermal",
+      "AssignedResponsibility": "W21 Hardware",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/latest/benchmark.json",
+        "proof/routes.json",
+        "proof/endurance.json",
+        "proof/sizing.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W21.sustained",
+      "OriginalInstruction": "W21 Hardware / sustained",
+      "AssignedResponsibility": "W21 Hardware",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/latest/benchmark.json",
+        "proof/routes.json",
+        "proof/endurance.json",
+        "proof/sizing.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W21.CPU",
+      "OriginalInstruction": "W21 Hardware / CPU",
+      "AssignedResponsibility": "W21 Hardware",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/latest/benchmark.json",
+        "proof/routes.json",
+        "proof/endurance.json",
+        "proof/sizing.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W21.GPU",
+      "OriginalInstruction": "W21 Hardware / GPU",
+      "AssignedResponsibility": "W21 Hardware",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/latest/benchmark.json",
+        "proof/routes.json",
+        "proof/endurance.json",
+        "proof/sizing.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W21.720",
+      "OriginalInstruction": "W21 Hardware / 720",
+      "AssignedResponsibility": "W21 Hardware",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/latest/benchmark.json",
+        "proof/routes.json",
+        "proof/endurance.json",
+        "proof/sizing.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W21.1080",
+      "OriginalInstruction": "W21 Hardware / 1080",
+      "AssignedResponsibility": "W21 Hardware",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Implemented",
+      "EvidencePath": [
+        "proof/latest/benchmark.json",
+        "proof/routes.json",
+        "proof/endurance.json",
+        "proof/sizing.json"
+      ],
+      "OutstandingWork": "Both measured 1080p runs are below the preferred 60 FPS. The sustained route does not establish a continuous 30 FPS floor.",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W21.1440",
+      "OriginalInstruction": "W21 Hardware / 1440",
+      "AssignedResponsibility": "W21 Hardware",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/latest/benchmark.json",
+        "proof/routes.json",
+        "proof/endurance.json",
+        "proof/sizing.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W21.4K",
+      "OriginalInstruction": "W21 Hardware / 4K",
+      "AssignedResponsibility": "W21 Hardware",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/latest/4K-street.jpg",
+        "proof/latest/4K-living.jpg",
+        "proof/latest/4K-bath.jpg",
+        "proof/latest/4K-bedroom.jpg",
+        "proof/latest/4K-detail.jpg",
+        "proof/latest/benchmark.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W22.exterior",
+      "OriginalInstruction": "W22 Integration / exterior",
+      "AssignedResponsibility": "W22 Integration",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/latest-check.json",
+        "proof/Solstice-smoke.json",
+        "proof/Solstice-compact-smoke.json",
+        "proof/film.json",
+        "proof/profile-motion.json",
+        "proof/latest/benchmark.json",
+        "Walk.mp4",
+        "Solstice.html"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W22.interior",
+      "OriginalInstruction": "W22 Integration / interior",
+      "AssignedResponsibility": "W22 Integration",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/latest-check.json",
+        "proof/Solstice-smoke.json",
+        "proof/Solstice-compact-smoke.json",
+        "proof/film.json",
+        "proof/profile-motion.json",
+        "proof/latest/benchmark.json",
+        "Walk.mp4",
+        "Solstice.html"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W22.kitchen",
+      "OriginalInstruction": "W22 Integration / kitchen",
+      "AssignedResponsibility": "W22 Integration",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/latest-check.json",
+        "proof/Solstice-smoke.json",
+        "proof/Solstice-compact-smoke.json",
+        "proof/film.json",
+        "proof/profile-motion.json",
+        "proof/latest/benchmark.json",
+        "Walk.mp4",
+        "Solstice.html"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W22.bathroom",
+      "OriginalInstruction": "W22 Integration / bathroom",
+      "AssignedResponsibility": "W22 Integration",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/latest-check.json",
+        "proof/Solstice-smoke.json",
+        "proof/Solstice-compact-smoke.json",
+        "proof/film.json",
+        "proof/profile-motion.json",
+        "proof/latest/benchmark.json",
+        "Walk.mp4",
+        "Solstice.html"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W22.vegetation",
+      "OriginalInstruction": "W22 Integration / vegetation",
+      "AssignedResponsibility": "W22 Integration",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/latest-check.json",
+        "proof/Solstice-smoke.json",
+        "proof/Solstice-compact-smoke.json",
+        "proof/film.json",
+        "proof/profile-motion.json",
+        "proof/latest/benchmark.json",
+        "Walk.mp4",
+        "Solstice.html"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W22.ground",
+      "OriginalInstruction": "W22 Integration / ground",
+      "AssignedResponsibility": "W22 Integration",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/latest-check.json",
+        "proof/Solstice-smoke.json",
+        "proof/Solstice-compact-smoke.json",
+        "proof/film.json",
+        "proof/profile-motion.json",
+        "proof/latest/benchmark.json",
+        "Walk.mp4",
+        "Solstice.html"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W22.walkthrough",
+      "OriginalInstruction": "W22 Integration / walkthrough",
+      "AssignedResponsibility": "W22 Integration",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/latest-check.json",
+        "proof/Solstice-smoke.json",
+        "proof/Solstice-compact-smoke.json",
+        "proof/film.json",
+        "proof/profile-motion.json",
+        "proof/latest/benchmark.json",
+        "Walk.mp4",
+        "Solstice.html"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W22.offline",
+      "OriginalInstruction": "W22 Integration / offline",
+      "AssignedResponsibility": "W22 Integration",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/latest-check.json",
+        "proof/Solstice-smoke.json",
+        "proof/Solstice-compact-smoke.json",
+        "proof/film.json",
+        "proof/profile-motion.json",
+        "proof/latest/benchmark.json",
+        "Walk.mp4",
+        "Solstice.html"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W22.profile-controls",
+      "OriginalInstruction": "W22 Integration / profile-controls",
+      "AssignedResponsibility": "W22 Integration",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/latest-check.json",
+        "proof/Solstice-smoke.json",
+        "proof/Solstice-compact-smoke.json",
+        "proof/film.json",
+        "proof/profile-motion.json",
+        "proof/latest/benchmark.json",
+        "Walk.mp4",
+        "Solstice.html"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W23.interfaces",
+      "OriginalInstruction": "W23 Capabilities / interfaces",
+      "AssignedResponsibility": "W23 Capabilities",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/transfer.json",
+        "../../../03_Registries/capabilities.json",
+        "../../CapabilityForge/EI/registry.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W23.registry",
+      "OriginalInstruction": "W23 Capabilities / registry",
+      "AssignedResponsibility": "W23 Capabilities",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/transfer.json",
+        "../../../03_Registries/capabilities.json",
+        "../../CapabilityForge/EI/registry.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W23.limitations",
+      "OriginalInstruction": "W23 Capabilities / limitations",
+      "AssignedResponsibility": "W23 Capabilities",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/transfer.json",
+        "../../../03_Registries/capabilities.json",
+        "../../CapabilityForge/EI/registry.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W23.handoff",
+      "OriginalInstruction": "W23 Capabilities / handoff",
+      "AssignedResponsibility": "W23 Capabilities",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/transfer.json",
+        "../../../03_Registries/capabilities.json",
+        "../../CapabilityForge/EI/registry.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W23.reuse",
+      "OriginalInstruction": "W23 Capabilities / reuse",
+      "AssignedResponsibility": "W23 Capabilities",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/transfer.json",
+        "../../../03_Registries/capabilities.json",
+        "../../CapabilityForge/EI/registry.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W24.package",
+      "OriginalInstruction": "W24 Rehydration / package",
+      "AssignedResponsibility": "W24 Rehydration",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/restore.json",
+        "RenderForge-Solstice.zip",
+        "README.md",
+        "skill/SKILL.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W24.restore",
+      "OriginalInstruction": "W24 Rehydration / restore",
+      "AssignedResponsibility": "W24 Rehydration",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/restore.json",
+        "RenderForge-Solstice.zip",
+        "README.md",
+        "skill/SKILL.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W24.edit",
+      "OriginalInstruction": "W24 Rehydration / edit",
+      "AssignedResponsibility": "W24 Rehydration",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/restore.json",
+        "RenderForge-Solstice.zip",
+        "README.md",
+        "skill/SKILL.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W24.reproduction",
+      "OriginalInstruction": "W24 Rehydration / reproduction",
+      "AssignedResponsibility": "W24 Rehydration",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/restore.json",
+        "RenderForge-Solstice.zip",
+        "README.md",
+        "skill/SKILL.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W24.instructions",
+      "OriginalInstruction": "W24 Rehydration / instructions",
+      "AssignedResponsibility": "W24 Rehydration",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/restore.json",
+        "RenderForge-Solstice.zip",
+        "README.md",
+        "skill/SKILL.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W25.gallery",
+      "OriginalInstruction": "W25 Acceptance / gallery",
+      "AssignedResponsibility": "W25 Acceptance",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "Review.html",
+        "RESULTS.md",
+        "proof/independent.md",
+        "proof/viewer.json",
+        "proof/validation.json",
+        "receipt11.py"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W25.receipt",
+      "OriginalInstruction": "W25 Acceptance / receipt",
+      "AssignedResponsibility": "W25 Acceptance",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "Review.html",
+        "RESULTS.md",
+        "proof/independent.md",
+        "proof/viewer.json",
+        "proof/validation.json",
+        "receipt11.py"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W25.report",
+      "OriginalInstruction": "W25 Acceptance / report",
+      "AssignedResponsibility": "W25 Acceptance",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "Review.html",
+        "RESULTS.md",
+        "proof/independent.md",
+        "proof/viewer.json",
+        "proof/validation.json",
+        "receipt11.py"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W25.review",
+      "OriginalInstruction": "W25 Acceptance / review",
+      "AssignedResponsibility": "W25 Acceptance",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "Review.html",
+        "RESULTS.md",
+        "proof/independent.md",
+        "proof/viewer.json",
+        "proof/validation.json",
+        "receipt11.py"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "W25.operator",
+      "OriginalInstruction": "W25 Acceptance / operator",
+      "AssignedResponsibility": "W25 Acceptance",
+      "ImplementationStatus": "PendingArtisticAcceptance",
+      "VerificationStatus": "PendingArtisticAcceptance",
+      "EvidencePath": [
+        "Review.html",
+        "proof/independent.md"
+      ],
+      "OutstandingWork": "John retains final artistic acceptance.",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "G01.Spark",
+      "OriginalInstruction": "G01 Gaussian / Spark",
+      "AssignedResponsibility": "G01 Gaussian",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "gaussian/spark.md",
+        "gaussian/proof/spark.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "G01.SuperSplat",
+      "OriginalInstruction": "G01 Gaussian / SuperSplat",
+      "AssignedResponsibility": "G01 Gaussian",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "gaussian/proof/exchange.json",
+        "gaussian/interchange.mjs",
+        "proof/decisions.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "G01.Apple-silicon",
+      "OriginalInstruction": "G01 Gaussian / Apple-silicon",
+      "AssignedResponsibility": "G01 Gaussian",
+      "ImplementationStatus": "Audited",
+      "VerificationStatus": "Audited",
+      "EvidencePath": [
+        "proof/decisions.md",
+        "proof/toolchain.log"
+      ],
+      "OutstandingWork": "Local learned training remains unqualified. No Metal compiler on this host. RGB-D fusion operates on CPU.",
+      "BlockerWhereApplicable": "Local learned training remains unqualified. No Metal compiler on this host. RGB-D fusion operates on CPU."
+    },
+    {
+      "RequirementId": "G01.synthetic-multiview",
+      "OriginalInstruction": "G01 Gaussian / synthetic-multiview",
+      "AssignedResponsibility": "G01 Gaussian",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "gaussian/README.md",
+        "gaussian/proof/runtime.json",
+        "gaussian/proof/capture.json",
+        "gaussian/proof/comparison.json",
+        "gaussian/proof/exchange.json",
+        "gaussian/proof/spark.json",
+        "proof/decisions.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "G01.original",
+      "OriginalInstruction": "G01 Gaussian / original",
+      "AssignedResponsibility": "G01 Gaussian",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "gaussian/README.md",
+        "gaussian/proof/runtime.json",
+        "gaussian/proof/capture.json",
+        "gaussian/proof/comparison.json",
+        "gaussian/proof/exchange.json",
+        "gaussian/proof/spark.json",
+        "proof/decisions.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "G01.reconstruction",
+      "OriginalInstruction": "G01 Gaussian / reconstruction",
+      "AssignedResponsibility": "G01 Gaussian",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "gaussian/README.md",
+        "gaussian/proof/runtime.json",
+        "gaussian/proof/capture.json",
+        "gaussian/proof/comparison.json",
+        "gaussian/proof/exchange.json",
+        "gaussian/proof/spark.json",
+        "proof/decisions.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "G01.compression",
+      "OriginalInstruction": "G01 Gaussian / compression",
+      "AssignedResponsibility": "G01 Gaussian",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "gaussian/README.md",
+        "gaussian/proof/runtime.json",
+        "gaussian/proof/capture.json",
+        "gaussian/proof/comparison.json",
+        "gaussian/proof/exchange.json",
+        "gaussian/proof/spark.json",
+        "proof/decisions.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "G01.hybrid",
+      "OriginalInstruction": "G01 Gaussian / hybrid",
+      "AssignedResponsibility": "G01 Gaussian",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "gaussian/README.md",
+        "gaussian/proof/runtime.json",
+        "gaussian/proof/capture.json",
+        "gaussian/proof/comparison.json",
+        "gaussian/proof/exchange.json",
+        "gaussian/proof/spark.json",
+        "proof/decisions.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "G01.depth",
+      "OriginalInstruction": "G01 Gaussian / depth",
+      "AssignedResponsibility": "G01 Gaussian",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "gaussian/README.md",
+        "gaussian/proof/runtime.json",
+        "gaussian/proof/capture.json",
+        "gaussian/proof/comparison.json",
+        "gaussian/proof/exchange.json",
+        "gaussian/proof/spark.json",
+        "proof/decisions.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "G01.collision",
+      "OriginalInstruction": "G01 Gaussian / collision",
+      "AssignedResponsibility": "G01 Gaussian",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "gaussian/README.md",
+        "gaussian/proof/runtime.json",
+        "gaussian/proof/capture.json",
+        "gaussian/proof/comparison.json",
+        "gaussian/proof/exchange.json",
+        "gaussian/proof/spark.json",
+        "proof/decisions.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "G01.relight",
+      "OriginalInstruction": "G01 Gaussian / relight",
+      "AssignedResponsibility": "G01 Gaussian",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "gaussian/README.md",
+        "gaussian/proof/runtime.json",
+        "gaussian/proof/capture.json",
+        "gaussian/proof/comparison.json",
+        "gaussian/proof/exchange.json",
+        "gaussian/proof/spark.json",
+        "proof/decisions.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "G01.mirrors",
+      "OriginalInstruction": "G01 Gaussian / mirrors",
+      "AssignedResponsibility": "G01 Gaussian",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "gaussian/README.md",
+        "gaussian/proof/runtime.json",
+        "gaussian/proof/capture.json",
+        "gaussian/proof/comparison.json",
+        "gaussian/proof/exchange.json",
+        "gaussian/proof/spark.json",
+        "proof/decisions.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "G01.mesh-control",
+      "OriginalInstruction": "G01 Gaussian / mesh-control",
+      "AssignedResponsibility": "G01 Gaussian",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "gaussian/README.md",
+        "gaussian/proof/runtime.json",
+        "gaussian/proof/capture.json",
+        "gaussian/proof/comparison.json",
+        "gaussian/proof/exchange.json",
+        "gaussian/proof/spark.json",
+        "proof/decisions.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "G01.independent",
+      "OriginalInstruction": "G01 Gaussian / independent",
+      "AssignedResponsibility": "G01 Gaussian",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "gaussian/proof/comparison.json",
+        "reference/development-results.json",
+        "reference/blind-D-path.png",
+        "proof/independent.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "G01.motion",
+      "OriginalInstruction": "G01 Gaussian / motion",
+      "AssignedResponsibility": "G01 Gaussian",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "gaussian/README.md",
+        "gaussian/proof/runtime.json",
+        "gaussian/proof/capture.json",
+        "gaussian/proof/comparison.json",
+        "gaussian/proof/exchange.json",
+        "gaussian/proof/spark.json",
+        "proof/decisions.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "G01.cost",
+      "OriginalInstruction": "G01 Gaussian / cost",
+      "AssignedResponsibility": "G01 Gaussian",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "gaussian/README.md",
+        "gaussian/proof/runtime.json",
+        "gaussian/proof/capture.json",
+        "gaussian/proof/comparison.json",
+        "gaussian/proof/exchange.json",
+        "gaussian/proof/spark.json",
+        "proof/decisions.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "G01.decision",
+      "OriginalInstruction": "G01 Gaussian / decision",
+      "AssignedResponsibility": "G01 Gaussian",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "gaussian/README.md",
+        "gaussian/proof/runtime.json",
+        "gaussian/proof/capture.json",
+        "gaussian/proof/comparison.json",
+        "gaussian/proof/exchange.json",
+        "gaussian/proof/spark.json",
+        "proof/decisions.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "carry.convergence",
+      "OriginalInstruction": "Coarse convergence passed for the three blind views. Native pixel noise still exceeds the threshold. Restrict interpretation to stable scales.",
+      "AssignedResponsibility": "W19 Reference",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Implemented",
+      "EvidencePath": [
+        "reference/suite.json",
+        "proof/development-first.json",
+        "reference/trace.py",
+        "reference/development-results.json",
+        "reference/holdout-results.json",
+        "proof/independent.md"
+      ],
+      "OutstandingWork": "Native-pixel seed differences remain above the locked threshold. Treat the 49-sample views as broad comparisons only.",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "carry.leaks",
+      "OriginalInstruction": "Opaque partition constraints were tested. Thin surfaces, doors and unmodeled occlusion still need wider validation.",
+      "AssignedResponsibility": "W16 Illumination",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Implemented",
+      "EvidencePath": [
+        "bake.cpp",
+        "optics/slab.json",
+        "optics/transport.json",
+        "core/probes.js",
+        "reference/holdout-results.json"
+      ],
+      "OutstandingWork": "Opaque fixture checks passed. Three invalid probes per state remain without a same-room replacement.",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "carry.glazing",
+      "OriginalInstruction": "Thin-pane transmission and box projection remain approximations. Reference glass and reflected brightness differ.",
+      "AssignedResponsibility": "W17 Reflections",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Implemented",
+      "EvidencePath": [
+        "core/pane.js",
+        "core/optics.js",
+        "optics/geometry.json",
+        "optics/differential.json",
+        "optics/Solstice-shower.png",
+        "proof/edge.json"
+      ],
+      "OutstandingWork": "Thin transmission, static environmental captures and nonrecursive panel reflections remain approximate.",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "carry.secondary-candidates",
+      "OriginalInstruction": "MaterialX, OpenUSD, OpenImageIO and xatlas screened only. No adoption or runtime qualification.",
+      "AssignedResponsibility": "W11 Compression",
+      "ImplementationStatus": "Audited",
+      "VerificationStatus": "Audited",
+      "EvidencePath": [
+        "proof/mesh.json",
+        "proof/interop/report.json",
+        "proof/webp.json",
+        "proof/resources.json",
+        "proof/decisions.md"
+      ],
+      "OutstandingWork": "MaterialX, OpenUSD, OpenImageIO and xatlas remain screened only. No adoption or production qualification.",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "carry.Solace-revision",
+      "OriginalInstruction": "Screen openings show UV stretch at native 4K. Retain tested release and require a fresh evaluation on any geometry edits.",
+      "AssignedResponsibility": "W15 Construction",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "src/house.js",
+        "src/rooms.js",
+        "src/garden.js",
+        "core/kit.js",
+        "proof/catalog.json",
+        "proof/levels.json",
+        "proof/latest/4K-detail.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "carry.daylight",
+      "OriginalInstruction": "Reference comparisons still show opposite entry and bathroom biases. No lighting parity claim.",
+      "AssignedResponsibility": "W16 Illumination",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Implemented",
+      "EvidencePath": [
+        "bake.cpp",
+        "optics/slab.json",
+        "optics/transport.json",
+        "core/probes.js",
+        "reference/holdout-results.json"
+      ],
+      "OutstandingWork": "The blind vanity still shows the largest linear error. Reserve a new validation set before further tuning.",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "carry.landscape",
+      "OriginalInstruction": "Fine grasses still look stiff. Inspect planting silhouettes at close range.",
+      "AssignedResponsibility": "W15 Construction",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Implemented",
+      "EvidencePath": [
+        "src/house.js",
+        "src/rooms.js",
+        "src/garden.js",
+        "core/kit.js",
+        "proof/catalog.json",
+        "proof/levels.json",
+        "proof/latest/4K-detail.jpg"
+      ],
+      "OutstandingWork": "Hybrid edge softness remains visible against the skyline. Close vegetation is still partly regular.",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "carry.rapid-15",
+      "OriginalInstruction": "27.41 FPS at 1080p below 30 FPS requirement on this interval.",
+      "AssignedResponsibility": "W21 Hardware",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/latest/benchmark.json",
+        "proof/routes.json",
+        "proof/endurance.json",
+        "proof/sizing.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "carry.route-60",
+      "OriginalInstruction": "29.89 FPS at 1080p below 30 FPS requirement on this interval.",
+      "AssignedResponsibility": "W21 Hardware",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/latest/benchmark.json",
+        "proof/routes.json",
+        "proof/endurance.json",
+        "proof/sizing.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "carry.acceptance",
+      "OriginalInstruction": "Awaiting operator visual decision on Continuity.",
+      "AssignedResponsibility": "W25 Acceptance",
+      "ImplementationStatus": "PendingArtisticAcceptance",
+      "VerificationStatus": "PendingArtisticAcceptance",
+      "EvidencePath": [
+        "Review.html",
+        "RESULTS.md",
+        "proof/independent.md",
+        "proof/viewer.json",
+        "proof/validation.json",
+        "receipt11.py"
+      ],
+      "OutstandingWork": "Continuity remains preserved and separately awaiting its operator decision.",
+      "BlockerWhereApplicable": ""
+    }
+  ]
+}

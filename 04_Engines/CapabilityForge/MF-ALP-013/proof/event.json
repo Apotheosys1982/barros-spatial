@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-20T20:33:04.773317+00:00",
+  "work_order_id": "MF-ALP-013",
+  "operation": "ALPINE Supernova dual athlete and competitive racing update",
+  "method": "Independent art review, Tripo H3.5, Blender assembly, board registration, fixed-step tests, desktop and live Chrome verification",
+  "input_references": [
+    "04_Engines/CapabilityForge/MF-ALP-013/art/Turnaround.png",
+    "04_Engines/CapabilityForge/MF-ALP-013/art/Equipment.png",
+    "04_Engines/CapabilityForge/MF-ALP-013/authority.lock.json"
+  ],
+  "artifacts": [
+    "09_Verification/receipts/MF-ALP-013.json",
+    "04_Engines/CapabilityForge/MF-ALP-013/BLACKBOX.json",
+    "04_Engines/CapabilityForge/MF-ALP-013/README.md",
+    "04_Engines/CapabilityForge/MF-ALP-013/Consistency.md",
+    "04_Engines/CapabilityForge/MF-ALP-013/Performance.md",
+    "04_Engines/CapabilityForge/MF-ALP-013/assets/SupernovaFemale001.blend",
+    "04_Engines/CapabilityForge/MF-ALP-013/assets/SupernovaFemale001.glb",
+    "04_Engines/CapabilityForge/MF-ALP-013/web/index.html",
+    "04_Engines/CapabilityForge/MF-ALP-013/proof/live.json",
+    "04_Engines/CapabilityForge/MF-ALP-013/proof/Race.json",
+    "04_Engines/CapabilityForge/MF-ALP-013/proof/ALPINE-Versus.mp4",
+    "04_Engines/CapabilityForge/MF-ALP-013/proof/ALPINE-Flips.mp4"
+  ],
+  "observed_results": [
+    "24 race combinations and 12 standalone flip controls tested",
+    "300 frames each of boot registration in runtime and exported animation",
+    "Two-minute three-rider replay 59.93 FPS",
+    "Published 6b283a389ebf63b38e65e06d"
+  ],
+  "errors": [
+    "Initial toe overhang and trouser intersection",
+    "UV seam split and simulated opponent using a posed skeleton as rest",
+    "Original desktop app had Finder metadata on its wrapper"
+  ],
+  "corrective_actions": [
+    "Registered soles and fitted highbacks",
+    "Welded seam positions and bound both clones before preview",
+    "Preserved the original bundle and signed a clean staged copy"
+  ],
+  "next_authorized_action": "Retain published build and pending operator artistic review. No automatic credit spend.",
+  "execution_environment": "macOS Apple Silicon 8 GiB, BlenderForge, Three, headless Chrome, 960 by 720 benchmark",
+  "verification_status": "passed"
+}

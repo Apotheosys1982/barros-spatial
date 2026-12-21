@@ -1,0 +1,132 @@
+{
+  "bench": {
+    "base/cat": {
+      "fps": 60.00400026668443,
+      "median": 16.69999999999709,
+      "p95": 16.700000000004366,
+      "cpuMedian": 0.800000011920929,
+      "calls": 122,
+      "bytes": 1525424
+    },
+    "base/house": {
+      "fps": 60.00200006666893,
+      "median": 16.700000000000728,
+      "p95": 16.700000000000728,
+      "cpuMedian": 3.0,
+      "calls": 156,
+      "bytes": 275704
+    },
+    "base/quilt": {
+      "fps": 60.00200006666886,
+      "median": 16.69999999999891,
+      "p95": 16.799999999999272,
+      "cpuMedian": 2.100000023841858,
+      "calls": 12,
+      "bytes": 3268840
+    },
+    "base/sofa": {
+      "fps": 59.99999999999999,
+      "median": 16.69999999999709,
+      "p95": 16.700000000004366,
+      "cpuMedian": 2.300000011920929,
+      "calls": 28,
+      "bytes": 387216
+    },
+    "empty": {
+      "fps": 60.00400026668456,
+      "median": 16.69999999999709,
+      "p95": 16.700000000004366,
+      "cpuMedian": 1.800000011920929,
+      "calls": 0,
+      "bytes": 0
+    },
+    "packed/house": {
+      "fps": 60.00400026668446,
+      "median": 16.69999999999709,
+      "p95": 16.700000000000728,
+      "cpuMedian": 2.100000023841858,
+      "calls": 20,
+      "bytes": 194408
+    },
+    "packed/sofa": {
+      "fps": 59.99999999999999,
+      "median": 16.69999999999709,
+      "p95": 16.700000000004366,
+      "cpuMedian": 2.0,
+      "calls": 8,
+      "bytes": 379264
+    },
+    "trial/cat": {
+      "fps": 60.00200006666889,
+      "median": 16.69999999999709,
+      "p95": 16.700000000004366,
+      "cpuMedian": 2.300000011920929,
+      "calls": 6,
+      "bytes": 2237084
+    },
+    "trial/house": {
+      "fps": 59.99999999999999,
+      "median": 16.700000000000728,
+      "p95": 16.700000000000728,
+      "cpuMedian": 2.100000023841858,
+      "calls": 20,
+      "bytes": 190732
+    },
+    "trial/quilt": {
+      "fps": 60.00400026668439,
+      "median": 16.69999999999709,
+      "p95": 16.700000000000728,
+      "cpuMedian": 2.099999964237213,
+      "calls": 12,
+      "bytes": 3257272
+    },
+    "trial/sculta": {
+      "fps": 60.00400026668443,
+      "median": 16.69999999999709,
+      "p95": 16.700000000004366,
+      "cpuMedian": 2.1500000059604645,
+      "calls": 28,
+      "bytes": 73496
+    },
+    "trial/sofa": {
+      "fps": 60.00400026668443,
+      "median": 16.69999999999709,
+      "p95": 16.700000000004366,
+      "cpuMedian": 2.0,
+      "calls": 8,
+      "bytes": 86516
+    }
+  },
+  "replay": {
+    "sofa": {
+      "sameBytes": false,
+      "maxDelta": {
+        "TEXCOORD_0": 1.7881393432617188e-07
+      },
+      "textureFiles": 0,
+      "matchedImageHashes": true
+    },
+    "cat": {
+      "sameBytes": true,
+      "textureFiles": 0,
+      "matchedImageHashes": true,
+      "maxJointDeltaM": 4.063546158738741e-07,
+      "maxBoundsDeltaM": 1.5308575351813403e-07
+    },
+    "quilt": {
+      "sameBytes": true,
+      "textureFiles": 3,
+      "matchedImageHashes": true
+    },
+    "house": {
+      "sameBytes": true,
+      "textureFiles": 10,
+      "matchedImageHashes": true
+    },
+    "sculta": {
+      "sameBytes": true
+    }
+  },
+  "agentCredits": null,
+  "authorTimeSaved": null
+}

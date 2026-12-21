@@ -1,0 +1,4462 @@
+{
+  "fork": [
+    {
+      "x": -5,
+      "lane": -1,
+      "clearance": 5.3500309047369585,
+      "boosts": 0,
+      "seconds": 6.083333333333333
+    },
+    {
+      "x": 7,
+      "lane": 1,
+      "clearance": 3.6199999999999997,
+      "boosts": 2,
+      "seconds": 5.833333333333333
+    }
+  ],
+  "crossings": [
+    {
+      "pace": "cruise",
+      "athlete": "female",
+      "x": -10,
+      "lip": 1120,
+      "air": true,
+      "deep": 24.678653244368952
+    },
+    {
+      "pace": "cruise",
+      "athlete": "female",
+      "x": -10,
+      "lip": 1528,
+      "air": true,
+      "deep": 24.043376911184875
+    },
+    {
+      "pace": "cruise",
+      "athlete": "female",
+      "x": -10,
+      "lip": 2205,
+      "air": false,
+      "deep": 0
+    },
+    {
+      "pace": "cruise",
+      "athlete": "female",
+      "x": 0,
+      "lip": 1120,
+      "air": true,
+      "deep": 24.99992261648032
+    },
+    {
+      "pace": "cruise",
+      "athlete": "female",
+      "x": 0,
+      "lip": 1528,
+      "air": true,
+      "deep": 23.357303872201925
+    },
+    {
+      "pace": "cruise",
+      "athlete": "female",
+      "x": 0,
+      "lip": 2205,
+      "air": true,
+      "deep": 24.99983244360193
+    },
+    {
+      "pace": "cruise",
+      "athlete": "female",
+      "x": 8,
+      "lip": 1120,
+      "air": true,
+      "deep": 24.739736800054217
+    },
+    {
+      "pace": "cruise",
+      "athlete": "female",
+      "x": 8,
+      "lip": 1528,
+      "air": true,
+      "deep": 24.89226957520843
+    },
+    {
+      "pace": "cruise",
+      "athlete": "female",
+      "x": 8,
+      "lip": 2205,
+      "air": true,
+      "deep": 24.999987982152078
+    },
+    {
+      "pace": "cruise",
+      "athlete": "male",
+      "x": -10,
+      "lip": 1120,
+      "air": true,
+      "deep": 24.678653244368952
+    },
+    {
+      "pace": "cruise",
+      "athlete": "male",
+      "x": -10,
+      "lip": 1528,
+      "air": true,
+      "deep": 24.043376911184875
+    },
+    {
+      "pace": "cruise",
+      "athlete": "male",
+      "x": -10,
+      "lip": 2205,
+      "air": false,
+      "deep": 0
+    },
+    {
+      "pace": "cruise",
+      "athlete": "male",
+      "x": 0,
+      "lip": 1120,
+      "air": true,
+      "deep": 24.99992261648032
+    },
+    {
+      "pace": "cruise",
+      "athlete": "male",
+      "x": 0,
+      "lip": 1528,
+      "air": true,
+      "deep": 23.357303872201925
+    },
+    {
+      "pace": "cruise",
+      "athlete": "male",
+      "x": 0,
+      "lip": 2205,
+      "air": true,
+      "deep": 24.99983244360193
+    },
+    {
+      "pace": "cruise",
+      "athlete": "male",
+      "x": 8,
+      "lip": 1120,
+      "air": true,
+      "deep": 24.739736800054217
+    },
+    {
+      "pace": "cruise",
+      "athlete": "male",
+      "x": 8,
+      "lip": 1528,
+      "air": true,
+      "deep": 24.89226957520843
+    },
+    {
+      "pace": "cruise",
+      "athlete": "male",
+      "x": 8,
+      "lip": 2205,
+      "air": true,
+      "deep": 24.999987982152078
+    },
+    {
+      "pace": "sport",
+      "athlete": "female",
+      "x": -10,
+      "lip": 1120,
+      "air": true,
+      "deep": 24.67159940951184
+    },
+    {
+      "pace": "sport",
+      "athlete": "female",
+      "x": -10,
+      "lip": 1528,
+      "air": true,
+      "deep": 24.01433915159051
+    },
+    {
+      "pace": "sport",
+      "athlete": "female",
+      "x": -10,
+      "lip": 2205,
+      "air": false,
+      "deep": 0
+    },
+    {
+      "pace": "sport",
+      "athlete": "female",
+      "x": 0,
+      "lip": 1120,
+      "air": true,
+      "deep": 24.999999378849232
+    },
+    {
+      "pace": "sport",
+      "athlete": "female",
+      "x": 0,
+      "lip": 1528,
+      "air": true,
+      "deep": 23.354652417756185
+    },
+    {
+      "pace": "sport",
+      "athlete": "female",
+      "x": 0,
+      "lip": 2205,
+      "air": true,
+      "deep": 24.99996962785679
+    },
+    {
+      "pace": "sport",
+      "athlete": "female",
+      "x": 8,
+      "lip": 1120,
+      "air": true,
+      "deep": 24.74517365713145
+    },
+    {
+      "pace": "sport",
+      "athlete": "female",
+      "x": 8,
+      "lip": 1528,
+      "air": true,
+      "deep": 24.897092549786272
+    },
+    {
+      "pace": "sport",
+      "athlete": "female",
+      "x": 8,
+      "lip": 2205,
+      "air": true,
+      "deep": 24.99998922755191
+    },
+    {
+      "pace": "sport",
+      "athlete": "male",
+      "x": -10,
+      "lip": 1120,
+      "air": true,
+      "deep": 24.67159940951184
+    },
+    {
+      "pace": "sport",
+      "athlete": "male",
+      "x": -10,
+      "lip": 1528,
+      "air": true,
+      "deep": 24.01433915159051
+    },
+    {
+      "pace": "sport",
+      "athlete": "male",
+      "x": -10,
+      "lip": 2205,
+      "air": false,
+      "deep": 0
+    },
+    {
+      "pace": "sport",
+      "athlete": "male",
+      "x": 0,
+      "lip": 1120,
+      "air": true,
+      "deep": 24.999999378849232
+    },
+    {
+      "pace": "sport",
+      "athlete": "male",
+      "x": 0,
+      "lip": 1528,
+      "air": true,
+      "deep": 23.354652417756185
+    },
+    {
+      "pace": "sport",
+      "athlete": "male",
+      "x": 0,
+      "lip": 2205,
+      "air": true,
+      "deep": 24.99996962785679
+    },
+    {
+      "pace": "sport",
+      "athlete": "male",
+      "x": 8,
+      "lip": 1120,
+      "air": true,
+      "deep": 24.74517365713145
+    },
+    {
+      "pace": "sport",
+      "athlete": "male",
+      "x": 8,
+      "lip": 1528,
+      "air": true,
+      "deep": 24.897092549786272
+    },
+    {
+      "pace": "sport",
+      "athlete": "male",
+      "x": 8,
+      "lip": 2205,
+      "air": true,
+      "deep": 24.99998922755191
+    },
+    {
+      "pace": "expert",
+      "athlete": "female",
+      "x": -10,
+      "lip": 1120,
+      "air": true,
+      "deep": 24.639406077765564
+    },
+    {
+      "pace": "expert",
+      "athlete": "female",
+      "x": -10,
+      "lip": 1528,
+      "air": true,
+      "deep": 23.996802418478254
+    },
+    {
+      "pace": "expert",
+      "athlete": "female",
+      "x": -10,
+      "lip": 2205,
+      "air": false,
+      "deep": 0
+    },
+    {
+      "pace": "expert",
+      "athlete": "female",
+      "x": 0,
+      "lip": 1120,
+      "air": true,
+      "deep": 24.99917958289751
+    },
+    {
+      "pace": "expert",
+      "athlete": "female",
+      "x": 0,
+      "lip": 1528,
+      "air": true,
+      "deep": 23.33345519582514
+    },
+    {
+      "pace": "expert",
+      "athlete": "female",
+      "x": 0,
+      "lip": 2205,
+      "air": true,
+      "deep": 24.999998976009238
+    },
+    {
+      "pace": "expert",
+      "athlete": "female",
+      "x": 8,
+      "lip": 1120,
+      "air": true,
+      "deep": 24.754198350192848
+    },
+    {
+      "pace": "expert",
+      "athlete": "female",
+      "x": 8,
+      "lip": 1528,
+      "air": true,
+      "deep": 24.886834049121134
+    },
+    {
+      "pace": "expert",
+      "athlete": "female",
+      "x": 8,
+      "lip": 2205,
+      "air": true,
+      "deep": 24.99994875484121
+    },
+    {
+      "pace": "expert",
+      "athlete": "male",
+      "x": -10,
+      "lip": 1120,
+      "air": true,
+      "deep": 24.639406077765564
+    },
+    {
+      "pace": "expert",
+      "athlete": "male",
+      "x": -10,
+      "lip": 1528,
+      "air": true,
+      "deep": 23.996802418478254
+    },
+    {
+      "pace": "expert",
+      "athlete": "male",
+      "x": -10,
+      "lip": 2205,
+      "air": false,
+      "deep": 0
+    },
+    {
+      "pace": "expert",
+      "athlete": "male",
+      "x": 0,
+      "lip": 1120,
+      "air": true,
+      "deep": 24.99917958289751
+    },
+    {
+      "pace": "expert",
+      "athlete": "male",
+      "x": 0,
+      "lip": 1528,
+      "air": true,
+      "deep": 23.33345519582514
+    },
+    {
+      "pace": "expert",
+      "athlete": "male",
+      "x": 0,
+      "lip": 2205,
+      "air": true,
+      "deep": 24.999998976009238
+    },
+    {
+      "pace": "expert",
+      "athlete": "male",
+      "x": 8,
+      "lip": 1120,
+      "air": true,
+      "deep": 24.754198350192848
+    },
+    {
+      "pace": "expert",
+      "athlete": "male",
+      "x": 8,
+      "lip": 1528,
+      "air": true,
+      "deep": 24.886834049121134
+    },
+    {
+      "pace": "expert",
+      "athlete": "male",
+      "x": 8,
+      "lip": 2205,
+      "air": true,
+      "deep": 24.99994875484121
+    }
+  ],
+  "cliff": [
+    {
+      "pace": "cruise",
+      "athlete": "female",
+      "x": -10,
+      "v": 7,
+      "jump": 0,
+      "at": 3700.0190273222966,
+      "land": {
+        "s": 3847.677360655704,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "female",
+      "x": -10,
+      "v": 7,
+      "jump": 6,
+      "at": 3700.0190273222966,
+      "land": {
+        "s": 3857.827360655709,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "female",
+      "x": -10,
+      "v": 7,
+      "jump": 32,
+      "at": 3700.0190273222966,
+      "land": {
+        "s": 3847.677360655704,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "female",
+      "x": -10,
+      "v": 7,
+      "jump": 85,
+      "at": 3700.0509831595723,
+      "land": {
+        "s": 3847.7093164929797,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "female",
+      "x": -10,
+      "v": 23,
+      "jump": 0,
+      "at": 3700.08875289238,
+      "land": {
+        "s": 3847.7470862257874,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "female",
+      "x": -10,
+      "v": 23,
+      "jump": 6,
+      "at": 3700.08875289238,
+      "land": {
+        "s": 3857.8970862257925,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "female",
+      "x": -10,
+      "v": 23,
+      "jump": 32,
+      "at": 3700.08875289238,
+      "land": {
+        "s": 3847.7470862257874,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "female",
+      "x": -10,
+      "v": 23,
+      "jump": 85,
+      "at": 3700.1231960243967,
+      "land": {
+        "s": 3847.781529357804,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "female",
+      "x": -10,
+      "v": 48,
+      "jump": 0,
+      "at": 3700.2260477800387,
+      "land": {
+        "s": 3899.0635191407537,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "female",
+      "x": -10,
+      "v": 48,
+      "jump": 6,
+      "at": 3700.2260477800387,
+      "land": {
+        "s": 3912.7315613619485,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "female",
+      "x": -10,
+      "v": 48,
+      "jump": 32,
+      "at": 3700.2260477800387,
+      "land": {
+        "s": 3899.0635191407537,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "female",
+      "x": -10,
+      "v": 48,
+      "jump": 85,
+      "at": 3700.1918005940047,
+      "land": {
+        "s": 3904.0916537379694,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "female",
+      "x": 0,
+      "v": 7,
+      "jump": 0,
+      "at": 3700.1437873640257,
+      "land": {
+        "s": 3847.802120697433,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "female",
+      "x": 0,
+      "v": 7,
+      "jump": 6,
+      "at": 3700.1437873640257,
+      "land": {
+        "s": 3857.952120697438,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "female",
+      "x": 0,
+      "v": 7,
+      "jump": 32,
+      "at": 3700.1437873640257,
+      "land": {
+        "s": 3847.802120697433,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "female",
+      "x": 0,
+      "v": 7,
+      "jump": 85,
+      "at": 3700.163434515982,
+      "land": {
+        "s": 3847.8217678493893,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "female",
+      "x": 0,
+      "v": 23,
+      "jump": 0,
+      "at": 3700.0273997656705,
+      "land": {
+        "s": 3847.685733099078,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "female",
+      "x": 0,
+      "v": 23,
+      "jump": 6,
+      "at": 3700.0273997656705,
+      "land": {
+        "s": 3857.835733099083,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "female",
+      "x": 0,
+      "v": 23,
+      "jump": 32,
+      "at": 3700.0273997656705,
+      "land": {
+        "s": 3847.685733099078,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "female",
+      "x": 0,
+      "v": 23,
+      "jump": 85,
+      "at": 3700.175822923707,
+      "land": {
+        "s": 3847.8341562571145,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "female",
+      "x": 0,
+      "v": 48,
+      "jump": 0,
+      "at": 3700.3633066680636,
+      "land": {
+        "s": 3924.396640001471,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "female",
+      "x": 0,
+      "v": 48,
+      "jump": 6,
+      "at": 3700.3633066680636,
+      "land": {
+        "s": 3939.796640001476,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "female",
+      "x": 0,
+      "v": 48,
+      "jump": 32,
+      "at": 3700.3633066680636,
+      "land": {
+        "s": 3924.396640001471,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "female",
+      "x": 0,
+      "v": 48,
+      "jump": 85,
+      "at": 3700.267377114634,
+      "land": {
+        "s": 3924.3007104480416,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "female",
+      "x": 8,
+      "v": 7,
+      "jump": 0,
+      "at": 3700.023957859456,
+      "land": {
+        "s": 3847.6822911928634,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "female",
+      "x": 8,
+      "v": 7,
+      "jump": 6,
+      "at": 3700.023957859456,
+      "land": {
+        "s": 3857.8322911928685,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "female",
+      "x": 8,
+      "v": 7,
+      "jump": 32,
+      "at": 3700.023957859456,
+      "land": {
+        "s": 3847.6822911928634,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "female",
+      "x": 8,
+      "v": 7,
+      "jump": 85,
+      "at": 3700.0981457614125,
+      "land": {
+        "s": 3847.75647909482,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "female",
+      "x": 8,
+      "v": 23,
+      "jump": 0,
+      "at": 3700.0695120898813,
+      "land": {
+        "s": 3847.7278454232887,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "female",
+      "x": 8,
+      "v": 23,
+      "jump": 6,
+      "at": 3700.0695120898813,
+      "land": {
+        "s": 3857.877845423294,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "female",
+      "x": 8,
+      "v": 23,
+      "jump": 32,
+      "at": 3700.0695120898813,
+      "land": {
+        "s": 3847.7278454232887,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "female",
+      "x": 8,
+      "v": 23,
+      "jump": 85,
+      "at": 3700.116909155488,
+      "land": {
+        "s": 3847.7752424888954,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "female",
+      "x": 8,
+      "v": 48,
+      "jump": 0,
+      "at": 3700.288258405254,
+      "land": {
+        "s": 3899.3084851243657,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "female",
+      "x": 8,
+      "v": 48,
+      "jump": 6,
+      "at": 3700.288258405254,
+      "land": {
+        "s": 3912.9890899070215,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "female",
+      "x": 8,
+      "v": 48,
+      "jump": 32,
+      "at": 3700.288258405254,
+      "land": {
+        "s": 3899.3084851243657,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "female",
+      "x": 8,
+      "v": 48,
+      "jump": 85,
+      "at": 3700.23461930742,
+      "land": {
+        "s": 3904.2949279487743,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "male",
+      "x": -10,
+      "v": 7,
+      "jump": 0,
+      "at": 3700.0190273222966,
+      "land": {
+        "s": 3847.677360655704,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "male",
+      "x": -10,
+      "v": 7,
+      "jump": 6,
+      "at": 3700.0190273222966,
+      "land": {
+        "s": 3857.827360655709,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "male",
+      "x": -10,
+      "v": 7,
+      "jump": 32,
+      "at": 3700.0190273222966,
+      "land": {
+        "s": 3847.677360655704,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "male",
+      "x": -10,
+      "v": 7,
+      "jump": 85,
+      "at": 3700.0509831595723,
+      "land": {
+        "s": 3847.7093164929797,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "male",
+      "x": -10,
+      "v": 23,
+      "jump": 0,
+      "at": 3700.08875289238,
+      "land": {
+        "s": 3847.7470862257874,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "male",
+      "x": -10,
+      "v": 23,
+      "jump": 6,
+      "at": 3700.08875289238,
+      "land": {
+        "s": 3857.8970862257925,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "male",
+      "x": -10,
+      "v": 23,
+      "jump": 32,
+      "at": 3700.08875289238,
+      "land": {
+        "s": 3847.7470862257874,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "male",
+      "x": -10,
+      "v": 23,
+      "jump": 85,
+      "at": 3700.1231960243967,
+      "land": {
+        "s": 3847.781529357804,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "male",
+      "x": -10,
+      "v": 48,
+      "jump": 0,
+      "at": 3700.2260477800387,
+      "land": {
+        "s": 3899.0635191407537,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "male",
+      "x": -10,
+      "v": 48,
+      "jump": 6,
+      "at": 3700.2260477800387,
+      "land": {
+        "s": 3912.7315613619485,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "male",
+      "x": -10,
+      "v": 48,
+      "jump": 32,
+      "at": 3700.2260477800387,
+      "land": {
+        "s": 3899.0635191407537,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "male",
+      "x": -10,
+      "v": 48,
+      "jump": 85,
+      "at": 3700.1918005940047,
+      "land": {
+        "s": 3904.0916537379694,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "male",
+      "x": 0,
+      "v": 7,
+      "jump": 0,
+      "at": 3700.1437873640257,
+      "land": {
+        "s": 3847.802120697433,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "male",
+      "x": 0,
+      "v": 7,
+      "jump": 6,
+      "at": 3700.1437873640257,
+      "land": {
+        "s": 3857.952120697438,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "male",
+      "x": 0,
+      "v": 7,
+      "jump": 32,
+      "at": 3700.1437873640257,
+      "land": {
+        "s": 3847.802120697433,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "male",
+      "x": 0,
+      "v": 7,
+      "jump": 85,
+      "at": 3700.163434515982,
+      "land": {
+        "s": 3847.8217678493893,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "male",
+      "x": 0,
+      "v": 23,
+      "jump": 0,
+      "at": 3700.0273997656705,
+      "land": {
+        "s": 3847.685733099078,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "male",
+      "x": 0,
+      "v": 23,
+      "jump": 6,
+      "at": 3700.0273997656705,
+      "land": {
+        "s": 3857.835733099083,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "male",
+      "x": 0,
+      "v": 23,
+      "jump": 32,
+      "at": 3700.0273997656705,
+      "land": {
+        "s": 3847.685733099078,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "male",
+      "x": 0,
+      "v": 23,
+      "jump": 85,
+      "at": 3700.175822923707,
+      "land": {
+        "s": 3847.8341562571145,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "male",
+      "x": 0,
+      "v": 48,
+      "jump": 0,
+      "at": 3700.3633066680636,
+      "land": {
+        "s": 3924.396640001471,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "male",
+      "x": 0,
+      "v": 48,
+      "jump": 6,
+      "at": 3700.3633066680636,
+      "land": {
+        "s": 3939.796640001476,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "male",
+      "x": 0,
+      "v": 48,
+      "jump": 32,
+      "at": 3700.3633066680636,
+      "land": {
+        "s": 3924.396640001471,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "male",
+      "x": 0,
+      "v": 48,
+      "jump": 85,
+      "at": 3700.267377114634,
+      "land": {
+        "s": 3924.3007104480416,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "male",
+      "x": 8,
+      "v": 7,
+      "jump": 0,
+      "at": 3700.023957859456,
+      "land": {
+        "s": 3847.6822911928634,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "male",
+      "x": 8,
+      "v": 7,
+      "jump": 6,
+      "at": 3700.023957859456,
+      "land": {
+        "s": 3857.8322911928685,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "male",
+      "x": 8,
+      "v": 7,
+      "jump": 32,
+      "at": 3700.023957859456,
+      "land": {
+        "s": 3847.6822911928634,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "male",
+      "x": 8,
+      "v": 7,
+      "jump": 85,
+      "at": 3700.0981457614125,
+      "land": {
+        "s": 3847.75647909482,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "male",
+      "x": 8,
+      "v": 23,
+      "jump": 0,
+      "at": 3700.0695120898813,
+      "land": {
+        "s": 3847.7278454232887,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "male",
+      "x": 8,
+      "v": 23,
+      "jump": 6,
+      "at": 3700.0695120898813,
+      "land": {
+        "s": 3857.877845423294,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "male",
+      "x": 8,
+      "v": 23,
+      "jump": 32,
+      "at": 3700.0695120898813,
+      "land": {
+        "s": 3847.7278454232887,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "male",
+      "x": 8,
+      "v": 23,
+      "jump": 85,
+      "at": 3700.116909155488,
+      "land": {
+        "s": 3847.7752424888954,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "male",
+      "x": 8,
+      "v": 48,
+      "jump": 0,
+      "at": 3700.288258405254,
+      "land": {
+        "s": 3899.3084851243657,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "male",
+      "x": 8,
+      "v": 48,
+      "jump": 6,
+      "at": 3700.288258405254,
+      "land": {
+        "s": 3912.9890899070215,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "male",
+      "x": 8,
+      "v": 48,
+      "jump": 32,
+      "at": 3700.288258405254,
+      "land": {
+        "s": 3899.3084851243657,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "cruise",
+      "athlete": "male",
+      "x": 8,
+      "v": 48,
+      "jump": 85,
+      "at": 3700.23461930742,
+      "land": {
+        "s": 3904.2949279487743,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "female",
+      "x": -10,
+      "v": 7,
+      "jump": 0,
+      "at": 3700.0825656720617,
+      "land": {
+        "s": 3847.740899005469,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "female",
+      "x": -10,
+      "v": 7,
+      "jump": 6,
+      "at": 3700.0825656720617,
+      "land": {
+        "s": 3857.8908990054742,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "female",
+      "x": -10,
+      "v": 7,
+      "jump": 32,
+      "at": 3700.0825656720617,
+      "land": {
+        "s": 3847.740899005469,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "female",
+      "x": -10,
+      "v": 7,
+      "jump": 85,
+      "at": 3700.030766553703,
+      "land": {
+        "s": 3847.6890998871104,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "female",
+      "x": -10,
+      "v": 23,
+      "jump": 0,
+      "at": 3700.1145605781344,
+      "land": {
+        "s": 3847.772893911542,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "female",
+      "x": -10,
+      "v": 23,
+      "jump": 6,
+      "at": 3700.1145605781344,
+      "land": {
+        "s": 3857.922893911547,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "female",
+      "x": -10,
+      "v": 23,
+      "jump": 32,
+      "at": 3700.1145605781344,
+      "land": {
+        "s": 3847.772893911542,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "female",
+      "x": -10,
+      "v": 23,
+      "jump": 85,
+      "at": 3700.0368116183295,
+      "land": {
+        "s": 3847.695144951737,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "female",
+      "x": -10,
+      "v": 48,
+      "jump": 0,
+      "at": 3700.2069337306257,
+      "land": {
+        "s": 3905.0951283441373,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "female",
+      "x": -10,
+      "v": 48,
+      "jump": 6,
+      "at": 3700.2069337306257,
+      "land": {
+        "s": 3919.1790958953115,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "female",
+      "x": -10,
+      "v": 48,
+      "jump": 32,
+      "at": 3700.2069337306257,
+      "land": {
+        "s": 3905.0951283441373,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "female",
+      "x": -10,
+      "v": 48,
+      "jump": 85,
+      "at": 3700.19356852394,
+      "land": {
+        "s": 3909.53816785789,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "female",
+      "x": 0,
+      "v": 7,
+      "jump": 0,
+      "at": 3700.058311222878,
+      "land": {
+        "s": 3847.7166445562852,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "female",
+      "x": 0,
+      "v": 7,
+      "jump": 6,
+      "at": 3700.058311222878,
+      "land": {
+        "s": 3857.8666445562903,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "female",
+      "x": 0,
+      "v": 7,
+      "jump": 32,
+      "at": 3700.058311222878,
+      "land": {
+        "s": 3847.7166445562852,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "female",
+      "x": 0,
+      "v": 7,
+      "jump": 85,
+      "at": 3700.095356638268,
+      "land": {
+        "s": 3847.7536899716756,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "female",
+      "x": 0,
+      "v": 23,
+      "jump": 0,
+      "at": 3700.16406927049,
+      "land": {
+        "s": 3847.8224026038974,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "female",
+      "x": 0,
+      "v": 23,
+      "jump": 6,
+      "at": 3700.16406927049,
+      "land": {
+        "s": 3857.9724026039025,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "female",
+      "x": 0,
+      "v": 23,
+      "jump": 32,
+      "at": 3700.16406927049,
+      "land": {
+        "s": 3847.8224026038974,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "female",
+      "x": 0,
+      "v": 23,
+      "jump": 85,
+      "at": 3700.078129508716,
+      "land": {
+        "s": 3847.7364628421233,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "female",
+      "x": 0,
+      "v": 48,
+      "jump": 0,
+      "at": 3700.098805529377,
+      "land": {
+        "s": 3924.1321388627844,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "female",
+      "x": 0,
+      "v": 48,
+      "jump": 6,
+      "at": 3700.098805529377,
+      "land": {
+        "s": 3939.5321388627895,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "female",
+      "x": 0,
+      "v": 48,
+      "jump": 32,
+      "at": 3700.098805529377,
+      "land": {
+        "s": 3924.1321388627844,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "female",
+      "x": 0,
+      "v": 48,
+      "jump": 85,
+      "at": 3700.132559634709,
+      "land": {
+        "s": 3924.1658929681166,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "female",
+      "x": 8,
+      "v": 7,
+      "jump": 0,
+      "at": 3700.067934135008,
+      "land": {
+        "s": 3847.7262674684152,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "female",
+      "x": 8,
+      "v": 7,
+      "jump": 6,
+      "at": 3700.067934135008,
+      "land": {
+        "s": 3857.8762674684203,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "female",
+      "x": 8,
+      "v": 7,
+      "jump": 32,
+      "at": 3700.067934135008,
+      "land": {
+        "s": 3847.7262674684152,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "female",
+      "x": 8,
+      "v": 7,
+      "jump": 85,
+      "at": 3700.09613450013,
+      "land": {
+        "s": 3847.7544678335375,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "female",
+      "x": 8,
+      "v": 23,
+      "jump": 0,
+      "at": 3700.025715892919,
+      "land": {
+        "s": 3847.6840492263264,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "female",
+      "x": 8,
+      "v": 23,
+      "jump": 6,
+      "at": 3700.025715892919,
+      "land": {
+        "s": 3857.8340492263314,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "female",
+      "x": 8,
+      "v": 23,
+      "jump": 32,
+      "at": 3700.025715892919,
+      "land": {
+        "s": 3847.6840492263264,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "female",
+      "x": 8,
+      "v": 23,
+      "jump": 85,
+      "at": 3700.1140353972205,
+      "land": {
+        "s": 3847.772368730628,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "female",
+      "x": 8,
+      "v": 48,
+      "jump": 0,
+      "at": 3700.267369100397,
+      "land": {
+        "s": 3905.337857110899,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "female",
+      "x": 8,
+      "v": 48,
+      "jump": 6,
+      "at": 3700.267369100397,
+      "land": {
+        "s": 3919.4343554684133,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "female",
+      "x": 8,
+      "v": 48,
+      "jump": 32,
+      "at": 3700.267369100397,
+      "land": {
+        "s": 3905.337857110899,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "female",
+      "x": 8,
+      "v": 48,
+      "jump": 85,
+      "at": 3700.2353455745706,
+      "land": {
+        "s": 3909.7391057553364,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "male",
+      "x": -10,
+      "v": 7,
+      "jump": 0,
+      "at": 3700.0825656720617,
+      "land": {
+        "s": 3847.740899005469,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "male",
+      "x": -10,
+      "v": 7,
+      "jump": 6,
+      "at": 3700.0825656720617,
+      "land": {
+        "s": 3857.8908990054742,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "male",
+      "x": -10,
+      "v": 7,
+      "jump": 32,
+      "at": 3700.0825656720617,
+      "land": {
+        "s": 3847.740899005469,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "male",
+      "x": -10,
+      "v": 7,
+      "jump": 85,
+      "at": 3700.030766553703,
+      "land": {
+        "s": 3847.6890998871104,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "male",
+      "x": -10,
+      "v": 23,
+      "jump": 0,
+      "at": 3700.1145605781344,
+      "land": {
+        "s": 3847.772893911542,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "male",
+      "x": -10,
+      "v": 23,
+      "jump": 6,
+      "at": 3700.1145605781344,
+      "land": {
+        "s": 3857.922893911547,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "male",
+      "x": -10,
+      "v": 23,
+      "jump": 32,
+      "at": 3700.1145605781344,
+      "land": {
+        "s": 3847.772893911542,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "male",
+      "x": -10,
+      "v": 23,
+      "jump": 85,
+      "at": 3700.0368116183295,
+      "land": {
+        "s": 3847.695144951737,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "male",
+      "x": -10,
+      "v": 48,
+      "jump": 0,
+      "at": 3700.2069337306257,
+      "land": {
+        "s": 3905.0951283441373,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "male",
+      "x": -10,
+      "v": 48,
+      "jump": 6,
+      "at": 3700.2069337306257,
+      "land": {
+        "s": 3919.1790958953115,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "male",
+      "x": -10,
+      "v": 48,
+      "jump": 32,
+      "at": 3700.2069337306257,
+      "land": {
+        "s": 3905.0951283441373,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "male",
+      "x": -10,
+      "v": 48,
+      "jump": 85,
+      "at": 3700.19356852394,
+      "land": {
+        "s": 3909.53816785789,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "male",
+      "x": 0,
+      "v": 7,
+      "jump": 0,
+      "at": 3700.058311222878,
+      "land": {
+        "s": 3847.7166445562852,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "male",
+      "x": 0,
+      "v": 7,
+      "jump": 6,
+      "at": 3700.058311222878,
+      "land": {
+        "s": 3857.8666445562903,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "male",
+      "x": 0,
+      "v": 7,
+      "jump": 32,
+      "at": 3700.058311222878,
+      "land": {
+        "s": 3847.7166445562852,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "male",
+      "x": 0,
+      "v": 7,
+      "jump": 85,
+      "at": 3700.095356638268,
+      "land": {
+        "s": 3847.7536899716756,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "male",
+      "x": 0,
+      "v": 23,
+      "jump": 0,
+      "at": 3700.16406927049,
+      "land": {
+        "s": 3847.8224026038974,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "male",
+      "x": 0,
+      "v": 23,
+      "jump": 6,
+      "at": 3700.16406927049,
+      "land": {
+        "s": 3857.9724026039025,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "male",
+      "x": 0,
+      "v": 23,
+      "jump": 32,
+      "at": 3700.16406927049,
+      "land": {
+        "s": 3847.8224026038974,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "male",
+      "x": 0,
+      "v": 23,
+      "jump": 85,
+      "at": 3700.078129508716,
+      "land": {
+        "s": 3847.7364628421233,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "male",
+      "x": 0,
+      "v": 48,
+      "jump": 0,
+      "at": 3700.098805529377,
+      "land": {
+        "s": 3924.1321388627844,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "male",
+      "x": 0,
+      "v": 48,
+      "jump": 6,
+      "at": 3700.098805529377,
+      "land": {
+        "s": 3939.5321388627895,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "male",
+      "x": 0,
+      "v": 48,
+      "jump": 32,
+      "at": 3700.098805529377,
+      "land": {
+        "s": 3924.1321388627844,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "male",
+      "x": 0,
+      "v": 48,
+      "jump": 85,
+      "at": 3700.132559634709,
+      "land": {
+        "s": 3924.1658929681166,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "male",
+      "x": 8,
+      "v": 7,
+      "jump": 0,
+      "at": 3700.067934135008,
+      "land": {
+        "s": 3847.7262674684152,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "male",
+      "x": 8,
+      "v": 7,
+      "jump": 6,
+      "at": 3700.067934135008,
+      "land": {
+        "s": 3857.8762674684203,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "male",
+      "x": 8,
+      "v": 7,
+      "jump": 32,
+      "at": 3700.067934135008,
+      "land": {
+        "s": 3847.7262674684152,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "male",
+      "x": 8,
+      "v": 7,
+      "jump": 85,
+      "at": 3700.09613450013,
+      "land": {
+        "s": 3847.7544678335375,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "male",
+      "x": 8,
+      "v": 23,
+      "jump": 0,
+      "at": 3700.025715892919,
+      "land": {
+        "s": 3847.6840492263264,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "male",
+      "x": 8,
+      "v": 23,
+      "jump": 6,
+      "at": 3700.025715892919,
+      "land": {
+        "s": 3857.8340492263314,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "male",
+      "x": 8,
+      "v": 23,
+      "jump": 32,
+      "at": 3700.025715892919,
+      "land": {
+        "s": 3847.6840492263264,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "male",
+      "x": 8,
+      "v": 23,
+      "jump": 85,
+      "at": 3700.1140353972205,
+      "land": {
+        "s": 3847.772368730628,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "male",
+      "x": 8,
+      "v": 48,
+      "jump": 0,
+      "at": 3700.267369100397,
+      "land": {
+        "s": 3905.337857110899,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "male",
+      "x": 8,
+      "v": 48,
+      "jump": 6,
+      "at": 3700.267369100397,
+      "land": {
+        "s": 3919.4343554684133,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "male",
+      "x": 8,
+      "v": 48,
+      "jump": 32,
+      "at": 3700.267369100397,
+      "land": {
+        "s": 3905.337857110899,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "sport",
+      "athlete": "male",
+      "x": 8,
+      "v": 48,
+      "jump": 85,
+      "at": 3700.2353455745706,
+      "land": {
+        "s": 3909.7391057553364,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "female",
+      "x": -10,
+      "v": 7,
+      "jump": 0,
+      "at": 3700.0736115245554,
+      "land": {
+        "s": 3847.731944857963,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "female",
+      "x": -10,
+      "v": 7,
+      "jump": 6,
+      "at": 3700.0736115245554,
+      "land": {
+        "s": 3857.881944857968,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "female",
+      "x": -10,
+      "v": 7,
+      "jump": 32,
+      "at": 3700.0736115245554,
+      "land": {
+        "s": 3847.731944857963,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "female",
+      "x": -10,
+      "v": 7,
+      "jump": 85,
+      "at": 3700.0675583596017,
+      "land": {
+        "s": 3847.725891693009,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "female",
+      "x": -10,
+      "v": 23,
+      "jump": 0,
+      "at": 3700.1517083383314,
+      "land": {
+        "s": 3847.810041671739,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "female",
+      "x": -10,
+      "v": 23,
+      "jump": 6,
+      "at": 3700.1517083383314,
+      "land": {
+        "s": 3857.960041671744,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "female",
+      "x": -10,
+      "v": 23,
+      "jump": 32,
+      "at": 3700.1517083383314,
+      "land": {
+        "s": 3847.810041671739,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "female",
+      "x": -10,
+      "v": 23,
+      "jump": 85,
+      "at": 3700.0097400486566,
+      "land": {
+        "s": 3847.668073382064,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "female",
+      "x": -10,
+      "v": 48,
+      "jump": 0,
+      "at": 3700.0712805026965,
+      "land": {
+        "s": 3910.9765014293575,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "female",
+      "x": -10,
+      "v": 48,
+      "jump": 6,
+      "at": 3700.0712805026965,
+      "land": {
+        "s": 3925.474077990601,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "female",
+      "x": -10,
+      "v": 48,
+      "jump": 32,
+      "at": 3700.0712805026965,
+      "land": {
+        "s": 3910.9765014293575,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "female",
+      "x": -10,
+      "v": 48,
+      "jump": 85,
+      "at": 3700.1265196503764,
+      "land": {
+        "s": 3914.8380734197617,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "female",
+      "x": 0,
+      "v": 7,
+      "jump": 0,
+      "at": 3700.0614917856274,
+      "land": {
+        "s": 3847.719825119035,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "female",
+      "x": 0,
+      "v": 7,
+      "jump": 6,
+      "at": 3700.0614917856274,
+      "land": {
+        "s": 3857.86982511904,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "female",
+      "x": 0,
+      "v": 7,
+      "jump": 32,
+      "at": 3700.0614917856274,
+      "land": {
+        "s": 3847.719825119035,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "female",
+      "x": 0,
+      "v": 7,
+      "jump": 85,
+      "at": 3700.166796929902,
+      "land": {
+        "s": 3847.8251302633093,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "female",
+      "x": 0,
+      "v": 23,
+      "jump": 0,
+      "at": 3700.09515303627,
+      "land": {
+        "s": 3847.7534863696774,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "female",
+      "x": 0,
+      "v": 23,
+      "jump": 6,
+      "at": 3700.09515303627,
+      "land": {
+        "s": 3857.9034863696825,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "female",
+      "x": 0,
+      "v": 23,
+      "jump": 32,
+      "at": 3700.09515303627,
+      "land": {
+        "s": 3847.7534863696774,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "female",
+      "x": 0,
+      "v": 23,
+      "jump": 85,
+      "at": 3700.1333196112873,
+      "land": {
+        "s": 3847.7916529446948,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "female",
+      "x": 0,
+      "v": 48,
+      "jump": 0,
+      "at": 3700.01510282018,
+      "land": {
+        "s": 3924.0484361535873,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "female",
+      "x": 0,
+      "v": 48,
+      "jump": 6,
+      "at": 3700.01510282018,
+      "land": {
+        "s": 3939.4484361535924,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "female",
+      "x": 0,
+      "v": 48,
+      "jump": 32,
+      "at": 3700.01510282018,
+      "land": {
+        "s": 3924.0484361535873,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "female",
+      "x": 0,
+      "v": 48,
+      "jump": 85,
+      "at": 3700.3517167935443,
+      "land": {
+        "s": 3924.3850501269517,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "female",
+      "x": 8,
+      "v": 7,
+      "jump": 0,
+      "at": 3700.034889728473,
+      "land": {
+        "s": 3847.6932230618804,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "female",
+      "x": 8,
+      "v": 7,
+      "jump": 6,
+      "at": 3700.034889728473,
+      "land": {
+        "s": 3857.8432230618855,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "female",
+      "x": 8,
+      "v": 7,
+      "jump": 32,
+      "at": 3700.034889728473,
+      "land": {
+        "s": 3847.6932230618804,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "female",
+      "x": 8,
+      "v": 7,
+      "jump": 85,
+      "at": 3700.1057219303707,
+      "land": {
+        "s": 3847.764055263778,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "female",
+      "x": 8,
+      "v": 23,
+      "jump": 0,
+      "at": 3700.144069032793,
+      "land": {
+        "s": 3847.8024023662006,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "female",
+      "x": 8,
+      "v": 23,
+      "jump": 6,
+      "at": 3700.144069032793,
+      "land": {
+        "s": 3857.9524023662057,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "female",
+      "x": 8,
+      "v": 23,
+      "jump": 32,
+      "at": 3700.144069032793,
+      "land": {
+        "s": 3847.8024023662006,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "female",
+      "x": 8,
+      "v": 23,
+      "jump": 85,
+      "at": 3700.0315620213933,
+      "land": {
+        "s": 3847.6898953548007,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "female",
+      "x": 8,
+      "v": 48,
+      "jump": 0,
+      "at": 3700.1299239744963,
+      "land": {
+        "s": 3911.2167274117505,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "female",
+      "x": 8,
+      "v": 48,
+      "jump": 6,
+      "at": 3700.1299239744963,
+      "land": {
+        "s": 3925.7267859131657,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "female",
+      "x": 8,
+      "v": 48,
+      "jump": 32,
+      "at": 3700.1299239744963,
+      "land": {
+        "s": 3911.2167274117505,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "female",
+      "x": 8,
+      "v": 48,
+      "jump": 85,
+      "at": 3700.1672645044027,
+      "land": {
+        "s": 3915.036637035092,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "male",
+      "x": -10,
+      "v": 7,
+      "jump": 0,
+      "at": 3700.0736115245554,
+      "land": {
+        "s": 3847.731944857963,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "male",
+      "x": -10,
+      "v": 7,
+      "jump": 6,
+      "at": 3700.0736115245554,
+      "land": {
+        "s": 3857.881944857968,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "male",
+      "x": -10,
+      "v": 7,
+      "jump": 32,
+      "at": 3700.0736115245554,
+      "land": {
+        "s": 3847.731944857963,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "male",
+      "x": -10,
+      "v": 7,
+      "jump": 85,
+      "at": 3700.0675583596017,
+      "land": {
+        "s": 3847.725891693009,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "male",
+      "x": -10,
+      "v": 23,
+      "jump": 0,
+      "at": 3700.1517083383314,
+      "land": {
+        "s": 3847.810041671739,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "male",
+      "x": -10,
+      "v": 23,
+      "jump": 6,
+      "at": 3700.1517083383314,
+      "land": {
+        "s": 3857.960041671744,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "male",
+      "x": -10,
+      "v": 23,
+      "jump": 32,
+      "at": 3700.1517083383314,
+      "land": {
+        "s": 3847.810041671739,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "male",
+      "x": -10,
+      "v": 23,
+      "jump": 85,
+      "at": 3700.0097400486566,
+      "land": {
+        "s": 3847.668073382064,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "male",
+      "x": -10,
+      "v": 48,
+      "jump": 0,
+      "at": 3700.0712805026965,
+      "land": {
+        "s": 3910.9765014293575,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "male",
+      "x": -10,
+      "v": 48,
+      "jump": 6,
+      "at": 3700.0712805026965,
+      "land": {
+        "s": 3925.474077990601,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "male",
+      "x": -10,
+      "v": 48,
+      "jump": 32,
+      "at": 3700.0712805026965,
+      "land": {
+        "s": 3910.9765014293575,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "male",
+      "x": -10,
+      "v": 48,
+      "jump": 85,
+      "at": 3700.1265196503764,
+      "land": {
+        "s": 3914.8380734197617,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "male",
+      "x": 0,
+      "v": 7,
+      "jump": 0,
+      "at": 3700.0614917856274,
+      "land": {
+        "s": 3847.719825119035,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "male",
+      "x": 0,
+      "v": 7,
+      "jump": 6,
+      "at": 3700.0614917856274,
+      "land": {
+        "s": 3857.86982511904,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "male",
+      "x": 0,
+      "v": 7,
+      "jump": 32,
+      "at": 3700.0614917856274,
+      "land": {
+        "s": 3847.719825119035,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "male",
+      "x": 0,
+      "v": 7,
+      "jump": 85,
+      "at": 3700.166796929902,
+      "land": {
+        "s": 3847.8251302633093,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "male",
+      "x": 0,
+      "v": 23,
+      "jump": 0,
+      "at": 3700.09515303627,
+      "land": {
+        "s": 3847.7534863696774,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "male",
+      "x": 0,
+      "v": 23,
+      "jump": 6,
+      "at": 3700.09515303627,
+      "land": {
+        "s": 3857.9034863696825,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "male",
+      "x": 0,
+      "v": 23,
+      "jump": 32,
+      "at": 3700.09515303627,
+      "land": {
+        "s": 3847.7534863696774,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "male",
+      "x": 0,
+      "v": 23,
+      "jump": 85,
+      "at": 3700.1333196112873,
+      "land": {
+        "s": 3847.7916529446948,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "male",
+      "x": 0,
+      "v": 48,
+      "jump": 0,
+      "at": 3700.01510282018,
+      "land": {
+        "s": 3924.0484361535873,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "male",
+      "x": 0,
+      "v": 48,
+      "jump": 6,
+      "at": 3700.01510282018,
+      "land": {
+        "s": 3939.4484361535924,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "male",
+      "x": 0,
+      "v": 48,
+      "jump": 32,
+      "at": 3700.01510282018,
+      "land": {
+        "s": 3924.0484361535873,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "male",
+      "x": 0,
+      "v": 48,
+      "jump": 85,
+      "at": 3700.3517167935443,
+      "land": {
+        "s": 3924.3850501269517,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "male",
+      "x": 8,
+      "v": 7,
+      "jump": 0,
+      "at": 3700.034889728473,
+      "land": {
+        "s": 3847.6932230618804,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "male",
+      "x": 8,
+      "v": 7,
+      "jump": 6,
+      "at": 3700.034889728473,
+      "land": {
+        "s": 3857.8432230618855,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "male",
+      "x": 8,
+      "v": 7,
+      "jump": 32,
+      "at": 3700.034889728473,
+      "land": {
+        "s": 3847.6932230618804,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "male",
+      "x": 8,
+      "v": 7,
+      "jump": 85,
+      "at": 3700.1057219303707,
+      "land": {
+        "s": 3847.764055263778,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "male",
+      "x": 8,
+      "v": 23,
+      "jump": 0,
+      "at": 3700.144069032793,
+      "land": {
+        "s": 3847.8024023662006,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "male",
+      "x": 8,
+      "v": 23,
+      "jump": 6,
+      "at": 3700.144069032793,
+      "land": {
+        "s": 3857.9524023662057,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "male",
+      "x": 8,
+      "v": 23,
+      "jump": 32,
+      "at": 3700.144069032793,
+      "land": {
+        "s": 3847.8024023662006,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "male",
+      "x": 8,
+      "v": 23,
+      "jump": 85,
+      "at": 3700.0315620213933,
+      "land": {
+        "s": 3847.6898953548007,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "male",
+      "x": 8,
+      "v": 48,
+      "jump": 0,
+      "at": 3700.1299239744963,
+      "land": {
+        "s": 3911.2167274117505,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "male",
+      "x": 8,
+      "v": 48,
+      "jump": 6,
+      "at": 3700.1299239744963,
+      "land": {
+        "s": 3925.7267859131657,
+        "seconds": 5.45,
+        "pop": true,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "male",
+      "x": 8,
+      "v": 48,
+      "jump": 32,
+      "at": 3700.1299239744963,
+      "land": {
+        "s": 3911.2167274117505,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    },
+    {
+      "pace": "expert",
+      "athlete": "male",
+      "x": 8,
+      "v": 48,
+      "jump": 85,
+      "at": 3700.1672645044027,
+      "land": {
+        "s": 3915.036637035092,
+        "seconds": 5.1,
+        "pop": false,
+        "turns": 0,
+        "flip": 0,
+        "grab": false
+      }
+    }
+  ],
+  "campaign": [
+    {
+      "course": "ridge",
+      "pace": "cruise",
+      "athlete": "female",
+      "seconds": 58.84166666666667,
+      "gates": 66,
+      "style": 12230
+    },
+    {
+      "course": "kestrel",
+      "pace": "cruise",
+      "athlete": "female",
+      "seconds": 51.88333333333333,
+      "gates": 48,
+      "style": 8630
+    },
+    {
+      "course": "basin",
+      "pace": "cruise",
+      "athlete": "female",
+      "seconds": 50.31666666666667,
+      "gates": 45,
+      "style": 8530
+    },
+    {
+      "course": "park",
+      "pace": "cruise",
+      "athlete": "female",
+      "seconds": 57,
+      "gates": 53,
+      "style": 8630
+    },
+    {
+      "course": "air",
+      "pace": "cruise",
+      "athlete": "female",
+      "seconds": 60.30833333333333,
+      "gates": 45,
+      "style": 13930
+    },
+    {
+      "course": "crown",
+      "pace": "cruise",
+      "athlete": "female",
+      "seconds": 105.325,
+      "gates": 42,
+      "style": 8860
+    },
+    {
+      "course": "ridge",
+      "pace": "cruise",
+      "athlete": "male",
+      "seconds": 58.84166666666667,
+      "gates": 66,
+      "style": 12230
+    },
+    {
+      "course": "kestrel",
+      "pace": "cruise",
+      "athlete": "male",
+      "seconds": 51.88333333333333,
+      "gates": 48,
+      "style": 8630
+    },
+    {
+      "course": "basin",
+      "pace": "cruise",
+      "athlete": "male",
+      "seconds": 50.31666666666667,
+      "gates": 45,
+      "style": 8530
+    },
+    {
+      "course": "park",
+      "pace": "cruise",
+      "athlete": "male",
+      "seconds": 57,
+      "gates": 53,
+      "style": 8630
+    },
+    {
+      "course": "air",
+      "pace": "cruise",
+      "athlete": "male",
+      "seconds": 60.30833333333333,
+      "gates": 45,
+      "style": 13930
+    },
+    {
+      "course": "crown",
+      "pace": "cruise",
+      "athlete": "male",
+      "seconds": 105.325,
+      "gates": 42,
+      "style": 8860
+    },
+    {
+      "course": "ridge",
+      "pace": "sport",
+      "athlete": "female",
+      "seconds": 56.59166666666667,
+      "gates": 66,
+      "style": 10790
+    },
+    {
+      "course": "kestrel",
+      "pace": "sport",
+      "athlete": "female",
+      "seconds": 50.36666666666667,
+      "gates": 48,
+      "style": 8270
+    },
+    {
+      "course": "basin",
+      "pace": "sport",
+      "athlete": "female",
+      "seconds": 48.825,
+      "gates": 45,
+      "style": 8530
+    },
+    {
+      "course": "park",
+      "pace": "sport",
+      "athlete": "female",
+      "seconds": 55.325,
+      "gates": 53,
+      "style": 8630
+    },
+    {
+      "course": "air",
+      "pace": "sport",
+      "athlete": "female",
+      "seconds": 58.56666666666667,
+      "gates": 45,
+      "style": 13930
+    },
+    {
+      "course": "crown",
+      "pace": "sport",
+      "athlete": "female",
+      "seconds": 102.20833333333333,
+      "gates": 42,
+      "style": 8860
+    },
+    {
+      "course": "ridge",
+      "pace": "sport",
+      "athlete": "male",
+      "seconds": 56.59166666666667,
+      "gates": 66,
+      "style": 10790
+    },
+    {
+      "course": "kestrel",
+      "pace": "sport",
+      "athlete": "male",
+      "seconds": 50.36666666666667,
+      "gates": 48,
+      "style": 8270
+    },
+    {
+      "course": "basin",
+      "pace": "sport",
+      "athlete": "male",
+      "seconds": 48.825,
+      "gates": 45,
+      "style": 8530
+    },
+    {
+      "course": "park",
+      "pace": "sport",
+      "athlete": "male",
+      "seconds": 55.325,
+      "gates": 53,
+      "style": 8630
+    },
+    {
+      "course": "air",
+      "pace": "sport",
+      "athlete": "male",
+      "seconds": 58.56666666666667,
+      "gates": 45,
+      "style": 13930
+    },
+    {
+      "course": "crown",
+      "pace": "sport",
+      "athlete": "male",
+      "seconds": 102.20833333333333,
+      "gates": 42,
+      "style": 8860
+    },
+    {
+      "course": "ridge",
+      "pace": "expert",
+      "athlete": "female",
+      "seconds": 54.983333333333334,
+      "gates": 66,
+      "style": 10790
+    },
+    {
+      "course": "kestrel",
+      "pace": "expert",
+      "athlete": "female",
+      "seconds": 48.975,
+      "gates": 48,
+      "style": 8270
+    },
+    {
+      "course": "basin",
+      "pace": "expert",
+      "athlete": "female",
+      "seconds": 47.45,
+      "gates": 45,
+      "style": 7810
+    },
+    {
+      "course": "park",
+      "pace": "expert",
+      "athlete": "female",
+      "seconds": 53.791666666666664,
+      "gates": 53,
+      "style": 8630
+    },
+    {
+      "course": "air",
+      "pace": "expert",
+      "athlete": "female",
+      "seconds": 56.958333333333336,
+      "gates": 45,
+      "style": 13930
+    },
+    {
+      "course": "crown",
+      "pace": "expert",
+      "athlete": "female",
+      "seconds": 99.40833333333333,
+      "gates": 42,
+      "style": 8860
+    },
+    {
+      "course": "ridge",
+      "pace": "expert",
+      "athlete": "male",
+      "seconds": 54.983333333333334,
+      "gates": 66,
+      "style": 10790
+    },
+    {
+      "course": "kestrel",
+      "pace": "expert",
+      "athlete": "male",
+      "seconds": 48.975,
+      "gates": 48,
+      "style": 8270
+    },
+    {
+      "course": "basin",
+      "pace": "expert",
+      "athlete": "male",
+      "seconds": 47.45,
+      "gates": 45,
+      "style": 7810
+    },
+    {
+      "course": "park",
+      "pace": "expert",
+      "athlete": "male",
+      "seconds": 53.791666666666664,
+      "gates": 53,
+      "style": 8630
+    },
+    {
+      "course": "air",
+      "pace": "expert",
+      "athlete": "male",
+      "seconds": 56.958333333333336,
+      "gates": 45,
+      "style": 13930
+    },
+    {
+      "course": "crown",
+      "pace": "expert",
+      "athlete": "male",
+      "seconds": 99.40833333333333,
+      "gates": 42,
+      "style": 8860
+    }
+  ],
+  "ghost": [
+    {
+      "course": "ridge",
+      "athlete": "female",
+      "rival": "male",
+      "time": 130.98333333333335,
+      "vs": 88.925,
+      "ghost": false,
+      "text": "First ghost saved"
+    },
+    {
+      "course": "ridge",
+      "athlete": "male",
+      "rival": "female",
+      "time": 130.98333333333335,
+      "vs": 88.925,
+      "ghost": true,
+      "text": "Matched best"
+    },
+    {
+      "course": "kestrel",
+      "athlete": "female",
+      "rival": "male",
+      "time": 104.975,
+      "vs": 68.91666666666667,
+      "ghost": false,
+      "text": "First ghost saved"
+    },
+    {
+      "course": "kestrel",
+      "athlete": "male",
+      "rival": "female",
+      "time": 104.975,
+      "vs": 68.91666666666667,
+      "ghost": true,
+      "text": "Matched best"
+    },
+    {
+      "course": "basin",
+      "athlete": "female",
+      "rival": "male",
+      "time": 97.45,
+      "vs": 66.05,
+      "ghost": false,
+      "text": "First ghost saved"
+    },
+    {
+      "course": "basin",
+      "athlete": "male",
+      "rival": "female",
+      "time": 97.45,
+      "vs": 66.05,
+      "ghost": true,
+      "text": "Matched best"
+    },
+    {
+      "course": "park",
+      "athlete": "female",
+      "rival": "male",
+      "time": 111.79166666666666,
+      "vs": 72.36666666666666,
+      "ghost": false,
+      "text": "First ghost saved"
+    },
+    {
+      "course": "park",
+      "athlete": "male",
+      "rival": "female",
+      "time": 111.79166666666666,
+      "vs": 72.36666666666666,
+      "ghost": true,
+      "text": "Matched best"
+    },
+    {
+      "course": "air",
+      "athlete": "female",
+      "rival": "male",
+      "time": 64.95833333333334,
+      "vs": 72.18333333333334,
+      "ghost": false,
+      "text": "First ghost saved"
+    },
+    {
+      "course": "air",
+      "athlete": "male",
+      "rival": "female",
+      "time": 64.95833333333334,
+      "vs": 72.18333333333334,
+      "ghost": true,
+      "text": "Matched best"
+    },
+    {
+      "course": "crown",
+      "athlete": "female",
+      "rival": "male",
+      "time": 131.40833333333333,
+      "vs": 120.35833333333333,
+      "ghost": false,
+      "text": "First ghost saved"
+    },
+    {
+      "course": "crown",
+      "athlete": "male",
+      "rival": "female",
+      "time": 131.40833333333333,
+      "vs": 120.35833333333333,
+      "ghost": true,
+      "text": "Matched best"
+    }
+  ],
+  "coast": [
+    {
+      "speed": 1,
+      "x": -11.85,
+      "distance": 1.7449999999998909
+    },
+    {
+      "speed": 1,
+      "x": -6.1,
+      "distance": 1.7449999999998909
+    },
+    {
+      "speed": 1,
+      "x": -4.6,
+      "distance": 1.7449999999998909
+    },
+    {
+      "speed": 1,
+      "x": 0,
+      "distance": 1.7449999999998909
+    },
+    {
+      "speed": 1,
+      "x": 6,
+      "distance": 1.7449999999998909
+    },
+    {
+      "speed": 1,
+      "x": 11.85,
+      "distance": 1.7449999999998909
+    },
+    {
+      "speed": 15,
+      "x": -11.85,
+      "distance": 26.175000000000182
+    },
+    {
+      "speed": 15,
+      "x": -6.1,
+      "distance": 26.175000000000182
+    },
+    {
+      "speed": 15,
+      "x": -4.6,
+      "distance": 26.175000000000182
+    },
+    {
+      "speed": 15,
+      "x": 0,
+      "distance": 26.175000000000182
+    },
+    {
+      "speed": 15,
+      "x": 6,
+      "distance": 26.175000000000182
+    },
+    {
+      "speed": 15,
+      "x": 11.85,
+      "distance": 26.175000000000182
+    },
+    {
+      "speed": 28,
+      "x": -11.85,
+      "distance": 48.86000000000013
+    },
+    {
+      "speed": 28,
+      "x": -6.1,
+      "distance": 48.86000000000013
+    },
+    {
+      "speed": 28,
+      "x": -4.6,
+      "distance": 48.86000000000013
+    },
+    {
+      "speed": 28,
+      "x": 0,
+      "distance": 48.86000000000013
+    },
+    {
+      "speed": 28,
+      "x": 6,
+      "distance": 48.86000000000013
+    },
+    {
+      "speed": 28,
+      "x": 11.85,
+      "distance": 48.86000000000013
+    },
+    {
+      "speed": 38,
+      "x": -11.85,
+      "distance": 66.30999999999995
+    },
+    {
+      "speed": 38,
+      "x": -6.1,
+      "distance": 66.30999999999995
+    },
+    {
+      "speed": 38,
+      "x": -4.6,
+      "distance": 66.30999999999995
+    },
+    {
+      "speed": 38,
+      "x": 0,
+      "distance": 66.30999999999995
+    },
+    {
+      "speed": 38,
+      "x": 6,
+      "distance": 66.30999999999995
+    },
+    {
+      "speed": 38,
+      "x": 11.85,
+      "distance": 66.30999999999995
+    },
+    {
+      "speed": 48,
+      "x": -11.85,
+      "distance": 83.76000000000022
+    },
+    {
+      "speed": 48,
+      "x": -6.1,
+      "distance": 83.76000000000022
+    },
+    {
+      "speed": 48,
+      "x": -4.6,
+      "distance": 83.76000000000022
+    },
+    {
+      "speed": 48,
+      "x": 0,
+      "distance": 83.76000000000022
+    },
+    {
+      "speed": 48,
+      "x": 6,
+      "distance": 83.76000000000022
+    },
+    {
+      "speed": 48,
+      "x": 11.85,
+      "distance": 83.76000000000022
+    }
+  ]
+}

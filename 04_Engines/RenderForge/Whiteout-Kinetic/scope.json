@@ -1,0 +1,1712 @@
+{
+  "order": "RF-GAME-014D",
+  "continues": [
+    "RF-GAME-014C"
+  ],
+  "build": "WHITEOUT.html",
+  "pinned": {
+    "WHITEOUT.html": "fd714ae64df880f0fe26e0152b579af1416bc134a1e1c7a89e70830e419f16be",
+    "WHITEOUT-source.zip": "81da837536319bf859b90e944d974f718da9b8731841f3073341b69b12192b00",
+    "WHITEOUT.mp4": "dab0848b7a43142675d2a40ce5c6411e5ddc16d1fa5407020474065b906c38a0",
+    "Gallery.html": "8b4354f8a9f19b700f69a36a18aec9d9cd48768adefdf9585fb567a362a94229",
+    "BLACKBOX.json": "37a5f807635d02575d978dde331d15f6afa58d9a8d72ad0b6bb1c2f586f054e3",
+    "REPORT.md": "3bebc1ba0bba073c899d46ef371fe2b31283ea93943899f7055f0df02f8ec49c"
+  },
+  "inventory": [
+    "preserve.Ridge",
+    "preserve.Netlify",
+    "preserve.Arroyo",
+    "preserve.Ascendant",
+    "preserve.core",
+    "preserve.environment",
+    "preserve.artwork",
+    "preserve.offline",
+    "preserve.compact",
+    "art.concept",
+    "art.review",
+    "art.projections",
+    "art.visualQA",
+    "art.gallery",
+    "art.acceptance",
+    "motion.ownership",
+    "motion.tapDrag",
+    "motion.sustain",
+    "motion.cancel",
+    "motion.focus",
+    "motion.sensitivity",
+    "motion.mirror",
+    "motion.tutorial",
+    "motion.accessibility",
+    "motion.conflict",
+    "motion.device",
+    "pose.rest",
+    "pose.layered",
+    "pose.contact",
+    "pose.cell",
+    "pose.reset",
+    "pose.counter",
+    "pose.scope",
+    "pose.secondary",
+    "pose.gait",
+    "pose.pause",
+    "pose.recovery",
+    "robots.identity",
+    "robots.states",
+    "robots.cracks",
+    "robots.flicker",
+    "robots.malfunction",
+    "robots.audio",
+    "robots.sparks",
+    "robots.pool",
+    "robots.plasma",
+    "robots.recovery",
+    "world.rapier",
+    "world.collapse",
+    "world.floor",
+    "world.rotate",
+    "world.sleep",
+    "world.walls",
+    "world.nudge",
+    "world.traversal",
+    "world.checkpoint",
+    "world.bounded",
+    "director.shared",
+    "director.seven",
+    "director.variations",
+    "director.signal",
+    "director.events",
+    "director.difficulty",
+    "director.pacing",
+    "director.replay",
+    "director.win",
+    "mix.recordings",
+    "mix.positional",
+    "mix.distance",
+    "mix.sync",
+    "mix.voices",
+    "mix.categories",
+    "test.matched",
+    "test.mission",
+    "test.sustained",
+    "test.peak",
+    "test.physics",
+    "test.mobile",
+    "test.rendering",
+    "test.clean",
+    "delivery.html",
+    "delivery.source",
+    "delivery.video",
+    "delivery.receipt",
+    "delivery.report",
+    "delivery.handoff",
+    "delivery.registry",
+    "delivery.reproduce",
+    "delivery.scope",
+    "burstSpread",
+    "wallGroup",
+    "motion.ridges",
+    "motion.prints",
+    "pose.spread"
+  ],
+  "requirements": [
+    {
+      "RequirementId": "preserve.Ridge",
+      "OriginalInstruction": "Ridge",
+      "AssignedResponsibility": "preserve",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "baseline.json",
+        "proof/preserved.log",
+        "proof/unchanged.json",
+        "proof/size.json"
+      ]
+    },
+    {
+      "RequirementId": "preserve.Netlify",
+      "OriginalInstruction": "Netlify",
+      "AssignedResponsibility": "preserve",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "baseline.json",
+        "proof/preserved.log",
+        "proof/unchanged.json",
+        "proof/size.json"
+      ]
+    },
+    {
+      "RequirementId": "preserve.Arroyo",
+      "OriginalInstruction": "Arroyo",
+      "AssignedResponsibility": "preserve",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "baseline.json",
+        "proof/preserved.log",
+        "proof/unchanged.json",
+        "proof/size.json"
+      ]
+    },
+    {
+      "RequirementId": "preserve.Ascendant",
+      "OriginalInstruction": "Ascendant",
+      "AssignedResponsibility": "preserve",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "baseline.json",
+        "proof/preserved.log",
+        "proof/unchanged.json",
+        "proof/size.json"
+      ]
+    },
+    {
+      "RequirementId": "preserve.core",
+      "OriginalInstruction": "core",
+      "AssignedResponsibility": "preserve",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "baseline.json",
+        "proof/preserved.log",
+        "proof/unchanged.json",
+        "proof/size.json"
+      ]
+    },
+    {
+      "RequirementId": "preserve.environment",
+      "OriginalInstruction": "environment",
+      "AssignedResponsibility": "preserve",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "baseline.json",
+        "proof/preserved.log",
+        "proof/unchanged.json",
+        "proof/size.json"
+      ]
+    },
+    {
+      "RequirementId": "preserve.artwork",
+      "OriginalInstruction": "artwork",
+      "AssignedResponsibility": "preserve",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "baseline.json",
+        "proof/preserved.log",
+        "proof/unchanged.json",
+        "proof/size.json"
+      ]
+    },
+    {
+      "RequirementId": "preserve.offline",
+      "OriginalInstruction": "offline",
+      "AssignedResponsibility": "preserve",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "baseline.json",
+        "proof/preserved.log",
+        "proof/unchanged.json",
+        "proof/size.json"
+      ]
+    },
+    {
+      "RequirementId": "preserve.compact",
+      "OriginalInstruction": "compact",
+      "AssignedResponsibility": "preserve",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "baseline.json",
+        "proof/preserved.log",
+        "proof/unchanged.json",
+        "proof/size.json"
+      ]
+    },
+    {
+      "RequirementId": "art.concept",
+      "OriginalInstruction": "concept",
+      "AssignedResponsibility": "art",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "kinetic/brief.md",
+        "kinetic/decision.md",
+        "kinetic/review.md",
+        "kinetic/qa.md",
+        "kinetic/art.lock.json",
+        "Gallery.html"
+      ]
+    },
+    {
+      "RequirementId": "art.review",
+      "OriginalInstruction": "review",
+      "AssignedResponsibility": "art",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "kinetic/brief.md",
+        "kinetic/decision.md",
+        "kinetic/review.md",
+        "kinetic/qa.md",
+        "kinetic/art.lock.json",
+        "Gallery.html"
+      ]
+    },
+    {
+      "RequirementId": "art.projections",
+      "OriginalInstruction": "projections",
+      "AssignedResponsibility": "art",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "kinetic/brief.md",
+        "kinetic/decision.md",
+        "kinetic/review.md",
+        "kinetic/qa.md",
+        "kinetic/art.lock.json",
+        "Gallery.html"
+      ]
+    },
+    {
+      "RequirementId": "art.visualQA",
+      "OriginalInstruction": "visualQA",
+      "AssignedResponsibility": "art",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "kinetic/brief.md",
+        "kinetic/decision.md",
+        "kinetic/review.md",
+        "kinetic/qa.md",
+        "kinetic/art.lock.json",
+        "Gallery.html"
+      ]
+    },
+    {
+      "RequirementId": "art.gallery",
+      "OriginalInstruction": "gallery",
+      "AssignedResponsibility": "art",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "kinetic/brief.md",
+        "kinetic/decision.md",
+        "kinetic/review.md",
+        "kinetic/qa.md",
+        "kinetic/art.lock.json",
+        "Gallery.html"
+      ]
+    },
+    {
+      "RequirementId": "art.acceptance",
+      "OriginalInstruction": "acceptance",
+      "AssignedResponsibility": "art",
+      "ImplementationStatus": "Pending",
+      "VerificationStatus": "Pending",
+      "OutstandingWork": "Operator artistic decision",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "kinetic/brief.md",
+        "kinetic/decision.md",
+        "kinetic/review.md",
+        "kinetic/qa.md",
+        "kinetic/art.lock.json",
+        "Gallery.html"
+      ]
+    },
+    {
+      "RequirementId": "motion.ownership",
+      "OriginalInstruction": "ownership",
+      "AssignedResponsibility": "motion",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "gestures.js",
+        "thumbprint.js",
+        "mobile.js",
+        "proof/intent.json",
+        "proof/phone/gestures.json",
+        "proof/phone/recovery.json",
+        "proof/phone/guide.jpg"
+      ]
+    },
+    {
+      "RequirementId": "motion.tapDrag",
+      "OriginalInstruction": "tapDrag",
+      "AssignedResponsibility": "motion",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "gestures.js",
+        "thumbprint.js",
+        "mobile.js",
+        "proof/intent.json",
+        "proof/phone/gestures.json",
+        "proof/phone/recovery.json",
+        "proof/phone/guide.jpg"
+      ]
+    },
+    {
+      "RequirementId": "motion.sustain",
+      "OriginalInstruction": "sustain",
+      "AssignedResponsibility": "motion",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "gestures.js",
+        "thumbprint.js",
+        "mobile.js",
+        "proof/intent.json",
+        "proof/phone/gestures.json",
+        "proof/phone/recovery.json",
+        "proof/phone/guide.jpg"
+      ]
+    },
+    {
+      "RequirementId": "motion.cancel",
+      "OriginalInstruction": "cancel",
+      "AssignedResponsibility": "motion",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "gestures.js",
+        "thumbprint.js",
+        "mobile.js",
+        "proof/intent.json",
+        "proof/phone/gestures.json",
+        "proof/phone/recovery.json",
+        "proof/phone/guide.jpg"
+      ]
+    },
+    {
+      "RequirementId": "motion.focus",
+      "OriginalInstruction": "focus",
+      "AssignedResponsibility": "motion",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "gestures.js",
+        "thumbprint.js",
+        "mobile.js",
+        "proof/intent.json",
+        "proof/phone/gestures.json",
+        "proof/phone/recovery.json",
+        "proof/phone/guide.jpg"
+      ]
+    },
+    {
+      "RequirementId": "motion.sensitivity",
+      "OriginalInstruction": "sensitivity",
+      "AssignedResponsibility": "motion",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "gestures.js",
+        "thumbprint.js",
+        "mobile.js",
+        "proof/intent.json",
+        "proof/phone/gestures.json",
+        "proof/phone/recovery.json",
+        "proof/phone/guide.jpg"
+      ]
+    },
+    {
+      "RequirementId": "motion.mirror",
+      "OriginalInstruction": "mirror",
+      "AssignedResponsibility": "motion",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "gestures.js",
+        "thumbprint.js",
+        "mobile.js",
+        "proof/intent.json",
+        "proof/phone/gestures.json",
+        "proof/phone/recovery.json",
+        "proof/phone/guide.jpg"
+      ]
+    },
+    {
+      "RequirementId": "motion.tutorial",
+      "OriginalInstruction": "tutorial",
+      "AssignedResponsibility": "motion",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "gestures.js",
+        "thumbprint.js",
+        "mobile.js",
+        "proof/intent.json",
+        "proof/phone/gestures.json",
+        "proof/phone/recovery.json",
+        "proof/phone/guide.jpg"
+      ]
+    },
+    {
+      "RequirementId": "motion.accessibility",
+      "OriginalInstruction": "accessibility",
+      "AssignedResponsibility": "motion",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "gestures.js",
+        "thumbprint.js",
+        "mobile.js",
+        "proof/intent.json",
+        "proof/phone/gestures.json",
+        "proof/phone/recovery.json",
+        "proof/phone/guide.jpg"
+      ]
+    },
+    {
+      "RequirementId": "motion.conflict",
+      "OriginalInstruction": "conflict",
+      "AssignedResponsibility": "motion",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "gestures.js",
+        "thumbprint.js",
+        "mobile.js",
+        "proof/intent.json",
+        "proof/phone/gestures.json",
+        "proof/phone/recovery.json",
+        "proof/phone/guide.jpg"
+      ]
+    },
+    {
+      "RequirementId": "motion.device",
+      "OriginalInstruction": "device",
+      "AssignedResponsibility": "motion",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Pending",
+      "OutstandingWork": "Check gestures and fullscreen on hardware",
+      "BlockerWhereApplicable": "No physical phone connected",
+      "EvidencePath": [
+        "gestures.js",
+        "thumbprint.js",
+        "mobile.js",
+        "proof/intent.json",
+        "proof/phone/gestures.json",
+        "proof/phone/recovery.json",
+        "proof/phone/guide.jpg"
+      ]
+    },
+    {
+      "RequirementId": "pose.rest",
+      "OriginalInstruction": "rest",
+      "AssignedResponsibility": "pose",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "kinetic/pose.js",
+        "game.js",
+        "proof/kinetic.json",
+        "proof/cycle.json",
+        "proof/Kinetic-cycle.mp4",
+        "Gallery.html"
+      ]
+    },
+    {
+      "RequirementId": "pose.layered",
+      "OriginalInstruction": "layered",
+      "AssignedResponsibility": "pose",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "kinetic/pose.js",
+        "game.js",
+        "proof/kinetic.json",
+        "proof/cycle.json",
+        "proof/Kinetic-cycle.mp4",
+        "Gallery.html"
+      ]
+    },
+    {
+      "RequirementId": "pose.contact",
+      "OriginalInstruction": "contact",
+      "AssignedResponsibility": "pose",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "kinetic/pose.js",
+        "game.js",
+        "proof/kinetic.json",
+        "proof/cycle.json",
+        "proof/Kinetic-cycle.mp4",
+        "Gallery.html"
+      ]
+    },
+    {
+      "RequirementId": "pose.cell",
+      "OriginalInstruction": "cell",
+      "AssignedResponsibility": "pose",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "kinetic/pose.js",
+        "game.js",
+        "proof/kinetic.json",
+        "proof/cycle.json",
+        "proof/Kinetic-cycle.mp4",
+        "Gallery.html"
+      ]
+    },
+    {
+      "RequirementId": "pose.reset",
+      "OriginalInstruction": "reset",
+      "AssignedResponsibility": "pose",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "kinetic/pose.js",
+        "game.js",
+        "proof/kinetic.json",
+        "proof/cycle.json",
+        "proof/Kinetic-cycle.mp4",
+        "Gallery.html"
+      ]
+    },
+    {
+      "RequirementId": "pose.counter",
+      "OriginalInstruction": "counter",
+      "AssignedResponsibility": "pose",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "kinetic/pose.js",
+        "game.js",
+        "proof/kinetic.json",
+        "proof/cycle.json",
+        "proof/Kinetic-cycle.mp4",
+        "Gallery.html"
+      ]
+    },
+    {
+      "RequirementId": "pose.scope",
+      "OriginalInstruction": "scope",
+      "AssignedResponsibility": "pose",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "kinetic/pose.js",
+        "game.js",
+        "proof/kinetic.json",
+        "proof/cycle.json",
+        "proof/Kinetic-cycle.mp4",
+        "Gallery.html"
+      ]
+    },
+    {
+      "RequirementId": "pose.secondary",
+      "OriginalInstruction": "secondary",
+      "AssignedResponsibility": "pose",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "kinetic/pose.js",
+        "game.js",
+        "proof/kinetic.json",
+        "proof/cycle.json",
+        "proof/Kinetic-cycle.mp4",
+        "Gallery.html"
+      ]
+    },
+    {
+      "RequirementId": "pose.gait",
+      "OriginalInstruction": "gait",
+      "AssignedResponsibility": "pose",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "kinetic/pose.js",
+        "game.js",
+        "proof/kinetic.json",
+        "proof/cycle.json",
+        "proof/Kinetic-cycle.mp4",
+        "Gallery.html"
+      ]
+    },
+    {
+      "RequirementId": "pose.pause",
+      "OriginalInstruction": "pause",
+      "AssignedResponsibility": "pose",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "kinetic/pose.js",
+        "game.js",
+        "proof/kinetic.json",
+        "proof/cycle.json",
+        "proof/Kinetic-cycle.mp4",
+        "Gallery.html"
+      ]
+    },
+    {
+      "RequirementId": "pose.recovery",
+      "OriginalInstruction": "recovery",
+      "AssignedResponsibility": "pose",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "kinetic/pose.js",
+        "game.js",
+        "proof/kinetic.json",
+        "proof/cycle.json",
+        "proof/Kinetic-cycle.mp4",
+        "Gallery.html"
+      ]
+    },
+    {
+      "RequirementId": "robots.identity",
+      "OriginalInstruction": "identity",
+      "AssignedResponsibility": "robots",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "encounter.js",
+        "instruments.js",
+        "proof/kinetic.json",
+        "proof/critical.jpg",
+        "proof/settled.jpg"
+      ]
+    },
+    {
+      "RequirementId": "robots.states",
+      "OriginalInstruction": "states",
+      "AssignedResponsibility": "robots",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "encounter.js",
+        "instruments.js",
+        "proof/kinetic.json",
+        "proof/critical.jpg",
+        "proof/settled.jpg"
+      ]
+    },
+    {
+      "RequirementId": "robots.cracks",
+      "OriginalInstruction": "cracks",
+      "AssignedResponsibility": "robots",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "encounter.js",
+        "instruments.js",
+        "proof/kinetic.json",
+        "proof/critical.jpg",
+        "proof/settled.jpg"
+      ]
+    },
+    {
+      "RequirementId": "robots.flicker",
+      "OriginalInstruction": "flicker",
+      "AssignedResponsibility": "robots",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "encounter.js",
+        "instruments.js",
+        "proof/kinetic.json",
+        "proof/critical.jpg",
+        "proof/settled.jpg"
+      ]
+    },
+    {
+      "RequirementId": "robots.malfunction",
+      "OriginalInstruction": "malfunction",
+      "AssignedResponsibility": "robots",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "encounter.js",
+        "instruments.js",
+        "proof/kinetic.json",
+        "proof/critical.jpg",
+        "proof/settled.jpg"
+      ]
+    },
+    {
+      "RequirementId": "robots.audio",
+      "OriginalInstruction": "audio",
+      "AssignedResponsibility": "robots",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "encounter.js",
+        "instruments.js",
+        "proof/kinetic.json",
+        "proof/critical.jpg",
+        "proof/settled.jpg"
+      ]
+    },
+    {
+      "RequirementId": "robots.sparks",
+      "OriginalInstruction": "sparks",
+      "AssignedResponsibility": "robots",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "encounter.js",
+        "instruments.js",
+        "proof/kinetic.json",
+        "proof/critical.jpg",
+        "proof/settled.jpg"
+      ]
+    },
+    {
+      "RequirementId": "robots.pool",
+      "OriginalInstruction": "pool",
+      "AssignedResponsibility": "robots",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "encounter.js",
+        "instruments.js",
+        "proof/kinetic.json",
+        "proof/critical.jpg",
+        "proof/settled.jpg"
+      ]
+    },
+    {
+      "RequirementId": "robots.plasma",
+      "OriginalInstruction": "plasma",
+      "AssignedResponsibility": "robots",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "encounter.js",
+        "instruments.js",
+        "proof/kinetic.json",
+        "proof/critical.jpg",
+        "proof/settled.jpg"
+      ]
+    },
+    {
+      "RequirementId": "robots.recovery",
+      "OriginalInstruction": "recovery",
+      "AssignedResponsibility": "robots",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "encounter.js",
+        "instruments.js",
+        "proof/kinetic.json",
+        "proof/critical.jpg",
+        "proof/settled.jpg"
+      ]
+    },
+    {
+      "RequirementId": "world.rapier",
+      "OriginalInstruction": "rapier",
+      "AssignedResponsibility": "world",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "wreck.js",
+        "proof/physics.json",
+        "proof/challenge.json",
+        "proof/phone/mission.json"
+      ]
+    },
+    {
+      "RequirementId": "world.collapse",
+      "OriginalInstruction": "collapse",
+      "AssignedResponsibility": "world",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "wreck.js",
+        "proof/physics.json",
+        "proof/challenge.json",
+        "proof/phone/mission.json"
+      ]
+    },
+    {
+      "RequirementId": "world.floor",
+      "OriginalInstruction": "floor",
+      "AssignedResponsibility": "world",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "wreck.js",
+        "proof/physics.json",
+        "proof/challenge.json",
+        "proof/phone/mission.json"
+      ]
+    },
+    {
+      "RequirementId": "world.rotate",
+      "OriginalInstruction": "rotate",
+      "AssignedResponsibility": "world",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "wreck.js",
+        "proof/physics.json",
+        "proof/challenge.json",
+        "proof/phone/mission.json"
+      ]
+    },
+    {
+      "RequirementId": "world.sleep",
+      "OriginalInstruction": "sleep",
+      "AssignedResponsibility": "world",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "wreck.js",
+        "proof/physics.json",
+        "proof/challenge.json",
+        "proof/phone/mission.json"
+      ]
+    },
+    {
+      "RequirementId": "world.walls",
+      "OriginalInstruction": "walls",
+      "AssignedResponsibility": "world",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "wreck.js",
+        "proof/physics.json",
+        "proof/challenge.json",
+        "proof/phone/mission.json"
+      ]
+    },
+    {
+      "RequirementId": "world.nudge",
+      "OriginalInstruction": "nudge",
+      "AssignedResponsibility": "world",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "wreck.js",
+        "proof/physics.json",
+        "proof/challenge.json",
+        "proof/phone/mission.json"
+      ]
+    },
+    {
+      "RequirementId": "world.traversal",
+      "OriginalInstruction": "traversal",
+      "AssignedResponsibility": "world",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "wreck.js",
+        "proof/physics.json",
+        "proof/challenge.json",
+        "proof/phone/mission.json"
+      ]
+    },
+    {
+      "RequirementId": "world.checkpoint",
+      "OriginalInstruction": "checkpoint",
+      "AssignedResponsibility": "world",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "wreck.js",
+        "proof/physics.json",
+        "proof/challenge.json",
+        "proof/phone/mission.json"
+      ]
+    },
+    {
+      "RequirementId": "world.bounded",
+      "OriginalInstruction": "bounded",
+      "AssignedResponsibility": "world",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "wreck.js",
+        "proof/physics.json",
+        "proof/challenge.json",
+        "proof/phone/mission.json"
+      ]
+    },
+    {
+      "RequirementId": "director.shared",
+      "OriginalInstruction": "shared",
+      "AssignedResponsibility": "director",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "encounter.js",
+        "proof/kinetic.json",
+        "proof/film-timing.json",
+        "proof/loop.json",
+        "proof/input.json"
+      ]
+    },
+    {
+      "RequirementId": "director.seven",
+      "OriginalInstruction": "seven",
+      "AssignedResponsibility": "director",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "encounter.js",
+        "proof/kinetic.json",
+        "proof/film-timing.json",
+        "proof/loop.json",
+        "proof/input.json"
+      ]
+    },
+    {
+      "RequirementId": "director.variations",
+      "OriginalInstruction": "variations",
+      "AssignedResponsibility": "director",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "encounter.js",
+        "proof/kinetic.json",
+        "proof/film-timing.json",
+        "proof/loop.json",
+        "proof/input.json"
+      ]
+    },
+    {
+      "RequirementId": "director.signal",
+      "OriginalInstruction": "signal",
+      "AssignedResponsibility": "director",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "encounter.js",
+        "proof/kinetic.json",
+        "proof/film-timing.json",
+        "proof/loop.json",
+        "proof/input.json"
+      ]
+    },
+    {
+      "RequirementId": "director.events",
+      "OriginalInstruction": "events",
+      "AssignedResponsibility": "director",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "encounter.js",
+        "proof/kinetic.json",
+        "proof/film-timing.json",
+        "proof/loop.json",
+        "proof/input.json"
+      ]
+    },
+    {
+      "RequirementId": "director.difficulty",
+      "OriginalInstruction": "difficulty",
+      "AssignedResponsibility": "director",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "encounter.js",
+        "proof/kinetic.json",
+        "proof/film-timing.json",
+        "proof/loop.json",
+        "proof/input.json"
+      ]
+    },
+    {
+      "RequirementId": "director.pacing",
+      "OriginalInstruction": "pacing",
+      "AssignedResponsibility": "director",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "encounter.js",
+        "proof/kinetic.json",
+        "proof/film-timing.json",
+        "proof/loop.json",
+        "proof/input.json"
+      ]
+    },
+    {
+      "RequirementId": "director.replay",
+      "OriginalInstruction": "replay",
+      "AssignedResponsibility": "director",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "encounter.js",
+        "proof/kinetic.json",
+        "proof/film-timing.json",
+        "proof/loop.json",
+        "proof/input.json"
+      ]
+    },
+    {
+      "RequirementId": "director.win",
+      "OriginalInstruction": "win",
+      "AssignedResponsibility": "director",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "encounter.js",
+        "proof/kinetic.json",
+        "proof/film-timing.json",
+        "proof/loop.json",
+        "proof/input.json"
+      ]
+    },
+    {
+      "RequirementId": "mix.recordings",
+      "OriginalInstruction": "recordings",
+      "AssignedResponsibility": "mix",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "sound.js",
+        "foley/sources.json",
+        "proof/kinetic.json",
+        "proof/cues.json",
+        "proof/film.json"
+      ]
+    },
+    {
+      "RequirementId": "mix.positional",
+      "OriginalInstruction": "positional",
+      "AssignedResponsibility": "mix",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "sound.js",
+        "foley/sources.json",
+        "proof/kinetic.json",
+        "proof/cues.json",
+        "proof/film.json"
+      ]
+    },
+    {
+      "RequirementId": "mix.distance",
+      "OriginalInstruction": "distance",
+      "AssignedResponsibility": "mix",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "sound.js",
+        "foley/sources.json",
+        "proof/kinetic.json",
+        "proof/cues.json",
+        "proof/film.json"
+      ]
+    },
+    {
+      "RequirementId": "mix.sync",
+      "OriginalInstruction": "sync",
+      "AssignedResponsibility": "mix",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "sound.js",
+        "foley/sources.json",
+        "proof/kinetic.json",
+        "proof/cues.json",
+        "proof/film.json"
+      ]
+    },
+    {
+      "RequirementId": "mix.voices",
+      "OriginalInstruction": "voices",
+      "AssignedResponsibility": "mix",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "sound.js",
+        "foley/sources.json",
+        "proof/kinetic.json",
+        "proof/cues.json",
+        "proof/film.json"
+      ]
+    },
+    {
+      "RequirementId": "mix.categories",
+      "OriginalInstruction": "categories",
+      "AssignedResponsibility": "mix",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "sound.js",
+        "foley/sources.json",
+        "proof/kinetic.json",
+        "proof/cues.json",
+        "proof/film.json"
+      ]
+    },
+    {
+      "RequirementId": "test.matched",
+      "OriginalInstruction": "matched",
+      "AssignedResponsibility": "test",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/baseline.json",
+        "proof/matched.json",
+        "proof/mission-fps.json",
+        "proof/sustained.json",
+        "proof/kinetic.json",
+        "proof/physics.json",
+        "proof/clean.log",
+        "proof/phone/mission.json",
+        "proof/collision.json"
+      ]
+    },
+    {
+      "RequirementId": "test.mission",
+      "OriginalInstruction": "mission",
+      "AssignedResponsibility": "test",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/baseline.json",
+        "proof/matched.json",
+        "proof/mission-fps.json",
+        "proof/sustained.json",
+        "proof/kinetic.json",
+        "proof/physics.json",
+        "proof/clean.log",
+        "proof/phone/mission.json",
+        "proof/collision.json"
+      ]
+    },
+    {
+      "RequirementId": "test.sustained",
+      "OriginalInstruction": "sustained",
+      "AssignedResponsibility": "test",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/baseline.json",
+        "proof/matched.json",
+        "proof/mission-fps.json",
+        "proof/sustained.json",
+        "proof/kinetic.json",
+        "proof/physics.json",
+        "proof/clean.log",
+        "proof/phone/mission.json",
+        "proof/collision.json"
+      ]
+    },
+    {
+      "RequirementId": "test.peak",
+      "OriginalInstruction": "peak",
+      "AssignedResponsibility": "test",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/baseline.json",
+        "proof/matched.json",
+        "proof/mission-fps.json",
+        "proof/sustained.json",
+        "proof/kinetic.json",
+        "proof/physics.json",
+        "proof/clean.log",
+        "proof/phone/mission.json",
+        "proof/collision.json"
+      ]
+    },
+    {
+      "RequirementId": "test.physics",
+      "OriginalInstruction": "physics",
+      "AssignedResponsibility": "test",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/baseline.json",
+        "proof/matched.json",
+        "proof/mission-fps.json",
+        "proof/sustained.json",
+        "proof/kinetic.json",
+        "proof/physics.json",
+        "proof/clean.log",
+        "proof/phone/mission.json",
+        "proof/collision.json"
+      ]
+    },
+    {
+      "RequirementId": "test.mobile",
+      "OriginalInstruction": "mobile",
+      "AssignedResponsibility": "test",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/baseline.json",
+        "proof/matched.json",
+        "proof/mission-fps.json",
+        "proof/sustained.json",
+        "proof/kinetic.json",
+        "proof/physics.json",
+        "proof/clean.log",
+        "proof/phone/mission.json",
+        "proof/collision.json"
+      ]
+    },
+    {
+      "RequirementId": "test.rendering",
+      "OriginalInstruction": "rendering",
+      "AssignedResponsibility": "test",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/baseline.json",
+        "proof/matched.json",
+        "proof/mission-fps.json",
+        "proof/sustained.json",
+        "proof/kinetic.json",
+        "proof/physics.json",
+        "proof/clean.log",
+        "proof/phone/mission.json",
+        "proof/collision.json"
+      ]
+    },
+    {
+      "RequirementId": "test.clean",
+      "OriginalInstruction": "clean",
+      "AssignedResponsibility": "test",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/baseline.json",
+        "proof/matched.json",
+        "proof/mission-fps.json",
+        "proof/sustained.json",
+        "proof/kinetic.json",
+        "proof/physics.json",
+        "proof/clean.log",
+        "proof/phone/mission.json",
+        "proof/collision.json"
+      ]
+    },
+    {
+      "RequirementId": "delivery.html",
+      "OriginalInstruction": "html",
+      "AssignedResponsibility": "delivery",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "WHITEOUT.html",
+        "WHITEOUT-source.zip",
+        "WHITEOUT.mp4",
+        "Gallery.html",
+        "REPORT.md",
+        "README.md",
+        "capability.json",
+        "BLACKBOX.json"
+      ]
+    },
+    {
+      "RequirementId": "delivery.source",
+      "OriginalInstruction": "source",
+      "AssignedResponsibility": "delivery",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "WHITEOUT.html",
+        "WHITEOUT-source.zip",
+        "WHITEOUT.mp4",
+        "Gallery.html",
+        "REPORT.md",
+        "README.md",
+        "capability.json",
+        "BLACKBOX.json"
+      ]
+    },
+    {
+      "RequirementId": "delivery.video",
+      "OriginalInstruction": "video",
+      "AssignedResponsibility": "delivery",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "WHITEOUT.html",
+        "WHITEOUT-source.zip",
+        "WHITEOUT.mp4",
+        "Gallery.html",
+        "REPORT.md",
+        "README.md",
+        "capability.json",
+        "BLACKBOX.json"
+      ]
+    },
+    {
+      "RequirementId": "delivery.receipt",
+      "OriginalInstruction": "receipt",
+      "AssignedResponsibility": "delivery",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "WHITEOUT.html",
+        "WHITEOUT-source.zip",
+        "WHITEOUT.mp4",
+        "Gallery.html",
+        "REPORT.md",
+        "README.md",
+        "capability.json",
+        "BLACKBOX.json"
+      ]
+    },
+    {
+      "RequirementId": "delivery.report",
+      "OriginalInstruction": "report",
+      "AssignedResponsibility": "delivery",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "WHITEOUT.html",
+        "WHITEOUT-source.zip",
+        "WHITEOUT.mp4",
+        "Gallery.html",
+        "REPORT.md",
+        "README.md",
+        "capability.json",
+        "BLACKBOX.json"
+      ]
+    },
+    {
+      "RequirementId": "delivery.handoff",
+      "OriginalInstruction": "handoff",
+      "AssignedResponsibility": "delivery",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "WHITEOUT.html",
+        "WHITEOUT-source.zip",
+        "WHITEOUT.mp4",
+        "Gallery.html",
+        "REPORT.md",
+        "README.md",
+        "capability.json",
+        "BLACKBOX.json"
+      ]
+    },
+    {
+      "RequirementId": "delivery.registry",
+      "OriginalInstruction": "registry",
+      "AssignedResponsibility": "delivery",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "WHITEOUT.html",
+        "WHITEOUT-source.zip",
+        "WHITEOUT.mp4",
+        "Gallery.html",
+        "REPORT.md",
+        "README.md",
+        "capability.json",
+        "BLACKBOX.json"
+      ]
+    },
+    {
+      "RequirementId": "delivery.reproduce",
+      "OriginalInstruction": "reproduce",
+      "AssignedResponsibility": "delivery",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "WHITEOUT.html",
+        "WHITEOUT-source.zip",
+        "WHITEOUT.mp4",
+        "Gallery.html",
+        "REPORT.md",
+        "README.md",
+        "capability.json",
+        "BLACKBOX.json"
+      ]
+    },
+    {
+      "RequirementId": "delivery.scope",
+      "OriginalInstruction": "scope",
+      "AssignedResponsibility": "delivery",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "WHITEOUT.html",
+        "WHITEOUT-source.zip",
+        "WHITEOUT.mp4",
+        "Gallery.html",
+        "REPORT.md",
+        "README.md",
+        "capability.json",
+        "BLACKBOX.json"
+      ]
+    },
+    {
+      "RequirementId": "burstSpread",
+      "OriginalInstruction": "Small burst spread with distinct impact points",
+      "AssignedResponsibility": "test",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/baseline.json",
+        "proof/matched.json",
+        "proof/mission-fps.json",
+        "proof/sustained.json",
+        "proof/kinetic.json",
+        "proof/physics.json",
+        "proof/clean.log",
+        "proof/phone/mission.json",
+        "proof/collision.json"
+      ]
+    },
+    {
+      "RequirementId": "wallGroup",
+      "OriginalInstruction": "Small burst spread with distinct impact points",
+      "AssignedResponsibility": "test",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/baseline.json",
+        "proof/matched.json",
+        "proof/mission-fps.json",
+        "proof/sustained.json",
+        "proof/kinetic.json",
+        "proof/physics.json",
+        "proof/clean.log",
+        "proof/phone/mission.json",
+        "proof/collision.json"
+      ]
+    },
+    {
+      "RequirementId": "motion.ridges",
+      "OriginalInstruction": "Transparent mirrored thumbprint guides with individual ridge detail",
+      "AssignedResponsibility": "motion",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "gestures.js",
+        "thumbprint.js",
+        "mobile.js",
+        "proof/intent.json",
+        "proof/phone/gestures.json",
+        "proof/phone/recovery.json",
+        "proof/phone/guide.jpg"
+      ]
+    },
+    {
+      "RequirementId": "motion.prints",
+      "OriginalInstruction": "Independent, more visible oval thumb guides",
+      "AssignedResponsibility": "motion",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "gestures.js",
+        "thumbprint.js",
+        "mobile.js",
+        "proof/intent.json",
+        "proof/phone/gestures.json",
+        "proof/phone/recovery.json",
+        "proof/phone/guide.jpg"
+      ]
+    },
+    {
+      "RequirementId": "pose.spread",
+      "OriginalInstruction": "Three distinct simulated contacts with a fixed dot",
+      "AssignedResponsibility": "test",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/baseline.json",
+        "proof/matched.json",
+        "proof/mission-fps.json",
+        "proof/sustained.json",
+        "proof/kinetic.json",
+        "proof/physics.json",
+        "proof/clean.log",
+        "proof/phone/mission.json",
+        "proof/collision.json"
+      ]
+    }
+  ]
+}

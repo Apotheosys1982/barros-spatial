@@ -1,0 +1,45 @@
+{
+  "api": 1,
+  "backend": "Three.WebGLRenderer",
+  "units": "metres",
+  "axes": "Y up, -Z forward",
+  "plugins": {
+    "alpine": {
+      "entry": "alpine.js",
+      "requires": [
+        "native/ridge.wasm"
+      ]
+    },
+    "dome": {
+      "entry": "dome.js",
+      "controls": [
+        "azimuth",
+        "elevation",
+        "lights"
+      ]
+    },
+    "retreat": {
+      "entry": "retreat.js",
+      "controls": [
+        "door",
+        "lights"
+      ],
+      "requires": [
+        "envelope.js",
+        "library.js",
+        "salon.js",
+        "sofa.js",
+        "lighting.f32"
+      ]
+    }
+  },
+  "actions": {
+    "build": "node compile.js world.json summit",
+    "verify": "node test.js",
+    "cinema": "node film.js",
+    "review": "node verify-review.js",
+    "scope": "python3 scope.py",
+    "assetViews": "node station-test.js",
+    "maps": "shasum -a 256 -c channels.sha"
+  }
+}

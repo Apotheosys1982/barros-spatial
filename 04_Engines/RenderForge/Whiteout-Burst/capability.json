@@ -1,0 +1,37 @@
+{
+  "identifier": "renderforge.whiteout.burst",
+  "version": "1.1.0",
+  "purpose": "Landscape two-thumb gestures, zoom, three-round arcade bursts, swept contacts and recording-based sound",
+  "entry": "game.js",
+  "inputs": [
+    "plan.json",
+    "assets",
+    "art.json",
+    "frost/art.json",
+    "lib",
+    "index.html",
+    "foley",
+    "rounds.js",
+    "mobile.js"
+  ],
+  "output": "WHITEOUT.html",
+  "host": "Node 22, locked npm packages, optional C++17 rebuild, WebGL2 float render targets",
+  "rebuild": "npm ci --offline --no-audit --no-fund && node build.mjs",
+  "checks": [
+    "node test.mjs",
+    "node phone.mjs",
+    "node standalone.mjs",
+    "node run.mjs --challenge",
+    "node run.mjs --phone",
+    "node run.mjs",
+    "node perf.mjs frames 20",
+    "node collision-test.mjs"
+  ],
+  "reuse": "Use thumbs with movement, turn, fire-state, grenade, pause and focus-toggle callbacks. Use rounds with the MotionForge collision world, moving drone proxies, scene and audio callbacks. Check the thin-wall, crossing and delayed-contact regressions plus the two-thumb tests.",
+  "limits": [
+    "Static indirect field",
+    "Two-view foreground",
+    "Browser fullscreen or standalone launch required on phones",
+    "Real phone performance and artistic sign-off remain open"
+  ]
+}

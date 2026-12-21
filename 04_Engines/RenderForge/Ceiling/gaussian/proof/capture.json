@@ -1,0 +1,68 @@
+{
+  "vertices": 41820,
+  "triangles": 22994,
+  "dim": 184,
+  "span": 2.88,
+  "cameras": [
+    {
+      "axis": 0,
+      "sign": -1,
+      "screen": [
+        1,
+        2
+      ],
+      "hits": 7042
+    },
+    {
+      "axis": 0,
+      "sign": 1,
+      "screen": [
+        1,
+        2
+      ],
+      "hits": 7042
+    },
+    {
+      "axis": 1,
+      "sign": -1,
+      "screen": [
+        2,
+        0
+      ],
+      "hits": 9353
+    },
+    {
+      "axis": 1,
+      "sign": 1,
+      "screen": [
+        2,
+        0
+      ],
+      "hits": 9353
+    },
+    {
+      "axis": 2,
+      "sign": -1,
+      "screen": [
+        0,
+        1
+      ],
+      "hits": 7044
+    },
+    {
+      "axis": 2,
+      "sign": 1,
+      "screen": [
+        0,
+        1
+      ],
+      "hits": 7044
+    }
+  ],
+  "count": 46878,
+  "shared": 4759,
+  "cells": 7079,
+  "peakError": 0.005647058823529232,
+  "bytes": 70790,
+  "hash": "aca6a2eee6aca9c13e0e5e6b19e96db8a1339346c68ee9132b8d8059c04aa853"
+}

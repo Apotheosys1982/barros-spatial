@@ -1,0 +1,667 @@
+{
+  "frames": 8,
+  "views": [
+    [
+      "orchard",
+      [
+        0.3,
+        1.4,
+        4.8
+      ],
+      [
+        0,
+        2.2,
+        15
+      ],
+      43
+    ],
+    [
+      "reverse",
+      [
+        0.13,
+        1.36,
+        11.75
+      ],
+      [
+        -2.1,
+        1.67,
+        -7
+      ],
+      46
+    ],
+    [
+      "oblique",
+      [
+        -5.1,
+        1.53,
+        3.82
+      ],
+      [
+        -12,
+        2.2,
+        6
+      ],
+      46
+    ],
+    [
+      "overcast",
+      [
+        0.3,
+        1.4,
+        4.8
+      ],
+      [
+        0,
+        2.2,
+        15
+      ],
+      43
+    ]
+  ],
+  "results": {
+    "off": {
+      "stats": {
+        "mode": "off",
+        "state": "evicted",
+        "active": 0,
+        "templates": 0,
+        "mesh": 0,
+        "gaussian": 0,
+        "cellsPerTree": 7079,
+        "packedBytes": 70790,
+        "geometryBufferBytes": 0,
+        "resumes": 1,
+        "evictions": 1,
+        "decodeMs": 28.69999998807907
+      },
+      "meanFPS": 59.9250936329588,
+      "ms": {
+        "count": 8,
+        "min": 15.399999976158142,
+        "median": 16.69999998807907,
+        "mean": 16.6875,
+        "p95": 17.900000035762787,
+        "p99": 17.900000035762787,
+        "peak": 17.900000035762787
+      },
+      "submitMs": {
+        "count": 8,
+        "min": 0.2999999523162842,
+        "median": 0.3999999761581421,
+        "mean": 0.3500000089406967,
+        "p95": 0.40000003576278687,
+        "p99": 0.40000003576278687,
+        "peak": 0.40000003576278687
+      },
+      "gpuMs": {
+        "count": 2,
+        "min": 3.018375,
+        "median": 3.720958,
+        "mean": 3.3696665,
+        "p95": 3.720958,
+        "p99": 3.720958,
+        "peak": 3.720958
+      },
+      "calls": {
+        "count": 8,
+        "min": 14,
+        "median": 19,
+        "mean": 18.375,
+        "p95": 22,
+        "p99": 22,
+        "peak": 22
+      },
+      "triangles": {
+        "count": 8,
+        "min": 270658,
+        "median": 403936,
+        "mean": 389201,
+        "p95": 434248,
+        "p99": 434248,
+        "peak": 434248
+      },
+      "active": {
+        "count": 8,
+        "min": 0,
+        "median": 0,
+        "mean": 0,
+        "p95": 0,
+        "p99": 0,
+        "peak": 0
+      },
+      "proxyUnchanged": true,
+      "evicted": {
+        "mode": "off",
+        "state": "evicted",
+        "active": 0,
+        "templates": 0,
+        "mesh": 0,
+        "gaussian": 0,
+        "cellsPerTree": 7079,
+        "packedBytes": 70790,
+        "geometryBufferBytes": 0,
+        "resumes": 1,
+        "evictions": 1,
+        "decodeMs": 28.69999998807907
+      },
+      "restored": {
+        "mode": "off",
+        "state": "evicted",
+        "active": 0,
+        "templates": 0,
+        "mesh": 0,
+        "gaussian": 0,
+        "cellsPerTree": 7079,
+        "packedBytes": 70790,
+        "geometryBufferBytes": 0,
+        "resumes": 1,
+        "evictions": 1,
+        "decodeMs": 28.69999998807907
+      },
+      "repeatable": true,
+      "pathError": {
+        "count": 10,
+        "min": 1.4337592592592592,
+        "median": 1.4380925925925927,
+        "mean": 1.4376518518518517,
+        "p95": 1.4432314814814815,
+        "p99": 1.4432314814814815,
+        "peak": 1.4432314814814815
+      },
+      "returnError": {
+        "count": 10,
+        "min": 0,
+        "median": 0,
+        "mean": 0,
+        "p95": 0,
+        "p99": 0,
+        "peak": 0
+      },
+      "error": 0
+    },
+    "mesh": {
+      "stats": {
+        "mode": "mesh",
+        "state": "active",
+        "active": 5,
+        "templates": 32,
+        "mesh": 32,
+        "gaussian": 0,
+        "cellsPerTree": 7079,
+        "packedBytes": 70790,
+        "geometryBufferBytes": 1643484,
+        "resumes": 2,
+        "evictions": 1,
+        "decodeMs": 8.200000047683716
+      },
+      "meanFPS": 60.01500374557063,
+      "ms": {
+        "count": 8,
+        "min": 16.5,
+        "median": 16.69999998807907,
+        "mean": 16.662500001490116,
+        "p95": 16.80000001192093,
+        "p99": 16.80000001192093,
+        "peak": 16.80000001192093
+      },
+      "submitMs": {
+        "count": 8,
+        "min": 0.2999999523162842,
+        "median": 0.3999999761581421,
+        "mean": 0.36249998956918716,
+        "p95": 0.40000003576278687,
+        "p99": 0.40000003576278687,
+        "peak": 0.40000003576278687
+      },
+      "gpuMs": {
+        "count": 2,
+        "min": 6.284124,
+        "median": 6.97975,
+        "mean": 6.631937000000001,
+        "p95": 6.97975,
+        "p99": 6.97975,
+        "peak": 6.97975
+      },
+      "calls": {
+        "count": 8,
+        "min": 19,
+        "median": 26,
+        "mean": 24.125,
+        "p95": 29,
+        "p99": 29,
+        "peak": 29
+      },
+      "triangles": {
+        "count": 8,
+        "min": 385628,
+        "median": 544600,
+        "mean": 521416.5,
+        "p95": 595206,
+        "p99": 595206,
+        "peak": 595206
+      },
+      "active": {
+        "count": 8,
+        "min": 5,
+        "median": 6,
+        "mean": 5.75,
+        "p95": 7,
+        "p99": 7,
+        "peak": 7
+      },
+      "proxyUnchanged": true,
+      "evicted": {
+        "mode": "mesh",
+        "state": "evicted",
+        "active": 0,
+        "templates": 0,
+        "mesh": 0,
+        "gaussian": 0,
+        "cellsPerTree": 7079,
+        "packedBytes": 70790,
+        "geometryBufferBytes": 0,
+        "resumes": 2,
+        "evictions": 2,
+        "decodeMs": 8.200000047683716
+      },
+      "restored": {
+        "mode": "mesh",
+        "state": "active",
+        "active": 5,
+        "templates": 32,
+        "mesh": 32,
+        "gaussian": 0,
+        "cellsPerTree": 7079,
+        "packedBytes": 70790,
+        "geometryBufferBytes": 1643484,
+        "resumes": 3,
+        "evictions": 2,
+        "decodeMs": 9.900000035762787
+      },
+      "repeatable": true,
+      "pathError": {
+        "count": 10,
+        "min": 1.3065555555555555,
+        "median": 1.3228888888888888,
+        "mean": 1.3224342592592593,
+        "p95": 1.3340277777777778,
+        "p99": 1.3340277777777778,
+        "peak": 1.3340277777777778
+      },
+      "returnError": {
+        "count": 10,
+        "min": 0,
+        "median": 0,
+        "mean": 0,
+        "p95": 0,
+        "p99": 0,
+        "peak": 0
+      },
+      "error": 0
+    },
+    "gaussian": {
+      "stats": {
+        "mode": "gaussian",
+        "state": "active",
+        "active": 6,
+        "templates": 32,
+        "mesh": 0,
+        "gaussian": 32,
+        "cellsPerTree": 7079,
+        "packedBytes": 70790,
+        "geometryBufferBytes": 495950,
+        "resumes": 4,
+        "evictions": 3,
+        "decodeMs": 22.80000001192093
+      },
+      "meanFPS": 60.01500374557063,
+      "ms": {
+        "count": 8,
+        "min": 16.599999964237213,
+        "median": 16.69999998807907,
+        "mean": 16.662500001490116,
+        "p95": 16.80000001192093,
+        "p99": 16.80000001192093,
+        "peak": 16.80000001192093
+      },
+      "submitMs": {
+        "count": 8,
+        "min": 0.19999998807907104,
+        "median": 0.30000001192092896,
+        "mean": 0.2875000014901161,
+        "p95": 0.40000003576278687,
+        "p99": 0.40000003576278687,
+        "peak": 0.40000003576278687
+      },
+      "gpuMs": {
+        "count": 2,
+        "min": 4.822499,
+        "median": 6.016833,
+        "mean": 5.419665999999999,
+        "p95": 6.016833,
+        "p99": 6.016833,
+        "peak": 6.016833
+      },
+      "calls": {
+        "count": 8,
+        "min": 20,
+        "median": 26,
+        "mean": 25.375,
+        "p95": 30,
+        "p99": 30,
+        "peak": 30
+      },
+      "triangles": {
+        "count": 8,
+        "min": 355606,
+        "median": 503042,
+        "mean": 488307,
+        "p95": 547512,
+        "p99": 547512,
+        "peak": 547512
+      },
+      "active": {
+        "count": 8,
+        "min": 6,
+        "median": 7,
+        "mean": 7,
+        "p95": 8,
+        "p99": 8,
+        "peak": 8
+      },
+      "proxyUnchanged": true,
+      "evicted": {
+        "mode": "gaussian",
+        "state": "evicted",
+        "active": 0,
+        "templates": 0,
+        "mesh": 0,
+        "gaussian": 0,
+        "cellsPerTree": 7079,
+        "packedBytes": 70790,
+        "geometryBufferBytes": 0,
+        "resumes": 4,
+        "evictions": 4,
+        "decodeMs": 22.80000001192093
+      },
+      "restored": {
+        "mode": "gaussian",
+        "state": "active",
+        "active": 6,
+        "templates": 32,
+        "mesh": 0,
+        "gaussian": 32,
+        "cellsPerTree": 7079,
+        "packedBytes": 70790,
+        "geometryBufferBytes": 495950,
+        "resumes": 5,
+        "evictions": 4,
+        "decodeMs": 23.599999964237213
+      },
+      "repeatable": true,
+      "pathError": {
+        "count": 10,
+        "min": 0.9790925925925926,
+        "median": 0.9829629629629629,
+        "mean": 0.9823962962962962,
+        "p95": 0.9876388888888888,
+        "p99": 0.9876388888888888,
+        "peak": 0.9876388888888888
+      },
+      "returnError": {
+        "count": 10,
+        "min": 0,
+        "median": 0,
+        "mean": 0,
+        "p95": 0,
+        "p99": 0,
+        "peak": 0
+      },
+      "error": 0
+    },
+    "hybrid": {
+      "stats": {
+        "mode": "hybrid",
+        "state": "active",
+        "active": 11,
+        "templates": 64,
+        "mesh": 32,
+        "gaussian": 32,
+        "cellsPerTree": 7079,
+        "packedBytes": 70790,
+        "geometryBufferBytes": 1044314,
+        "resumes": 6,
+        "evictions": 5,
+        "decodeMs": 22.80000001192093
+      },
+      "meanFPS": 59.970014976426576,
+      "ms": {
+        "count": 8,
+        "min": 16.600000023841858,
+        "median": 16.69999998807907,
+        "mean": 16.67500000447035,
+        "p95": 16.700000047683716,
+        "p99": 16.700000047683716,
+        "peak": 16.700000047683716
+      },
+      "submitMs": {
+        "count": 8,
+        "min": 0.2999999523162842,
+        "median": 0.3999999761581421,
+        "mean": 0.36249999701976776,
+        "p95": 0.40000003576278687,
+        "p99": 0.40000003576278687,
+        "peak": 0.40000003576278687
+      },
+      "gpuMs": {
+        "count": 2,
+        "min": 7.6995,
+        "median": 9.419875,
+        "mean": 8.559687499999999,
+        "p95": 9.419875,
+        "p99": 9.419875,
+        "peak": 9.419875
+      },
+      "calls": {
+        "count": 8,
+        "min": 25,
+        "median": 33,
+        "mean": 31.125,
+        "p95": 37,
+        "p99": 37,
+        "peak": 37
+      },
+      "triangles": {
+        "count": 8,
+        "min": 400376,
+        "median": 559466,
+        "mean": 539792.5,
+        "p95": 610190,
+        "p99": 610190,
+        "peak": 610190
+      },
+      "active": {
+        "count": 8,
+        "min": 11,
+        "median": 13,
+        "mean": 12.75,
+        "p95": 15,
+        "p99": 15,
+        "peak": 15
+      },
+      "proxyUnchanged": true,
+      "evicted": {
+        "mode": "hybrid",
+        "state": "evicted",
+        "active": 0,
+        "templates": 0,
+        "mesh": 0,
+        "gaussian": 0,
+        "cellsPerTree": 7079,
+        "packedBytes": 70790,
+        "geometryBufferBytes": 0,
+        "resumes": 6,
+        "evictions": 6,
+        "decodeMs": 22.80000001192093
+      },
+      "restored": {
+        "mode": "hybrid",
+        "state": "active",
+        "active": 11,
+        "templates": 64,
+        "mesh": 32,
+        "gaussian": 32,
+        "cellsPerTree": 7079,
+        "packedBytes": 70790,
+        "geometryBufferBytes": 1044314,
+        "resumes": 7,
+        "evictions": 6,
+        "decodeMs": 24.100000023841858
+      },
+      "repeatable": true,
+      "pathError": {
+        "count": 10,
+        "min": 1.0570648148148147,
+        "median": 1.0620462962962962,
+        "mean": 1.0625027777777778,
+        "p95": 1.0684907407407407,
+        "p99": 1.0684907407407407,
+        "peak": 1.0684907407407407
+      },
+      "returnError": {
+        "count": 10,
+        "min": 0,
+        "median": 0,
+        "mean": 0,
+        "p95": 0,
+        "p99": 0,
+        "peak": 0
+      },
+      "error": 0
+    }
+  },
+  "timing": "Whole-scene rAF intervals and CPU draw submissions. Texture uploads and shader compilation warmed. GPU disjoint time if exposed. No readbacks in timed section.",
+  "distribution": {
+    "html": 34631373,
+    "packedBytes": 70790,
+    "base64Json": 94459,
+    "sharedRuntimeWithoutThree": {
+      "minifiedJSBytes": 101779,
+      "gzipJSBytes": 72105
+    },
+    "meshGeneratorWithoutThree": {
+      "minifiedJSBytes": 2744,
+      "gzipJSBytes": 1522
+    }
+  },
+  "build": {
+    "file": "Solstice-preview.html",
+    "hash": "057d035aa43b8af705fae620388912926402c86a094d920f2fdc5919b9b4719b",
+    "chrome": "159.0.8154.108"
+  },
+  "initial": {
+    "mode": "hybrid",
+    "state": "active",
+    "active": 26,
+    "templates": 64,
+    "mesh": 32,
+    "gaussian": 32,
+    "cellsPerTree": 7079,
+    "packedBytes": 70790,
+    "geometryBufferBytes": 1044314,
+    "resumes": 1,
+    "evictions": 0,
+    "decodeMs": 28.69999998807907
+  },
+  "width": 960,
+  "height": 540,
+  "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+  "correspondence": {
+    "orchard": {
+      "off": {
+        "pixels": 91870,
+        "changed": 81469,
+        "displayMAE": 25.78821160335251,
+        "peak": 139.66666666666666
+      },
+      "gaussian": {
+        "pixels": 91870,
+        "changed": 89447,
+        "displayMAE": 17.85727658648083,
+        "peak": 113.33333333333333
+      },
+      "hybrid": {
+        "pixels": 91870,
+        "changed": 83650,
+        "displayMAE": 15.09671274627207,
+        "peak": 108.33333333333333
+      },
+      "lowerOpaqueBand": {
+        "pixels": 230400,
+        "changed": 20537,
+        "displayMAE": 2.94387152777778,
+        "peak": 129.33333333333334
+      }
+    },
+    "reverse": {
+      "off": {
+        "pixels": 9052,
+        "changed": 8487,
+        "displayMAE": 35.7999337163057,
+        "peak": 121
+      },
+      "gaussian": {
+        "pixels": 9052,
+        "changed": 8584,
+        "displayMAE": 17.55335837384,
+        "peak": 106
+      },
+      "hybrid": {
+        "pixels": 9052,
+        "changed": 8150,
+        "displayMAE": 16.092023862129864,
+        "peak": 103.66666666666667
+      }
+    },
+    "oblique": {
+      "off": {
+        "pixels": 123063,
+        "changed": 111138,
+        "displayMAE": 42.25364244330143,
+        "peak": 214.33333333333334
+      },
+      "gaussian": {
+        "pixels": 123063,
+        "changed": 116873,
+        "displayMAE": 15.690367264463491,
+        "peak": 218.66666666666666
+      },
+      "hybrid": {
+        "pixels": 123063,
+        "changed": 107164,
+        "displayMAE": 13.249427799853029,
+        "peak": 222.33333333333334
+      }
+    },
+    "overcast": {
+      "off": {
+        "pixels": 91399,
+        "changed": 81343,
+        "displayMAE": 18.636545987009296,
+        "peak": 117
+      },
+      "gaussian": {
+        "pixels": 91399,
+        "changed": 87910,
+        "displayMAE": 11.018825880662547,
+        "peak": 97.66666666666667
+      },
+      "hybrid": {
+        "pixels": 91399,
+        "changed": 81155,
+        "displayMAE": 9.795719865644134,
+        "peak": 83.66666666666667
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parts": 14,
+  "facesBeforeBatch": 3046,
+  "importMs": 131.67500001145527,
+  "recipeAndSaveMs": 39.79841701220721,
+  "exportMs": 44.24562497297302,
+  "totalMs": 215.7190419966355,
+  "bytes": 153024
+}

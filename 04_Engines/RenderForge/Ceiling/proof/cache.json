@@ -1,0 +1,110 @@
+{
+  "cold": {
+    "ms": 17476.890165999997,
+    "miss": [
+      "mesh-house",
+      "mesh-rooms",
+      "mesh-garden",
+      "diffuse-oak",
+      "diffuse-walnut",
+      "diffuse-plaster",
+      "diffuse-travertine",
+      "diffuse-tile",
+      "diffuse-clay",
+      "diffuse-bronze",
+      "diffuse-iron",
+      "diffuse-boucle",
+      "diffuse-linen",
+      "diffuse-cedar",
+      "diffuse-cane",
+      "diffuse-gravel",
+      "diffuse-rock",
+      "diffuse-bark",
+      "diffuse-meadow",
+      "native-code",
+      "export-closed",
+      "GI-closed",
+      "export-open",
+      "GI-open",
+      "material-recipes",
+      "distribution"
+    ],
+    "output": "425d794a658be902d24d3a6bd9490960603ce06cc6be15622f042b38c257e943"
+  },
+  "warm": {
+    "ms": 274.4414160000015,
+    "miss": [],
+    "output": "425d794a658be902d24d3a6bd9490960603ce06cc6be15622f042b38c257e943"
+  },
+  "camera": {
+    "ms": 1225.451000000001,
+    "miss": [
+      "distribution"
+    ],
+    "output": "3a01f9ca2d762a498f45d7ccbd3bcd40d8be2857faa1defd551a9b51f4c901cc"
+  },
+  "corruption": {
+    "ms": 455.17112500000076,
+    "miss": [
+      "mesh-rooms"
+    ],
+    "output": "425d794a658be902d24d3a6bd9490960603ce06cc6be15622f042b38c257e943"
+  },
+  "roughness": {
+    "ms": 1162.9311669999988,
+    "miss": [
+      "material-recipes",
+      "distribution"
+    ],
+    "output": "9d67b491dca50cf7df755c955203207c20f34be81eef8b7363d799e205d248fc"
+  },
+  "policy": {
+    "ms": 1292.9513750000006,
+    "miss": [
+      "distribution"
+    ],
+    "output": "6489d244eb5f6e2d3aa0e79e212d7b08baf480b2eb13f59bdb64ffffea4e38b4"
+  },
+  "material": {
+    "ms": 12221.865083999997,
+    "miss": [
+      "diffuse-iron",
+      "export-closed",
+      "GI-closed",
+      "export-open",
+      "GI-open",
+      "material-recipes",
+      "distribution"
+    ],
+    "output": "8e906ff104499d9c3a687b3d4592af5ccc87d5f0369e5de14551ef284d79d6b5"
+  },
+  "geometry": {
+    "ms": 20359.106250000004,
+    "miss": [
+      "mesh-house",
+      "export-closed",
+      "GI-closed",
+      "export-open",
+      "GI-open",
+      "distribution"
+    ],
+    "output": "7a14948c85f17e8908f63934c900491f810397b350952502a9a2272692ba9a49"
+  },
+  "lighting": {
+    "ms": 18466.110082999992,
+    "miss": [
+      "export-closed",
+      "GI-closed",
+      "export-open",
+      "GI-open",
+      "distribution"
+    ],
+    "output": "8dc0fc9a2e8c0ebda130ad1a401c005bcf1e87b040a73392ff5624e40762344d"
+  },
+  "restored": {
+    "ms": 1048.9227919999976,
+    "miss": [],
+    "output": "425d794a658be902d24d3a6bd9490960603ce06cc6be15622f042b38c257e943"
+  },
+  "ratio": 63.68167902908613
+}

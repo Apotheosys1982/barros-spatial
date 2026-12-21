@@ -1,0 +1,434 @@
+{
+  "build": {
+    "file": "Arroyo.html",
+    "hash": "ffd4060e7ad1d3683fb0cdfe1222a56711cbd6ad02c2ef1f69728ebf890a6c90",
+    "chrome": "159.0.8154.108"
+  },
+  "width": 1280,
+  "frames": {
+    "street": {
+      "clear": true,
+      "size": [
+        1280,
+        720,
+        1280,
+        720
+      ],
+      "error": 0,
+      "camera": [
+        [
+          0.76,
+          1.4,
+          12.34
+        ],
+        [
+          -0.002452042599397834,
+          0.03732326451247803,
+          0.0000915823209405049,
+          0.999300231675096
+        ],
+        43
+      ],
+      "facade": {
+        "width": 1024,
+        "height": 448,
+        "bytesEstimate": 5505024,
+        "planes": [
+          2.7190001010894775,
+          2.7230000495910645
+        ],
+        "z": 2.721000075340271,
+        "frames": 3,
+        "coverage": 0.20133543474804014,
+        "skipped": 0,
+        "active": true
+      },
+      "grove": {
+        "mode": "hybrid",
+        "state": "active",
+        "active": 26,
+        "templates": 64,
+        "mesh": 32,
+        "gaussian": 32,
+        "cellsPerTree": 7079,
+        "packedBytes": 70790,
+        "geometryBufferBytes": 1044314,
+        "resumes": 1,
+        "evictions": 0,
+        "decodeMs": 24.399999976158142
+      },
+      "calls": 1
+    },
+    "glass": {
+      "clear": true,
+      "size": [
+        1280,
+        720,
+        1280,
+        720
+      ],
+      "error": 0,
+      "camera": [
+        [
+          0.12,
+          1.4,
+          5.87
+        ],
+        [
+          -0.004547005827364021,
+          0.3443541595692962,
+          0.0016678044192475552,
+          0.9388273302124032
+        ],
+        44
+      ],
+      "facade": {
+        "width": 1024,
+        "height": 448,
+        "bytesEstimate": 5505024,
+        "planes": [
+          2.7190001010894775,
+          2.7230000495910645
+        ],
+        "z": 2.721000075340271,
+        "frames": 4,
+        "coverage": 0.3697737197633856,
+        "skipped": 0,
+        "active": true
+      },
+      "grove": {
+        "mode": "hybrid",
+        "state": "active",
+        "active": 18,
+        "templates": 64,
+        "mesh": 32,
+        "gaussian": 32,
+        "cellsPerTree": 7079,
+        "packedBytes": 70790,
+        "geometryBufferBytes": 1044314,
+        "resumes": 1,
+        "evictions": 0,
+        "decodeMs": 24.399999976158142
+      },
+      "calls": 1
+    },
+    "listing": {
+      "clear": true,
+      "size": [
+        1280,
+        720,
+        1280,
+        720
+      ],
+      "error": 0,
+      "camera": [
+        [
+          5.65,
+          1.86,
+          12.34
+        ],
+        [
+          -0.022261293977389164,
+          0.24837209099256208,
+          0.005709551414664529,
+          0.9683920384994283
+        ],
+        39
+      ],
+      "facade": {
+        "width": 1024,
+        "height": 448,
+        "bytesEstimate": 5505024,
+        "planes": [
+          2.7190001010894775,
+          2.7230000495910645
+        ],
+        "z": 2.721000075340271,
+        "frames": 5,
+        "coverage": 0.16641882205899333,
+        "skipped": 0,
+        "active": true
+      },
+      "grove": {
+        "mode": "hybrid",
+        "state": "active",
+        "active": 24,
+        "templates": 64,
+        "mesh": 32,
+        "gaussian": 32,
+        "cellsPerTree": 7079,
+        "packedBytes": 70790,
+        "geometryBufferBytes": 1044314,
+        "resumes": 1,
+        "evictions": 0,
+        "decodeMs": 24.399999976158142
+      },
+      "calls": 1
+    },
+    "left": {
+      "clear": true,
+      "size": [
+        1280,
+        720,
+        1280,
+        720
+      ],
+      "error": 0,
+      "camera": [
+        [
+          -2,
+          1.52,
+          12.55
+        ],
+        [
+          -0.010709476980779183,
+          -0.09396645648663056,
+          -0.0010108630514561205,
+          0.9955172476225791
+        ],
+        41
+      ],
+      "facade": {
+        "width": 1024,
+        "height": 448,
+        "bytesEstimate": 5505024,
+        "planes": [
+          2.7190001010894775,
+          2.7230000495910645
+        ],
+        "z": 2.721000075340271,
+        "frames": 6,
+        "coverage": 0.21921010210272068,
+        "skipped": 0,
+        "active": true
+      },
+      "grove": {
+        "mode": "hybrid",
+        "state": "active",
+        "active": 24,
+        "templates": 64,
+        "mesh": 32,
+        "gaussian": 32,
+        "cellsPerTree": 7079,
+        "packedBytes": 70790,
+        "geometryBufferBytes": 1044314,
+        "resumes": 1,
+        "evictions": 0,
+        "decodeMs": 24.399999976158142
+      },
+      "calls": 1
+    },
+    "closer": {
+      "clear": true,
+      "size": [
+        1280,
+        720,
+        1280,
+        720
+      ],
+      "error": 0,
+      "camera": [
+        [
+          3,
+          1.6,
+          12.55
+        ],
+        [
+          -0.009067717799760996,
+          0.13869539766572367,
+          0.0012699787144590188,
+          0.9902927599019976
+        ],
+        41
+      ],
+      "facade": {
+        "width": 1024,
+        "height": 448,
+        "bytesEstimate": 5505024,
+        "planes": [
+          2.7190001010894775,
+          2.7230000495910645
+        ],
+        "z": 2.721000075340271,
+        "frames": 7,
+        "coverage": 0.19266339860293555,
+        "skipped": 0,
+        "active": true
+      },
+      "grove": {
+        "mode": "hybrid",
+        "state": "active",
+        "active": 25,
+        "templates": 64,
+        "mesh": 32,
+        "gaussian": 32,
+        "cellsPerTree": 7079,
+        "packedBytes": 70790,
+        "geometryBufferBytes": 1044314,
+        "resumes": 1,
+        "evictions": 0,
+        "decodeMs": 24.399999976158142
+      },
+      "calls": 1
+    },
+    "side": {
+      "clear": true,
+      "size": [
+        1280,
+        720,
+        1280,
+        720
+      ],
+      "error": 0,
+      "camera": [
+        [
+          7.02,
+          1.56,
+          11.7
+        ],
+        [
+          -0.01354319863981778,
+          0.30927139355346767,
+          0.004404951637190839,
+          0.9508671743735676
+        ],
+        39
+      ],
+      "facade": {
+        "width": 1024,
+        "height": 448,
+        "bytesEstimate": 5505024,
+        "planes": [
+          2.7190001010894775,
+          2.7230000495910645
+        ],
+        "z": 2.721000075340271,
+        "frames": 8,
+        "coverage": 0.1542003548829778,
+        "skipped": 0,
+        "active": true
+      },
+      "grove": {
+        "mode": "hybrid",
+        "state": "active",
+        "active": 24,
+        "templates": 64,
+        "mesh": 32,
+        "gaussian": 32,
+        "cellsPerTree": 7079,
+        "packedBytes": 70790,
+        "geometryBufferBytes": 1044314,
+        "resumes": 1,
+        "evictions": 0,
+        "decodeMs": 24.399999976158142
+      },
+      "calls": 1
+    },
+    "low": {
+      "clear": true,
+      "size": [
+        1280,
+        720,
+        1280,
+        720
+      ],
+      "error": 0,
+      "camera": [
+        [
+          1.1,
+          -0.152,
+          9.7
+        ],
+        [
+          0.029264669455726533,
+          0,
+          0,
+          0.9995716978394532
+        ],
+        40
+      ],
+      "facade": {
+        "width": 1024,
+        "height": 448,
+        "bytesEstimate": 5505024,
+        "planes": [
+          2.7190001010894775,
+          2.7230000495910645
+        ],
+        "z": 2.721000075340271,
+        "frames": 9,
+        "coverage": 0.3908765938438179,
+        "skipped": 0,
+        "active": true
+      },
+      "grove": {
+        "mode": "hybrid",
+        "state": "active",
+        "active": 22,
+        "templates": 64,
+        "mesh": 32,
+        "gaussian": 32,
+        "cellsPerTree": 7079,
+        "packedBytes": 70790,
+        "geometryBufferBytes": 1044314,
+        "resumes": 1,
+        "evictions": 0,
+        "decodeMs": 24.399999976158142
+      },
+      "calls": 1
+    },
+    "macro": {
+      "clear": true,
+      "size": [
+        1280,
+        720,
+        1280,
+        720
+      ],
+      "error": 0,
+      "camera": [
+        [
+          5.82,
+          -0.14,
+          9.85
+        ],
+        [
+          0.03141408479464888,
+          0,
+          0,
+          0.9995064558453409
+        ],
+        42
+      ],
+      "facade": {
+        "width": 1024,
+        "height": 448,
+        "bytesEstimate": 5505024,
+        "planes": [
+          2.7190001010894775,
+          2.7230000495910645
+        ],
+        "z": 2.721000075340271,
+        "frames": 10,
+        "coverage": 0.08763044234892214,
+        "skipped": 0,
+        "active": true
+      },
+      "grove": {
+        "mode": "hybrid",
+        "state": "active",
+        "active": 23,
+        "templates": 64,
+        "mesh": 32,
+        "gaussian": 32,
+        "cellsPerTree": 7079,
+        "packedBytes": 70790,
+        "geometryBufferBytes": 1044314,
+        "resumes": 1,
+        "evictions": 0,
+        "decodeMs": 24.399999976158142
+      },
+      "calls": 1
+    }
+  }
+}

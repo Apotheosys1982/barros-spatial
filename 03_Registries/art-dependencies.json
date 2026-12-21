@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "invariant": "BARROSArtisticAuthorityFirst",
+  "capability": "verification.art-evidence",
+  "applies_to": [
+    "RenderForge",
+    "LightForge",
+    "FrontierGround",
+    "CharacterForge",
+    "ImageForge",
+    "future BARROS Spatial productions"
+  ],
+  "requires": {
+    "brief": [
+      "operator-intent",
+      "project-style"
+    ],
+    "concept": [
+      "brief",
+      "three-original-candidates",
+      "two-independent-reviews",
+      "selection-and-refinement"
+    ],
+    "reference-lock": [
+      "concept",
+      "aligned-views",
+      "construction",
+      "dimensions",
+      "material-specification"
+    ],
+    "model": [
+      "reference-lock",
+      "editable-geometry",
+      "mesh-check",
+      "silhouette-review"
+    ],
+    "materials": [
+      "model",
+      "original-textures",
+      "channel-evidence",
+      "closeup-review"
+    ],
+    "standalone": [
+      "materials",
+      "matched-views",
+      "independent-QA"
+    ],
+    "local-staging": [
+      "standalone"
+    ],
+    "environment": [
+      "local-staging",
+      "playable-verification",
+      "performance",
+      "operator-art-approval"
+    ],
+    "release": [
+      "environment",
+      "separate-release-authorization"
+    ],
+    "art.surface-ink-v1": [
+      "operator-intent",
+      "project-style",
+      "reference-lock",
+      "image.surface-driven"
+    ],
+    "image.surface-driven": [
+      "brief",
+      "concept"
+    ],
+    "material.reference-compilation": [
+      "image.surface-driven",
+      "model"
+    ],
+    "asset.spatial-hybrids": [
+      "material.reference-compilation",
+      "reference-lock",
+      "standalone"
+    ],
+    "verification.concept-to-runtime": [
+      "asset.spatial-hybrids",
+      "local-staging",
+      "playable-verification"
+    ]
+  }
+}

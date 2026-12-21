@@ -1,0 +1,284 @@
+{
+  "order": "EI-REC-001 · BARROS production recovery",
+  "continues": "MF-ALP-023",
+  "build": "index.md",
+  "inventory": [
+    "REC.01",
+    "REC.02",
+    "REC.03",
+    "REC.04",
+    "REC.05",
+    "REC.06",
+    "REC.07",
+    "REC.08",
+    "REC.09",
+    "REC.10",
+    "REC.11",
+    "REC.12",
+    "REC.13",
+    "REC.14",
+    "REC.15"
+  ],
+  "requirements": [
+    {
+      "RequirementId": "REC.01",
+      "Section": "Production recovery",
+      "OriginalInstruction": "ALPINE · Supernova 1.4.0 · source, assets, guidance, runnable build and restoration check",
+      "AssignedResponsibility": "EngineeringIntelligenceForge",
+      "ImplementationLocation": [
+        "../../../BARROS-Recovery/alpine/README.md"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "alpine.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "REC.02",
+      "Section": "Production recovery",
+      "OriginalInstruction": "Solace · Arroyo ADU · source, assets, guidance, runnable build and restoration check",
+      "AssignedResponsibility": "EngineeringIntelligenceForge",
+      "ImplementationLocation": [
+        "../../../BARROS-Recovery/arroyo/README.md"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "arroyo.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "REC.03",
+      "Section": "Production recovery",
+      "OriginalInstruction": "WHITEOUT · Beyond the Ridge · source, assets, guidance, runnable build and restoration check",
+      "AssignedResponsibility": "EngineeringIntelligenceForge",
+      "ImplementationLocation": [
+        "../../../BARROS-Recovery/whiteout/README.md"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "whiteout.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "REC.04",
+      "Section": "Production recovery",
+      "OriginalInstruction": "Frontier Ground · Water Balloon Party · source, assets, guidance, runnable build and restoration check",
+      "AssignedResponsibility": "EngineeringIntelligenceForge",
+      "ImplementationLocation": [
+        "../../../BARROS-Recovery/frontier-ground/README.md"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "frontier-ground.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "REC.05",
+      "Section": "Production recovery",
+      "OriginalInstruction": "Aether Observatory · Ascendant · source, assets, guidance, runnable build and restoration check",
+      "AssignedResponsibility": "EngineeringIntelligenceForge",
+      "ImplementationLocation": [
+        "../../../BARROS-Recovery/aether/README.md"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "aether.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "REC.06",
+      "Section": "Production recovery",
+      "OriginalInstruction": "Solace · Solstice · source, assets, guidance, runnable build and restoration check",
+      "AssignedResponsibility": "EngineeringIntelligenceForge",
+      "ImplementationLocation": [
+        "../../../BARROS-Recovery/solstice/README.md"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "solstice.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "REC.07",
+      "Section": "Production recovery",
+      "OriginalInstruction": "Solace · original ADU · source, assets, guidance, runnable build and restoration check",
+      "AssignedResponsibility": "EngineeringIntelligenceForge",
+      "ImplementationLocation": [
+        "../../../BARROS-Recovery/solace/README.md"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "solace.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "REC.08",
+      "Section": "Production recovery",
+      "OriginalInstruction": "Solace · Continuity and Courtyard · source, assets, guidance, runnable build and restoration check",
+      "AssignedResponsibility": "EngineeringIntelligenceForge",
+      "ImplementationLocation": [
+        "../../../BARROS-Recovery/solace-v2/README.md"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "solace-v2.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "REC.09",
+      "Section": "Production recovery",
+      "OriginalInstruction": "Lanternwood · Grove · source, assets, guidance, runnable build and restoration check",
+      "AssignedResponsibility": "EngineeringIntelligenceForge",
+      "ImplementationLocation": [
+        "../../../BARROS-Recovery/lanternwood/README.md"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "lanternwood.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "REC.10",
+      "Section": "Production recovery",
+      "OriginalInstruction": "ClaimsForge · 0.1.0 release · source, assets, guidance, runnable build and restoration check",
+      "AssignedResponsibility": "EngineeringIntelligenceForge",
+      "ImplementationLocation": [
+        "../../../BARROS-Recovery/claimsforge-release/README.md"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "claimsforge-release.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "REC.11",
+      "Section": "Production recovery",
+      "OriginalInstruction": "ClaimsForge · working revision · source, assets, guidance, runnable build and restoration check",
+      "AssignedResponsibility": "EngineeringIntelligenceForge",
+      "ImplementationLocation": [
+        "../../../BARROS-Recovery/claimsforge/README.md"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "claimsforge.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "REC.12",
+      "Section": "Production recovery",
+      "OriginalInstruction": "Surface Assistant · reference · source, assets, guidance, runnable build and restoration check",
+      "AssignedResponsibility": "EngineeringIntelligenceForge",
+      "ImplementationLocation": [
+        "../../../BARROS-Recovery/surface-assistant/README.md"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "surface-assistant.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "REC.13",
+      "Section": "Production recovery",
+      "OriginalInstruction": "CharacterForge · Mishellxy 0.2 · source, assets, guidance, runnable build and restoration check",
+      "AssignedResponsibility": "EngineeringIntelligenceForge",
+      "ImplementationLocation": [
+        "../../../BARROS-Recovery/mishellxy/README.md"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "mishellxy.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "REC.14",
+      "Section": "Production recovery",
+      "OriginalInstruction": "LightForge · Salt Hall · source, assets, guidance, runnable build and restoration check",
+      "AssignedResponsibility": "EngineeringIntelligenceForge",
+      "ImplementationLocation": [
+        "../../../BARROS-Recovery/salt-hall/README.md"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "salt-hall.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "REC.15",
+      "Section": "Production recovery",
+      "OriginalInstruction": "Versioned local collection and verified recovery bundle",
+      "AssignedResponsibility": "EngineeringIntelligenceForge",
+      "ImplementationLocation": [
+        "../../../BARROS-Recovery/RESTORE.md"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "backup.json",
+        "clone-alpine.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    }
+  ],
+  "pinned": {
+    "index.md": "893e76e6830de8947ca49faff1e118a95b11ce01c1d3ed59c9448340dc042acf",
+    "backup.json": "91305d5eba9ac49ae71c1c7d2d1948d8c5483b09b3eb787fb9ede087123db654",
+    "clone-alpine.json": "c2ebb53bc0d0b4575efcb5a6d53fa78e115144a0aecaa83af026c1ef115b7e19",
+    "alpine.json": "38f8bea1eb580941225164b20cd04c96850d947afc9d79f07ae60f5a45b86dc9",
+    "arroyo.json": "bde101596c9e49a5a55dd3548f6a8de12e0bebacfe683330e3189378de6fc00a",
+    "whiteout.json": "138417e11c9f4fc733b58eef8e392150538095c8f63995d5234a8cc69f70a295",
+    "frontier-ground.json": "ebe6f8baa8a396226a978da877eeae2e74dfd594cb4e43f5609eb91585518ff5",
+    "aether.json": "b2190aa1d88391073fae9c4aca4e3fdedbb00dd2e6adfa7a750ba75aafc52964",
+    "solstice.json": "6fcb6277cf70f0e30358110140f4edd2678ab7618c8b1435d952c78414e762aa",
+    "solace.json": "966c62ebe9f1d39f50c4e37da2ef6de40d7d218e8c501f3ae191df06c4c8692f",
+    "solace-v2.json": "9855233204f947eaea86fe0fd82f5751157f63c49c9ca1cca46dc93c87183f1a",
+    "lanternwood.json": "c6a8f115e893cfab2e0b53c80b762b66f2a1c1ae53c216b5d322748d43765587",
+    "claimsforge-release.json": "1b514b2c7edb715d35db9d990a5dd842d2908fe3ec532e9f2c680863f76a578a",
+    "claimsforge.json": "d8731e1e79bc06d9dbba0f6433e36deca0314b9f2a053d2ed06b0506d4fa8528",
+    "surface-assistant.json": "804d87364a3bcba49dd16baa574794c59c60c269b1d5072f604cb7365ac3a644",
+    "mishellxy.json": "05e28ae59f4e8026e8986b91ad53d969fef75cd8806756714daa1ab583bd5381",
+    "salt-hall.json": "f543b89f0b1e47dfd1f215cdfe0c3d3a7de90dc2889ba551def9378ba3d4efe1"
+  }
+}

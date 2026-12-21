@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "stance": "regular",
+  "camera": "trailing",
+  "poses": [
+    {
+      "phase": "center",
+      "file": "1.png",
+      "cell": [
+        0,
+        0,
+        null,
+        null
+      ],
+      "root": [
+        null,
+        null
+      ],
+      "nose": [
+        null,
+        null
+      ],
+      "tail": [
+        null,
+        null
+      ],
+      "left": [
+        null,
+        null
+      ],
+      "right": [
+        null,
+        null
+      ],
+      "contact": [
+        null,
+        null
+      ],
+      "body": [
+        null,
+        null
+      ]
+    },
+    {
+      "phase": "left1",
+      "file": "2.png",
+      "cell": [
+        0,
+        0,
+        null,
+        null
+      ],
+      "root": [
+        null,
+        null
+      ],
+      "nose": [
+        null,
+        null
+      ],
+      "tail": [
+        null,
+        null
+      ],
+      "left": [
+        null,
+        null
+      ],
+      "right": [
+        null,
+        null
+      ],
+      "contact": [
+        null,
+        null
+      ],
+      "body": [
+        null,
+        null
+      ]
+    },
+    {
+      "phase": "left2",
+      "file": "3.png",
+      "cell": [
+        0,
+        0,
+        null,
+        null
+      ],
+      "root": [
+        null,
+        null
+      ],
+      "nose": [
+        null,
+        null
+      ],
+      "tail": [
+        null,
+        null
+      ],
+      "left": [
+        null,
+        null
+      ],
+      "right": [
+        null,
+        null
+      ],
+      "contact": [
+        null,
+        null
+      ],
+      "body": [
+        null,
+        null
+      ]
+    },
+    {
+      "phase": "left3",
+      "file": "4.png",
+      "cell": [
+        0,
+        0,
+        null,
+        null
+      ],
+      "root": [
+        null,
+        null
+      ],
+      "nose": [
+        null,
+        null
+      ],
+      "tail": [
+        null,
+        null
+      ],
+      "left": [
+        null,
+        null
+      ],
+      "right": [
+        null,
+        null
+      ],
+      "contact": [
+        null,
+        null
+      ],
+      "body": [
+        null,
+        null
+      ]
+    },
+    {
+      "phase": "releaseL",
+      "file": "5.png",
+      "cell": [
+        0,
+        0,
+        null,
+        null
+      ],
+      "root": [
+        null,
+        null
+      ],
+      "nose": [
+        null,
+        null
+      ],
+      "tail": [
+        null,
+        null
+      ],
+      "left": [
+        null,
+        null
+      ],
+      "right": [
+        null,
+        null
+      ],
+      "contact": [
+        null,
+        null
+      ],
+      "body": [
+        null,
+        null
+      ]
+    },
+    {
+      "phase": "cross",
+      "file": "6.png",
+      "cell": [
+        0,
+        0,
+        null,
+        null
+      ],
+      "root": [
+        null,
+        null
+      ],
+      "nose": [
+        null,
+        null
+      ],
+      "tail": [
+        null,
+        null
+      ],
+      "left": [
+        null,
+        null
+      ],
+      "right": [
+        null,
+        null
+      ],
+      "contact": [
+        null,
+        null
+      ],
+      "body": [
+        null,
+        null
+      ]
+    },
+    {
+      "phase": "right1",
+      "file": "7.png",
+      "cell": [
+        0,
+        0,
+        null,
+        null
+      ],
+      "root": [
+        null,
+        null
+      ],
+      "nose": [
+        null,
+        null
+      ],
+      "tail": [
+        null,
+        null
+      ],
+      "left": [
+        null,
+        null
+      ],
+      "right": [
+        null,
+        null
+      ],
+      "contact": [
+        null,
+        null
+      ],
+      "body": [
+        null,
+        null
+      ]
+    },
+    {
+      "phase": "right2",
+      "file": "8.png",
+      "cell": [
+        0,
+        0,
+        null,
+        null
+      ],
+      "root": [
+        null,
+        null
+      ],
+      "nose": [
+        null,
+        null
+      ],
+      "tail": [
+        null,
+        null
+      ],
+      "left": [
+        null,
+        null
+      ],
+      "right": [
+        null,
+        null
+      ],
+      "contact": [
+        null,
+        null
+      ],
+      "body": [
+        null,
+        null
+      ]
+    },
+    {
+      "phase": "right3",
+      "file": "9.png",
+      "cell": [
+        0,
+        0,
+        null,
+        null
+      ],
+      "root": [
+        null,
+        null
+      ],
+      "nose": [
+        null,
+        null
+      ],
+      "tail": [
+        null,
+        null
+      ],
+      "left": [
+        null,
+        null
+      ],
+      "right": [
+        null,
+        null
+      ],
+      "contact": [
+        null,
+        null
+      ],
+      "body": [
+        null,
+        null
+      ]
+    },
+    {
+      "phase": "releaseR",
+      "file": "10.png",
+      "cell": [
+        0,
+        0,
+        null,
+        null
+      ],
+      "root": [
+        null,
+        null
+      ],
+      "nose": [
+        null,
+        null
+      ],
+      "tail": [
+        null,
+        null
+      ],
+      "left": [
+        null,
+        null
+      ],
+      "right": [
+        null,
+        null
+      ],
+      "contact": [
+        null,
+        null
+      ],
+      "body": [
+        null,
+        null
+      ]
+    },
+    {
+      "phase": "finish",
+      "file": "11.png",
+      "cell": [
+        0,
+        0,
+        null,
+        null
+      ],
+      "root": [
+        null,
+        null
+      ],
+      "nose": [
+        null,
+        null
+      ],
+      "tail": [
+        null,
+        null
+      ],
+      "left": [
+        null,
+        null
+      ],
+      "right": [
+        null,
+        null
+      ],
+      "contact": [
+        null,
+        null
+      ],
+      "body": [
+        null,
+        null
+      ]
+    }
+  ]
+}

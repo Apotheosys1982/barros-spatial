@@ -1,0 +1,68 @@
+{
+  "order": "MF-ALP-003",
+  "status": "Local playable study. Independent art review and operator acceptance pending.",
+  "priorMaster": "d976a257bb024ea7f98273115d16da9367e1766814f494146553d7395d969210",
+  "tripoJobs": 0,
+  "copies": {
+    "lab/ALPINE.html": "940e56f84190963c52d0a806f836b7934998eff60fb19b5cc4f173bf95c2d56a",
+    "proof/Timberline.mp4": "d75a3788a7483e909a7de838a47bda8cc14b0f03464d95d5e9072c27501e821c",
+    "proof/Jump.mp4": "e150cf26ce01730b5c53af59f11a74c29d36be6bfa73c6cdfba3882ac8f5c790"
+  },
+  "gateSeconds": 30.633333333333333,
+  "gateScore": 10,
+  "jumps": 5,
+  "technical": {
+    "animation": 2.805771623682281e-06,
+    "peakEquipmentDriftM": 3.004868664760455e-07,
+    "testCases": 12,
+    "offlineSamples": 18,
+    "matchedRenders": 44
+  },
+  "performance": {
+    "method": "Headless offline Chrome, direct file, automated reversal, no input after start. rAF intervals and JS step-to-submit only.",
+    "limits": "One minute at 1280x720 after warm-up. Browser timing only. RSS summed across child processes can count shared pages more than once.",
+    "system": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+    "memory": 8589934592,
+    "metrics": {
+      "count": 3603,
+      "seconds": 60.04769999999706,
+      "fps": 60.00229817295544,
+      "interval": {
+        "mean": 16.666028309741066,
+        "p50": 16.69999999999709,
+        "p95": 16.700000000004366,
+        "p99": 16.80000000000291,
+        "max": 16.80000000000291,
+        "over50": 0
+      },
+      "logic": {
+        "mean": 0.1017207878846246,
+        "p50": 0.10000002384185791,
+        "p95": 0.20000004768371582,
+        "p99": 0.2999999523162842,
+        "max": 0.5,
+        "over50": 0
+      },
+      "updateAndSubmit": {
+        "mean": 3.619289480627427,
+        "p50": 3.800000011920929,
+        "p95": 4.399999976158142,
+        "p99": 4.699999988079071,
+        "max": 7.699999988079071,
+        "over50": 0
+      }
+    },
+    "peakSampledProcessGroupRSSKiB": 1500144,
+    "power": {
+      "ts": 1797775975.3021839,
+      "rssKiB": 1008,
+      "largestKiB": 1008,
+      "processes": 1,
+      "power": "Now drawing from 'AC Power'\n -InternalBattery-0 (id=22610019)\t90%; AC attached; not charging present: true",
+      "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+      "lowPower": [
+        " lowpowermode         1"
+      ]
+    }
+  }
+}

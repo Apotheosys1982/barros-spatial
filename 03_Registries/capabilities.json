@@ -147,6 +147,546 @@
       "contract": "04_Engines/CharacterForge/ADVANCED.md",
       "receipt": "09_Verification/receipts/characterforge-advanced-qualification.json",
       "verified_scope": "Region-based UV recoloring and patterning with independent bone-parented accessories"
+    },
+    "game.audio": {
+      "engine": "GameAudioForge",
+      "version": "1.0.0",
+      "contract": "04_Engines/GameAudioForge/README.md",
+      "receipt": "09_Verification/receipts/game-audio-001.json",
+      "verified_scope": "Frontier Ground offline Chrome, recorded events and persistent mix"
+    },
+    "lightforge.hall-compiler": {
+      "engine": "LightForge",
+      "version": "0.2.0",
+      "contract": "04_Engines/LightForge/README.md",
+      "receipt": "09_Verification/receipts/LF-INIT-001.json",
+      "verified_scope": "Salt Hall two offline profiles and deterministic archive rebuild"
+    },
+    "lightforge.ink-preview": {
+      "engine": "LightForge",
+      "version": "0.3.0",
+      "contract": "04_Engines/LightForge/ink/README.md",
+      "receipt": "09_Verification/receipts/LF-AI-003.json",
+      "verified_scope": "Two Salt Hall profiles, atlas and contour pipeline, fixed route"
+    },
+    "worldforge.seaglass": {
+      "engine": "WorldForge",
+      "version": "1.0.0",
+      "contract": "09_Verification/worldforge/FG-RES-003/Review.md",
+      "receipt": "09_Verification/receipts/FG-RES-003.json",
+      "verified_scope": "Tube geometry, first person spline traversal and swimming handoff"
+    },
+    "worldforge.terrace": {
+      "engine": "WorldForge",
+      "version": "1.0.0",
+      "contract": "09_Verification/worldforge/FG-RES-003/Review.md",
+      "receipt": "09_Verification/receipts/FG-RES-003.json",
+      "verified_scope": "Seed-independent roof furniture and garden generator"
+    },
+    "worldforge.fixture-access": {
+      "engine": "WorldForge",
+      "version": "1.0.0",
+      "contract": "09_Verification/worldforge/FG-RES-003/Review.md",
+      "receipt": "09_Verification/receipts/FG-RES-003.json",
+      "verified_scope": "Axis aligned residence approach and sampled hinge checks"
+    },
+    "model.sculta-wasm": {
+      "engine": "WorldForge",
+      "version": "0.4.7",
+      "contract": "04_Engines/ScultaForge/README.md",
+      "receipt": "09_Verification/receipts/FG-FIDELITY-004.json",
+      "verified_scope": "Development tool, six multi-part GLBs and strict per-part checks"
+    },
+    "render.frontier-materials": {
+      "engine": "WorldForge",
+      "version": "1.0.0",
+      "contract": "04_Engines/WorldForge/artwork/FG-FIDELITY-004/README.md",
+      "receipt": "09_Verification/receipts/FG-FIDELITY-004.json",
+      "verified_scope": "Physical face mapping and packed normal/roughness, creator v1 local settings"
+    },
+    "intelligence.intake": {
+      "engine": "CapabilityForge",
+      "version": "1.0.0",
+      "contract": "04_Engines/CapabilityForge/EI/README.md",
+      "receipt": "09_Verification/receipts/EI-ACQ-001.json",
+      "verified_scope": "GitHub discovery and npm drift review with lock gate"
+    },
+    "spatial.drop-notes": {
+      "engine": "CapabilityForge",
+      "version": "1.0.0",
+      "contract": "04_Engines/CapabilityForge/EI/README.md",
+      "receipt": "09_Verification/receipts/EI-ACQ-001.json",
+      "verified_scope": "Isolated Three, Rapier, Quarks, bloom and Tone browser probe"
+    },
+    "motion.html-clip": {
+      "engine": "CapabilityForge",
+      "version": "1.0.0",
+      "contract": "04_Engines/CapabilityForge/EI/README.md",
+      "receipt": "09_Verification/receipts/EI-ACQ-001.json",
+      "verified_scope": "Trusted silent HTML to 640x360 H.264"
+    },
+    "render.aether": {
+      "engine": "RenderForge",
+      "version": "0.1.0",
+      "contract": "04_Engines/RenderForge/Aether/README.md",
+      "receipt": "09_Verification/receipts/RF-INIT-001.json",
+      "verified_scope": "Offline Aether compiler, WASM ridge and Chrome traversal"
+    },
+    "verification.art-evidence": {
+      "engine": "VerificationForge",
+      "version": "1.0.0",
+      "contract": "01_Protocols/art-authority.md",
+      "receipt": "09_Verification/art-gate-tests.log",
+      "verified_scope": "Local evidence integrity only. Synthetic fixtures for gate order, rejection, reviewers and file digests. No automatic creative approval.",
+      "dependency_graph": "03_Registries/art-dependencies.json",
+      "entry": "09_Verification/art_gate.py"
+    },
+    "verification.scope": {
+      "engine": "VerificationForge",
+      "version": "1.0.0",
+      "contract": "AGENTS.md",
+      "entry": "scope",
+      "receipt": "04_Engines/RenderForge/Zenith/evidence/scope-tests.log",
+      "verified_scope": "Reads latest mission ledger, checks evidence paths and pinned digests, reports omitted entries, audit-only work and decisions still required."
+    },
+    "art.surface-ink-v1": {
+      "engine": "RenderForge",
+      "version": "1.0.0",
+      "contract": "08_EngineeringKnowledge/SurfaceInk.md",
+      "entry": "04_Engines/RenderForge/Ascendant/surfaceink",
+      "verified_scope": "Operator shortcut compiles the Ascendant material recipes and concept locks into YAML 1.2.",
+      "receipt": "09_Verification/receipts/RF-SURFACE-008.json",
+      "dependency_graph": "03_Registries/art-dependencies.json"
+    },
+    "image.surface-driven": {
+      "engine": "ImageForge",
+      "version": "1.0.0",
+      "contract": "08_EngineeringKnowledge/SurfaceInk.md",
+      "entry": "04_Engines/RenderForge/Ascendant/surface/maps/metal.txt",
+      "verified_scope": "Original perpendicular material masters and checked channel contact sheets. Image generation is an authoring dependency only.",
+      "receipt": "09_Verification/receipts/RF-SURFACE-008.json",
+      "dependency_graph": "03_Registries/art-dependencies.json"
+    },
+    "material.reference-compilation": {
+      "engine": "MaterialForge",
+      "version": "1.0.0",
+      "contract": "08_EngineeringKnowledge/SurfaceInk.md",
+      "entry": "04_Engines/RenderForge/Ascendant/surface.js",
+      "verified_scope": "16 authored finish recipes compiled in offline Chrome from four masters.",
+      "receipt": "09_Verification/receipts/RF-SURFACE-008.json",
+      "dependency_graph": "03_Registries/art-dependencies.json"
+    },
+    "asset.spatial-hybrids": {
+      "engine": "AssetForge",
+      "version": "1.0.0",
+      "contract": "08_EngineeringKnowledge/SurfaceInk.md",
+      "entry": "04_Engines/RenderForge/Ascendant/summit.js",
+      "verified_scope": "Reference-locked studio models integrated with RenderForge in physical units.",
+      "receipt": "09_Verification/receipts/RF-SURFACE-008.json",
+      "dependency_graph": "03_Registries/art-dependencies.json"
+    },
+    "verification.concept-to-runtime": {
+      "engine": "CapabilityForge",
+      "version": "1.0.0",
+      "contract": "08_EngineeringKnowledge/SurfaceInk.md",
+      "entry": "04_Engines/RenderForge/Ascendant/blackbox8.js",
+      "verified_scope": "Offline material bindings, rendered camera pairs, local interaction tests and independent review. No automated artistic approval.",
+      "receipt": "09_Verification/receipts/RF-SURFACE-008.json",
+      "dependency_graph": "03_Registries/art-dependencies.json"
+    },
+    "render.semantic-assembly": {
+      "engine": "RenderForge",
+      "version": "1.0.0",
+      "contract": "04_Engines/RenderForge/Solace/README.md",
+      "entry": "04_Engines/RenderForge/Solace/compile.js",
+      "verified_scope": "Validated authored feature-to-surface contracts and offline browser integration.",
+      "receipt": "09_Verification/receipts/RF-ARCH-009.json"
+    },
+    "render.probe-volume": {
+      "engine": "RenderForge",
+      "version": "1.0.0",
+      "contract": "04_Engines/RenderForge/Solace/README.md",
+      "entry": "04_Engines/RenderForge/Solace/bake.cpp",
+      "verified_scope": "Native four-bounce diffuse volume consumed by interactive GLSL for Solace.",
+      "receipt": "09_Verification/receipts/RF-ARCH-009.json"
+    },
+    "verification.matched-transport": {
+      "engine": "RenderForge",
+      "version": "1.0.0",
+      "contract": "04_Engines/RenderForge/Solace/README.md",
+      "entry": "04_Engines/RenderForge/Solace/reference/export.mjs",
+      "verified_scope": "Production Chrome snapshot and independent Mitsuba CPU comparisons at three poses.",
+      "receipt": "09_Verification/receipts/RF-ARCH-009.json"
+    },
+    "renderforge.spatial-ir": {
+      "engine": "RenderForge",
+      "version": "1.0.0",
+      "contract": "04_Engines/RenderForge/V2/README.md",
+      "entry": "04_Engines/RenderForge/V2/core/ir.js",
+      "verified_scope": "Solace courtyard family. Metre-based document validation and propagation across 15 assemblies.",
+      "receipt": "09_Verification/receipts/RF-CORE-010.json"
+    },
+    "renderforge.incremental": {
+      "engine": "RenderForge",
+      "version": "2.0.0-rc1",
+      "contract": "04_Engines/RenderForge/V2/README.md",
+      "entry": "04_Engines/RenderForge/V2/compile.js",
+      "verified_scope": "Single-writer store with digest recovery, camera-only output refresh and conservative rebake for transport edits.",
+      "receipt": "09_Verification/receipts/RF-CORE-010.json"
+    },
+    "renderforge.assembly-kit": {
+      "engine": "RenderForge",
+      "version": "2.0.0-rc1",
+      "contract": "04_Engines/RenderForge/V2/README.md",
+      "entry": "04_Engines/RenderForge/V2/engine.js",
+      "verified_scope": "Shared assembly instances and pose-dependent collision data for whole groups. Partial selections require a fresh collision review.",
+      "receipt": "09_Verification/receipts/RF-CORE-010.json"
+    },
+    "renderforge.correspondence": {
+      "engine": "RenderForge",
+      "version": "2.0.0-rc1",
+      "contract": "04_Engines/RenderForge/V2/README.md",
+      "entry": "04_Engines/RenderForge/V2/tests/semantic.js",
+      "verified_scope": "33 annotated features, object and finish checks, four fault controls and one calibrated screen-aperture detector.",
+      "receipt": "09_Verification/receipts/RF-CORE-010.json"
+    },
+    "renderforge.look-development": {
+      "engine": "RenderForge",
+      "version": "1.0.0-rc1",
+      "contract": "04_Engines/RenderForge/V2/README.md",
+      "entry": "04_Engines/RenderForge/V2/materials/testbed.mjs",
+      "verified_scope": "Oak and textile masters, swept direct light, calibrated geometry and isotropic bronze fallback.",
+      "receipt": "09_Verification/receipts/RF-CORE-010.json"
+    },
+    "renderforge.irradiance-pair": {
+      "engine": "RenderForge",
+      "version": "2.0.0-rc1",
+      "contract": "04_Engines/RenderForge/V2/README.md",
+      "entry": "04_Engines/RenderForge/V2/core/probes.js",
+      "verified_scope": "Two native states with six directional lobes, distance gating and kit-specific partitions.",
+      "receipt": "09_Verification/receipts/RF-CORE-010.json"
+    },
+    "renderforge.planar-vanity": {
+      "engine": "RenderForge",
+      "version": "2.0.0-rc1",
+      "contract": "04_Engines/RenderForge/V2/README.md",
+      "entry": "04_Engines/RenderForge/V2/core/fade.js",
+      "verified_scope": "Front-facing Solace vanity, planar reflection fading to local capture.",
+      "receipt": "09_Verification/receipts/RF-CORE-010.json"
+    },
+    "renderforge.progressive-reference": {
+      "engine": "RenderForge",
+      "version": "2.0.0-rc1",
+      "contract": "04_Engines/RenderForge/V2/README.md",
+      "entry": "04_Engines/RenderForge/V2/reference/suite.py",
+      "verified_scope": "Independent matched CPU path tracing. Progressive crops and coarse stochastic comparisons.",
+      "receipt": "09_Verification/receipts/RF-CORE-010.json"
+    },
+    "renderforge.solstice.mesh2": {
+      "engine": "RenderForge",
+      "version": "1.0.0",
+      "contract": "04_Engines/RenderForge/Ceiling/proof/transfer.json",
+      "entry": "04_Engines/RenderForge/Ceiling/core/layout.js",
+      "verified_scope": "Encode reusable indexed geometry with exact split attributes. Cyclic triangle rotation allowed. No generalized geometry decimation.",
+      "receipt": "09_Verification/receipts/RF-CEILING-011.json"
+    },
+    "renderforge.solstice.resident-canopy": {
+      "engine": "RenderForge",
+      "version": "1.0.0",
+      "contract": "04_Engines/RenderForge/Ceiling/proof/transfer.json",
+      "entry": "04_Engines/RenderForge/Ceiling/core/residency.js",
+      "verified_scope": "Predict and retire optional exterior vegetation. Only windbreak can be unloaded. Scene-specific opaque walls.",
+      "receipt": "09_Verification/receipts/RF-CEILING-011.json"
+    },
+    "renderforge.solstice.packed-orchard": {
+      "engine": "RenderForge",
+      "version": "1.0.0",
+      "contract": "04_Engines/RenderForge/Ceiling/proof/transfer.json",
+      "entry": "04_Engines/RenderForge/Ceiling/gaussian/runtime.js",
+      "verified_scope": "Select explicit mesh, anisotropic field or hybrid. Single source crown. Fixed sort sectors. No general-purpose view synthesis.",
+      "receipt": "09_Verification/receipts/RF-CEILING-011.json"
+    },
+    "renderforge.solstice.wet-room": {
+      "engine": "RenderForge",
+      "version": "1.0.0",
+      "contract": "04_Engines/RenderForge/Ceiling/proof/transfer.json",
+      "entry": "04_Engines/RenderForge/Ceiling/core/pane.js",
+      "verified_scope": "Render reflected views for a thin panel and mirror. Axis-aligned geometry, no recursive or refractive transport.",
+      "receipt": "09_Verification/receipts/RF-CEILING-011.json"
+    },
+    "renderforge.solstice.surface-textile": {
+      "engine": "RenderForge",
+      "version": "1.0.0",
+      "contract": "04_Engines/RenderForge/Ceiling/proof/transfer.json",
+      "entry": "04_Engines/RenderForge/Ceiling/materials/look.js",
+      "verified_scope": "Filter calibrated weave and pile while retaining sheen. Inferred optical detail. Far texture flicker needs further work.",
+      "receipt": "09_Verification/receipts/RF-CEILING-011.json"
+    },
+    "renderforge.solstice.boundary-probes": {
+      "engine": "RenderForge",
+      "version": "1.0.0",
+      "contract": "04_Engines/RenderForge/Ceiling/proof/transfer.json",
+      "entry": "04_Engines/RenderForge/Ceiling/core/native.js",
+      "verified_scope": "Carry texture samples and pane loss into adaptive transport. Three unresolved samples per state. Approximate transmission.",
+      "receipt": "09_Verification/receipts/RF-CEILING-011.json"
+    },
+    "renderforge.solstice.streamed-zone": {
+      "engine": "RenderForge",
+      "version": "1.0.0",
+      "contract": "04_Engines/RenderForge/Ceiling/proof/transfer.json",
+      "entry": "04_Engines/RenderForge/Ceiling/core/streams.js",
+      "verified_scope": "Transfer independently encoded local packages. All core zones still required for startup probes.",
+      "receipt": "09_Verification/receipts/RF-CEILING-011.json"
+    },
+    "renderforge.solstice.detail-reference": {
+      "engine": "RenderForge",
+      "version": "1.0.0",
+      "contract": "04_Engines/RenderForge/Ceiling/proof/transfer.json",
+      "entry": "04_Engines/RenderForge/Ceiling/reference/trace.py",
+      "verified_scope": "Compare repeated independent accumulations and unseen perspectives. No convergence guarantee. Mesh proxy for radiance field.",
+      "receipt": "09_Verification/receipts/RF-CEILING-011.json"
+    },
+    "renderforge.whiteout.interactive": {
+      "engine": "RenderForge",
+      "version": "1.0.0",
+      "contract": "04_Engines/RenderForge/Whiteout/capability.json",
+      "entry": "04_Engines/RenderForge/Whiteout/game.js",
+      "verified_scope": "Single alpine mission, desktop Chrome and emulated landscape touch. Physical phone unqualified.",
+      "receipt": "09_Verification/receipts/RF-GAME-014.json"
+    },
+    "renderforge.whiteout.kinetic.touch": {
+      "engine": "RenderForge",
+      "version": "1.3.0",
+      "contract": "04_Engines/RenderForge/Whiteout-Kinetic/capability.json",
+      "entry": "04_Engines/RenderForge/Whiteout-Kinetic/gestures.js",
+      "verification": "04_Engines/RenderForge/Whiteout-Kinetic/gesture-test.mjs",
+      "verified_scope": "Single owner per side, mirrored roles and held-drag recognition",
+      "receipt": "09_Verification/receipts/RF-GAME-014D.json"
+    },
+    "renderforge.whiteout.kinetic.foreground": {
+      "engine": "RenderForge",
+      "version": "1.3.0",
+      "contract": "04_Engines/RenderForge/Whiteout-Kinetic/capability.json",
+      "entry": "04_Engines/RenderForge/Whiteout-Kinetic/kinetic/pose.js",
+      "verification": "04_Engines/RenderForge/Whiteout-Kinetic/kinetic-test.mjs",
+      "verified_scope": "Layered hand, registered palm props and articulated iris in one camera projection",
+      "receipt": "09_Verification/receipts/RF-GAME-014D.json"
+    },
+    "renderforge.whiteout.kinetic.cues": {
+      "engine": "RenderForge",
+      "version": "1.3.0",
+      "contract": "04_Engines/RenderForge/Whiteout-Kinetic/capability.json",
+      "entry": "04_Engines/RenderForge/Whiteout-Kinetic/sound.js",
+      "verification": "04_Engines/RenderForge/Whiteout-Kinetic/kinetic-test.mjs",
+      "verified_scope": "Timed distance-scaled stereo cues and recorded banks",
+      "receipt": "09_Verification/receipts/RF-GAME-014D.json"
+    },
+    "renderforge.whiteout.kinetic.damage": {
+      "engine": "RenderForge",
+      "version": "1.3.0",
+      "contract": "04_Engines/RenderForge/Whiteout-Kinetic/capability.json",
+      "entry": "04_Engines/RenderForge/Whiteout-Kinetic/instruments.js",
+      "verification": "04_Engines/RenderForge/Whiteout-Kinetic/kinetic-test.mjs",
+      "verified_scope": "Independent sensor emission, faults and fracture layers",
+      "receipt": "09_Verification/receipts/RF-GAME-014D.json"
+    },
+    "renderforge.whiteout.kinetic.wrecks": {
+      "engine": "RenderForge",
+      "version": "1.3.0",
+      "contract": "04_Engines/RenderForge/Whiteout-Kinetic/capability.json",
+      "entry": "04_Engines/RenderForge/Whiteout-Kinetic/wreck.js",
+      "verification": "04_Engines/RenderForge/Whiteout-Kinetic/wreck-test.mjs",
+      "verified_scope": "Seven dynamic Rapier bodies, sleep, contact, checkpoint poses",
+      "receipt": "09_Verification/receipts/RF-GAME-014D.json"
+    },
+    "renderforge.whiteout.kinetic.director": {
+      "engine": "RenderForge",
+      "version": "1.3.0",
+      "contract": "04_Engines/RenderForge/Whiteout-Kinetic/capability.json",
+      "entry": "04_Engines/RenderForge/Whiteout-Kinetic/encounter.js",
+      "verification": "04_Engines/RenderForge/Whiteout-Kinetic/run.mjs",
+      "verified_scope": "Shared stage events, roles, cooldowns and recovery",
+      "receipt": "09_Verification/receipts/RF-GAME-014D.json"
+    },
+    "renderforge.whiteout.kinetic.effects": {
+      "engine": "RenderForge",
+      "version": "1.3.0",
+      "contract": "04_Engines/RenderForge/Whiteout-Kinetic/capability.json",
+      "entry": "04_Engines/RenderForge/Whiteout-Kinetic/rounds.js",
+      "verification": "04_Engines/RenderForge/Whiteout-Kinetic/collision-test.mjs",
+      "verified_scope": "Reused impact particles and swept contacts in an arcade simulation",
+      "receipt": "09_Verification/receipts/RF-GAME-014D.json"
+    },
+    "meshforge.tripo.components": {
+      "engine": "MeshForge",
+      "version": "0.2.0",
+      "contract": "04_Engines/CapabilityForge/MF-ALP-002/knowledge/contract.md",
+      "entry": "04_Engines/CapabilityForge/MF-ALP-002/src/jobs.py",
+      "verification": "04_Engines/CapabilityForge/MF-ALP-002/src/acquisition.py",
+      "receipt": "04_Engines/CapabilityForge/MF-ALP-002/proof/credits.json",
+      "verified_scope": "H3.5 multi-view and seven isolated garment and equipment reconstructions. This specific paid order only."
+    },
+    "blenderforge.athlete.assembly": {
+      "engine": "BlenderForge",
+      "version": "0.2.0",
+      "contract": "04_Engines/CapabilityForge/MF-ALP-002/knowledge/contract.md",
+      "entry": "04_Engines/CapabilityForge/MF-ALP-002/src/assemble.py",
+      "verification": "04_Engines/CapabilityForge/MF-ALP-002/src/reopen.py",
+      "receipt": "04_Engines/CapabilityForge/MF-ALP-002/proof/reopen.json",
+      "verified_scope": "Editable Supernova fit, packed source maps and 481 frames. Retopology and artistic review remain open."
+    },
+    "capabilityforge.athlete.comparison": {
+      "engine": "CapabilityForge",
+      "version": "0.2.0",
+      "contract": "04_Engines/CapabilityForge/MF-ALP-002/knowledge/contract.md",
+      "entry": "04_Engines/CapabilityForge/MF-ALP-002/lab/ALPINE.html",
+      "verification": "04_Engines/CapabilityForge/MF-ALP-002/lab/tools/compare.mjs",
+      "receipt": "04_Engines/CapabilityForge/MF-ALP-002/lab/proof/comparison.json",
+      "verified_scope": "Four offline controls under the same state, pose, camera and light. No production promotion."
+    },
+    "motionforge.two-bone": {
+      "engine": "MotionForge",
+      "version": "0.1.0",
+      "contract": "04_Engines/MotionForge/two-bone.md",
+      "entry": "04_Engines/MotionForge/two-bone.mjs",
+      "verification": "04_Engines/CapabilityForge/MF-ALP-006/lab/tools/ik.mjs",
+      "receipt": "04_Engines/CapabilityForge/MF-ALP-006/lab/proof/ik.json",
+      "verified_scope": "Reachable two-segment joint solution. Supernova Kestrel regression only. Other grip applications and artistic acceptance remain open."
+    },
+    "replayforge.commands": {
+      "engine": "ReplayForge",
+      "version": "0.1.0",
+      "contract": "04_Engines/ReplayForge/README.md",
+      "entry": "04_Engines/ReplayForge/timeline.mjs",
+      "verification": "04_Engines/CapabilityForge/MF-ALP-007/lab/tools/independent.mjs",
+      "receipt": "04_Engines/CapabilityForge/MF-ALP-007/lab/proof/reuse.json",
+      "verified_scope": "Deterministic flat-state recording, ghost playback and seeking in ALPINE plus an independent cargo-lift fixture. No cross-version guarantee."
+    },
+    "motionforge.attachment": {
+      "engine": "MotionForge",
+      "version": "0.1.0",
+      "contract": "04_Engines/MotionForge/attachments.md",
+      "entry": "04_Engines/MotionForge/attachments.mjs",
+      "verification": "04_Engines/CapabilityForge/MF-ALP-007/lab/tools/independent.mjs",
+      "receipt": "04_Engines/CapabilityForge/MF-ALP-007/lab/proof/reuse.json",
+      "verified_scope": "Resolve stance-relative contact, counterbalance hand and local grip location. Mirrored targets only, regular stance animated."
+    },
+    "motionforge.poseatlas": {
+      "engine": "MotionForge",
+      "version": "1.0.0",
+      "contract": "04_Engines/CapabilityForge/MF-ALP-012/README.md",
+      "entry": "04_Engines/CapabilityForge/MF-ALP-012/lab/src/poses.js",
+      "verification": "04_Engines/CapabilityForge/MF-ALP-011/src/qa.mjs",
+      "receipt": "09_Verification/receipts/MF-ALP-012.json",
+      "verified_scope": "13 example poses, 20 fitted edges and a 15-gate matched replay. Visible transitions remain."
+    },
+    "motionforge.character-identity-lock": {
+      "engine": "MotionForge",
+      "version": "1.0.0",
+      "contract": "04_Engines/CapabilityForge/MF-ALP-012/README.md",
+      "entry": "04_Engines/MotionForge/identity_lock.py",
+      "verification": "04_Engines/CapabilityForge/MF-ALP-011/src/switches.py",
+      "receipt": "09_Verification/receipts/MF-ALP-012.json",
+      "verified_scope": "Equipment-relative fit on Supernova. 48 measured switches. Transfer to other sports untested."
+    },
+    "renderforge.alpine-intro": {
+      "engine": "RenderForge",
+      "version": "1.0.0",
+      "contract": "04_Engines/CapabilityForge/MF-ALP-012/README.md",
+      "entry": "04_Engines/CapabilityForge/MF-ALP-012/src/boot.js",
+      "verification": "04_Engines/CapabilityForge/MF-ALP-012/src/check.mjs",
+      "receipt": "09_Verification/receipts/MF-ALP-012.json",
+      "verified_scope": "Local and hosted video menu, manual pause and race start in Chrome. Phone layout emulated."
+    },
+    "replayforge.alpine-capture": {
+      "engine": "ReplayForge",
+      "version": "1.0.0",
+      "contract": "04_Engines/CapabilityForge/MF-ALP-012/README.md",
+      "entry": "04_Engines/CapabilityForge/MF-ALP-012/src/takes.mjs",
+      "verification": "04_Engines/CapabilityForge/MF-ALP-012/src/extra.mjs",
+      "receipt": "09_Verification/receipts/MF-ALP-012.json",
+      "verified_scope": "Recorded tick/lens selection and 30 fps offline replay film. No timing qualification."
+    },
+    "tripo.preset-discovery": {
+      "engine": "MeshForge",
+      "version": "1.0.0",
+      "entry": "04_Engines/MotionForge/Inventory-001/src/presets.py",
+      "contract": "04_Engines/MotionForge/Inventory-001/README.md",
+      "verification": "04_Engines/MotionForge/Inventory-001/proof/presets.json",
+      "receipt": "09_Verification/receipts/EI-MOTION-001.json",
+      "verified_scope": "Authenticated paginated motion catalog. No billable task tested."
+    },
+    "blenderforge.rigify-fixture": {
+      "engine": "BlenderForge",
+      "version": "1.0.0",
+      "entry": "04_Engines/MotionForge/Inventory-001/src/control.py",
+      "contract": "04_Engines/MotionForge/Inventory-001/README.md",
+      "verification": "04_Engines/MotionForge/Inventory-001/proof/rigify.json",
+      "receipt": "09_Verification/receipts/EI-MOTION-001.json",
+      "verified_scope": "Human control rig generation and automatic weighting on a test volume."
+    },
+    "blenderforge.native-animation-probes": {
+      "engine": "BlenderForge",
+      "version": "1.0.0",
+      "entry": "04_Engines/MotionForge/Inventory-001/src/native.py",
+      "contract": "04_Engines/MotionForge/Inventory-001/README.md",
+      "verification": "04_Engines/MotionForge/Inventory-001/proof/native.json",
+      "receipt": "09_Verification/receipts/EI-MOTION-001.json",
+      "verified_scope": "Shape keys, weights, NLA, motion paths, Geometry Nodes and free cloth fixtures."
+    },
+    "motionforge.rokoko-walk": {
+      "engine": "MotionForge",
+      "version": "1.0.0",
+      "entry": "04_Engines/MotionForge/Inventory-001/src/retarget.py",
+      "contract": "04_Engines/MotionForge/Inventory-001/README.md",
+      "verification": "04_Engines/MotionForge/Inventory-001/src/check.mjs",
+      "receipt": "09_Verification/receipts/EI-MOTION-001.json",
+      "verified_scope": "Quaternius walk to second compatible mannequin, GLB bake and independent sampled playback."
+    },
+    "motionforge.dual-athlete": {
+      "engine": "MotionForge",
+      "version": "1.0.0",
+      "contract": "04_Engines/CapabilityForge/MF-ALP-013/README.md",
+      "entry": "04_Engines/CapabilityForge/MF-ALP-013/lab/src/female.js",
+      "verification": "04_Engines/CapabilityForge/MF-ALP-013/src/fit-test.mjs",
+      "receipt": "09_Verification/receipts/MF-ALP-013.json",
+      "verified_scope": "SupernovaFemale001 shared targets, independent rigid boots, 25 bones, ride and export drift measurements"
+    },
+    "motionforge.combined-flips": {
+      "engine": "MotionForge",
+      "version": "1.0.0",
+      "contract": "04_Engines/CapabilityForge/MF-ALP-013/README.md",
+      "entry": "04_Engines/CapabilityForge/MF-ALP-013/lab/src/rotation.js",
+      "verification": "04_Engines/CapabilityForge/MF-ALP-013/src/rules.mjs",
+      "receipt": "09_Verification/receipts/MF-ALP-013.json",
+      "verified_scope": "Two riders, both flip directions and either grab on a common board pivot"
+    },
+    "replayforge.versus": {
+      "engine": "ReplayForge",
+      "version": "1.0.0",
+      "contract": "04_Engines/CapabilityForge/MF-ALP-013/README.md",
+      "entry": "04_Engines/CapabilityForge/MF-ALP-013/lab/src/ghost.js",
+      "verification": "04_Engines/CapabilityForge/MF-ALP-013/src/sim.mjs",
+      "receipt": "09_Verification/receipts/MF-ALP-013.json",
+      "verified_scope": "Pace-specific personal best, deterministic alternate athlete and version 2 replay import"
+    },
+    "renderforge.board-trace": {
+      "engine": "RenderForge",
+      "version": "1.0.0",
+      "contract": "04_Engines/CapabilityForge/MF-ALP-013/README.md",
+      "entry": "04_Engines/CapabilityForge/MF-ALP-013/lab/src/snow.js",
+      "verification": "04_Engines/CapabilityForge/MF-ALP-013/src/tracks-check.mjs",
+      "receipt": "09_Verification/receipts/MF-ALP-013.json",
+      "verified_scope": "Player and rival board sweep, pitch-aware contact, separate fields and seek tests"
+    },
+    "motion.finish-forge": {
+      "engine": "MotionForge",
+      "version": "1.0.0",
+      "contract": "04_Engines/MotionForge/FinishForge/README.md",
+      "entry": "04_Engines/MotionForge/FinishForge/finish.mjs",
+      "verification": "04_Engines/CapabilityForge/Avalanche-Crown/src/regression.mjs",
+      "receipt": "09_Verification/receipts/ALPINE-AVALANCHE-CROWN-001.json",
+      "verified_scope": "ALPINE 1.5.0 live and recorded crossing, independent rival timing and post-finish carve in Chrome"
     }
   }
 }

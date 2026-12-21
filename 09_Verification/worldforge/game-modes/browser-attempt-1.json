@@ -1,0 +1,149 @@
+{
+  "sha256": "c20c398b56ca5292fa797ceddb32f4fc566f18b22040d06c66173b55df2d33d1",
+  "checks": [
+    {
+      "label": "Tap Shift on and off during continuous movement",
+      "detail": true
+    },
+    {
+      "label": "Actual X key triggers animated paw swipe and opens then closes the villa door",
+      "detail": true
+    }
+  ],
+  "errors": [
+    "page.waitForFunction: Timeout 12000ms exceeded."
+  ],
+  "state": {
+    "motion": {
+      "mode": "third",
+      "avatar": "bird",
+      "coat": "lynx",
+      "sprinting": false,
+      "swipe": 0,
+      "bird": {
+        "state": "perched",
+        "peck": 0,
+        "position": [
+          0,
+          -0.04597531054059551,
+          7.4
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ]
+      },
+      "titleAnimals": [],
+      "following": false,
+      "targetAnimal": null,
+      "pounce": null,
+      "behavior": {
+        "action": "idle",
+        "idleTime": 0,
+        "phase": 0,
+        "sit": 0,
+        "groom": 0,
+        "lick": 0,
+        "wipe": 0,
+        "inspect": 0,
+        "look": 0,
+        "sniff": 0,
+        "yarn": 0,
+        "nap": 0,
+        "load": 0,
+        "reach": 0,
+        "catchWeight": 0,
+        "settle": 0,
+        "dig": 0
+      },
+      "climbTarget": null,
+      "closeUp": false,
+      "player": {
+        "position": [
+          0,
+          -0.06197531054059551,
+          7.4
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "height": 1.82,
+        "grounded": true,
+        "crouched": false,
+        "gait": "idle",
+        "duration": 0,
+        "ticks": 0,
+        "groundDistance": 0,
+        "gaitPhase": 0,
+        "landings": 0,
+        "jumps": 0,
+        "impacts": 0,
+        "steps": 0,
+        "climbYaw": null,
+        "pouncing": false
+      },
+      "camera": [
+        0,
+        1.0870141866303222,
+        9.74677940667325
+      ],
+      "rotation": [
+        -0.14969404683100498,
+        0,
+        0,
+        0.9887323663880723
+      ],
+      "yaw": 0,
+      "pitch": -0.05235987755982989,
+      "fov": 68,
+      "cameraContact": false,
+      "cameraCatClearance": null,
+      "flightSpeed": 10,
+      "flightVelocity": [
+        0,
+        0,
+        0
+      ],
+      "obstruction": 1,
+      "transitioning": false,
+      "cameraEffects": {},
+      "settings": {
+        "intensity": 0.58,
+        "fov": 68,
+        "reducedMotion": false,
+        "enabled": true,
+        "sprintFov": true
+      },
+      "audio": {
+        "muted": true,
+        "volume": 0.34,
+        "played": 0,
+        "state": "inactive"
+      },
+      "captured": false,
+      "lookCapture": "released",
+      "solids": 586,
+      "attachmentVisible": true,
+      "proxyVisible": false,
+      "catVisible": false,
+      "stunt": null,
+      "lastStunt": null
+    },
+    "activity": {
+      "state": "idle",
+      "left": 0,
+      "player": 0,
+      "opponent": 0,
+      "catches": [
+        0,
+        0
+      ],
+      "rival": null,
+      "target": null
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "originalLines": 799,
+  "partialLines": 208,
+  "originalFilesVerified": 318,
+  "categories": {
+    "Art or operator review": 40,
+    "Character and activity coverage": 56,
+    "Compatibility and persistence": 21,
+    "Device or mobile input": 9,
+    "Governance and record coverage": 18,
+    "Geometry and placement": 24,
+    "Perches, camera and reactions": 16,
+    "Audio, lighting and materials": 16,
+    "Runtime performance": 8
+  },
+  "performance": {
+    "other": 181,
+    "related": 19,
+    "direct": 8
+  },
+  "status": {
+    "open": 200,
+    "verified here": 8
+  },
+  "verifiedHere": [
+    "FG.R.0808",
+    "FG.R.0926",
+    "FG.R.0927",
+    "FG.R.0981",
+    "FG.R.0983",
+    "FG.R.0988",
+    "FG.R.1002",
+    "FG.R.1116"
+  ]
+}

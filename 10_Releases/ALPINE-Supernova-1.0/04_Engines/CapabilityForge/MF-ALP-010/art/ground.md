@@ -1,0 +1,1 @@
+P02 uses bottom pair for front and rear to preserve both arms. P10 return to cruise and G02 lowered glove and extended leading arm use the original three-quarter layout, with oblique rather than calibrated side views. Check offset at the lower wrist.

@@ -1,0 +1,42 @@
+{
+  "preview_vs_production": 0.02296285405600046,
+  "development_vs_production": 0.009422638751407822,
+  "filter_vs_production": 0.003997881895837182,
+  "texels": 18823,
+  "padded": 21359,
+  "charts": [
+    [
+      2,
+      2,
+      121,
+      63
+    ],
+    [
+      127,
+      2,
+      59,
+      39
+    ],
+    [
+      2,
+      69,
+      101,
+      52
+    ],
+    [
+      110,
+      69,
+      51,
+      53
+    ],
+    [
+      127,
+      46,
+      59,
+      16
+    ]
+  ],
+  "format": "RGB direct sky, visibility, RGB indirect, valid. Radiance linear, E/pi",
+  "raw": 1155072,
+  "deflate": 707309
+}

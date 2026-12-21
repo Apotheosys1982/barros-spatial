@@ -1,0 +1,11 @@
+{
+  "motion.finish-forge": {
+    "engine": "MotionForge",
+    "version": "1.0.0",
+    "contract": "04_Engines/MotionForge/FinishForge/README.md",
+    "entry": "04_Engines/MotionForge/FinishForge/finish.mjs",
+    "verification": "04_Engines/CapabilityForge/Avalanche-Crown/src/regression.mjs",
+    "receipt": "09_Verification/receipts/ALPINE-AVALANCHE-CROWN-001.json",
+    "verified_scope": "ALPINE 1.5.0 live and recorded crossing, independent rival timing and post-finish carve in Chrome"
+  }
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Weddle",
+    "spin": 1,
+    "firstFrame": 0,
+    "fromTick": 657,
+    "lastFrame": 143,
+    "toTick": 943
+  },
+  {
+    "name": "Weddle",
+    "spin": 2,
+    "firstFrame": 144,
+    "fromTick": 2559,
+    "lastFrame": 305,
+    "toTick": 2881
+  },
+  {
+    "name": "Indy",
+    "spin": 1,
+    "firstFrame": 306,
+    "fromTick": 3436,
+    "lastFrame": 438,
+    "toTick": 3700
+  }
+]

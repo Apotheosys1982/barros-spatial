@@ -1,0 +1,23 @@
+ProductName:		macOS
+ProductVersion:		26.5.2
+BuildVersion:		25F84
+hw.memsize: 8589934592
+machdep.cpu.brand_string: Apple A18 Pro
+vm.swapusage: total = 2048.00M  used = 501.31M  free = 1546.69M  (encrypted)
+System-wide power settings:
+Currently in use:
+ standby              1
+ Sleep On Power Button 1
+ hibernatefile        /var/vm/sleepimage
+ powernap             1
+ networkoversleep     0
+ disksleep            10
+ sleep                0 (sleep prevented by ChatGPT, powerd, caffeinate)
+ hibernatemode        3
+ ttyskeepawake        1
+ displaysleep         10 (display sleep prevented by caffeinate)
+ tcpkeepalive         1
+ lowpowermode         1
+ womp                 1
+The system has 8589934592 (524288 pages with a page size of 16384).
+System-wide memory free percentage: 56%

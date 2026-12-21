@@ -1,0 +1,47 @@
+{
+  "sha256": "3f1f63740f19ec866b524e0649badd6f06225de94f738323ff7e02c7e57d0f57",
+  "errors": [],
+  "checks": [
+    "Compact HUD, pause and resume keys, working graphics and accessibility settings, camera tab",
+    "Flight swept into face from the front and stopped outside the cat and clipping plane",
+    "Walking stops the cat’s head before the tower wall, a Space tap latches, and holding Space still climbs"
+  ],
+  "flight": {
+    "before": [
+      2.4492935982947064e-16,
+      0.5999999999999999,
+      6.6
+    ],
+    "contact": [
+      5.777859188189115e-17,
+      0.5773915894957152,
+      8.127877697450788
+    ],
+    "after": [
+      5.777859188189115e-17,
+      0.5773915894957152,
+      8.127877697450788
+    ],
+    "minimum": 0.0025755478554038147
+  },
+  "wall": {
+    "position": [
+      -15.34,
+      0,
+      1.7500001
+    ],
+    "headZ": 1.2670985227133846,
+    "wallZ": 1.21
+  },
+  "tapFinish": [
+    -15.34,
+    3.85,
+    1.171583433333332
+  ],
+  "holdClimb": [
+    -15.34,
+    1.412141983145891,
+    1.369999999999997
+  ],
+  "passed": true
+}

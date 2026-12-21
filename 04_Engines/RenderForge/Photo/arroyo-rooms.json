@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "asset": "Arroyo-012-rooms",
+  "selected": "A",
+  "candidates": {
+    "A": [
+      "art/rooms/candidates.png",
+      "row A"
+    ],
+    "B": [
+      "art/rooms/candidates.png",
+      "row B"
+    ],
+    "C": [
+      "art/rooms/candidates.png",
+      "row C"
+    ]
+  },
+  "reviews": {
+    "Creative": "art/rooms/decision.md",
+    "rooms": "art/rooms/review.md"
+  },
+  "gates": [
+    {
+      "status": "pass",
+      "brief": "art/rooms/candidates.txt",
+      "refinement": "art/rooms/refined.png",
+      "decision": "art/rooms/decision.md"
+    },
+    {
+      "status": "pass",
+      "front": "art/rooms/refined.png",
+      "side": "art/rooms/refined.png",
+      "threeQuarter": "art/rooms/refined.png",
+      "closeup": "art/rooms/refined.png",
+      "construction": "art/rooms/refined.png",
+      "specification": "art/rooms/spec.md"
+    },
+    {
+      "status": "pass",
+      "model": "src/rooms.js",
+      "meshCheck": "proof/stage/checks.json",
+      "comparison": "proof/stage/compare.md"
+    },
+    {
+      "status": "pass",
+      "texture": "maps/woven.png",
+      "channels": "src/materials.js",
+      "detailRender": "proof/stage/rooms-detail.jpg",
+      "assessment": "proof/stage/compare.md"
+    },
+    {
+      "status": "pass",
+      "hero": "proof/stage/rooms-hero.jpg",
+      "alternate": "proof/stage/rooms-alternate.jpg",
+      "comparison": "proof/stage/compare.md",
+      "qa": "proof/stage/independent.md",
+      "qaReviewer": "blind_final12"
+    },
+    {
+      "status": "pending"
+    }
+  ],
+  "parent": {
+    "authority": "f7671d93d57d32912921458430d4332193a5a96e755c7db6f0aeced8f43b3c15",
+    "historicalReview": "55fa99abcf2989b1ca701b17c04b91deba13cd0a8c0547ac97d4f39661e07ce1"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "asset": "Zenith-telescope-01",
+  "selected": "A",
+  "candidates": {
+    "A": [
+      "design/instruments/candidates.png",
+      "row 1 col A"
+    ],
+    "B": [
+      "design/instruments/candidates.png",
+      "row 1 col B"
+    ],
+    "C": [
+      "design/instruments/candidates.png",
+      "row 1 col C"
+    ]
+  },
+  "reviews": {
+    "peer": "design/instruments/review.md",
+    "coordinator": "design/instruments/selection.md"
+  },
+  "gates": [
+    {
+      "status": "pass",
+      "brief": "design/instruments/candidates.txt",
+      "refinement": "design/instruments/refined.png",
+      "decision": "design/instruments/selection.md"
+    },
+    {
+      "status": "pass",
+      "front": "design/instruments/refined.png",
+      "side": "design/instruments/refined.png",
+      "threeQuarter": "design/instruments/refined.png",
+      "closeup": "design/instruments/refined.png",
+      "construction": "design/instruments/refined.png",
+      "specification": "design/instruments/spec.md"
+    },
+    {
+      "status": "pass",
+      "model": "dome.js",
+      "meshCheck": "evidence/mesh.json",
+      "comparison": "standalone.md"
+    },
+    {
+      "status": "pass",
+      "texture": "textures/study.png",
+      "channels": "evidence/mesh.json",
+      "detailRender": "evidence/telescope-2.jpg",
+      "assessment": "standalone.md"
+    },
+    {
+      "status": "pass",
+      "hero": "evidence/telescope-0.jpg",
+      "alternate": "evidence/telescope-1.jpg",
+      "comparison": "standalone.md",
+      "qa": "design/instruments/qa.md",
+      "qaReviewer": "seating"
+    },
+    {
+      "status": "pending",
+      "playable": "Aether.html",
+      "room": "evidence/key6.jpg",
+      "performance": "evidence/route.json",
+      "assessment": "REPORT.md",
+      "operatorApproval": "operator.md"
+    }
+  ]
+}

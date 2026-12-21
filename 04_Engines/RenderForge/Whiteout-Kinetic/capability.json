@@ -1,0 +1,47 @@
+{
+  "identifier": "renderforge.whiteout.kinetic",
+  "version": "1.3.0",
+  "entry": "game.js",
+  "output": "WHITEOUT.html",
+  "modules": {
+    "touch": {
+      "entry": "gestures.js",
+      "test": "gesture-test.mjs",
+      "scope": "Single owner per side, mirrored roles and held-drag recognition"
+    },
+    "foreground": {
+      "entry": "kinetic/pose.js",
+      "test": "kinetic-test.mjs",
+      "scope": "Layered hand, registered palm props and articulated iris in one camera projection"
+    },
+    "cues": {
+      "entry": "sound.js",
+      "test": "kinetic-test.mjs",
+      "scope": "Timed distance-scaled stereo cues and recorded banks"
+    },
+    "damage": {
+      "entry": "instruments.js",
+      "test": "kinetic-test.mjs",
+      "scope": "Independent sensor emission, faults and fracture layers"
+    },
+    "wrecks": {
+      "entry": "wreck.js",
+      "test": "wreck-test.mjs",
+      "scope": "Seven dynamic Rapier bodies, sleep, contact, checkpoint poses"
+    },
+    "director": {
+      "entry": "encounter.js",
+      "test": "run.mjs",
+      "scope": "Shared stage events, roles, cooldowns and recovery"
+    },
+    "effects": {
+      "entry": "rounds.js",
+      "test": "collision-test.mjs",
+      "scope": "Reused impact particles and swept contacts in an arcade simulation"
+    }
+  },
+  "rebuild": "npm ci --no-audit --no-fund && node build.mjs",
+  "full": "sh qualify.sh",
+  "handoff": "README.md",
+  "boundary": "Single station. Chrome desktop and emulated touch. Physical device and artistic acceptance open."
+}

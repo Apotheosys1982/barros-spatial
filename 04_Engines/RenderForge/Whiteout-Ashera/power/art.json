@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "asset": "whiteout-flow-black-pack-1",
+  "selected": "A",
+  "candidates": {
+    "A": [
+      "study.png",
+      "left"
+    ],
+    "B": [
+      "study.png",
+      "middle"
+    ],
+    "C": [
+      "study.png",
+      "right"
+    ]
+  },
+  "reviews": {
+    "flow_tone": "tone.md",
+    "flow_read": "read.md"
+  },
+  "gates": [
+    {
+      "status": "pass",
+      "brief": "brief.md",
+      "decision": "decision.md",
+      "refinement": "master.png"
+    },
+    {
+      "status": "pass",
+      "specification": "spec.md",
+      "front": "master.png",
+      "side": "master.png",
+      "threeQuarter": "master.png",
+      "closeup": "master.png",
+      "construction": "master.png"
+    },
+    {
+      "status": "pass",
+      "model": "pack.js",
+      "meshCheck": "mesh.json",
+      "comparison": "review.md"
+    },
+    {
+      "status": "pass",
+      "texture": "pack.webp",
+      "detailRender": "cell.jpg",
+      "channels": "pack.js",
+      "assessment": "review.md"
+    },
+    {
+      "status": "pass",
+      "hero": "cell.jpg",
+      "alternate": "reach.jpg",
+      "comparison": "review.md",
+      "qa": "qa.md",
+      "qaReviewer": "flow_qa"
+    },
+    {
+      "status": "pending"
+    }
+  ],
+  "corrections": []
+}

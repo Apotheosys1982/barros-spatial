@@ -1,0 +1,116 @@
+{
+  "build": {
+    "file": "Arroyo.html",
+    "hash": "e84e919e456f8fc6524ff3b3c8abb7aeecf59e2ec0e26e0a24cc545bc6c27d5c",
+    "chrome": "159.0.8154.108"
+  },
+  "width": 3840,
+  "frames": {
+    "listing": {
+      "clear": true,
+      "size": [
+        3840,
+        2160,
+        3840,
+        2160
+      ],
+      "error": 0,
+      "camera": [
+        [
+          3.28,
+          1.68,
+          12.55
+        ],
+        [
+          -0.012129199286421748,
+          0.15079925221195914,
+          0.0018503752169685382,
+          0.9884882620287105
+        ],
+        41
+      ],
+      "facade": {
+        "width": 1024,
+        "height": 448,
+        "bytesEstimate": 5505024,
+        "planes": [
+          2.7190001010894775,
+          2.7230000495910645
+        ],
+        "z": 2.721000075340271,
+        "frames": 3,
+        "coverage": 0.18784426349840963,
+        "skipped": 0,
+        "active": true
+      },
+      "grove": {
+        "mode": "hybrid",
+        "state": "active",
+        "active": 25,
+        "templates": 64,
+        "mesh": 32,
+        "gaussian": 32,
+        "cellsPerTree": 7079,
+        "packedBytes": 70790,
+        "geometryBufferBytes": 1044314,
+        "resumes": 1,
+        "evictions": 0,
+        "decodeMs": 23.899999976158142
+      },
+      "calls": 1
+    },
+    "glass": {
+      "clear": true,
+      "size": [
+        3840,
+        2160,
+        3840,
+        2160
+      ],
+      "error": 0,
+      "camera": [
+        [
+          0.12,
+          1.4,
+          5.87
+        ],
+        [
+          -0.004547005827364021,
+          0.3443541595692962,
+          0.0016678044192475552,
+          0.9388273302124032
+        ],
+        44
+      ],
+      "facade": {
+        "width": 1024,
+        "height": 448,
+        "bytesEstimate": 5505024,
+        "planes": [
+          2.7190001010894775,
+          2.7230000495910645
+        ],
+        "z": 2.721000075340271,
+        "frames": 4,
+        "coverage": 0.3697737197633856,
+        "skipped": 0,
+        "active": true
+      },
+      "grove": {
+        "mode": "hybrid",
+        "state": "active",
+        "active": 18,
+        "templates": 64,
+        "mesh": 32,
+        "gaussian": 32,
+        "cellsPerTree": 7079,
+        "packedBytes": 70790,
+        "geometryBufferBytes": 1044314,
+        "resumes": 1,
+        "evictions": 0,
+        "decodeMs": 23.899999976158142
+      },
+      "calls": 1
+    }
+  }
+}

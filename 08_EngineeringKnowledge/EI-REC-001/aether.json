@@ -1,0 +1,71 @@
+{
+  "project": "aether",
+  "status": "passed",
+  "checked_at": "2026-12-21T01:48:59.289872+00:00",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "node": "v22.22.3",
+  "npm": "10.9.8",
+  "lock_sha256": "e2fef63a29f26abbe745e460bbe0f753d53342ed1888c9352b8468e01d2f2894",
+  "input_manifest": "aa127c1e3affb91a74920e61c318e5efb8cbdd87ffad5c478a70ae486903dca2",
+  "offline_install": true,
+  "used_saved_lighting": false,
+  "checks": "Art dependency gates, plugins, station positions and tracking transforms",
+  "matched_outputs": {
+    "Aether.html": "591378843c9ed1412567e4011489fa98f25b7e79f73bdab44d9901c7b4317d60"
+  },
+  "elapsed_seconds": 9.34,
+  "max_child_rss_native_units": 810352640,
+  "limit": "Peak is the largest child reported by getrusage, bytes on macOS. No visual approval, external deployment or sustained performance test.",
+  "source_commit": "852d5de4185f347c00057c23616e0eafebc33655",
+  "method": "Git archive into a fresh directory, isolated npm cache, build, project checks, SHA-256 comparison",
+  "reference": "Preserved local product",
+  "artistic_approval": "not assessed",
+  "history": {
+    "time": "2026-12-21T01:51:18.215264+00:00",
+    "scope": "Archived output hashes only, using the current family toolchain",
+    "editions": {
+      "Aether": {
+        "manifest": "dae4d2923043dae32b92188f0b997a1857b4081c23358cad7f8e8235e142c2ef",
+        "outputs": {
+          "Aether.html": "bb3376895e4a7f6d34e105179d7b3e484b2b2165d5ea801a5dffcdab6291f713"
+        }
+      },
+      "Atelier": {
+        "manifest": "d89071b2f5cf42d440f81e9226bbb5178be52649744ea40b17595d148a518d74",
+        "outputs": {
+          "Aether.html": "4482190d82bfd8142ce40719d069ed8dc74fdd644f75fc92a9b3fa4a4435f0dd"
+        }
+      },
+      "AtelierStudy": {
+        "manifest": "2d66230d6a561bc421bb837d9756b4b84aedf308da23e8994f2b55929942c08e",
+        "outputs": {
+          "Aether.html": "ab50d75cace42dce8a1254e25507bf540483c231e0ab33a16c1899ec68e26068"
+        }
+      },
+      "Meridian": {
+        "manifest": "bb8c15e8ba8d2a93c1e6ec44c83b907f523ceb6ef561365effefaa2c783a723f",
+        "outputs": {
+          "Aether.html": "d9e9609b58bb361c284c05f4c8c986b9ec231528c619d13696d625ce30d9db43"
+        }
+      },
+      "Radiance": {
+        "manifest": "26207b9812dae51c22d7ec7ce25c86f195e37a671a80085d68c3b9c3798a22b9",
+        "outputs": {
+          "Aether.html": "dd247618d19a469e2863029bcfa96f25c79d5a9493fd19653462d2fb1f5f9461"
+        }
+      },
+      "Summit": {
+        "manifest": "5c05e8e51f1202a7938115c80512d755cfed86ae982958f3a77060dd315fa166",
+        "outputs": {
+          "Aether.html": "96b57220a3811cecd8caa76838ae05a3cb092e202c375f1cf2e093fb21eec32a"
+        }
+      },
+      "Zenith": {
+        "manifest": "593c8e7ed81dc542c5a4de5855b371655f5e3dd188e81346540ac3a3c9682ee2",
+        "outputs": {
+          "Aether.html": "8e10223097cecb56d965e11a5225b4cddfdd0a42349cc08beb1c6e81478efab3"
+        }
+      }
+    }
+  }
+}

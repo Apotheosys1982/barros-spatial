@@ -1,0 +1,30 @@
+{
+  "order": "RF-GAME-014B",
+  "hashes": {
+    "WHITEOUT.html": "7a8de0f022707aa789e3234ce399b2ef5074b0b686736e74afa7bedff5c68d4f",
+    "WHITEOUT-source.zip": "0e4dcc86eb2bdd3c6f7fbc67da708e7ca6d78691f89458c2d67fd9629ae7140d",
+    "proof/hosting.json": "f86d56f3b49facc8bbbceacc677b1a4631d77ed00e0f682e05da71903c0f92ff",
+    "foley/shot.bin": "bbeaaac4e9971a6849e61db0a0ddf0ef7a9e0be9fbf82dcb62a1e60afed92bb1",
+    "foley/snow.bin": "4ab2f2f056e57bdea26206ee114a8772d6557d98c422c89fa37b27c41a1edf74",
+    "foley/sources.json": "703c139d0f7416d3adf0c8ce9a25ad6fdaa22df90262fe73a9188cfbb9b512a3",
+    "proof/clean.log": "f800bf4648da6f97b6ab92050d1f1d6970bbd5fa40286c5949df888249e89047",
+    "proof/collision.json": "d68e2cd3626b24fde7d2d82134de776e8060675bdf72c396d9a7435901717305",
+    "proof/demo.mp3": "6dca77ea0712dee167e53d0271375e5846392a59168c8dda75aae8e0bbed1c23",
+    "proof/desktop-check.log": "d2c6622a59241c6055fc6edc44c355628e5fc9bbb02476e3e5e6a8b0fab231b7",
+    "proof/flash.jpg": "fb71c3172e82cc5c3cb5bf04faa6d1d98232bd1d68cb8491c9cb2c6205f20a97",
+    "proof/impact.jpg": "c976c1eb183f1bf3b71c59d08a57350c9919e2b87b2e6cd07ed8987f7fc813ca",
+    "proof/legacy-check.json": "a7f0979c474d18426e33f7af92e637e9338db8c7fae8e397c7ae51ceacbe7c8e",
+    "proof/live.log": "74c8e5fec99509e70eec0d7955b5902eb3e9bd6fbe00be01a7a5841e15a6ef36",
+    "proof/live/game.jpg": "5a439f477b8f8b59063e7295f286b6a7b293d30ec58ed96648e19cb4c7eb3acf",
+    "proof/live/gestures.json": "c24dfc6c63892085a667528575eea51e193fb350d6b5caa2b9985899b507be20",
+    "proof/live/zoom.jpg": "149c7113a8d7ee636404fdd1958c94f16dfad8499de53b197e642f5b4e065dce",
+    "proof/other-preserved.log": "bdb37fa1931f6c49b6b1cefc5c9eb3bd01e5cb19971c5f0b5330426733afd59f",
+    "proof/phone/mission.json": "f72de29288877d22054642fe5018443b6770c26b44fef66b40a270fd8a7e98de"
+  },
+  "deployment": "https://6b25447de1d83d580c7eb6a5--barros-whiteout.netlify.app",
+  "limitations": [
+    "Chrome emulation, no physical phone test",
+    "A prior shared capabilities registry differs from its Solstice digest. Legacy production file digests match.",
+    "Artistic review pending."
+  ]
+}

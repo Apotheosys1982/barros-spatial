@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-17T09:20:31.012069+00:00",
+  "work_order_id": "FG-FIDELITY-004",
+  "operation": "Frontier Ground material library, creator configuration and Sculta qualification",
+  "method": "Offline Chrome 1280x800 balanced, 6s RAF rooftop sample. Node geometry and controller regression suites. Strict Sculta CLI and GLTFLoader.",
+  "input_references": [
+    "10_Releases/FG-TreeSand-01/index.html",
+    "04_Engines/ScultaForge/package-lock.json",
+    "04_Engines/WorldForge/artwork/FG-FIDELITY-004/prompt.txt"
+  ],
+  "artifacts": [
+    "10_Releases/FG-FIDELITY-004/index.html",
+    "10_Releases/FG-FIDELITY-004/source.tgz",
+    "10_Releases/FG-FIDELITY-004/SHA256SUMS",
+    "09_Verification/worldforge/FG-FIDELITY-004/manifest.json",
+    "09_Verification/worldforge/FG-FIDELITY-004/comparison.png",
+    "09_Verification/worldforge/FG-FIDELITY-004/home/residence.mp4",
+    "09_Verification/worldforge/FG-FIDELITY-004/tour/garden.mp4",
+    "09_Verification/worldforge/FG-FIDELITY-004/ride.mp4",
+    "09_Verification/worldforge/FG-FIDELITY-004/creator-checks.json",
+    "04_Engines/ScultaForge/qualification.json"
+  ],
+  "observed_results": [
+    "Six Sculta specimens checked by part, four in-game instances across two models",
+    "Creator seven controls including persistence, import, export, invalid import rejection and resume",
+    "Two simulated standard cycles and one custom cycle",
+    "10/10 repeated splash, swim, input and audio cleanup checks",
+    "Source archive rebuilt byte-identically using existing node_modules",
+    "Rooftop 60 FPS both samples, p95 16.7 ms, calls 901 to 951",
+    "HTML 3997434 to 4310756 bytes, base RGBA estimate 1576960 to 4460544 bytes",
+    "Sampled views only. No exhaustive clipping or UV guarantee. No independent human acceptance.",
+    "Walkthroughs use 50ms fixed animation steps, silent. Tube capture uses real-time MediaRecorder.",
+    "Peak GPU memory not measured. No native CLI or MCP integration claimed."
+  ],
+  "errors": [
+    "Parallel worker usage limit",
+    "Initial overly regular timber pattern and quartz on refrigerator"
+  ],
+  "corrective_actions": [
+    "Completed directly with local tools",
+    "Reworked wood and enamel, repeated captures"
+  ],
+  "next_authorized_action": "Frontier Ground ready for operator review. LightForge suspended.",
+  "work_order_revision": "1.0.0",
+  "environment": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+  "checks": [
+    "Offline Chrome",
+    "Physical materials",
+    "Sculta model checks",
+    "Creator configuration",
+    "Swim recovery",
+    "Source rebuild"
+  ],
+  "status": "passed"
+}

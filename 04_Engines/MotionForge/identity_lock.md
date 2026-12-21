@@ -1,0 +1,7 @@
+# Character Identity Lock
+
+This offline solver takes positions in metres in one shared equipment coordinate system. Every row of the link matrix forms a vector from a signed sum of landmarks. For example, weights +0.5 at either shoulder and −1 at the pelvis give a trunk vector. The norm is the measured chord. Specify target lengths, positive link uncertainty and positive point mobility in metres. Use a dictionary of point indices and 3D positions to pin contacts. The solver returns corrected points in the same order. The higher the uncertainty, the less a noisy chord drives the fit. Never derive scale from overall pose height.
+
+For a new sport, choose a protected asset, annotate contacts, define its own frame, landmarks and bounds, then measure rigid items and cloth separately. Diffuse the resulting correction vectors with a row-normalized adjacency matrix on welded positions. Supply a dense inverse mapping from UV vertices to welded vertices. This operation retains original mesh detail and cannot establish correspondence between different meshes. Preserve texture coordinates. Evaluate the final skin and every morph on both sides of transitions and inspect silhouettes at matched cameras. Keep intervention reversible.
+
+Only ALPINE has been exercised on real assets. The generic functions do not locate joints, solve collisions, reconstruct hidden anatomy or decide artistic approval. The snowboard-specific profile, measured evidence and Blender adapter live in CapabilityForge/MF-ALP-011.

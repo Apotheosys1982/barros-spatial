@@ -1,0 +1,1 @@
+B for the amber aperture and Kestrel maintenance finishes. The silhouette critic preferred A for clarity. Adopt its blade opening within the dark collar. C reads as a static lander. Keep the rings outside the opening by limiting tilt. Freeze the new design sheet for Custodian 09.

@@ -1,0 +1,22 @@
+{
+  "id": "LF-AI-003-decals",
+  "revision": "1.0",
+  "tool": "image_gen.imagegen",
+  "mode": "original text-to-image with alpha",
+  "prompt": "Generate a square transparent 2 by 2 atlas of four ORIGINAL isolated graphic environmental decals for Salt Hall, a sunlit abandoned indoor swimming bath. Each decal sits centered precisely in its own equally sized quadrant, generously padded at all edges. Transparent gutters. Top left: original nautical vermilion and warm ivory lifebuoy emblem with a navy wave and a gold glint. Top right: an angular branching cracked ceramic glaze fracture with sharp ivory edges and navy fissures, only the fissures and tiny chips visible. Bottom left: sparse island-shaped teal peeling enamel chips with exposed ivory undercoat and dark navy flecks. Bottom right: a broken scab of corroded metal with three tapering streaks of rust running downward. Palette navy, teal, ivory, vermilion, gold. BARROS Arcade Ink, 55 percent BARROS Original Ink, 45 percent arcade fighter graphic language. 80 percent shape, 20 percent surface. Bold tapered brush contours, connected hard cel shadows, 2–4 flat values, selective rim light, graphic highlights and negative space. No gradients, clutter, text, CG or perspective. Straight-on production decal sheet, no panels, borders, sheet background or drop shadows. Transparent background throughout.",
+  "source": "Operator Arcade Ink text direction relayed by coordinating agent",
+  "usage": "LF-AI-003 private integration authorized. No external release.",
+  "filename": "art.png",
+  "dimensions": [
+    1254,
+    1254
+  ],
+  "sha256": "267150484e44a41c22ea328d24fe6392ed39fd5c26b10e183e07156007439676",
+  "quadrants": [
+    "lifebuoy",
+    "glaze crack",
+    "peeling enamel",
+    "rust streaks"
+  ],
+  "inspection": "Isolated silhouettes, clear gutters, no text, alpha confirmed. Rust and rope details have additional tonal variation beyond intended flat values. Operator review pending."
+}

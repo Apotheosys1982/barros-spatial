@@ -1,0 +1,86 @@
+{
+  "helmet": {
+    "wallSec": 13.12,
+    "peakRSSBytes": 2004549632
+  },
+  "jacket": {
+    "wallSec": 11.69,
+    "peakRSSBytes": 2121039872
+  },
+  "glove-reduce": {
+    "wallSec": 6.15,
+    "peakRSSBytes": 1106034688
+  },
+  "topology": {
+    "wallSec": 1.05,
+    "peakRSSBytes": 272826368
+  },
+  "binding-reduce": {
+    "wallSec": 5.77,
+    "peakRSSBytes": 1121370112
+  },
+  "slices": {
+    "wallSec": 1.33,
+    "peakRSSBytes": 296665088
+  },
+  "boot": {
+    "wallSec": 11.13,
+    "peakRSSBytes": 2659434496
+  },
+  "assembly": {
+    "wallSec": 4.94,
+    "peakRSSBytes": 644710400
+  },
+  "goggles": {
+    "wallSec": 12.14,
+    "peakRSSBytes": 2287861760
+  },
+  "body": {
+    "wallSec": 14.33,
+    "peakRSSBytes": 1913094144
+  },
+  "jacket-reduce": {
+    "wallSec": 5.55,
+    "peakRSSBytes": 1107640320
+  },
+  "goggles-reduce": {
+    "wallSec": 6.04,
+    "peakRSSBytes": 1095680000
+  },
+  "boot-reduce": {
+    "wallSec": 5.71,
+    "peakRSSBytes": 1127415808
+  },
+  "binding": {
+    "wallSec": 11.48,
+    "peakRSSBytes": 2347696128
+  },
+  "pants": {
+    "wallSec": 12.13,
+    "peakRSSBytes": 2506457088
+  },
+  "glove": {
+    "wallSec": 11.79,
+    "peakRSSBytes": 2270658560
+  },
+  "body-reduce": {
+    "wallSec": 6.66,
+    "peakRSSBytes": 1060995072
+  },
+  "pants-reduce": {
+    "wallSec": 5.71,
+    "peakRSSBytes": 1135706112
+  },
+  "reopen": {
+    "wallSec": 2.73,
+    "peakRSSBytes": 452722688
+  },
+  "C": {
+    "wallSec": 2.11,
+    "peakRSSBytes": 611483648
+  },
+  "helmet-reduce": {
+    "wallSec": 6.11,
+    "peakRSSBytes": 1118633984
+  }
+}

@@ -1,0 +1,11 @@
+%c * Tone.js v15.1.22 *  background: #000; color: #fff
+The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://developer.chrome.com/blog/autoplay/#web_audio
+The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://developer.chrome.com/blog/autoplay/#web_audio
+%c Particle system powered by three.quarks. https://quarks.art/ font-size: 14px; font-weight: bold;
+1
+6
+12
+17
+23
+wire
+reset

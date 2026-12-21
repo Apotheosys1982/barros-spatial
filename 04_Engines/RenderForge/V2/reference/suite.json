@@ -1,0 +1,7 @@
+{"development":[
+ {"id":"lounge","preset":"living","tier":"preview"},
+ {"id":"finish","camera":[[-1.89,1.085,0.62],[-3.87,0.55,0.73],45],"tier":"development","crop":[196,124,510,260]},
+ {"id":"weave","camera":[[-2.88,0.685,0.611],[-3.91,0.525,0.77],39],"tier":"qualification","crop":[530,300,180,120]},
+ {"id":"millwork","camera":[[-1.37,1.59,-1.12],[-1.51,1.86,-2.5],43],"tier":"qualification","crop":[528,300,212,112]}],
+ "tiers":{"preview":{"w":640,"h":360,"batches":[24,25]},"development":{"w":960,"h":540,"batches":[32,32,64]},"qualification":{"w":1280,"h":720,"batches":[64,64,128,256]}},
+ "convergence":{"test":"new batch against previous cumulative estimate on display luma. Coarse agreement <= 3.0/255 at 32x18, fine agreement <= 6.0/255 at native crop. This is stochastic consistency, not proof of accuracy.","coarse":3,"fine":6}}

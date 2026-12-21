@@ -1,0 +1,22 @@
+{
+  "report": {
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+    "width": 1280,
+    "terrain": {
+      "terrainMs": 13.300000011920929,
+      "vertices": 146160
+    },
+    "bounce": {
+      "fps": 30.001000032976794,
+      "p95": 35.60000002384186
+    },
+    "direct": {
+      "fps": 29.99200213264545,
+      "p95": 35.09999996423721
+    },
+    "closed": 13.66510009765625,
+    "terrace": 17.680038452148438,
+    "scope": 2.4750313758850098
+  },
+  "errors": []
+}

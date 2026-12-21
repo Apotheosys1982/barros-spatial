@@ -1,0 +1,68 @@
+{
+  "app": "8194d96d496cf13c06c6dcae86608ff008350bb710d467d22c20e6b4d42e31b1",
+  "width": 1280,
+  "height": 720,
+  "duration": 12,
+  "start": "2026-12-20T14:09:58.721Z",
+  "version": "159.0.8154.108",
+  "cpu": "Apple A18 Pro",
+  "memoryBytes": 8589934592,
+  "os": "26.5.2",
+  "scenario": "Headless offline Chrome, direct file, automated reversal, no input after start. rAF intervals and JS step-to-submit only.",
+  "samples": [
+    {
+      "at": 2782.600000023842,
+      "ticks": 242,
+      "geometry": 26,
+      "textures": 27,
+      "active": true,
+      "heap": 199000000,
+      "frames": 122,
+      "swap": "total = 3072.00M  used = 1843.88M  free = 1228.12M  (encrypted)",
+      "pressure": "System-wide memory free percentage: 56%"
+    },
+    {
+      "at": 14802.600000023842,
+      "ticks": 1684,
+      "geometry": 26,
+      "textures": 27,
+      "active": true,
+      "heap": 199000000,
+      "frames": 843,
+      "swap": "total = 3072.00M  used = 1843.88M  free = 1228.12M  (encrypted)",
+      "pressure": "System-wide memory free percentage: 57%"
+    }
+  ],
+  "errors": [],
+  "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+  "metrics": {
+    "count": 722,
+    "seconds": 12.032900000000014,
+    "fps": 60.002160742630544,
+    "interval": {
+      "mean": 16.66606648199448,
+      "p50": 16.69999999999891,
+      "p95": 16.700000000000728,
+      "p99": 16.800000000000182,
+      "max": 16.80000000000109,
+      "over50": 0
+    },
+    "logic": {
+      "mean": 0.10124653693381439,
+      "p50": 0.10000002384185791,
+      "p95": 0.20000004768371582,
+      "p99": 0.30000001192092896,
+      "max": 0.5,
+      "over50": 0
+    },
+    "updateAndSubmit": {
+      "mean": 3.4846260387481416,
+      "p50": 3.699999988079071,
+      "p95": 4.200000047683716,
+      "p99": 4.600000023841858,
+      "max": 6.900000035762787,
+      "over50": 0
+    }
+  },
+  "end": "2026-12-20T14:10:13.715Z"
+}

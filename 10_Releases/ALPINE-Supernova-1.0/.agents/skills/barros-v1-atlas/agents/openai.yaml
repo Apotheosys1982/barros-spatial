@@ -1,0 +1,4 @@
+interface:
+  display_name: "BARROS · PoseAtlas"
+  short_description: "Connect independently reconstructed motion examples without as"
+  default_prompt: "Use $barros-v1-atlas to review the current work and apply the verified PoseAtlas procedure."

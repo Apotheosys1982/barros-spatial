@@ -1,0 +1,437 @@
+{
+  "RenderForge": {
+    "roots": [
+      "04_Engines/RenderForge"
+    ],
+    "assessment": "Rendering, shaders, C++ and WASM sources, material studies, several launch and benchmarking paths. See each edition separately.",
+    "files": 10015,
+    "evidence": [
+      "04_Engines/RenderForge/Aether/README.md",
+      "04_Engines/RenderForge/Ascendant/README.md",
+      "04_Engines/RenderForge/Ascendant/scope.json",
+      "04_Engines/RenderForge/Ascendant/telescope.json",
+      "04_Engines/RenderForge/Atelier/README.md",
+      "04_Engines/RenderForge/AtelierStudy/README.md",
+      "04_Engines/RenderForge/Ceiling/BLACKBOX.json",
+      "04_Engines/RenderForge/Ceiling/README.md",
+      "04_Engines/RenderForge/Ceiling/scope.json",
+      "04_Engines/RenderForge/Meridian/README.md",
+      "04_Engines/RenderForge/Photo/BLACKBOX.json",
+      "04_Engines/RenderForge/Photo/README.md"
+    ],
+    "status": "located"
+  },
+  "LightForge": {
+    "roots": [
+      "04_Engines/LightForge"
+    ],
+    "assessment": "Salt Hall shader builds, lighting and ink controls. Prior checkpoint records a suspension.",
+    "files": 614,
+    "evidence": [
+      "04_Engines/LightForge/README.md",
+      "04_Engines/LightForge/ink/README.md"
+    ],
+    "status": "located"
+  },
+  "WorldShell": {
+    "roots": [
+      "04_Engines/WorldForge"
+    ],
+    "assessment": "Frontier Ground coordinates, navigation, terrain and collision. WorldShell release candidate recorded.",
+    "files": 153,
+    "evidence": [
+      "04_Engines/WorldForge/README.md",
+      "04_Engines/WorldForge/artwork/FG-FIDELITY-004/README.md"
+    ],
+    "status": "located"
+  },
+  "GeometryForge": {
+    "roots": [
+      "04_Engines/GeometryForge",
+      "04_Engines/ScultaForge"
+    ],
+    "assessment": "OBJ inspection and separate Sculta geometry studies. No evidence here of a universal modeling engine.",
+    "files": 31,
+    "evidence": [
+      "04_Engines/ScultaForge/README.md",
+      "04_Engines/ScultaForge/qualification.json"
+    ],
+    "status": "located"
+  },
+  "BlenderForge": {
+    "roots": [
+      "04_Engines/CapabilityForge/BlenderForge"
+    ],
+    "assessment": "Headless and MCP studies. Reinstall Blender from the recorded ARM64 installer when needed.",
+    "files": 187,
+    "evidence": [
+      "04_Engines/CapabilityForge/BlenderForge/README.md",
+      "04_Engines/CapabilityForge/BlenderForge/scope.json"
+    ],
+    "status": "located"
+  },
+  "MeshForge": {
+    "roots": [
+      "04_Engines/CapabilityForge/MeshForge",
+      "04_Engines/CapabilityForge/MeshForge-V0.2",
+      "04_Engines/CapabilityForge/MeshForge-V0.4",
+      "04_Engines/CapabilityForge/Reconstruction"
+    ],
+    "assessment": "Tripo image reconstruction, local TripoSR baseline and Stable Fast 3D research. Gated SF3D weights were unavailable.",
+    "files": 867,
+    "evidence": [
+      "04_Engines/CapabilityForge/MeshForge-V0.2/BLACKBOX.json",
+      "04_Engines/CapabilityForge/MeshForge-V0.2/README.md",
+      "04_Engines/CapabilityForge/MeshForge-V0.2/scope.json",
+      "04_Engines/CapabilityForge/MeshForge-V0.4/BLACKBOX.json",
+      "04_Engines/CapabilityForge/MeshForge-V0.4/README.md",
+      "04_Engines/CapabilityForge/MeshForge-V0.4/scope.json",
+      "04_Engines/CapabilityForge/MeshForge/BLACKBOX.json",
+      "04_Engines/CapabilityForge/MeshForge/README.md",
+      "04_Engines/CapabilityForge/MeshForge/scope.json",
+      "04_Engines/CapabilityForge/MeshForge-V0.4/Trial01/README.md",
+      "04_Engines/CapabilityForge/MeshForge-V0.4/proof/inventory.json",
+      "04_Engines/CapabilityForge/MeshForge-V0.4/local/vendor/README.md"
+    ],
+    "status": "located"
+  },
+  "CharacterForge": {
+    "roots": [
+      "04_Engines/CharacterForge"
+    ],
+    "assessment": "Mishellxy inspection and timeline. Recover third-party source terms before reuse.",
+    "files": 22,
+    "evidence": [
+      "04_Engines/CharacterForge/README.md"
+    ],
+    "status": "located"
+  },
+  "MotionForge": {
+    "roots": [
+      "04_Engines/MotionForge"
+    ],
+    "assessment": "Movement, cameras, IK, equipment targets and animation inventory. Check qualification per operation.",
+    "files": 225,
+    "evidence": [
+      "04_Engines/MotionForge/README.md",
+      "04_Engines/MotionForge/FinishForge/README.md",
+      "04_Engines/MotionForge/Inventory-001/README.md",
+      "04_Engines/MotionForge/Inventory-001/scope.json",
+      "04_Engines/MotionForge/Inventory-001/local/rokoko-studio-live-blender-1-4-4/README.md",
+      "04_Engines/MotionForge/Inventory-001/local/blender-profile/scripts/addons/rokoko/README.md"
+    ],
+    "status": "located"
+  },
+  "PoseAtlas": {
+    "roots": [
+      "04_Engines/CapabilityForge/MF-ALP-008",
+      "04_Engines/CapabilityForge/MF-ALP-010",
+      "04_Engines/CapabilityForge/Continuous-Air-154"
+    ],
+    "assessment": "Model registration, transition studies, contact fitting and runtime integration.",
+    "files": 1127,
+    "evidence": [
+      "04_Engines/CapabilityForge/Continuous-Air-154/README.md",
+      "04_Engines/CapabilityForge/Continuous-Air-154/scope.json",
+      "04_Engines/CapabilityForge/MF-ALP-008/BLACKBOX.json",
+      "04_Engines/CapabilityForge/MF-ALP-008/README.md",
+      "04_Engines/CapabilityForge/MF-ALP-008/scope.json",
+      "04_Engines/CapabilityForge/MF-ALP-010/BLACKBOX.json",
+      "04_Engines/CapabilityForge/MF-ALP-010/README.md",
+      "04_Engines/CapabilityForge/MF-ALP-010/scope.json",
+      "04_Engines/CapabilityForge/Continuous-Air-154/proof/BLACKBOX.json"
+    ],
+    "status": "located"
+  },
+  "CharacterIdentityLock": {
+    "roots": [
+      "04_Engines/MotionForge",
+      "04_Engines/CapabilityForge/MF-ALP-011",
+      "04_Engines/CapabilityForge/MF-ALP-013"
+    ],
+    "assessment": "Landmark fitting and material consistency checks. No blanket artistic acceptance.",
+    "files": 1174,
+    "evidence": [
+      "04_Engines/MotionForge/README.md",
+      "04_Engines/CapabilityForge/MF-ALP-011/BLACKBOX.json",
+      "04_Engines/CapabilityForge/MF-ALP-011/README.md",
+      "04_Engines/CapabilityForge/MF-ALP-011/scope.json",
+      "04_Engines/CapabilityForge/MF-ALP-013/BLACKBOX.json",
+      "04_Engines/CapabilityForge/MF-ALP-013/README.md",
+      "04_Engines/CapabilityForge/MF-ALP-013/scope.json",
+      "04_Engines/MotionForge/FinishForge/README.md",
+      "04_Engines/MotionForge/Inventory-001/README.md",
+      "04_Engines/MotionForge/Inventory-001/scope.json",
+      "04_Engines/MotionForge/Inventory-001/local/rokoko-studio-live-blender-1-4-4/README.md",
+      "04_Engines/MotionForge/Inventory-001/local/blender-profile/scripts/addons/rokoko/README.md"
+    ],
+    "status": "located"
+  },
+  "PerceptualForge": {
+    "roots": [
+      "04_Engines/PerceptualForge"
+    ],
+    "assessment": "Representation studies and ALPINE reference. Locate individual measurements before asserting Gaussian or impostor performance.",
+    "files": 283,
+    "evidence": [
+      "04_Engines/PerceptualForge/ALPINE/BLACKBOX.json",
+      "04_Engines/PerceptualForge/ALPINE/README.md",
+      "04_Engines/PerceptualForge/ALPINE/representations.json",
+      "04_Engines/PerceptualForge/ALPINE/scope.json",
+      "04_Engines/PerceptualForge/ALPINE/history/A-study/README.md",
+      "04_Engines/PerceptualForge/ALPINE/history/A-study/representations.json"
+    ],
+    "status": "located"
+  },
+  "PocketForge": {
+    "roots": [
+      "04_Engines/PocketForge",
+      "04_Engines/PocketForge-Grove",
+      "04_Engines/PocketForge-Roam",
+      "04_Engines/PocketForge-Trail"
+    ],
+    "assessment": "Adventure runtime, scene and editor iterations.",
+    "files": 858,
+    "evidence": [
+      "04_Engines/PocketForge-Grove/README.md",
+      "04_Engines/PocketForge-Grove/scope.json",
+      "04_Engines/PocketForge-Roam/README.md",
+      "04_Engines/PocketForge-Trail/README.md",
+      "04_Engines/PocketForge-Trail/scope.json",
+      "04_Engines/PocketForge/README.md",
+      "04_Engines/PocketForge/scope.json"
+    ],
+    "status": "located"
+  },
+  "CinematicSystems": {
+    "roots": [
+      "04_Engines/ReplayForge",
+      "04_Engines/CapabilityForge/EI/hyper",
+      "04_Engines/CapabilityForge/Continuous-Air-154"
+    ],
+    "assessment": "Replay timelines, camera controls, intro, browser and FFmpeg tools.",
+    "files": 274,
+    "evidence": [
+      "04_Engines/ReplayForge/README.md",
+      "04_Engines/CapabilityForge/Continuous-Air-154/README.md",
+      "04_Engines/CapabilityForge/Continuous-Air-154/scope.json",
+      "04_Engines/CapabilityForge/Continuous-Air-154/proof/BLACKBOX.json",
+      "04_Engines/CapabilityForge/EI/hyper/README.md"
+    ],
+    "status": "located"
+  },
+  "FinishForge": {
+    "roots": [
+      "04_Engines/MotionForge/FinishForge",
+      "04_Engines/CapabilityForge/Continuous-Air-154"
+    ],
+    "assessment": "Finish state, continued motion and cinematic control. Original six course regression recorded.",
+    "files": 259,
+    "evidence": [
+      "04_Engines/CapabilityForge/Continuous-Air-154/README.md",
+      "04_Engines/CapabilityForge/Continuous-Air-154/scope.json",
+      "04_Engines/MotionForge/FinishForge/README.md",
+      "04_Engines/CapabilityForge/Continuous-Air-154/proof/BLACKBOX.json"
+    ],
+    "status": "located"
+  },
+  "EngineeringIntelligenceForge": {
+    "roots": [
+      "04_Engines/CapabilityForge/EI",
+      "04_Engines/MotionForge/Inventory-001"
+    ],
+    "assessment": "Tool inventory, dependency review, access and operation evidence. Live integrations must be rechecked.",
+    "files": 254,
+    "evidence": [
+      "04_Engines/CapabilityForge/EI/README.md",
+      "04_Engines/CapabilityForge/EI/animation-inventory.json",
+      "04_Engines/MotionForge/Inventory-001/README.md",
+      "04_Engines/MotionForge/Inventory-001/scope.json",
+      "04_Engines/CapabilityForge/EI/hyper/README.md",
+      "04_Engines/CapabilityForge/EI/interop/README.md",
+      "04_Engines/MotionForge/Inventory-001/local/rokoko-studio-live-blender-1-4-4/README.md",
+      "04_Engines/MotionForge/Inventory-001/local/blender-profile/scripts/addons/rokoko/README.md"
+    ],
+    "status": "located"
+  },
+  "SpatialCouncil": {
+    "roots": [
+      "01_Protocols",
+      "08_EngineeringKnowledge",
+      "00_MissionControl"
+    ],
+    "assessment": "Governance documents under 01_Protocols and 08_EngineeringKnowledge. No separate autonomous council engine inferred.",
+    "files": 86,
+    "evidence": [
+      "08_EngineeringKnowledge/ArtDirectionCouncil.md",
+      "00_MissionControl/Approvals/CF-EXP-002-scope.json",
+      "00_MissionControl/Approvals/CF-INIT-001-scope.json",
+      "00_MissionControl/Approvals/TS-BOOT-001-scope.json",
+      "00_MissionControl/Approvals/TS-MF-001-RQ-001-scope.json",
+      "00_MissionControl/Approvals/TS-MF-001-scope.json",
+      "00_MissionControl/Approvals/TS-WF-001-scope.json",
+      "00_MissionControl/VisualAuthority/README.md",
+      "08_EngineeringKnowledge/EI-REC-001/scope.json",
+      "08_EngineeringKnowledge/LightForge/README.md",
+      "08_EngineeringKnowledge/LightForge/qualification.json"
+    ],
+    "status": "located"
+  },
+  "BLACKBOX": {
+    "roots": [
+      "09_Verification",
+      "12_BlackBox"
+    ],
+    "assessment": "Verification artifacts and operator decisions are separate. Inspect 09_Verification and 12_BlackBox.",
+    "files": 613,
+    "evidence": [
+      "12_BlackBox/README.md",
+      "09_Verification/Arroyo-Preflight/README.md",
+      "09_Verification/characterforge/source-inventory.json",
+      "09_Verification/receipts/characterforge-advanced-qualification.json",
+      "09_Verification/receipts/characterforge-qualification.json",
+      "09_Verification/receipts/motionforge-qualification.json",
+      "09_Verification/receipts/motionforge-rc2-qualification.json",
+      "09_Verification/receipts/render-qualification.json",
+      "09_Verification/receipts/worldshell-qualification.json",
+      "09_Verification/worldforge/FG-FIDELITY-004/README.md"
+    ],
+    "status": "located"
+  },
+  "AssetForge": {
+    "roots": [
+      "04_Engines/AssetForge"
+    ],
+    "assessment": "Discovered root. Inspect evidence before claiming qualification.",
+    "files": 1,
+    "evidence": [],
+    "status": "located"
+  },
+  "BrowserForge": {
+    "roots": [
+      "04_Engines/BrowserForge"
+    ],
+    "assessment": "Discovered root. Inspect evidence before claiming qualification.",
+    "files": 0,
+    "evidence": [],
+    "status": "unqualified"
+  },
+  "CapabilityForge": {
+    "roots": [
+      "04_Engines/CapabilityForge"
+    ],
+    "assessment": "Discovered root. Inspect evidence before claiming qualification.",
+    "files": 7561,
+    "evidence": [
+      "04_Engines/CapabilityForge/Avalanche-Crown/README.md",
+      "04_Engines/CapabilityForge/Avalanche-Crown/scope.json",
+      "04_Engines/CapabilityForge/BlenderForge/README.md",
+      "04_Engines/CapabilityForge/BlenderForge/scope.json",
+      "04_Engines/CapabilityForge/Continuous-Air-154/README.md",
+      "04_Engines/CapabilityForge/Continuous-Air-154/scope.json",
+      "04_Engines/CapabilityForge/EI/README.md",
+      "04_Engines/CapabilityForge/EI/animation-inventory.json",
+      "04_Engines/CapabilityForge/Heel-Grabs-153/README.md",
+      "04_Engines/CapabilityForge/Heel-Grabs-153/scope.json",
+      "04_Engines/CapabilityForge/MF-ALP-002/BLACKBOX.json",
+      "04_Engines/CapabilityForge/MF-ALP-002/README.md"
+    ],
+    "status": "located"
+  },
+  "Frontier-Party": {
+    "roots": [
+      "04_Engines/Frontier-Party"
+    ],
+    "assessment": "Discovered root. Inspect evidence before claiming qualification.",
+    "files": 240,
+    "evidence": [
+      "04_Engines/Frontier-Party/README.md",
+      "04_Engines/Frontier-Party/scope.json",
+      "04_Engines/Frontier-Party/artwork/FG-FIDELITY-004/README.md"
+    ],
+    "status": "located"
+  },
+  "Frontier-Performance": {
+    "roots": [
+      "04_Engines/Frontier-Performance"
+    ],
+    "assessment": "Discovered root. Inspect evidence before claiming qualification.",
+    "files": 331,
+    "evidence": [
+      "04_Engines/Frontier-Performance/README.md",
+      "04_Engines/Frontier-Performance/scope.json",
+      "04_Engines/Frontier-Performance/artwork/FG-FIDELITY-004/README.md"
+    ],
+    "status": "located"
+  },
+  "Frontier-Recreation": {
+    "roots": [
+      "04_Engines/Frontier-Recreation"
+    ],
+    "assessment": "Discovered root. Inspect evidence before claiming qualification.",
+    "files": 349,
+    "evidence": [
+      "04_Engines/Frontier-Recreation/README.md",
+      "04_Engines/Frontier-Recreation/scope.json",
+      "04_Engines/Frontier-Recreation/artwork/FG-FIDELITY-004/README.md"
+    ],
+    "status": "located"
+  },
+  "GameAudioForge": {
+    "roots": [
+      "04_Engines/GameAudioForge"
+    ],
+    "assessment": "Discovered root. Inspect evidence before claiming qualification.",
+    "files": 140,
+    "evidence": [
+      "04_Engines/GameAudioForge/README.md",
+      "04_Engines/GameAudioForge/Alpine/README.md"
+    ],
+    "status": "located"
+  },
+  "MaterialForge": {
+    "roots": [
+      "04_Engines/MaterialForge"
+    ],
+    "assessment": "Discovered root. Inspect evidence before claiming qualification.",
+    "files": 0,
+    "evidence": [],
+    "status": "unqualified"
+  },
+  "RigForge": {
+    "roots": [
+      "04_Engines/RigForge"
+    ],
+    "assessment": "Discovered root. Inspect evidence before claiming qualification.",
+    "files": 0,
+    "evidence": [],
+    "status": "unqualified"
+  },
+  "SimulationForge": {
+    "roots": [
+      "04_Engines/SimulationForge"
+    ],
+    "assessment": "Discovered root. Inspect evidence before claiming qualification.",
+    "files": 0,
+    "evidence": [],
+    "status": "unqualified"
+  },
+  "VectorForge": {
+    "roots": [
+      "04_Engines/VectorForge"
+    ],
+    "assessment": "Discovered root. Inspect evidence before claiming qualification.",
+    "files": 0,
+    "evidence": [],
+    "status": "unqualified"
+  },
+  "VerificationForge": {
+    "roots": [
+      "04_Engines/VerificationForge"
+    ],
+    "assessment": "Discovered root. Inspect evidence before claiming qualification.",
+    "files": 0,
+    "evidence": [],
+    "status": "unqualified"
+  }
+}

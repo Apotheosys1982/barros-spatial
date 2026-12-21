@@ -1,0 +1,129 @@
+[
+  {
+    "gate": 1,
+    "asset": "Zenith-console-01",
+    "decision": {
+      "status": "pass",
+      "brief": "design/instruments/candidates.txt",
+      "refinement": "design/instruments/refined.png",
+      "decision": "design/instruments/selection.md"
+    },
+    "files": {
+      "brief": "99d3344ca902ff2b665e36a6cab06f0a51fb9330e5361a9e48abb8c625898a79",
+      "refinement": "79f94c3aef7440332f312cd2792b71efac9d714d26adec4ecf98824a152ca949",
+      "decision": "814e7f7e89c7da426b50558c81d91482e7225901c33af5c644e3e75d86b70129",
+      "candidate/A": "426f80e340bdaf222dd0a33ad0b32abbc393e530844b12add3ee487998daf790",
+      "candidate/B": "426f80e340bdaf222dd0a33ad0b32abbc393e530844b12add3ee487998daf790",
+      "candidate/C": "426f80e340bdaf222dd0a33ad0b32abbc393e530844b12add3ee487998daf790"
+    },
+    "parent": null,
+    "candidates": {
+      "A": [
+        "design/instruments/candidates.png",
+        "row 2 col A"
+      ],
+      "B": [
+        "design/instruments/candidates.png",
+        "row 2 col B"
+      ],
+      "C": [
+        "design/instruments/candidates.png",
+        "row 2 col C"
+      ]
+    },
+    "selected": "B",
+    "reviews": {
+      "peer": "design/instruments/review.md",
+      "coordinator": "design/instruments/selection.md"
+    },
+    "reviewHashes": {
+      "peer": "91d72ed4025533607313078467278f1b839a0ce058ed4705645560b36ec6c0f5",
+      "coordinator": "814e7f7e89c7da426b50558c81d91482e7225901c33af5c644e3e75d86b70129"
+    },
+    "corrections": [],
+    "sha256": "87bb7a2cbfa8bd74f23b0844a4c0ae12bc102b2d578d65bc15c61810a4671521"
+  },
+  {
+    "gate": 2,
+    "asset": "Zenith-console-01",
+    "decision": {
+      "status": "pass",
+      "front": "design/instruments/refined.png",
+      "side": "design/instruments/refined.png",
+      "threeQuarter": "design/instruments/refined.png",
+      "closeup": "design/instruments/refined.png",
+      "construction": "design/instruments/refined.png",
+      "specification": "design/instruments/spec.md"
+    },
+    "files": {
+      "front": "79f94c3aef7440332f312cd2792b71efac9d714d26adec4ecf98824a152ca949",
+      "side": "79f94c3aef7440332f312cd2792b71efac9d714d26adec4ecf98824a152ca949",
+      "threeQuarter": "79f94c3aef7440332f312cd2792b71efac9d714d26adec4ecf98824a152ca949",
+      "closeup": "79f94c3aef7440332f312cd2792b71efac9d714d26adec4ecf98824a152ca949",
+      "construction": "79f94c3aef7440332f312cd2792b71efac9d714d26adec4ecf98824a152ca949",
+      "specification": "f1a3d859241142eeabbb5f372af6ccd1d5dd0ed521f9da7732b91ab28e9712fc"
+    },
+    "parent": "87bb7a2cbfa8bd74f23b0844a4c0ae12bc102b2d578d65bc15c61810a4671521",
+    "corrections": [],
+    "sha256": "757d035f259e49ead936bc1d87611653b6ab4afbd9c2f591a9fcc4ba3063051b"
+  },
+  {
+    "gate": 3,
+    "asset": "Zenith-console-01",
+    "decision": {
+      "status": "pass",
+      "model": "dome.js",
+      "meshCheck": "evidence/mesh.json",
+      "comparison": "standalone.md"
+    },
+    "files": {
+      "model": "3d74ebd5887a8d9ea490f41f4265fa46e02ce3171f9c685df65ae51b7f603bb1",
+      "meshCheck": "48470b07484b60140e2b659355fc0112e98fc9bb5425a0d35bb880ea5be230e7",
+      "comparison": "d1438275cdecfb9e09defd456f76ecbcc408f1bfe034d264883554772c63420b"
+    },
+    "parent": "757d035f259e49ead936bc1d87611653b6ab4afbd9c2f591a9fcc4ba3063051b",
+    "corrections": [],
+    "sha256": "a07dcf33667a0ecf5a4b3bec21c892873acf5c572f4f2937e72bf44609a8caeb"
+  },
+  {
+    "gate": 4,
+    "asset": "Zenith-console-01",
+    "decision": {
+      "status": "pass",
+      "texture": "textures/study.png",
+      "channels": "evidence/mesh.json",
+      "detailRender": "evidence/console-2.jpg",
+      "assessment": "standalone.md"
+    },
+    "files": {
+      "texture": "7c76d4a9a61ced5d1e82c51fd3c07e0ee43f04f15b9c6400ed0fdcfb2f2d9f5f",
+      "channels": "48470b07484b60140e2b659355fc0112e98fc9bb5425a0d35bb880ea5be230e7",
+      "detailRender": "f1007a04524f178b40220b66f1e5b21ce0927fd195cfe8d27582236c0d2260f1",
+      "assessment": "d1438275cdecfb9e09defd456f76ecbcc408f1bfe034d264883554772c63420b"
+    },
+    "parent": "a07dcf33667a0ecf5a4b3bec21c892873acf5c572f4f2937e72bf44609a8caeb",
+    "corrections": [],
+    "sha256": "59d708cf9c4c15107bf256a4e583f4f101d5633d6d91b304605b330d5b008bff"
+  },
+  {
+    "gate": 5,
+    "asset": "Zenith-console-01",
+    "decision": {
+      "status": "pass",
+      "hero": "evidence/console-0.jpg",
+      "alternate": "evidence/console-1.jpg",
+      "comparison": "standalone.md",
+      "qa": "design/instruments/qa.md",
+      "qaReviewer": "seating"
+    },
+    "files": {
+      "hero": "4b47c669ec78dbff4bcb716222888045c5e8f0a1ef44b194f902411967becb92",
+      "alternate": "dfd9ad24c80b9e5ba7b8a791dc7b7f3bd0c615ebce4e843b21b2dd4e8e02e207",
+      "comparison": "d1438275cdecfb9e09defd456f76ecbcc408f1bfe034d264883554772c63420b",
+      "qa": "5aadd65e453f49ab2f9d8dbd21667af368c845026e746a594c4d1faf0c6496cd"
+    },
+    "parent": "59d708cf9c4c15107bf256a4e583f4f101d5633d6d91b304605b330d5b008bff",
+    "corrections": [],
+    "sha256": "b5f01eb9f211bffbf22b7a8e0e205e391edb9583a8ed4599daac73cf4b8dccf7"
+  }
+]

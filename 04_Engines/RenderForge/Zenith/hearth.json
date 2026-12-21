@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "asset": "Zenith-hearth-01",
+  "selected": "B",
+  "candidates": {
+    "A": [
+      "design/library/candidates.png",
+      "row 1 col A"
+    ],
+    "B": [
+      "design/library/candidates.png",
+      "row 1 col B"
+    ],
+    "C": [
+      "design/library/candidates.png",
+      "row 1 col C"
+    ]
+  },
+  "reviews": {
+    "peer": "design/library/review.md",
+    "coordinator": "design/library/selection.md"
+  },
+  "gates": [
+    {
+      "status": "pass",
+      "brief": "design/library/candidates.prompt.txt",
+      "refinement": "design/library/refined.png",
+      "decision": "design/library/selection.md"
+    },
+    {
+      "status": "pass",
+      "front": "design/library/refined.png",
+      "side": "design/library/refined.png",
+      "threeQuarter": "design/library/refined.png",
+      "closeup": "design/library/refined.png",
+      "construction": "design/library/refined.png",
+      "specification": "design/library/spec.md"
+    },
+    {
+      "status": "pass",
+      "model": "library.js",
+      "meshCheck": "evidence/mesh.json",
+      "comparison": "standalone.md"
+    },
+    {
+      "status": "pass",
+      "texture": "design/library/stone.png",
+      "channels": "evidence/mesh.json",
+      "detailRender": "evidence/hearth-2.jpg",
+      "assessment": "standalone.md"
+    },
+    {
+      "status": "pass",
+      "hero": "evidence/hearth-0.jpg",
+      "alternate": "evidence/hearth-1.jpg",
+      "comparison": "standalone.md",
+      "qa": "design/library/qa.md",
+      "qaReviewer": "seating"
+    },
+    {
+      "status": "pending",
+      "playable": "Aether.html",
+      "room": "evidence/key4.jpg",
+      "performance": "evidence/route.json",
+      "assessment": "REPORT.md",
+      "operatorApproval": "operator.md"
+    }
+  ]
+}

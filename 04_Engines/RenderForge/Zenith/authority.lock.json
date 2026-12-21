@@ -1,0 +1,143 @@
+[
+  {
+    "gate": 1,
+    "asset": "RF-Meridian-01",
+    "decision": {
+      "status": "pass",
+      "brief": "art/brief.md",
+      "refinement": "art/refined.png",
+      "decision": "art/decision.md"
+    },
+    "files": {
+      "brief": "710c7549a904eff0d1b70924228435f961bc7363eebaaa8a7a103f414806fb2b",
+      "refinement": "685a415cf705cf2df97e002945ea1789826ade4a688eb71f27190fa1fb6c1c84",
+      "decision": "5e32589cacd3a498313e1472410927dbfd56868678f6f86e6fe6dd2ed5a78f91",
+      "candidate/A": "d30288c546ef42f849684ff492c7ec10cfdcb87c948cd526d6c22b27ba52d154",
+      "candidate/B": "63c9eaaca6265439e39ca01e8638c6b4a8f5344f1594728f400084edfd480850",
+      "candidate/C": "89510ba29c84daf411c3f2d6d8c1a2df94c8cd25e9f0e726d6085682d3d42a35"
+    },
+    "parent": null,
+    "candidates": {
+      "A": [
+        "art/A.png",
+        "full"
+      ],
+      "B": [
+        "art/B.png",
+        "full"
+      ],
+      "C": [
+        "art/C.png",
+        "full"
+      ]
+    },
+    "selected": "A",
+    "reviews": {
+      "art-director": "art/review-1.md",
+      "industrial-designer": "art/review-2.md"
+    },
+    "reviewHashes": {
+      "art-director": "579b87a532b33c8cc0a25462d0bbfbff9d8c67a1449034287c902e42dd318ef2",
+      "industrial-designer": "b987c3d120148a2ec997de8ce19f9294e1351a786353db7d612b5ff2ee426897"
+    },
+    "corrections": [],
+    "sha256": "f2ddb5fb5d1be9a1d70700079f28cede562c7a8346b7f895a28d9fb53f953689"
+  },
+  {
+    "gate": 2,
+    "asset": "RF-Meridian-01",
+    "decision": {
+      "status": "pass",
+      "front": "art/views.png",
+      "side": "art/views.png",
+      "threeQuarter": "art/refined.png",
+      "closeup": "art/details.png",
+      "construction": "art/details.png",
+      "specification": "art/spec.md"
+    },
+    "files": {
+      "front": "8709d4bbbd32ab2257598b98e32fe41180679cfdce51bec5b3e5dbdef6181a65",
+      "side": "8709d4bbbd32ab2257598b98e32fe41180679cfdce51bec5b3e5dbdef6181a65",
+      "threeQuarter": "685a415cf705cf2df97e002945ea1789826ade4a688eb71f27190fa1fb6c1c84",
+      "closeup": "f858ad5908db8afc83538bfd60b7a85dcb312d2825dd143c4636995f68933d77",
+      "construction": "f858ad5908db8afc83538bfd60b7a85dcb312d2825dd143c4636995f68933d77",
+      "specification": "dd00dbeaee628aac1cb32fc1222b10acd42b8cd593d1235fe919e3ef0fcdcb4a"
+    },
+    "parent": "f2ddb5fb5d1be9a1d70700079f28cede562c7a8346b7f895a28d9fb53f953689",
+    "corrections": [],
+    "sha256": "0b5c0bc2ff35667d8c4d5500250dc9ee908736656259ea07e117766332695912"
+  },
+  {
+    "gate": 3,
+    "asset": "RF-Meridian-01",
+    "decision": {
+      "status": "pass",
+      "model": "sofa.js",
+      "meshCheck": "mesh.json",
+      "comparison": "geometry.md"
+    },
+    "files": {
+      "model": "f59cf7de6c37db1a8926373f6903325cef820954f4f8cb02a5167efca9aa6809",
+      "meshCheck": "5ddac8109d94b350965d372f6ca89102f1394d7eb8dc6b25c4134325eef67a40",
+      "comparison": "d8f705b76d0678bc61b07027ce3986e45ad8ac43625687df09286ebb31faa955"
+    },
+    "parent": "0b5c0bc2ff35667d8c4d5500250dc9ee908736656259ea07e117766332695912",
+    "corrections": [
+      {
+        "record": {
+          "gate": 3,
+          "failure": "evidence/rejected1/issues.md",
+          "action": "geometry.md",
+          "recheck": "detail.jpg"
+        },
+        "files": {
+          "failure": "549d3edc50be2506a23e97021141510f57a03436a9379e2ed256d3fd6fa77230",
+          "action": "d8f705b76d0678bc61b07027ce3986e45ad8ac43625687df09286ebb31faa955",
+          "recheck": "35bb7d4ba44f5e4fc2aef37d1ec425dcc3ae792fa8c970fe4ae090b7561c3d50"
+        }
+      }
+    ],
+    "sha256": "f451f2b5c49dfbd040bb099bf150e71738eb405d877acd06125e229423366be9"
+  },
+  {
+    "gate": 4,
+    "asset": "RF-Meridian-01",
+    "decision": {
+      "status": "pass",
+      "texture": "art/textures.png",
+      "channels": "cloth.js",
+      "detailRender": "detail.jpg",
+      "assessment": "material.md"
+    },
+    "files": {
+      "texture": "6c319683e72462897ab3a389439489f7dab8812b87eb9e77758bea5f2685d5bb",
+      "channels": "85e22b9f0c5ae862fb20394ca1f6741d47db797ca52dafe2af58fbf4accd5274",
+      "detailRender": "35bb7d4ba44f5e4fc2aef37d1ec425dcc3ae792fa8c970fe4ae090b7561c3d50",
+      "assessment": "89ab0a815c1369e4a24612cb563b04a491b07d00b20a8cad8cb57d26b7645259"
+    },
+    "parent": "f451f2b5c49dfbd040bb099bf150e71738eb405d877acd06125e229423366be9",
+    "corrections": [],
+    "sha256": "cde7e1d8c7055c07492c64020cdc05001583a70c15d7a24ac8c9fb9ddd3315c9"
+  },
+  {
+    "gate": 5,
+    "asset": "RF-Meridian-01",
+    "decision": {
+      "status": "pass",
+      "hero": "hero.jpg",
+      "alternate": "alternate.jpg",
+      "comparison": "match.md",
+      "qaReviewer": "judge",
+      "qa": "qa.md"
+    },
+    "files": {
+      "hero": "a1a1ea65ea554082fd7e11851b910a8298ecba46f90d28dcdeab86adc4b720b9",
+      "alternate": "9ab4f6bea3d840b5eedea212dccb6ba462ec8cf02d6207342d5ea4f527a943c2",
+      "comparison": "ac9b6614ad4447d7d320258d933139e42001a7de7d8909864b1882770fe76929",
+      "qa": "73b6db656c641bb4f7d3d02dc7043c80b204fb3dec0fa3654523e76fcd8eb603"
+    },
+    "parent": "cde7e1d8c7055c07492c64020cdc05001583a70c15d7a24ac8c9fb9ddd3315c9",
+    "corrections": [],
+    "sha256": "74af77c5ff004b9a8b193cfae701598f4ee8ec4bce95959dcb36c75c21522fa3"
+  }
+]

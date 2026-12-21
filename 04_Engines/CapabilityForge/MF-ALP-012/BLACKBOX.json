@@ -1,0 +1,52 @@
+{
+  "order": "MF-ALP-012",
+  "version": "1.0.0",
+  "title": "ALPINE — Supernova Edition",
+  "status": "Reference milestone accepted by John Barros and published by request. Further ALPINE Tripo spending suspended.",
+  "deployment": {
+    "site_id": "d0a41123-cd35-45d2-9eee-6a830257bb1f",
+    "site_name": "alpine-supernova",
+    "deploy_id": "6b281161aa169bc0906066a1",
+    "deploy_url": "https://6b281161aa169bc0906066a1--alpine-supernova.netlify.app",
+    "logs": "https://app.netlify.com/projects/alpine-supernova/deploys/6b281161aa169bc0906066a1",
+    "function_logs": "https://app.netlify.com/projects/alpine-supernova/logs/functions",
+    "edge_function_logs": "https://app.netlify.com/projects/alpine-supernova/logs/edge-functions",
+    "url": "https://alpine-supernova.netlify.app"
+  },
+  "video": "692 frames, 1280x720, muted, 30 fps",
+  "runtime": {
+    "alpine.png": "0389ceda6cc4471c0b0b6b4ffc2d4a114d0a389088c2e3262c3df1eb22636936",
+    "THREE-LICENSE.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+    "summit.jpg": "14b8e4449f79af670357c43255f66a9e7df9167022ab490b871686f08fd88dcf",
+    "index.html": "5bd5443c3584d8dafbd37f1098c1db16e4172e1127517ab1c545b225063bf84b",
+    "descent.mp4": "0b90d41eff766a5fb781997fdd7fd8c0f91d75070e84ef03b7bc09a0143d7423",
+    "_headers": "280ea13587f93fd9ce2bede98cf4893b6e46f582eff31308c696c7fcbbfc76aa",
+    "alpine-ef47cf7bb99d.js": "ef47cf7bb99d7a5df159f8fc7501e7e73a1cd151fde0bb6e11fd581229f6ce96",
+    "alpine-card.jpg": "947f14733d9c8f2c9a7953e2e1216369e4afda2fd0dda4787111319424ac63c5"
+  },
+  "frozen011": "6e89ce9f8c59950d38f83790dd0278d166807128db89893cf9ff0aafeb80f94e",
+  "archive": {
+    "path": "10_Releases/ALPINE-Supernova-1.0",
+    "count": 2532,
+    "bytes": 6319133050,
+    "sha256": "dd39249dddb5e88f212f53e0ebf4cb0bb67d40a884a3c55371b5084b1b0bc6d9"
+  },
+  "skillPack": "90d623416d05e1aa01cc622cf1f5e066a0f5d1db5a2b920cead0a513a3176cd5",
+  "tripoCreditsThisRelease": 0,
+  "open": [
+    "Jacket volume and hem, glove and hood silhouettes, panel and board graphics",
+    "P08 to P09 pose switch still visible",
+    "Sustained 60 FPS and physical mobile hardware unqualified"
+  ],
+  "evidence": {
+    "archive.json": "2ed97dd0de6ea2e2967547ab1dc52553ab01ccd51defceb310ba8f5bcca8dc7a",
+    "touch.json": "7b750a4f6a6557bd45d7d8f5388279705bacdba50b4406ca2b2653889ebed469",
+    "app.json": "99935353fb82500e52baf64688d60e1f21905922fd5937a1ab79cf013cb2bdf7",
+    "live.json": "6a967bda8387bc707d0052061d9c60b76a77ee7d1afcd083b6fbc1874110b8a9",
+    "deploy.json": "1cada25a25a3df56ad33bc3c821425afb243688c78704b04f26f40e1e14a156e",
+    "social.json": "5e04ca7864e5dfe244497f2f9624ffc058e6bddf41ec3f853b196213e2d58286",
+    "skills.json": "cfcc38c1d87f986cc38496baab95d7d2ad63c09de65d5e2b06e4717a41b48542",
+    "local.json": "fc4b7e5b24b3c0cda00631a117482626dec94c61c0cde87ddf820afbe24df3b0"
+  },
+  "next": "Preserve reference. No further athlete changes or Tripo spend in this work order."
+}

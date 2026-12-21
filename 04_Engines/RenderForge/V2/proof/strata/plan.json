@@ -1,0 +1,35 @@
+{
+  "build": "82a936417bf221c9b848f94762af53f319dc260267e4b8c3f0e7063843e72678",
+  "rules": "Retain identical cabinet crop after unstable ordinary sampling. Compare two independent stratified 64 by 64 samples per pixel at the same thresholds. Keep both results.",
+  "conditions": [
+    {
+      "name": "strata",
+      "camera": [
+        [
+          -1.37,
+          1.59,
+          -1.12
+        ],
+        [
+          -1.51,
+          1.86,
+          -2.5
+        ],
+        43
+      ],
+      "door": 0,
+      "sunFactor": 1,
+      "crop": [
+        602,
+        342,
+        64,
+        48
+      ],
+      "batches": [
+        4096,
+        4096
+      ],
+      "seed": 7829
+    }
+  ]
+}

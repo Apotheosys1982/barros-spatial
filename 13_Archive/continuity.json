@@ -1,0 +1,172 @@
+{
+  "captured": "2026-12-21T05:04:09.956484+00:00",
+  "original": {
+    "head": "65a23448cdeed432fbdee1c3aa55229e200fef59",
+    "branches": [
+      "dev/mf-alp-013-dual-athlete 65a23448cdeed432fbdee1c3aa55229e200fef59",
+      "main 65a23448cdeed432fbdee1c3aa55229e200fef59"
+    ],
+    "tags": [
+      "characterforge-v0.1.0",
+      "characterforge-v0.2.0",
+      "motionforge-v0.1.0-rc.1",
+      "motionforge-v0.1.0-rc.2",
+      "v1.0.0",
+      "worldshell-v0.1.0-rc.1"
+    ],
+    "commits": 6,
+    "dirtyPaths": 22209
+  },
+  "recovery": {
+    "head": "e26162706cd7ff0a7db93ffbfb8bb17595064910",
+    "branches": [
+      "main e26162706cd7ff0a7db93ffbfb8bb17595064910"
+    ],
+    "tags": [
+      "recovery-v1"
+    ],
+    "commits": 8,
+    "dirtyPaths": 0
+  },
+  "priorActiveScope": "04_Engines/CapabilityForge/Continuous-Air-154/scope.json",
+  "recoveryBundle": {
+    "path": "../BARROS-Recovery-v1.bundle",
+    "sha256": "24b4849ca1294011868ebf4c961e61339911aef0bf2de31c0f9b7e761bdc26a9",
+    "check": "shasum -a 256 -c and git bundle verify passed. Complete history. Retain locally. Mixed unrelated projects excluded from private spatial release."
+  },
+  "products": {
+    "alpine": {
+      "head": "0d7f0f0843f3eac7332db0d3c6a5586d33a592e5",
+      "branches": [
+        "main 0d7f0f0843f3eac7332db0d3c6a5586d33a592e5"
+      ],
+      "tags": [],
+      "commits": 1,
+      "dirtyPaths": 0,
+      "repository": "Apotheosys1982/alpine",
+      "remote": {
+        "defaultBranchRef": {
+          "name": "main"
+        },
+        "url": "https://github.com/Apotheosys1982/alpine",
+        "visibility": "PUBLIC"
+      },
+      "tip": "0d7f0f0843f3eac7332db0d3c6a5586d33a592e5",
+      "releases": [
+        {
+          "published_at": "2026-12-21T02:03:42Z",
+          "tag_name": "v1.4.0"
+        }
+      ]
+    },
+    "whiteout-beyond-the-ridge": {
+      "head": "360585968148f01f00cfeb431fc699eadadb8759",
+      "branches": [
+        "complete f93e1b7342edee518e868f88b2d2983ac945eb0c",
+        "interactive 0ee55ea591711cbddd63e54fd0c2b21aea8c8ac4",
+        "main c8cdba6deddb9b788c9d4d550e8cbfbd91fa85a8",
+        "publication 360585968148f01f00cfeb431fc699eadadb8759",
+        "showcase 9c35576c3aa3ef0f07d984ce9734470af2a0a9b9"
+      ],
+      "tags": [],
+      "commits": 6,
+      "dirtyPaths": 0,
+      "repository": "Apotheosys1982/whiteout-beyond-the-ridge",
+      "remote": {
+        "defaultBranchRef": {
+          "name": "main"
+        },
+        "url": "https://github.com/Apotheosys1982/whiteout-beyond-the-ridge",
+        "visibility": "PUBLIC"
+      },
+      "tip": "360585968148f01f00cfeb431fc699eadadb8759",
+      "releases": []
+    },
+    "aether-observatory": {
+      "head": "46d31bfbda79ccb3700e142ce68754d489bdaf8d",
+      "branches": [
+        "complete d68b287466a14c97684158e954c4b0f7fcba6971",
+        "interactive a44f9fb9f52b28c760c859de7abf87830e627154",
+        "main f7ddf094047d7fd057e0b49edc5081b65df9bef3",
+        "publication 46d31bfbda79ccb3700e142ce68754d489bdaf8d",
+        "showcase c4520b300106a2dbbf102af13d4235f03420996f"
+      ],
+      "tags": [],
+      "commits": 6,
+      "dirtyPaths": 0,
+      "repository": "Apotheosys1982/aether-observatory",
+      "remote": {
+        "defaultBranchRef": {
+          "name": "main"
+        },
+        "url": "https://github.com/Apotheosys1982/aether-observatory",
+        "visibility": "PUBLIC"
+      },
+      "tip": "46d31bfbda79ccb3700e142ce68754d489bdaf8d",
+      "releases": []
+    },
+    "frontier-ground": {
+      "head": "d505d9bcfd71583172a6fee6a6658417bf34f9d0",
+      "branches": [
+        "complete 7e33d959f3cbf2c03bb9281ac43f67a17194d1ca",
+        "interactive 2e072b9c2c6f0e2dc959c281c67cf897a82e19e4",
+        "main 6bdb84c040d01e437a154a455cfb74092a059d34",
+        "publication d505d9bcfd71583172a6fee6a6658417bf34f9d0",
+        "showcase 5fe7651165773d2b5a88fdc3abad7bfaa422f641"
+      ],
+      "tags": [],
+      "commits": 6,
+      "dirtyPaths": 0,
+      "repository": "Apotheosys1982/frontier-ground",
+      "remote": {
+        "defaultBranchRef": {
+          "name": "main"
+        },
+        "url": "https://github.com/Apotheosys1982/frontier-ground",
+        "visibility": "PUBLIC"
+      },
+      "tip": "d505d9bcfd71583172a6fee6a6658417bf34f9d0",
+      "releases": []
+    },
+    "solace-arroyo": {
+      "head": "aeb2a23fd9d5a8a2e5ae237d838b933051aa33aa",
+      "branches": [
+        "complete 8f97b64141e281e0f95c9252493a89c81a9496f7",
+        "interactive cc1956d095ae10f83b5424c1a1c5c99fd5d2b419",
+        "main c5536b79cec2acea327112e9bac7c0b44f0f1a6b",
+        "publication aeb2a23fd9d5a8a2e5ae237d838b933051aa33aa",
+        "showcase 455352f4c36da9e6c968be68c3b7ad4c7ffc1ca9"
+      ],
+      "tags": [],
+      "commits": 6,
+      "dirtyPaths": 0,
+      "repository": "Apotheosys1982/solace-arroyo",
+      "remote": {
+        "defaultBranchRef": {
+          "name": "main"
+        },
+        "url": "https://github.com/Apotheosys1982/solace-arroyo",
+        "visibility": "PUBLIC"
+      },
+      "tip": "aeb2a23fd9d5a8a2e5ae237d838b933051aa33aa",
+      "releases": []
+    }
+  },
+  "vendors": {
+    "04_Engines/CapabilityForge/MeshForge/local/sf3d": {
+      "head": "ac426cda2f50f5b31ed3818670ee2d426decee22",
+      "source": "https://github.com/bahaehmimdi/stable-fast-3d-mlx",
+      "changed": 1
+    },
+    "04_Engines/CapabilityForge/MeshForge/local/tripo": {
+      "head": "107cefdc244c39106fa830359024f6a2f1c78871",
+      "source": "https://github.com/VAST-AI-Research/TripoSR",
+      "changed": 3
+    },
+    "04_Engines/CapabilityForge/MeshForge-V0.4/local/vendor": {
+      "head": "8db363ae8ef705a4c58870181ac9c3aac85dc4a1",
+      "source": "https://github.com/Tripo-Developer/Tripo-Studio-MCP.git",
+      "changed": 0
+    }
+  }
+}

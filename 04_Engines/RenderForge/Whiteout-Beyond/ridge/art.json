@@ -1,0 +1,68 @@
+{
+  "asset": "whiteout-ridge-01",
+  "schema": 1,
+  "gates": [
+    {
+      "brief": "brief.md",
+      "decision": "decision.md",
+      "refinement": "ridge.png",
+      "status": "pass"
+    },
+    {
+      "front": "6-Photo-6.jpg",
+      "side": "lift.png",
+      "threeQuarter": "return.png",
+      "closeup": "reach.png",
+      "construction": "5-Photo-5.jpg",
+      "specification": "spec.md",
+      "status": "pass"
+    },
+    {
+      "model": "view.js",
+      "meshCheck": "mesh.json",
+      "comparison": "geometry.md",
+      "status": "pass"
+    },
+    {
+      "texture": "ridge.webp",
+      "channels": "view.js",
+      "detailRender": "hand.jpg",
+      "assessment": "material.md",
+      "status": "pass"
+    },
+    {
+      "hero": "hip.jpg",
+      "alternate": "reload.jpg",
+      "comparison": "comparison.md",
+      "qa": "qa.md",
+      "qaReviewer": "ridgeqa",
+      "status": "pass"
+    },
+    {
+      "status": "pending"
+    }
+  ],
+  "selected": "D",
+  "reviews": {
+    "ridgecomposition": "composition.md",
+    "ridgepalette": "palette.md"
+  },
+  "candidates": {
+    "A": [
+      "candidates.png",
+      "top"
+    ],
+    "B": [
+      "candidates.png",
+      "middle"
+    ],
+    "C": [
+      "candidates.png",
+      "bottom"
+    ],
+    "D": [
+      "1-Photo-1.jpg",
+      "supplied pose"
+    ]
+  }
+}

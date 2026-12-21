@@ -1,0 +1,19 @@
+{
+  "id": "P05",
+  "src": "art/P05.png",
+  "sha256": "9b1c18197a67ac855aeb4eea64b07134a7bf7734e8170afc1f872cf1b41c0de3",
+  "assets": {
+    "front": {
+      "file": "art/P05-front.png",
+      "sha256": "cd35e7b683a568e137b335ad45a1d1d827722e96354dea6ca28cf0938f275b3b"
+    },
+    "back": {
+      "file": "art/P05-back.png",
+      "sha256": "745b7e17e19688f90dee1de89f434be4be182a760f71ba634dcb39e942595d6b"
+    },
+    "right": {
+      "file": "art/P05-right.png",
+      "sha256": "ed1600b814dacc0d5e12e421f8789e9acfe7df6cb346d3c06209d903e8fc7942"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Solstice · Western windbreak</title>
+<style>
+:root{color-scheme:dark;--reed:#efca88}
+body{font:16px/1.5 system-ui;color:#f4f1e8;background:#171914;max-width:1152px;margin:4vh auto;padding:0 4vw}
+header{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+small{letter-spacing:.17em;color:var(--reed)}h1{font:400 clamp(2rem,5vw,3.75rem)/1.1 Georgia;margin:1rem 0}
+figure{position:relative;aspect-ratio:16/9;isolation:isolate;background:#232620;margin:1rem 0;border-radius:8px;overflow:hidden}
+figure>img{width:100%;height:100%;position:absolute;inset:0}#left{clip-path:inset(0 calc(100% - var(--cut)) 0 0)}
+figure:after{content:"";position:absolute;left:var(--cut);height:100%;border-left:2px solid white;pointer-events:none}
+figure>input{position:absolute;inset:0;width:100%;height:100%;cursor:ew-resize;opacity:0;margin:0}
+figure:focus-within{outline:3px solid var(--reed)}
+figure b{position:absolute;top:47%;left:var(--cut);translate:-50%;padding:.2rem .55rem;background:var(--reed);color:#171914;border-radius:50%;pointer-events:none;font-size:1.25rem}
+nav{display:flex;justify-content:space-between;gap:.75rem;flex-wrap:wrap}
+label,p{color:#c4c7b9}select{font:inherit;padding:.55rem .45rem;background:#303429;border:1px solid #505543;border-radius:.5rem;margin-left:.35rem}
+p{max-width:80ch}a{color:var(--reed)}
+</style>
+<header><h1>Western windbreak</h1><small>BARROS SPATIAL &nbsp; / &nbsp; SOLSTICE</small></header>
+<nav>
+<label>Left <select id="a" aria-label="Left rendering"></select></label>
+<label>View <select id="view"><option value="orchard">Approach</option><option value="reverse">House</option><option value="oblique">Oblique</option><option value="overcast">Reduced sun</option></select></label>
+<label>Right <select id="b" aria-label="Right rendering"></select></label>
+</nav>
+<figure id="pair" style="--cut:50%">
+<img id="right" alt="Right treatment"><img id="left" alt="Left treatment">
+<input id="wipe" aria-label="Slide to compare the left and right images" type="range" min="0" max="100" value="50"><b>↔</b>
+</figure>
+<p>Drag across the image or use the arrow keys to compare the same view. Look above the cedar fence for the windbreak. The hybrid keeps branches and a subset of leaf edges in front of the softer reconstructed crown where their depth permits.</p>
+<p>Offline Chrome captures at 960 × 540. Reduced sun is a direct-light sensitivity check with unchanged indirect lighting. No time-of-day simulation is implied.</p>
+<nav><a href="proof/capture.png">Six calibrated captures</a><a href="proof/runtime.json">Route and memory measurements</a><a href="README.md">Method and limitations</a></nav>
+<script>
+const get=id=>document.getElementById(id)
+for(let s of ['a','b'])for(const [id,title] of Object.entries({mesh:'Mesh',gaussian:'Gaussian',hybrid:'Hybrid',off:'No windbreak'}))get(s).add(new Option(title,id))
+get('b').value='hybrid'
+function update(){
+ for(const [side,id] of [['left','a'],['right','b']])get(side).src='proof/'+get('view').value+'-'+get(id).value+'.png'
+}
+for(let id of ['a','b','view'])get(id).onchange=update
+get('wipe').oninput=()=>get('pair').style.setProperty('--cut',get('wipe').value+'%')
+update()
+</script>
+</html>

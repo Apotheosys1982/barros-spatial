@@ -1,0 +1,189 @@
+{
+  "order": "EI-MOTION-001 · MotionForge animation inventory",
+  "continues": "EI-ACQ-001",
+  "build": "assets/Walk.html",
+  "inventory": [
+    "EI-MOTION.01",
+    "EI-MOTION.02",
+    "EI-MOTION.03",
+    "EI-MOTION.04",
+    "EI-MOTION.05",
+    "EI-MOTION.06"
+  ],
+  "requirements": [
+    {
+      "RequirementId": "EI-MOTION.01",
+      "Section": "Operation qualification",
+      "OriginalInstruction": "Inspect Tripo operations, available presets and credit information without spending. Identify any limits of pricing evidence.",
+      "AssignedResponsibility": "EngineeringIntelligenceForge and MotionForge",
+      "ImplementationLocation": [
+        "src/catalog.py",
+        "src/presets.py",
+        "src/session.py"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/tripo.json",
+        "proof/presets.json",
+        "proof/cost.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "EI-MOTION.02",
+      "Section": "Operation qualification",
+      "OriginalInstruction": "Enable the bundled Rigify and exercise Blender native operations in isolation",
+      "AssignedResponsibility": "EngineeringIntelligenceForge and MotionForge",
+      "ImplementationLocation": [
+        "blender",
+        "src/control.py",
+        "src/native.py"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "assets/Control.blend",
+        "proof/rigify.json",
+        "proof/native.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "EI-MOTION.03",
+      "Section": "Operation qualification",
+      "OriginalInstruction": "Acquire free Quaternius libraries 1 and 2 and verify import",
+      "AssignedResponsibility": "EngineeringIntelligenceForge and MotionForge",
+      "ImplementationLocation": [
+        "sources.sha256",
+        "src/restore.py",
+        "src/libraries.py"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/libraries.json",
+        "proof/bake.log"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "EI-MOTION.04",
+      "Section": "Operation qualification",
+      "OriginalInstruction": "Test Rokoko retarget, bake and export on a compatible pair",
+      "AssignedResponsibility": "EngineeringIntelligenceForge and MotionForge",
+      "ImplementationLocation": [
+        "src/retarget.py",
+        "src/check.mjs",
+        "src/build.mjs"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/retarget.json",
+        "proof/playback.json",
+        "proof/preview.txt",
+        "assets/Walk.html"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "EI-MOTION.05",
+      "Section": "Operation qualification",
+      "OriginalInstruction": "Register findings and require existing inventory review before development or acquisition",
+      "AssignedResponsibility": "EngineeringIntelligenceForge and MotionForge",
+      "ImplementationLocation": [
+        "../../CapabilityForge/EI/inventory.py",
+        "../../../01_Protocols/capability-acquisition.md",
+        "../../../.agents/skills/engineering-intelligence/SKILL.md",
+        "src/register.py",
+        "../README.md"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "../../CapabilityForge/EI/animation-inventory.json",
+        "proof/registry.log",
+        "../../../09_Verification/receipts/EI-MOTION-001.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "EI-MOTION.06",
+      "Section": "Operation qualification",
+      "OriginalInstruction": "Keep ALPINE intact",
+      "AssignedResponsibility": "EngineeringIntelligenceForge and MotionForge",
+      "ImplementationLocation": [
+        "src/frozen.py",
+        "src/verify.py"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/frozen.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    }
+  ],
+  "pinned": {
+    "../../../.agents/skills/engineering-intelligence/SKILL.md": "01d165b9497c06f5f22dd35a3c27273f97471a934bec29872330e3892e931c5f",
+    "../../../01_Protocols/capability-acquisition.md": "a34464faa398acffa28e6bc7cd2edde62ee51c06d5037eee5f9f422c7a28970c",
+    "../../../09_Verification/receipts/EI-MOTION-001.json": "20dd4a8b4c4cd6b77108e499471f18012d0514b242233c28a4e00daeb9a09a17",
+    "../../CapabilityForge/EI/animation-inventory.json": "73000eb804271e7ea5af65412c134106c075fb10f4d169e1cfb067f8098704e8",
+    "../../CapabilityForge/EI/inventory.py": "ca2dd174af50537b6a6aaf29f200cee5a9fb5f845a78adbfe796944d7f36f0f5",
+    "../../CapabilityForge/EI/test_inventory.py": "b938369abcf0c3e477bf5f85bce3124a041681c52881cb98654af7aab631a609",
+    "../README.md": "84cdc6ec4fbaedbda0520bd400eca2b99cab203bd91f8acb0ff70c2ad118d226",
+    "README.md": "8bb350edb9b4edf50120873f72a8247315add06343bdb385b10adc3dbae4d969",
+    "assets/Control.blend": "23eb11a217b236ab48a1dfc597a24956459a70047eb993f4e6e186216603e193",
+    "assets/Retarget.blend": "8f5d47eae250be121c79730a6b67fcd590dbb374113314fe44b5f43aaed6d047",
+    "assets/Sources/Q1.zip": "cc73fc4e495b82958207316596317a3f40b9fa38065bde1027937452da537724",
+    "assets/Sources/Q2.zip": "4008ea208a604773a2b2177d965f0f5d3195498b5bf838c3f5785d68e95f2a68",
+    "assets/Sources/rokoko.zip": "70d7631e2116f773bd7539501c335462116d256a912cf619dfcbcb348e34948a",
+    "assets/Three-LICENSE.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+    "assets/Walk.glb": "b31a1d16421c9440d65164ca53ac3e2a719a085681887a92123d0a0e8d0cb05b",
+    "assets/Walk.html": "d8101979f1b164689319875c514f69899df36ba5f7aefe8888239ccb90aa1b2f",
+    "blender": "be1e9c554e6ae31a4a7196dc85bc7a02e249a1118aeeb776fe6961a7e2a9d979",
+    "proof/bake.log": "14f24559168858df28e7dfecb65b0d4c6478a5070b766c542dfa520099c84b27",
+    "proof/cost.json": "7d29c6824a3ff9c7667ed06140aa109ac59bc0ebe1b8878baf1e035a1cf7c60a",
+    "proof/event.json": "dfa3311d528e74eb2be56a41741fd21cbc88f224e67d8f9ae55d91ca098f3fc0",
+    "proof/frozen.json": "b9d578524c87053eeeb709d8cae1c84a42adb968172344d8af372dd825b18c0c",
+    "proof/initial.log": "e6d195e8837c9da14a3fe849f0903d7cbf20c0676bb1cee76f230261fb364112",
+    "proof/legacy.log": "2faf88344d50d640eccd0b3aae5c676677077117f73af13238cf91d9b347945c",
+    "proof/libraries.json": "baca5e055ac83bf34a2cfed323dfea366449abe32f6a385eda997d490fd298fa",
+    "proof/native.json": "f23389f68ed705beaf9b6713da925b5b1b3cf9d28c30b14da9ebbfc324b63512",
+    "proof/native.log": "f6a53c8dceeee2d82dfb6ee113f644baf70bb8eb274aa3d6d36247b3af432a0d",
+    "proof/playback.json": "af70a4f43364d4213c1f6f6aa89800460759174471e13f28f3285b7973bdf566",
+    "proof/presets.json": "469cf04e763eda1ab5ae257ebb723a357685f161b5daa01a5916607ae58ec181",
+    "proof/pressure.txt": "aeefc1ee0c05a604e0e2a982ec9a10bc9f777e1d8cdc2b53a26eae327fad0091",
+    "proof/preview.txt": "7e116a6502168a61106ac35cc67f4ffa0cc0e7c418a05212a9b96f60a349d2bf",
+    "proof/registry.log": "ef0b72c38c122d2d5a071aea72456b98b0827a9cef357fd2441121c3bea3c40e",
+    "proof/retarget.json": "f051d7b02ecfd27199f740f6a8d62e48ba0b621b5ff81a6524986f6bc39bcc3c",
+    "proof/rig.log": "83819fe5fc5b2cb3ac6850ac5b0cd284758f5c4a2b2f1af85afe65f9400abc10",
+    "proof/rigify.json": "d03c387686005675fe3f8629e0165331d62da29a19f6d281f58a7759b1143cf8",
+    "proof/tripo.json": "7b3bc40941b52844cb2a52a7933d8566f8c8c001e9a22588d33e99c044a51fac",
+    "sources.sha256": "dd2f6602aa460e8880b8c7302e0f6e96a9e106ef1e88da31fd3c34d71cf1c04a",
+    "src/build.mjs": "b453d3a56b20dc42b2b8901f47e38bfcd54bade1ca45b0ecff942b765ec69af8",
+    "src/catalog.py": "8393cb668ea2a7d1abc41b45ce40511cee1f53a22d4340c235952fa41fc0fcbb",
+    "src/check.mjs": "3aa7fbcbd783e4b8b28d77a8110010ddc7871a313e6e9eec2be921fb3975d459",
+    "src/control.py": "c949331d4837dc1d339b39e6848e7ce17254ac1b278dea46fd5f249ecd7fd5dd",
+    "src/free.mjs": "d4c80c74ad75608ae14336ecd96eedf7003ebef32eb799a5be44e64a5ee555d0",
+    "src/frozen.py": "131127cc8fe95b1bb3ca969955b6e87249333123cf09c04ace29db7bc528b147",
+    "src/libraries.py": "3b90e9805c38ee45dd7f854e458651932666e1eb7d2befc026ffbb65bf75f695",
+    "src/native.py": "fba3e78735ee37aacb96273b0717dfafe307365b01e81d455484e0964fdda564",
+    "src/presets.py": "f5f70f537a862fbf14eb48e2c8edcaed1e1912202dc39a0cc17c9969e303dd8c",
+    "src/receipt.py": "efb423dae0aa9002888bb67b367c516aca9689265ab8dfe4c91ab8632e7466ec",
+    "src/register.py": "d2fab2d2bf17538a916f236898ed2ca96f6cf09da8771425fb442e3111ef21cb",
+    "src/restore.py": "ae3cc95ceb3878967ae8fd34182e03844befe667fd97c56b09580f10449596e5",
+    "src/retarget.py": "4bbd52b80a3639308809eccf719fa498966a5fc0838b16429b433b616b5d027f",
+    "src/session.py": "48a75ba12525b96fd38b8ffe1911f4e8f9f45be984338e7bbd174c222d763ca7",
+    "src/verify.py": "b27f7cd71d2e25c23e349342b1d9a62e96fe753bc912feba2a75d1d99725a6ef",
+    "src/viewer.html": "e0202e001e67a06958412ccdd6dac7a544954e23eac477201910a70ca869426b",
+    "src/viewer.js": "82ad055553734141fd952e829edbaf0437286ac84c1f7161ce92ac031fcebe15"
+  }
+}

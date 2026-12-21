@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-21T00:08:33.722786+00:00",
+  "work_order_id": "MF-ALP-023",
+  "operation": "ALPINE 1.4.0 Replay finishes, stable ice and hurdles",
+  "method": "Check film and recorded finishes in Chrome, compare terrain coordinates during both crossings, simulate hurdle outcomes, verify desktop resources and live Netlify deployment",
+  "input_references": [
+    "04_Engines/CapabilityForge/MF-ALP-022/README.md"
+  ],
+  "artifacts": [
+    "04_Engines/CapabilityForge/MF-ALP-023/README.md",
+    "04_Engines/CapabilityForge/MF-ALP-023/web/index.html",
+    "04_Engines/CapabilityForge/MF-ALP-023/lab/src/finish.js",
+    "04_Engines/CapabilityForge/MF-ALP-023/lab/src/hurdles.js",
+    "04_Engines/CapabilityForge/MF-ALP-023/proof/ice.json",
+    "04_Engines/CapabilityForge/MF-ALP-023/proof/hurdles.json",
+    "04_Engines/CapabilityForge/MF-ALP-023/proof/ramps.json",
+    "04_Engines/CapabilityForge/MF-ALP-023/proof/after.json",
+    "04_Engines/CapabilityForge/MF-ALP-023/proof/app-review.json",
+    "04_Engines/CapabilityForge/MF-ALP-023/proof/live-review.json",
+    "04_Engines/CapabilityForge/MF-ALP-023/proof/deploy.json",
+    "04_Engines/CapabilityForge/MF-ALP-023/proof/live.sha256"
+  ],
+  "observed_results": [
+    "All five films, a personal replay, a legacy recording and autopilot reached the end screen on each target",
+    "Zero index drift across 362 views",
+    "576 hurdle checks, 13 prior recordings and 344 ramp checks passed",
+    "Desktop resources matched the web release",
+    "Published 6b286d95134233f476cb0927"
+  ],
+  "errors": [
+    "Playback formerly stopped on the last frame without visible navigation. Moving grid samples changed the shape of the ice edges."
+  ],
+  "corrective_actions": [
+    "Show results independently of hidden playback controls and anchor Big Air snow rows in course coordinates."
+  ],
+  "next_authorized_action": "Retain previous build and await operator feedback.",
+  "environment": "macOS Apple Silicon, headless Chrome and Playwright touch emulation",
+  "status": "passed",
+  "work_order_revision": "1.4.0",
+  "checks": [
+    "Sampled geometry and Chrome checks. No physical iPhone test",
+    "No artistic or sustained final-build FPS certification"
+  ]
+}

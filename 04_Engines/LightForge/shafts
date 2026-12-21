@@ -1,0 +1,9 @@
+ vec3 ray=normalize(p-eye);
+ float mist=0.;
+ for(int i=0;i<14;i++){
+ vec3 q=eye+ray*d*(float(i)+hash(gl_FragCoord.xy))/14.;
+ float k=WIDTH-.25-q.x;
+ float j=q.y+k*L.y/L.x,t=q.z+k*L.z/L.x;
+ mist+=smoothstep(2.,2.2,j)*(1.-smoothstep(5.7,6.,j))*edge(t/3.,.09)*edge(t,.05);
+ }
+ rgb+=warm*mist*d*.00065*(.35+pow(max(0.,dot(ray,L)),5.)*5.);

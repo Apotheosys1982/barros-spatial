@@ -1,0 +1,51 @@
+BoardRoot 0.0 0.0 0.0
+Nose 0.0 0.79 0.0
+Tail 0.0 -0.79 0.0
+RailA -0.132 0.0 0.0
+RailB 0.132 0.0 0.0
+Pelvis -0.082 0.04 0.84
+Chest 0.02 0.16 1.267
+Neck 0.062 0.194 1.372
+Head 0.08 0.229 1.527
+Gaze 0.174 0.493 1.504
+LeftShoulder -0.135 0.303 1.267
+LeftElbow -0.187 0.514 1.042
+LeftWrist 0.019 0.528 0.854
+RightShoulder 0.175 0.017 1.267
+RightElbow 0.123 -0.193 1.042
+RightWrist 0.329 -0.208 0.854
+LeftHip -0.117 0.142 0.84
+LeftKnee 0.175 0.29 0.526
+LeftAnkle 0.0 0.27 0.125
+RightHip -0.047 -0.062 0.84
+RightKnee 0.204 -0.248 0.512
+RightAnkle 0.0 -0.27 0.125
+LeftBinding 0.0 0.27 0.032
+RightBinding 0.0 -0.27 0.032
+['Tangerine', 'Sunlit', 'Burnt', 'Cobalt', 'Azure', 'Ink', 'Storm', 'Turquoise', 'DeepTeal', 'Graphite', 'Rubber', 'Metal', 'Lens', 'Shell', 'Ice', 'Piping'] [] ['ReferenceDetail']
+BoardRoot 1136 [(-0.1428, 0.1428), (-0.7898, 0.7898), (0.002, 0.064)]
+LeftBinding 2806 [(-0.1408, 0.1704), (0.1635, 0.3695), (0.02, 0.2839)]
+RightBinding 2806 [(-0.1396, 0.1747), (-0.3632, -0.1742), (0.02, 0.2839)]
+actions [('ReversalCompressionJumpBrake', [1.0, 481.0])]
+Blender 4.5.18 LTS (hash 4b433dc91dcc built 2026-12-15 01:31:14)
+Read blend: "/Users/johnbarros/Documents/Codex/2026-12-06/exactly-we-don-t-need-to/BARROS-Spatial/04_Engines/PerceptualForge/ALPINE/control/Supernova.blend"
+
+Blender quit
+        1.13 real         0.42 user         0.16 sys
+           224395264  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               10319  page reclaims
+                6215  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 334  voluntary context switches
+                3922  involuntary context switches
+          6286565709  instructions retired
+          1844130536  cycles elapsed
+           135234640  peak memory footprint

@@ -1,0 +1,1 @@
+Use the operator’s cropped left arm movement at frames 60, 173 and 175. Match the black glove, wrist folds and broad tapered forearm of the approved upper frame. Read an open, moving hand, fingers rolling over, followed immediately by the base pose. Test a brief directional exposure only in the moving arm layer. No background change.

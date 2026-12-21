@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Solace / Continuity · BARROS Spatial</title>
+<style>
+*{box-sizing:border-box}
+body{background:#f6f4ed;color:#302e26;max-width:1480px;margin:0 auto;padding:0 4.2%;font:16px/1.52 -apple-system,BlinkMacSystemFont,sans-serif}
+a{color:inherit;text-underline-offset:4px;text-decoration-color:#b3a994}
+header,nav,.row,footer,section{display:flex;align-items:center;gap:21px;flex-wrap:wrap}
+header{justify-content:space-between;padding:22px 0;border-bottom:1px solid #ceccbf}
+header a,nav a{text-decoration:none}
+header a:hover,section a:hover,footer a:hover{color:#934522}
+small,header b,summary{font:bold 11px/1.45 -apple-system,BlinkMacSystemFont,sans-serif;text-transform:uppercase;letter-spacing:.17em}
+header b span{color:#8d5f3b;font-weight:400}
+nav{font-size:14px}
+nav .go{background:#353e30;color:#fff;padding:10px 18px;border-radius:2px}
+nav .go:hover{background:#7a482c;color:white}
+h1,h2{font:normal clamp(35px,4.6vw,74px)/1.1 Georgia,serif;letter-spacing:-.047em;margin:0}
+h1 i{color:#986644}
+.row{margin:27px 0 22px;justify-content:space-between;gap:14px}
+button,select{font:inherit;cursor:pointer;color:inherit}
+select{max-width:100%;padding:10px 36px 10px 10px;border:1px solid #bbb6a5;background:#fbfaf6}
+main{position:relative;overflow:hidden;--split:34%;background:#2c2a21;line-height:0;isolation:isolate}
+main img{width:100%;display:block}
+main #old{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--split)) 0 0)}
+input{cursor:ew-resize;z-index:2;position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0}
+main:focus-within{outline:3px solid #94502b;outline-offset:3px}
+#bar{position:absolute;left:var(--split);top:0;bottom:0;width:2px;background:#fffcf4;box-shadow:0 0 3px #14100888}
+#bar:after{position:absolute;content:'↔';font:21px/44px Georgia;text-align:center;width:44px;top:50%;transform:translate(-50%,-50%);border-radius:50%;background:#fffdf6}
+label{position:absolute;top:16px;left:16px;font-size:12px;line-height:1.3;padding:8px 13px;border-radius:2px;background:#15160fd9;color:white}
+#right{left:auto;right:16px}
+section{align-items:flex-start;justify-content:space-between;margin-top:18px;gap:15px}
+p{max-width:74ch;margin:0}
+section nav{gap:13px}
+button{font-size:14px;padding:6px 12px;background:transparent;border:1px solid #b8b4a6;border-radius:2px}
+button:hover{background:#e6e2d6}
+h2{font-size:32px;margin:33px 0 14px}
+#thumbs{display:grid;grid-template-columns:repeat(5,1fr);gap:13px}
+#thumbs button{border:none;background:none;text-align:left;padding:0 0 6px;font-weight:500;border-bottom:2px solid transparent}
+#thumbs button[aria-pressed=true]{border-color:#a85b33}
+#thumbs img{display:block;width:100%;margin-bottom:6px}
+details{margin:29px 0 0;border-top:1px solid #ccc7ba;padding:18px 0}
+summary{cursor:pointer}
+details p{margin-top:15px;color:#5c584a;font-size:14px}
+details nav{margin-top:12px;gap:13px;text-decoration:underline;text-underline-offset:4px}
+footer{border-top:1px solid #ccc7ba;padding:20px 0 40px;font-size:14px}
+@media(max-width:750px){#thumbs{grid-template-columns:repeat(3,1fr)}nav,header{gap:13px}body{padding:0 16px}label{top:6px;left:6px;font-size:10px;padding:5px}#right{right:6px}#bar:after{width:30px;line-height:30px}section{font-size:15px}}
+</style>
+<header><b>Barros <span>Spatial</span></b><nav><a href="Walk.mp4">Film · 39 s</a><a href="Courtyard.html">Courtyard variant</a><a class="go" href="Continuity.html">Walk through Solace ↗</a></nav></header>
+<div class="row"><h1>Solace <i>Continuity</i></h1><select aria-label="Compare views"></select></div>
+<main><img id="new" alt=""><img id="old" alt=""><label id="left" for="drag"></label><label id="right" for="drag"></label><div id="bar"></div><input id="drag" type="range" aria-label="Drag to reveal the left image" min="0" max="100" value="34"></main>
+<section><p aria-live="polite" id="note"></p><nav><button onclick="split(100)">Left only</button><button onclick="split(50)">Split</button><button onclick="split(0)">Right only</button><a id="full" href="">Full size ↗</a></nav></section>
+<h2>Room studies</h2><div id="thumbs"></div>
+<details open><summary>How to read the studies</summary>
+<p>Drag the divider or use the arrow keys. Room studies compare the original Solace with Continuity at the same camera. Use the menu above for the earlier Solace V2 controls, material tests and independent render comparisons. The film samples the live tour at fixed time steps. Use the <a href="proof/endurance.json">15-minute run</a> for playback performance.</p>
+<p>The sealed views were first tested on Solace V2. They now serve as regression views. Mitsuba traces the production geometry independently. At 49 samples per pixel, all three views stabilized at coarse scale. Fine detail remains noisy. Different glass, sky, lighting and material models affect the comparison.</p>
+<nav><a href="proof/latest/visual-review.md">Room review</a><a href="reference/independent-review.md">Transport review</a><a href="proof/resources.json">Performance</a><a href="proof/semantic/index.html">33 feature checks</a><a href="proof/passes/manifest.json">Pass identifiers</a><a href="proof/latest/regression.json">Continuity replay</a><a href="proof/latest/benchmark.json">Framebuffer report</a></nav>
+</details>
+<footer><small>RF-CORE-010</small><a href="Solace-V2.html">Frozen V2</a><a href="RESULTS.md">Findings</a><a href="BLACKBOX.json">Receipt</a><a href="RenderForge-V2.zip" download>Build sources ↓</a></footer>
+<script>
+const $=s=>document.querySelector(s), opts=$('select'), rows=[];
+function group(label){const o=document.createElement('optgroup');o.label=label;opts.append(o);return (name,left,right,a,b,note,full=b)=>{o.append(new Option(name,rows.length));rows.push({left,right,a,b,note,full})}}
+const room=group('Solace residence')
+for(const [id,name,cap] of [
+ ['street','Approach','Follow the low grasses and olive leaves against the timber. The façade and roofline retain the original proportions.'],
+ ['living','Living room','Compare the pale upholstery against the plaster and the grain across the upper cabinets. Contact under the cushions is still soft.'],
+ ['kitchen','Kitchen','Check the change in direction between the ribbed doors and the uninterrupted veneer.'],
+ ['bedroom','Bedroom','Follow the new coverlet over the lower corners. Folds and hems have actual thickness.'],
+ ['bath','Bathroom','Watch the doorway in the circular mirror and the edge of the shower pane. The new reflection follows the camera as you move.']
+]){
+ const i=rows.length,a='../Solace/proof/'+id+'.jpg',b='proof/latest/'+id+'.jpg'
+ room(name,'Original Solace','Continuity',a,b,cap,id==='kitchen'?b:'proof/latest/4K-'+id+'.jpg')
+ const tab=document.createElement('button')
+ tab.innerHTML='<img src="'+b+'" alt="">'+name
+ tab.onclick=()=>{show(i);$('main').scrollIntoView({block:'nearest'})}
+ $('#thumbs').append(tab)
+}
+const test=group('Controlled comparisons')
+test('Mirror handoff','Frozen V2','Continuity','proof/optics.png','proof/smooth-optics.png','The top row follows the bedroom aisle. The lower row crosses the basin. The central 48-pixel square changed by 29.08 levels at the first mirror switch in V2 and 0.11 in Continuity.')
+test('Mirror perspective','Room probe','Planar mirror','proof/passes/offAxis-control.png','proof/passes/offAxis-new.png','Frozen V2. Check the reflected globe, leaves and jamb at the mirror rim. The planar pass is active close to the basin.')
+test('Indirect light','Baked field off','Baked field on','proof/latest/no-bounce.jpg','proof/latest/living.jpg','Continuity. The baked diffuse contribution changes here. The direct light and exposure stay fixed. Other sources of fill remain active.')
+test('Entrance lighting','Door closed','Door open','proof/passes/threshold-control.png','proof/passes/threshold-new.png','Frozen V2. Door geometry and the selected lighting state change together. This is a test of the combined effect.')
+for(const [id,name] of [['oak','Oak'],['weave','Bouclé']])test(name+' closeup','Atlas','Dedicated artwork','materials/atlas-'+id+'macro.jpg','materials/native-'+id+'macro.jpg','LookForge test fixture under controlled lighting. Larger original masters replace the earlier atlas regions for this finish.')
+test('Bronze highlight','Anisotropic','Isotropic fallback','reference/controlled/swatch-rt.png','reference/swatch-rt.png','The narrow bright stripe on rounded bronze disappeared when the directional specular lobe was disabled. Surface relief and roughness still vary with direction.')
+const blind=group('Independent transport')
+for(const [id,label,note] of [['A','Entrance','The realtime recess is brighter than the path result.'],['B','Reduced sun','The realtime sofa and rug stay bright. Only direct sun changes in the browser.'],['C','Washstand','The left side remains darker in realtime despite the similar reflected geometry.']])blind(label,'Frozen V2','Mitsuba · 49 spp','reference/blind-'+id+'-rt.png','reference/blind-'+id+'-path.png',note+' Both images are 640 × 360.')
+for(const [id,label] of [['weave','Textile'],['millwork','Millwork']])blind(label+' crop','Frozen V2','Mitsuba · 512 spp','reference/'+id+'-rt-crop.png','reference/'+id+'-path.png','Selected crop of a 1280 × 720 projection. '+(id==='weave'?'The two batches met the fine-scale threshold. Bright outliers remain.':'The batches still disagree at fine scale.'))
+const follow=group('Continuity · detail checks')
+follow('Stone screen','Original Solace','Continuity','../Solace/proof/4K-detail.jpg','proof/latest/4K-detail.jpg','Native 4K detail. Compare the curtain weave and the stretched stone pattern inside the apertures.')
+follow('Mirror at four metres','Continuity','Mitsuba · 512 spp','proof/challenge/reflection-rt-crop.png','proof/challenge/reflection-path.png','The 128 × 80 diagnostic crop in the transition zone was too noisy to qualify. Both views use reduced direct sun.','proof/challenge/reflection-rt.png')
+follow('Mirror center','Continuity','Mitsuba · 8192 spp','proof/refine/center-rt-crop.png','proof/refine/center-path.png','The narrower 48 × 32 region passed the sampling test. The real-time reflection remains darker. This is an enlarged diagnostic crop.','proof/refine/center-rt.png')
+follow('Cabinet grain','Continuity','Mitsuba · 4096 spp','proof/challenge/joinery-rt-crop.png','proof/challenge/joinery-path.png','The enlarged 64 × 48 crop still fails the fine-grain sampling threshold at 4096 samples.','proof/challenge/joinery-rt.png')
+follow('Cabinet · second sampler','Continuity','Mitsuba · 8192 spp','proof/strata/strata-rt-crop.png','proof/strata/strata-path.png','Two stratified batches on the same 64 × 48 region disagreed by 6.12 levels at native scale. The locked limit was 6.','proof/strata/strata-rt.png')
+const layer=group('Diagnostic passes')
+for(const id of ['base-linear','depth-12m','objects','materials','worldNormal','roughness','direct','indirect','specular','ambientVisibility'])layer(id,'Frozen V2',id,'proof/passes/final.png','proof/passes/'+id+'.png','Diagnostic layers render glass as opaque and disable the planar reflection. Lighting layers are compressed for viewing. The surface visibility pass shows the occlusion map.')
+function split(n){$('#drag').value=n;$('main').style.setProperty('--split',n+'%')}
+function show(i){const r=rows[i];opts.value=i;$('#left').textContent=r.left;$('#right').textContent=r.right;$('#old').src=r.a;$('#new').src=r.b;$('#full').href=r.full;$('#note').textContent=r.note;$('#old').alt=r.left+' · '+opts.selectedOptions[0].text;$('#new').alt=r.right+' · '+opts.selectedOptions[0].text;$('#thumbs').querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-pressed',i===j));split(34)}
+opts.onchange=()=>show(+opts.value)
+$('#drag').oninput=e=>split(e.target.value)
+show(0)
+</script></html>

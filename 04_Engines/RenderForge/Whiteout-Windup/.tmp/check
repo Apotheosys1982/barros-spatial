@@ -1,0 +1,10 @@
+set -eu
+sh preserve.sh >proof/preserve.log
+/usr/bin/time -l sh motion.sh >proof/clip.log 2>&1
+sh windup.sh
+node arc-test.mjs >proof/arc.log
+sh review-frames.sh
+sh arc/replay.sh
+sh pressure.sh >>proof/pressure.log
+/usr/bin/time -l sh verify-flow.sh >proof/verify.log 2>&1
+sh pressure.sh >>proof/pressure.log

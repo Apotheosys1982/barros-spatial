@@ -1,0 +1,31 @@
+{
+  "id": "rider",
+  "src": "art/Underlay.png",
+  "sha256": "50afd6076a0bd97592618d5d4850eb9e0cef8066016090024173b0f47077b18e",
+  "assets": {
+    "front": {
+      "file": "art/rider-front.png",
+      "left": 26,
+      "top": 0,
+      "width": 512,
+      "height": 1024,
+      "sha256": "ffd816c8b06bb8935dd8dcb98bd3018ec4890970d29d08a38e6b3e08ac6eaa28"
+    },
+    "left": {
+      "file": "art/rider-left.png",
+      "left": 512,
+      "top": 0,
+      "width": 512,
+      "height": 1024,
+      "sha256": "3ac4d6b331ac9706ae2649d542b4fa0e6f880b283b7637ae5d2485e99ae59165"
+    },
+    "back": {
+      "file": "art/rider-back.png",
+      "left": 997,
+      "top": 0,
+      "width": 512,
+      "height": 1024,
+      "sha256": "a1f13af63ab42f81c2cd55d3358d4987dd3e7baa5dbf3f25082be3e229cd39d9"
+    }
+  }
+}

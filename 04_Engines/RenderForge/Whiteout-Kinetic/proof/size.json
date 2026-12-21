@@ -1,0 +1,13 @@
+{
+  "raw": 3082103,
+  "gzip": 1175669,
+  "base64Gzip": 1567560,
+  "savedInline": 2541912,
+  "files": {
+    "mark-180.png": 11603,
+    "index.html": 6423513,
+    "mark-192.png": 14681,
+    "mark-512.png": 81921,
+    "manifest.webmanifest": 391
+  }
+}

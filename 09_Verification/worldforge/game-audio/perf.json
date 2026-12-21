@@ -1,0 +1,138 @@
+[
+  {
+    "file": "../../10_Releases/frontier-before-GAME-AUDIO-001.html",
+    "metrics": {
+      "fps": 60.0681638732188,
+      "p95": 16.700000000000728,
+      "frames": 601,
+      "stats": {
+        "calls": 905,
+        "triangles": 387858,
+        "geometries": 566,
+        "textures": 9,
+        "submittedMeshes": 844,
+        "milliseconds": 16.66583333333333,
+        "fps": 60.00300015000751,
+        "buffer": [
+          1280,
+          720
+        ],
+        "camera": [
+          -2.4926820149833486,
+          0.8768467529164372,
+          10.697828826837265
+        ],
+        "target": null,
+        "profile": "balanced",
+        "light": "auto",
+        "weather": {
+          "hour": 12.793133333333332,
+          "forecast": "Clear",
+          "cloud": 0,
+          "rain": 0,
+          "streaks": 0
+        },
+        "mode": "third"
+      },
+      "audio": {
+        "muted": true,
+        "volume": 0.34,
+        "played": 0,
+        "state": "inactive"
+      }
+    }
+  },
+  {
+    "file": "dist/index.html",
+    "metrics": {
+      "fps": 60.069965017455466,
+      "p95": 16.799999999999272,
+      "frames": 601,
+      "stats": {
+        "calls": 905,
+        "triangles": 387858,
+        "geometries": 566,
+        "textures": 9,
+        "submittedMeshes": 844,
+        "milliseconds": 16.66583333333333,
+        "fps": 60.00300015000751,
+        "buffer": [
+          1280,
+          720
+        ],
+        "camera": [
+          -2.476030996581538,
+          0.8786718822778854,
+          10.682648814661965
+        ],
+        "target": null,
+        "profile": "balanced",
+        "light": "auto",
+        "weather": {
+          "hour": 12.798953333333332,
+          "forecast": "Clear",
+          "cloud": 0,
+          "rain": 0,
+          "streaks": 0
+        },
+        "mode": "third"
+      },
+      "audio": {
+        "volume": 0.86,
+        "muted": false,
+        "state": "running",
+        "ready": true,
+        "theme": "AnimalChase",
+        "counts": {
+          "ui": 1,
+          "npcSplash": 2,
+          "drip": 4,
+          "paddle": 12,
+          "grass": 116,
+          "hop": 2,
+          "bird": 2
+        },
+        "errors": [],
+        "gains": {
+          "Master": 0.8600000143051147,
+          "Music": 0.5199999809265137,
+          "Ambience": 0.5799999833106995,
+          "Player": 0.7799999713897705,
+          "Animals": 0.6800000071525574,
+          "Environment": 0.800000011920929,
+          "MiniGames": 0.7200000286102295,
+          "Rewards": 0.800000011920929,
+          "Interface": 0.6600000262260437
+        },
+        "highWater": 6,
+        "voices": 3,
+        "mix": {
+          "Master": 0.86,
+          "Music": 0.52,
+          "Ambience": 0.58,
+          "Player": 0.78,
+          "Animals": 0.68,
+          "Environment": 0.8,
+          "MiniGames": 0.72,
+          "Rewards": 0.8,
+          "Interface": 0.66
+        },
+        "decoded": 49,
+        "played": 139
+      }
+    }
+  },
+  {
+    "afterReload": {
+      "Master": 0.86,
+      "Music": 0.27,
+      "Ambience": 0.58,
+      "Player": 0.78,
+      "Animals": 0.68,
+      "Environment": 0.8,
+      "MiniGames": 0.72,
+      "Rewards": 0.8,
+      "Interface": 0.66
+    }
+  }
+]

@@ -1,0 +1,101 @@
+{
+  "order": "BS-REPOSITORY-001",
+  "continues": "ALPINE-AIR-154",
+  "build": "barros",
+  "pinned": {},
+  "inventory": [
+    "Repository.1",
+    "Repository.2",
+    "Repository.3",
+    "Repository.4",
+    "Repository.5",
+    "Repository.6",
+    "Repository.7"
+  ],
+  "requirements": [
+    {
+      "RequirementId": "Repository.1",
+      "Section": "BS-REPOSITORY-001",
+      "OriginalInstruction": "Baseline, history and scope",
+      "AssignedResponsibility": "BARROS Spatial",
+      "ImplementationLocation": [],
+      "ImplementationStatus": "In progress",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [],
+      "OutstandingWork": "Baseline, history and scope",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Repository.2",
+      "Section": "BS-REPOSITORY-001",
+      "OriginalInstruction": "Private source and agent knowledge",
+      "AssignedResponsibility": "BARROS Spatial",
+      "ImplementationLocation": [],
+      "ImplementationStatus": "In progress",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [],
+      "OutstandingWork": "Private source and agent knowledge",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Repository.3",
+      "Section": "BS-REPOSITORY-001",
+      "OriginalInstruction": "Asset vault and research retrieval",
+      "AssignedResponsibility": "BARROS Spatial",
+      "ImplementationLocation": [],
+      "ImplementationStatus": "In progress",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [],
+      "OutstandingWork": "Asset vault and research retrieval",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Repository.4",
+      "Section": "BS-REPOSITORY-001",
+      "OriginalInstruction": "Verified private release and SHA-256",
+      "AssignedResponsibility": "BARROS Spatial",
+      "ImplementationLocation": [],
+      "ImplementationStatus": "In progress",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [],
+      "OutstandingWork": "Verified private release and SHA-256",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Repository.5",
+      "Section": "BS-REPOSITORY-001",
+      "OriginalInstruction": "Independent reconstruction and tests",
+      "AssignedResponsibility": "BARROS Spatial",
+      "ImplementationLocation": [],
+      "ImplementationStatus": "In progress",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [],
+      "OutstandingWork": "Independent reconstruction and tests",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Repository.6",
+      "Section": "BS-REPOSITORY-001",
+      "OriginalInstruction": "Gated local storage recovery",
+      "AssignedResponsibility": "BARROS Spatial",
+      "ImplementationLocation": [],
+      "ImplementationStatus": "In progress",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [],
+      "OutstandingWork": "Gated local storage recovery",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Repository.7",
+      "Section": "BS-REPOSITORY-001",
+      "OriginalInstruction": "Maintenance and capacity reporting",
+      "AssignedResponsibility": "BARROS Spatial",
+      "ImplementationLocation": [],
+      "ImplementationStatus": "In progress",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [],
+      "OutstandingWork": "Maintenance and capacity reporting",
+      "BlockerWhereApplicable": ""
+    }
+  ]
+}

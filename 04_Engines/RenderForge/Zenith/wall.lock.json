@@ -1,0 +1,129 @@
+[
+  {
+    "gate": 1,
+    "asset": "Zenith-wall-01",
+    "decision": {
+      "status": "pass",
+      "brief": "design/envelope/candidates.txt",
+      "refinement": "design/envelope/refined.png",
+      "decision": "design/envelope/selection.md"
+    },
+    "files": {
+      "brief": "267a2bc1b8ad0586a80bdf2d97fb75cdcb419d416d3b8c427256b43b41fec792",
+      "refinement": "15916857ba85096842a9649a3cf6de76a8fece2ca4e2333dc0926c47d12fef28",
+      "decision": "455d354c43ff960c379a52dfb7bfbfebcb642222aaded40b741d7a2928786f80",
+      "candidate/A": "9dbf0c47cbfce0b58ac3a8d7ca8e438405f87b789e40c398c17c39556598975f",
+      "candidate/B": "9dbf0c47cbfce0b58ac3a8d7ca8e438405f87b789e40c398c17c39556598975f",
+      "candidate/C": "9dbf0c47cbfce0b58ac3a8d7ca8e438405f87b789e40c398c17c39556598975f"
+    },
+    "parent": null,
+    "candidates": {
+      "A": [
+        "design/envelope/candidates.png",
+        "row 2 col A"
+      ],
+      "B": [
+        "design/envelope/candidates.png",
+        "row 2 col B"
+      ],
+      "C": [
+        "design/envelope/candidates.png",
+        "row 2 col C"
+      ]
+    },
+    "selected": "A",
+    "reviews": {
+      "peer": "design/envelope/review.md",
+      "coordinator": "design/envelope/selection.md"
+    },
+    "reviewHashes": {
+      "peer": "9f029668c22127b8f9ed4160e1acbe4a034b780a6a668e5fb26d7611d9e558ae",
+      "coordinator": "455d354c43ff960c379a52dfb7bfbfebcb642222aaded40b741d7a2928786f80"
+    },
+    "corrections": [],
+    "sha256": "1ae19df0f06bad0c0ba4674cbce3418c65be926c7354cab5ec393c84c27c2511"
+  },
+  {
+    "gate": 2,
+    "asset": "Zenith-wall-01",
+    "decision": {
+      "status": "pass",
+      "front": "design/envelope/refined.png",
+      "side": "design/envelope/refined.png",
+      "threeQuarter": "design/envelope/refined.png",
+      "closeup": "design/envelope/refined.png",
+      "construction": "design/envelope/refined.png",
+      "specification": "design/envelope/spec.md"
+    },
+    "files": {
+      "front": "15916857ba85096842a9649a3cf6de76a8fece2ca4e2333dc0926c47d12fef28",
+      "side": "15916857ba85096842a9649a3cf6de76a8fece2ca4e2333dc0926c47d12fef28",
+      "threeQuarter": "15916857ba85096842a9649a3cf6de76a8fece2ca4e2333dc0926c47d12fef28",
+      "closeup": "15916857ba85096842a9649a3cf6de76a8fece2ca4e2333dc0926c47d12fef28",
+      "construction": "15916857ba85096842a9649a3cf6de76a8fece2ca4e2333dc0926c47d12fef28",
+      "specification": "58c813ef7b7f22f3590cd51bcd1b2647dc3786f73d6184d3c4a25bff42e723c7"
+    },
+    "parent": "1ae19df0f06bad0c0ba4674cbce3418c65be926c7354cab5ec393c84c27c2511",
+    "corrections": [],
+    "sha256": "b15b1135a4e4115441708df145cc7a0002e552a7c5160cb557c97aa1b27d73b5"
+  },
+  {
+    "gate": 3,
+    "asset": "Zenith-wall-01",
+    "decision": {
+      "status": "pass",
+      "model": "envelope.js",
+      "meshCheck": "evidence/mesh.json",
+      "comparison": "standalone.md"
+    },
+    "files": {
+      "model": "d465095ef25c55435bcbce723ba35dd9e73a2b6631b1aa3dfa92538f6890f2d0",
+      "meshCheck": "48470b07484b60140e2b659355fc0112e98fc9bb5425a0d35bb880ea5be230e7",
+      "comparison": "d1438275cdecfb9e09defd456f76ecbcc408f1bfe034d264883554772c63420b"
+    },
+    "parent": "b15b1135a4e4115441708df145cc7a0002e552a7c5160cb557c97aa1b27d73b5",
+    "corrections": [],
+    "sha256": "aebfe07d169048995fd4719b2a24869e88d81a252211a9345210d813a7590256"
+  },
+  {
+    "gate": 4,
+    "asset": "Zenith-wall-01",
+    "decision": {
+      "status": "pass",
+      "texture": "textures/study.png",
+      "channels": "evidence/mesh.json",
+      "detailRender": "evidence/wall-2.jpg",
+      "assessment": "standalone.md"
+    },
+    "files": {
+      "texture": "7c76d4a9a61ced5d1e82c51fd3c07e0ee43f04f15b9c6400ed0fdcfb2f2d9f5f",
+      "channels": "48470b07484b60140e2b659355fc0112e98fc9bb5425a0d35bb880ea5be230e7",
+      "detailRender": "fcf499e532f9d8debb4f66f998f1427f9df6a92033787007350421a040d39053",
+      "assessment": "d1438275cdecfb9e09defd456f76ecbcc408f1bfe034d264883554772c63420b"
+    },
+    "parent": "aebfe07d169048995fd4719b2a24869e88d81a252211a9345210d813a7590256",
+    "corrections": [],
+    "sha256": "56fe14fa415e8e7058bc1e734204293e5a9aa95ddacc46db8f516fb02fd5d1d9"
+  },
+  {
+    "gate": 5,
+    "asset": "Zenith-wall-01",
+    "decision": {
+      "status": "pass",
+      "hero": "evidence/wall-0.jpg",
+      "alternate": "evidence/wall-1.jpg",
+      "comparison": "standalone.md",
+      "qa": "design/envelope/qa.md",
+      "qaReviewer": "library"
+    },
+    "files": {
+      "hero": "72c0b1077608225f4ed1e2d85276fd6efa911128608d7a34987ceaa5f912eab4",
+      "alternate": "35870bd59da6c31c8dcb4213b7e74f47dbedef85a0ada614739599deffbe8f7f",
+      "comparison": "d1438275cdecfb9e09defd456f76ecbcc408f1bfe034d264883554772c63420b",
+      "qa": "a2ffad29112eb2bf139986ea78c2a22370ecebc83ce9f3076d697134960bba11"
+    },
+    "parent": "56fe14fa415e8e7058bc1e734204293e5a9aa95ddacc46db8f516fb02fd5d1d9",
+    "corrections": [],
+    "sha256": "22170cc076f2f5b96b39b98656461275d74c7cf2ccaf73cea8a02094cd512aa4"
+  }
+]

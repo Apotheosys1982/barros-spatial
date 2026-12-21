@@ -1,0 +1,72 @@
+{
+  "order": "MF-ALP-002",
+  "status": "Technical checks passed for a private playable study. Production hold.",
+  "artisticApproval": "Pending John",
+  "checks": [
+    "references and crops match archive",
+    "H3.5 returned task versions and eight as-received exports",
+    "packed Blender sources and animation targets",
+    "finite exchange and skinned motion",
+    "rigid deck-space stability",
+    "three viewport tests, offline, remount and restore",
+    "10 gates, 32 matched states, 360 four-view frames",
+    "recorded 900+ seconds on current HTML",
+    "comparison inputs preserved",
+    "scratch rebuild",
+    "desktop entry and review gallery"
+  ],
+  "appSHA256": "6801e1b43688a2dd850a106fe497fd5e46b92c05135d20280c32bbcfee16fd85",
+  "frame": {
+    "count": 54299,
+    "seconds": 905.0470999992174,
+    "fps": 59.99577259575436,
+    "interval": {
+      "mean": 16.667841028365483,
+      "p50": 16.699999999953434,
+      "p95": 16.70000000006985,
+      "p99": 16.800000000046566,
+      "max": 66.60000000000582,
+      "over50": 2
+    },
+    "logic": {
+      "mean": 0.053039650757533766,
+      "p50": 0,
+      "p95": 0.10000002384185791,
+      "p99": 0.19999998807907104,
+      "max": 1.199999988079071,
+      "over50": 0
+    },
+    "updateAndSubmit": {
+      "mean": 1.3821912006277255,
+      "p50": 1.5,
+      "p95": 1.800000011920929,
+      "p99": 2.100000023841858,
+      "max": 5.200000047683716,
+      "over50": 0
+    }
+  },
+  "creditDelta": 560,
+  "limitations": "ART.md",
+  "evidence": "scope.json",
+  "sourceMaps": 24,
+  "rebuild": {
+    "lab/control/D.glb": {
+      "equalGeometryCountsAndMaterials": true,
+      "exactBytes": true
+    },
+    "masters/Supernova-Motion.glb": {
+      "equalGeometryCountsAndMaterials": true,
+      "exactBytes": true
+    },
+    "masters/Snowboard.glb": {
+      "equalGeometryCountsAndMaterials": true,
+      "exactBytes": true
+    },
+    "skinError": 2.3370402120215588e-07,
+    "exchangeError": 2.743504525773077e-06,
+    "sourceMaps": 24,
+    "standaloneSize": 45474163,
+    "standaloneExact": true
+  },
+  "benchmarkReached60": false
+}

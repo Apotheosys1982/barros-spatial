@@ -1,0 +1,44 @@
+{
+  "routes": 42,
+  "journey": 26,
+  "flags": {
+    "letter": true,
+    "key": true,
+    "stamp1": true,
+    "turn": true,
+    "mill": true,
+    "stamp2": true,
+    "bloom": true,
+    "stamp3": true,
+    "finished": true
+  },
+  "regressions": 15,
+  "inputs": {
+    "continue": true,
+    "mouse": {
+      "id": "player",
+      "x": 4.728558681100441,
+      "z": 3.26397239224017,
+      "dir": 3,
+      "y": 0.8214,
+      "pose": "idle",
+      "jump": 0,
+      "clock": 1.9332999999999996,
+      "turn": -0.9299000000000003,
+      "support": "mill-14"
+    },
+    "touch": {
+      "id": "player",
+      "x": 4.73,
+      "z": 3.383810000000001,
+      "dir": 4,
+      "y": 0.8214,
+      "pose": "idle",
+      "jump": 0,
+      "clock": 2.733099999999997,
+      "support": "mill-14",
+      "turn": -2.0964999999999994
+    }
+  },
+  "passed": true
+}

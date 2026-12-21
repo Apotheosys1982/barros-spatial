@@ -1,0 +1,64 @@
+{
+  "asset": "Ascendant-alpine-01",
+  "schema": 1,
+  "selected": "B",
+  "candidates": {
+    "A": [
+      "surface/alpine/candidates.png",
+      "row A"
+    ],
+    "B": [
+      "surface/alpine/candidates.png",
+      "row B"
+    ],
+    "C": [
+      "surface/alpine/candidates.png",
+      "row C"
+    ]
+  },
+  "reviews": {
+    "ArtLead": "surface/alpine/review.md",
+    "Director": "surface/alpine/selection.md"
+  },
+  "gates": [
+    {
+      "status": "pass",
+      "brief": "surface/alpine/candidates.txt",
+      "refinement": "surface/alpine/refined.png",
+      "decision": "surface/alpine/selection.md"
+    },
+    {
+      "status": "pass",
+      "front": "surface/alpine/refined.png",
+      "side": "surface/alpine/refined.png",
+      "threeQuarter": "surface/alpine/refined.png",
+      "closeup": "surface/alpine/refined.png",
+      "construction": "surface/alpine/refined.png",
+      "specification": "surface/alpine/spec.md"
+    },
+    {
+      "status": "pass",
+      "model": "alpine.js",
+      "meshCheck": "surface/alpine/mesh.json",
+      "comparison": "surface/alpine/comparison.md"
+    },
+    {
+      "status": "pass",
+      "texture": "surface/maps/mineral.png",
+      "channels": "surface.js",
+      "detailRender": "surface/alpine/deposit.jpg",
+      "assessment": "surface/alpine/comparison.md"
+    },
+    {
+      "status": "pass",
+      "hero": "surface/alpine/hero.jpg",
+      "alternate": "surface/alpine/alternate.jpg",
+      "comparison": "surface/alpine/comparison.md",
+      "qa": "surface/alpine/qa.md",
+      "qaReviewer": "Crown reviewer"
+    },
+    {
+      "status": "pending"
+    }
+  ]
+}

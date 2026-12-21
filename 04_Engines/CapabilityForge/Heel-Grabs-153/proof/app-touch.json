@@ -1,0 +1,436 @@
+{
+  "mode": "app",
+  "pad": {
+    "x": 610.0625,
+    "y": 229,
+    "width": 212,
+    "height": 126
+  },
+  "errors": [],
+  "corners": [
+    {
+      "x": 0.98,
+      "y": 0.97,
+      "tx": 0.5,
+      "ty": 0.12,
+      "code": 2,
+      "latencies": [
+        [
+          12.800000011920929,
+          16.099999964237213
+        ]
+      ]
+    },
+    {
+      "x": 0.02,
+      "y": 0.97,
+      "tx": 0.5,
+      "ty": 0.91,
+      "code": 3,
+      "latencies": [
+        [
+          10.699999988079071,
+          13.600000023841858
+        ]
+      ]
+    },
+    {
+      "x": 0.98,
+      "y": 0.03,
+      "tx": 0.14,
+      "ty": 0.5,
+      "code": 4,
+      "latencies": [
+        [
+          10,
+          16.099999964237213
+        ]
+      ]
+    },
+    {
+      "x": 0.5,
+      "y": 0.5,
+      "tx": 0.87,
+      "ty": 0.5,
+      "code": 5,
+      "latencies": [
+        [
+          7.899999976158142,
+          12.799999952316284
+        ]
+      ]
+    },
+    {
+      "x": 0.5,
+      "y": 0.09,
+      "tx": 0.13,
+      "ty": 0.09,
+      "code": 6,
+      "latencies": [
+        [
+          11.5,
+          16.399999976158142
+        ]
+      ]
+    },
+    {
+      "x": 0.07,
+      "y": 0.5,
+      "tx": 0.83,
+      "ty": 0.1,
+      "code": 7,
+      "latencies": [
+        [
+          10,
+          14.099999964237213
+        ]
+      ]
+    },
+    {
+      "x": 0.9,
+      "y": 0.5,
+      "tx": 0.5,
+      "ty": 0.5,
+      "code": 2,
+      "latencies": [
+        [
+          9.900000035762787,
+          13.800000011920929
+        ]
+      ]
+    },
+    {
+      "x": 0.1,
+      "y": 0.9,
+      "tx": 0.13,
+      "ty": 0.9,
+      "code": 8,
+      "latencies": [
+        [
+          13.199999988079071,
+          17.099999964237213
+        ]
+      ]
+    },
+    {
+      "x": 0.9,
+      "y": 0.9,
+      "tx": 0.88,
+      "ty": 0.9,
+      "code": 9,
+      "latencies": [
+        [
+          11.800000011920929,
+          14.699999988079071
+        ]
+      ]
+    }
+  ],
+  "jitter": {
+    "name": "LandingCompleted",
+    "id": "1797827787465-5",
+    "tick": 146,
+    "lip": -1,
+    "pop": false,
+    "flip": 0,
+    "turns": 0,
+    "grab": false,
+    "grabName": "",
+    "moves": "",
+    "peak": 0.9817500000000012,
+    "seconds": 0.8583333333333333,
+    "points": 0,
+    "chain": 0
+  },
+  "first": {
+    "s": 4.809549086285417,
+    "q": 167,
+    "style": 0,
+    "phase": "Takeoff",
+    "roll": 0,
+    "hold": 0,
+    "angle": 0,
+    "spin": 0,
+    "logic": [
+      [
+        11,
+        16.600000023841858
+      ]
+    ],
+    "height": 0.07525000000000001,
+    "render": 0.07525000000000001,
+    "events": [
+      {
+        "name": "JumpPreparation",
+        "id": "1797827787465-3",
+        "tick": 44,
+        "lip": -1
+      },
+      {
+        "name": "JumpStarted",
+        "id": "1797827787465-4",
+        "tick": 44,
+        "lip": -1,
+        "pop": false,
+        "flip": 0,
+        "turns": 0
+      },
+      {
+        "name": "LandingCompleted",
+        "id": "1797827787465-5",
+        "tick": 146,
+        "lip": -1,
+        "pop": false,
+        "flip": 0,
+        "turns": 0,
+        "grab": false,
+        "grabName": "",
+        "moves": "",
+        "peak": 0.9817500000000012,
+        "seconds": 0.8583333333333333,
+        "points": 0,
+        "chain": 0
+      },
+      {
+        "name": "JumpPreparation",
+        "id": "1797827787465-6",
+        "tick": 166,
+        "lip": -1
+      },
+      {
+        "name": "JumpStarted",
+        "id": "1797827787465-7",
+        "tick": 166,
+        "lip": -1,
+        "pop": false,
+        "flip": 0,
+        "turns": 0
+      }
+    ]
+  },
+  "chain": {
+    "s": 6.149257288811233,
+    "q": 189,
+    "style": 0,
+    "phase": "Backflip + ↷ 360° + Weddle",
+    "roll": 0,
+    "hold": 0,
+    "angle": -0.6552774472795886,
+    "spin": 0.6314270948773548,
+    "logic": [
+      [
+        1,
+        11
+      ]
+    ],
+    "height": 0.7050000000000004,
+    "render": 0.7050000000000004,
+    "events": [
+      {
+        "name": "JumpPreparation",
+        "id": "1797827787465-3",
+        "tick": 44,
+        "lip": -1
+      },
+      {
+        "name": "JumpStarted",
+        "id": "1797827787465-4",
+        "tick": 44,
+        "lip": -1,
+        "pop": false,
+        "flip": 0,
+        "turns": 0
+      },
+      {
+        "name": "LandingCompleted",
+        "id": "1797827787465-5",
+        "tick": 146,
+        "lip": -1,
+        "pop": false,
+        "flip": 0,
+        "turns": 0,
+        "grab": false,
+        "grabName": "",
+        "moves": "",
+        "peak": 0.9817500000000012,
+        "seconds": 0.8583333333333333,
+        "points": 0,
+        "chain": 0
+      },
+      {
+        "name": "JumpPreparation",
+        "id": "1797827787465-6",
+        "tick": 166,
+        "lip": -1
+      },
+      {
+        "name": "JumpStarted",
+        "id": "1797827787465-7",
+        "tick": 166,
+        "lip": -1,
+        "pop": false,
+        "flip": 0,
+        "turns": 0
+      },
+      {
+        "name": "TrickStarted",
+        "id": "1797827787465-8",
+        "tick": 176,
+        "code": 3,
+        "label": "Backflip",
+        "span": 74
+      },
+      {
+        "name": "TrickStarted",
+        "id": "1797827787465-9",
+        "tick": 177,
+        "code": 5,
+        "label": "↷ 360°",
+        "span": 70
+      },
+      {
+        "name": "TrickStarted",
+        "id": "1797827787465-10",
+        "tick": 182,
+        "code": 6,
+        "label": "Weddle",
+        "span": 61
+      }
+    ]
+  },
+  "landed": {
+    "s": 11.027221048423954,
+    "q": 269,
+    "style": 910,
+    "phase": "Absorb",
+    "roll": 0,
+    "hold": 0,
+    "angle": 0,
+    "spin": 0,
+    "logic": [
+      [
+        1,
+        11
+      ]
+    ],
+    "height": 0,
+    "render": 0,
+    "events": [
+      {
+        "name": "JumpPreparation",
+        "id": "1797827787465-3",
+        "tick": 44,
+        "lip": -1
+      },
+      {
+        "name": "JumpStarted",
+        "id": "1797827787465-4",
+        "tick": 44,
+        "lip": -1,
+        "pop": false,
+        "flip": 0,
+        "turns": 0
+      },
+      {
+        "name": "LandingCompleted",
+        "id": "1797827787465-5",
+        "tick": 146,
+        "lip": -1,
+        "pop": false,
+        "flip": 0,
+        "turns": 0,
+        "grab": false,
+        "grabName": "",
+        "moves": "",
+        "peak": 0.9817500000000012,
+        "seconds": 0.8583333333333333,
+        "points": 0,
+        "chain": 0
+      },
+      {
+        "name": "JumpPreparation",
+        "id": "1797827787465-6",
+        "tick": 166,
+        "lip": -1
+      },
+      {
+        "name": "JumpStarted",
+        "id": "1797827787465-7",
+        "tick": 166,
+        "lip": -1,
+        "pop": false,
+        "flip": 0,
+        "turns": 0
+      },
+      {
+        "name": "TrickStarted",
+        "id": "1797827787465-8",
+        "tick": 176,
+        "code": 3,
+        "label": "Backflip",
+        "span": 74
+      },
+      {
+        "name": "TrickStarted",
+        "id": "1797827787465-9",
+        "tick": 177,
+        "code": 5,
+        "label": "↷ 360°",
+        "span": 70
+      },
+      {
+        "name": "TrickStarted",
+        "id": "1797827787465-10",
+        "tick": 182,
+        "code": 6,
+        "label": "Weddle",
+        "span": 61
+      },
+      {
+        "name": "TrickCompleted",
+        "id": "1797827787465-11",
+        "tick": 200,
+        "code": 6,
+        "label": "Weddle",
+        "points": 100
+      },
+      {
+        "name": "TrickCompleted",
+        "id": "1797827787465-12",
+        "tick": 246,
+        "code": 5,
+        "label": "↷ 360°",
+        "points": 360
+      },
+      {
+        "name": "TrickCompleted",
+        "id": "1797827787465-13",
+        "tick": 249,
+        "code": 3,
+        "label": "Backflip",
+        "points": 450
+      },
+      {
+        "name": "LandingCompleted",
+        "id": "1797827787465-14",
+        "tick": 268,
+        "lip": -1,
+        "pop": false,
+        "flip": -1,
+        "turns": 1,
+        "grab": true,
+        "grabName": "Weddle",
+        "moves": "653",
+        "peak": 0.9817500000000012,
+        "seconds": 0.8583333333333333,
+        "points": 910,
+        "chain": 0
+      }
+    ]
+  },
+  "steering": {
+    "requested": 0.3103448275862069,
+    "tucked": true,
+    "flipAngle": 0.01337300912815487
+  }
+}

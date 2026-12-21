@@ -1,0 +1,1 @@
+{"name":"alpine-supernova","version":"0.1.0","private":true,"type":"module","dependencies":{"three":"0.187.0"},"devDependencies":{"esbuild":"0.28.2","playwright-core":"1.65.2"},"scripts":{"build":"node tools/build.mjs","test":"node tools/check.mjs && cd .. && node src/qa.mjs"}}

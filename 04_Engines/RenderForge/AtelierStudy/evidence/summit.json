@@ -1,0 +1,264 @@
+{
+  "name": "summit",
+  "errors": [],
+  "frames": [
+    {
+      "css": [
+        1280,
+        720
+      ],
+      "dpr": 1,
+      "buffer": [
+        1280,
+        720
+      ],
+      "scale": 1,
+      "boundFboSamples": [
+        0
+      ],
+      "samples": [
+        4,
+        4
+      ],
+      "viewports": [
+        "1024x1024",
+        "2048x2048",
+        "1280x720",
+        "640x360",
+        "320x180",
+        "160x90",
+        "80x45",
+        "40x23",
+        "20x12",
+        "10x6",
+        "5x3"
+      ],
+      "allocations": [],
+      "bindings": [],
+      "exposure": 1.08,
+      "textures": [
+        "1024/1024/srgb/1008/1006/true/4",
+        "512/512//1008/1006/true/4",
+        "512/512/srgb/1008/1006/true/4",
+        "128/128/srgb/1008/1006/true/4",
+        "512/512//1008/1006/true/1"
+      ],
+      "materials": [
+        "MeshStandardMaterial",
+        "MeshBasicMaterial",
+        "MeshPhysicalMaterial",
+        "ShaderMaterial"
+      ],
+      "memory": 91700000,
+      "glError": 0
+    },
+    {
+      "css": [
+        1920,
+        1080
+      ],
+      "dpr": 1,
+      "buffer": [
+        1440,
+        810
+      ],
+      "scale": 0.75,
+      "boundFboSamples": [
+        0
+      ],
+      "samples": [
+        4,
+        4
+      ],
+      "viewports": [
+        "1440x810",
+        "1024x1024",
+        "2048x2048",
+        "720x405",
+        "360x203",
+        "180x102",
+        "90x51",
+        "45x26",
+        "23x13",
+        "12x7",
+        "6x4"
+      ],
+      "allocations": [
+        "renderbufferStorage,36161,33190,1440,810"
+      ],
+      "bindings": [],
+      "exposure": 1.08,
+      "textures": [
+        "1024/1024/srgb/1008/1006/true/4",
+        "512/512//1008/1006/true/4",
+        "512/512/srgb/1008/1006/true/4",
+        "128/128/srgb/1008/1006/true/4",
+        "512/512//1008/1006/true/1"
+      ],
+      "materials": [
+        "MeshStandardMaterial",
+        "MeshBasicMaterial",
+        "MeshPhysicalMaterial",
+        "ShaderMaterial"
+      ],
+      "memory": 91700000,
+      "glError": 0
+    },
+    {
+      "css": [
+        2560,
+        1440
+      ],
+      "dpr": 1,
+      "buffer": [
+        1440,
+        810
+      ],
+      "scale": 0.5625,
+      "boundFboSamples": [
+        0
+      ],
+      "samples": [
+        4,
+        4
+      ],
+      "viewports": [
+        "1440x810",
+        "1024x1024",
+        "2048x2048",
+        "720x405",
+        "360x203",
+        "180x102",
+        "90x51",
+        "45x26",
+        "23x13",
+        "12x7",
+        "6x4"
+      ],
+      "allocations": [
+        "renderbufferStorage,36161,33190,1440,810"
+      ],
+      "bindings": [],
+      "exposure": 1.08,
+      "textures": [
+        "1024/1024/srgb/1008/1006/true/4",
+        "512/512//1008/1006/true/4",
+        "512/512/srgb/1008/1006/true/4",
+        "128/128/srgb/1008/1006/true/4",
+        "512/512//1008/1006/true/1"
+      ],
+      "materials": [
+        "MeshStandardMaterial",
+        "MeshBasicMaterial",
+        "MeshPhysicalMaterial",
+        "ShaderMaterial"
+      ],
+      "memory": 91700000,
+      "glError": 0
+    },
+    {
+      "css": [
+        3840,
+        2160
+      ],
+      "dpr": 1,
+      "buffer": [
+        1440,
+        810
+      ],
+      "scale": 0.375,
+      "boundFboSamples": [
+        0
+      ],
+      "samples": [
+        4,
+        4
+      ],
+      "viewports": [
+        "1440x810",
+        "1024x1024",
+        "2048x2048",
+        "720x405",
+        "360x203",
+        "180x102",
+        "90x51",
+        "45x26",
+        "23x13",
+        "12x7",
+        "6x4"
+      ],
+      "allocations": [
+        "renderbufferStorage,36161,33190,1440,810"
+      ],
+      "bindings": [],
+      "exposure": 1.08,
+      "textures": [
+        "1024/1024/srgb/1008/1006/true/4",
+        "512/512//1008/1006/true/4",
+        "512/512/srgb/1008/1006/true/4",
+        "128/128/srgb/1008/1006/true/4",
+        "512/512//1008/1006/true/1"
+      ],
+      "materials": [
+        "MeshStandardMaterial",
+        "MeshBasicMaterial",
+        "MeshPhysicalMaterial",
+        "ShaderMaterial"
+      ],
+      "memory": 91700000,
+      "glError": 0
+    },
+    {
+      "css": [
+        1280,
+        720
+      ],
+      "dpr": 2,
+      "buffer": [
+        1280,
+        720
+      ],
+      "scale": 0.5,
+      "boundFboSamples": [
+        0
+      ],
+      "samples": [
+        4,
+        4
+      ],
+      "viewports": [
+        "1280x720",
+        "1024x1024",
+        "2048x2048",
+        "640x360",
+        "320x180",
+        "160x90",
+        "80x45",
+        "40x23",
+        "20x12",
+        "10x6",
+        "5x3"
+      ],
+      "allocations": [
+        "renderbufferStorage,36161,33190,1280,720"
+      ],
+      "bindings": [],
+      "exposure": 1.08,
+      "textures": [
+        "1024/1024/srgb/1008/1006/true/4",
+        "512/512//1008/1006/true/4",
+        "512/512/srgb/1008/1006/true/4",
+        "128/128/srgb/1008/1006/true/4",
+        "512/512//1008/1006/true/1"
+      ],
+      "materials": [
+        "MeshStandardMaterial",
+        "MeshBasicMaterial",
+        "MeshPhysicalMaterial",
+        "ShaderMaterial"
+      ],
+      "memory": 91700000,
+      "glError": 0
+    }
+  ]
+}

@@ -1,0 +1,814 @@
+{
+  "order": "MeshForgeLocalDeployment V0.1",
+  "continues": "PERCEPTUALFORGE-ALPINE-002",
+  "build": "trial/ALPINE.html",
+  "inventory": [
+    "MF.01.01",
+    "MF.01.02",
+    "MF.01.03",
+    "MF.01.04",
+    "MF.02.01",
+    "MF.02.02",
+    "MF.02.03",
+    "MF.02.04",
+    "MF.02.05",
+    "MF.02.06",
+    "MF.02.07",
+    "MF.02.08",
+    "MF.03.01",
+    "MF.03.02",
+    "MF.03.03",
+    "MF.03.04",
+    "MF.03.05",
+    "MF.04.01",
+    "MF.04.02",
+    "MF.04.03",
+    "MF.04.04",
+    "MF.05.01",
+    "MF.05.02",
+    "MF.05.03",
+    "MF.05.04",
+    "MF.05.05",
+    "MF.05.06",
+    "MF.06.01",
+    "MF.06.02",
+    "MF.06.03",
+    "MF.06.04",
+    "MF.06.05"
+  ],
+  "requirements": [
+    {
+      "RequirementId": "MF.01.01",
+      "Section": "01",
+      "OriginalInstruction": "Inspect storage, Apple Silicon, memory, Python and existing MLX dependencies",
+      "AssignedResponsibility": "Local inference",
+      "ImplementationLocation": [
+        "setup.sh"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/preflight.txt",
+        "proof/postflight.txt"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF.01.02",
+      "Section": "01",
+      "OriginalInstruction": "Verify repository revisions and record licenses",
+      "AssignedResponsibility": "Local inference",
+      "ImplementationLocation": [
+        "setup.sh",
+        "registry.json"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/commit.txt",
+        "licenses/SF3D-LICENSE.md",
+        "licenses/SF3D-NOTICE.md",
+        "licenses/TripoSR-LICENSE",
+        "licenses/BlenderMCP-LICENSE",
+        "proof/versions.txt"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF.01.03",
+      "Section": "01",
+      "OriginalInstruction": "Install SF3D MLX first in an isolated environment",
+      "AssignedResponsibility": "Local inference",
+      "ImplementationLocation": [
+        "setup.sh",
+        "mlx.in",
+        "mlx.lock",
+        "adapt.py"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/install.log",
+        "proof/attempt.log",
+        "proof/versions.txt"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF.01.04",
+      "Section": "01",
+      "OriginalInstruction": "Acquire required SF3D weights",
+      "AssignedResponsibility": "Local inference",
+      "ImplementationLocation": [
+        "stage_sf3d.py",
+        "primary.sh"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "proof/access.txt",
+        "proof/weights.log",
+        "proof/retry.log"
+      ],
+      "OutstandingWork": "Obtain authorized checkpoint and validate the pinned hash.",
+      "BlockerWhereApplicable": "Official model requires authorized account access. HTTP 401 GatedRepo."
+    },
+    {
+      "RequirementId": "MF.02.01",
+      "Section": "02",
+      "OriginalInstruction": "Configure conservative MLX memory and masked local input",
+      "AssignedResponsibility": "Local inference",
+      "ImplementationLocation": [
+        "sf3d.py",
+        "primary.sh"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/attempt.log",
+        "proof/retry.log"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF.02.02",
+      "Section": "02",
+      "OriginalInstruction": "Run SF3D and verify textured output offline",
+      "AssignedResponsibility": "Local inference",
+      "ImplementationLocation": [
+        "sf3d.py",
+        "primary.sh"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "proof/attempt.log",
+        "proof/access.txt"
+      ],
+      "OutstandingWork": "Run and repeat rear inference after checkpoint acquisition.",
+      "BlockerWhereApplicable": "Official model requires authorized account access. HTTP 401 GatedRepo."
+    },
+    {
+      "RequirementId": "MF.02.03",
+      "Section": "02",
+      "OriginalInstruction": "Measure SF3D peak memory and 8 GiB feasibility",
+      "AssignedResponsibility": "Local inference",
+      "ImplementationLocation": [
+        "primary.sh",
+        "sf3d.py"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "proof/attempt.log",
+        "REPORT.md"
+      ],
+      "OutstandingWork": "Measure full RSS and MLX peak, swap and sustained memory pressure.",
+      "BlockerWhereApplicable": "Official model requires authorized account access. HTTP 401 GatedRepo."
+    },
+    {
+      "RequirementId": "MF.02.04",
+      "Section": "02",
+      "OriginalInstruction": "Document primary failure before fallback",
+      "AssignedResponsibility": "BLACKBOX",
+      "ImplementationLocation": [
+        "registry.json"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/access.txt",
+        "proof/attempt.log",
+        "proof/fallback.log"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF.02.05",
+      "Section": "02",
+      "OriginalInstruction": "Acquire and verify TripoSR CPU fallback weights and dependencies",
+      "AssignedResponsibility": "Local inference",
+      "ImplementationLocation": [
+        "acquire.sh",
+        "fallback.sha256",
+        "cpu.in",
+        "cpu.lock"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/download-verified.txt",
+        "proof/cpu-install.log"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF.02.06",
+      "Section": "02",
+      "OriginalInstruction": "Perform offline CPU inference and repeat with the same crop",
+      "AssignedResponsibility": "Local inference",
+      "ImplementationLocation": [
+        "run.sh",
+        "reconstruct.py"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/initial-z-up/log",
+        "results/rear/log",
+        "results/front/log",
+        "proof/repeat.log",
+        "BLACKBOX.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF.02.07",
+      "Section": "02",
+      "OriginalInstruction": "Measure fallback process memory and pressure",
+      "AssignedResponsibility": "BLACKBOX",
+      "ImplementationLocation": [
+        "run.sh",
+        "verify.py"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "results/rear/memory.log",
+        "results/front/memory.log",
+        "REPORT.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF.02.08",
+      "Section": "02",
+      "OriginalInstruction": "Verify embedded textures and mesh extraction",
+      "AssignedResponsibility": "BLACKBOX",
+      "ImplementationLocation": [
+        "verify.py",
+        "import_candidate.py"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "results/front/import.json",
+        "results/rear/import.json",
+        "results/paired/import.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF.03.01",
+      "Section": "03",
+      "OriginalInstruction": "Load supplied Supernova artwork and prioritize rear view",
+      "AssignedResponsibility": "Art and character",
+      "ImplementationLocation": [
+        "../Reconstruction/crop.sh",
+        "rear.png",
+        "front.png"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "../Reconstruction/proof/crops.sha256",
+        "proof/preservation.log",
+        "proof/initial-z-up/metrics.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF.03.02",
+      "Section": "03",
+      "OriginalInstruction": "Generate actual textured character GLBs from rear and front",
+      "AssignedResponsibility": "Art and character",
+      "ImplementationLocation": [
+        "reconstruct.py",
+        "study.sh"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "results/rear/Supernova.glb",
+        "results/front/Supernova.glb"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF.03.03",
+      "Section": "03",
+      "OriginalInstruction": "Produce a combined reference texture and compare to canonical views",
+      "AssignedResponsibility": "Art and character",
+      "ImplementationLocation": [
+        "paired.py",
+        "view.js",
+        "build.cjs",
+        "test.cjs"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "results/paired/metrics.json",
+        "Supernova.html",
+        "proof/browser.json",
+        "REPORT.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF.03.04",
+      "Section": "03",
+      "OriginalInstruction": "Preserve original garment and equipment detail",
+      "AssignedResponsibility": "Art and character",
+      "ImplementationLocation": [
+        "paired.py",
+        "retarget.py"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "trial/control/Supernova.blend",
+        "trial/proof/Movement.mp4",
+        "REPORT.md"
+      ],
+      "OutstandingWork": "Resolve color bleed, helmet and glove detail, cuff fit and joint deformation. Inspect independently.",
+      "BlockerWhereApplicable": "The combined study falls short of the turnaround at the helmet, hands and shoulders."
+    },
+    {
+      "RequirementId": "MF.03.05",
+      "Section": "03",
+      "OriginalInstruction": "Reject visually inferior candidates for release",
+      "AssignedResponsibility": "Art and character",
+      "ImplementationLocation": [
+        "registry.json"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "REPORT.md",
+        "BLACKBOX.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF.04.01",
+      "Section": "04",
+      "OriginalInstruction": "Install Blender MCP and integrate with existing Blender",
+      "AssignedResponsibility": "BlenderForge",
+      "ImplementationLocation": [
+        "../Reconstruction/requirements.lock",
+        "../Reconstruction/bridge.py",
+        "../Reconstruction/qualify.py"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/versions.txt",
+        "proof/mcp-paired.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF.04.02",
+      "Section": "04",
+      "OriginalInstruction": "Register Codex MCP and verify scoped interactive inspection",
+      "AssignedResponsibility": "BlenderForge",
+      "ImplementationLocation": [
+        "inspector.py",
+        "test_mcp.py",
+        "../Reconstruction/server.py"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/codex.log",
+        "proof/mcp-rear.json",
+        "proof/mcp-front.json",
+        "proof/mcp-paired.json",
+        "proof/mcp-rigged.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF.04.03",
+      "Section": "04",
+      "OriginalInstruction": "Import results and inspect topology, materials and UVs",
+      "AssignedResponsibility": "BlenderForge",
+      "ImplementationLocation": [
+        "import_candidate.py"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "results/paired/import.json",
+        "results/front/import.json",
+        "results/rear/import.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF.04.04",
+      "Section": "04",
+      "OriginalInstruction": "Evaluate rigging and animation compatibility in editable Blender project",
+      "AssignedResponsibility": "BlenderForge",
+      "ImplementationLocation": [
+        "inspect_rig.py",
+        "retarget.py"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/fit.json",
+        "proof/inspection.json",
+        "proof/rig.log",
+        "trial/proof/skin.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF.05.01",
+      "Section": "05",
+      "OriginalInstruction": "Test full 3D rider in existing RenderForge path without replacing production",
+      "AssignedResponsibility": "ALPINE",
+      "ImplementationLocation": [
+        "assemble.sh",
+        "trial/src/view.js",
+        "trial/src/renderforge.js"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "trial/ALPINE.html",
+        "trial/control/Supernova.glb",
+        "proof/preservation.log"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF.05.02",
+      "Section": "05",
+      "OriginalInstruction": "Preserve existing movement architecture and accepted production files",
+      "AssignedResponsibility": "ALPINE",
+      "ImplementationLocation": [
+        "trial/src/state.js",
+        "trial/src/kinematics.js",
+        "trial/src/athlete.js"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/preservation.log",
+        "BLACKBOX.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF.05.03",
+      "Section": "05",
+      "OriginalInstruction": "Test continuous reversal and third-person downhill camera",
+      "AssignedResponsibility": "ALPINE",
+      "ImplementationLocation": [
+        "trial/tools/browser.mjs",
+        "trial/tools/record.mjs"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "trial/proof/browser.json",
+        "trial/proof/inputs.json",
+        "trial/proof/Movement.mp4"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF.05.04",
+      "Section": "05",
+      "OriginalInstruction": "Benchmark rendering, frame pacing and resource counts",
+      "AssignedResponsibility": "BLACKBOX",
+      "ImplementationLocation": [
+        "trial/tools/bench.mjs",
+        "cadence.cjs"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "trial/proof/run-1280-901.json",
+        "proof/cadence.json",
+        "REPORT.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF.05.05",
+      "Section": "05",
+      "OriginalInstruction": "Qualify sustained 60 fps and physical mobile behavior",
+      "AssignedResponsibility": "BLACKBOX",
+      "ImplementationLocation": [
+        "cadence.cjs",
+        "trial/tools/bench.mjs"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "proof/sustained-context.txt",
+        "trial/proof/run-1280-901.json",
+        "REPORT.md"
+      ],
+      "OutstandingWork": "Repeat on stable power and a physical phone.",
+      "BlockerWhereApplicable": "Frame pacing varied and mobile checks used emulation."
+    },
+    {
+      "RequirementId": "MF.05.06",
+      "Section": "05",
+      "OriginalInstruction": "Promote only a visually qualified athlete to production",
+      "AssignedResponsibility": "ALPINE",
+      "ImplementationLocation": [
+        "registry.json"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "REPORT.md",
+        "BLACKBOX.json"
+      ],
+      "OutstandingWork": "Obtain independent review and operator acceptance before promotion.",
+      "BlockerWhereApplicable": "The combined study falls short of the turnaround at the helmet, hands and shoulders."
+    },
+    {
+      "RequirementId": "MF.06.01",
+      "Section": "06",
+      "OriginalInstruction": "No hosted demos, remote inference, subscriptions or paid calls for this order",
+      "AssignedResponsibility": "Local inference",
+      "ImplementationLocation": [
+        "reconstruct.py",
+        "sf3d.py"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "results/rear/metrics.json",
+        "results/front/metrics.json",
+        "README.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF.06.02",
+      "Section": "06",
+      "OriginalInstruction": "No procedural body substitution or new generated artwork",
+      "AssignedResponsibility": "Art and character",
+      "ImplementationLocation": [
+        "retarget.py",
+        "paired.py"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/fit.json",
+        "proof/repeat.log",
+        "results/paired/metrics.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF.06.03",
+      "Section": "06",
+      "OriginalInstruction": "Avoid unnecessary dependency duplication and uncontrolled memory pressure",
+      "AssignedResponsibility": "Local inference",
+      "ImplementationLocation": [
+        "setup.sh",
+        "run.sh",
+        "primary.sh",
+        "assemble.sh"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/versions.txt",
+        "proof/postflight.txt",
+        "results/rear/memory.log"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF.06.04",
+      "Section": "06",
+      "OriginalInstruction": "Deliver editable assets, playable specimen, reference comparison and hardware report",
+      "AssignedResponsibility": "ALPINE",
+      "ImplementationLocation": [
+        "build.cjs",
+        "assemble.sh",
+        "verify.py"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "Supernova.html",
+        "trial/ALPINE.html",
+        "trial/control/Supernova.blend",
+        "trial/control/Supernova.glb",
+        "REPORT.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF.06.05",
+      "Section": "06",
+      "OriginalInstruction": "Deliver BLACKBOX verification and reusable production instructions",
+      "AssignedResponsibility": "BLACKBOX",
+      "ImplementationLocation": [
+        "verify.py",
+        "ledger.py"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "README.md",
+        "BLACKBOX.json",
+        "registry.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    }
+  ],
+  "pinned": {
+    "../Reconstruction/bridge.py": "21bf38f7b8bf86fde4164d132dbe21baf9e8af896fdb2d9576a9c36f773d5988",
+    "../Reconstruction/crop.sh": "168a628af26e61ba501b1c4c82f649290c80d49aaf051892ecbbe651ba945cbe",
+    "../Reconstruction/proof/crops.sha256": "989568fa869bc7d4362296e89031d51fa04567bda9241b8f68fea7aa3f9a1fdb",
+    "../Reconstruction/qualify.py": "3a6be99264ecba30118ebf52b8b21b437900b32bd80b54532341ed7489104a4c",
+    "../Reconstruction/requirements.lock": "944745b69f6d77201335c57b8700351d2da856568f0b038a4addf43abfc920d5",
+    "../Reconstruction/server.py": "10acbbb6a3b812d719c7bfb59dc174cc9a0c7ad81592faeceac2334f92dd59b9",
+    "BLACKBOX.json": "a96d553700fe2c9f56f3b83f1556cf8309ed4fc0795bb296c6d99fad1f8b0300",
+    "README.md": "34de20876026d07467e1e60a4e5b38810a17b27fc12f2eb1c0aaad198063764a",
+    "REPORT.md": "077e19c8b6468954ac6e445d3fa53bab375414cada2cd74c83f1c84eb269055e",
+    "Supernova.html": "78c5fa44a8d10a28f001de4abd7d7d66924333ab1302c2dc8914f41187be0e43",
+    "acquire.sh": "eda566e58f3f6121ed0f29a3e37e294b5bf2e38965715f36821b5baf70ed7a73",
+    "adapt.py": "3e9b36ba17c47349c28702ad5fce750b42552f373b60af49fa39327749fdd98d",
+    "assemble.sh": "26de06488ea3c3e41936b82f1d590a7f1803e8189837e920443360ae98ea1917",
+    "build.cjs": "abdfffcdadf4d91fd5e3f5220515147e6e94fbc3f0b543b4dc7247dd75fda55c",
+    "cadence.cjs": "23fcfcecf682228b69ca7d8c27d2523546741b3a114cd8b059c9462b312b2847",
+    "cpu.in": "f5de9b660de075dea543a204068292414a9f9145a3d7aff20eb5edbcbfc6e86f",
+    "cpu.lock": "bc4b24d3b76f007ec571658ae8267078555f18008d22c13642d5c4836374a7d2",
+    "fallback.sha256": "4772bc44485f20c7678272934af92911adc48aca92534e56cfb0d64ca719c764",
+    "front.png": "e3e1ed5fa56a19a1244a61a551ba0f3b3304da505f534381003d1028cec88500",
+    "import_candidate.py": "63e03195944ef320b506f2416a4fd215a8ca3dca2c6fade64944406b87485f19",
+    "inspect_rig.py": "a65c0898cf85a325c42eb51e29e518ba6d768dec0cea21533863a3e36310c36c",
+    "inspector.py": "e506b903ade33728513500d8008a5c0d5618565c307319fd77a57d08de7d666b",
+    "ledger.py": "f69b9a7ce46969753be1a81b38f531230c21c5c79c8a288b032d23d1264cfd3f",
+    "licenses/BlenderMCP-LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+    "licenses/BlenderMCP-MIT": "8fc319ada2612830085e07327c5531d78b8a188cf6abfef6a7a7279d491d9f9e",
+    "licenses/SF3D-LICENSE.md": "a0f992849ce25def8e531884edd7adf3c00cb8d2d4c59e49f0cb02597c29066e",
+    "licenses/SF3D-NOTICE.md": "fda8676b61b564bcd05beec4a2601f47d0e44a28fd6c8881cdb03bbe9182a828",
+    "licenses/TripoSR-LICENSE": "ade0a66629bdd7e01e46b3296b3851cff0fd27989bca53da470ad6e96ed620fb",
+    "mlx.in": "fd78144581b5bb8e53453dbb544e35053cb1703a87ed5d882540761e7bb76f54",
+    "mlx.lock": "9ed0a7c35c38fd34945ec53a55793c87b03cec20c51260ad1c73d89f6bf877d1",
+    "package.py": "ed1d64d8f8780d9ac94aa57a8acb656e6334ddb27bff9662c63cf6a5dbc9deb4",
+    "paired.py": "0877f428f433487737d4ccef4e7bb58886d1d11fd0afdd0a918b3c734e90c1bf",
+    "pose.cjs": "2e7674a585577620d25440ab5fc208f5281df7536d543e160c9b6f3211d3cc91",
+    "postflight.sh": "b314008c43211e813c8c675651a21b1e2bc92225f61aa97a00f447ddb700b7d0",
+    "primary.sh": "aeff35708f7795246ccf0d2e5b0f2b04768261312d91e4761db1b22cb6aa3330",
+    "proof/access.txt": "1c1fd95bebd56da520d36a25ecfd92f5a07fd03a6198b7f02d8b05175929e115",
+    "proof/attempt.log": "32e1c24c414fb6139bf607497a22ce3d1e3f825597b3c7db36781c748b3860cc",
+    "proof/browser.json": "30269594d312434e7092713541ee8918189286f2e3225ab0d392b5bd868872fd",
+    "proof/cadence.json": "6d67e67a9d2ebdd70b212b89393f0d668d24a047984da892f4854af37e87ec8a",
+    "proof/cadence.log": "e3ba6c930be06edc0b8ccf1cf18e3942e661449fb907c112dfe07b6b88306ddc",
+    "proof/clone.log": "eb5a88dcdc168487c75e85bb3685172e4bad9ca8d07b2b504cacb1c782432edc",
+    "proof/codex.log": "2e5629a550b49d90949c9cad65b2c21346c32f4927eb6e736442152424c48c93",
+    "proof/commit.txt": "198572d8dd4c050c3541210ffdd175bc687caf36cae94ed3ad05b6c1069319e2",
+    "proof/cpu-install.log": "0be66dc2018b483a27d815febcd7e2cd7c11e442c7b1a3e0644abbd1d7613e7c",
+    "proof/download-verified.txt": "5b8bf580e283551f42712f7bbc06dedf8953c42d636b2de90e5466368a7d8ab5",
+    "proof/download.log": "b95712f26e4b9bf7bfa2be27b1172e587216bc6a7349da869e373d5fec99a773",
+    "proof/fallback.log": "07f9f2f05d46da8930695d876ef81d45d9d04b78948d35cf158e86183f89f3a9",
+    "proof/first/log": "ff252f716ea001bac7c6d7fe07ed4e5f79dfa679f0afff780daa23d77010c770",
+    "proof/first/memory.log": "7c1273804935726697cb79d3caf2ae6ec2e8f7854f81ba751388ac77352c96e7",
+    "proof/first/metrics.json": "05404188e730c2355b1a5da76aa1a2590df224ea351b288a49e065c122a3632d",
+    "proof/fit.json": "b29df3b784c793de15f6f6b2085a47da2daf8e6f1feb68d1aaf78a9328e9a8a4",
+    "proof/initial-z-up/Supernova.blend": "4fabf8ff024c09d3be391c7b6cac189228fd87ad0821ee83cab11802330f4af4",
+    "proof/initial-z-up/Supernova.glb": "ae711e8e45b581aea2a1b622bf91a2eabb017df1ec5396593e518461de23cf91",
+    "proof/initial-z-up/blender.log": "6832fd5b82a7cbcdff237f8183288ba937f4b7a19586dd28b24f101c12e4b8be",
+    "proof/initial-z-up/import.json": "41e57eada525888b65d69549f4d180a45cf158c3cd24e2dc87be625dcadc9c0f",
+    "proof/initial-z-up/log": "22d5bf8614caeba46005f779973acbb229d22241949736cf224b55aead64dbcc",
+    "proof/initial-z-up/memory.log": "6c7ed9e38c1a1b9de4d213634516766a681788123af286641abb3262b7e575fe",
+    "proof/initial-z-up/metrics.json": "bc7a791c1d3452cbe9bc46c1b8b882f815edcc15436a7fb7270d40d828fbdce1",
+    "proof/initial-z-up/planes.npy": "6c65b753a07c255be9df466878b606fae659291351eade50a6b6efa4ce5e4aa7",
+    "proof/initial-z-up/raw.glb": "2218cbff6320c3a698672c98ae988559ae52f3a7dd199279adc7a46b5a63baa2",
+    "proof/inspection.json": "f037e1e3d114db33d99e2c21d559b8386bc0cb75c903fac9f0eb849396f4c33d",
+    "proof/inspection.log": "f22aece89ae5e35b92a601732e9c48309984be0253ac1277306a624a8732f1ec",
+    "proof/install.log": "91405b3c3bfa30c11a8f1febb5f7073611aa387b36acd67766164fdac21fadf5",
+    "proof/mcp-first.log": "6566680fa2cba152172267e5aaa1ab9ed89e1350fe4235c31c0d835a7abdb51e",
+    "proof/mcp-front.json": "6d96e2f4805203075532b48b8f70834ba36896f3e6224d13d68ffd224ffb2fb4",
+    "proof/mcp-paired.json": "65f06e631e3d430c377879edd79ca3405e7578b4a587d01e313d58537482ff0c",
+    "proof/mcp-rear.json": "d8063924c165b36328fe43a8ab06c54be68f62c26801db72d227a046b7fd4ef9",
+    "proof/mcp-retest.log": "dfb58299893b4add9543b8b6a35f6a6027fdfae60c32d19cb998f9301f04020c",
+    "proof/mcp-rigged.json": "689aa733ea4de9be8862e4c45e60ff69af64aed28bb03679f11c2e47442a250a",
+    "proof/paired-first/Supernova.blend": "d2e545d6d082043b65a78809317bab95b9279938b11c4a74866da31d14d760b0",
+    "proof/paired-first/Supernova.glb": "8b07bac3f6f0e5e38e0db807a12c76b348f1562cec4a3ded6ba25fad5b360b95",
+    "proof/paired-first/blender.log": "14f3e4e682c9fd1ea72ebd1387ec0f901b84b7db9571c32f11f7fceb4cd729d0",
+    "proof/paired-first/import.json": "944cc020646bcd645ffbda6f94b08805d9909038698a53382f00610a1ccd6d07",
+    "proof/paired-first/metrics.json": "cadb2f88d95196323ad1ed37c0515ebba06ea16173a4958178f9f2270b38e969",
+    "proof/postflight.txt": "5807213c8531eee1ac158aefd8f367cecfecdb4320785716678fcba69febf2f9",
+    "proof/preflight.txt": "88190b0775b9c6550efec71e12bd90a6b3578151aeafe9ac084403bcf3eb4bd7",
+    "proof/preservation.log": "3eedf1c6f7418328a1199835164a52cd6351ce40bb83bfda771fdf6e5165a118",
+    "proof/repeat.log": "7761f55506caba4c509604d41d80e7d6a0d7c26ce41ec4594c8e0cba4b66df6d",
+    "proof/retry.log": "cde0782c57c4b78c523842ed4ed0462979602db1432dc3a6e64a8e48574d3bbb",
+    "proof/rig-01.log": "fb4ceafae62e7792699b9e72c3e22ee7198bbaad77b0e09789658949beccefda",
+    "proof/rig-01.py": "61cea82e79a5dc6d92cfe3d6438a0452a3a4190688cc10ed258b79a5f21672c3",
+    "proof/rig.log": "7eb5687b774180810059b781b4f88c73fbaa0387248d5f13c57fb72ea5251b2d",
+    "proof/sustained-context.txt": "a40b0a6cdfb9db2bd40a01278026a54c513079a57522843510cb941500fe50eb",
+    "proof/versions.txt": "ce8e13f5d5dbb40bb0918a8b5230b43c380fa072e0cd75ff6b368bfe1a881850",
+    "proof/weights.log": "aaa0f07ad00668c7048ec1ecbe6e3e8803df6306208562a444398e338198ef62",
+    "rear.png": "4aabc402a058d1e45c8ad038eb7878dfc77dac9492e6a9f2e6379926c8c73f4c",
+    "reconstruct.py": "d29ba884d9998f7971483c2792532cd7a8c3ed3793f89770cfe04c979aaf2723",
+    "registry.json": "3ec2eadd1c6a37a42b65070985236b6338d7c25ab67e0a412d51d5a92b046745",
+    "results/front/Supernova.blend": "483907df4a490598c72d94a26eef5fd194301a788b1a6465e2dc9c2aa2b746a0",
+    "results/front/Supernova.glb": "fe5465ad29c71e095fffaeaa5063cc8d895541d36cbca4aee08ede456bcd4cce",
+    "results/front/blender.log": "1be145f821eff7489e7e2e545a707c3a0563b96adaab6dcb6049eb3b799bdd7e",
+    "results/front/import.json": "f984d7451d2bd76ad77df7cbd2fd4767825196e841f397177d9b33c4d2fcd3dd",
+    "results/front/log": "21dd69b40a1e3d5602d8e44b148ef35928f5d3a6da648d7d4ee0fc0d80e6eaed",
+    "results/front/memory.log": "debd112fb1fc31c7d4905d2087b30d587054577dbb46fbf5f5a78908038331d3",
+    "results/front/metrics.json": "59985d3fc8f0695af0aeacb79e337d807463c093831f5c940c1eabee4fe4dcc8",
+    "results/front/planes.npy": "fd117527f1e7d407beded1e446844d5cded870ce4c2ae8cf6ecf50f9c327c275",
+    "results/front/raw.glb": "b8784e54ba6812b9522b43bbea4ddeecbcc23a696c16149fcb0207c0a6bc28cb",
+    "results/paired/Supernova.blend": "f792a7b050a849687ad633a75e794418b345eb1192dfa02f64d5d1343ba14d50",
+    "results/paired/Supernova.glb": "fee411eda91498c288dc41e4331286f1a0201c6a8b6cd91abec73225360a4d9b",
+    "results/paired/blender.log": "cecd1acea18ada6e994e34a1f95a7d85a8897a329541fea4fb1a77c9ce9a44bf",
+    "results/paired/import.json": "26d7a54103cb6cde7baa192396eb29e65113696c87b011edcbea0631f9df7d6a",
+    "results/paired/metrics.json": "5978945d037c870c4a721dc54158e29520faf9f944e80775062aa90260bc0063",
+    "results/rear/Supernova.blend": "216db837f75140a0c7a25e3fdf896882e36a4cd848c635046552e8ca5b1d4d07",
+    "results/rear/Supernova.glb": "fe0d0c14b68b12e520e672be63df9f1a2f74e183b8bf6d3e18524c176b804d1b",
+    "results/rear/blender.log": "f50e29bb3c97dc1c138795ed9c72e81804698e0617b2eca908daf542a4d860e9",
+    "results/rear/import.json": "6a658cd0b584a0379eabba88f7f4bd6dbe1d8eb9f304893cf7bce80db4911684",
+    "results/rear/log": "688ad4958f115bbfa75a5494169285d79cc3c6f20a86b9a1efe3a00e55439d7f",
+    "results/rear/memory.log": "15067c730f43754565ece5072731798624d461bec5770803e3415eaf68fe0adb",
+    "results/rear/metrics.json": "7ee56f38f92bd6c15694fd7bee0f8fccbebecd1b0d920dafeab51562326f8efa",
+    "results/rear/planes.npy": "6c65b753a07c255be9df466878b606fae659291351eade50a6b6efa4ce5e4aa7",
+    "results/rear/raw.glb": "2218cbff6320c3a698672c98ae988559ae52f3a7dd199279adc7a46b5a63baa2",
+    "retarget.py": "d9b746f78ba9bb7c91b21dd03be072903a6c73d534a356c9a6332465d8a64063",
+    "run.sh": "17af4587606b013e8b6130b7c1137facbf637dc8eb03a5060df0d458a6c1c7eb",
+    "setup.sh": "0b6ba8755893d9b98430eead3398da335388df1ea357eaf20f936fdeb8de96c5",
+    "sf3d.py": "0783ef6cf3e4129ab2637fdee87f5b95dd579579ca6a4e1b38c353f446de1f70",
+    "skinfix.py": "53e26a78fc29f0acfa5d00d20a7469a81f10676a7da863b586ffe80ed819339f",
+    "stage_sf3d.py": "08ca55152ae0be043b8c7efcc1bd8cf0615bf6a5b669867cc8738b202d863d0a",
+    "study.sh": "fa137f984cba0daa4cd56deaef8f877bb1a64c6e8ee799d044acfe97b700b22f",
+    "test.cjs": "d7ff5e5efd34b8ee31dd66513523063a228c32af68807b154142e4bd2dd5d8ee",
+    "test_mcp.py": "16ce0d8ee7668cc266bccc92bd645150ccfd139cc7bff191b9795180151d9173",
+    "trial/ALPINE.html": "8f7f42da5575b5557f21188feab3c56ef259bf6fd2d1d4b44017a96ce63346a8",
+    "trial/THREE-LICENSE.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+    "trial/control/Supernova.blend": "e3778683fa810171445010df6ef22b084964fbd2d4a6d45cf2f99f4eb19245b5",
+    "trial/control/Supernova.glb": "b025522904aefae0962fb9bfc208d868eeb561b0d847493023352a4f2b9a274f",
+    "trial/package-lock.json": "b504ed327cd14b9d640d0a3492b3f6d9cba064f4a7e2bf060900bf7567ef5fcf",
+    "trial/package.json": "0083eff27e95039a5074df11d300fa71fb8aa3998c49a5ccbaf563590cf3fdc7",
+    "trial/proof/Movement.mp4": "fac678abb4f0530803b0f9154aab0bc7551770c197e7ccc28b57f964523d8ff7",
+    "trial/proof/browser.json": "c7a1b60847368b630603dd2c015a0d08ff72f9be17a540ada96efb90e4945903",
+    "trial/proof/inputs.json": "63997023f165ce901597e622f61728288dc2e1461aa7787969c3eb28252c9343",
+    "trial/proof/performance.log": "6c53fdad0198dbfb73df78cb9da0c8589e7b5f85365597ad9b2e7e201a58e39c",
+    "trial/proof/rebuild.log": "0b9ed50d865bc07c63afa883b4825dd8b6f0246c02e0b11c6bf14d228d4c01af",
+    "trial/proof/record.log": "49ad42324afe611c4dd6bffdbc1675f0b6b86793243ed5bbc6ec835b97f71881",
+    "trial/proof/regression.log": "0a85764ba61837b9a5c8a03eef61278f8ebd40a0d0ef0113a6fd2c57c134145c",
+    "trial/proof/run-1280-901.json": "0aa6087b4a5bbf68ad0efef61c9076f65d6a971cc2114efc4a52af7ec211b71e",
+    "trial/proof/skin.json": "716d0e19a93901f5fa2b64070dd835bf130fdab41a59ec2a223555f963f40117",
+    "trial/proof/video.json": "e27a8a766c3c63ad4b5e1a216065a0c476cc2e3bf7b80ab7c351c7fe2ff04203",
+    "trial/references/supernova.jpg": "a1e418f46c15aa8647dbc908182ee37d36ec0bc17a4af78fc63b6e594ccdb421",
+    "trial/src/athlete.js": "b27097d83b58f5887eca57903eb485570e8da0fa53666638be7822cd9a7794fb",
+    "trial/src/audio.js": "15eeb3df48a165f511ed0ffcb6ab83b2aa0bd6f9124530f2a0b6fd5afe9f8cb8",
+    "trial/src/index.html": "ebcf9db4adf51e0d0cfdaa4b685aa9e915fcb24f6bd067302f8afcf8f1d15d56",
+    "trial/src/kinematics.js": "5e16d2de11930ab22c364c32c541bf71d15516598bc30f03c203b91c013053ed",
+    "trial/src/main.js": "9452f581842affe99346f6b958c999575a92f4284b2745167f4320e46903ccab",
+    "trial/src/renderforge.js": "5ef5b1a1c139432bd2b1e81f5d75588861d6a907c4bf827fd5ff2e3f86d0edb9",
+    "trial/src/state.js": "6f54201c7ba8569ce245dce85b0b3a180acc7c4e910078a155e094fd3fe7ae35",
+    "trial/src/view.js": "f17497abb246530cea446640c0fb722bcd142a724965610ccb18978765454d80",
+    "trial/tools/bench.mjs": "9e237c57b02fa20628e009a37c0535155a4e02c80587ceaf0107595bff9151bb",
+    "trial/tools/browser.mjs": "8525471361759ac4be0928fca7854a59579cca6de0e9bb04351706186ef18656",
+    "trial/tools/build.mjs": "154c5d5e2c8f4ee188404610b24940be356464356c7ecccadf0697a410768d89",
+    "trial/tools/record.mjs": "20ed00f3dfb5377ef621dcb225e50a756f2e3808c3eb5963eb49535a9be506f3",
+    "trial/tools/skin.mjs": "dc88fe9e27a47f2ad1e3ba49da884dfb5b4fd5d31f4b5b22bb9bb78693ff9fad",
+    "verify.py": "63a8ab455888acc4a6403e2f906e4cfd2ec55a39b28273633c1eaa237d2cd4f4",
+    "view.js": "f2b14c54ec333fb1d67a38cf89da5d710db23f3afd4be6ef225fdcc8d0473c88",
+    "viewer.html": "33371add62a8f3515d408aab8217380b72abb938893beac2d421e55892c077f5"
+  }
+}

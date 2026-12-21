@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "ALPINE-AVALANCHE-CROWN-001",
+  "revision": "1.5.0",
+  "issuing_authority": "John P. Barros III · direct operator work order",
+  "assigned_engine": "MotionForge",
+  "objective": "Build Avalanche Crown, two expert spectator riders and a cinematic post-finish carve.",
+  "authorized_scope": [
+    "Baseline, preservation, offline desktop and replay compatibility",
+    "Six distinct course lengths, seven sectors, map and profile",
+    "Glacial routes, surfaces, forest, cliff, audio and landing",
+    "MotionForge finish timing, controls, camera, powder and results",
+    "Two expert competitors, independently timed rivals and ghosts",
+    "Both riders, modes, paces and regression evidence",
+    "Playback, full descent, drop and slow-motion comparisons",
+    "Sustained benchmark and resource limits",
+    "Registry, BLACKBOX and review boundaries"
+  ],
+  "required_inputs": [
+    "MF-ALP-023",
+    "Approved Supernova riders and visual system"
+  ],
+  "source_authority": [
+    "04_Engines/CapabilityForge/Avalanche-Crown/brief.md",
+    "04_Engines/CapabilityForge/Avalanche-Crown/proof/inspiration/"
+  ],
+  "dependencies": [
+    "RenderForge",
+    "ReplayForge",
+    "MotionForge",
+    "GameAudioForge"
+  ],
+  "implementation_stages": [
+    "Preserve 1.4.0",
+    "Course and presentation controllers",
+    "Verify mobile release",
+    "Record qualification and operator review"
+  ],
+  "resource_constraints": [
+    "Reuse local dependencies and existing assets. No cloud inference or Tripo spend. 8 GB target."
+  ],
+  "acceptance_criteria": [
+    "Unique course lengths. Crown at least 1.6 times previous and revised longest alternative.",
+    "Control during flight, safe landing and post-crossing result lock.",
+    "Visual review by operator remains required."
+  ],
+  "deliverables": [
+    "Offline app, Netlify game, videos, measurements and engine documentation"
+  ],
+  "verification_procedures": [
+    "04_Engines/CapabilityForge/Avalanche-Crown/README.md"
+  ],
+  "scope_approval": "Direct conversation · ALPINE-AVALANCHE-CROWN-001",
+  "release_authorization": "Direct subsequent instruction to publish on Netlify and deliver to the desktop",
+  "state": "verification_pending",
+  "history": [
+    {
+      "timestamp": "2026-12-21T03:21:13.313759+00:00",
+      "from": "draft",
+      "to": "authorized",
+      "reason": "Recorded from direct operator work order and subsequent Netlify amendment. Timestamps indicate retrospective ledger entry.",
+      "evidence": [
+        {
+          "path": "04_Engines/CapabilityForge/Avalanche-Crown/brief.md",
+          "sha256": "c4f58f8c9e22fbdad01791e6805f4c5cf1669f92e49a4fa6bf6db3310b79a95c"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-21T03:21:13.314147+00:00",
+      "from": "authorized",
+      "to": "in_progress",
+      "reason": "Separate revision from the five-trail release.",
+      "evidence": [
+        {
+          "path": "04_Engines/CapabilityForge/Avalanche-Crown/lab/src/crown.js",
+          "sha256": "b33eb3d9b3b095fbe72f3c658a52436d63aff03048219b62e10f7299944dc588"
+        },
+        {
+          "path": "04_Engines/MotionForge/FinishForge/finish.mjs",
+          "sha256": "a00c8183526a531364020eeb2d7dde81cf65a9c5a98aea94ddbc7293b2de988d"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-21T03:21:13.314492+00:00",
+      "from": "in_progress",
+      "to": "verification_pending",
+      "reason": "Live and packaged checks available. Technical and artistic review are separate.",
+      "evidence": [
+        {
+          "path": "04_Engines/CapabilityForge/Avalanche-Crown/proof/deploy.json",
+          "sha256": "b518b18d5706b25455ae9f699f5c1dc64c57d95766428eee730c044cb050fbc4"
+        },
+        {
+          "path": "04_Engines/CapabilityForge/Avalanche-Crown/proof/live-smoke.json",
+          "sha256": "2b8644a43053d23357999a3a747d5024bc71c0daf7c85d2792f931273fef2294"
+        },
+        {
+          "path": "04_Engines/CapabilityForge/Avalanche-Crown/proof/app-smoke.json",
+          "sha256": "24efee3751f84c1a65768c31450ef1fb424fd3ddd4abdedaba92320b2340db05"
+        }
+      ]
+    }
+  ]
+}

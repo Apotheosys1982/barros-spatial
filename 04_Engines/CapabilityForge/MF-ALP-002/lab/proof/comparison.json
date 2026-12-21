@@ -1,0 +1,876 @@
+{
+  "samples": {
+    "glide": {
+      "schema": 1,
+      "run": 1,
+      "mode": "free",
+      "surface": "Groomed",
+      "ticks": 105,
+      "seq": 2,
+      "s": 3.0529097121234603,
+      "x": 0,
+      "v": 6.412786293775324,
+      "heading": 0,
+      "edge": 0,
+      "yaw": 0,
+      "camera": 0,
+      "compress": 0.05999995010827684,
+      "height": 0,
+      "vy": 0,
+      "load": 0,
+      "impact": 0,
+      "cool": 0,
+      "brake": 0,
+      "requested": 0,
+      "gate": 0,
+      "score": 0,
+      "complete": false,
+      "fromJump": false,
+      "boundary": false,
+      "segment": "practice"
+    },
+    "left": {
+      "schema": 1,
+      "run": 1,
+      "mode": "free",
+      "surface": "Groomed",
+      "ticks": 385,
+      "seq": 2,
+      "s": 25.94924574822128,
+      "x": -7.086930340480174,
+      "v": 12.491284172834852,
+      "heading": -0.5342821258174656,
+      "edge": -0.9998668914617025,
+      "yaw": -0.5603944779868715,
+      "camera": -0.16176869496011392,
+      "compress": 0.5198448736639494,
+      "height": 0,
+      "vy": 0,
+      "load": 0,
+      "impact": 0,
+      "cool": 0,
+      "brake": 0,
+      "requested": -1,
+      "gate": 0,
+      "score": 0,
+      "complete": false,
+      "fromJump": false,
+      "boundary": false,
+      "segment": "practice"
+    },
+    "air": {
+      "schema": 1,
+      "run": 1,
+      "mode": "free",
+      "surface": "Groomed",
+      "ticks": 580,
+      "seq": 3,
+      "s": 46.14003907639142,
+      "x": -13.729026245536417,
+      "v": 13.877949129392546,
+      "heading": -0.10985763836428744,
+      "edge": -0.006162307253656826,
+      "yaw": -0.11022472211934284,
+      "camera": -0.044248792517307046,
+      "compress": 0.6504346952502181,
+      "height": 0.9800000000000011,
+      "vy": 0.2400000000000037,
+      "load": 0,
+      "impact": 0,
+      "cool": 0,
+      "brake": 0,
+      "requested": 0,
+      "gate": 0,
+      "score": 0,
+      "complete": false,
+      "fromJump": false,
+      "boundary": false,
+      "segment": "practice"
+    },
+    "land": {
+      "schema": 1,
+      "run": 1,
+      "mode": "free",
+      "surface": "Groomed",
+      "ticks": 642,
+      "seq": 4,
+      "s": 53.27472293070349,
+      "x": -14.479784138552601,
+      "v": 13.983576924947112,
+      "heading": -0.048857043131924606,
+      "edge": 0.19037072449748677,
+      "yaw": -0.08024942942342707,
+      "camera": -0.03358817855011606,
+      "compress": 0.7888318466568374,
+      "height": 0,
+      "vy": 0,
+      "load": 0,
+      "impact": 0.7866666666666671,
+      "cool": 0.27333333333333315,
+      "brake": 0,
+      "requested": 0.2839285714285716,
+      "gate": 0,
+      "score": 0,
+      "complete": false,
+      "fromJump": false,
+      "boundary": false,
+      "segment": "practice"
+    },
+    "right": {
+      "schema": 1,
+      "run": 1,
+      "mode": "free",
+      "surface": "Groomed",
+      "ticks": 875,
+      "seq": 4,
+      "s": 79.3086337321754,
+      "x": -5.277783440940209,
+      "v": 14.37182483829705,
+      "heading": 0.5362774112434244,
+      "edge": 0.9999431845174489,
+      "yaw": 0.5633737212419293,
+      "camera": 0.16444179029018322,
+      "compress": 0.5199335195601438,
+      "height": 0,
+      "vy": 0,
+      "load": 0,
+      "impact": 0,
+      "cool": 0,
+      "brake": 0,
+      "requested": 1,
+      "gate": 0,
+      "score": 0,
+      "complete": false,
+      "fromJump": false,
+      "boundary": false,
+      "segment": "practice"
+    },
+    "tuck": {
+      "schema": 1,
+      "run": 1,
+      "mode": "free",
+      "surface": "Groomed",
+      "ticks": 1195,
+      "seq": 4,
+      "s": 118.20171016845981,
+      "x": 2.2774303606313495,
+      "v": 17.697301635886753,
+      "heading": 0.00014613603933316254,
+      "edge": 4.836030526805867e-8,
+      "yaw": 0.00022266872231474564,
+      "camera": 0.0010074613915551037,
+      "compress": 0.9999573254015375,
+      "height": 0,
+      "vy": 0,
+      "load": 0,
+      "impact": 0,
+      "cool": 0,
+      "brake": 0,
+      "requested": 0,
+      "gate": 0,
+      "score": 0,
+      "complete": false,
+      "fromJump": false,
+      "boundary": false,
+      "segment": "practice"
+    },
+    "brake": {
+      "schema": 1,
+      "run": 1,
+      "mode": "free",
+      "surface": "Groomed",
+      "ticks": 1400,
+      "seq": 4,
+      "s": 145.0981746815552,
+      "x": 2.277949850915135,
+      "v": 7.610149034200881,
+      "heading": 2.8525486072283226e-8,
+      "edge": 1.8420085191456707e-15,
+      "yaw": 0.41970586975456325,
+      "camera": 0.000001718930162233709,
+      "compress": 0.060000007350174495,
+      "height": 0,
+      "vy": 0,
+      "load": 0,
+      "impact": 0,
+      "cool": 0,
+      "brake": 0.9997387414426981,
+      "requested": 0,
+      "gate": 0,
+      "score": 0,
+      "complete": false,
+      "fromJump": false,
+      "boundary": false,
+      "segment": "practice"
+    }
+  },
+  "renders": {
+    "A-glide": {
+      "bones": 24,
+      "triangles": 78452,
+      "phase": 2,
+      "heading": 0,
+      "bounds": [
+        -0.04770659530019449,
+        -0.7241914290382268,
+        0.09467471233510794,
+        0.2736964478233758
+      ],
+      "history": 0,
+      "particles": 0,
+      "shadow": true,
+      "calls": 38,
+      "textures": 5,
+      "geometry": 22
+    },
+    "A-left": {
+      "bones": 24,
+      "triangles": 78452,
+      "phase": 0,
+      "heading": -0.16176869496011392,
+      "bounds": [
+        -0.20134482646104887,
+        -0.6797786052478783,
+        0.09529136146830368,
+        0.21705897453363188
+      ],
+      "history": 0,
+      "particles": 0,
+      "shadow": true,
+      "calls": 38,
+      "textures": 5,
+      "geometry": 22
+    },
+    "A-air": {
+      "bones": 24,
+      "triangles": 78452,
+      "phase": 2,
+      "heading": -0.044248792517307046,
+      "bounds": [
+        -0.06545304189555087,
+        -0.5354493781252391,
+        0.10712033697245289,
+        0.36773625202998167
+      ],
+      "history": 0,
+      "particles": 0,
+      "shadow": false,
+      "calls": 37,
+      "textures": 5,
+      "geometry": 22
+    },
+    "A-land": {
+      "bones": 24,
+      "triangles": 78452,
+      "phase": 2,
+      "heading": -0.03358817855011606,
+      "bounds": [
+        -0.043580565359759876,
+        -0.71889853567845,
+        0.10668084532047681,
+        0.17177914832301674
+      ],
+      "history": 0,
+      "particles": 0,
+      "shadow": true,
+      "calls": 38,
+      "textures": 5,
+      "geometry": 22
+    },
+    "A-right": {
+      "bones": 24,
+      "triangles": 78452,
+      "phase": 4,
+      "heading": 0.16444179029018322,
+      "bounds": [
+        -0.09535845273024689,
+        -0.6797489576343527,
+        0.1828029513161928,
+        0.17161813630040482
+      ],
+      "history": 0,
+      "particles": 0,
+      "shadow": true,
+      "calls": 38,
+      "textures": 5,
+      "geometry": 22
+    },
+    "A-tuck": {
+      "bones": 24,
+      "triangles": 78452,
+      "phase": 2,
+      "heading": 0.0010074613915551037,
+      "bounds": [
+        -0.05916600817762295,
+        -0.7241913521710223,
+        0.0920587643948379,
+        0.14671054387094212
+      ],
+      "history": 0,
+      "particles": 0,
+      "shadow": true,
+      "calls": 38,
+      "textures": 5,
+      "geometry": 22
+    },
+    "A-brake": {
+      "bones": 24,
+      "triangles": 78452,
+      "phase": 4,
+      "heading": 0.000001718930162233709,
+      "bounds": [
+        -0.09957488636953243,
+        -0.7032435322430157,
+        0.07367835673082924,
+        0.2713094959963185
+      ],
+      "history": 0,
+      "particles": 0,
+      "shadow": true,
+      "calls": 38,
+      "textures": 5,
+      "geometry": 22
+    },
+    "A-warm": {
+      "bones": 24,
+      "triangles": 78452,
+      "phase": 2,
+      "heading": 0,
+      "bounds": [
+        -0.04770659530019449,
+        -0.7241914290382268,
+        0.09467471233510794,
+        0.2736964478233758
+      ],
+      "history": 0,
+      "particles": 0,
+      "shadow": true,
+      "calls": 38,
+      "textures": 5,
+      "geometry": 22
+    },
+    "B-glide": {
+      "bones": 24,
+      "triangles": 28596,
+      "phase": 2,
+      "heading": 0,
+      "bounds": [
+        -0.04770659530019449,
+        -0.7241914290382268,
+        0.09467471233510794,
+        0.2736964478233758
+      ],
+      "history": 0,
+      "particles": 0,
+      "shadow": true,
+      "calls": 32,
+      "textures": 6,
+      "geometry": 19
+    },
+    "B-left": {
+      "bones": 24,
+      "triangles": 28596,
+      "phase": 0,
+      "heading": -0.16176869496011392,
+      "bounds": [
+        -0.20134482646104887,
+        -0.6797786052478783,
+        0.09529136146830368,
+        0.21705897453363188
+      ],
+      "history": 0,
+      "particles": 0,
+      "shadow": true,
+      "calls": 32,
+      "textures": 6,
+      "geometry": 19
+    },
+    "B-air": {
+      "bones": 24,
+      "triangles": 28596,
+      "phase": 2,
+      "heading": -0.044248792517307046,
+      "bounds": [
+        -0.06545304189555087,
+        -0.5354493781252391,
+        0.10712033697245289,
+        0.36773625202998167
+      ],
+      "history": 0,
+      "particles": 0,
+      "shadow": false,
+      "calls": 31,
+      "textures": 6,
+      "geometry": 19
+    },
+    "B-land": {
+      "bones": 24,
+      "triangles": 28596,
+      "phase": 2,
+      "heading": -0.03358817855011606,
+      "bounds": [
+        -0.043580565359759876,
+        -0.71889853567845,
+        0.10668084532047681,
+        0.17177914832301674
+      ],
+      "history": 0,
+      "particles": 0,
+      "shadow": true,
+      "calls": 32,
+      "textures": 6,
+      "geometry": 19
+    },
+    "B-right": {
+      "bones": 24,
+      "triangles": 28596,
+      "phase": 4,
+      "heading": 0.16444179029018322,
+      "bounds": [
+        -0.09535845273024689,
+        -0.6797489576343527,
+        0.1828029513161928,
+        0.17161813630040482
+      ],
+      "history": 0,
+      "particles": 0,
+      "shadow": true,
+      "calls": 32,
+      "textures": 6,
+      "geometry": 19
+    },
+    "B-tuck": {
+      "bones": 24,
+      "triangles": 28596,
+      "phase": 2,
+      "heading": 0.0010074613915551037,
+      "bounds": [
+        -0.05916600817762295,
+        -0.7241913521710223,
+        0.0920587643948379,
+        0.14671054387094212
+      ],
+      "history": 0,
+      "particles": 0,
+      "shadow": true,
+      "calls": 32,
+      "textures": 6,
+      "geometry": 19
+    },
+    "B-brake": {
+      "bones": 24,
+      "triangles": 28596,
+      "phase": 4,
+      "heading": 0.000001718930162233709,
+      "bounds": [
+        -0.09957488636953243,
+        -0.7032435322430157,
+        0.07367835673082924,
+        0.2713094959963185
+      ],
+      "history": 0,
+      "particles": 0,
+      "shadow": true,
+      "calls": 32,
+      "textures": 6,
+      "geometry": 19
+    },
+    "B-warm": {
+      "bones": 24,
+      "triangles": 28596,
+      "phase": 2,
+      "heading": 0,
+      "bounds": [
+        -0.04770659530019449,
+        -0.7241914290382268,
+        0.09467471233510794,
+        0.2736964478233758
+      ],
+      "history": 0,
+      "particles": 0,
+      "shadow": true,
+      "calls": 32,
+      "textures": 6,
+      "geometry": 19
+    },
+    "C-glide": {
+      "bones": 24,
+      "triangles": 34312,
+      "phase": 2,
+      "heading": 0,
+      "bounds": [
+        -0.04770659530019449,
+        -0.7241914290382268,
+        0.09467471233510794,
+        0.2736964478233758
+      ],
+      "history": 0,
+      "particles": 0,
+      "shadow": true,
+      "calls": 32,
+      "textures": 8,
+      "geometry": 19
+    },
+    "C-left": {
+      "bones": 24,
+      "triangles": 34312,
+      "phase": 0,
+      "heading": -0.16176869496011392,
+      "bounds": [
+        -0.20134482646104887,
+        -0.6797786052478783,
+        0.09529136146830368,
+        0.21705897453363188
+      ],
+      "history": 0,
+      "particles": 0,
+      "shadow": true,
+      "calls": 32,
+      "textures": 8,
+      "geometry": 19
+    },
+    "C-air": {
+      "bones": 24,
+      "triangles": 34312,
+      "phase": 2,
+      "heading": -0.044248792517307046,
+      "bounds": [
+        -0.06545304189555087,
+        -0.5354493781252391,
+        0.10712033697245289,
+        0.36773625202998167
+      ],
+      "history": 0,
+      "particles": 0,
+      "shadow": false,
+      "calls": 31,
+      "textures": 8,
+      "geometry": 19
+    },
+    "C-land": {
+      "bones": 24,
+      "triangles": 34312,
+      "phase": 2,
+      "heading": -0.03358817855011606,
+      "bounds": [
+        -0.043580565359759876,
+        -0.71889853567845,
+        0.10668084532047681,
+        0.17177914832301674
+      ],
+      "history": 0,
+      "particles": 0,
+      "shadow": true,
+      "calls": 32,
+      "textures": 8,
+      "geometry": 19
+    },
+    "C-right": {
+      "bones": 24,
+      "triangles": 34312,
+      "phase": 4,
+      "heading": 0.16444179029018322,
+      "bounds": [
+        -0.09535845273024689,
+        -0.6797489576343527,
+        0.1828029513161928,
+        0.17161813630040482
+      ],
+      "history": 0,
+      "particles": 0,
+      "shadow": true,
+      "calls": 32,
+      "textures": 8,
+      "geometry": 19
+    },
+    "C-tuck": {
+      "bones": 24,
+      "triangles": 34312,
+      "phase": 2,
+      "heading": 0.0010074613915551037,
+      "bounds": [
+        -0.05916600817762295,
+        -0.7241913521710223,
+        0.0920587643948379,
+        0.14671054387094212
+      ],
+      "history": 0,
+      "particles": 0,
+      "shadow": true,
+      "calls": 32,
+      "textures": 8,
+      "geometry": 19
+    },
+    "C-brake": {
+      "bones": 24,
+      "triangles": 34312,
+      "phase": 4,
+      "heading": 0.000001718930162233709,
+      "bounds": [
+        -0.09957488636953243,
+        -0.7032435322430157,
+        0.07367835673082924,
+        0.2713094959963185
+      ],
+      "history": 0,
+      "particles": 0,
+      "shadow": true,
+      "calls": 32,
+      "textures": 8,
+      "geometry": 19
+    },
+    "C-warm": {
+      "bones": 24,
+      "triangles": 34312,
+      "phase": 2,
+      "heading": 0,
+      "bounds": [
+        -0.04770659530019449,
+        -0.7241914290382268,
+        0.09467471233510794,
+        0.2736964478233758
+      ],
+      "history": 0,
+      "particles": 0,
+      "shadow": true,
+      "calls": 32,
+      "textures": 8,
+      "geometry": 19
+    },
+    "D-glide": {
+      "bones": 24,
+      "triangles": 110260,
+      "phase": 2,
+      "heading": 0,
+      "bounds": [
+        -0.04770659530019449,
+        -0.7241914290382268,
+        0.09467471233510794,
+        0.2736964478233758
+      ],
+      "history": 0,
+      "particles": 0,
+      "shadow": true,
+      "calls": 32,
+      "textures": 24,
+      "geometry": 19
+    },
+    "D-left": {
+      "bones": 24,
+      "triangles": 110260,
+      "phase": 0,
+      "heading": -0.16176869496011392,
+      "bounds": [
+        -0.20134482646104887,
+        -0.6797786052478783,
+        0.09529136146830368,
+        0.21705897453363188
+      ],
+      "history": 0,
+      "particles": 0,
+      "shadow": true,
+      "calls": 32,
+      "textures": 24,
+      "geometry": 19
+    },
+    "D-air": {
+      "bones": 24,
+      "triangles": 110260,
+      "phase": 2,
+      "heading": -0.044248792517307046,
+      "bounds": [
+        -0.06545304189555087,
+        -0.5354493781252391,
+        0.10712033697245289,
+        0.36773625202998167
+      ],
+      "history": 0,
+      "particles": 0,
+      "shadow": false,
+      "calls": 31,
+      "textures": 24,
+      "geometry": 19
+    },
+    "D-land": {
+      "bones": 24,
+      "triangles": 110260,
+      "phase": 2,
+      "heading": -0.03358817855011606,
+      "bounds": [
+        -0.043580565359759876,
+        -0.71889853567845,
+        0.10668084532047681,
+        0.17177914832301674
+      ],
+      "history": 0,
+      "particles": 0,
+      "shadow": true,
+      "calls": 32,
+      "textures": 24,
+      "geometry": 19
+    },
+    "D-right": {
+      "bones": 24,
+      "triangles": 110260,
+      "phase": 4,
+      "heading": 0.16444179029018322,
+      "bounds": [
+        -0.09535845273024689,
+        -0.6797489576343527,
+        0.1828029513161928,
+        0.17161813630040482
+      ],
+      "history": 0,
+      "particles": 0,
+      "shadow": true,
+      "calls": 32,
+      "textures": 24,
+      "geometry": 19
+    },
+    "D-tuck": {
+      "bones": 24,
+      "triangles": 110260,
+      "phase": 2,
+      "heading": 0.0010074613915551037,
+      "bounds": [
+        -0.05916600817762295,
+        -0.7241913521710223,
+        0.0920587643948379,
+        0.14671054387094212
+      ],
+      "history": 0,
+      "particles": 0,
+      "shadow": true,
+      "calls": 32,
+      "textures": 24,
+      "geometry": 19
+    },
+    "D-brake": {
+      "bones": 24,
+      "triangles": 110260,
+      "phase": 4,
+      "heading": 0.000001718930162233709,
+      "bounds": [
+        -0.09957488636953243,
+        -0.7032435322430157,
+        0.07367835673082924,
+        0.2713094959963185
+      ],
+      "history": 0,
+      "particles": 0,
+      "shadow": true,
+      "calls": 32,
+      "textures": 24,
+      "geometry": 19
+    },
+    "D-warm": {
+      "bones": 24,
+      "triangles": 110260,
+      "phase": 2,
+      "heading": 0,
+      "bounds": [
+        -0.04770659530019449,
+        -0.7241914290382268,
+        0.09467471233510794,
+        0.2736964478233758
+      ],
+      "history": 0,
+      "particles": 0,
+      "shadow": true,
+      "calls": 32,
+      "textures": 24,
+      "geometry": 19
+    }
+  },
+  "errors": [],
+  "lifecycle": [
+    {
+      "canvases": 1,
+      "loadMs": 75,
+      "seen": {
+        "bones": 24,
+        "triangles": 110260,
+        "phase": 2,
+        "heading": 0,
+        "bounds": [
+          -0.0466222321453465,
+          -0.7241914290382268,
+          0.09478325096418735,
+          0.2811123519282337
+        ],
+        "history": 0,
+        "particles": 0,
+        "shadow": true,
+        "calls": 32,
+        "textures": 24,
+        "geometry": 19
+      }
+    },
+    {
+      "canvases": 1,
+      "loadMs": 72.19999998807907,
+      "seen": {
+        "bones": 24,
+        "triangles": 110260,
+        "phase": 2,
+        "heading": 0,
+        "bounds": [
+          -0.0466222321453465,
+          -0.7241914290382268,
+          0.09478325096418735,
+          0.2811123519282337
+        ],
+        "history": 0,
+        "particles": 0,
+        "shadow": true,
+        "calls": 32,
+        "textures": 24,
+        "geometry": 19
+      }
+    },
+    {
+      "canvases": 1,
+      "loadMs": 72,
+      "seen": {
+        "bones": 24,
+        "triangles": 110260,
+        "phase": 2,
+        "heading": 0,
+        "bounds": [
+          -0.0466222321453465,
+          -0.7241914290382268,
+          0.09478325096418735,
+          0.2811123519282337
+        ],
+        "history": 0,
+        "particles": 0,
+        "shadow": true,
+        "calls": 32,
+        "textures": 24,
+        "geometry": 19
+      }
+    },
+    {
+      "canvases": 1,
+      "loadMs": 71.5,
+      "seen": {
+        "bones": 24,
+        "triangles": 110260,
+        "phase": 2,
+        "heading": 0,
+        "bounds": [
+          -0.0466222321453465,
+          -0.7241914290382268,
+          0.09478325096418735,
+          0.2811123519282337
+        ],
+        "history": 0,
+        "particles": 0,
+        "shadow": true,
+        "calls": 32,
+        "textures": 24,
+        "geometry": 19
+      }
+    }
+  ]
+}

@@ -1,0 +1,304 @@
+{
+  "order": "MF-ALP-004 \u2022 ALPINE / Kestrel Pass",
+  "continues": "MF-ALP-003",
+  "build": "lab/ALPINE.html",
+  "inventory": [
+    "MF04.01",
+    "MF04.02",
+    "MF04.03",
+    "MF04.04",
+    "MF04.05",
+    "MF04.06",
+    "MF04.07",
+    "MF04.08",
+    "MF04.09"
+  ],
+  "requirements": [
+    {
+      "RequirementId": "MF04.01",
+      "Section": "01",
+      "OriginalInstruction": "Archive Timberline intact and reuse Supernova and the daylight artwork without reconstruction",
+      "AssignedResponsibility": "ALPINE",
+      "ImplementationLocation": [
+        "lab/control/D.glb",
+        "lab/references/daylight.jpg"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "archive/Timberline-003.zip",
+        "proof/provenance.sha256",
+        "BLACKBOX.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF04.02",
+      "Section": "02",
+      "OriginalInstruction": "Ride a downhill course with changing grade, raised takeoffs, landing slopes and snow banks",
+      "AssignedResponsibility": "ALPINE",
+      "ImplementationLocation": [
+        "lab/src/route.js",
+        "lab/src/state.js",
+        "lab/src/forest.js"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "lab/proof/course.json",
+        "lab/proof/park.json",
+        "proof/Kestrel.mp4"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF04.03",
+      "Section": "03",
+      "OriginalInstruction": "Give the trail irregular tree cover, nearby parallax and a destination that approaches",
+      "AssignedResponsibility": "ALPINE",
+      "ImplementationLocation": [
+        "lab/src/forest.js",
+        "lab/src/destination.js",
+        "lab/src/kestrel/station.js"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/station-check.txt",
+        "lab/proof/course-169.jpg",
+        "lab/proof/course-385.jpg",
+        "lab/proof/course-457.jpg",
+        "proof/Kestrel.mp4"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF04.04",
+      "Section": "04",
+      "OriginalInstruction": "Vary groomed, powder, rippled and packed snow. Leave a persistent cut, break it in flight and kick snow out from the edge",
+      "AssignedResponsibility": "ALPINE",
+      "ImplementationLocation": [
+        "lab/src/ground.glsl",
+        "lab/src/snow.js",
+        "lab/src/view.js"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "lab/proof/course-117.jpg",
+        "lab/proof/course-91.jpg",
+        "lab/proof/park.json",
+        "lab/proof/browser.json",
+        "proof/Kestrel.mp4"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF04.05",
+      "Section": "05",
+      "OriginalInstruction": "Crouch, spring, pull the board toward the trailing glove, extend the opposite arm, reach and absorb",
+      "AssignedResponsibility": "ALPINE",
+      "ImplementationLocation": [
+        "lab/src/kinematics.js",
+        "lab/src/athlete.js",
+        "lab/src/view.js"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/Air.mp4",
+        "lab/proof/jump.json",
+        "lab/proof/park.json",
+        "lab/proof/skin.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF04.06",
+      "Section": "06",
+      "OriginalInstruction": "Carry speed over four jumps. Spin both directions and land a double on the third. Keep the camera facing the line",
+      "AssignedResponsibility": "ALPINE",
+      "ImplementationLocation": [
+        "lab/src/state.js",
+        "lab/src/view.js",
+        "lab/tools/record.mjs"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "lab/proof/inputs.json",
+        "lab/proof/Movement.mp4",
+        "proof/Air.mp4"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF04.07",
+      "Section": "07",
+      "OriginalInstruction": "Keep steering live, allow manual tricks, award landing points, and retain pause and resume",
+      "AssignedResponsibility": "ALPINE",
+      "ImplementationLocation": [
+        "lab/src/main.js",
+        "lab/src/index.html",
+        "lab/tools/browser.mjs",
+        "lab/tools/trick-inputs.mjs",
+        "lab/tools/park.mjs"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "lab/proof/browser.json",
+        "lab/proof/state.json",
+        "lab/proof/trick-inputs.json",
+        "lab/proof/park.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF04.08",
+      "Section": "08",
+      "OriginalInstruction": "Deliver an offline course with gate scoring, game capture, slow motion and a one-minute browser performance check",
+      "AssignedResponsibility": "ALPINE",
+      "ImplementationLocation": [
+        "src/benchmark.py",
+        "src/delivery.sh",
+        "lab/ALPINE.html",
+        "lab/tools/bench.mjs"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/Kestrel.mp4.json",
+        "proof/Air.mp4.json",
+        "lab/proof/run-1280-60.json",
+        "lab/proof/host-60.jsonl",
+        "README.md",
+        "BLACKBOX.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "MF04.09",
+      "Section": "09",
+      "OriginalInstruction": "Review the revised terrain, powder and athletic animation against the supplied direction",
+      "AssignedResponsibility": "Operator",
+      "ImplementationLocation": [
+        "ART.md"
+      ],
+      "ImplementationStatus": "Partial",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "authority/1-Photo-1.jpg",
+        "authority/2-Photo-2.jpg",
+        "authority/3-Photo-3.jpg",
+        "authority/4-Photo-4.jpg",
+        "proof/Kestrel.mp4",
+        "proof/Air.mp4"
+      ],
+      "OutstandingWork": "Independent art review and operator acceptance pending",
+      "BlockerWhereApplicable": "Only John Barros can approve the revision"
+    }
+  ],
+  "pinned": {
+    "ART.md": "b4f284195a174d1eb6c701b3bde18ec68d2e3ed273ab70ea770fd0064baaf179",
+    "BLACKBOX.json": "e0fc50a09591dd0155884ef116f9d5c70fbb99825f4b7b9b4ef5c71527e8dad9",
+    "README.md": "ebc8264e42746d486163ebb5c90633c2717a1a91381e21cbe6884122b6dc48c2",
+    "archive/Timberline-003.zip": "1cae61719a8906fb2de22a802c9ca06e820238af82ebbcd5b6e40468280e2353",
+    "authority/1-Photo-1.jpg": "ce311b4d72d40f40ce5b98322110091c1e2ad06c2decfaa2a78cd1b92c85cee8",
+    "authority/2-Photo-2.jpg": "1379264c955b059dd1e6d9a930c97d7634ed404376d9facb3a308909deb0258f",
+    "authority/3-Photo-3.jpg": "3cd9e04e32a40809611ea94c5722b22af846b7b9731774b3d16e7afff069091d",
+    "authority/4-Photo-4.jpg": "d32b748cdd6cea68ceb34e8f9ca9fde6288afa48954be81bb5bc53aaf9457075",
+    "lab/ALPINE.html": "9f40793faa8508a349492cdbc668d90d1e603722dfcacd398b1f88783584b1da",
+    "lab/THREE-LICENSE.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+    "lab/control/A.glb": "9fae35ebd288e0c9d54567852048b9a4f93a315a010e951c9268b5d694eefbb6",
+    "lab/control/B.glb": "b025522904aefae0962fb9bfc208d868eeb561b0d847493023352a4f2b9a274f",
+    "lab/control/C.glb": "ef165bcecf0f35637ac948b70ed848baf83618286e3b8dec1322944e77d4ec3e",
+    "lab/control/D.glb": "ad6e046ad9813e96b85ce8ebf78bd0ec9bc37687fa4ae8fc549285c4c24f8e4b",
+    "lab/package-lock.json": "b504ed327cd14b9d640d0a3492b3f6d9cba064f4a7e2bf060900bf7567ef5fcf",
+    "lab/package.json": "0083eff27e95039a5074df11d300fa71fb8aa3998c49a5ccbaf563590cf3fdc7",
+    "lab/proof/Movement.mp4": "96405888c8801f84e75540542ad57500d91f3d0b26e4a6acbc2a62b04e4e76a0",
+    "lab/proof/browser.json": "a7a4954a87d8830d67c2d28c3765405adb8b939cc16db3888b733e8ba1944af2",
+    "lab/proof/course-117.jpg": "a28d269377917e5811f57001132480318eb8957207d00aab7562d5ac2f4957f6",
+    "lab/proof/course-15.jpg": "bee124336b0f8817887f3c8a4be05b0dfd3e48cb3403244a40b1aecd8e842b9f",
+    "lab/proof/course-169.jpg": "3ecea253b82a64fc8032a7557c5a51dd6078d802b6932fab8f71132fadae1b11",
+    "lab/proof/course-203.jpg": "5b754dd8571b5e2b7da74b7e47f45cfffa5d279724528b2df1e6ad54b3b9e403",
+    "lab/proof/course-239.jpg": "365f0a32974a30eafde0cfb6add57386bf510d68d5a86fbfd28b734066721aab",
+    "lab/proof/course-260.jpg": "ddd689d82714a4f626da94de08f5e92524a6b5c021aaa4f3e5c4addb44b5ab63",
+    "lab/proof/course-282.jpg": "905373c3c3261d762ae27b1754752b1e944f46aa97ec27234c391e06f082f2c3",
+    "lab/proof/course-319.jpg": "db44f377264bf6d9a27bfa110ed88811250e21fa37ba1fdcc168b851a7d9336b",
+    "lab/proof/course-351.jpg": "1094105da40426395f638c19eca636982672af3505610f5ea413d43d03677152",
+    "lab/proof/course-385.jpg": "9128248793385258d53d843a9e520f330ef2c2c75d01dd6afb3276185b2ddde8",
+    "lab/proof/course-412.jpg": "1050a46a42d1be0071eb9486eeb0a32cc5545a0176db671d1f42604a2bc6b7b5",
+    "lab/proof/course-430.jpg": "9b1fdb5e0de7bb5dcfffb3befb535f48630ab1a15cd02e6566711652cc456653",
+    "lab/proof/course-451.jpg": "6ad49de2cea9c3d08e6435a584eff77b89cc57ca52dd69d2d14dd8654d8f657d",
+    "lab/proof/course-457.jpg": "acb6af68cbc43bb3181a5ac328df21c22d2d941153c9c6d16c02c37551fd2b3b",
+    "lab/proof/course-50.jpg": "3fc63e7c46e6ffefd82eb703f79265d4e8895450f3fde22bdd99fb155dcc3cc7",
+    "lab/proof/course-67.jpg": "acb8dbf5d4f813df5a3105394803bc05c374d2e1cd4ff55655623d438bc08cb4",
+    "lab/proof/course-91.jpg": "4258c8475ca43ced0606ff487bf3e047c24ea064dcbbf06a86612646dbc6fb50",
+    "lab/proof/course.json": "e9cf871256e22c24eed069fa596b36dcfb66d889c0f1fdc7e4c27fcd92bc3751",
+    "lab/proof/host-60.jsonl": "3cc0902726e6fe9585ca5d54b5e5eec0240b4e6bec3417279405e7fc15a6618c",
+    "lab/proof/inputs.json": "fb108009d95db6894566591cf5472a236293f76121ee8620fadeb240bbaab476",
+    "lab/proof/jump.json": "e6206119140f96c8e002a174070e4738eb872f3a1b9aad46512072084bc921fd",
+    "lab/proof/park.json": "9be1a69d38e37eb3f249f0c30b7b0d6404f55f703908601d3efe973cdb5525af",
+    "lab/proof/run-1280-60.json": "709479571b10bb473b30521d0873faac01ec324c1e86143ed7ced2f6faa90d84",
+    "lab/proof/skin.json": "6a116cd2e44ea0e4e1b3069a404b553e123081145003197eae4707fedbd1d080",
+    "lab/proof/state.json": "674c87e3b9a3033ad29a64d4ff716e093abc09e138e0b83c8e13be095e1f6b90",
+    "lab/proof/trick-inputs.json": "ed22c928a42da439ce903245aa34fb79399117d255b226e897309b573cff4571",
+    "lab/proof/video.json": "43b2d4fdc1adef128b2c037e09681de6741b79a524dcee0d2c084855a29ec5cd",
+    "lab/references/daylight.jpg": "26d82b973d1fa6a34c330d6a205c3eebbdb244ccc8971e7270c67ddb2dd4c684",
+    "lab/references/fir.webp": "c045f4f32072f078d253f96b0701d1a2fd811fe9befe0f09b0ef71c5e3896b18",
+    "lab/references/mineral.webp": "c727131633a21fe7ff47eeaa24cf7f2fb87fd33a068a337e13a858737aaf16c9",
+    "lab/references/supernova.jpg": "a1e418f46c15aa8647dbc908182ee37d36ec0bc17a4af78fc63b6e594ccdb421",
+    "lab/src/athlete.js": "cbbb9078c851445c51899a8cd1e1ef0c05d3eb2ecd25689918fcf41b6dfbf9b1",
+    "lab/src/audio.js": "0405de40f7503ec19fbb913c3cacb36be0b074d548e4b3f0deca15c8e03be2dc",
+    "lab/src/destination.js": "7f21139c095c02e2fbe803c30972356e727d95938a43756229b75df91c65a710",
+    "lab/src/forest.js": "2c7625b2c20239818771f7415512ff36e58a33cb50a17a51c9cf49586d8466c7",
+    "lab/src/ground.glsl": "0b86163069fb1d734529d29d893f117c27867bc1a80ac22620eaaf715c0d8bd2",
+    "lab/src/index.html": "1ec8e6d05a99f4775e8b3baa284e29e6a2d40529c0ebed727c0e0f31bcb83986",
+    "lab/src/kestrel/kit.js": "533ec35ee261d842f353fd09c06ce719e3e90d4e716a6872daa7e3dbd131c04d",
+    "lab/src/kestrel/lib/kit.js": "e520c8b201dc23e66fca28524fc4b1843b88ee091b232a4d4e34805295ab2d7a",
+    "lab/src/kestrel/plan.json": "d584fc20fe72efc74c7061777ca82ab1e3d09ddbc1925a8a25f96e7a8efcb919",
+    "lab/src/kestrel/station.js": "3021419243d36b0541b0a3d6bf5bf51bf2449bb1a95e94dfed98c1bf39d4a304",
+    "lab/src/kinematics.js": "6c32d634c639a0610e872c48565ecdce4a85d0b7037430a14327e4a209c7aa38",
+    "lab/src/main.js": "767886aa09513426387332465b791f4a53d832dda60789580289ad985818660a",
+    "lab/src/renderforge.js": "04cabf372861789837a9315214cc36b5ffc121b2d1af06fbb2e3a6007741d69f",
+    "lab/src/route.js": "71582d367ac57737b3c0a3394b84bc1d8f495bec947029fb5807e68515a76e6c",
+    "lab/src/snow.js": "70eff2b70271a4d8249121755a66fbff7090a37bc6f2dca4b2a79d43c5d5664b",
+    "lab/src/state.js": "64c7a9c6d95b7c85fe358faded9a370f6edb42cfb2db0ca02930f3497dc14d55",
+    "lab/src/view.js": "992cd567dc85606686e616954f9cc0c9af5f2e2c2fe921010547dc9e764b2394",
+    "lab/tools/bench.mjs": "d54606fb0c50002d6c063c722811e2c2b2812d53da888d2bfeab36097a7f2ea3",
+    "lab/tools/browser.mjs": "959090ffd2e89809fd66eac749cd2d63714e150d60abc74912d05432b14f40cf",
+    "lab/tools/build.mjs": "167e79571291083b7d1b86a0e5e48f7810cfc73614cf8abaaf4f6c4ea0031590",
+    "lab/tools/check.mjs": "351f55cfddc1e0abd3ec3bb925751b6f6ab141356adfa411e0bf1d3faf285a99",
+    "lab/tools/compare.mjs": "3dfaece2530db6338b180df35ac22776d145c3f64653ba07cc1dec87da846686",
+    "lab/tools/drive.mjs": "59ee66e8d38f9e17a1e04002972d29de6b51b76d01d941eac10e803b4f776b7a",
+    "lab/tools/jump.mjs": "f273adaf15e79d47f0df79017ce9e2b32ee812df7cf079cf500e6f39691f1aa1",
+    "lab/tools/park.mjs": "f2c3fc886a1474985694303027fbde610645abaeb4d2819f0b9686bdc5a207c1",
+    "lab/tools/preview.mjs": "e7126ac5d74959d8c7ad0220a4015bfae845ccfe1a81bd14d07fa518eb99fc4c",
+    "lab/tools/record.mjs": "80adc4b3221d3e8905e7e373e031c76a6cd9b4377a2d2c20d31cf9782ede527e",
+    "lab/tools/ride.mjs": "cd068db6867b709bf26d261cca6ea61db98c7e120b405b1c67f75ac9f4bc3dc8",
+    "lab/tools/skin.mjs": "88357ee484e4f459820d8eae4ffc09ab2b71c779c38cc01ab1b0910bcc8448fb",
+    "lab/tools/trick-inputs.mjs": "06d9c891c62f9ffae936be0a6d2ecb881474e82a27e81e0e6d1f80914b9b81ee",
+    "proof/Air.mp4": "26bb30c60818039138a6cd330ad632122425a963e4eb6b14b4e3ee102c361a68",
+    "proof/Air.mp4.json": "3913c59750fd3b5a024c490228c2a0e803c8cdb9e33319db6c63e60669e9a368",
+    "proof/Kestrel.mp4": "c1aa594511831ca8a149a15f8e2a86125cc044c36cafc2b8fd9ae8dc6972d192",
+    "proof/Kestrel.mp4.json": "47c2946fa5bd5e10045b9b6dcb6fbde9ce8487d81b1ce151a219d1c70f0b0ba0",
+    "proof/benchmark.log": "1d53f6785a2403e37751cc3be081923bf71334e4df29be7e9e3028392c909dea",
+    "proof/check.txt": "891aac6f06dab17584663cff80dbaf3f21e82f5adc6e16fbb68727101072d775",
+    "proof/jump.txt": "698bd464726aad09e28e5da8e67ee439ab4d6cd3724d430134173ce3bf75eb32",
+    "proof/provenance.sha256": "5f1694c3a2e77c93dd64e0a471aef8c6a531d69ed74ca4201bb969696412bc9e",
+    "proof/skin.txt": "4c5994575c2e97153fd1f4c507c24085625c96b7048659495d9b29e70ec8c931",
+    "proof/station-check.txt": "193b469968059003b5019be6e557ef98c0157ce4958cbb163a007f9d38ab90a1",
+    "src/benchmark.py": "7bbe580887c68d079019a902b16b3a4400a09fd421f1ae04e157589f0cb3cd9f",
+    "src/delivery.sh": "42c02cec49e04d4372c400d51033cf494a50ef145d1932ae5948e473859f5f01",
+    "src/receipt.py": "4fcf83a98e7e0830503c2b30f487c8a1dbcfa12ebf5951e031fbb8b30220a789"
+  }
+}

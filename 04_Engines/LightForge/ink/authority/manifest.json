@@ -1,0 +1,38 @@
+{
+  "workOrder": "LF-AI-003",
+  "revision": "1.0",
+  "checkedUTC": "2026-12-16T14:12:00Z",
+  "authority": "BARROSArcadeInkICS",
+  "activation": "@@ArcadeInk",
+  "canonicalSpecification": "macro.txt",
+  "approvedArt": [],
+  "artisticAcceptance": "pending_visual_review",
+  "permittedEvidence": "Operator-supplied canonical macro and specified palette. Salt Hall v0.2 geometry and camera reference only. No approved illustration recovered.",
+  "search": [
+    "BARROS-Spatial tracked and working text search for Arcade Ink variants and ImageForge excluding dependencies and Git metadata. Only historical ImageForge absence noted in LightForge README.",
+    "00_MissionControl/VisualAuthority contains intake README only. Approvals cover other engineering orders.",
+    "Documents/Codex and Documents/BARROS-SONIC targeted filenames for Arcade*Ink and ImageForge. No matches.",
+    "BARROS-SONIC Markdown JSON and YAML under 5 MB for same names. No matches.",
+    "Documents Spotlight targeted filename query. No hits. Index completeness unknown."
+  ],
+  "intakeInstructions": {
+    "path": "00_MissionControl/VisualAuthority/README.md",
+    "sha256": "ade06cd77447623f277c72b04fd534b4da08756c5f63769191229dbc6f87630d"
+  },
+  "excluded": [
+    "Afterlight reference screenshots",
+    "Unrelated CharacterForge artwork",
+    "Frontier Ground"
+  ],
+  "imageGeneration": "No canonical artwork generation by authority reviewer. Image generation capability is distinct from authority availability.",
+  "source": "Operator via coordinating agent",
+  "production": "production.yaml",
+  "updatedUTC": "2026-12-16T14:13:57.183012+00:00",
+  "sha256": {
+    "macro.txt": "67b4300c93dbfea1ae96c9c8573c3359ed6aff8d0c482974ebb2c8f01c8fdd0e",
+    "production.yaml": "51eb8999f6bd8b8a9670cf2b89f5ee01028f928f7f0b93f06925a3d9bcb49d1c",
+    "../../scene.json": "d63de5a2668e474ffbf5edc0ed36b3ff2f8176f8cc29f4654859ae7f328d1863",
+    "../../runtime.js": "a083453307c1f0e76cbc074894d67818d70294345ac89dbc232e6524bc23d3e2",
+    "../../qa/Fidelity.png": "f657aa5aeb4e5c7b88d309b0e0e66437e378bf2b8dcd321d4e554d47bb9cf514"
+  }
+}

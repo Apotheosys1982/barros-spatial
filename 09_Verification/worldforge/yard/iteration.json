@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-12-14T06:39:22.528796+00:00",
+  "scope": "Frontier Ground local gameplay iteration, cat park and wildlife",
+  "html_sha256": "cb9319aa7ccbbcd1c69f0b4c91c973a5b15e67e8dd90a40ebb33606de8ac5c7d",
+  "method": "Isolated offline Chrome on byte-identical build plus numerical movement tests",
+  "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+  "observations": [
+    "Silver and classic tabby switching, five-pad ascent, rabbit tag via keyboard sprint and pounce",
+    "21 NPCs and 3 species. Programmatic tagging and cooldown checks for isolated subjects",
+    "Physical bridge crossing and pendulum contact in simulation",
+    "7 cat regression checks and 7 house and stunt browser checks"
+  ],
+  "corrections": [
+    "Initial park movement test and Chrome ascent failed at pad three. Added explicit walking surfaces to prevent the capsule slipping between ledges. Retested both successfully.",
+    "Multi-animal pounce invalidated a single-target test. Retested using subjects separated by at least three metres."
+  ],
+  "limitations": [
+    "Short FPS sample only",
+    "Reference-inspired villa with straight open stair",
+    "Wildlife uses local obstacle steering within roaming areas",
+    "No release or visual acceptance implied"
+  ]
+}

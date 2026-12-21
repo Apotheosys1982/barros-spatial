@@ -1,0 +1,14 @@
+{
+  "tripo_multiview_to_model": {
+    "description": "Explicit model version (e.g. v2.5-20250123, v3.0-20250812, v3.1-20260211, v3.5-20261108 for family=hd; Nexus-v1.0-20260214 or Nexus-v2.0-20260801 for family=smart_mesh). Unlisted future versions are validated by Creation.",
+    "maxLength": 128,
+    "minLength": 1,
+    "type": "string"
+  },
+  "tripo_image_to_model": {
+    "description": "Explicit model version (e.g. v2.5-20250123, v3.0-20250812, v3.1-20260211, v3.5-20261108 for family=hd; Nexus-v1.0-20260214 or Nexus-v2.0-20260801 for family=smart_mesh). Unlisted future versions are validated by Creation.",
+    "maxLength": 128,
+    "minLength": 1,
+    "type": "string"
+  }
+}

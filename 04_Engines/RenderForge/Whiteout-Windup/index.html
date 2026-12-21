@@ -1,0 +1,124 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"><meta name="theme-color" content="#071328"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="WHITEOUT"><title>WHITEOUT · Arc — BARROS Spatial</title>
+<style>
+*{box-sizing:border-box;user-select:none;-webkit-user-select:none;touch-action:none}
+body{margin:0;background:#071328;color:#f3fbff;overflow:hidden;font:15px/1.45 -apple-system,BlinkMacSystemFont,Arial,sans-serif}
+canvas,#frame,#menu,#game,#cold,#hit{position:fixed;inset:0;width:100%;height:100%}
+[hidden]{display:none!important}
+#frame{background:radial-gradient(ellipse,transparent 49%,#02132a69);pointer-events:none}
+#menu{background:linear-gradient(90deg,#021021ef 0%,#061528c4 26%,#071c320f 66%),linear-gradient(0deg,#030e1e8c,transparent 34%);display:flex;align-items:center;padding:6vw}
+header,#foot{position:absolute;left:6vw;right:5vw;display:flex;align-items:center;justify-content:space-between;gap:10px}
+header{top:6vh}#foot{bottom:5vh;color:#cee2ef}
+small,header,#foot,.mono,#game,button,select{font:600 12px/1.45 'SFMono-Regular',Menlo,monospace;letter-spacing:.105em;text-transform:uppercase}
+.logo{display:flex;align-items:center;gap:15px;letter-spacing:.23em}
+svg{width:44px;fill:none;stroke:currentColor;stroke-width:4}
+#intro{max-width:620px}
+small{color:#73eaff;display:flex;align-items:center;gap:12px}
+small:before{content:"";display:block;width:34px;height:2px;background:#71e6f9}
+h1{font:1000 clamp(54px,8.55vw,155px)/1 'Helvetica Neue',Arial,sans-serif;letter-spacing:-.073em;margin:14px 0 17px;transform:skew(-8deg) scaleX(.92);transform-origin:left}
+p{color:#deebf6;font-size:clamp(15px,1.3vw,20px);max-width:400px;margin:0 0 28px;line-height:1.55;text-wrap:pretty}
+button,select{appearance:none;border:1px solid #bed9eb60;color:white;background:#071526a8;padding:0 19px;height:46px;cursor:pointer;border-radius:3px}
+button:hover,select:hover{background:#183456}
+#play{background:#89eef9;color:#02182e;border:0;padding:0 26px;font-size:14px}
+#play:hover{background:white}#play:disabled{opacity:.6}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:10px 0}
+#more{margin-top:21px}#more button,#more select{height:31px;font-size:10px;padding:0 11px}
+#help{max-width:450px;margin-top:14px;font-size:14px;line-height:1.6}
+#game{pointer-events:none;text-shadow:0 2px 6px #00122f}
+#task,#suit,#tool,#stop,#time{position:absolute;left:3vw}
+#task{top:4vh;border-left:3px solid #74ecff;padding:8px 17px;background:linear-gradient(90deg,#041324ca,#06162922);max-width:69vw}
+#task b{font:700 clamp(15px,1.45vw,24px)/1.4 Arial;display:block;letter-spacing:.01em;text-transform:none}
+#step,#tool span,#marker{color:#90f8ff}
+#stop,#time,#tool{left:auto;right:3vw}
+#stop{top:4vh;padding:0 14px;pointer-events:auto;height:38px}
+#time{top:calc(4vh + 10px);right:calc(3vw + 66px)}
+#tool,#suit{bottom:5vh;font-size:13px;padding:10px;background:#03142a9e}
+#suit i,#tool i{display:block;width:150px;height:6px;margin-top:6px;background:repeating-linear-gradient(to right,#79f7ff 0 13px,transparent 13px 15px);transform-origin:left}
+#tool i{background:#ffae61}#tool{text-align:right}
+#target,#marker,#notice,#prompt,#aim{position:absolute;transform:translate(-50%,-50%);left:50%;text-align:center}
+#aim{top:50%;width:4px;height:4px;border-radius:50%;background:white;pointer-events:none;z-index:5}
+#target{display:none}
+#marker{font-size:11px;white-space:nowrap;text-shadow:0 1px 4px #071831,0 0 5px black}
+#marker strong{display:block;font-size:21px}
+#notice{top:24%;letter-spacing:.05em;background:#08182cce}
+#notice:not(:empty),#prompt:not(:empty){padding:9px 14px}
+#prompt{top:72%;background:#071727cf;color:white}
+#hit,#cold{opacity:0;box-shadow:inset 0 0 110px #ff3e24;pointer-events:none}
+#cold{box-shadow:inset 0 0 120px #93dbff}
+@media(max-width:700px),(max-height:540px){
+header,#foot,#game,small{font-size:10px}header{top:4vh}#foot{bottom:3vh}svg{width:32px}
+h1{font-size:min(16vw,72px);margin:7px 0}p{font-size:14px;max-width:310px;margin-bottom:13px}#more{margin-top:8px}
+button,select,#play{height:39px;font-size:11px;padding:0 12px}
+#task{padding:6px 9px}#suit,#tool{font-size:10px;bottom:3vh;padding:6px}
+#tool i,#suit i{width:99px}#notice,#prompt{width:max-content;max-width:65%}
+#notice{top:29%}#prompt{top:64%}
+#help{font-size:11px}#time{display:none}
+}
+@media(max-height:540px){#menu{padding:3vw 6vw}#intro{margin-top:22px}#foot{display:none}h1{font-size:48px}#help{position:absolute;right:5%;width:32%;top:25%;background:#04162fd9;padding:14px}}
+html,body,#playfield{margin:0;width:100%;height:100%;overscroll-behavior:none;overflow:hidden;-webkit-touch-callout:none}
+#playfield{position:fixed;inset:0;background:#071328}
+#playfield:fullscreen{width:100%;height:100%}
+#rotate{display:none}
+#install{color:#aff7ff;font:500 14px/1.4 -apple-system,Arial;max-width:380px;background:#06132eef;padding:12px;border-left:3px solid #89eef9}
+.mobile #game>*:not(#aim){display:none}
+.mobile #menu{padding:0 max(6vw,env(safe-area-inset-left)) 0 max(6vw,env(safe-area-inset-left))}
+.mobile #foot,.mobile #story,.mobile #tag{display:none}
+.mobile #intro{margin-top:16px}
+.mobile #title{font-size:min(12vw,18vh);margin:0 0 8px}
+.mobile #help,.mobile #install{position:absolute;right:max(5vw,env(safe-area-inset-right));max-width:34%;top:15%;padding:12px;font:500 clamp(11px,3.35vh,15px)/1.4 -apple-system,Arial;background:#04162ff2}
+.mobile #intro:has(#install:not([hidden])) #help{display:none}
+.mobile #more{margin:6px 0}
+.mobile header{top:4vh;left:max(6vw,env(safe-area-inset-left));right:max(6vw,env(safe-area-inset-right))}
+.mobile #intro .row{gap:6px}
+.mobile #more button,.mobile #more select{font-size:10px;padding:0 9px}
+.mobile #play{height:39px}
+.mobile #instructions{display:block;margin-bottom:12px;font-size:13px;color:#daf7ff;line-height:1.55}
+#instructions{display:none}
+.mobile #playfield:has(#install:not([hidden])) #controls{visibility:hidden}
+@media(max-height:340px){.mobile #title{font-size:36px}.mobile #instructions{font-size:11px}.mobile header{top:2vh}.mobile #intro{margin-top:30px}.mobile #intro .row{margin:5px 0}}
+@media(orientation:portrait){
+ .mobile #rotate{position:fixed;inset:0;display:grid;place-content:center;justify-items:center;text-align:center;gap:22px;background:linear-gradient(#01152999,#021326ef);backdrop-filter:blur(12px);z-index:6}
+ .mobile #rotate svg{width:70px;stroke:#8ceefd;stroke-width:2}
+ .mobile #menu,.mobile #game{visibility:hidden}
+}
+#immersive{margin:0;padding:0;border:0;background:#071328;width:100%;height:100%;max-width:none;max-height:none;overflow:hidden}
+.mobile #intro:has(#install:not([hidden])) .row{display:none}
+.mobile #intro:has(#install:not([hidden])) #instructions{max-width:42vw}
+#scope{position:fixed;inset:0;pointer-events:none;background:radial-gradient(circle at center,transparent 24.8vh,rgba(4,7,14,.57) 25.1vh,rgba(3,6,12,.64) 90vh)}
+#scope svg{stroke:#070b10;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:50vh;height:50vh;overflow:visible}
+.scoped>*:not(#aim):not(#hit){display:none!important}
+
+.mobile #menu #help{position:fixed;inset:50% auto auto 50%;transform:translate(-50%,-50%);width:min(650px,88vw);max-width:none;max-height:94dvh;padding:4vh 4vw;z-index:20;background:#071727fa;border:1px solid #7297ac80;border-radius:9px;box-shadow:0 0 0 120vmax #020e1da6;font-size:clamp(11px,3.42vh,16px);overflow:auto;touch-action:pan-y}
+#help strong,#lesson b,#gainText{color:#8eeafd}
+#help strong{letter-spacing:.2em}#back{float:right;height:30px}
+#lesson{line-height:1.6;margin:2.7vh auto}#choices{display:flex;flex-wrap:wrap;gap:1.5vw;margin-top:2vh}
+#help label{display:inline-flex;align-items:center;gap:6px}#help input{accent-color:#86edfa}
+#gain{width:26vw}
+
+svg.thumb{display:none;pointer-events:none;position:absolute;width:clamp(64px,19.8vh,116px);height:auto;bottom:max(14%,env(safe-area-inset-bottom));stroke:#f1fdff;stroke-linecap:round;stroke-linejoin:round;fill:none;filter:drop-shadow(0 1px .85px #04101e) drop-shadow(0 0 3px #04213080);opacity:.72;transition:opacity .22s}
+.mobile #playfield:has(#game:not([hidden])) .thumb{display:block}
+.thumb.west{left:max(4.5%,env(safe-area-inset-left));transform:rotate(17deg)}
+.thumb.east{right:max(4.5%,env(safe-area-inset-right));transform:scaleX(-1) rotate(17deg)}
+svg.thumb.held{opacity:0;transition-duration:.055s}
+#playfield:has(.scoped) .thumb:not(.held){opacity:.5}
+</style></head><body><main id="playfield">
+<div id="rotate"><svg viewBox="0 0 80 70"><rect x="9" y="21" width="62" height="34" rx="6"/><path d="M16 33v10M59 16q-8-14-28-10l5-4m-5 4 6 5"/></svg><small>WHITEOUT</small><strong>Turn your phone sideways to play</strong></div>
+<div id="frame"></div><div id="scope" hidden aria-hidden="true"><svg viewBox="-150 -150 300 300" fill="none" stroke="#080d12" stroke-opacity=".82">
+<circle r="149.4" stroke-width="1.6"/><g id="bar"><path d="M68 0H135" stroke-width="3.6"/><path d="M21 0H67M25 -2V2M30 -2V2M35 -4V4M40 -2V2M45 -2V2M50 -6V6M55 -2V2M60 -2V2" stroke-width=".95"/></g>
+<use href="#bar" transform="rotate(90)"/><use href="#bar" transform="rotate(180)"/><use href="#bar" transform="rotate(270)"/>
+<text x="171" y="130" stroke="none" fill="#b8e5f9" font-family="monospace" font-size="18">2×</text></svg></div><div id="game" hidden>
+<div id="cold"></div><div id="hit"></div>
+<div id="task"><span id="step"></span><b id="objective"></b><span id="hint"></span></div>
+<div id="time"></div><button id="stop" aria-label="Pause">Ⅱ</button>
+<div id="marker"></div><div id="aim"></div><div id="target"></div><div id="notice"></div><div id="prompt"></div>
+<div id="suit">Suit <span id="hp"></span><i id="health"></i></div>
+<div id="tool">B3 / <span id="charge"></span><i id="energy"></i></div>
+</div>
+<section id="menu"><header><div class="logo"><svg viewBox="0 0 56 40"><path d="M3 36 22 5 40 36H3M19 36 36 8 53 36H44"/></svg>BARROS SPATIAL</div><span>07 &nbsp; / &nbsp; KESTREL</span></header>
+<div id="intro"><small id="tag">Arc &nbsp; / &nbsp; Alpine recovery unit</small><h1 id="title">WHITEOUT</h1>
+<p id="story">Kestrel Station has gone silent. Disable the rogue drones with your burst rifle and bring the mountain relay back online.</p>
+<div id="instructions">Left · Move / ↑ Aim / ↓ Reset ammo / Tap orb<br>Right · Look / Double-tap to fire / Hold to repeat</div><div id="install" hidden></div>
+<div class="row"><button id="play" disabled>Loading…</button><select id="level" aria-label="Difficulty"><option value="0">Story ▾</option><option value="1" selected>Standard ▾</option><option value="2">Storm ▾</option></select><button id="reset" hidden>New run</button></div>
+<div id="more" class="row"><button id="controls">Controls</button><select id="quality" aria-label="Rendering"><option value="native">Native ▾</option><option value="balanced">Balanced ▾</option></select><button id="sound">Audio on</button></div>
+<div id="help" hidden>Move with WASD or arrows. Drag to look if the mouse is free. Hold Shift to sprint. Space jumps. Left click or F fires a three-round burst. Hold to repeat. Hold right click or Q to aim. Disable the red drones. Use E beside a switch. Esc pauses. R resets ammo. Shift + R retries the checkpoint. G launches a glowing pulse ball.</div>
+</div><div id="foot"><span>67° 12′ N &nbsp;  / &nbsp; 3,810 M</span><span class="desktop">Single player &nbsp; • &nbsp; WebGL 2</span></div></section>
+</main>

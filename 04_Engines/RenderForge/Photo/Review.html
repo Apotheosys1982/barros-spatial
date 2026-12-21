@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arroyo · Garden residence · BARROS Spatial</title>
+<style>
+*{box-sizing:border-box}body{background:#f5f3eb;color:#282e21;font:16px/1.5 -apple-system,BlinkMacSystemFont,sans-serif;margin:auto;max-width:1520px;padding:0 4vw 72px}header,footer,.line{display:flex;align-items:center;justify-content:space-between;gap:1em;flex-wrap:wrap}
+header{border-bottom:1px solid #bdbeb2;min-height:70px;padding:12px 0}header b,small{font:600 12px/1.4 -apple-system,sans-serif;letter-spacing:.17em;text-transform:uppercase}header b span{color:#a65335}
+h1,h2{font:400 clamp(38px,5.4vw,88px)/1.05 Georgia,serif;letter-spacing:-.04em;margin:.44em 0 .22em}h2{font-size:clamp(30px,3.5vw,57px)}p{max-width:70ch;margin:10px 0 19px;color:#525949}
+a{color:#3b5137;text-underline-offset:4px}a.launch{display:inline-block;color:white;background:#334c35;padding:10px 19px;border-radius:28px;text-decoration:none}nav{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+button{font:inherit;font-size:14px;cursor:pointer;border:1px solid #c7cabe;border-radius:20px;padding:7px 15px;background:transparent;color:inherit}button:hover{background:#e5e4da}button[aria-pressed=true]{background:#293427;color:white;border-color:#293427}
+section{margin:36px 0 48px}figure{margin:0}img,video{display:block;width:100%;border-radius:5px}figcaption{margin-top:7px;color:#565b50;font-size:14px}
+#frame{position:relative;aspect-ratio:16/9;background:#263023;overflow:hidden;border-radius:6px;--pos:32%}#frame img{position:absolute;width:100%;height:100%;inset:0}#old{clip-path:inset(0 calc(100% - var(--pos)) 0 0)}#rule{position:absolute;top:0;height:100%;left:var(--pos);border-left:2px solid white;box-shadow:0 0 4px #0008}#rule:after{content:'↔';position:absolute;top:50%;left:0;transform:translate(-50%,-50%);font-size:21px;line-height:40px;text-align:center;width:40px;background:white;border-radius:50%}
+#frame input{position:absolute;inset:0;width:100%;height:100%;cursor:ew-resize;opacity:0;margin:0}#frame:focus-within{outline:3px solid #a65335}
+#frame small{position:absolute;top:14px;background:#132216c9;color:white;font-size:10px;padding:8px 12px;border-radius:18px}#l{left:14px}#r{right:14px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}.pair{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:18px 0 26px}
+footer{border-top:1px solid #c2c3ba;padding-top:24px}details{margin-top:2em}summary{cursor:pointer}#caption{margin:12px 0}
+@media(max-width:650px){.pair{grid-template-columns:1fr}header{gap:8px}header b{font-size:10px}.launch{font-size:13px}section{margin:25px 0}nav{gap:4px}button{font-size:12px;padding:7px 10px}}
+</style></head><body>
+<header><b>BARROS <span>Spatial</span></b><a class="launch" href="Arroyo.html">Enter residence ↗</a></header>
+<h1>Solace Garden Residence</h1>
+<div class="line"><small>Arroyo &nbsp; / &nbsp; private study &nbsp; · &nbsp; 012</small><a href="Arroyo-compact.html">Open compact edition ↗</a></div>
+<section><h2>A garden in Southern California</h2>
+<p>Choose a camera and drag the divider to compare the same view at 1600 × 900. Use the arrow keys for fine adjustments.</p>
+<nav id="views" aria-label="Inspection cameras"></nav>
+<div id="frame"><img id="now" alt="Arroyo"><img id="old" alt="Solstice"><small id="l">Solstice</small><small id="r">Arroyo</small><div id="rule"></div><input type="range" min="0" max="100" value="32" aria-label="Amount of Solstice visible"></div>
+<div class="line"><span id="caption" aria-live="polite"></span><a id="full">Open native 4K</a></div>
+</section>
+<section><small>01 &nbsp; / &nbsp; The walk</small><h2>From the garden to the vanity</h2>
+<p>Open the <a href="Arroyo.html">residence</a> to walk, drag to look around, or select a room on the floor plan. This film samples the same tour at 24 frames per second. Live performance varies.</p>
+<video controls playsinline preload="none" poster="proof/rt/east.jpg" src="Walk.mp4"></video></section>
+<section><small>02 &nbsp; / &nbsp; Front glass</small><h2>Where the garden meets the living room</h2>
+<p>Follow the hazy patch on the right pane. The moving viewpoint reflects the actual garden while leaving the couch and curtain visible. Rear and side windows still use local probes.</p>
+<div class="grid" id="optics"></div></section>
+<section><small>03 &nbsp; / &nbsp; Planting</small><h2>At blade height</h2>
+<div class="pair" id="turf"></div>
+<p>The two passes use the same ground-level viewpoint. The grass still has close-up repetition. The crown comparison below looks outward from the porch. The three canopy options are available on the floor plan.</p>
+<div class="grid" id="trees"></div></section>
+<section><small>04 &nbsp; / &nbsp; Translation</small><h2>Traveling light</h2>
+<p>The compact file keeps the geometry and lighting fields and uses WebP for selected texture sources. Open the frames to inspect the plaster and the grain of the door.</p>
+<div class="pair" id="packing"></div></section>
+<section><small>05 &nbsp; / &nbsp; Independent daylight</small><h2>How the light differs</h2>
+<p>Each pair shares a camera and uses explicit tree geometry. Chrome renders the left image and Mitsuba calculates the right on CPU. Compare the shaded recess, light through the window and the sky. These checks show broad differences. Sampling noise, glazing approximations and different sky models limit the conclusions.</p>
+<div id="checks"></div>
+<p>The last two cameras were withheld until the playable file was frozen. The operator’s reference images remain private.</p></section>
+<footer><div class="line"><b>BARROS Spatial</b><a href="RESULTS.md">Read the technical review ↗</a></div><p>Solace &nbsp; · &nbsp; Arroyo &nbsp; / &nbsp; Local review only</p></footer>
+<script>
+const get=k=>document.getElementById(k)
+const views={
+listing:['Garden entry','Compare the roofline, shade beneath the canopy and planting around the steps.'],
+street:['Front','The bedroom lamp is visible through the reflected garden.'],
+east:['Side yard','Look for the hose, citrus pots and service walk.'],
+glass:['Glass','The reflected scene moves with your viewpoint in the walkthrough.'],
+porch:['Porch','Look along the cedar boards toward the olive tree.'],
+garden:['Gate','The grove sits between the boundary and neighboring roofs.'],
+lawn:['Grass','An inspection camera just above the lawn.'],
+threshold:['Steps','Look at the pores, slab edges and moving pattern of light and shade.'],
+stucco:['Plaster','A material inspection close to the sconce, inside walking clearance.'],
+rear:['Back wall','See the side elevations with the new sky and landscaping.'],
+detail:['Detail','Compare how the edges meet the daylight.'],
+living:['Living','Sun and sky enter the original living room.'],
+kitchen:['Kitchen','Look along the line of cabinets.'],
+bedroom:['Bedroom','Compare the bedding and light on the wall.'],
+bath:['Bath','Inspect the shower and the vanity mirror.']}
+function select(k){
+ get('old').src='proof/before/'+k+'.jpg';get('now').src='proof/rt/'+k+'.jpg'
+ get('caption').textContent=views[k][1]
+ let hd=['listing','glass'].includes(k)
+ get('full').textContent=hd?'Open native 4K ↗':'Open native 900p ↗'
+ get('full').href=(hd?'proof/4k/':'proof/rt/')+k+'.jpg'
+ for(let b of get('views').children)b.setAttribute('aria-pressed',b.value===k)
+}
+for(let [k,[label]] of Object.entries(views)){let b=document.createElement('button');b.textContent=label;b.value=k;b.onclick=()=>select(k);get('views').append(b)}
+get('frame').querySelector('input').oninput=e=>get('frame').style.setProperty('--pos',e.target.value+'%')
+select('listing')
+function fig(folder,file,caption){
+ const f=document.createElement('figure'),a=document.createElement('a'),i=document.createElement('img'),l=document.createElement('figcaption');a.href=file;i.src=file;i.alt=caption;i.loading='lazy';l.textContent=caption;a.append(i);f.append(a,l);folder.append(f)
+}
+
+for(let [k,n] of [['probe','Fixed probe · coated'],['clear','Live reflection · clear pane'],['glass','Live reflection · solar-control approximation']])fig(get('optics'),'proof/rt/'+k+'.jpg',n)
+fig(get('turf'),'proof/panel/rt/lawn.jpg','First review · cut grass')
+fig(get('turf'),'proof/rt/lawn.jpg','Arroyo · mixed cut and bent blades')
+for(let k of ['mesh','gaussian','hybrid'])fig(get('trees'),'proof/rt/'+k+'.jpg',k[0].toUpperCase()+k.slice(1))
+for(let k of ['rt','compact'])fig(get('packing'),'proof/'+k+'/glass.jpg',k==='rt'?'Full':'Compact')
+for(let [k,title] of Object.entries({facade:'Approach',orchard:'Orchard','blind-glass':'Porch · held out','blind-interior':'Interior · held out'})){
+let pair=document.createElement('div');pair.className='pair';get('checks').append(pair)
+fig(pair,'reference/'+k+'-rt.png',title+' · Chrome')
+fig(pair,'reference/'+k+'-path.png',title+' · Mitsuba · '+(k==='facade'?'256':'24')+' samples per pixel')}
+</script></body></html>

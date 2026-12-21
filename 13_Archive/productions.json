@@ -1,0 +1,167 @@
+{
+  "alpine": {
+    "title": "ALPINE • Supernova",
+    "roots": [
+      "04_Engines/CapabilityForge/Avalanche-Crown",
+      "04_Engines/CapabilityForge/Continuous-Air-154",
+      "04_Engines/CapabilityForge/Heel-Grabs-153",
+      "04_Engines/CapabilityForge/MF-ALP-002",
+      "04_Engines/CapabilityForge/MF-ALP-003",
+      "04_Engines/CapabilityForge/MF-ALP-004",
+      "04_Engines/CapabilityForge/MF-ALP-005",
+      "04_Engines/CapabilityForge/MF-ALP-006",
+      "04_Engines/CapabilityForge/MF-ALP-007",
+      "04_Engines/CapabilityForge/MF-ALP-008",
+      "04_Engines/CapabilityForge/MF-ALP-009",
+      "04_Engines/CapabilityForge/MF-ALP-010",
+      "04_Engines/CapabilityForge/MF-ALP-011",
+      "04_Engines/CapabilityForge/MF-ALP-012",
+      "04_Engines/CapabilityForge/MF-ALP-013",
+      "04_Engines/CapabilityForge/MF-ALP-014",
+      "04_Engines/CapabilityForge/MF-ALP-015",
+      "04_Engines/CapabilityForge/MF-ALP-016",
+      "04_Engines/CapabilityForge/MF-ALP-017",
+      "04_Engines/CapabilityForge/MF-ALP-018",
+      "04_Engines/CapabilityForge/MF-ALP-019",
+      "04_Engines/CapabilityForge/MF-ALP-020",
+      "04_Engines/CapabilityForge/MF-ALP-021",
+      "04_Engines/CapabilityForge/MF-ALP-022",
+      "04_Engines/CapabilityForge/MF-ALP-023",
+      "04_Engines/CapabilityForge/MeshForge",
+      "04_Engines/CapabilityForge/MeshForge-V0.2",
+      "04_Engines/CapabilityForge/MeshForge-V0.4",
+      "04_Engines/CapabilityForge/Trick-Pad-151",
+      "04_Engines/CapabilityForge/Trick-Pad-152",
+      "04_Engines/GameAudioForge",
+      "04_Engines/MotionForge",
+      "04_Engines/PerceptualForge/ALPINE",
+      "04_Engines/ReplayForge"
+    ],
+    "production": "04_Engines/CapabilityForge/Continuous-Air-154/web",
+    "history": "10_Releases/ALPINE-Supernova-1.0",
+    "examples": [
+      "04_Engines/CapabilityForge/Continuous-Air-154/web/index.html"
+    ]
+  },
+  "frontier-ground": {
+    "title": "Frontier Ground",
+    "roots": [
+      "04_Engines/Frontier-Party",
+      "04_Engines/Frontier-Performance",
+      "04_Engines/Frontier-Recreation",
+      "04_Engines/GameAudioForge",
+      "04_Engines/MotionForge",
+      "04_Engines/ScultaForge",
+      "04_Engines/WorldForge"
+    ],
+    "production": "04_Engines/WorldForge/dist",
+    "history": "10_Releases/FG-RES-003",
+    "examples": [
+      "04_Engines/WorldForge/dist/index.html"
+    ]
+  },
+  "whiteout": {
+    "title": "WHITEOUT • Ridge and Beyond",
+    "roots": [
+      "04_Engines/RenderForge/Whiteout",
+      "04_Engines/RenderForge/Whiteout-Arc",
+      "04_Engines/RenderForge/Whiteout-Ashera",
+      "04_Engines/RenderForge/Whiteout-Beyond",
+      "04_Engines/RenderForge/Whiteout-Burst",
+      "04_Engines/RenderForge/Whiteout-Flow",
+      "04_Engines/RenderForge/Whiteout-Kinetic",
+      "04_Engines/RenderForge/Whiteout-Ridge",
+      "04_Engines/RenderForge/Whiteout-Windup"
+    ],
+    "production": "10_Releases/Whiteout-Netlify-Beyond",
+    "history": "10_Releases/Whiteout-Netlify-Ridge",
+    "examples": [
+      "10_Releases/Whiteout-Netlify-Beyond/public/index.html"
+    ]
+  },
+  "solace": {
+    "title": "Solace • Arroyo, Continuity and Solstice",
+    "roots": [
+      "04_Engines/RenderForge/Ceiling",
+      "04_Engines/RenderForge/Photo",
+      "04_Engines/RenderForge/Radiance",
+      "04_Engines/RenderForge/Solace",
+      "04_Engines/RenderForge/V2"
+    ],
+    "production": "10_Releases/Arroyo-Netlify-v1",
+    "history": "14_Recovery/Workspace/BARROS-Recovery/solace-v2",
+    "examples": [
+      "10_Releases/Arroyo-Netlify-v1/public/index.html"
+    ]
+  },
+  "aether": {
+    "title": "Aether Observatory",
+    "roots": [
+      "04_Engines/RenderForge/Aether",
+      "04_Engines/RenderForge/Ascendant",
+      "04_Engines/RenderForge/Atelier",
+      "04_Engines/RenderForge/AtelierStudy",
+      "04_Engines/RenderForge/Meridian",
+      "04_Engines/RenderForge/Summit",
+      "04_Engines/RenderForge/Zenith"
+    ],
+    "production": "04_Engines/RenderForge/Zenith",
+    "history": "14_Recovery/Workspace/BARROS-Recovery/aether",
+    "examples": [
+      "04_Engines/RenderForge/Zenith/Aether.html",
+      "04_Engines/RenderForge/Zenith/Review.html",
+      "04_Engines/RenderForge/Zenith/shell.html"
+    ]
+  },
+  "salt-hall": {
+    "title": "Salt Hall • Micro, Fidelity and Ink",
+    "roots": [
+      "04_Engines/LightForge",
+      "04_Engines/WorldForge"
+    ],
+    "production": "04_Engines/LightForge/dist",
+    "history": "10_Releases/LF-AI-003",
+    "examples": [
+      "04_Engines/LightForge/dist/Fidelity.html",
+      "04_Engines/LightForge/dist/Micro.html"
+    ]
+  },
+  "lanternwood": {
+    "title": "Lanternwood",
+    "roots": [
+      "04_Engines/PocketForge",
+      "04_Engines/PocketForge-Grove",
+      "04_Engines/PocketForge-Roam",
+      "04_Engines/PocketForge-Trail"
+    ],
+    "production": "14_Recovery/Desktop/Lanternwood.app",
+    "history": "14_Recovery/Workspace/BARROS-Recovery/lanternwood",
+    "examples": [
+      "14_Recovery/Desktop/Lanternwood.app/Contents/Info.plist"
+    ]
+  },
+  "characterforge": {
+    "title": "CharacterForge • Mishellxy",
+    "roots": [
+      "04_Engines/CharacterForge"
+    ],
+    "production": "04_Engines/CharacterForge/dist",
+    "history": "14_Recovery/Workspace/BARROS-Recovery/mishellxy",
+    "examples": [
+      "04_Engines/CharacterForge/dist/index.html",
+      "04_Engines/CharacterForge/dist/v0.2.0/index.html"
+    ]
+  },
+  "motionforge": {
+    "title": "MotionForge and WorldShell",
+    "roots": [
+      "04_Engines/MotionForge",
+      "04_Engines/WorldForge"
+    ],
+    "production": "04_Engines/WorldForge/dist",
+    "history": "09_Verification/motionforge",
+    "examples": [
+      "04_Engines/WorldForge/dist/index.html"
+    ]
+  }
+}

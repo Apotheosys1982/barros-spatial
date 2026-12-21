@@ -1,6 +1,7 @@
+import {knobs} from './creator.js';
 import * as T from 'three';
 
-export function createLighting(scene, renderer, atmosphere, settings) {
+export function createLighting(scene, renderer, atmosphere) {
   const sun = new T.DirectionalLight();
   const ambient = new T.HemisphereLight();
   sun.shadow.normalBias = .08;
@@ -10,9 +11,7 @@ export function createLighting(scene, renderer, atmosphere, settings) {
   sun.shadow.camera.far = 176;
   scene.add(sun,sun.target,ambient);
   return {
-    set(name, profile) {
-      if (!Object.hasOwn(settings.presets, name)) throw new Error('Unknown lighting preset.');
-      const preset = settings.presets[name];
+    set(preset, profile) {
       const direction = new T.Vector3(...preset.direction).normalize();
       sun.position.copy(direction).multiplyScalar(85);
       sun.color.set(preset.sun);
@@ -20,7 +19,7 @@ export function createLighting(scene, renderer, atmosphere, settings) {
       ambient.color.set(preset.sky);
       ambient.groundColor.set(preset.ground);
       ambient.intensity = preset.ambientIntensity;
-      renderer.toneMappingExposure = preset.exposure;
+      renderer.toneMappingExposure = preset.exposure*knobs.exposure.value;
       sun.castShadow = profile.shadowSize > 0;
       if (sun.shadow.mapSize.x !== profile.shadowSize) {
         sun.shadow.map?.dispose();
@@ -31,7 +30,7 @@ export function createLighting(scene, renderer, atmosphere, settings) {
         bottom:-profile.shadowRadius,top:profile.shadowRadius});
       sun.shadow.camera.updateProjectionMatrix();
       renderer.shadowMap.needsUpdate = true;
-      atmosphere.setSun(direction,preset.sun);
+      atmosphere.setSky(direction,preset);
     },
     dispose() { sun.shadow.dispose(); sun.removeFromParent(); sun.target.removeFromParent(); ambient.removeFromParent(); }
   };

@@ -1,0 +1,3 @@
+local/checkpoints/config.yaml: OK
+local/checkpoints/model.ckpt: OK
+local/dino/config.json: OK

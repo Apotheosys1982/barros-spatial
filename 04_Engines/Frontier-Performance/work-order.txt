@@ -1,0 +1,401 @@
+Bro, you’re right to flag this. Before we introduce PURRCORE or any additional major expansion, we need a dedicated performance engineering cycle.
+
+The report contains one extremely encouraging result and one significant concern.
+
+01 — Performance assessment
+
+Original distribution
+
+4.31 MB
+
+Expanded distribution
+
+4.40 MB
+
+Only 2.18% reported growth
+
+Desktop rendering performance
+
+Target
+
+60 FPS
+
+Expanded
+
+30 FPS
+
+60 FPS frame budget
+
+16.67 ms
+
+30 FPS frame interval
+
+33.33 ms
+
+Adding twelve expanded treehouses, autonomous recreational intelligence, furniture customization and several mini-games while increasing the distribution by roughly 90 KB is impressive.
+
+But distribution size and runtime computational expense are fundamentally different things.
+
+We may have introduced systems that are relatively inexpensive to distribute but expensive to execute simultaneously.
+
+Also, the report doesn’t establish whether the game is actually computationally limited to 30 FPS or whether the benchmark is encountering a browser, synchronization or frame-rate cap. We need to determine that before changing anything.
+
+02 — Where I suspect the problem is
+
+Subsystem	Potential performance problem	Investigation priority
+Expanded treehouses	Invisible interiors remaining active	Critical
+Autonomous animals	Excessive navigation and decision updates	Critical
+Customizable lighting	Additional dynamic lights and shadow passes	High
+Trampoline	Continuous multi-body physics calculations	High
+Indoor sports	Physics and activity simulation outside player view	High
+Furniture customization	Increased object counts and draw calls	High
+Water Balloon Party	Temporary objects and particle allocation	Medium
+Interior transitions	Resources remaining resident after departure	High
+
+These are hypotheses, not verified findings.
+
+My biggest architectural concern is whether Codex has added all of these capabilities correctly but has effectively made them run concurrently, regardless of where the player is.
+
+The entire world needs to remain logically alive. It does not need to remain fully rendered and simulated at 60 Hz.
+
+03 — Introduce simulation levels of detail
+
+This is something I’d make a permanent BARROS Spatial architectural capability.
+
+Simulation tier	Environment	Execution policy
+Tier 0	Player and immediate surroundings	Full rendering and physics
+Tier 1	Nearby visible activities	High-fidelity simulation
+Tier 2	Nearby but obscured activities	Reduced-frequency simulation
+Tier 3	Distant animals and activities	Simplified behavioral simulation
+Tier 4	Unoccupied interiors	Persistent state without active rendering
+
+For example, if you’re standing beside the swimming pool, the eleven treehouses you’re not occupying shouldn’t necessarily be executing lighting, animation and detailed collision calculations.
+
+The animals inside them can still play, sleep and socialize. Their logical activities should continue, while detailed simulation is restored when needed.
+
+This becomes even more important when PURRCORE enters production.
+
+FG-PERF-002 — Performance Recovery Work Order
+
+BARROSSpatial:
+  Production:
+    WorkOrder: FG-PERF-002
+    Title: Frontier Ground Performance Recovery
+    Baseline: RecreationAndImagination
+    ExecutionMode: ArchitectureHardening
+    PrimaryObjective: RecoverSustained60FPS
+    SecondaryObjective: EstablishScalableWorldSimulation
+    Authorization: CompletePerformanceEngineeringCycle
+  Invariants:
+    PreserveAllAcceptedFeatures: true
+    PreserveExistingVisualQuality: true
+    PreserveAllTwelveExpandedTreehouses: true
+    PreserveAutonomousAnimalRecreation: true
+    PreserveTrampolinePhysics: true
+    PreserveIndoorSports: true
+    PreserveBirdRecreationMode: true
+    PreserveFurnitureCustomization: true
+    PreservePersistentLayouts: true
+    PreserveIndividualAnimalPersonalities: true
+    PreserveOfflineExecution: true
+    PreservePreviousAcceptedProductions: true
+    PerformanceRecoveryThroughFeatureRemoval: prohibited
+    ArbitraryVisualQualityReduction: prohibited
+    UnsupportedOptimizationClaims: prohibited
+  Phase01_PerformanceDiagnosis:
+    BaselineComparison:
+      OriginalFrontierGround: required
+      RecreationAndImagination: required
+      IdenticalHardware: required
+      IdenticalBrowserConfiguration: required
+      IdenticalResolution: required
+      IdenticalCameraPaths: required
+      IdenticalMeasurementConditions: required
+    InvestigateFrameRateLimitation:
+      BrowserSynchronization: true
+      DisplayRefreshRate: true
+      ApplicationFrameRateCaps: true
+      FixedTimestepImplementation: true
+      CPUFrameTime: true
+      GPUFrameTime: true
+      BrowserVisibilityAndThrottling: true
+    Instrumentation:
+      - CPUFrameTime
+      - GPUFrameTimeWhereSupported
+      - RenderingTime
+      - PhysicsStepTime
+      - NPCDecisionTime
+      - NavigationTime
+      - AnimationUpdateTime
+      - DrawCalls
+      - VisibleTriangleCount
+      - ActiveSceneNodes
+      - ActiveLightCount
+      - ShadowPassCount
+      - ActiveRigidBodies
+      - ResourceAllocation
+      - GarbageCollectionStalls
+      - FrameTimePercentiles
+    RequiredOutcome:
+      IdentifyMeasuredRootCausesBeforeApplyingCorrections: true
+  Phase02_SubsystemIsolation:
+    DiagnosticMode:
+      IntroduceTemporaryIndependentSubsystemControls: true
+    ProfileIndividually:
+      - OriginalEnvironment
+      - ExpandedTreehouseInteriors
+      - TrampolineSimulation
+      - AutonomousAnimalNavigation
+      - AutonomousIndoorSports
+      - FurnitureCustomization
+      - DynamicLighting
+      - ShadowRendering
+      - BirdRecreation
+      - BackgroundSimulation
+    RequiredComparisons:
+      IndividualSubsystemCost: true
+      CombinedSubsystemCost: true
+      CrossSubsystemInteractions: true
+      WorstCaseConcurrentActivity: true
+    Prohibit:
+      - Guessing which subsystem is responsible.
+      - Removing features as a final optimization.
+      - Confusing temporary diagnostic disabling with production fixes.
+  Phase03_SimulationLOD:
+    ProposedCapability:
+      Name: SimulationForge
+    Objective:
+      Separate logical world continuity from expensive
+      high-frequency rendering and physical simulation.
+    SimulationTiers:
+      Tier00_Full:
+        Context: PlayerAndImmediateSurroundings
+        DetailedPhysics: true
+        DetailedAnimation: true
+        DetailedRendering: true
+        FullInteractionResponsiveness: true
+      Tier01_Visible:
+        Context: NearbyVisibleActivities
+        DetailedRendering: true
+        AdaptiveSimulationFrequency: true
+        PreserveVisualContinuity: true
+      Tier02_Obscured:
+        Context: NearbyNonVisibleActivities
+        RenderingRequired: false
+        ReducedSimulationFrequency: true
+        PreserveLogicalActivityState: true
+      Tier03_Distant:
+        Context: DistantAnimalsAndRecreation
+        SimplifiedBehavioralSimulation: true
+        DetailedRenderingRequired: false
+        DetailedPhysicsWhenUnnecessary: false
+      Tier04_Dormant:
+        Context: UnoccupiedOrInactiveInteriorSpaces
+        PreservePersistentState: true
+        SuspendUnnecessarySimulation: true
+        SuspendUnnecessaryRendering: true
+        RestoreOnDemand: true
+    TransitionRequirements:
+      DistanceHysteresis: true
+      VisibilityAwareness: true
+      PredictiveActivation: true
+      SmoothStateRestoration: true
+      PreventRepeatedActivationThrashing: true
+      PreserveCharacterLocations: true
+      PreserveActivityProgress: true
+      PreserveFurnitureLayouts: true
+      PreventVisibleSimulationDiscontinuities: true
+    FrequencySelection:
+      DetermineThroughMeasuredTesting: true
+      AvoidArbitraryGlobalUpdateRates: true
+  Phase04_InteriorResourceManagement:
+    Target: AllTwelveExpandedTreehouses
+    Architecture:
+      IndependentInteriorSceneManagement: true
+      InteriorVisibilityIsolation: true
+      SelectiveResourceActivation: true
+      SharedAssetRegistry: true
+      ReferenceCountedResourceManagement: true
+      PredictiveInteriorLoading: true
+    Requirements:
+      - Do not render interiors that cannot be seen.
+      - Suspend unnecessary interior animation updates.
+      - Suspend unnecessary detailed collision calculations.
+      - Preserve customized interior state.
+      - Preserve logical NPC occupancy and activities.
+      - Restore detailed simulation before player entry.
+      - Reuse shared geometry and material resources.
+      - Prevent repeated loading and disposal instability.
+    Verification:
+      TestEveryTreehouseIndependently: true
+      TestRepeatedInteriorTransitions: true
+      DetectMemoryGrowth: true
+      DetectInactiveSceneResourceConsumption: true
+  Phase05_AnimalIntelligenceOptimization:
+    DecisionScheduling:
+      StaggerNPCDecisionUpdates: true
+      SeparateDecisionFrequencyFromRenderFrequency: true
+      CacheStableBehavioralDecisions: true
+      AvoidRedundantNavigationRequests: true
+      MaintainIndividualAnimalPreferences: true
+    Navigation:
+      ReuseValidPaths: true
+      InvalidatePathsOnlyWhenNecessary: true
+      UpdateNavigationAfterFurnitureChanges: true
+      PreserveObstacleAwareness: true
+    SocialRecreation:
+      EventDrivenActivityCoordination: true
+      AvoidRedundantParticipantPolling: true
+      PreserveIndependentNPCParticipation: true
+    ActivityState:
+      PersistentActivityLifecycle: true
+      SimplifiedDistantActivityProgression: true
+      SeamlessDetailedActivityRestoration: true
+  Phase06_PhysicsOptimization:
+    RecreationalPhysics:
+      SpatialBroadphaseOptimization: true
+      SleepingInactiveBodies: true
+      AppropriateCollisionFiltering: true
+      PooledTemporaryObjects: true
+      AvoidUnnecessaryCollisionTests: true
+    Maintain:
+      - Stable trampoline behavior.
+      - Multi-animal trampoline occupancy.
+      - Responsive sports-ball interactions.
+      - Reliable scoring detection.
+      - Existing animal movement quality.
+    PhysicsTimestep:
+      DecoupleFromRenderingWhereAppropriate: true
+      BoundCatchupWork: true
+      PreserveSimulationStability: true
+  Phase07_RenderingOptimization:
+    Geometry:
+      FrustumCulling: true
+      AppropriateOcclusionCulling: true
+      InstancingRepeatedGeometry: true
+      CompatibleStaticMeshBatching: true
+      AppropriateGeometryLOD: true
+    Materials:
+      SharedMaterialRegistry: true
+      ShaderVariantManagement: true
+      ReduceRedundantMaterialInstances: true
+      PreserveAcceptedMaterialAppearance: true
+    Lighting:
+      VisibilityAwareLightActivation: true
+      SelectiveShadowUpdates: true
+      ReuseStaticLightingWhereAppropriate: true
+      PreserveFunctionalCustomizableLamps: true
+      PreserveExistingDayNightBehavior: true
+    RenderingInvariants:
+      MaintainApprovedArtDirection: true
+      MaintainSurfaceDetail: true
+      MaintainEnvironmentalCoherence: true
+      RequireMatchedVisualRegressionInspection: true
+  Phase08_ModularActivityArchitecture:
+    Purpose:
+      Prepare Frontier Ground for additional standalone-capable
+      game modules without accumulating permanent runtime overhead.
+    ModuleLifecycle:
+      - Registered
+      - Dormant
+      - Preparing
+      - Active
+      - Suspended
+      - Unloaded
+    Requirements:
+      IndependentResourceOwnership: true
+      IndependentSimulationScheduling: true
+      IndependentActivationAndDeactivation: true
+      SharedAssetReuse: true
+      PersistentModuleState: true
+      ExplicitResourceCleanup: true
+    FutureCompatibility:
+      PURRCORE: true
+      AdditionalSportsModules: true
+      IndependentGameExport: true
+    ScopeBoundary:
+      DoNotBeginPURRCOREProductionDuringPerformanceRecovery: true
+  Phase09_QualificationRecovery:
+    ExistingReportedQualifications:
+      TotalTrackedInstructionLines: 799
+      PartialQualifications: 208
+    RequiredActions:
+      RecoverActualScopeLedger: true
+      ClassifyOutstandingQualifications: true
+      IdentifyPerformanceRelatedQualifications: true
+      ResolveAuthorizedEngineeringDeficiencies: true
+      PreserveHonestArtisticAcceptanceStatus: true
+    Prohibit:
+      - Closing qualifications without evidence.
+      - Treating instruction-line count as feature count.
+      - Concealing unresolved defects.
+  Phase10_BLACKBOX_PerformanceVerification:
+    BenchmarkConditions:
+      MatchedEnvironment: true
+      RepeatableCameraPaths: true
+      DocumentedHardware: true
+      DocumentedBrowserConfiguration: true
+      MultipleRepeatedRuns: true
+    TestScenarios:
+      - General outdoor exploration.
+      - Swimming pool area.
+      - Simultaneous trampoline participation.
+      - Autonomous indoor sports.
+      - Bird recreation mode.
+      - Expanded treehouse exploration.
+      - Repeated treehouse transitions.
+      - Furniture customization.
+      - Worst-case concurrent autonomous activities.
+    SustainedTest:
+      MinimumDuration: 15Minutes
+      RecordThermalPerformance: true
+      RecordMemoryBehavior: true
+      RecordFrameTimeDistribution: true
+    PerformanceObjectives:
+      PreferredSustainedFPS: 60
+      PreferredFrameBudgetMilliseconds: 16.67
+      MeasureAverageFPS: true
+      MeasureMedianFrameTime: true
+      MeasureP95FrameTime: true
+      MeasureP99FrameTime: true
+      MeasureLongFrameEvents: true
+      MeasurePerformanceRegression: true
+    MobileQualification:
+      SeparateEmulationFromPhysicalDeviceResults: true
+      DoNotClaimPhysicalMobileVerificationWithoutTesting: true
+  Phase11_Delivery:
+    RequiredArtifacts:
+      - Optimized playable Frontier Ground build.
+      - Editable source package.
+      - Matched before-and-after benchmark report.
+      - Subsystem performance cost breakdown.
+      - Frame-time analysis.
+      - Memory and resource-management analysis.
+      - Visual regression comparison gallery.
+      - Sustained gameplay recording.
+      - Updated BLACKBOX ledger.
+      - SimulationForge architecture documentation.
+      - Preserved baseline checkpoint.
+    CompletionStandard:
+      Demonstrate measured performance improvements without
+      sacrificing previously accepted functionality or artistic quality.
+    Publication:
+      AutomaticExternalPublication: false
+    FinalGate:
+      PerformanceRecoveryVerified: required
+      VisualRegressionInspection: required
+      FeatureRegressionInspection: required
+      OutstandingLimitationsDisclosed: required
+      OperatorAcceptance: pending
+
+04 — Why this matters for PURRCORE
+
+If we don’t resolve this now, every subsequent mini-game risks imposing another permanent computational expense on Frontier Ground.
+
+But if we establish SimulationForge and independent module lifecycles now, we could eventually have twenty recreational facilities, numerous customizable interiors and dozens of autonomous animals without necessarily simulating every detail of all of them simultaneously.
+
+That’s the architecture I want us pursuing.
+
+World complexity should be able to increase independently of the amount of computation required at any given moment.
+
+My recommendation is to make PURRCORE the next creative production, but make performance recovery and scalable simulation architecture the immediate engineering assignment.

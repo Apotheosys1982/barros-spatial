@@ -1,0 +1,710 @@
+[
+ [
+  "post",
+  "village",
+  {
+   "letter": true
+  },
+  {
+   "npc": 0,
+   "audio": 0.30000001192092896,
+   "cpu": 1.399999976158142,
+   "calls": 106,
+   "triangles": 179338,
+   "textures": 28,
+   "geometry": 27,
+   "actors": 3,
+   "lights": 4,
+   "shadow": 1,
+   "load": 25.900000035762787,
+   "total": 1.800000011920929,
+   "t": 1158.9,
+   "frame": 13
+  }
+ ],
+ [
+  "crown",
+  "oak",
+  {
+   "letter": true
+  },
+  {
+   "npc": 0,
+   "audio": 0.10000002384185791,
+   "cpu": 1.0999999642372131,
+   "calls": 85,
+   "triangles": 155462,
+   "textures": 23,
+   "geometry": 24,
+   "actors": 2,
+   "lights": 4,
+   "shadow": 1,
+   "load": 33.89999997615814,
+   "total": 1.300000011920929,
+   "t": 3892.2,
+   "frame": 94
+  }
+ ],
+ [
+  "upstairs",
+  "loft",
+  {
+   "letter": true
+  },
+  {
+   "npc": 0,
+   "audio": 0,
+   "cpu": 1.0999999642372131,
+   "calls": 49,
+   "triangles": 14084,
+   "textures": 18,
+   "geometry": 19,
+   "actors": 1,
+   "lights": 4,
+   "shadow": 1,
+   "load": 14,
+   "total": 1.199999988079071,
+   "t": 6058.8,
+   "frame": 158
+  }
+ ],
+ [
+  "brass",
+  "loft",
+  {
+   "letter": true,
+   "key": true
+  },
+  {
+   "npc": 0,
+   "audio": 0,
+   "cpu": 0.6000000238418579,
+   "calls": 49,
+   "triangles": 14084,
+   "textures": 18,
+   "geometry": 19,
+   "actors": 1,
+   "lights": 4,
+   "shadow": 1,
+   "load": 14,
+   "total": 0.699999988079071,
+   "t": 7758.7,
+   "frame": 207
+  }
+ ],
+ [
+  "down",
+  "oak",
+  {
+   "letter": true,
+   "key": true
+  },
+  {
+   "npc": 0.10000002384185791,
+   "audio": 0,
+   "cpu": 0.5,
+   "calls": 85,
+   "triangles": 155462,
+   "textures": 23,
+   "geometry": 24,
+   "actors": 2,
+   "lights": 4,
+   "shadow": 1,
+   "load": 12.400000035762787,
+   "total": 0.6000000238418579,
+   "t": 9325.2,
+   "frame": 253
+  }
+ ],
+ [
+  "stamp1",
+  "oak",
+  {
+   "letter": true,
+   "key": true,
+   "stamp1": true
+  },
+  {
+   "npc": 0.10000002384185791,
+   "audio": 0,
+   "cpu": 1.5,
+   "calls": 88,
+   "triangles": 157224,
+   "textures": 24,
+   "geometry": 24,
+   "actors": 2,
+   "lights": 4,
+   "shadow": 1,
+   "load": 12.400000035762787,
+   "total": 1.7999999523162842,
+   "t": 11125.2,
+   "frame": 305
+  }
+ ],
+ [
+  "home",
+  "village",
+  {
+   "letter": true,
+   "key": true,
+   "stamp1": true
+  },
+  {
+   "npc": 0,
+   "audio": 0,
+   "cpu": 2.099999964237213,
+   "calls": 106,
+   "triangles": 179338,
+   "textures": 28,
+   "geometry": 27,
+   "actors": 3,
+   "lights": 4,
+   "shadow": 1,
+   "load": 18.80000001192093,
+   "total": 2.399999976158142,
+   "t": 14058.4,
+   "frame": 392
+  }
+ ],
+ [
+  "west",
+  "mill",
+  {
+   "letter": true,
+   "key": true,
+   "stamp1": true
+  },
+  {
+   "npc": 0,
+   "audio": 0,
+   "cpu": 0.8999999761581421,
+   "calls": 95,
+   "triangles": 88726,
+   "textures": 23,
+   "geometry": 21,
+   "actors": 1,
+   "lights": 4,
+   "shadow": 1,
+   "load": 10.100000023841858,
+   "total": 1.100000023841858,
+   "t": 16591.6,
+   "frame": 449
+  }
+ ],
+ [
+  "wheel",
+  "mill",
+  {
+   "letter": true,
+   "key": true,
+   "stamp1": true,
+   "turn": true
+  },
+  {
+   "npc": 0,
+   "audio": 0,
+   "cpu": 2.899999976158142,
+   "calls": 95,
+   "triangles": 88726,
+   "textures": 23,
+   "geometry": 21,
+   "actors": 1,
+   "lights": 4,
+   "shadow": 1,
+   "load": 10.100000023841858,
+   "total": 3.199999988079071,
+   "t": 18491.5,
+   "frame": 504
+  }
+ ],
+ [
+  "wheel",
+  "mill",
+  {
+   "letter": true,
+   "key": true,
+   "stamp1": true,
+   "turn": true,
+   "mill": true
+  },
+  {
+   "npc": 0,
+   "audio": 0,
+   "cpu": 2.899999976158142,
+   "calls": 95,
+   "triangles": 88726,
+   "textures": 23,
+   "geometry": 21,
+   "actors": 1,
+   "lights": 4,
+   "shadow": 1,
+   "load": 10.100000023841858,
+   "total": 3.200000047683716,
+   "t": 18758.2,
+   "frame": 510
+  }
+ ],
+ [
+  "stamp2",
+  "mill",
+  {
+   "letter": true,
+   "key": true,
+   "stamp1": true,
+   "turn": true,
+   "mill": true,
+   "stamp2": true
+  },
+  {
+   "npc": 0,
+   "audio": 0,
+   "cpu": 2.400000035762787,
+   "calls": 90,
+   "triangles": 88670,
+   "textures": 24,
+   "geometry": 21,
+   "actors": 1,
+   "lights": 4,
+   "shadow": 1,
+   "load": 10.100000023841858,
+   "total": 2.599999964237213,
+   "t": 20358.2,
+   "frame": 556
+  }
+ ],
+ [
+  "ford",
+  "village",
+  {
+   "letter": true,
+   "key": true,
+   "stamp1": true,
+   "turn": true,
+   "mill": true,
+   "stamp2": true
+  },
+  {
+   "npc": 0,
+   "audio": 0,
+   "cpu": 1.800000011920929,
+   "calls": 106,
+   "triangles": 179338,
+   "textures": 28,
+   "geometry": 27,
+   "actors": 3,
+   "lights": 4,
+   "shadow": 1,
+   "load": 20.299999952316284,
+   "total": 1.899999976158142,
+   "t": 22824.8,
+   "frame": 629
+  }
+ ],
+ [
+  "orchard",
+  "garden",
+  {
+   "letter": true,
+   "key": true,
+   "stamp1": true,
+   "turn": true,
+   "mill": true,
+   "stamp2": true
+  },
+  {
+   "npc": 0,
+   "audio": 0,
+   "cpu": 0.9000000357627869,
+   "calls": 85,
+   "triangles": 107982,
+   "textures": 24,
+   "geometry": 24,
+   "actors": 2,
+   "lights": 4,
+   "shadow": 1,
+   "load": 13,
+   "total": 1.0999999642372131,
+   "t": 25507.9,
+   "frame": 709
+  }
+ ],
+ [
+  "library",
+  "seed",
+  {
+   "letter": true,
+   "key": true,
+   "stamp1": true,
+   "turn": true,
+   "mill": true,
+   "stamp2": true
+  },
+  {
+   "npc": 0,
+   "audio": 0,
+   "cpu": 0.3999999761581421,
+   "calls": 49,
+   "triangles": 16068,
+   "textures": 18,
+   "geometry": 19,
+   "actors": 1,
+   "lights": 4,
+   "shadow": 1,
+   "load": 7.199999988079071,
+   "total": 0.5,
+   "t": 28241.2,
+   "frame": 791
+  }
+ ],
+ [
+  "book",
+  "seed",
+  {
+   "letter": true,
+   "key": true,
+   "stamp1": true,
+   "turn": true,
+   "mill": true,
+   "stamp2": true
+  },
+  {
+   "npc": 0,
+   "audio": 0,
+   "cpu": 0.30000001192092896,
+   "calls": 49,
+   "triangles": 16068,
+   "textures": 18,
+   "geometry": 19,
+   "actors": 1,
+   "lights": 4,
+   "shadow": 1,
+   "load": 7.199999988079071,
+   "total": 0.5,
+   "t": 30241.1,
+   "frame": 849
+  }
+ ],
+ [
+  "out",
+  "garden",
+  {
+   "letter": true,
+   "key": true,
+   "stamp1": true,
+   "turn": true,
+   "mill": true,
+   "stamp2": true
+  },
+  {
+   "npc": 0,
+   "audio": 0,
+   "cpu": 0.5,
+   "calls": 86,
+   "triangles": 108990,
+   "textures": 24,
+   "geometry": 24,
+   "actors": 2,
+   "lights": 4,
+   "shadow": 1,
+   "load": 17.19999998807907,
+   "total": 0.5,
+   "t": 32174.3,
+   "frame": 906
+  }
+ ],
+ [
+  "bell2",
+  "garden",
+  {
+   "letter": true,
+   "key": true,
+   "stamp1": true,
+   "turn": true,
+   "mill": true,
+   "stamp2": true
+  },
+  {
+   "npc": 0,
+   "audio": 0,
+   "cpu": 0.3999999761581421,
+   "calls": 86,
+   "triangles": 108990,
+   "textures": 24,
+   "geometry": 24,
+   "actors": 2,
+   "lights": 4,
+   "shadow": 1,
+   "load": 17.19999998807907,
+   "total": 0.5,
+   "t": 32774.3,
+   "frame": 922
+  }
+ ],
+ [
+  "bell0",
+  "garden",
+  {
+   "letter": true,
+   "key": true,
+   "stamp1": true,
+   "turn": true,
+   "mill": true,
+   "stamp2": true
+  },
+  {
+   "npc": 0,
+   "audio": 0,
+   "cpu": 0.5999999642372131,
+   "calls": 86,
+   "triangles": 108990,
+   "textures": 25,
+   "geometry": 24,
+   "actors": 2,
+   "lights": 4,
+   "shadow": 1,
+   "load": 17.19999998807907,
+   "total": 0.5999999642372131,
+   "t": 34407.6,
+   "frame": 969
+  }
+ ],
+ [
+  "bell1",
+  "garden",
+  {
+   "letter": true,
+   "key": true,
+   "stamp1": true,
+   "turn": true,
+   "mill": true,
+   "stamp2": true,
+   "bloom": true
+  },
+  {
+   "npc": 0,
+   "audio": 0,
+   "cpu": 0.5,
+   "calls": 86,
+   "triangles": 108990,
+   "textures": 25,
+   "geometry": 24,
+   "actors": 2,
+   "lights": 4,
+   "shadow": 1,
+   "load": 17.19999998807907,
+   "total": 0.5,
+   "t": 34674.3,
+   "frame": 975
+  }
+ ],
+ [
+  "pond",
+  "secret",
+  {
+   "letter": true,
+   "key": true,
+   "stamp1": true,
+   "turn": true,
+   "mill": true,
+   "stamp2": true,
+   "bloom": true
+  },
+  {
+   "npc": 0,
+   "audio": 0,
+   "cpu": 0.3999999761581421,
+   "calls": 54,
+   "triangles": 128128,
+   "textures": 20,
+   "geometry": 19,
+   "actors": 1,
+   "lights": 4,
+   "shadow": 1,
+   "load": 13,
+   "total": 0.6000000238418579,
+   "t": 35907.5,
+   "frame": 1012
+  }
+ ],
+ [
+  "stamp3",
+  "secret",
+  {
+   "letter": true,
+   "key": true,
+   "stamp1": true,
+   "turn": true,
+   "mill": true,
+   "stamp2": true,
+   "bloom": true,
+   "stamp3": true
+  },
+  {
+   "npc": 0,
+   "audio": 0,
+   "cpu": 0.5,
+   "calls": 51,
+   "triangles": 128096,
+   "textures": 21,
+   "geometry": 19,
+   "actors": 1,
+   "lights": 4,
+   "shadow": 1,
+   "load": 13,
+   "total": 0.5,
+   "t": 38407.5,
+   "frame": 1085
+  }
+ ],
+ [
+  "rest",
+  "secret",
+  {
+   "letter": true,
+   "key": true,
+   "stamp1": true,
+   "turn": true,
+   "mill": true,
+   "stamp2": true,
+   "bloom": true,
+   "stamp3": true
+  },
+  {
+   "npc": 0,
+   "audio": 0,
+   "cpu": 2.300000011920929,
+   "calls": 56,
+   "triangles": 128564,
+   "textures": 21,
+   "geometry": 19,
+   "actors": 1,
+   "lights": 4,
+   "shadow": 1,
+   "load": 13,
+   "total": 2.599999964237213,
+   "t": 39440.8,
+   "frame": 1114
+  }
+ ],
+ [
+  "arch",
+  "garden",
+  {
+   "letter": true,
+   "key": true,
+   "stamp1": true,
+   "turn": true,
+   "mill": true,
+   "stamp2": true,
+   "bloom": true,
+   "stamp3": true
+  },
+  {
+   "npc": 0,
+   "audio": 0,
+   "cpu": 1.899999976158142,
+   "calls": 85,
+   "triangles": 107982,
+   "textures": 24,
+   "geometry": 24,
+   "actors": 2,
+   "lights": 4,
+   "shadow": 1,
+   "load": 28.600000023841858,
+   "total": 2.099999964237213,
+   "t": 41940.6,
+   "frame": 1188
+  }
+ ],
+ [
+  "south",
+  "village",
+  {
+   "letter": true,
+   "key": true,
+   "stamp1": true,
+   "turn": true,
+   "mill": true,
+   "stamp2": true,
+   "bloom": true,
+   "stamp3": true
+  },
+  {
+   "npc": 0.10000002384185791,
+   "audio": 0,
+   "cpu": 2.699999988079071,
+   "calls": 106,
+   "triangles": 179338,
+   "textures": 28,
+   "geometry": 27,
+   "actors": 3,
+   "lights": 4,
+   "shadow": 1,
+   "load": 13.800000011920929,
+   "total": 3,
+   "t": 42207.3,
+   "frame": 1195
+  }
+ ],
+ [
+  "east",
+  "hill",
+  {
+   "letter": true,
+   "key": true,
+   "stamp1": true,
+   "turn": true,
+   "mill": true,
+   "stamp2": true,
+   "bloom": true,
+   "stamp3": true
+  },
+  {
+   "npc": 0,
+   "audio": 0,
+   "cpu": 0.3999999761581421,
+   "calls": 84,
+   "triangles": 106046,
+   "textures": 23,
+   "geometry": 21,
+   "actors": 1,
+   "lights": 4,
+   "shadow": 1,
+   "load": 9.300000011920929,
+   "total": 0.5,
+   "t": 44107.2,
+   "frame": 1252
+  }
+ ],
+ [
+  "lens",
+  "hill",
+  {
+   "letter": true,
+   "key": true,
+   "stamp1": true,
+   "turn": true,
+   "mill": true,
+   "stamp2": true,
+   "bloom": true,
+   "stamp3": true,
+   "finished": true
+  },
+  {
+   "npc": 0,
+   "audio": 0,
+   "cpu": 0.5,
+   "calls": 84,
+   "triangles": 106082,
+   "textures": 23,
+   "geometry": 21,
+   "actors": 1,
+   "lights": 4,
+   "shadow": 1,
+   "load": 9.300000011920929,
+   "total": 0.699999988079071,
+   "t": 46173.7,
+   "frame": 1310
+  }
+ ]
+]

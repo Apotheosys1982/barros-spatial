@@ -1,0 +1,104 @@
+{
+  "output": null,
+  "grid": {
+    "lo": [
+      -4.28,
+      0.11,
+      -2.59
+    ],
+    "hi": [
+      4.28,
+      2.63,
+      2.59
+    ],
+    "counts": [
+      36,
+      10,
+      22
+    ],
+    "walls": [
+      1.05,
+      -0.61
+    ]
+  },
+  "controls": {
+    "division": {
+      "unprotected": 0.25,
+      "prior": 0,
+      "filtered": 0
+    },
+    "bath": {
+      "unprotected": 0.25,
+      "prior": 0,
+      "filtered": 0
+    },
+    "obstacle": {
+      "unprotected": 0.25,
+      "prior": 0,
+      "filtered": 0
+    },
+    "contact": {
+      "unprotected": 0.25,
+      "prior": 0.25,
+      "filtered": 0.0259246826171875
+    }
+  },
+  "production": {
+    "closed": {
+      "stats": {
+        "invalid": 15,
+        "blocked": 4388,
+        "filtered": 40312,
+        "nonfinite": 0,
+        "edges": 4197,
+        "repaired": 12,
+        "unresolved": 3
+      },
+      "close": 3671,
+      "near": 4315,
+      "spp": 128,
+      "nominal": 6082560,
+      "allocated": 6711136,
+      "skyGreen": 0.03215691429716936,
+      "bounceGreen": 0.0793151399189979,
+      "bytes": 1520640,
+      "export": {
+        "count": 270892,
+        "panes": 96,
+        "textured": 262112,
+        "varied": 190481,
+        "max": 12899808,
+        "geometryBytes": 19504672
+      }
+    },
+    "open": {
+      "stats": {
+        "invalid": 15,
+        "blocked": 4570,
+        "filtered": 40130,
+        "nonfinite": 0,
+        "edges": 4260,
+        "repaired": 12,
+        "unresolved": 3
+      },
+      "close": 3731,
+      "near": 4421,
+      "spp": 48,
+      "nominal": 2280960,
+      "allocated": 2521380,
+      "skyGreen": 0.03488713650635827,
+      "bounceGreen": 0.0815074205908623,
+      "bytes": 1520640,
+      "export": {
+        "count": 270892,
+        "panes": 96,
+        "textured": 262112,
+        "varied": 190481,
+        "max": 12899808,
+        "geometryBytes": 19504672
+      }
+    }
+  },
+  "doorClearanceChanges": 335,
+  "limits": "Controls are synthetic unit steps on production grid before hardware interpolation. Contact is an AO discontinuity without a ray barrier. Export taps establish texture variation, not measured reflectance. Sample allocation inferred from stored directional distances and compiler settings."
+}

@@ -1,0 +1,12 @@
+{
+  "url": "https://barros-whiteout.netlify.app",
+  "deploy_id": "6b2546ee9fc53a1f64e37d9e",
+  "deploy_url": "https://6b2546ee9fc53a1f64e37d9e--barros-whiteout.netlify.app",
+  "published_sha256": {
+    "mark-180.png": "c050ae06c2e0e9890f5296ff4ec00176dae69823cbac302c4e24276287daa852",
+    "index.html": "e57e612c4015199ef813742e149ea732cc3f816d036365678dbcf3ee11da137d",
+    "mark-192.png": "234a63c5422eabef4565d26b117fa62b6a5740cbf89211ce5bd17ee8ad908424",
+    "mark-512.png": "51e7fc8bb56531371bdc8420ce59af1e76fa17307d1ffd7a1835f607a128b07e",
+    "manifest.webmanifest": "b85ebf444c118d674c57fc220326620188a03ab53f04a305d35d5a55bd534c9f"
+  }
+}

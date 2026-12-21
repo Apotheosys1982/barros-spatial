@@ -1,5 +1,10 @@
 # MotionForge v0.1.0
 
+[Animation inventory and offline qualification](Inventory-001/README.md) · [Inspect the retargeted walk](Inventory-001/assets/Walk.html)
+
+
+[FinishForge and the ALPINE crossing contract](FinishForge/README.md) · [Avalanche Crown qualification](../CapabilityForge/Avalanche-Crown/README.md)
+
 MotionForge adds a fixed-step physical player and four camera modes to WorldShell v0.2.0. Open [the standalone browser artifact](../WorldForge/dist/index.html) in Chrome. It launches in Director, with the qualified Frontier Ground environment and survey fixture. Use **First person** to enter the controller at its ground-relative spawn. Click the scene or **Capture mouse** to lock mouse look to the center circle. Click the scene again or press **Esc** to release it. In Director, use **Capture mouse** to lock the view, or use the normal viewport click to select an object.
 
 | Input | Action |

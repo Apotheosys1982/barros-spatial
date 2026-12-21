@@ -1,0 +1,215 @@
+{
+  "pairs": [
+    {
+      "a": "../Solace/proof/street.jpg",
+      "b": "proof/latest/street.jpg",
+      "w": 1920,
+      "h": 1080
+    },
+    {
+      "a": "../Solace/proof/living.jpg",
+      "b": "proof/latest/living.jpg",
+      "w": 1920,
+      "h": 1080
+    },
+    {
+      "a": "../Solace/proof/kitchen.jpg",
+      "b": "proof/latest/kitchen.jpg",
+      "w": 1920,
+      "h": 1080
+    },
+    {
+      "a": "../Solace/proof/bedroom.jpg",
+      "b": "proof/latest/bedroom.jpg",
+      "w": 1920,
+      "h": 1080
+    },
+    {
+      "a": "../Solace/proof/bath.jpg",
+      "b": "proof/latest/bath.jpg",
+      "w": 1920,
+      "h": 1080
+    },
+    {
+      "a": "proof/optics.png",
+      "b": "proof/smooth-optics.png",
+      "w": 960,
+      "h": 360
+    },
+    {
+      "a": "proof/passes/offAxis-control.png",
+      "b": "proof/passes/offAxis-new.png",
+      "w": 960,
+      "h": 540
+    },
+    {
+      "a": "proof/latest/no-bounce.jpg",
+      "b": "proof/latest/living.jpg",
+      "w": 1920,
+      "h": 1080
+    },
+    {
+      "a": "proof/passes/threshold-control.png",
+      "b": "proof/passes/threshold-new.png",
+      "w": 960,
+      "h": 540
+    },
+    {
+      "a": "materials/atlas-oakmacro.jpg",
+      "b": "materials/native-oakmacro.jpg",
+      "w": 960,
+      "h": 540
+    },
+    {
+      "a": "materials/atlas-weavemacro.jpg",
+      "b": "materials/native-weavemacro.jpg",
+      "w": 960,
+      "h": 540
+    },
+    {
+      "a": "reference/controlled/swatch-rt.png",
+      "b": "reference/swatch-rt.png",
+      "w": 640,
+      "h": 360
+    },
+    {
+      "a": "reference/blind-A-rt.png",
+      "b": "reference/blind-A-path.png",
+      "w": 640,
+      "h": 360
+    },
+    {
+      "a": "reference/blind-B-rt.png",
+      "b": "reference/blind-B-path.png",
+      "w": 640,
+      "h": 360
+    },
+    {
+      "a": "reference/blind-C-rt.png",
+      "b": "reference/blind-C-path.png",
+      "w": 640,
+      "h": 360
+    },
+    {
+      "a": "reference/weave-rt-crop.png",
+      "b": "reference/weave-path.png",
+      "w": 180,
+      "h": 120
+    },
+    {
+      "a": "reference/millwork-rt-crop.png",
+      "b": "reference/millwork-path.png",
+      "w": 212,
+      "h": 112
+    },
+    {
+      "a": "../Solace/proof/4K-detail.jpg",
+      "b": "proof/latest/4K-detail.jpg",
+      "w": 3840,
+      "h": 2160
+    },
+    {
+      "a": "proof/challenge/reflection-rt-crop.png",
+      "b": "proof/challenge/reflection-path.png",
+      "w": 128,
+      "h": 80
+    },
+    {
+      "a": "proof/refine/center-rt-crop.png",
+      "b": "proof/refine/center-path.png",
+      "w": 48,
+      "h": 32
+    },
+    {
+      "a": "proof/challenge/joinery-rt-crop.png",
+      "b": "proof/challenge/joinery-path.png",
+      "w": 64,
+      "h": 48
+    },
+    {
+      "a": "proof/strata/strata-rt-crop.png",
+      "b": "proof/strata/strata-path.png",
+      "w": 64,
+      "h": 48
+    },
+    {
+      "a": "proof/passes/final.png",
+      "b": "proof/passes/base-linear.png",
+      "w": 960,
+      "h": 540
+    },
+    {
+      "a": "proof/passes/final.png",
+      "b": "proof/passes/depth-12m.png",
+      "w": 960,
+      "h": 540
+    },
+    {
+      "a": "proof/passes/final.png",
+      "b": "proof/passes/objects.png",
+      "w": 960,
+      "h": 540
+    },
+    {
+      "a": "proof/passes/final.png",
+      "b": "proof/passes/materials.png",
+      "w": 960,
+      "h": 540
+    },
+    {
+      "a": "proof/passes/final.png",
+      "b": "proof/passes/worldNormal.png",
+      "w": 960,
+      "h": 540
+    },
+    {
+      "a": "proof/passes/final.png",
+      "b": "proof/passes/roughness.png",
+      "w": 960,
+      "h": 540
+    },
+    {
+      "a": "proof/passes/final.png",
+      "b": "proof/passes/direct.png",
+      "w": 960,
+      "h": 540
+    },
+    {
+      "a": "proof/passes/final.png",
+      "b": "proof/passes/indirect.png",
+      "w": 960,
+      "h": 540
+    },
+    {
+      "a": "proof/passes/final.png",
+      "b": "proof/passes/specular.png",
+      "w": 960,
+      "h": 540
+    },
+    {
+      "a": "proof/passes/final.png",
+      "b": "proof/passes/ambientVisibility.png",
+      "w": 960,
+      "h": 540
+    }
+  ],
+  "links": [
+    "Walk.mp4",
+    "Courtyard.html",
+    "Continuity.html",
+    "proof/latest/4K-bath.jpg",
+    "proof/endurance.json",
+    "proof/latest/visual-review.md",
+    "reference/independent-review.md",
+    "proof/resources.json",
+    "proof/semantic/index.html",
+    "proof/passes/manifest.json",
+    "proof/latest/regression.json",
+    "proof/latest/benchmark.json",
+    "Solace-V2.html",
+    "RESULTS.md",
+    "BLACKBOX.json",
+    "RenderForge-V2.zip"
+  ],
+  "errors": []
+}

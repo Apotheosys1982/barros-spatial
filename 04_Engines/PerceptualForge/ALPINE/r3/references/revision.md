@@ -1,0 +1,9 @@
+# Direct operator clarification • Supernova 3D movement study
+
+Keep the player in full three dimensions in all interactive versions. Treat images as design references. Apply perceptual substitutions to scenery. Retire the flat wardrobe sampling approach from active play. Retain its measurements as historical control data only. The operator directs Blender reconstruction using the chosen Supernova look. No image generation, competing color studies or external publication.
+
+For this isolated movement study, hold identity and corrected camera to the two supplied boards. Front, profile and exact bindings are inferred. Keep the art manifest open. The engineering study does not constitute a frozen production model or environment staging. Request Mission Control's aligned views for comparison before production approval. No mountain work until motion and snow pass.
+
+### Mission Control handoff 3E72337D-B124-40DC-ADB2-A7769F661CD4
+
+Operator attachments 1, 2 and 3 retained verbatim as turnaround, handoff and equipment. These supersede the initial inferred panel and deck details. Front, left, back and oblique in turnaround. Equipment top left is the turquoise leading end by convention, boot and highback elevations below. Original widths and lengths unspecified. Initial study uses 1.58 m length, 0.264 m waist and 0.54 m stance for all poses. The illustrated deck is proportionally wider than the board in play. Keep working width for now. No new image production or assumed acceptance. Preserve artist and rig review separately.

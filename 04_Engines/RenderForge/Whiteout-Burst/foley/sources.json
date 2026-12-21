@@ -1,0 +1,33 @@
+[
+  {
+    "link": "https://freesound.org/people/xkeril/sounds/611277/",
+    "author": "xkeril",
+    "license": "CC0 1.0",
+    "recording": "9b36865a7e69f5d2cab94102a36ac2f66a6b16dee8727dfe58c75f9d49154dd5",
+    "startSeconds": [
+      8.647,
+      1.61,
+      32.96,
+      30.39,
+      3.07,
+      0.102
+    ],
+    "samples": 9240,
+    "name": "snow",
+    "format": "mono s16le 24000 Hz"
+  },
+  {
+    "link": "https://freesound.org/people/johanwestling/sounds/377786/",
+    "author": "johanwestling",
+    "license": "CC0 1.0",
+    "recording": "02738c85c1ee20052260e3cc9480b02e4a9172a7bb7515d3775f40944714f967",
+    "startSeconds": [
+      27.18,
+      35.62,
+      45.86
+    ],
+    "samples": 13919,
+    "name": "shot",
+    "format": "mono s16le 24000 Hz"
+  }
+]

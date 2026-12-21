@@ -1,0 +1,137 @@
+{
+  "sha256": "2f2091d3a2060c1f9cc70089b8607fcbc813f6009b53c26c13b5e9ba03c1a773",
+  "checks": [
+    {
+      "name": "Larger pool renders with visible water activity driven by wildlife NPCs",
+      "detail": {
+        "entries": 3,
+        "strokes": 6,
+        "splashes": 4,
+        "droplets": 24,
+        "ripples": 10,
+        "swimmers": [
+          "squirrel-14",
+          "rabbit-13",
+          "bird-12"
+        ]
+      }
+    },
+    {
+      "name": "cat maintains a visible head and surface-level stroke across deep water under Ctrl input",
+      "detail": {
+        "y": 0.18396625578279363,
+        "surface": -0.11,
+        "feet": -0.345,
+        "gait": "swim",
+        "grounded": false
+      }
+    },
+    {
+      "name": "cat physically enters, swims with a wake and gets out",
+      "detail": {
+        "entries": 4,
+        "strokes": 74,
+        "splashes": 18,
+        "droplets": 0,
+        "ripples": 12,
+        "swimmers": [
+          "squirrel-14",
+          "rabbit-13",
+          "bird-12"
+        ]
+      }
+    },
+    {
+      "name": "classic maintains a visible head and surface-level stroke across deep water under Ctrl input",
+      "detail": {
+        "y": 0.12234120355977679,
+        "surface": -0.11,
+        "feet": -0.345,
+        "gait": "swim",
+        "grounded": false
+      }
+    },
+    {
+      "name": "classic physically enters, swims with a wake and gets out",
+      "detail": {
+        "entries": 4,
+        "strokes": 73,
+        "splashes": 18,
+        "droplets": 0,
+        "ripples": 12,
+        "swimmers": [
+          "squirrel-14",
+          "rabbit-13",
+          "bird-12"
+        ]
+      }
+    },
+    {
+      "name": "rabbit physically enters, swims with a wake and gets out",
+      "detail": {
+        "entries": 5,
+        "strokes": 24,
+        "splashes": 9,
+        "droplets": 9,
+        "ripples": 12,
+        "swimmers": [
+          "ash",
+          "squirrel-14",
+          "rabbit-13",
+          "bird-12"
+        ]
+      }
+    },
+    {
+      "name": "squirrel physically enters, swims with a wake and gets out",
+      "detail": {
+        "entries": 5,
+        "strokes": 24,
+        "splashes": 9,
+        "droplets": 6,
+        "ripples": 12,
+        "swimmers": [
+          "ash",
+          "squirrel-14",
+          "rabbit-13",
+          "bird-12"
+        ]
+      }
+    },
+    {
+      "name": "bird physically enters, swims with a wake and gets out",
+      "detail": {
+        "entries": 5,
+        "strokes": 10,
+        "splashes": 7,
+        "droplets": 21,
+        "ripples": 12,
+        "swimmers": [
+          "squirrel-14",
+          "rabbit-13",
+          "bird-12"
+        ]
+      }
+    },
+    {
+      "name": "club-board approach, automatic dive, splash and recovery",
+      "detail": {
+        "id": "club-board",
+        "landed": true,
+        "splash": true,
+        "skipped": false
+      }
+    },
+    {
+      "name": "high-platform approach, automatic dive, splash and recovery",
+      "detail": {
+        "id": "high-platform",
+        "landed": true,
+        "splash": true,
+        "skipped": false
+      }
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

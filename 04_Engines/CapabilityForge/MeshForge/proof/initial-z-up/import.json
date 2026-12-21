@@ -1,0 +1,27 @@
+{
+  "sha256": "ae711e8e45b581aea2a1b622bf91a2eabb017df1ec5396593e518461de23cf91",
+  "blender": "4.5.18 LTS",
+  "vertices": 13804,
+  "polygons": 17984,
+  "triangles": 17984,
+  "materials": [
+    "TripoSR"
+  ],
+  "uv": 1,
+  "dimensions": [
+    0.24610471725463867,
+    0.9845224618911743,
+    0.44454556703567505
+  ],
+  "rig": false,
+  "splitEdges": 8922,
+  "virtualWeldVertices": 8994,
+  "nonmanifoldAfterVirtualWeld": 0,
+  "looseVertices": 0,
+  "textures": [
+    [
+      768,
+      768
+    ]
+  ]
+}

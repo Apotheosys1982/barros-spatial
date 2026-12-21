@@ -1,0 +1,30 @@
+{
+  "id": "6d6b77d2-6e48-480b-af61-d419f825fe6a",
+  "state": "current",
+  "plan": "nf_team_dev",
+  "name": "barros-whiteout",
+  "custom_domain": null,
+  "domain_aliases": [],
+  "url": "http://barros-whiteout.netlify.app",
+  "ssl_url": "https://barros-whiteout.netlify.app",
+  "admin_url": "https://app.netlify.com/projects/barros-whiteout",
+  "screenshot_url": null,
+  "created_at": "2026-12-18T14:17:16.736Z",
+  "updated_at": "2026-12-18T14:17:16.736Z",
+  "user_id": "65ff8ecebeabdc7a149ee46e",
+  "ssl": false,
+  "force_ssl": null,
+  "managed_dns": true,
+  "deploy_url": "http://6b25406caddc51fed802d6f2--barros-whiteout.netlify.app",
+  "account_name": "ApotheosysAi",
+  "account_slug": "john-p-s-barros",
+  "deploy_hook": null,
+  "capabilities": {
+    "cdn_tier": "reg",
+    "deploy_diagnostics": false,
+    "ai_usage_enabled": true,
+    "ai_gateway_disabled": true,
+    "dev_server_enabled": true
+  },
+  "id_domain": "6d6b77d2-6e48-480b-af61-d419f825fe6a.netlify.app"
+}

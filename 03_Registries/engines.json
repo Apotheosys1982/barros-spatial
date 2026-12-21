@@ -5,7 +5,9 @@
       "status": "research",
       "mission": "Neural reconstruction and source ingestion",
       "contract": "05_Experiments/AF-EXP-001.md",
-      "qualified_capabilities": []
+      "qualified_capabilities": [
+        "asset.spatial-hybrids"
+      ]
     },
     "GeometryForge": {
       "status": "qualified_substrate",
@@ -16,10 +18,12 @@
       ]
     },
     "MaterialForge": {
-      "status": "defined",
+      "status": "qualified_substrate",
       "mission": "PBR, UVs, texture processing and surface integrity",
-      "contract": null,
-      "qualified_capabilities": []
+      "contract": "08_EngineeringKnowledge/SurfaceInk.md",
+      "qualified_capabilities": [
+        "material.reference-compilation"
+      ]
     },
     "RigForge": {
       "status": "defined",
@@ -32,7 +36,9 @@
       "mission": "Cameras, lights, shaders, scenes and render inspection",
       "contract": "08_EngineeringKnowledge/rendering.md",
       "qualified_capabilities": [
-        "render.webgl"
+        "render.webgl",
+        "render.aether",
+        "art.surface-ink-v1"
       ]
     },
     "SimulationForge": {
@@ -61,7 +67,8 @@
       "contract": "01_Protocols/verification.md",
       "qualified_capabilities": [
         "verification.contracts",
-        "render.webgl"
+        "render.webgl",
+        "verification.art-evidence"
       ]
     },
     "BlackBox": {
@@ -82,7 +89,12 @@
         "world.navigation",
         "world.glb-placement",
         "world.semantic-picking",
-        "world.profile-diagnostics"
+        "world.profile-diagnostics",
+        "worldforge.seaglass",
+        "worldforge.terrace",
+        "worldforge.fixture-access",
+        "model.sculta-wasm",
+        "render.frontier-materials"
       ]
     },
     "MotionForge": {
@@ -107,6 +119,42 @@
         "character.bounded-joint-controls",
         "character.pose-timeline",
         "character.masked-wardrobe"
+      ]
+    },
+    "GameAudioForge": {
+      "status": "qualified_substrate",
+      "mission": "Offline adaptive game audio",
+      "contract": "04_Engines/GameAudioForge/README.md",
+      "qualified_capabilities": [
+        "game.audio"
+      ]
+    },
+    "LightForge": {
+      "status": "research",
+      "mission": "Compact spatial compilation",
+      "contract": "04_Engines/LightForge/README.md",
+      "qualified_capabilities": [
+        "lightforge.hall-compiler",
+        "lightforge.ink-preview"
+      ]
+    },
+    "CapabilityForge": {
+      "status": "research",
+      "mission": "Isolated engineering acquisition",
+      "contract": "04_Engines/CapabilityForge/EI/README.md",
+      "qualified_capabilities": [
+        "intelligence.intake",
+        "spatial.drop-notes",
+        "motion.html-clip",
+        "verification.concept-to-runtime"
+      ]
+    },
+    "ImageForge": {
+      "status": "research",
+      "mission": "Original visual source and surface production",
+      "contract": "08_EngineeringKnowledge/SurfaceInk.md",
+      "qualified_capabilities": [
+        "image.surface-driven"
       ]
     }
   }

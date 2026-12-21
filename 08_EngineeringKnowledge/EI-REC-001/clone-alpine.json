@@ -1,0 +1,31 @@
+{
+  "project": "alpine",
+  "status": "passed",
+  "checked_at": "2026-12-21T01:54:54.126758+00:00",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "node": "v22.22.3",
+  "npm": "10.9.8",
+  "lock_sha256": "b504ed327cd14b9d640d0a3492b3f6d9cba064f4a7e2bf060900bf7567ef5fcf",
+  "input_manifest": "793c33552d8d0598e63158e6fdfafd32f2cc5c2c8759c8c75954abbb708a78b0",
+  "offline_install": true,
+  "used_saved_lighting": false,
+  "checks": "Hurdles, expert completions, playback across revisions, release tree",
+  "matched_outputs": {
+    "game/run/web/THREE-LICENSE.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+    "game/run/web/_headers": "d7887254b5acae52b699fe91224778e21f9ee22fef18ba6ffef7d69329915164",
+    "game/run/web/alpine-card.jpg": "947f14733d9c8f2c9a7953e2e1216369e4afda2fd0dda4787111319424ac63c5",
+    "game/run/web/alpine-d5b5f4b4b324.js": "d5b5f4b4b324c4e4d3c41c2e0861f31e728bfe0c3432d330d35d0667608aeec6",
+    "game/run/web/alpine.png": "0389ceda6cc4471c0b0b6b4ffc2d4a114d0a389088c2e3262c3df1eb22636936",
+    "game/run/web/descent.mp4": "6fdec337be1e57573794e661bc75b0d71e7a0eee3880af9dc995ef8f528d779f",
+    "game/run/web/index.html": "6578fe0e3447e53fec580fa77ba308d156a44d163e0b62320aeabc26c172d564",
+    "game/run/web/summit.jpg": "14b8e4449f79af670357c43255f66a9e7df9167022ab490b871686f08fd88dcf",
+    "game/run/web/trail-air.jpg": "b0448ffc659526fba6b51b6ddb5d3b0a0a51e916d9bd655b44a966fb632f37b0",
+    "game/run/web/trail-basin.jpg": "ba39d240111abb8474677b1dad7ce514431534e657b5d1609756c8cf4a031ecc",
+    "game/run/web/trail-kestrel.jpg": "9b666fe14996c4240111ea76a250756f00c3621b1089e8e118004861bdc17084",
+    "game/run/web/trail-park.jpg": "0a636844884f32cdf4431d5f7b29bf19dd1165c387f1bbe695f5ac71938734f5",
+    "game/run/web/trail-ridge.jpg": "d1a36b423a1d74d230b811124a069be772a33f17f8c1d2492f850ba8b4f823aa"
+  },
+  "elapsed_seconds": 4.38,
+  "max_child_rss_native_units": 411942912,
+  "limit": "Peak is the largest child reported by getrusage, bytes on macOS. No visual approval, external deployment or sustained performance test."
+}

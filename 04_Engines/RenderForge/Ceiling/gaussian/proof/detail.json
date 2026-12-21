@@ -1,0 +1,126 @@
+{
+  "build": {
+    "file": "Solstice.html",
+    "hash": "82cf3cf8f4b94f33207400ab1efcdaf9cef374172c1f17d687b84b984da029b6",
+    "chrome": "159.0.8154.108"
+  },
+  "threshold": "Rec.709 display luma difference above 4 of 255 against off",
+  "views": {
+    "orchard": {
+      "mesh": {
+        "pixels": 81140,
+        "geometryBufferBytes": 1643484,
+        "changedPixelsPerKiB": 50.55562451475037,
+        "supportIntersectionOverUnion": 1,
+        "meanGradient": 16.160494793247075,
+        "overlapGradientSum": 1311262.5475240676,
+        "overlapGradientPerKiB": 817.0039067399775
+      },
+      "gaussian": {
+        "pixels": 89706,
+        "geometryBufferBytes": 495950,
+        "changedPixelsPerKiB": 185.21815505595322,
+        "supportIntersectionOverUnion": 0.8907050608116334,
+        "meanGradient": 8.577279020732233,
+        "overlapGradientSum": 495089.8910748511,
+        "overlapGradientPerKiB": 1022.224112230361
+      },
+      "hybrid": {
+        "pixels": 89844,
+        "geometryBufferBytes": 1044314,
+        "changedPixelsPerKiB": 88.09635416167934,
+        "supportIntersectionOverUnion": 0.8923369781752181,
+        "meanGradient": 9.900523782280294,
+        "overlapGradientSum": 585916.6050259378,
+        "overlapGradientPerKiB": 574.5193529403612
+      }
+    },
+    "reverse": {
+      "mesh": {
+        "pixels": 8470,
+        "geometryBufferBytes": 1643484,
+        "changedPixelsPerKiB": 5.277374163666941,
+        "supportIntersectionOverUnion": 1,
+        "meanGradient": 22.25301801812182,
+        "overlapGradientSum": 188483.0626134918,
+        "overlapGradientPerKiB": 117.43750235245102
+      },
+      "gaussian": {
+        "pixels": 8937,
+        "geometryBufferBytes": 495950,
+        "changedPixelsPerKiB": 18.452440770238937,
+        "supportIntersectionOverUnion": 0.9438302624232272,
+        "meanGradient": 15.840866602115758,
+        "overlapGradientSum": 104949.31917146838,
+        "overlapGradientPerKiB": 216.69140605219
+      },
+      "hybrid": {
+        "pixels": 8938,
+        "geometryBufferBytes": 1044314,
+        "changedPixelsPerKiB": 8.764137989148857,
+        "supportIntersectionOverUnion": 0.9441590350681259,
+        "meanGradient": 15.766542296813912,
+        "overlapGradientSum": 107816.89797241098,
+        "overlapGradientPerKiB": 105.71964325265087
+      }
+    },
+    "oblique": {
+      "mesh": {
+        "pixels": 110884,
+        "geometryBufferBytes": 1643484,
+        "changedPixelsPerKiB": 69.08811768170546,
+        "supportIntersectionOverUnion": 1,
+        "meanGradient": 15.624904683836583,
+        "overlapGradientSum": 1732551.9309625356,
+        "overlapGradientPerKiB": 1079.4952535623324
+      },
+      "gaussian": {
+        "pixels": 122028,
+        "geometryBufferBytes": 495950,
+        "changedPixelsPerKiB": 251.9541727996774,
+        "supportIntersectionOverUnion": 0.9064426091298262,
+        "meanGradient": 8.737352144498736,
+        "overlapGradientSum": 617454.7927222914,
+        "overlapGradientPerKiB": 1274.8738940369522
+      },
+      "hybrid": {
+        "pixels": 122056,
+        "geometryBufferBytes": 1044314,
+        "changedPixelsPerKiB": 119.68176621207797,
+        "supportIntersectionOverUnion": 0.9067030097651614,
+        "meanGradient": 9.124960469266359,
+        "overlapGradientSum": 688762.9625274879,
+        "overlapGradientPerKiB": 675.3651426947715
+      }
+    },
+    "overcast": {
+      "mesh": {
+        "pixels": 81292,
+        "geometryBufferBytes": 1643484,
+        "changedPixelsPerKiB": 50.650330639057024,
+        "supportIntersectionOverUnion": 1,
+        "meanGradient": 13.557932580875725,
+        "overlapGradientSum": 1102151.4553645495,
+        "overlapGradientPerKiB": 686.7137680033993
+      },
+      "gaussian": {
+        "pixels": 90710,
+        "geometryBufferBytes": 495950,
+        "changedPixelsPerKiB": 187.29113821957858,
+        "supportIntersectionOverUnion": 0.8919406465521983,
+        "meanGradient": 7.7067558889314425,
+        "overlapGradientSum": 431348.51302708493,
+        "overlapGradientPerKiB": 890.6157421912188
+      },
+      "hybrid": {
+        "pixels": 90755,
+        "geometryBufferBytes": 1044314,
+        "changedPixelsPerKiB": 88.98963338612717,
+        "supportIntersectionOverUnion": 0.8924980750192498,
+        "meanGradient": 8.160390577221833,
+        "overlapGradientSum": 480182.2733318599,
+        "overlapGradientPerKiB": 470.8417658786769
+      }
+    }
+  }
+}

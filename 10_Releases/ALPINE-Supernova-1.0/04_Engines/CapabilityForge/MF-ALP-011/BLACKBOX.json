@@ -1,0 +1,150 @@
+{
+  "order": "MF-ALP-011",
+  "inputs": {
+    "G01": {
+      "original": "c273cb09e23d3ddb0c282bc2649c8f5eac27cec44985d9ea1c9301453f5d6fda",
+      "evaluated": "f8f092e3cf11f784f4d2eeda54406761f6891fd19f45df4842f318d7df55caef"
+    },
+    "G02": {
+      "original": "50153b9d4cf473e4943067dc8d07262f2dcf0c8e0d9a583ac161b1bc67a17fa4",
+      "evaluated": "48878d4d325b91949bf9fdca930feecd464a7332463684e3a4f009e942a26487"
+    },
+    "I01": {
+      "original": "f12fd450413ea3667e74214247a82378047a788e965e6365910a967ef91ea942",
+      "evaluated": "7b2d9e43cf40a78fa3dd335741b47b60821fd08bed5d3d2274999f196ab1c5c8"
+    },
+    "P01": {
+      "original": "d0c2e599eebf9e058ffb8b59d85eedf80a97c6a03cb8a7a889206f2589082f38",
+      "evaluated": "0e2008e08d7db0bf43f62ea4871b4a6fd815a84b23ae16eb8c9ffad69488c25f"
+    },
+    "P02": {
+      "original": "9e0553b1421ca1c700e2d96f9dc4df8a5ad09e57c0aca20ce0b306a4650dafee",
+      "evaluated": "5340117d9f8831e4a0c2ed6d1eee620f2dd85021bba8d6cad2b456a5f30613ee"
+    },
+    "P03": {
+      "original": "f7d3bb36607f9d00b5be8e69ba18c7260f1790f31da77f1c410190b83e403345",
+      "evaluated": "ed5598a544bb34273523c8fa7aef7586cb60c5b765a6837d0eb52ff6a5589885"
+    },
+    "P04": {
+      "original": "0b1f34a411c9c1dd7e791372ecc960d8e7efe498609a302d482d93cec2a0466e",
+      "evaluated": "623f473295ef270945afc5c944c5c534524578b30310ece2630135bdb9630f32"
+    },
+    "P05": {
+      "original": "1640e1ab0ea5a4abe38c4f48a6470414c6ddeffac3b6186d6bb1ba2cabce5930",
+      "evaluated": "5f96777704407fc251d5ebd05dbc4abd903e139beefd6d471937b72dd2768cc0"
+    },
+    "P06": {
+      "original": "739534de31031119e4c6b11c763da0e74609d1dc471a38a55fa231144bb6afae",
+      "evaluated": "739534de31031119e4c6b11c763da0e74609d1dc471a38a55fa231144bb6afae"
+    },
+    "P07": {
+      "original": "d96aa052eadec8593fd97e783bb04ad9a2153440598805d4a7a147dddb79ae01",
+      "evaluated": "72537aad4253b0c063f2c63fae3f7f3e65cbe5c6697a065aa11c097f92fc92a0"
+    },
+    "P08": {
+      "original": "f110e95118db6e3172be43879aae5404d89444656c987fac43ae8355b5c82e74",
+      "evaluated": "cb938e062e54a2a4fa6bad85ff800c06f327da9721e80fbc1f257d5b7c552a2c"
+    },
+    "P09": {
+      "original": "faeb5763cdd589841b9448bd05bd120946386e600c3495d475df39f4bff468b1",
+      "evaluated": "18e6d0c9fbc23ddd15457f88902c2b8a37021983ea5993f65e6a398360485ced"
+    },
+    "P10": {
+      "original": "e8dcef1804023d60029b2679568a4473ae4f104571e45007e6fc7fccdc7c2b64",
+      "evaluated": "ff2b7a96231d06115cc73c5b471c47f17920fc6c40dab3e069b421001d01c1c0"
+    }
+  },
+  "operatorAcceptance": "pending",
+  "tripoCreditsUsed": 0,
+  "scope": "Matched replay \u2022 13 whole meshes \u2022 independent UV islands",
+  "offlineChromeLoadMs": 582.7000000476837,
+  "sampledGates": 15,
+  "metrics": {
+    "before": {
+      "meanSwitchMM": 14.707083333333335,
+      "helmetRadius": [
+        0.1206392761695905,
+        0.17939248627631016
+      ],
+      "boardSection": [
+        0.3014041520343661,
+        0.6122832297583145
+      ],
+      "hoodSpan": [
+        0.23854017420054285,
+        0.3923247411361468
+      ]
+    },
+    "after": {
+      "meanSwitchMM": 12.216458333333334,
+      "helmetRadius": [
+        0.13910881355330715,
+        0.14937640830623897
+      ],
+      "boardSection": [
+        0.3014041520343661,
+        0.3156615072488784
+      ],
+      "hoodSpan": [
+        0.2802756303576152,
+        0.3558940737462477
+      ]
+    }
+  },
+  "switchesImproved": 48,
+  "switches": 48,
+  "movies": {
+    "proof/PoseAtlas.mp4": [
+      {
+        "codec_name": "h264",
+        "width": 1152,
+        "height": 864,
+        "duration": "49.466667",
+        "nb_frames": "1484",
+        "side_data_list": [
+          {}
+        ]
+      },
+      {
+        "codec_name": "aac",
+        "duration": "49.466000",
+        "nb_frames": "2320"
+      }
+    ],
+    "proof/PoseAtlas-Phone.mp4": [
+      {
+        "codec_name": "h264",
+        "width": 800,
+        "height": 600,
+        "duration": "49.466667",
+        "nb_frames": "1484",
+        "side_data_list": [
+          {}
+        ]
+      },
+      {
+        "codec_name": "aac",
+        "duration": "49.466000",
+        "nb_frames": "2320"
+      }
+    ],
+    "proof/Compare.mp4": [
+      {
+        "codec_name": "h264",
+        "width": 768,
+        "height": 1244,
+        "duration": "49.466667",
+        "nb_frames": "1484",
+        "side_data_list": [
+          {}
+        ]
+      },
+      {
+        "codec_name": "aac",
+        "duration": "49.466000",
+        "nb_frames": "2320"
+      }
+    ]
+  },
+  "limitations": "Surface proxies include motion and sampling. Distinct materials and silhouettes remain. No sustained FPS claim."
+}

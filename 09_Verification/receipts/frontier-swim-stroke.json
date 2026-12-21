@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-15T18:01:11.354567+00:00",
+  "work_order_id": "TS-WF-001",
+  "work_order_revision": "1.0.0",
+  "environment": "ComputeNode-001, local offline Chrome",
+  "operation": "Distinct cat swim stroke and glide",
+  "method": "Shared stroke inspection, Chrome title-screen pose and wake checks, and instrumented gameplay velocity under keyboard input",
+  "input_references": [
+    "04_Engines/MotionForge/swim-stroke.js",
+    "04_Engines/MotionForge/cat-traversal.js",
+    "04_Engines/WorldForge/src/title-cats.js"
+  ],
+  "artifacts": [
+    "09_Verification/worldforge/swim-stroke/title/title.json",
+    "09_Verification/worldforge/swim-stroke/gameplay/browser.json",
+    "09_Verification/worldforge/swim-stroke/title/title-swim-lynx.png",
+    "09_Verification/worldforge/swim-stroke/title/title-swim-classic.png",
+    "04_Engines/WorldForge/dist/index.html"
+  ],
+  "observed_results": [
+    "cat gains speed in the pull and keeps moving through the glide. Pull 2.44 m/s, glide 1.34 m/s.",
+    "classic gains speed in the pull and keeps moving through the glide. Pull 2.44 m/s, glide 1.34 m/s.",
+    "Both title cats paddled above the waterline, made wakes and exited.",
+    "Tested and installed HTML SHA-256 112ab8538d7620a60630d7ddc1c69f9ec476b28393b2c1e8c216661ec167ff53"
+  ],
+  "errors": [],
+  "corrective_actions": [
+    "Use a reach, swept pull and relaxed recovery cycle for both rigs. Couple transport to the shared power and glide phases."
+  ],
+  "status": "passed",
+  "checks": [
+    "live rendering at title",
+    "both title cats paddle above the waterline, make wakes and exit",
+    "keyboard input in live game",
+    "menu and resume",
+    "title returns on refresh",
+    "both cats",
+    "Director tour",
+    "mobile layout",
+    "Larger pool renders with visible water activity driven by wildlife NPCs",
+    "cat gains speed in the pull and keeps moving through the glide",
+    "cat maintains a visible head and surface-level stroke across deep water under Ctrl input",
+    "cat physically enters, swims with a wake and gets out",
+    "classic gains speed in the pull and keeps moving through the glide",
+    "classic maintains a visible head and surface-level stroke across deep water under Ctrl input",
+    "classic physically enters, swims with a wake and gets out",
+    "rabbit physically enters, swims with a wake and gets out",
+    "squirrel physically enters, swims with a wake and gets out",
+    "bird physically enters, swims with a wake and gets out",
+    "club-board approach, automatic dive, splash and recovery",
+    "high-platform approach, automatic dive, splash and recovery"
+  ],
+  "next_authorized_action": "Mission Control can review the swim animation in the local Chrome build."
+}

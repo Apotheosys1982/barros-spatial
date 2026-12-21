@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-20T22:16:01.696444+00:00",
+  "work_order_id": "MF-ALP-017",
+  "operation": "ALPINE 1.2.3 HUD and camera clearance",
+  "method": "Expert camera simulation and Chrome touch tests on local build, desktop resources and Netlify",
+  "input_references": [
+    "04_Engines/CapabilityForge/MF-ALP-016/README.md"
+  ],
+  "artifacts": [
+    "04_Engines/CapabilityForge/MF-ALP-017/README.md",
+    "04_Engines/CapabilityForge/MF-ALP-017/web/index.html",
+    "04_Engines/CapabilityForge/MF-ALP-017/proof/web.json",
+    "04_Engines/CapabilityForge/MF-ALP-017/proof/app.json",
+    "04_Engines/CapabilityForge/MF-ALP-017/proof/live.json",
+    "04_Engines/CapabilityForge/MF-ALP-017/proof/deploy.json",
+    "04_Engines/CapabilityForge/MF-ALP-017/proof/before.json",
+    "04_Engines/CapabilityForge/MF-ALP-017/proof/after.json",
+    "04_Engines/CapabilityForge/MF-ALP-017/proof/landings.jpg"
+  ],
+  "observed_results": [
+    "5 HUD layouts on each target with transparent controls",
+    "Zero underground camera samples across 4 expert runs and 2 aspect ratios",
+    "Published 6b2853603779f2e9383b8d2c"
+  ],
+  "errors": [],
+  "corrective_actions": [],
+  "next_authorized_action": "Retain previous build and await operator feedback.",
+  "environment": "macOS Apple Silicon, headless Chrome and Playwright touch emulation",
+  "status": "passed",
+  "work_order_revision": "1.2.3",
+  "checks": [
+    "Static release checks and browser tests only",
+    "No artistic or sustained final-build FPS certification"
+  ]
+}

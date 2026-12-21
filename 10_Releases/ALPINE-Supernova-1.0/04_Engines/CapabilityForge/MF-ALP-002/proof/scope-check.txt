@@ -1,0 +1,42 @@
+Latest authorized order: MF-ALP-002 • Supernova continues MeshForge V0.4 Trial01
+Inspect the latest playable at /Users/johnbarros/Documents/Codex/2026-12-06/exactly-we-don-t-need-to/BARROS-Spatial/04_Engines/CapabilityForge/MF-ALP-002/lab/ALPINE.html
+MF02.01 Recover architecture and preserve prior builds, previous trial and controls | MeshForge Implemented Verified | BLACKBOX.json proof/C-fit.json proof/base.txt
+MF02.02 Archive immutable rider, equipment, component and anatomy sources | MeshForge Implemented Verified | Assets.json proof/lock
+MF02.03 Separate and inspect native crops, record orientation, derivation and pose consistency | MeshForge Implemented Verified | manifest.json Assets.json proof/crops.txt
+MF02.04 Confirm live H3.5 support and produce four-view anatomy through Studio MCP | MeshForge Implemented Verified | proof/catalog.json proof/inventory.json proof/body.json inspection/body-import.json
+MF02.05 Review anatomy and deformation topology before fitting a joint-controlled body | MeshForge Partial Pending | proof/topology.json ART.md inspection/body-rear.png
+MF02.06 Independently reconstruct, inspect and preserve helmet | MeshForge Implemented Verified | archive/helmet.glb inspection/helmet-front.png proof/helmet.json
+MF02.07 Independently reconstruct, inspect and preserve goggles | MeshForge Implemented Verified | archive/goggles.glb inspection/goggles-front.png proof/goggles.json
+MF02.08 Independently reconstruct, inspect and preserve jacket | MeshForge Implemented Verified | archive/jacket.glb inspection/jacket-front.png proof/jacket.json
+MF02.09 Independently reconstruct, inspect and preserve pants | MeshForge Implemented Verified | archive/pants.glb inspection/pants-front.png proof/pants.json
+MF02.10 Independently reconstruct, inspect and preserve glove | MeshForge Implemented Verified | archive/glove.glb inspection/glove-front.png proof/glove.json
+MF02.11 Independently reconstruct, inspect and preserve boot | MeshForge Implemented Verified | archive/boot.glb inspection/boot-front.png proof/boot.json
+MF02.12 Independently reconstruct, inspect and preserve binding | MeshForge Implemented Verified | archive/binding.glb inspection/binding-front.png proof/binding.json
+MF02.13 Transfer supplied print to curved snowboard and fit handed variants | MeshForge Implemented Verified | masters/Snowboard.glb lab/proof/deck.png
+MF02.14 Record entitlement, observed credit delta, task durations and qualified versions | MeshForge Implemented Verified | proof/credits.json proof/processing.json
+MF02.15 Shared armature, garment skinning, rigid equipment anchors and editable source maps | BlenderForge Implemented Verified | masters/Supernova.blend proof/reopen.json proof/contact.json
+MF02.16 Correct intersections and garment clearance | MeshForge Partial Pending | ART.md proof/contact.json proof/sleeves/D-left.png lab/proof/D-left.png
+MF02.17 Continuous turn depths, cruise, tuck, brake, jump, balance, compression and recovery | MeshForge Implemented Verified | proof/reopen.json lab/proof/kinematics.json lab/proof/skin.json masters/Supernova-Motion.glb
+MF02.18 Interrupt turns, steer, take over demo, save and restore and finish gate mode | MeshForge Implemented Verified | lab/proof/browser.json lab/proof/inputs.json lab/proof/state.json
+MF02.19 Trailing downhill camera and independent horizon, both steering directions | MeshForge Implemented Verified | lab/proof/comparison.json lab/proof/D-right.png lab/proof/D-left.png
+MF02.20 Preserve original textures and test separate runtime material response | MeshForge Partial Pending | proof/source-textures.json lab/proof/D-warm.png lab/proof/D-glide.png
+MF02.21 Export skinned GLB and verify all clip markers and runtime bounds | MeshForge Implemented Verified | lab/proof/exchange.json lab/proof/skin.json proof/geometry.json proof/assembly-notes.json
+MF02.22 Offline interactive RenderForge specimen, four matching riders, orbit, components and review | RenderForge Implemented Verified | lab/proof/variants.json lab/proof/review.json lab/proof/part-Jacket.png
+MF02.23 Measure time, hardware, load, memory estimates, disposal, draw cost and sustained frame statistics | MeshForge Implemented Verified | Performance.md lab/proof/host-905.jsonl lab/proof/run-1280-905.json proof/performance.json
+MF02.24 Provisional mean 60 FPS objective | MeshForge Partial Pending | Performance.md
+MF02.25 Supply directly comparable views and continuous recordings | MeshForge Implemented Verified | lab/proof/Movement.mp4 lab/proof/Four-riders.mp4 proof/matched-0.png proof/matched-4.png
+MF02.26 John reviews and accepts the visual result before production use | Operator Partial Pending | ART.md
+MF02.27 Preserve the local package, launchers, receipts and rehydration evidence | MeshForge Implemented Verified | proof/replay.json BLACKBOX.json README.md
+MF02.28 Register reusable production, assembly and verification knowledge | MeshForge Implemented Verified | proof/skill.txt proof/registration.json
+MF02.29 Retain the private qualification scope and recording of open limitations | MeshForge Implemented Verified | ART.md BLACKBOX.json
+Outstanding
+5
+MF02.05 Partial Pending Refine local joint topology for production Residual edge incidence and uncalibrated input poses
+MF02.16 Partial Pending Inspect and refine remaining closures and waist under compression Joint overlap and intersections require artistic review
+MF02.20 Partial Pending Review textile, lens and fastener fidelity Small details share maps and the visor uses an approximation
+MF02.24 Partial Pending Retain measured shortfall Measured mean below 60 FPS
+MF02.26 Partial Pending Await explicit artistic decision Operator review pending
+Missing or stale
+0
+Artistic authority requires an explicit operator decision. Measurements cannot provide it.
+ALERT. Review these items before reporting. Repeat with --review 63e99bc3154c1beeb8a0a804edda9a4321582bdb05c69f1a07e183fdbaf3f809

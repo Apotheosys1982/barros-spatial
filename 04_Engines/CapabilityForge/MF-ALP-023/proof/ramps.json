@@ -1,0 +1,123 @@
+{
+  "courses": {
+    "ridge": {
+      "landings": 18,
+      "gates": 66,
+      "boosts": 18,
+      "pops": 0
+    },
+    "kestrel": {
+      "landings": 18,
+      "gates": 51,
+      "boosts": 18,
+      "pops": 0
+    },
+    "basin": {
+      "landings": 18,
+      "gates": 51,
+      "boosts": 18,
+      "pops": 0
+    },
+    "park": {
+      "landings": 18,
+      "gates": 51,
+      "boosts": 18,
+      "pops": 0
+    },
+    "air": {
+      "landings": 14,
+      "gates": 42,
+      "boosts": 14,
+      "pops": 14
+    }
+  },
+  "examples": [
+    {
+      "course": "ridge",
+      "base": {
+        "lip": 3,
+        "seconds": 1.6666666666666667,
+        "peak": 6.627533555590527,
+        "delta": 65.44430301743603,
+        "pops": 0
+      },
+      "gold": {
+        "lip": 3,
+        "seconds": 2.0166666666666666,
+        "peak": 8.550613736942399,
+        "delta": 77.12419518496063,
+        "pops": 1
+      }
+    },
+    {
+      "course": "kestrel",
+      "base": {
+        "lip": 3,
+        "seconds": 1.6666666666666667,
+        "peak": 6.61396761411074,
+        "delta": 66.46972152419431,
+        "pops": 0
+      },
+      "gold": {
+        "lip": 3,
+        "seconds": 2.0166666666666666,
+        "peak": 8.532130330742268,
+        "delta": 77.31216824085772,
+        "pops": 1
+      }
+    },
+    {
+      "course": "basin",
+      "base": {
+        "lip": 3,
+        "seconds": 1.6666666666666667,
+        "peak": 6.6066659960990455,
+        "delta": 65.94799688338395,
+        "pops": 0
+      },
+      "gold": {
+        "lip": 3,
+        "seconds": 2.0166666666666666,
+        "peak": 8.534209655756243,
+        "delta": 77.29601447634121,
+        "pops": 1
+      }
+    },
+    {
+      "course": "park",
+      "base": {
+        "lip": 3,
+        "seconds": 1.6666666666666667,
+        "peak": 6.628797595186773,
+        "delta": 66.81243585014334,
+        "pops": 0
+      },
+      "gold": {
+        "lip": 3,
+        "seconds": 2.0166666666666666,
+        "peak": 8.535997414601175,
+        "delta": 77.27467435412001,
+        "pops": 1
+      }
+    },
+    {
+      "course": "air",
+      "base": {
+        "lip": 3,
+        "seconds": 2.683333333333333,
+        "peak": 13.353605037941266,
+        "delta": 106.23420051103187,
+        "pops": 0
+      },
+      "gold": {
+        "lip": 3,
+        "seconds": 3.033333333333333,
+        "peak": 16.205359564131335,
+        "delta": 120.06709299903957,
+        "pops": 1
+      }
+    }
+  ],
+  "issues": [],
+  "checks": 344
+}

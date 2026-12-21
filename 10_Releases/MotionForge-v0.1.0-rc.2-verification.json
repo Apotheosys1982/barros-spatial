@@ -1,0 +1,298 @@
+{
+  "timestamp": "2026-12-07T10:17:34.890624+00:00",
+  "work_order_id": "TS-MF-001-RQ-001",
+  "execution_environment": "ComputeNode-001",
+  "operation": "Verify the private RC.2 package from extracted source",
+  "status": "passed",
+  "source_ref": "motionforge-v0.1.0-rc.2",
+  "commit": "6817791edac6b8c8278c7c63678509f062681695",
+  "zip_sha256": "9122081b288dabb65dbb97a3523ddf467baf2ed82127a44b0952068e2df041bd",
+  "zip_size_bytes": 37086996,
+  "integrity_manifest_files_verified": 198,
+  "artifacts": [
+    "10_Releases/MotionForge-v0.1.0-rc.2.zip",
+    "10_Releases/MotionForge-v0.1.0-rc.2.zip.sha256",
+    "10_Releases/MotionForge-v0.1.0-rc.2-contents.zip.sha256"
+  ],
+  "methods": [
+    "lab.py export-source and verify-zip",
+    "shasum -a 256 -c",
+    "byte-identical ZIP replay and extraction",
+    "evidence and bootstrap verification from extracted source",
+    "npm ci --offline, rebuild and match standalone HTML hash",
+    "fresh numeric and offline Chrome checks including center raycast and WASD",
+    "git status --porcelain"
+  ],
+  "observed_results": [
+    "Archive and member checksums passed",
+    "Extracted dependency installation and rebuild reproduced the exact qualified HTML",
+    "Offline Chrome and WorldShell interaction checks passed from extracted source",
+    "RC.1 and WorldShell rollback tags were preserved"
+  ],
+  "rebuilt_html_sha256": "f1a25f814705af26ec63ed35dd3566abbbaba53d12c583898d0e8f3fb0ded7c5",
+  "extracted_browser_checks": [
+    {
+      "name": "Offline hardware render",
+      "detail": {
+        "title": "Frontier Ground \u00b7 WorldShell",
+        "backend": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+        "samples": 25
+      }
+    },
+    {
+      "name": "Invalid motion configuration is rejected before replacing the live scene",
+      "detail": {
+        "badHz": 0
+      }
+    },
+    {
+      "name": "Director WASD, orbit and saved world-space viewpoint",
+      "detail": {
+        "saved": [
+          12.999999999999998,
+          7.5,
+          17
+        ],
+        "restored": [
+          12.999999999999998,
+          7.5,
+          17
+        ],
+        "pan": 1.650150000000023
+      }
+    },
+    {
+      "name": "Grounded body walks, sprints, brakes, jumps, lands and crouches; mouse aim changes",
+      "detail": {
+        "spawn": [
+          6,
+          -0.22699462413787794,
+          9
+        ],
+        "walk": [
+          4.989025829933513,
+          -0.09804441983878444,
+          7.501169155284876
+        ],
+        "sprintSpeed": 7.2,
+        "sprintFov": 73.99296839667922,
+        "airRise": 0.7902916666666664,
+        "crouchedHeight": 1.16,
+        "yawChange": -0.13749999999999996,
+        "pitchChange": 0.07999999999999999
+      }
+    },
+    {
+      "name": "Click-lock at the center reticle, buttonless mouse look, click/Escape release and blur cleanup",
+      "detail": {
+        "locked": true,
+        "reticle": {
+          "x": 0,
+          "y": 0,
+          "visible": true
+        },
+        "yawDelta": -0.15749999999999992,
+        "released": false,
+        "blurTest": "Browser window blur handler triggered while W was down"
+      }
+    },
+    {
+      "name": "Reduced camera motion leaves locomotion and the user-enabled audio graph intact",
+      "detail": {
+        "bob": 0,
+        "distance": 2.0729000924612153,
+        "audio": {
+          "muted": false,
+          "volume": 0.21,
+          "played": 3,
+          "state": "running"
+        }
+      }
+    },
+    {
+      "name": "Capsule stops at an actual registered solid, third-person boom retracts, view changes preserve the body",
+      "detail": {
+        "wallClearance": 0.3000001000000001,
+        "afterRemoval": 6.854583433333353,
+        "thirdBoomFraction": 0.15458333333333313,
+        "body": [
+          0,
+          -0.5203198194503786,
+          12
+        ],
+        "firstTransitionDisplacement": 0
+      }
+    },
+    {
+      "name": "Free flight ascends, descends and returns without moving the physical player",
+      "detail": {
+        "initialFlight": [
+          -0.041047675948211,
+          0.8400127724338354,
+          12.74191518299364
+        ],
+        "ascending": [
+          -0.041047675948211,
+          5.250203922433822,
+          12.74191518299364
+        ],
+        "descending": [
+          0.31317012280919115,
+          1.2365553260147375,
+          6.339614518851993
+        ],
+        "body": [
+          0,
+          -0.5203198194503786,
+          12
+        ]
+      }
+    },
+    {
+      "name": "Recorded live WebGL camera movement in all four modes",
+      "detail": {
+        "durationMs": 7783.400000095367,
+        "bytes": 2348599,
+        "framesFrom": "canvas.captureStream(30)",
+        "telemetrySamples": 77
+      }
+    }
+  ],
+  "extracted_regression_checks": [
+    {
+      "name": "Director zoom, pan, reset and automatic reduced-motion preference",
+      "zoomBefore": 25.874504826179766,
+      "zoomAfter": 22.184153575345874,
+      "panMeters": 1.877613539344648
+    },
+    {
+      "name": "Existing survey selection, highlight, isolation, focus and local GLB loading and restoration"
+    },
+    {
+      "name": "Locked E interaction raycasts at center and selects SurveyCore",
+      "centerOffsetCssPixels": [
+        0,
+        0
+      ],
+      "expected": "SurveyCore"
+    },
+    {
+      "name": "Portrait viewport adapts without overflow; application console remains clear",
+      "viewport": [
+        390,
+        844
+      ]
+    },
+    {
+      "name": "Remapped motion key and configured flight acceleration",
+      "configuredSpeed": 17,
+      "boostedVerticalSpeed": 18.781799999999993
+    },
+    {
+      "name": "Real WASD input moves in opposite directions in all four modes",
+      "movement": {
+        "first": {
+          "w": [
+            -0.3996152663639254,
+            0.05882281927676031,
+            -0.5994228995458908
+          ],
+          "s": [
+            0.37912217578116003,
+            -0.037681226332100526,
+            0.5686832636717423
+          ],
+          "a": [
+            -0.5994228995458863,
+            -0.11521376535736985,
+            0.3996152663639112
+          ],
+          "d": [
+            0.5994228995458863,
+            0.12758103559679224,
+            -0.3996152663639112
+          ]
+        },
+        "third": {
+          "w": [
+            -0.3996152663639254,
+            0.05882281927676031,
+            -0.5994228995458908
+          ],
+          "s": [
+            0.3996152663639254,
+            -0.039495763547746726,
+            0.5994228995458908
+          ],
+          "a": [
+            -0.5994228995458863,
+            -0.11304447839922058,
+            0.3996152663639112
+          ],
+          "d": [
+            0.5994228995458863,
+            0.12930161237683485,
+            -0.3996152663639112
+          ]
+        },
+        "flight": {
+          "w": [
+            -0.6565266973848445,
+            -0.267300155363829,
+            -0.9847900460772685
+          ],
+          "s": [
+            0.6573562599269707,
+            0.2676379058274092,
+            0.9860343898904542
+          ],
+          "a": [
+            -1.010229646375306,
+            0,
+            0.6734864309168742
+          ],
+          "d": [
+            1.0102296463752936,
+            0,
+            -0.6734864309168671
+          ]
+        },
+        "director": {
+          "w": [
+            -0.7905309846503954,
+            -4.440892098500626e-15,
+            -1.1857964769755895
+          ],
+          "s": [
+            0.7902813695620878,
+            -8.881784197001252e-16,
+            1.1854220543431317
+          ],
+          "a": [
+            -1.1854220543431335,
+            0,
+            0.7902813695620914
+          ],
+          "d": [
+            1.185422054343098,
+            -9.769962616701378e-15,
+            -0.7902813695621127
+          ]
+        }
+      }
+    }
+  ],
+  "extracted_physics_checks": [
+    "equal fixed-step replay across render schedules",
+    "acceleration walk sprint and braking",
+    "jump apex and landing event",
+    "registered wall collision with capsule clearance and camera cast",
+    "cylinder step and terrain return",
+    "crouch under low ceiling with blocked stance extension",
+    "slope grounding, steep-slope limit, bounds and invalid recovery",
+    "distance-driven gait verified while cosmetic effects disabled"
+  ],
+  "errors": [],
+  "corrective_actions": [],
+  "next_authorized_action": "Await Mission Control experiential decision for RC.2. TS-AF-001 remains Draft."
+}

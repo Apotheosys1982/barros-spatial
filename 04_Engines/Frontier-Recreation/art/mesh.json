@@ -1,0 +1,62 @@
+{
+  "0": {
+    "mesh": 72,
+    "vertices": 144252
+  },
+  "1": {
+    "mesh": 73,
+    "vertices": 143496
+  },
+  "2": {
+    "mesh": 72,
+    "vertices": 141396
+  },
+  "3": {
+    "mesh": 65,
+    "vertices": 118440
+  },
+  "4": {
+    "mesh": 74,
+    "vertices": 145158
+  },
+  "5": {
+    "mesh": 72,
+    "vertices": 142266
+  },
+  "6": {
+    "mesh": 74,
+    "vertices": 142302
+  },
+  "7": {
+    "mesh": 67,
+    "vertices": 119346
+  },
+  "8": {
+    "mesh": 74,
+    "vertices": 145158
+  },
+  "9": {
+    "mesh": 76,
+    "vertices": 144402
+  },
+  "10": {
+    "mesh": 74,
+    "vertices": 142302
+  },
+  "11": {
+    "mesh": 67,
+    "vertices": 119346
+  },
+  "deck": {
+    "mesh": 3,
+    "vertices": 79609
+  },
+  "party": {
+    "mesh": 25,
+    "vertices": 14388
+  },
+  "court": {
+    "mesh": 11,
+    "vertices": 82967
+  }
+}

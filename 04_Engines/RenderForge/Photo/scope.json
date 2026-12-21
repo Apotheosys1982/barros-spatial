@@ -1,0 +1,945 @@
+{
+  "order": "RF-PHOTO-012",
+  "continues": [
+    "RF-CEILING-011 Revision 4 + Gaussian"
+  ],
+  "build": "Arroyo.html",
+  "inventory": [
+    "art.benchmark",
+    "art.provenance",
+    "art.correspondence",
+    "day.sun",
+    "day.sky",
+    "day.overhead",
+    "day.shadows",
+    "day.native",
+    "glass.parallax",
+    "glass.transmission",
+    "glass.suppression",
+    "plants.foliage",
+    "plants.lawn",
+    "plants.mulch",
+    "plants.hybrid",
+    "plants.competition",
+    "finish.stucco",
+    "finish.wood",
+    "finish.paving",
+    "finish.metal",
+    "finish.contacts",
+    "site.neighbors",
+    "site.canopy",
+    "site.incidental",
+    "camera.framing",
+    "camera.exposure",
+    "camera.stability",
+    "verify.blind",
+    "verify.inspection",
+    "verify.physical",
+    "verify.holdouts",
+    "verify.limitations",
+    "production.offline",
+    "production.compact",
+    "production.performance",
+    "production.navigation",
+    "production.comparison",
+    "production.source",
+    "production.integrity",
+    "production.operator",
+    "011.W09.transitions",
+    "011.W11.trims",
+    "011.W14.attribution",
+    "011.W14.aliasing",
+    "011.W16.hybrid",
+    "011.W16.dynamic",
+    "011.W19.convergence",
+    "011.W21.1080",
+    "011.W25.operator",
+    "011.G01.Apple-silicon",
+    "011.carry.convergence",
+    "011.carry.leaks",
+    "011.carry.glazing",
+    "011.carry.secondary-candidates",
+    "011.carry.daylight",
+    "011.carry.landscape",
+    "011.carry.acceptance"
+  ],
+  "requirements": [
+    {
+      "RequirementId": "art.benchmark",
+      "OriginalInstruction": "art / benchmark",
+      "AssignedResponsibility": "RF-PHOTO-012 art",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "brief.md",
+        "proof/references.sha",
+        "proof/semantic/correspondence.json",
+        "proof/stage/independent.md"
+      ]
+    },
+    {
+      "RequirementId": "art.provenance",
+      "OriginalInstruction": "art / provenance",
+      "AssignedResponsibility": "RF-PHOTO-012 art",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Partial",
+      "OutstandingWork": "Reference origin remains unverified. Locally supplied files are hashed and excluded from production.",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "brief.md",
+        "proof/references.sha",
+        "proof/semantic/correspondence.json",
+        "proof/stage/independent.md"
+      ]
+    },
+    {
+      "RequirementId": "art.correspondence",
+      "OriginalInstruction": "art / correspondence",
+      "AssignedResponsibility": "RF-PHOTO-012 art",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "brief.md",
+        "proof/references.sha",
+        "proof/semantic/correspondence.json",
+        "proof/stage/independent.md"
+      ]
+    },
+    {
+      "RequirementId": "day.sun",
+      "OriginalInstruction": "day / sun",
+      "AssignedResponsibility": "RF-PHOTO-012 day",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "src/lighting.js",
+        "core/day.js",
+        "proof/bake.log",
+        "reference/development-results.json"
+      ]
+    },
+    {
+      "RequirementId": "day.sky",
+      "OriginalInstruction": "day / sky",
+      "AssignedResponsibility": "RF-PHOTO-012 day",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Partial",
+      "OutstandingWork": "Authored angular sky and gradient incident field differ. Retain as an approximation.",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "src/lighting.js",
+        "core/day.js",
+        "proof/bake.log",
+        "reference/development-results.json"
+      ]
+    },
+    {
+      "RequirementId": "day.overhead",
+      "OriginalInstruction": "day / overhead",
+      "AssignedResponsibility": "RF-PHOTO-012 day",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "src/lighting.js",
+        "core/day.js",
+        "proof/bake.log",
+        "reference/development-results.json"
+      ]
+    },
+    {
+      "RequirementId": "day.shadows",
+      "OriginalInstruction": "day / shadows",
+      "AssignedResponsibility": "RF-PHOTO-012 day",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "src/lighting.js",
+        "core/day.js",
+        "proof/bake.log",
+        "reference/development-results.json"
+      ]
+    },
+    {
+      "RequirementId": "day.native",
+      "OriginalInstruction": "day / native",
+      "AssignedResponsibility": "RF-PHOTO-012 day",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "src/lighting.js",
+        "core/day.js",
+        "proof/bake.log",
+        "reference/development-results.json"
+      ]
+    },
+    {
+      "RequirementId": "glass.parallax",
+      "OriginalInstruction": "glass / parallax",
+      "AssignedResponsibility": "RF-PHOTO-012 glass",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "core/facade.js",
+        "proof/edge.json",
+        "proof/rt/frames.json",
+        "reference/holdout-results.json"
+      ]
+    },
+    {
+      "RequirementId": "glass.transmission",
+      "OriginalInstruction": "glass / transmission",
+      "AssignedResponsibility": "RF-PHOTO-012 glass",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Partial",
+      "OutstandingWork": "Normal-incidence surrogate only. Resolve regional brightness, absorption and grazing-angle response.",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "core/facade.js",
+        "proof/edge.json",
+        "proof/rt/frames.json",
+        "reference/holdout-results.json"
+      ]
+    },
+    {
+      "RequirementId": "glass.suppression",
+      "OriginalInstruction": "glass / suppression",
+      "AssignedResponsibility": "RF-PHOTO-012 glass",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "core/facade.js",
+        "proof/edge.json",
+        "proof/rt/frames.json",
+        "reference/holdout-results.json"
+      ]
+    },
+    {
+      "RequirementId": "plants.foliage",
+      "OriginalInstruction": "plants / foliage",
+      "AssignedResponsibility": "RF-PHOTO-012 plants",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "src/garden.js",
+        "gaussian/runtime.js",
+        "proof/rt/lawn.jpg",
+        "gaussian/proof/comparison.json"
+      ]
+    },
+    {
+      "RequirementId": "plants.lawn",
+      "OriginalInstruction": "plants / lawn",
+      "AssignedResponsibility": "RF-PHOTO-012 plants",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Partial",
+      "OutstandingWork": "Bent tips improve density. Stiff close grass and exposed underlayer remain.",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "src/garden.js",
+        "gaussian/runtime.js",
+        "proof/rt/lawn.jpg",
+        "gaussian/proof/comparison.json"
+      ]
+    },
+    {
+      "RequirementId": "plants.mulch",
+      "OriginalInstruction": "plants / mulch",
+      "AssignedResponsibility": "RF-PHOTO-012 plants",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "src/garden.js",
+        "gaussian/runtime.js",
+        "proof/rt/lawn.jpg",
+        "gaussian/proof/comparison.json"
+      ]
+    },
+    {
+      "RequirementId": "plants.hybrid",
+      "OriginalInstruction": "plants / hybrid",
+      "AssignedResponsibility": "RF-PHOTO-012 plants",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "src/garden.js",
+        "gaussian/runtime.js",
+        "proof/rt/lawn.jpg",
+        "gaussian/proof/comparison.json"
+      ]
+    },
+    {
+      "RequirementId": "plants.competition",
+      "OriginalInstruction": "plants / competition",
+      "AssignedResponsibility": "RF-PHOTO-012 plants",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "src/garden.js",
+        "gaussian/runtime.js",
+        "proof/rt/lawn.jpg",
+        "gaussian/proof/comparison.json"
+      ]
+    },
+    {
+      "RequirementId": "finish.stucco",
+      "OriginalInstruction": "finish / stucco",
+      "AssignedResponsibility": "RF-PHOTO-012 finish",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "src/materials.js",
+        "src/house.js",
+        "proof/rt/threshold.jpg",
+        "proof/rt/stucco.jpg",
+        "proof/stage/compare.md"
+      ]
+    },
+    {
+      "RequirementId": "finish.wood",
+      "OriginalInstruction": "finish / wood",
+      "AssignedResponsibility": "RF-PHOTO-012 finish",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Partial",
+      "OutstandingWork": "Side knots and board joints remain visible in the critique.",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "src/materials.js",
+        "src/house.js",
+        "proof/rt/threshold.jpg",
+        "proof/rt/stucco.jpg",
+        "proof/stage/compare.md"
+      ]
+    },
+    {
+      "RequirementId": "finish.paving",
+      "OriginalInstruction": "finish / paving",
+      "AssignedResponsibility": "RF-PHOTO-012 finish",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Partial",
+      "OutstandingWork": "Reduce remaining stone pit repetition on steps.",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "src/materials.js",
+        "src/house.js",
+        "proof/rt/threshold.jpg",
+        "proof/rt/stucco.jpg",
+        "proof/stage/compare.md"
+      ]
+    },
+    {
+      "RequirementId": "finish.metal",
+      "OriginalInstruction": "finish / metal",
+      "AssignedResponsibility": "RF-PHOTO-012 finish",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "src/materials.js",
+        "src/house.js",
+        "proof/rt/threshold.jpg",
+        "proof/rt/stucco.jpg",
+        "proof/stage/compare.md"
+      ]
+    },
+    {
+      "RequirementId": "finish.contacts",
+      "OriginalInstruction": "finish / contacts",
+      "AssignedResponsibility": "RF-PHOTO-012 finish",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "src/materials.js",
+        "src/house.js",
+        "proof/rt/threshold.jpg",
+        "proof/rt/stucco.jpg",
+        "proof/stage/compare.md"
+      ]
+    },
+    {
+      "RequirementId": "site.neighbors",
+      "OriginalInstruction": "site / neighbors",
+      "AssignedResponsibility": "RF-PHOTO-012 site",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "src/context.js",
+        "proof/rt/east.jpg",
+        "proof/rt/garden.jpg"
+      ]
+    },
+    {
+      "RequirementId": "site.canopy",
+      "OriginalInstruction": "site / canopy",
+      "AssignedResponsibility": "RF-PHOTO-012 site",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "src/context.js",
+        "proof/rt/east.jpg",
+        "proof/rt/garden.jpg"
+      ]
+    },
+    {
+      "RequirementId": "site.incidental",
+      "OriginalInstruction": "site / incidental",
+      "AssignedResponsibility": "RF-PHOTO-012 site",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "src/context.js",
+        "proof/rt/east.jpg",
+        "proof/rt/garden.jpg"
+      ]
+    },
+    {
+      "RequirementId": "camera.framing",
+      "OriginalInstruction": "camera / framing",
+      "AssignedResponsibility": "RF-PHOTO-012 camera",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "hdr.js",
+        "proof/4k/frames.json",
+        "proof/edge.json",
+        "proof/profile-motion.json"
+      ]
+    },
+    {
+      "RequirementId": "camera.exposure",
+      "OriginalInstruction": "camera / exposure",
+      "AssignedResponsibility": "RF-PHOTO-012 camera",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "hdr.js",
+        "proof/4k/frames.json",
+        "proof/edge.json",
+        "proof/profile-motion.json"
+      ]
+    },
+    {
+      "RequirementId": "camera.stability",
+      "OriginalInstruction": "camera / stability",
+      "AssignedResponsibility": "RF-PHOTO-012 camera",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Partial",
+      "OutstandingWork": "Film and motion tests performed. Grass-height silhouette and leaf shimmer remain open.",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "hdr.js",
+        "proof/4k/frames.json",
+        "proof/edge.json",
+        "proof/profile-motion.json"
+      ]
+    },
+    {
+      "RequirementId": "verify.blind",
+      "OriginalInstruction": "verify / blind",
+      "AssignedResponsibility": "RF-PHOTO-012 verify",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/blind.md",
+        "proof/panel/critique.md",
+        "reference/holdout-results.json",
+        "reference/flight.json",
+        "RESULTS.md"
+      ]
+    },
+    {
+      "RequirementId": "verify.inspection",
+      "OriginalInstruction": "verify / inspection",
+      "AssignedResponsibility": "RF-PHOTO-012 verify",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/blind.md",
+        "proof/panel/critique.md",
+        "reference/holdout-results.json",
+        "reference/flight.json",
+        "RESULTS.md"
+      ]
+    },
+    {
+      "RequirementId": "verify.physical",
+      "OriginalInstruction": "verify / physical",
+      "AssignedResponsibility": "RF-PHOTO-012 verify",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Partial",
+      "OutstandingWork": "Coarse seed repeatability passed. Native-pixel convergence remains open in all four comparisons.",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/blind.md",
+        "proof/panel/critique.md",
+        "reference/holdout-results.json",
+        "reference/flight.json",
+        "RESULTS.md"
+      ]
+    },
+    {
+      "RequirementId": "verify.holdouts",
+      "OriginalInstruction": "verify / holdouts",
+      "AssignedResponsibility": "RF-PHOTO-012 verify",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/blind.md",
+        "proof/panel/critique.md",
+        "reference/holdout-results.json",
+        "reference/flight.json",
+        "RESULTS.md"
+      ]
+    },
+    {
+      "RequirementId": "verify.limitations",
+      "OriginalInstruction": "verify / limitations",
+      "AssignedResponsibility": "RF-PHOTO-012 verify",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/blind.md",
+        "proof/panel/critique.md",
+        "reference/holdout-results.json",
+        "reference/flight.json",
+        "RESULTS.md"
+      ]
+    },
+    {
+      "RequirementId": "production.offline",
+      "OriginalInstruction": "production / offline",
+      "AssignedResponsibility": "RF-PHOTO-012 production",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "Arroyo.html",
+        "Arroyo-compact.html",
+        "Review.html",
+        "proof/resources.json",
+        "proof/routes.json",
+        "proof/recovered.json",
+        "proof/film.json",
+        "proof/previous.log",
+        "RenderForge-Arroyo.zip"
+      ]
+    },
+    {
+      "RequirementId": "production.compact",
+      "OriginalInstruction": "production / compact",
+      "AssignedResponsibility": "RF-PHOTO-012 production",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "Arroyo.html",
+        "Arroyo-compact.html",
+        "Review.html",
+        "proof/resources.json",
+        "proof/routes.json",
+        "proof/recovered.json",
+        "proof/film.json",
+        "proof/previous.log",
+        "RenderForge-Arroyo.zip"
+      ]
+    },
+    {
+      "RequirementId": "production.performance",
+      "OriginalInstruction": "production / performance",
+      "AssignedResponsibility": "RF-PHOTO-012 production",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Partial",
+      "OutstandingWork": "Short matched timings only. Frame tails, sustained heat and memory-pressure guarantees remain open.",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "Arroyo.html",
+        "Arroyo-compact.html",
+        "Review.html",
+        "proof/resources.json",
+        "proof/routes.json",
+        "proof/recovered.json",
+        "proof/film.json",
+        "proof/previous.log",
+        "RenderForge-Arroyo.zip"
+      ]
+    },
+    {
+      "RequirementId": "production.navigation",
+      "OriginalInstruction": "production / navigation",
+      "AssignedResponsibility": "RF-PHOTO-012 production",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "Arroyo.html",
+        "Arroyo-compact.html",
+        "Review.html",
+        "proof/resources.json",
+        "proof/routes.json",
+        "proof/recovered.json",
+        "proof/film.json",
+        "proof/previous.log",
+        "RenderForge-Arroyo.zip"
+      ]
+    },
+    {
+      "RequirementId": "production.comparison",
+      "OriginalInstruction": "production / comparison",
+      "AssignedResponsibility": "RF-PHOTO-012 production",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "Arroyo.html",
+        "Arroyo-compact.html",
+        "Review.html",
+        "proof/resources.json",
+        "proof/routes.json",
+        "proof/recovered.json",
+        "proof/film.json",
+        "proof/previous.log",
+        "RenderForge-Arroyo.zip"
+      ]
+    },
+    {
+      "RequirementId": "production.source",
+      "OriginalInstruction": "production / source",
+      "AssignedResponsibility": "RF-PHOTO-012 production",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "Arroyo.html",
+        "Arroyo-compact.html",
+        "Review.html",
+        "proof/resources.json",
+        "proof/routes.json",
+        "proof/recovered.json",
+        "proof/film.json",
+        "proof/previous.log",
+        "RenderForge-Arroyo.zip"
+      ]
+    },
+    {
+      "RequirementId": "production.integrity",
+      "OriginalInstruction": "production / integrity",
+      "AssignedResponsibility": "RF-PHOTO-012 production",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "Arroyo.html",
+        "Arroyo-compact.html",
+        "Review.html",
+        "proof/resources.json",
+        "proof/routes.json",
+        "proof/recovered.json",
+        "proof/film.json",
+        "proof/previous.log",
+        "RenderForge-Arroyo.zip"
+      ]
+    },
+    {
+      "RequirementId": "production.operator",
+      "OriginalInstruction": "production / operator",
+      "AssignedResponsibility": "RF-PHOTO-012 production",
+      "ImplementationStatus": "Pending",
+      "VerificationStatus": "Partial",
+      "OutstandingWork": "John retains artistic acceptance and publication authority.",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "Arroyo.html",
+        "Arroyo-compact.html",
+        "Review.html",
+        "proof/resources.json",
+        "proof/routes.json",
+        "proof/recovered.json",
+        "proof/film.json",
+        "proof/previous.log",
+        "RenderForge-Arroyo.zip"
+      ]
+    },
+    {
+      "RequirementId": "011.W09.transitions",
+      "OriginalInstruction": "W09 Prediction / transitions",
+      "AssignedResponsibility": "W09 Prediction",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Implemented",
+      "EvidencePath": [
+        "../Ceiling/scope.json",
+        "../Ceiling/BLACKBOX.json"
+      ],
+      "OutstandingWork": "The forced canopy eviction and restore passed the image test. Synchronous decode can still miss a frame when the camera turns unexpectedly. No room texture streaming is qualified.",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "011.W11.trims",
+      "OriginalInstruction": "W11 Compression / trims",
+      "AssignedResponsibility": "W11 Compression",
+      "ImplementationStatus": "Audited",
+      "VerificationStatus": "Audited",
+      "EvidencePath": [
+        "../Ceiling/scope.json",
+        "../Ceiling/BLACKBOX.json"
+      ],
+      "OutstandingWork": "Quarter-sheet UV feasibility was measured. Production trim atlasing was withheld to avoid splitting faces and changing scale.",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "011.W14.attribution",
+      "OriginalInstruction": "W14 Textiles / attribution",
+      "AssignedResponsibility": "W14 Textiles",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Implemented",
+      "EvidencePath": [
+        "../Ceiling/scope.json",
+        "../Ceiling/BLACKBOX.json"
+      ],
+      "OutstandingWork": "The supplied photos show garden examples. The saved olive-linen capture is traced, but an exact match to the absent phone close-up is unconfirmed.",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "011.W14.aliasing",
+      "OriginalInstruction": "W14 Textiles / aliasing",
+      "AssignedResponsibility": "W14 Textiles",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Implemented",
+      "EvidencePath": [
+        "../Ceiling/scope.json",
+        "../Ceiling/BLACKBOX.json"
+      ],
+      "OutstandingWork": "Linen improved at close range. Room-distance average temporal variation increased slightly.",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "011.W16.hybrid",
+      "OriginalInstruction": "W16 Illumination / hybrid",
+      "AssignedResponsibility": "W16 Illumination",
+      "ImplementationStatus": "Audited",
+      "VerificationStatus": "Audited",
+      "EvidencePath": [
+        "../Ceiling/scope.json",
+        "../Ceiling/BLACKBOX.json"
+      ],
+      "OutstandingWork": "Screened the lightmap alternative. A new atlas and dual door-state baking were deferred. Current output uses the probe volume and contact filtering.",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "011.W16.dynamic",
+      "OriginalInstruction": "W16 Illumination / dynamic",
+      "AssignedResponsibility": "W16 Illumination",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Implemented",
+      "EvidencePath": [
+        "../Ceiling/scope.json",
+        "../Ceiling/BLACKBOX.json"
+      ],
+      "OutstandingWork": "Two door states were exercised. Fully dynamic indirect lighting remains outside the qualified model.",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "011.W19.convergence",
+      "OriginalInstruction": "W19 Reference / convergence",
+      "AssignedResponsibility": "W19 Reference",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Implemented",
+      "EvidencePath": [
+        "../Ceiling/scope.json",
+        "../Ceiling/BLACKBOX.json"
+      ],
+      "OutstandingWork": "The two-step fine convergence criterion was not reached in the two 8192-sample detail crops.",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "011.W21.1080",
+      "OriginalInstruction": "W21 Hardware / 1080",
+      "AssignedResponsibility": "W21 Hardware",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Implemented",
+      "EvidencePath": [
+        "../Ceiling/scope.json",
+        "../Ceiling/BLACKBOX.json"
+      ],
+      "OutstandingWork": "Both measured 1080p runs are below the preferred 60 FPS. The sustained route does not establish a continuous 30 FPS floor.",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "011.W25.operator",
+      "OriginalInstruction": "W25 Acceptance / operator",
+      "AssignedResponsibility": "W25 Acceptance",
+      "ImplementationStatus": "PendingArtisticAcceptance",
+      "VerificationStatus": "PendingArtisticAcceptance",
+      "EvidencePath": [
+        "../Ceiling/scope.json",
+        "../Ceiling/BLACKBOX.json"
+      ],
+      "OutstandingWork": "John retains final artistic acceptance.",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "011.G01.Apple-silicon",
+      "OriginalInstruction": "G01 Gaussian / Apple-silicon",
+      "AssignedResponsibility": "G01 Gaussian",
+      "ImplementationStatus": "Audited",
+      "VerificationStatus": "Audited",
+      "EvidencePath": [
+        "../Ceiling/scope.json",
+        "../Ceiling/BLACKBOX.json"
+      ],
+      "OutstandingWork": "Local learned training remains unqualified. No Metal compiler on this host. RGB-D fusion operates on CPU.",
+      "BlockerWhereApplicable": "Local learned training remains unqualified. No Metal compiler on this host. RGB-D fusion operates on CPU."
+    },
+    {
+      "RequirementId": "011.carry.convergence",
+      "OriginalInstruction": "Coarse convergence passed for the three blind views. Native pixel noise still exceeds the threshold. Restrict interpretation to stable scales.",
+      "AssignedResponsibility": "W19 Reference",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Implemented",
+      "EvidencePath": [
+        "../Ceiling/scope.json",
+        "../Ceiling/BLACKBOX.json"
+      ],
+      "OutstandingWork": "Native-pixel seed differences remain above the locked threshold. Treat the 49-sample views as broad comparisons only.",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "011.carry.leaks",
+      "OriginalInstruction": "Opaque partition constraints were tested. Thin surfaces, doors and unmodeled occlusion still need wider validation.",
+      "AssignedResponsibility": "W16 Illumination",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Implemented",
+      "EvidencePath": [
+        "../Ceiling/scope.json",
+        "../Ceiling/BLACKBOX.json"
+      ],
+      "OutstandingWork": "Opaque fixture checks passed. Three invalid probes per state remain without a same-room replacement.",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "011.carry.glazing",
+      "OriginalInstruction": "Thin-pane transmission and box projection remain approximations. Reference glass and reflected brightness differ.",
+      "AssignedResponsibility": "W17 Reflections",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Implemented",
+      "EvidencePath": [
+        "../Ceiling/scope.json",
+        "../Ceiling/BLACKBOX.json"
+      ],
+      "OutstandingWork": "Thin transmission, static environmental captures and nonrecursive panel reflections remain approximate.",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "011.carry.secondary-candidates",
+      "OriginalInstruction": "MaterialX, OpenUSD, OpenImageIO and xatlas screened only. No adoption or runtime qualification.",
+      "AssignedResponsibility": "W11 Compression",
+      "ImplementationStatus": "Audited",
+      "VerificationStatus": "Audited",
+      "EvidencePath": [
+        "../Ceiling/scope.json",
+        "../Ceiling/BLACKBOX.json"
+      ],
+      "OutstandingWork": "MaterialX, OpenUSD, OpenImageIO and xatlas remain screened only. No adoption or production qualification.",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "011.carry.daylight",
+      "OriginalInstruction": "Reference comparisons still show opposite entry and bathroom biases. No lighting parity claim.",
+      "AssignedResponsibility": "W16 Illumination",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Implemented",
+      "EvidencePath": [
+        "../Ceiling/scope.json",
+        "../Ceiling/BLACKBOX.json"
+      ],
+      "OutstandingWork": "The blind vanity still shows the largest linear error. Reserve a new validation set before further tuning.",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "011.carry.landscape",
+      "OriginalInstruction": "Fine grasses still look stiff. Inspect planting silhouettes at close range.",
+      "AssignedResponsibility": "W15 Construction",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Implemented",
+      "EvidencePath": [
+        "../Ceiling/scope.json",
+        "../Ceiling/BLACKBOX.json"
+      ],
+      "OutstandingWork": "Hybrid edge softness remains visible against the skyline. Close vegetation is still partly regular.",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "011.carry.acceptance",
+      "OriginalInstruction": "Awaiting operator visual decision on Continuity.",
+      "AssignedResponsibility": "W25 Acceptance",
+      "ImplementationStatus": "PendingArtisticAcceptance",
+      "VerificationStatus": "PendingArtisticAcceptance",
+      "EvidencePath": [
+        "../Ceiling/scope.json",
+        "../Ceiling/BLACKBOX.json"
+      ],
+      "OutstandingWork": "Continuity remains preserved and separately awaiting its operator decision.",
+      "BlockerWhereApplicable": ""
+    }
+  ],
+  "pinned": {
+    "Arroyo.html": "54756b9e689b28a7fdfc2f622cc29db99bd9bdbd3f9f33f2120799b62654d8b8",
+    "Arroyo-compact.html": "4bf40cf79ce623fcff5b538f28a06626c9d601795fd01b37ffd07b2537fece42",
+    "../Ceiling/Solstice.html": "82cf3cf8f4b94f33207400ab1efcdaf9cef374172c1f17d687b84b984da029b6",
+    "Review.html": "8ef1c40d80814649aa2c6fd5d4ba852f847e7af14bdb06b8e8bd9215954cf84d",
+    "RenderForge-Arroyo.zip": "f53bb5ac7b696a50a72f1d6f5d72a7d2a178af1dfd8b991dece4a5f121d1df7e",
+    "Walk.mp4": "53aed2ec5fe412c047a06bb1b20842bb3910fb3b72410b77825a11cfc025552b",
+    "RESULTS.md": "37f76cd4946b6c77fcbbdc48baa63295e55343da4b809cfd087fd6504792f961"
+  }
+}

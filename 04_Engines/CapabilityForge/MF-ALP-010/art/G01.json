@@ -1,0 +1,15 @@
+{
+  "id": "G01",
+  "src": "art/G01.png",
+  "sha256": "3401a93d6c33395057c8ec6c1de1ab64c95b413e2fee2640f9f2074bba3f4ccb",
+  "assets": {
+    "front": {
+      "file": "art/G01-front.png",
+      "sha256": "75f058436851ff1f722a14a3d8863ab6ead28b76156968d2f186d3b03e8e4491"
+    },
+    "back": {
+      "file": "art/G01-back.png",
+      "sha256": "15773e1cdf313d197e39ca5773c5818fb6cc10b52ff12c9e2db76774f993d1cb"
+    }
+  }
+}

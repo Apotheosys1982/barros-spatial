@@ -1,0 +1,1 @@
+The camera test scans the procedural foreground meshes for invalid position, normal and UV attributes. The perspective view shows a cut-through chamfered upper frame, orange side inlay, segmented cuff and distinct dark levels. The view is controlled by a separate camera. The arm deliberately exits the frame. Only exposed first-person surfaces are represented.

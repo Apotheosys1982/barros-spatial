@@ -1,0 +1,12 @@
+{
+  "url": "https://barros-whiteout.netlify.app",
+  "deploy": "6b25625f2b0927aba211da1e",
+  "sameGame": true,
+  "assets": 4,
+  "viewport": "844x390 emulated",
+  "state": {
+    "mode": "play",
+    "contextLost": false
+  },
+  "errors": []
+}

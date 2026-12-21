@@ -1,0 +1,28 @@
+# Aether • art direction review | RF-ART-005
+
+**AtelierStudy baseline, simulated environment art director.** The ten prior designs remain available in the preserved build. None is a frozen hero reference. This review authorizes no additional rooms or changes to other project styles. The sofa goes through the entire process first. Criteria below are proposed visual gates for future work, not measured passes.
+
+## Composition brief
+
+An alpine instrument room at dusk. Warm cut timber is the structural line, textile catches the window light and a narrow dark reveal makes the load path visible. Reserve brass for functional points of connection. The sofa must look deliberate from the passage behind it as well as from the hearth. The current reverse view shows a broad blank cream panel where we need the most character. Do not obscure the shape with a throw. Require a bare model view before evaluating accessory styling. Keep a clear sightline across the silhouette to the window and an unobstructed route to the terrace.
+
+## Priority decisions
+
+Evidence is in [AtelierStudy/evidence](../../AtelierStudy/evidence). All observations come from the two-angle collection sheet and the named frames. A batched spatial extract may omit attachments. Absence in an isolated frame is a request to demonstrate the feature in situ.
+
+|Asset|Decision and specific observation|Evidence to reopen|
+|---|---|---|
+|01 Sofa|Reject the concept. Three similarly swollen seat panels, equal back crowns, stubby arms and near-flat rear shell. A pleated runner splits the center mechanically. See objects/sofa0, sofa1 and reverse.|Compare three distinct structural concepts with accessories removed. Lock the proposed envelope around 3.1 × 1.12 × 0.86 m before construction. Register front, side and passage-facing rear views against the chosen design. Inspect seams, frame and fabric compression from 0.5 m in addition to a seated eye view.|
+|02 Chairs|Reconceptualize after the sofa. The dark seat in chair.jpg merges with its base. The abrupt vertical cuts at the arms expose flat ends. The external grain looks stretched.|Show back, arm termination and seat support at grazing light. Follow one grain landmark around the shell and inspect piping continuity at both returns.|
+|03 Coffee table|Hold. In stone-on the top loses veining near the light and the pedestal reads as a uniformly corrugated drum. Books appear cut from solid blocks.|Show the edge, underside attachment and page detail from seated height. Compare dry stone and honed finish under the same two light angles.|
+|04 Fireplace|Reject hero presentation. Stone-on and front show a bright sawtooth flame line with a black rectangular opening. Its strong contrast draws attention away from the furniture.|Require a 5 s motion study, close reveal and side view. Show variation in fuel, depth and local light with no synchronized peaks across the entire opening.|
+|05 Bookshelves|Hold. Objects/shelves0 repeats two armillaries and several identical book clusters with white rectangular page faces.|Design a single scientific archive. Inspect one bay at 0.5 m. Verify binding thickness, shelf loading and bracket or dado details. Compare adjacent bays without duplicated clusters.|
+|06 Telescope|Retain as an engineering baseline. Scope and collection convey a credible silhouette. The pivot and surrounding housing remain visually uniform at approach distance.|Demonstrate the axis bearings, service route and moving clearance in two end positions plus neutral, from front and operator angles.|
+|07 Console|Reject the repeated workstation design. Objects/console0 shows three near-identical desks with screens on black posts and uninterrupted drawer blocks.|Choose a seated or standing role. Document knee or toe space, monitor distance and hand reach. Show a segmented rear service panel and an operator view with differentiated instruments.|
+|08 Pendants|Hold. In front, a cropped bright bowl competes with the hearth. Objects/lamp0 shows a featureless luminous upper disk and very thin suspension.|Capture switched-on and unlit views under fixed exposure. Show diffuser thickness, cable termination and rim contact at full scale. Keep the lead fixture clear of the upper crop in the hero view.|
+|09 Glazing|Hold. Uniform bars are prominent in objects/glazing0. Reflected fixtures barely register in optics. That pair alone cannot establish accurate reflected motion.|Verify sill, corner and head junction in section. Track sideways at a fixed attitude for 4 s with glass reflection isolated. Inspect for swimming, disappearing joints and excessive tint.|
+|10 Interior wall assemblies|Hold. The fireplace slab and regular ceiling grid dominate front. The hard vertical foreground obstruction in reverse hides part of the room, limiting judgment.|Preserve the matched reverse frame for lineage. Add a clear parallel view, one angled edge study of the wall transition and a ceiling-to-mullion detail with an explicit reveal and fastening path.|
+
+## Camera and acceptance discipline
+
+Use a long-lens product view and two dimensioned orthogonal elevations before testing a wider playable view. Keep the product base fully in frame. Compare upholstery in neutral light and the fixed warm interior at matched exposure within each pair. Reject clipping, unsupported parts or intersections visible at normal inspection distance. Record deviations and repeat affected captures after corrections. The existing AABB in objects.json includes the old soft goods. It is useful for circulation checks but does not supersede the new specification. Human visual acceptance remains pending.

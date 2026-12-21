@@ -1,0 +1,1435 @@
+[
+  {
+    "id": "mew0",
+    "group": "mew",
+    "processed": "bank/mew0.ogg",
+    "original": "cat_mewfood.wav",
+    "licenseKey": "cat_",
+    "loop": false,
+    "seconds": 1.0595416666666666,
+    "rms": 0.060175632096819365,
+    "peak": 0.6030932664871216,
+    "sha256": "8a93dc3a73f3d140be463464f126839406d361cfbefa737309e312fbeae80fe2",
+    "sourceHash": "3550f080882b52e236c8810a353756b2e0395fb7dadf0aeface0a06893cd181f",
+    "routes": {
+      "meow": [
+        "Animals",
+        0.42,
+        7,
+        3
+      ]
+    },
+    "spatial": "camera-relative when world coordinates supplied",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "mew1",
+    "group": "mew",
+    "processed": "bank/mew1.ogg",
+    "original": "cat_mewpurr.wav",
+    "licenseKey": "cat_",
+    "loop": false,
+    "seconds": 1.387875,
+    "rms": 0.09805252617334084,
+    "peak": 0.5870082974433899,
+    "sha256": "702104044165a38afd7a24bdf88ee3852e08e1de9c9cbb390c9ff1a20a85fd35",
+    "sourceHash": "a58487959ee00c812f9f02ca822a668173bcf04a98c6dd98a902514a1d3994ea",
+    "routes": {
+      "meow": [
+        "Animals",
+        0.42,
+        7,
+        3
+      ]
+    },
+    "spatial": "camera-relative when world coordinates supplied",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "mew2",
+    "group": "mew",
+    "processed": "bank/mew2.ogg",
+    "original": "cat_mewpurr2.wav",
+    "licenseKey": "cat_",
+    "loop": false,
+    "seconds": 2.266625,
+    "rms": 0.08078866089634638,
+    "peak": 0.6161053776741028,
+    "sha256": "0ca543ad9586b5149f500ce9dfcd6f3b051a09ce13dd559d9da3b7a245e5e087",
+    "sourceHash": "918a896111936f3f6316d1cc7fd64aa1ef0a31a4162dfcbe02c058758b0f2458",
+    "routes": {
+      "meow": [
+        "Animals",
+        0.42,
+        7,
+        3
+      ]
+    },
+    "spatial": "camera-relative when world coordinates supplied",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "purr0",
+    "group": "purr",
+    "processed": "bank/purr0.ogg",
+    "original": "cat_purractive_loop.wav",
+    "licenseKey": "cat_",
+    "loop": false,
+    "seconds": 8.301291666666666,
+    "rms": 0.09589313355016008,
+    "peak": 0.36843088269233704,
+    "sha256": "972f4b6105baa51909051734d98efeffe7f2470b175fa805d401e0591e8a2987",
+    "sourceHash": "5b41fbabf4a43e526face6922a74a1fa2d1930d0901e0df590989bf7d68cc97a",
+    "routes": {
+      "purr": [
+        "Animals",
+        0.36,
+        8,
+        2
+      ]
+    },
+    "spatial": "center or stereo bed",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "purr1",
+    "group": "purr",
+    "processed": "bank/purr1.ogg",
+    "original": "cat_purrsleepy_loop.wav",
+    "licenseKey": "cat_",
+    "loop": false,
+    "seconds": 5.6495,
+    "rms": 0.0945461012218858,
+    "peak": 0.3720793128013611,
+    "sha256": "98c5425a6689a9a72b731cca056eccfb7d3caa8eaa09f9f768c4cca4ff7554ad",
+    "sourceHash": "7f06368e25e6a7aec9b106c3e2915f236b3fa10b41781733ecc8a1866fc749b9",
+    "routes": {
+      "purr": [
+        "Animals",
+        0.36,
+        8,
+        2
+      ]
+    },
+    "spatial": "center or stereo bed",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "mew3",
+    "group": "mew",
+    "processed": "bank/mew3.ogg",
+    "original": "cat_softmew.wav",
+    "licenseKey": "cat_",
+    "loop": false,
+    "seconds": 2.0809166666666665,
+    "rms": 0.06969642139685064,
+    "peak": 0.5572361946105957,
+    "sha256": "e9d326ae19705dea5cc83d9ed69157dc984442c8004e08538871fa934b6d788e",
+    "sourceHash": "7de9fed4401b677ccbf072781182857d875093a8e9b5727fc21b38028cfd5a90",
+    "routes": {
+      "meow": [
+        "Animals",
+        0.42,
+        7,
+        3
+      ]
+    },
+    "spatial": "camera-relative when world coordinates supplied",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "wood0",
+    "group": "wood",
+    "processed": "bank/wood0.ogg",
+    "original": "steps.zip/wood01.ogg",
+    "licenseKey": "steps.zip",
+    "loop": false,
+    "seconds": 0.23266666666666666,
+    "rms": 0.05308602739393408,
+    "peak": 0.5278775691986084,
+    "sha256": "1f3f38d704f6a44d85eb75d61ed090182f05549fe65c4550f580e19f4b8fc0b7",
+    "sourceHash": "987d072b7deaa65177e005ddd8185f2351be7c9a76cd7575dea560549c39b33b",
+    "routes": {
+      "wood": [
+        "Player",
+        0.34,
+        0.07,
+        2
+      ],
+      "thump": [
+        "Player",
+        0.42,
+        0.16,
+        3
+      ],
+      "claw": [
+        "Player",
+        0.28,
+        0.28,
+        2
+      ],
+      "spring": [
+        "Player",
+        0.63,
+        0.6,
+        3
+      ],
+      "hinge": [
+        "Environment",
+        0.64,
+        0.18,
+        2
+      ]
+    },
+    "spatial": "camera-relative when world coordinates supplied",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "wood1",
+    "group": "wood",
+    "processed": "bank/wood1.ogg",
+    "original": "steps.zip/wood02.ogg",
+    "licenseKey": "steps.zip",
+    "loop": false,
+    "seconds": 0.21229166666666666,
+    "rms": 0.07020392313493247,
+    "peak": 0.49809834361076355,
+    "sha256": "c69cc04358730c3748fabb425fe7f6e713821dcf1abb81fd29c70b1b247c6a7a",
+    "sourceHash": "987d072b7deaa65177e005ddd8185f2351be7c9a76cd7575dea560549c39b33b",
+    "routes": {
+      "wood": [
+        "Player",
+        0.34,
+        0.07,
+        2
+      ],
+      "thump": [
+        "Player",
+        0.42,
+        0.16,
+        3
+      ],
+      "claw": [
+        "Player",
+        0.28,
+        0.28,
+        2
+      ],
+      "spring": [
+        "Player",
+        0.63,
+        0.6,
+        3
+      ],
+      "hinge": [
+        "Environment",
+        0.64,
+        0.18,
+        2
+      ]
+    },
+    "spatial": "camera-relative when world coordinates supplied",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "wood2",
+    "group": "wood",
+    "processed": "bank/wood2.ogg",
+    "original": "steps.zip/wood03.ogg",
+    "licenseKey": "steps.zip",
+    "loop": false,
+    "seconds": 0.297125,
+    "rms": 0.06720814418829733,
+    "peak": 0.5204343795776367,
+    "sha256": "b6807af89fdbab79f5b3ede1522f34f5b5784d473acd6fc0003f9eb86d4fb6c7",
+    "sourceHash": "987d072b7deaa65177e005ddd8185f2351be7c9a76cd7575dea560549c39b33b",
+    "routes": {
+      "wood": [
+        "Player",
+        0.34,
+        0.07,
+        2
+      ],
+      "thump": [
+        "Player",
+        0.42,
+        0.16,
+        3
+      ],
+      "claw": [
+        "Player",
+        0.28,
+        0.28,
+        2
+      ],
+      "spring": [
+        "Player",
+        0.63,
+        0.6,
+        3
+      ],
+      "hinge": [
+        "Environment",
+        0.64,
+        0.18,
+        2
+      ]
+    },
+    "spatial": "camera-relative when world coordinates supplied",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "grass0",
+    "group": "grass",
+    "processed": "bank/grass0.ogg",
+    "original": "steps.zip/leaves01.ogg",
+    "licenseKey": "steps.zip",
+    "loop": false,
+    "seconds": 0.32,
+    "rms": 0.036644220984350113,
+    "peak": 0.5064701437950134,
+    "sha256": "a98af139c2e9cee30663791d0a2257fe6e580b6497d5fadc15f5ed0380a59cbc",
+    "sourceHash": "987d072b7deaa65177e005ddd8185f2351be7c9a76cd7575dea560549c39b33b",
+    "routes": {
+      "grass": [
+        "Player",
+        0.39,
+        0.07,
+        2
+      ],
+      "rush": [
+        "Player",
+        0.39,
+        0.14,
+        3
+      ],
+      "hop": [
+        "Animals",
+        0.33,
+        0.42,
+        1
+      ],
+      "paper": [
+        "Rewards",
+        0.66,
+        0.12,
+        4
+      ]
+    },
+    "spatial": "camera-relative when world coordinates supplied",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "grass1",
+    "group": "grass",
+    "processed": "bank/grass1.ogg",
+    "original": "steps.zip/leaves02.ogg",
+    "licenseKey": "steps.zip",
+    "loop": false,
+    "seconds": 0.32,
+    "rms": 0.07082324490917644,
+    "peak": 0.4834956228733063,
+    "sha256": "2f4cd0e48a5c5fa53bf0fdb1dc753d1d947a195f91ed505ecf4fdbecab628aa4",
+    "sourceHash": "987d072b7deaa65177e005ddd8185f2351be7c9a76cd7575dea560549c39b33b",
+    "routes": {
+      "grass": [
+        "Player",
+        0.39,
+        0.07,
+        2
+      ],
+      "rush": [
+        "Player",
+        0.39,
+        0.14,
+        3
+      ],
+      "hop": [
+        "Animals",
+        0.33,
+        0.42,
+        1
+      ],
+      "paper": [
+        "Rewards",
+        0.66,
+        0.12,
+        4
+      ]
+    },
+    "spatial": "camera-relative when world coordinates supplied",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "grass2",
+    "group": "grass",
+    "processed": "bank/grass2.ogg",
+    "original": "steps.zip/mud02.ogg",
+    "licenseKey": "steps.zip",
+    "loop": false,
+    "seconds": 0.25995833333333335,
+    "rms": 0.035317007452968556,
+    "peak": 0.5142538547515869,
+    "sha256": "a224fa33c85ff6ed5bf78e52ec631254e1a24b4c747876f50c0c81a14d276d33",
+    "sourceHash": "987d072b7deaa65177e005ddd8185f2351be7c9a76cd7575dea560549c39b33b",
+    "routes": {
+      "grass": [
+        "Player",
+        0.39,
+        0.07,
+        2
+      ],
+      "rush": [
+        "Player",
+        0.39,
+        0.14,
+        3
+      ],
+      "hop": [
+        "Animals",
+        0.33,
+        0.42,
+        1
+      ],
+      "paper": [
+        "Rewards",
+        0.66,
+        0.12,
+        4
+      ]
+    },
+    "spatial": "camera-relative when world coordinates supplied",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "sand0",
+    "group": "sand",
+    "processed": "bank/sand0.ogg",
+    "original": "steps.zip/gravel.ogg",
+    "licenseKey": "steps.zip",
+    "loop": false,
+    "seconds": 0.306875,
+    "rms": 0.024486973203971533,
+    "peak": 0.4957614243030548,
+    "sha256": "08a63fe2e72a9ed792e093319ab7e899090321dd76695d5a15be1b4bcff22e8a",
+    "sourceHash": "987d072b7deaa65177e005ddd8185f2351be7c9a76cd7575dea560549c39b33b",
+    "routes": {
+      "sand": [
+        "Player",
+        0.39,
+        0.07,
+        2
+      ],
+      "slide": [
+        "Player",
+        0.54,
+        0.7,
+        3
+      ],
+      "scurry": [
+        "Animals",
+        0.38,
+        0.35,
+        1
+      ],
+      "scratch": [
+        "Environment",
+        0.48,
+        0.24,
+        2
+      ]
+    },
+    "spatial": "camera-relative when world coordinates supplied",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "sand1",
+    "group": "sand",
+    "processed": "bank/sand1.ogg",
+    "original": "steps.zip/mud02.ogg",
+    "licenseKey": "steps.zip",
+    "loop": false,
+    "seconds": 0.25995833333333335,
+    "rms": 0.03509230845978244,
+    "peak": 0.5088368058204651,
+    "sha256": "a9844bf78b6b6689d93a8947b3d813899e1688f930cab761e1dfc70739e85710",
+    "sourceHash": "987d072b7deaa65177e005ddd8185f2351be7c9a76cd7575dea560549c39b33b",
+    "routes": {
+      "sand": [
+        "Player",
+        0.39,
+        0.07,
+        2
+      ],
+      "slide": [
+        "Player",
+        0.54,
+        0.7,
+        3
+      ],
+      "scurry": [
+        "Animals",
+        0.38,
+        0.35,
+        1
+      ],
+      "scratch": [
+        "Environment",
+        0.48,
+        0.24,
+        2
+      ]
+    },
+    "spatial": "camera-relative when world coordinates supplied",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "sand2",
+    "group": "sand",
+    "processed": "bank/sand2.ogg",
+    "original": "steps.zip/leaves02.ogg",
+    "licenseKey": "steps.zip",
+    "loop": false,
+    "seconds": 0.32,
+    "rms": 0.057966140877007306,
+    "peak": 0.5128653049468994,
+    "sha256": "4734c32b46b3d50a0991ede957ca38f1a1565dabe484c6fa6c8c19c05bc3e34a",
+    "sourceHash": "987d072b7deaa65177e005ddd8185f2351be7c9a76cd7575dea560549c39b33b",
+    "routes": {
+      "sand": [
+        "Player",
+        0.39,
+        0.07,
+        2
+      ],
+      "slide": [
+        "Player",
+        0.54,
+        0.7,
+        3
+      ],
+      "scurry": [
+        "Animals",
+        0.38,
+        0.35,
+        1
+      ],
+      "scratch": [
+        "Environment",
+        0.48,
+        0.24,
+        2
+      ]
+    },
+    "spatial": "camera-relative when world coordinates supplied",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "tile0",
+    "group": "tile",
+    "processed": "bank/tile0.ogg",
+    "original": "steps.zip/stone01.ogg",
+    "licenseKey": "steps.zip",
+    "loop": false,
+    "seconds": 0.25045833333333334,
+    "rms": 0.02552459385222686,
+    "peak": 0.483092337846756,
+    "sha256": "86b56c9f43e4305eb5a70f440acc2a8c85ba174a7921c78427889dfeabc6d40a",
+    "sourceHash": "987d072b7deaa65177e005ddd8185f2351be7c9a76cd7575dea560549c39b33b",
+    "routes": {
+      "tile": [
+        "Player",
+        0.38,
+        0.07,
+        2
+      ]
+    },
+    "spatial": "center or stereo bed",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "tile1",
+    "group": "tile",
+    "processed": "bank/tile1.ogg",
+    "original": "steps.zip/wood02.ogg",
+    "licenseKey": "steps.zip",
+    "loop": false,
+    "seconds": 0.21233333333333335,
+    "rms": 0.07061267155431386,
+    "peak": 0.4889005422592163,
+    "sha256": "9dee67748775c244c29d4fbfa6156ea9d74cae3d42f0d59955779d91373f1ce2",
+    "sourceHash": "987d072b7deaa65177e005ddd8185f2351be7c9a76cd7575dea560549c39b33b",
+    "routes": {
+      "tile": [
+        "Player",
+        0.38,
+        0.07,
+        2
+      ]
+    },
+    "spatial": "center or stereo bed",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "tile2",
+    "group": "tile",
+    "processed": "bank/tile2.ogg",
+    "original": "steps.zip/wood01.ogg",
+    "licenseKey": "steps.zip",
+    "loop": false,
+    "seconds": 0.23270833333333332,
+    "rms": 0.05091354041376434,
+    "peak": 0.5055646300315857,
+    "sha256": "2f66d5f164ae255e038269e5d91b43d0054094da2a952f6b0a2e21a971f56fa2",
+    "sourceHash": "987d072b7deaa65177e005ddd8185f2351be7c9a76cd7575dea560549c39b33b",
+    "routes": {
+      "tile": [
+        "Player",
+        0.38,
+        0.07,
+        2
+      ]
+    },
+    "spatial": "center or stereo bed",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "latch0",
+    "group": "latch",
+    "processed": "bank/latch0.ogg",
+    "original": "DoorLockSounds.zip/DoorLockSounds/DoorLock.ogg",
+    "licenseKey": "Door",
+    "loop": false,
+    "seconds": 0.24608333333333332,
+    "rms": 0.053329164726200654,
+    "peak": 0.6604340672492981,
+    "sha256": "f1d85fc01cbb4e4826c4e0cc83c6e971cd1ef046311908285274db1ac75e39cc",
+    "sourceHash": "c23d31653224d70edfcd086d82f2c3d463756b5a66f576e63ed5b819058ea443",
+    "routes": {
+      "door": [
+        "Environment",
+        0.59,
+        0.18,
+        3
+      ],
+      "switch": [
+        "Environment",
+        0.31,
+        0.12,
+        3
+      ]
+    },
+    "spatial": "camera-relative when world coordinates supplied",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "latch1",
+    "group": "latch",
+    "processed": "bank/latch1.ogg",
+    "original": "DoorLockSounds.zip/DoorLockSounds/DoorOpen.ogg",
+    "licenseKey": "Door",
+    "loop": false,
+    "seconds": 0.3725833333333333,
+    "rms": 0.0505086765683936,
+    "peak": 0.6690906286239624,
+    "sha256": "ce7809bf32b2d753f891a0bf5cafec655779a8d3b3136e08157d323f2e2061da",
+    "sourceHash": "c23d31653224d70edfcd086d82f2c3d463756b5a66f576e63ed5b819058ea443",
+    "routes": {
+      "door": [
+        "Environment",
+        0.59,
+        0.18,
+        3
+      ],
+      "switch": [
+        "Environment",
+        0.31,
+        0.12,
+        3
+      ]
+    },
+    "spatial": "camera-relative when world coordinates supplied",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "latch2",
+    "group": "latch",
+    "processed": "bank/latch2.ogg",
+    "original": "DoorLockSounds.zip/DoorLockSounds/UnlockDoor.ogg",
+    "licenseKey": "Door",
+    "loop": false,
+    "seconds": 0.394,
+    "rms": 0.0466720339978597,
+    "peak": 0.680320680141449,
+    "sha256": "24f94a403756aefc700e51c6486be774fa487abb20391c7587d8d59e51b27a02",
+    "sourceHash": "c23d31653224d70edfcd086d82f2c3d463756b5a66f576e63ed5b819058ea443",
+    "routes": {
+      "door": [
+        "Environment",
+        0.59,
+        0.18,
+        3
+      ],
+      "switch": [
+        "Environment",
+        0.31,
+        0.12,
+        3
+      ]
+    },
+    "spatial": "camera-relative when world coordinates supplied",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "splash0",
+    "group": "splash",
+    "processed": "bank/splash0.ogg",
+    "original": "water-splash-slime-sfx.zip/splash_04.ogg",
+    "licenseKey": "water",
+    "loop": false,
+    "seconds": 1.00175,
+    "rms": 0.042954444946237756,
+    "peak": 0.6694831848144531,
+    "sha256": "fd5bf1e077904dc486643772a375ac2e62b983f90388bac3856d895a3a05cd83",
+    "sourceHash": "7cd39abb49d4362a37ba18dc0e454c7dc1d08029d4e5b683149046bc237b2eba",
+    "routes": {
+      "impact": [
+        "Player",
+        0.66,
+        0.24,
+        5
+      ],
+      "npcSplash": [
+        "Animals",
+        0.61,
+        0.32,
+        2
+      ],
+      "pour": [
+        "Environment",
+        0.61,
+        0.46,
+        3
+      ]
+    },
+    "spatial": "camera-relative when world coordinates supplied",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "splash1",
+    "group": "splash",
+    "processed": "bank/splash1.ogg",
+    "original": "water-splash-slime-sfx.zip/splash_07.ogg",
+    "licenseKey": "water",
+    "loop": false,
+    "seconds": 1.2414166666666666,
+    "rms": 0.03326229429421367,
+    "peak": 0.6361575722694397,
+    "sha256": "29e4cc86f3e0d9c198b4497927bbdc72a01c27800bd946afbd10198e159f9e52",
+    "sourceHash": "7cd39abb49d4362a37ba18dc0e454c7dc1d08029d4e5b683149046bc237b2eba",
+    "routes": {
+      "impact": [
+        "Player",
+        0.66,
+        0.24,
+        5
+      ],
+      "npcSplash": [
+        "Animals",
+        0.61,
+        0.32,
+        2
+      ],
+      "pour": [
+        "Environment",
+        0.61,
+        0.46,
+        3
+      ]
+    },
+    "spatial": "camera-relative when world coordinates supplied",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "splash2",
+    "group": "splash",
+    "processed": "bank/splash2.ogg",
+    "original": "water-splash-slime-sfx.zip/splash_08.ogg",
+    "licenseKey": "water",
+    "loop": false,
+    "seconds": 0.6599583333333333,
+    "rms": 0.05517223524728322,
+    "peak": 0.6718105673789978,
+    "sha256": "c9d789bb37de0b661cccf75fba3299aac4c6a4a804befc3a83b715ad7f4d3c91",
+    "sourceHash": "7cd39abb49d4362a37ba18dc0e454c7dc1d08029d4e5b683149046bc237b2eba",
+    "routes": {
+      "impact": [
+        "Player",
+        0.66,
+        0.24,
+        5
+      ],
+      "npcSplash": [
+        "Animals",
+        0.61,
+        0.32,
+        2
+      ],
+      "pour": [
+        "Environment",
+        0.61,
+        0.46,
+        3
+      ]
+    },
+    "spatial": "camera-relative when world coordinates supplied",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "splash3",
+    "group": "splash",
+    "processed": "bank/splash3.ogg",
+    "original": "water-splash-slime-sfx.zip/splash_12.ogg",
+    "licenseKey": "water",
+    "loop": false,
+    "seconds": 0.7467916666666666,
+    "rms": 0.022274477871916283,
+    "peak": 0.6526317000389099,
+    "sha256": "ff061dffc4189f4b7afa255f48e480c4c64c951597d29bcbbe82619ec812548b",
+    "sourceHash": "7cd39abb49d4362a37ba18dc0e454c7dc1d08029d4e5b683149046bc237b2eba",
+    "routes": {
+      "impact": [
+        "Player",
+        0.66,
+        0.24,
+        5
+      ],
+      "npcSplash": [
+        "Animals",
+        0.61,
+        0.32,
+        2
+      ],
+      "pour": [
+        "Environment",
+        0.61,
+        0.46,
+        3
+      ]
+    },
+    "spatial": "camera-relative when world coordinates supplied",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "stroke0",
+    "group": "stroke",
+    "processed": "bank/stroke0.ogg",
+    "original": "water-splash-slime-sfx.zip/splash_02.ogg",
+    "licenseKey": "water",
+    "loop": false,
+    "seconds": 0.6935416666666666,
+    "rms": 0.029424889355146006,
+    "peak": 0.6556787490844727,
+    "sha256": "8cada37e818dcc19853e39ac50630588c751b8a7ccedc67d8d63686f33b0801b",
+    "sourceHash": "7cd39abb49d4362a37ba18dc0e454c7dc1d08029d4e5b683149046bc237b2eba",
+    "routes": {
+      "swim": [
+        "Player",
+        0.38,
+        0.38,
+        3
+      ],
+      "paddle": [
+        "Animals",
+        0.25,
+        0.61,
+        1
+      ]
+    },
+    "spatial": "camera-relative when world coordinates supplied",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "stroke1",
+    "group": "stroke",
+    "processed": "bank/stroke1.ogg",
+    "original": "water-splash-slime-sfx.zip/splash_09.ogg",
+    "licenseKey": "water",
+    "loop": false,
+    "seconds": 0.35329166666666667,
+    "rms": 0.04288003440765468,
+    "peak": 0.661551833152771,
+    "sha256": "9ff84854f82c318212679daa80446caa0f8c4153b55b957f799eed23fb0311c8",
+    "sourceHash": "7cd39abb49d4362a37ba18dc0e454c7dc1d08029d4e5b683149046bc237b2eba",
+    "routes": {
+      "swim": [
+        "Player",
+        0.38,
+        0.38,
+        3
+      ],
+      "paddle": [
+        "Animals",
+        0.25,
+        0.61,
+        1
+      ]
+    },
+    "spatial": "camera-relative when world coordinates supplied",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "stroke2",
+    "group": "stroke",
+    "processed": "bank/stroke2.ogg",
+    "original": "water-splash-slime-sfx.zip/splash_10.ogg",
+    "licenseKey": "water",
+    "loop": false,
+    "seconds": 0.29775,
+    "rms": 0.039041787968488714,
+    "peak": 0.6689518690109253,
+    "sha256": "eb7bbede8070cba2814b97406f7f98cc1749d629f7f6f3e54665347a7c20a290",
+    "sourceHash": "7cd39abb49d4362a37ba18dc0e454c7dc1d08029d4e5b683149046bc237b2eba",
+    "routes": {
+      "swim": [
+        "Player",
+        0.38,
+        0.38,
+        3
+      ],
+      "paddle": [
+        "Animals",
+        0.25,
+        0.61,
+        1
+      ]
+    },
+    "spatial": "camera-relative when world coordinates supplied",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "stroke3",
+    "group": "stroke",
+    "processed": "bank/stroke3.ogg",
+    "original": "water-splash-slime-sfx.zip/splash_14.ogg",
+    "licenseKey": "water",
+    "loop": false,
+    "seconds": 0.5510416666666667,
+    "rms": 0.03361777928066153,
+    "peak": 0.6891757249832153,
+    "sha256": "22faa301b472bf36214937e926b898fed202d0818fcff906fad60af9453f64f7",
+    "sourceHash": "7cd39abb49d4362a37ba18dc0e454c7dc1d08029d4e5b683149046bc237b2eba",
+    "routes": {
+      "swim": [
+        "Player",
+        0.38,
+        0.38,
+        3
+      ],
+      "paddle": [
+        "Animals",
+        0.25,
+        0.61,
+        1
+      ]
+    },
+    "spatial": "camera-relative when world coordinates supplied",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "drop0",
+    "group": "drop",
+    "processed": "bank/drop0.ogg",
+    "original": "water-splash-slime-sfx.zip/bubble_01.ogg",
+    "licenseKey": "water",
+    "loop": false,
+    "seconds": 0.6965,
+    "rms": 0.08679209207449129,
+    "peak": 0.6586763858795166,
+    "sha256": "27a47f092194e012f02e816d22c5054ac8d8638781cf17e98a7a68a30db44043",
+    "sourceHash": "7cd39abb49d4362a37ba18dc0e454c7dc1d08029d4e5b683149046bc237b2eba",
+    "routes": {
+      "drip": [
+        "Environment",
+        0.29,
+        0.42,
+        2
+      ],
+      "pop": [
+        "Rewards",
+        0.62,
+        0.12,
+        4
+      ]
+    },
+    "spatial": "camera-relative when world coordinates supplied",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "drop1",
+    "group": "drop",
+    "processed": "bank/drop1.ogg",
+    "original": "water-splash-slime-sfx.zip/bubble_02.ogg",
+    "licenseKey": "water",
+    "loop": false,
+    "seconds": 0.3140833333333333,
+    "rms": 0.1295227431467055,
+    "peak": 0.6585648655891418,
+    "sha256": "81be93b2354b7cc0eaff23116dcb3cde7ef3a0d128a5cc03e7cc0aa220a5a44e",
+    "sourceHash": "7cd39abb49d4362a37ba18dc0e454c7dc1d08029d4e5b683149046bc237b2eba",
+    "routes": {
+      "drip": [
+        "Environment",
+        0.29,
+        0.42,
+        2
+      ],
+      "pop": [
+        "Rewards",
+        0.62,
+        0.12,
+        4
+      ]
+    },
+    "spatial": "camera-relative when world coordinates supplied",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "drop2",
+    "group": "drop",
+    "processed": "bank/drop2.ogg",
+    "original": "water-splash-slime-sfx.zip/bubble_03.ogg",
+    "licenseKey": "water",
+    "loop": false,
+    "seconds": 0.49716666666666665,
+    "rms": 0.039078645006831475,
+    "peak": 0.6510327458381653,
+    "sha256": "d20e426d77d9c6ab439af79e3e53d9f0d60d9cf5d94f220f0e07dd3f025839e7",
+    "sourceHash": "7cd39abb49d4362a37ba18dc0e454c7dc1d08029d4e5b683149046bc237b2eba",
+    "routes": {
+      "drip": [
+        "Environment",
+        0.29,
+        0.42,
+        2
+      ],
+      "pop": [
+        "Rewards",
+        0.62,
+        0.12,
+        4
+      ]
+    },
+    "spatial": "camera-relative when world coordinates supplied",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "birds0",
+    "group": "birds",
+    "processed": "bank/birds0.ogg",
+    "original": "park_ambience_birds.wav",
+    "licenseKey": "park_",
+    "loop": true,
+    "seconds": 27.8415,
+    "rms": 0.056764394454000444,
+    "peak": 0.4331047236919403,
+    "sha256": "297ed9db052b6e1e84ad6c8c593d10d41b0170e8384c6658e2c3e9b82289f1dc",
+    "sourceHash": "7c4dc0ed9d69c01c56b47cb0923c0bed8617e010804666efb8c429e3a0184497",
+    "routes": {
+      "adaptive": "Ambience"
+    },
+    "spatial": "center or stereo bed",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "river0",
+    "group": "river",
+    "processed": "bank/river0.ogg",
+    "original": "park_ambience_river.wav",
+    "licenseKey": "park_",
+    "loop": true,
+    "seconds": 28.182833333333335,
+    "rms": 0.06787539989744115,
+    "peak": 0.40316078066825867,
+    "sha256": "81f28c6f46164a7d6cfc61b8e1819c243bdf035a22f0596e43d3e37ca8ffb3af",
+    "sourceHash": "b0e71b6f95fbd107ef668166cb46ad4353cf91a3d77a9166b516c10ab1e056d8",
+    "routes": {
+      "adaptive": "Ambience"
+    },
+    "spatial": "center or stereo bed",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "wind0",
+    "group": "wind",
+    "processed": "bank/wind0.ogg",
+    "original": "park_ambience_wind.wav",
+    "licenseKey": "park_",
+    "loop": true,
+    "seconds": 18.008125,
+    "rms": 0.06416092171579403,
+    "peak": 0.4113312363624573,
+    "sha256": "12945adc4a6ee62ee3a844bafdf47391318c80bc9ca0c365e26c209238913bab",
+    "sourceHash": "d4d25a5d00215756f690b9abacc37da3b44e6e940fcf21a41d8b21191a58fc54",
+    "routes": {
+      "adaptive": "Ambience"
+    },
+    "spatial": "center or stereo bed",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "rain0",
+    "group": "rain",
+    "processed": "bank/rain0.ogg",
+    "original": "amb_rain2.ogg",
+    "licenseKey": "amb_",
+    "loop": true,
+    "seconds": 31.0,
+    "rms": 0.04830841001272126,
+    "peak": 0.41991397738456726,
+    "sha256": "c088b2b13f3d52abc65c9a6e0220cc520f589ac6f6622932e8ac2432bf7bb732",
+    "sourceHash": "b1ea50855f594e4d1e28b917281c960b69b6043d423f52f0d434eaa4d40fdd67",
+    "routes": {
+      "adaptive": "Ambience"
+    },
+    "spatial": "center or stereo bed",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "room0",
+    "group": "room",
+    "processed": "bank/room0.ogg",
+    "original": "park_ambience_wind.wav",
+    "licenseKey": "park_",
+    "loop": true,
+    "seconds": 18.008125,
+    "rms": 0.05889248590574726,
+    "peak": 0.4205876290798187,
+    "sha256": "0c20e720c56ccfbc3e4d0ec2abe3f13d930cba17b924a0c7d0b5a2891ce1564d",
+    "sourceHash": "d4d25a5d00215756f690b9abacc37da3b44e6e940fcf21a41d8b21191a58fc54",
+    "routes": {
+      "adaptive": "Ambience"
+    },
+    "spatial": "center or stereo bed",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "chirp0",
+    "group": "chirp",
+    "processed": "bank/chirp0.ogg",
+    "original": "park_ambience_birds.wav",
+    "licenseKey": "park_",
+    "loop": false,
+    "seconds": 1.55,
+    "rms": 0.0443127644335158,
+    "peak": 0.3905750811100006,
+    "sha256": "dbdb4274fdd101ae7af83f33f39400e77c2ca03bb062a860ec21252a9a3c5f8f",
+    "sourceHash": "7c4dc0ed9d69c01c56b47cb0923c0bed8617e010804666efb8c429e3a0184497",
+    "routes": {
+      "bird": [
+        "Animals",
+        0.34,
+        2.3,
+        1
+      ]
+    },
+    "spatial": "camera-relative when world coordinates supplied",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "chirp1",
+    "group": "chirp",
+    "processed": "bank/chirp1.ogg",
+    "original": "park_ambience_birds.wav",
+    "licenseKey": "park_",
+    "loop": false,
+    "seconds": 1.55,
+    "rms": 0.06419628436618216,
+    "peak": 0.45130667090415955,
+    "sha256": "07c167680ee72e6adc67f970e4fa5c351c9f42812e2ce1ffb42b2d5be8e1344f",
+    "sourceHash": "7c4dc0ed9d69c01c56b47cb0923c0bed8617e010804666efb8c429e3a0184497",
+    "routes": {
+      "bird": [
+        "Animals",
+        0.34,
+        2.3,
+        1
+      ]
+    },
+    "spatial": "camera-relative when world coordinates supplied",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "chirp2",
+    "group": "chirp",
+    "processed": "bank/chirp2.ogg",
+    "original": "park_ambience_birds.wav",
+    "licenseKey": "park_",
+    "loop": false,
+    "seconds": 1.55,
+    "rms": 0.06698510081846197,
+    "peak": 0.4907959997653961,
+    "sha256": "2a4a6809efeb8ec007688ec82f9d7b53ffa2636c947e7bec6a8fb82a6b651dfc",
+    "sourceHash": "7c4dc0ed9d69c01c56b47cb0923c0bed8617e010804666efb8c429e3a0184497",
+    "routes": {
+      "bird": [
+        "Animals",
+        0.34,
+        2.3,
+        1
+      ]
+    },
+    "spatial": "camera-relative when world coordinates supplied",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "keys0",
+    "group": "keys",
+    "processed": "bank/keys0.ogg",
+    "original": "score",
+    "licenseKey": "score",
+    "loop": true,
+    "seconds": 48.0,
+    "rms": 0.09536199785813852,
+    "peak": 0.5564719438552856,
+    "sha256": "027f69fdd26d8db5a2b130dc78e7ccceeb5a6e9b53bb0e6009d701d43cb469b4",
+    "routes": {
+      "adaptive": "Music"
+    },
+    "spatial": "center or stereo bed",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "plucks0",
+    "group": "plucks",
+    "processed": "bank/plucks0.ogg",
+    "original": "score",
+    "licenseKey": "score",
+    "loop": true,
+    "seconds": 48.0,
+    "rms": 0.08356349459360836,
+    "peak": 0.5615643858909607,
+    "sha256": "108ad8c208c7770c3049c334e5cfea48f861e5df04445e4e05dd264caae3090d",
+    "routes": {
+      "adaptive": "Music"
+    },
+    "spatial": "center or stereo bed",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "brush0",
+    "group": "brush",
+    "processed": "bank/brush0.ogg",
+    "original": "score",
+    "licenseKey": "score",
+    "loop": true,
+    "seconds": 48.0,
+    "rms": 0.09640538352925994,
+    "peak": 0.5619784593582153,
+    "sha256": "9aa1bb20c458095e4e1c755bb97cff9d8327936bc29506e5e3acf44bd3f11ba4",
+    "routes": {
+      "adaptive": "Music"
+    },
+    "spatial": "center or stereo bed",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "tap0",
+    "group": "tap",
+    "processed": "bank/tap0.ogg",
+    "original": "score",
+    "licenseKey": "score",
+    "loop": false,
+    "seconds": 0.81,
+    "rms": 0.11651719945957675,
+    "peak": 0.5003975033760071,
+    "sha256": "d380fdf52b57c39dc971f6e3fbabbc6deae45287b0aff97f1ac33838ebeebf14",
+    "routes": {
+      "ui": [
+        "Interface",
+        0.22,
+        0.09,
+        3
+      ]
+    },
+    "spatial": "center or stereo bed",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "tick0",
+    "group": "tick",
+    "processed": "bank/tick0.ogg",
+    "original": "score",
+    "licenseKey": "score",
+    "loop": false,
+    "seconds": 0.81,
+    "rms": 0.14207769296731013,
+    "peak": 0.4849921762943268,
+    "sha256": "b04bfc87a05b6c9e106d87e28eb5cd166417548ae3be5bfd72535e2a86fc67b2",
+    "routes": {
+      "count": [
+        "MiniGames",
+        0.33,
+        0.6,
+        4
+      ]
+    },
+    "spatial": "center or stereo bed",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "win0",
+    "group": "win",
+    "processed": "bank/win0.ogg",
+    "original": "score",
+    "licenseKey": "score",
+    "loop": false,
+    "seconds": 1.25,
+    "rms": 0.09033813780447543,
+    "peak": 0.48062074184417725,
+    "sha256": "c574f35e841b5ea66d90242d002520f34503b284d733a8365761929361534005",
+    "routes": {
+      "win": [
+        "Rewards",
+        0.56,
+        1,
+        5
+      ]
+    },
+    "spatial": "center or stereo bed",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "tag0",
+    "group": "tag",
+    "processed": "bank/tag0.ogg",
+    "original": "score",
+    "licenseKey": "score",
+    "loop": false,
+    "seconds": 1.03,
+    "rms": 0.09577316836403256,
+    "peak": 0.4754108190536499,
+    "sha256": "eb4298f57ae3ac58cff848d252aff67cba7d0a1b735911576b58c5d33dbbf7e1",
+    "routes": {
+      "toy": [
+        "Environment",
+        0.35,
+        0.4,
+        3
+      ],
+      "points": [
+        "Rewards",
+        0.46,
+        0.13,
+        5
+      ]
+    },
+    "spatial": "camera-relative when world coordinates supplied",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "start0",
+    "group": "start",
+    "processed": "bank/start0.ogg",
+    "original": "score",
+    "licenseKey": "score",
+    "loop": false,
+    "seconds": 1.03,
+    "rms": 0.10229952844013517,
+    "peak": 0.48079243302345276,
+    "sha256": "b3809cf2647633823882188aa4ab4e7ba9d90475635727a8508a6239231b81b8",
+    "routes": {
+      "begin": [
+        "Interface",
+        0.39,
+        0.45,
+        4
+      ],
+      "launch": [
+        "Player",
+        0.27,
+        1,
+        3
+      ],
+      "go": [
+        "MiniGames",
+        0.49,
+        0.6,
+        5
+      ]
+    },
+    "spatial": "center or stereo bed",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  },
+  {
+    "id": "end0",
+    "group": "end",
+    "processed": "bank/end0.ogg",
+    "original": "score",
+    "licenseKey": "score",
+    "loop": false,
+    "seconds": 1.03,
+    "rms": 0.1251018270214633,
+    "peak": 0.48469218611717224,
+    "sha256": "0066ad08d069dfcd1479d064768a274e326df0d129f499396506373d8730ce25",
+    "routes": {
+      "finish": [
+        "MiniGames",
+        0.42,
+        0.8,
+        5
+      ]
+    },
+    "spatial": "center or stereo bed",
+    "processing": "produce.py / 24 kHz / 24-bit PCM master to Vorbis",
+    "verified": "decoded PCM sample count and headroom, bank byte comparison"
+  }
+]

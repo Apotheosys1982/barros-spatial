@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solstice · Garden residence · BARROS Spatial</title>
+<style>
+*{box-sizing:border-box}body{background:#f5f3eb;color:#282e21;font:16px/1.5 -apple-system,BlinkMacSystemFont,sans-serif;margin:auto;max-width:1520px;padding:0 4vw 72px}header,footer,.line{display:flex;align-items:center;justify-content:space-between;gap:1em;flex-wrap:wrap}
+header{border-bottom:1px solid #bdbeb2;min-height:70px;padding:12px 0}header b,small{font:600 12px/1.4 -apple-system,sans-serif;letter-spacing:.17em;text-transform:uppercase}header b span{color:#a65335}
+h1,h2{font:400 clamp(38px,5.4vw,88px)/1.05 Georgia,serif;letter-spacing:-.04em;margin:.44em 0 .22em}h2{font-size:clamp(30px,3.5vw,57px)}p{max-width:70ch;margin:10px 0 19px;color:#525949}
+a{color:#3b5137;text-underline-offset:4px}a.launch{display:inline-block;color:white;background:#334c35;padding:10px 19px;border-radius:28px;text-decoration:none}nav{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+button{font:inherit;font-size:14px;cursor:pointer;border:1px solid #c7cabe;border-radius:20px;padding:7px 15px;background:transparent;color:inherit}button:hover{background:#e5e4da}button[aria-pressed=true]{background:#293427;color:white;border-color:#293427}
+section{margin:36px 0 48px}figure{margin:0}img,video{display:block;width:100%;border-radius:5px}figcaption{margin-top:7px;color:#565b50;font-size:14px}
+#frame{position:relative;aspect-ratio:16/9;background:#263023;overflow:hidden;border-radius:6px;--pos:32%}#frame img{position:absolute;width:100%;height:100%;inset:0}#old{clip-path:inset(0 calc(100% - var(--pos)) 0 0)}#rule{position:absolute;top:0;height:100%;left:var(--pos);border-left:2px solid white;box-shadow:0 0 4px #0008}#rule:after{content:'↔';position:absolute;top:50%;left:0;transform:translate(-50%,-50%);font-size:21px;line-height:40px;text-align:center;width:40px;background:white;border-radius:50%}
+#frame input{position:absolute;inset:0;width:100%;height:100%;cursor:ew-resize;opacity:0;margin:0}#frame:focus-within{outline:3px solid #a65335}
+#frame small{position:absolute;top:14px;background:#132216c9;color:white;font-size:10px;padding:8px 12px;border-radius:18px}#l{left:14px}#r{right:14px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}.pair{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:18px 0 26px}
+footer{border-top:1px solid #c2c3ba;padding-top:24px}details{margin-top:2em}summary{cursor:pointer}#caption{margin:12px 0}
+@media(max-width:650px){.pair{grid-template-columns:1fr}header{gap:8px}header b{font-size:10px}.launch{font-size:13px}section{margin:25px 0}nav{gap:4px}button{font-size:12px;padding:7px 10px}}
+</style></head><body>
+<header><b>BARROS <span>Spatial</span></b><a class="launch" href="Solstice.html">Enter residence ↗</a></header>
+<h1>Solace Garden Residence</h1>
+<div class="line"><small>Solstice &nbsp; / &nbsp; 82cf3cf8</small><a href="Solstice-compact.html">Open compact edition ↗</a></div>
+<section><h2>Continuity to Solstice</h2>
+<p>Choose a camera and drag the divider to compare the same view at 1920 × 1080. Use the arrow keys for fine adjustments.</p>
+<nav id="views" aria-label="Inspection cameras"></nav>
+<div id="frame"><img id="now" alt="Solstice"><img id="old" alt="Continuity"><small id="l">Continuity</small><small id="r">Solstice</small><div id="rule"></div><input type="range" min="0" max="100" value="32" aria-label="Amount of Continuity visible"></div>
+<div class="line"><span id="caption" aria-live="polite"></span><a id="full">Open native 4K</a></div>
+</section>
+<section><small>01 &nbsp; / &nbsp; Live scene</small><h2>From the gate to the washroom</h2>
+<p>The 39-second tour follows the in-app route. Frames were captured at fixed intervals and encoded at 24 fps. Use the interactive edition to judge responsiveness.</p>
+<video controls playsinline preload="none" poster="proof/latest/street.jpg" src="Walk.mp4"></video></section>
+<section><small>02 &nbsp; / &nbsp; Foliage</small><h2>One grove, three representations</h2>
+<p>Each image uses the same camera. Compare the canopy edge against the distant slopes. The offline floor plan includes a tree canopy selector.</p>
+<div class="grid" id="trees"></div><p><a href="gaussian/inspect.html">Compare other angles</a> · <a href="gaussian/proof/spark-candidate.png">Spark test</a></p></section>
+<section><small>03 &nbsp; / &nbsp; Optics</small><h2>The shower reflection</h2>
+<p>Moving the fixed probe left an oversized oval on the glass. The live panel now uses a reflected camera as you approach.</p>
+<div class="pair" id="glass"></div></section>
+<section><small>04 &nbsp; / &nbsp; Textiles</small><h2>From upholstery to thread</h2>
+<div class="grid" id="cloth"></div><p><a href="textile/solstice/approach.mp4">Play the camera approach</a> · <a href="textile/solstice/hem.jpg">Inspect the hem</a></p><div class="grid" id="angles"></div></section>
+<section><small>05 &nbsp; / &nbsp; Independent lighting</small><h2>Four sealed views</h2>
+<p>Left images use the deployed hybrid scene. Right images use Mitsuba with the original tree meshes. The 49-sample references retain visible noise. Compare the bathroom illumination and tree edges in particular.</p><div id="checks"></div></section>
+<footer><a href="proof/semantic/index.html">Artwork correspondence</a><a href="proof/independent.md">Independent review</a><a href="RESULTS.md">After-action report</a><a href="BLACKBOX.json">Verification receipt</a></footer>
+<script>
+const get=k=>document.getElementById(k)
+const views={street:['Approach','The entry and roofline stay fixed. Inspect the hills behind the planted foreground.'],bedroom:['Bedroom','Look at the quilt channels, corner weight and compression at the pillows.'],garden:['Garden','The windbreak sits beyond the fence. Compare the overlap of the ridgelines.'],living:['Lounge','Inspect the scatter cushions and the cool light near the window.'],bath:['Bath','Compare mirror framing and the lighter reflection at the shower.'],detail:['Stone screen','Look along the inside edges of the circular openings.'],kitchen:['Kitchen','Check cabinet grain, tile joints and shadows below the counter.'],porch:['Porch','Compare grazing light and the visible garden through the frame.'],east:['East','Check the deck, end wall and silhouette from the side.'],rear:['Rear','Inspect the return and landscaping away from the entrance.']}
+function select(k){
+ get('old').src='../V2/proof/latest/'+k+'.jpg';get('now').src='proof/latest/'+k+'.jpg'
+ get('caption').textContent=views[k][1]
+ let hd=['street','bedroom','living','detail','bath'].includes(k)
+ get('full').textContent=hd?'Open native 4K ↗':'Open native 1080p ↗'
+ get('full').href='proof/latest/'+(hd?'4K-':'')+k+'.jpg'
+ for(let b of get('views').children)b.setAttribute('aria-pressed',b.value===k)
+}
+for(let [k,[label]] of Object.entries(views)){let b=document.createElement('button');b.textContent=label;b.value=k;b.onclick=()=>select(k);get('views').append(b)}
+get('frame').querySelector('input').oninput=e=>get('frame').style.setProperty('--pos',e.target.value+'%')
+select('street')
+function fig(folder,file,caption){
+ const f=document.createElement('figure'),a=document.createElement('a'),i=document.createElement('img'),l=document.createElement('figcaption');a.href=file;i.src=file;i.alt=caption;i.loading='lazy';l.textContent=caption;a.append(i);f.append(a,l);folder.append(f)
+}
+for(let k of ['mesh','gaussian','hybrid'])fig(get('trees'),'gaussian/proof/orchard-'+k+'.png',k[0].toUpperCase()+k.slice(1))
+fig(get('glass'),'optics/relocated.png','Fixed probe after relocation')
+fig(get('glass'),'optics/Solstice-shower.png','Solstice · local planar reflection')
+for(let [k,n] of Object.entries({room:'Room distance',pad:'Upholstery',linen:'Linen detail',boucle:'Wool loops',grazing:'Grazing view',bedroom:'Quilt'}))fig(get('cloth'),'textile/solstice/'+k+'.jpg',n)
+for(let k of [-68,0,68])fig(get('angles'),'textile/solstice/key'+k+'.jpg','Light direction '+k+'°')
+for(let [k,title] of Object.entries({A:'Entry',B:'Oblique textile',C:'Vanity',D:'Canopy'})){let pair=document.createElement('div');pair.className='pair';get('checks').append(pair);fig(pair,'proof/latest/blind-'+k+'.png',title+' · WebGL2');fig(pair,'reference/blind-'+k+'-path.png',title+' · Mitsuba')}
+</script></body></html>

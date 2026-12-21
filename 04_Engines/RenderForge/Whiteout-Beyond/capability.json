@@ -1,0 +1,89 @@
+{
+  "identifier": "renderforge.whiteout.beyond",
+  "version": "2.0.0",
+  "entry": "game.js",
+  "output": "WHITEOUT.html",
+  "modules": {
+    "touch": {
+      "entry": "gestures.js",
+      "test": "gesture-test.mjs",
+      "scope": "Single owner per side, mirrored roles and held-drag recognition"
+    },
+    "foreground": {
+      "entry": "flow.js",
+      "test": "motion.mjs",
+      "scope": "Wrist and forearm motion, timed visual transitions and separate hand poses"
+    },
+    "cues": {
+      "entry": "sound.js",
+      "test": "kinetic-test.mjs",
+      "scope": "Timed distance-scaled stereo cues and recorded banks"
+    },
+    "damage": {
+      "entry": "instruments.js",
+      "test": "kinetic-test.mjs",
+      "scope": "Independent sensor emission, faults and fracture layers"
+    },
+    "wrecks": {
+      "entry": "wreck.js",
+      "test": "wreck-test.mjs",
+      "scope": "Seven dynamic Rapier bodies, sleep, contact, checkpoint poses"
+    },
+    "director": {
+      "entry": "encounter.js",
+      "test": "run.mjs",
+      "scope": "Shared stage events, roles, cooldowns and recovery"
+    },
+    "effects": {
+      "entry": "rounds.js",
+      "test": "collision-test.mjs",
+      "scope": "Reused impact particles and swept contacts in an arcade simulation"
+    },
+    "palm": {
+      "entry": "motion/palm.js",
+      "test": "hand-test.mjs",
+      "scope": "Black glove pose registration with motion/landmarks.js"
+    },
+    "orb": {
+      "entry": "nova.js",
+      "test": "orb-test.mjs",
+      "scope": "Projected handoff and occlusion-aware area effect"
+    },
+    "carry": {
+      "entry": "arc/carry.js",
+      "test": "motion.mjs",
+      "scope": "Integral sphere and bank poses, projected forearm, extended hand, original base recovery"
+    },
+    "throw": {
+      "entry": "arc/pose.js",
+      "path": "arc/take.js",
+      "test": "arc-test.mjs",
+      "scope": "Cuff registration, three-phase open glove, separate depth and silhouette, arm-only exposure",
+      "visibilityTest": "windup-test.mjs"
+    },
+    "campaign": {
+      "entry": "campaign.js",
+      "test": "run.mjs",
+      "scope": "Stable step IDs in route.js, spatial gates, checkpoint resume, fixed pools and ring encounter"
+    },
+    "interaction": {
+      "entry": "interaction.js",
+      "test": "context.mjs",
+      "scope": "Proximity lookup, callback dispatch with zoom fallback, versioned journal"
+    },
+    "patrol": {
+      "entry": "encounter.js",
+      "test": "kinetic-test.mjs",
+      "scope": "Reusable seven-slot director. Stage events and bounded effect pools. Bind wave activation through campaign.js."
+    },
+    "ridge": {
+      "entry": "land.js",
+      "test": "perf-campaign.mjs",
+      "scope": "Render cells, terrain heights, kinematic platform, experimental sector lamps and shadow tracking"
+    }
+  },
+  "rebuild": "npm ci --no-audit --no-fund && node build.mjs",
+  "full": "sh qualify.sh",
+  "handoff": "README.md",
+  "boundary": "Isolated RF-GAME-015 build. Physical mobile and operator art acceptance pending. No public deployment."
+}

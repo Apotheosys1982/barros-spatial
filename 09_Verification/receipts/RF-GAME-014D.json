@@ -1,0 +1,288 @@
+{
+  "order": "RF-GAME-014D",
+  "revision": "Kinetic",
+  "private": true,
+  "published": false,
+  "checksums": {
+    "Gallery.html": "8b4354f8a9f19b700f69a36a18aec9d9cd48768adefdf9585fb567a362a94229",
+    "README.md": "400811df5d000001f41ac26070ea2a9713b94e89b7deb20ac77a1d380e6c86c3",
+    "REPORT.md": "3bebc1ba0bba073c899d46ef371fe2b31283ea93943899f7055f0df02f8ec49c",
+    "WHITEOUT-source.zip": "81da837536319bf859b90e944d974f718da9b8731841f3073341b69b12192b00",
+    "WHITEOUT.html": "fd714ae64df880f0fe26e0152b579af1416bc134a1e1c7a89e70830e419f16be",
+    "WHITEOUT.mp4": "dab0848b7a43142675d2a40ce5c6411e5ddc16d1fa5407020474065b906c38a0",
+    "baseline.json": "f00234289b283ba5450cec6ca89dc9aaab3ed76d315a9b72e8462749c7c4ba07",
+    "capability.json": "ecbe4f96f26d294b312705dc1a73eb8561c07a883d3fcd6b8abde81eb65bea74",
+    "encounter.js": "b170e98f4d02019afce8e99c2c754440763ea0f56e21a089403bba1e1cf8f121",
+    "foley/sources.json": "703c139d0f7416d3adf0c8ce9a25ad6fdaa22df90262fe73a9188cfbb9b512a3",
+    "game.js": "9db82ddd7c623effbe851c7c24ed203b814f0dbbf69c5a0850eb5a449659ad00",
+    "gestures.js": "76de1e2451b23c1b21950e478de977d8e0498de5b27ef7bbdb2597ca6c162c83",
+    "instruments.js": "f66362dded55c51aefc697302f05528dd5dd36ddd0fdb929122c607be03e95df",
+    "kinetic/art.lock.json": "cbd7bab0138d388c85ab39641781f94ed3909f94ef4b568b017d4a758e03f908",
+    "kinetic/brief.md": "d539128601d6b7ed0f077ce58d5fe5fb58df8a151730a920fe5533255f0a28c1",
+    "kinetic/decision.md": "8d29c80fa59535e6aa026608e4956840fc5f952999acb90f33319fb9a29228b0",
+    "kinetic/pose.js": "83460f4c483d4b42fc7540c9c76b06fa9b38c041d0a99abf4eacad1cf11aeb3f",
+    "kinetic/qa.md": "0d53e2906e84fe53713a4a0d5eec2f79c8cd148e19ffb01f9d35103958c7e16e",
+    "kinetic/review.md": "862b91cb8e9c236fe29d8fd12e6184359f7d47078058221dc6002bdb77aab734",
+    "mobile.js": "4fd190e5853d0feb342c2b830a564d9ab0374eb7b391cb8c68caea405c76acf0",
+    "proof/Kinetic-cycle.mp4": "d65b26073fe23476530ee96210c2e3e4a295f54c7104baf1197101bd1b276a8a",
+    "proof/baseline.json": "cc0e96745b2c5601a78eab94afaeb799b9bc2efb9906602cc7de160648ddc198",
+    "proof/challenge.json": "6a779b2f026a9287d42edf3e2e857b4a54b8f13384859e95d16f0b5b9e20bc6b",
+    "proof/clean.log": "3a93235609fd208eb158fe77f7daff411accffc90d94b12b8bae568d085e7e27",
+    "proof/collision.json": "4f339e4cdf2912a9c29079ec7b22d5fb8a1ace0ddf7c56e3e409ad91a541ccad",
+    "proof/critical.jpg": "046bc02fe485b721c82b78ab65661c23db0f4981745dff005968c44d6bf6f55e",
+    "proof/cues.json": "a6fff8eae9a1e08126a2a48cc510a99ea63a5c3c46954cbfb3b9a3dbf2b64c1e",
+    "proof/cycle.json": "20b18bc77a2c2b44e517c59bed272698d0b75cd2c7fca022d118ab4354b99f23",
+    "proof/film-timing.json": "61c802efb0ddd6f0ac830447be4fbbab53df2ddc46f25b01548491fd24ac4ac3",
+    "proof/film.json": "4f462eebcc48af5cfa7a21df3e0b11b09368bf83bf6b581f01c039f4b39b8a6e",
+    "proof/input.json": "e3a3b0618231357725689130385100e743ca0aba7ddf23d4f0a90c7217cd9f86",
+    "proof/intent.json": "cc8f9a705de4af1e76622d54ecc5dd06c426bc3f2389b15d4b2fa162b6b14669",
+    "proof/kinetic.json": "eca3d05b010d9946947a36ad6691cab2835b18f6816c3c8105d23e66f982b791",
+    "proof/loop.json": "c1f5bd525d0711d8946a363fefc01eeda9d2e4d44224022aa960dc7a7a6eaac3",
+    "proof/matched.json": "ed1eb14e9999fd33640a4421f7c5d59f6497cc31f3b8b4ce2c2eba81088b0b2f",
+    "proof/mission-fps.json": "39b464d28634cc5f2d388448d9563b99ca25dc7e629d22c2b6c1e036a542ff70",
+    "proof/phone/gestures.json": "ec43ffed056af69a0063d574875872a31be303063f24771286f72e77a7fc08a0",
+    "proof/phone/guide.jpg": "8cfb584e7923e92d6a177e213a6119d81c02bf4abf0231a3a145ec5a153cc480",
+    "proof/phone/mission.json": "8b2ddc5ea5963bcfd31963b76a1937c16b281ed0930547f9cc99b34ed2b93812",
+    "proof/phone/recovery.json": "7e6aeee44514b69613b0fa8ac8c79260ae0cdd278443dc4d015314da2b8bebe6",
+    "proof/physics.json": "3a61add5f0e83c8c4e75a9b82e7b07f16b2b7746cf56c82a3c50ab1891d265cc",
+    "proof/preserved.log": "5cbe72e9f0b6a9368a8ef744425e9b6b560c4631998ec3d49f0143f63290d48b",
+    "proof/settled.jpg": "010fdb93c2a1d4a2e68a26b588c498d2c5d290ab41e72ad8195a431cec93e360",
+    "proof/size.json": "a581d4aa588b6903f9b84c402899048e1ef570690fbae8f24301621de5c0a7d3",
+    "proof/sustained.json": "bd02365338ce4c130c505146b9f410a192f2cb1016fb93b5ee2621f244250cc0",
+    "proof/unchanged.json": "6f177dad5178e8d45bc31f6e1962bd3263b3657bf35a5ac75a25336431d89910",
+    "sound.js": "e4af6ceed432b08fc2a240b7cdffdca009697a75a391a4f47bfab2824f9bf40d",
+    "thumbprint.js": "2beae1f61b4c9d651fa5cb935b964332b9ce49474d4f04e8a1f21404c4cbed48",
+    "wreck.js": "8b3c4933cc7c88a5e4aa158313358dad4df4e7943a5ef90320d370e62429663c"
+  },
+  "bytes": {
+    "raw": 3082103,
+    "gzip": 1175669,
+    "base64Gzip": 1567560,
+    "savedInline": 2541912,
+    "files": {
+      "mark-180.png": 11603,
+      "index.html": 6423513,
+      "mark-192.png": 14681,
+      "mark-512.png": 81921,
+      "manifest.webmanifest": 391
+    }
+  },
+  "htmlBytes": 6423375,
+  "performance": {
+    "baseline": [
+      {
+        "size": [
+          1280,
+          720
+        ],
+        "fps": 59.92,
+        "sec": 12.0163,
+        "p95": 16.8,
+        "over33": 0,
+        "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+        "gl": 0
+      },
+      {
+        "size": [
+          1920,
+          1080
+        ],
+        "fps": 59.59,
+        "sec": 12.016200000000001,
+        "p95": 16.8,
+        "over33": 2,
+        "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+        "gl": 0
+      }
+    ],
+    "matched": [
+      {
+        "size": [
+          1280,
+          720
+        ],
+        "fps": 59.75,
+        "sec": 12.0163,
+        "p95": 16.8,
+        "over33": 0,
+        "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+        "gl": 0
+      },
+      {
+        "size": [
+          1920,
+          1080
+        ],
+        "fps": 59.75,
+        "sec": 12.016200000000001,
+        "p95": 16.7,
+        "over33": 2,
+        "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+        "gl": 0
+      }
+    ],
+    "sustained": [
+      {
+        "size": [
+          1280,
+          720
+        ],
+        "fps": 59.94,
+        "sec": 65.014,
+        "p95": 16.7,
+        "over33": 2,
+        "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+        "gl": 0
+      },
+      {
+        "size": [
+          1920,
+          1080
+        ],
+        "fps": 59.91,
+        "sec": 65.0141,
+        "p95": 16.7,
+        "over33": 1,
+        "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+        "gl": 0
+      }
+    ]
+  },
+  "pacedMission": {
+    "info": {
+      "chrome": "159.0.8154.108",
+      "startup": 1102,
+      "w": 1920,
+      "h": 1080
+    },
+    "fps": 58.804490830450554,
+    "over33": 19,
+    "p95": 16.799999999999272,
+    "wallSeconds": 47.60206325000001,
+    "final": {
+      "ammo": 21,
+      "reload": 0,
+      "secondary": 0,
+      "peakVoices": 27,
+      "event": "offline",
+      "plasma": 0,
+      "states": [
+        "wreck",
+        "wreck",
+        "wreck",
+        "wreck",
+        "wreck",
+        "wreck",
+        "wreck"
+      ],
+      "damage": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "wrecks": 7,
+      "sleeping": 7,
+      "nudges": 2,
+      "bounces": 6,
+      "ejected": 9,
+      "cases": 0,
+      "grenades": 1,
+      "grenadeReady": true,
+      "burst": false,
+      "flying": 0,
+      "strikes": 24,
+      "hits": 21,
+      "expired": 0,
+      "sparks": 0,
+      "remaining": 0,
+      "auto": false,
+      "fov": 52,
+      "pad": {
+        "x": 0,
+        "y": 0
+      },
+      "mode": "win",
+      "stage": 4,
+      "seq": 3,
+      "hp": 100,
+      "charge": 100,
+      "cp": 4,
+      "elapsed": 45.03333333333206,
+      "door": 1,
+      "repairs": 7,
+      "lost": 0,
+      "ready": true,
+      "zone": "yard",
+      "lock": false,
+      "yaw": -2.912012134636998,
+      "pitch": -0.15275971393959129,
+      "simT": 46.71699999999863,
+      "ads": 0,
+      "shots": 24,
+      "impact": -45.03333333333206,
+      "pos": [
+        4.59,
+        0,
+        15.23
+      ],
+      "dist": 0,
+      "dy": 0,
+      "fire": false,
+      "jumps": 2,
+      "impacts": 7,
+      "error": 0
+    }
+  },
+  "touch": {
+    "dual": [
+      0,
+      0
+    ],
+    "left-up": [
+      0.72,
+      0
+    ],
+    "recovered": [
+      0.72,
+      0.72
+    ],
+    "right-up": [
+      0,
+      0.72
+    ],
+    "blur": [
+      0.72,
+      0.72
+    ],
+    "hall-guides": [
+      0.72,
+      0.72
+    ],
+    "shotsAtCancel": 5
+  },
+  "film": [
+    {
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "duration": "48.458333",
+      "nb_frames": "1163",
+      "side_data_list": [
+        {}
+      ]
+    },
+    {
+      "codec_name": "aac",
+      "duration": "48.437007",
+      "nb_frames": "2087"
+    }
+  ],
+  "open": [
+    "Physical phone",
+    "Operator artistic acceptance"
+  ]
+}

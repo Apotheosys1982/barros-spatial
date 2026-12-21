@@ -1,0 +1,18 @@
+Latest authorized order: MF-ALP-004 • ALPINE / Kestrel Pass continues MF-ALP-003
+Inspect the latest playable at /Users/johnbarros/Documents/Codex/2026-12-06/exactly-we-don-t-need-to/BARROS-Spatial/04_Engines/CapabilityForge/MF-ALP-004/lab/ALPINE.html
+MF04.01 Archive Timberline intact and reuse Supernova and the daylight artwork without reconstruction | ALPINE Implemented Verified | archive/Timberline-003.zip proof/provenance.sha256 BLACKBOX.json
+MF04.02 Ride a downhill course with changing grade, raised takeoffs, landing slopes and snow banks | ALPINE Implemented Verified | lab/proof/course.json lab/proof/park.json proof/Kestrel.mp4
+MF04.03 Give the trail irregular tree cover, nearby parallax and a destination that approaches | ALPINE Implemented Verified | proof/station-check.txt lab/proof/course-169.jpg lab/proof/course-385.jpg lab/proof/course-457.jpg proof/Kestrel.mp4
+MF04.04 Vary groomed, powder, rippled and packed snow. Leave a persistent cut, break it in flight and kick snow out from the edge | ALPINE Implemented Verified | lab/proof/course-117.jpg lab/proof/course-91.jpg lab/proof/park.json lab/proof/browser.json proof/Kestrel.mp4
+MF04.05 Crouch, spring, pull the board toward the trailing glove, extend the opposite arm, reach and absorb | ALPINE Implemented Verified | proof/Air.mp4 lab/proof/jump.json lab/proof/park.json lab/proof/skin.json
+MF04.06 Carry speed over four jumps. Spin both directions and land a double on the third. Keep the camera facing the line | ALPINE Implemented Verified | lab/proof/inputs.json lab/proof/Movement.mp4 proof/Air.mp4
+MF04.07 Keep steering live, allow manual tricks, award landing points, and retain pause and resume | ALPINE Implemented Verified | lab/proof/browser.json lab/proof/state.json lab/proof/trick-inputs.json lab/proof/park.json
+MF04.08 Deliver an offline course with gate scoring, game capture, slow motion and a one-minute browser performance check | ALPINE Implemented Verified | proof/Kestrel.mp4.json proof/Air.mp4.json lab/proof/run-1280-60.json lab/proof/host-60.jsonl README.md BLACKBOX.json
+MF04.09 Review the revised terrain, powder and athletic animation against the supplied direction | Operator Partial Pending | authority/1-Photo-1.jpg authority/2-Photo-2.jpg authority/3-Photo-3.jpg authority/4-Photo-4.jpg proof/Kestrel.mp4 proof/Air.mp4
+Outstanding
+1
+MF04.09 Partial Pending Independent art review and operator acceptance pending Only John Barros can approve the revision
+Missing or stale
+0
+Artistic authority requires an explicit operator decision. Measurements cannot provide it.
+ALERT. Review these items before reporting. Repeat with --review cfdecab776cb9bbaa43ead79baaad7a62b297f9a484549b26c11d3dd8bc8acad

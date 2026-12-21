@@ -1,0 +1,421 @@
+{
+  "report": [
+    {
+      "athlete": "female",
+      "place": 0,
+      "dir": 4,
+      "flip": 2,
+      "overlap": 42,
+      "peakDegreesPerSec": 791.2087912087981,
+      "started": [
+        [
+          "↶ 360°",
+          10,
+          70
+        ],
+        [
+          "Front flip",
+          14,
+          74
+        ],
+        [
+          "Weddle",
+          20,
+          61
+        ]
+      ],
+      "frames": 103
+    },
+    {
+      "athlete": "female",
+      "place": 0,
+      "dir": 4,
+      "flip": 3,
+      "overlap": 42,
+      "peakDegreesPerSec": 791.2087912087981,
+      "started": [
+        [
+          "↶ 360°",
+          10,
+          70
+        ],
+        [
+          "Backflip",
+          14,
+          74
+        ],
+        [
+          "Weddle",
+          20,
+          61
+        ]
+      ],
+      "frames": 103
+    },
+    {
+      "athlete": "female",
+      "place": 0,
+      "dir": 5,
+      "flip": 2,
+      "overlap": 42,
+      "peakDegreesPerSec": 791.2087912087981,
+      "started": [
+        [
+          "↷ 360°",
+          10,
+          70
+        ],
+        [
+          "Front flip",
+          14,
+          74
+        ],
+        [
+          "Indy",
+          20,
+          61
+        ]
+      ],
+      "frames": 103
+    },
+    {
+      "athlete": "female",
+      "place": 0,
+      "dir": 5,
+      "flip": 3,
+      "overlap": 42,
+      "peakDegreesPerSec": 791.2087912087981,
+      "started": [
+        [
+          "↷ 360°",
+          10,
+          70
+        ],
+        [
+          "Backflip",
+          14,
+          74
+        ],
+        [
+          "Indy",
+          20,
+          61
+        ]
+      ],
+      "frames": 103
+    },
+    {
+      "athlete": "female",
+      "place": 3695,
+      "dir": 4,
+      "flip": 2,
+      "overlap": 107,
+      "peakDegreesPerSec": 355.0295857988226,
+      "started": [
+        [
+          "↶ 360°",
+          44,
+          156
+        ],
+        [
+          "Front flip",
+          50,
+          168
+        ],
+        [
+          "Weddle",
+          56,
+          136
+        ]
+      ],
+      "frames": 671
+    },
+    {
+      "athlete": "female",
+      "place": 3695,
+      "dir": 4,
+      "flip": 3,
+      "overlap": 107,
+      "peakDegreesPerSec": 355.0295857988226,
+      "started": [
+        [
+          "↶ 360°",
+          44,
+          156
+        ],
+        [
+          "Backflip",
+          50,
+          168
+        ],
+        [
+          "Weddle",
+          56,
+          136
+        ]
+      ],
+      "frames": 671
+    },
+    {
+      "athlete": "female",
+      "place": 3695,
+      "dir": 5,
+      "flip": 2,
+      "overlap": 107,
+      "peakDegreesPerSec": 355.0295857988226,
+      "started": [
+        [
+          "↷ 360°",
+          44,
+          156
+        ],
+        [
+          "Front flip",
+          50,
+          168
+        ],
+        [
+          "Indy",
+          56,
+          136
+        ]
+      ],
+      "frames": 671
+    },
+    {
+      "athlete": "female",
+      "place": 3695,
+      "dir": 5,
+      "flip": 3,
+      "overlap": 107,
+      "peakDegreesPerSec": 355.0295857988226,
+      "started": [
+        [
+          "↷ 360°",
+          44,
+          156
+        ],
+        [
+          "Backflip",
+          50,
+          168
+        ],
+        [
+          "Indy",
+          56,
+          136
+        ]
+      ],
+      "frames": 671
+    },
+    {
+      "athlete": "male",
+      "place": 0,
+      "dir": 4,
+      "flip": 2,
+      "overlap": 42,
+      "peakDegreesPerSec": 791.2087912087981,
+      "started": [
+        [
+          "↶ 360°",
+          10,
+          70
+        ],
+        [
+          "Front flip",
+          14,
+          74
+        ],
+        [
+          "Weddle",
+          20,
+          61
+        ]
+      ],
+      "frames": 103
+    },
+    {
+      "athlete": "male",
+      "place": 0,
+      "dir": 4,
+      "flip": 3,
+      "overlap": 42,
+      "peakDegreesPerSec": 791.2087912087981,
+      "started": [
+        [
+          "↶ 360°",
+          10,
+          70
+        ],
+        [
+          "Backflip",
+          14,
+          74
+        ],
+        [
+          "Weddle",
+          20,
+          61
+        ]
+      ],
+      "frames": 103
+    },
+    {
+      "athlete": "male",
+      "place": 0,
+      "dir": 5,
+      "flip": 2,
+      "overlap": 42,
+      "peakDegreesPerSec": 791.2087912087981,
+      "started": [
+        [
+          "↷ 360°",
+          10,
+          70
+        ],
+        [
+          "Front flip",
+          14,
+          74
+        ],
+        [
+          "Indy",
+          20,
+          61
+        ]
+      ],
+      "frames": 103
+    },
+    {
+      "athlete": "male",
+      "place": 0,
+      "dir": 5,
+      "flip": 3,
+      "overlap": 42,
+      "peakDegreesPerSec": 791.2087912087981,
+      "started": [
+        [
+          "↷ 360°",
+          10,
+          70
+        ],
+        [
+          "Backflip",
+          14,
+          74
+        ],
+        [
+          "Indy",
+          20,
+          61
+        ]
+      ],
+      "frames": 103
+    },
+    {
+      "athlete": "male",
+      "place": 3695,
+      "dir": 4,
+      "flip": 2,
+      "overlap": 107,
+      "peakDegreesPerSec": 355.0295857988226,
+      "started": [
+        [
+          "↶ 360°",
+          44,
+          156
+        ],
+        [
+          "Front flip",
+          50,
+          168
+        ],
+        [
+          "Weddle",
+          56,
+          136
+        ]
+      ],
+      "frames": 671
+    },
+    {
+      "athlete": "male",
+      "place": 3695,
+      "dir": 4,
+      "flip": 3,
+      "overlap": 107,
+      "peakDegreesPerSec": 355.0295857988226,
+      "started": [
+        [
+          "↶ 360°",
+          44,
+          156
+        ],
+        [
+          "Backflip",
+          50,
+          168
+        ],
+        [
+          "Weddle",
+          56,
+          136
+        ]
+      ],
+      "frames": 671
+    },
+    {
+      "athlete": "male",
+      "place": 3695,
+      "dir": 5,
+      "flip": 2,
+      "overlap": 107,
+      "peakDegreesPerSec": 355.0295857988226,
+      "started": [
+        [
+          "↷ 360°",
+          44,
+          156
+        ],
+        [
+          "Front flip",
+          50,
+          168
+        ],
+        [
+          "Indy",
+          56,
+          136
+        ]
+      ],
+      "frames": 671
+    },
+    {
+      "athlete": "male",
+      "place": 3695,
+      "dir": 5,
+      "flip": 3,
+      "overlap": 107,
+      "peakDegreesPerSec": 355.0295857988226,
+      "started": [
+        [
+          "↷ 360°",
+          44,
+          156
+        ],
+        [
+          "Backflip",
+          50,
+          168
+        ],
+        [
+          "Indy",
+          56,
+          136
+        ]
+      ],
+      "frames": 671
+    }
+  ],
+  "legacyFrames": 103
+}

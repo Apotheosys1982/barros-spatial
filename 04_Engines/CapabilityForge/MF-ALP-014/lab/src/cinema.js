@@ -1,0 +1,99 @@
+import {names} from './flow.js'
+import {replay,clock} from './ghost.js'
+import {directed,expert} from './showcase.js'
+const $=id=>document.getElementById(id)
+export function director(render,settings,audio,storage,trail){
+ let tape,main,rival,cpu,prev=0,cursor=0,live,playing=false,stamp,raf,q,shot,target
+ let recent
+ try{recent=JSON.parse(localStorage.getItem(storage))}catch{}
+ function labels(){ $('lastRun').hidden=!recent }
+ labels()
+ function keep(data){
+  if(data.lap.ticks>36000||!data.lap.inputs.length)return
+  recent=data;labels()
+  try{localStorage.setItem(storage,JSON.stringify(data))}catch{}
+ }
+ function seek(tick,lens=$('lens').value){
+  if(!live)return
+  const gl=render()
+  tick=Math.max(0,Math.min(Math.round(tick),main.ticks))
+  if(tick<prev){gl.reset();main.at(0);cpu?.at(0)}
+  q=main.at(tick,gl.sample);prev=tick;cursor=tick
+  const ghost=rival?.at(tick)
+  const opt=settings()
+  shot=gl.draw(q,{...opt,method:$('method').value,distance:1,...(lens==="director"?directed(q,opt.steady):{lens,back:lens==="reverse"}),challenger:cpu?.at(tick,gl.sampleRival),ghost:cpu||lens==='duel'?ghost:null})
+  $('scrub').value=tick
+  $('stamp').textContent=clock(tick/120)+'  /  '+clock(main.ticks/120)
+  $('move').textContent=shot.activePose?shot.activePose+' · '+names[shot.activePose]:q.phase||q.segment
+  if(playing&&opt.sound)audio.update(q,opt.music)
+  return {q,shot}
+ }
+ function advance(now){
+  const next=cursor+Math.min(100,Math.max(0,now-stamp))*.12*Number($('rate').value)
+  stamp=now;seek(next);cursor=next
+  if(next>=main.ticks)play(false)
+  else raf=requestAnimationFrame(advance)
+ }
+ function play(on){
+  cancelAnimationFrame(raf);playing=on
+  $('roll').textContent=on?'Pause':'Play'
+  if(on){
+   if(cursor>=main.ticks)seek(0)
+   if(settings().sound)audio.play()
+   stamp=performance.now();raf=requestAnimationFrame(advance)
+  }else audio.mute(q?.complete)
+ }
+ function open(data,highlight,auto=false){
+  if(!render()||live||$('menu').hidden)return
+  tape=data
+  try{
+   main=replay(data.lap);rival=data.opponent?replay(data.opponent):null;cpu=data.challenger?replay(data.challenger):null
+  }catch{$('note').textContent='This run could not be read.';return}
+  const jumps=main.events.filter(e=>e.name==='LandingCompleted'&&e.points)
+  target=jumps.sort((a,b)=>b.points-a.points)[0]
+  $('bestAir').hidden=$('apex').hidden=!target
+  $('bestAir').textContent=target?('↺ '+[target.turns?Math.abs(target.turns)*360+'°':'',target.flip>0?'Front flip':target.flip<0?'Back flip':'',target.grabName].filter(Boolean).join(' ')):''
+  $('scrub').max=main.ticks
+  $('lens').value=auto?'director':highlight?'hero':'chase';$('rate').value=highlight?'.35':'1'
+  $('duel').disabled=!rival&&!cpu
+  live=render().save();render().reset();prev=0;main.at(0);cpu?.at(0)
+  $('menu').hidden=true;$('cinema').hidden=false
+  seek(highlight&&target?start():0);play(true)
+ }
+ function start(){return Math.max(0,target.tick-Math.round(target.seconds*120)-64)}
+ function exit(){
+  if(!live)return
+  play(false);audio.mute();$('cinema').hidden=true;$('menu').hidden=false
+  render().reset();render().restore(live);live=main=rival=cpu=tape=null
+ }
+ $('loadLap').onclick=()=>$('fileLap').click()
+ $('fileLap').onchange=async e=>{
+  const file=e.target.files[0];e.target.value=''
+  if(!file)return
+  try{
+   if(file.size>4000000)throw Error()
+   const data=JSON.parse(await file.text())
+   if(!data?.lap||data.opponent&&data.opponent.course!==data.lap.course)throw Error()
+   open(data,false)
+  }catch{$('note').textContent='Open a JSON run saved in Freestyle Cinema.'}
+ }
+ $('cinemaDemo').onclick=()=>{
+  const athlete=window.dual.current
+  open({lap:expert(trail(),athlete).lap},false,true)
+ }
+ $('lastRun').onclick=()=>open(recent,false)
+ $('closeCut').onclick=exit
+ $('roll').onclick=()=>play(!playing)
+ $('apex').onclick=()=>{play(false);seek(target.tick-Math.floor(target.seconds*60))}
+ $('bestAir').onclick=()=>{seek(start());$('rate').value='.35';play(true)}
+ $('scrub').oninput=e=>{play(false);seek(+e.target.value)}
+ $('method').onchange=$('lens').onchange=()=>seek(cursor)
+ $('exportLap').onclick=()=>{
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(tape)],{type:'application/json'}))
+  a.download='ALPINE-'+q.course+'-'+main.ticks+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)
+ }
+ window.addEventListener('resize',()=>{if(live&&!playing)requestAnimationFrame(()=>seek(cursor))})
+ document.addEventListener('visibilitychange',()=>{if(live&&document.hidden)play(false)})
+ return {keep,exit,seek,play,get active(){return !!live},get state(){return q},get events(){return main?.events},
+  print:async(ticks,fps)=>{const track=replay(tape.lap);return audio.print(ticks.map(t=>track.at(t)),fps)}}
+}

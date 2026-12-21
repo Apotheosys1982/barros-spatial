@@ -1,0 +1,2 @@
+# WHITEOUT • landscape release
+This directory targets only barros-whiteout.netlify.app. deploy.json identifies the live site and deployment. The parent workspace can be linked elsewhere. Build from Whiteout with node web.mjs followed by the absolute path to this public directory. Only the self-contained application, manifest and three app icons belong in public. Check shasum -a 256 -c SHA256SUMS here. The host may inject its badge and script on delivery. Test phone.mjs and standalone.mjs from Whiteout with the published URL. New publication requires an operator request.

@@ -1,0 +1,203 @@
+{
+  "app": false,
+  "errors": [],
+  "menus": [
+    {
+      "label": "document",
+      "through": true,
+      "first": true,
+      "opacity": 0.82,
+      "z": "2147483647",
+      "text": "BARROS Spatial",
+      "inside": true
+    },
+    {
+      "label": "riders",
+      "through": true,
+      "first": true,
+      "opacity": 0.82,
+      "z": "2147483647",
+      "text": "BARROS Spatial",
+      "inside": true
+    },
+    {
+      "label": "courses",
+      "through": true,
+      "first": true,
+      "opacity": 0.82,
+      "z": "2147483647",
+      "text": "BARROS Spatial",
+      "inside": true
+    },
+    {
+      "label": "studio",
+      "through": true,
+      "first": true,
+      "opacity": 0.82,
+      "z": "2147483647",
+      "text": "BARROS Spatial",
+      "inside": true
+    },
+    {
+      "label": "phone-844",
+      "through": true,
+      "first": true,
+      "opacity": 0.82,
+      "z": "2147483647",
+      "text": "BARROS Spatial",
+      "inside": true
+    },
+    {
+      "label": "phone-390",
+      "through": true,
+      "first": true,
+      "opacity": 0.82,
+      "z": "2147483647",
+      "text": "BARROS Spatial",
+      "inside": true
+    },
+    {
+      "label": "phone-667",
+      "through": true,
+      "first": true,
+      "opacity": 0.82,
+      "z": "2147483647",
+      "text": "BARROS Spatial",
+      "inside": true
+    }
+  ],
+  "runs": [
+    {
+      "width": 844,
+      "height": 390,
+      "side": 47,
+      "bottom": 21,
+      "rect": {
+        "x": 637.6875,
+        "y": 340.96875,
+        "width": 143.3125,
+        "height": 14.03125
+      },
+      "pad": {
+        "x": 585,
+        "y": 208,
+        "width": 212,
+        "height": 126
+      },
+      "afterTap": {
+        "ticks": 36,
+        "jumpTick": 44,
+        "phase": "Takeoff",
+        "turns": 0,
+        "flip": 0,
+        "grab": "",
+        "height": 0.038000000000000006,
+        "steer": 0,
+        "tuck": false,
+        "jumps": 1,
+        "starts": 1
+      },
+      "retouch": {
+        "ticks": 50,
+        "jumpTick": 58,
+        "phase": "Takeoff",
+        "turns": 0,
+        "flip": 0,
+        "grab": "Weddle",
+        "height": 0.49125000000000013,
+        "steer": 0,
+        "tuck": false,
+        "jumps": 1,
+        "starts": 1
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "side": 0,
+      "bottom": 34,
+      "rect": {
+        "x": 230.6875,
+        "y": 781.96875,
+        "width": 143.3125,
+        "height": 14.03125
+      },
+      "pad": {
+        "x": 186.8125,
+        "y": 616,
+        "width": 187.1875,
+        "height": 159
+      },
+      "afterTap": {
+        "ticks": 19,
+        "jumpTick": 44,
+        "phase": "Takeoff",
+        "turns": 0,
+        "flip": 0,
+        "grab": "",
+        "height": 0.038000000000000006,
+        "steer": 0,
+        "tuck": false,
+        "jumps": 1,
+        "starts": 1
+      },
+      "retouch": {
+        "ticks": 25,
+        "jumpTick": 50,
+        "phase": "Takeoff",
+        "turns": 0,
+        "flip": 0,
+        "grab": "Weddle",
+        "height": 0.25025000000000003,
+        "steer": 0,
+        "tuck": false,
+        "jumps": 1,
+        "starts": 1
+      }
+    },
+    {
+      "width": 667,
+      "height": 320,
+      "side": 22,
+      "bottom": 17,
+      "rect": {
+        "x": 485.6875,
+        "y": 274.96875,
+        "width": 143.3125,
+        "height": 14.03125
+      },
+      "pad": {
+        "x": 433,
+        "y": 142,
+        "width": 212,
+        "height": 126
+      },
+      "afterTap": {
+        "ticks": 19,
+        "jumpTick": 44,
+        "phase": "Takeoff",
+        "turns": 0,
+        "flip": 0,
+        "grab": "",
+        "height": 0.038000000000000006,
+        "steer": 0,
+        "tuck": false,
+        "jumps": 1,
+        "starts": 1
+      },
+      "retouch": {
+        "ticks": 25,
+        "jumpTick": 50,
+        "phase": "Takeoff",
+        "turns": 0,
+        "flip": 0,
+        "grab": "Weddle",
+        "height": 0.25025000000000003,
+        "steer": 0,
+        "tuck": false,
+        "jumps": 1,
+        "starts": 1
+      }
+    }
+  ]
+}

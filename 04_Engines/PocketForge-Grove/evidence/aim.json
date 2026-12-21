@@ -1,0 +1,17 @@
+{
+  "checks": [
+    "retired X and C",
+    "sword approaches and chops only the pinned bush",
+    "bow keeps its lock while the mouse moves",
+    "touch lock and Shift sling",
+    "firefly auto priority",
+    "cycle",
+    "right Shift activates and advances after lighting",
+    "firefly spark1",
+    "firefly spark3",
+    "firefly spark0",
+    "shield on Shift without target",
+    "R moves with run"
+  ],
+  "errors": []
+}

@@ -1,0 +1,24 @@
+Latest authorized order: MeshForge V0.2 continues MeshForgeLocalDeployment V0.1
+Inspect the latest playable at /Users/johnbarros/Documents/Codex/2026-12-06/exactly-we-don-t-need-to/BARROS-Spatial/04_Engines/CapabilityForge/MeshForge-V0.2/../MeshForge/trial/ALPINE.html
+MF02.01 Retain TripoSR technical baseline and record operator rejection | QA Implemented Verified | BLACKBOX.json ../MeshForge/BLACKBOX.json
+MF02.02 Acquire authorized SF3D MLX checkpoint for local use | Inference Partial Pending | proof/access.log
+MF02.03 Prioritize rear perspective and reject screenshot substitutes | Art Partial Pending | proof/guard.log art.json
+MF02.04 Execute local MLX and measure texture, reconstruction time, memory and offline repeatability | Inference Partial Pending | proof/access.log proof/guard.log
+MF02.05 Improve garment shape, folds, stitching, clarity, helmet, gloves, anatomy, materials and joints | Art Partial Pending | README.md art.json
+MF02.06 Compare prior two rigs under identical scale, camera, lighting and animation | Rendering Implemented Verified | proof/matched.json BLACKBOX.json
+MF02.07 Compare all four candidates, evaluate sustained 60 fps and fidelity | Performance Partial Pending | proof/matched.json README.md
+MF02.08 Preserve existing builds and local-only operation without subscriptions or uploads | QA Implemented Verified | BLACKBOX.json proof/access.log
+MF02.09 Require BLACKBOX and separate operator approval | QA Partial Pending | BLACKBOX.json art.json
+Outstanding
+6
+MF02.02 Partial Pending Obtain authorization and verify official file. Hugging Face returned HTTP 401. Account holder access required.
+MF02.03 Partial Pending Verify original HD artwork and preserve canonical identity. No original HD turnaround or isolated rear file available.
+MF02.04 Partial Pending Measure actual MLX execution. SF3D mesh pending authorized checkpoint and art.
+MF02.05 Partial Pending Review SF3D and Blender refinement under matched lighting and motion. SF3D mesh pending authorized checkpoint and art.
+MF02.07 Partial Pending Extend to SF3D and Blender hybrid and run sustained tests. SF3D mesh pending authorized checkpoint and art.
+MF02.09 Partial Pending Obtain explicit artistic approval for a new candidate. SF3D mesh pending authorized checkpoint and art.
+Missing or stale
+0
+Artistic authority requires an explicit operator decision. Measurements cannot provide it.
+ALERT. Review these items before reporting. Repeat with --review 5b27fe836cda6ca8c34b11f2bb7583d23e5db8cf22474a03b4a484924be80e98
+Alerts acknowledged. Outstanding scope remains open.

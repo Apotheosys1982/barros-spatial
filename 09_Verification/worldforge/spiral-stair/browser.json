@@ -1,0 +1,51 @@
+{
+  "sha256": "1720e1493a1e549a6558f226cd6413e6999f7da6ff11b3906b2170fe14bc88c4",
+  "checks": [
+    {
+      "label": "In-game E opens and closes the refrigerator",
+      "value": true
+    },
+    {
+      "label": "Three indoor cats and an operable jingle ball",
+      "value": [
+        [
+          -2.685859184408877,
+          0.163,
+          0.4147344252644303
+        ],
+        [
+          -2.434620201561734,
+          0.163,
+          0.6626631825233052
+        ],
+        [
+          -1.844903083756546,
+          0.163,
+          0.5348497932526033
+        ]
+      ]
+    },
+    {
+      "label": "Simulated clock advances, showers render, manual sunlight stops rain",
+      "value": {
+        "wet": {
+          "hour": 13.62495,
+          "forecast": "Passing shower",
+          "cloud": 0.03374367330419665,
+          "rain": 0.05635005256320139,
+          "streaks": 40
+        },
+        "late": {
+          "hour": 19.524750000000015,
+          "forecast": "Passing shower",
+          "cloud": 0.28700261965298035,
+          "rain": 0.26801792317621437,
+          "streaks": 187
+        }
+      }
+    }
+  ],
+  "errors": [],
+  "backend": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+  "passed": true
+}

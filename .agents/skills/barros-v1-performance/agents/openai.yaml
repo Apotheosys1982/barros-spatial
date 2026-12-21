@@ -1,0 +1,4 @@
+interface:
+  display_name: "BARROS · PerformanceQualification"
+  short_description: "Separate game performance from reconstruction cost and offline"
+  default_prompt: "Use $barros-v1-performance to review the current work and apply the verified PerformanceQualification procedure."

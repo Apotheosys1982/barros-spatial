@@ -1,0 +1,16 @@
+Latest authorized order: MF-ALP-011 • ALPINE Identity Lock continues MF-ALP-010
+Inspect the latest playable at /Users/johnbarros/Documents/Codex/2026-12-06/exactly-we-don-t-need-to/BARROS-Spatial/04_Engines/CapabilityForge/MF-ALP-011/lab/ALPINE.html
+MF11.01 Preserve PA10 and use its held Weddle as the unchanged artistic anchor | ALPINE Implemented Verified | proof/authority.txt BLACKBOX.json
+MF11.02 Separate anatomical landmarks and pose height in an equipment-relative solver | ALPINE Implemented Verified | proof/solver.txt proof/measurements.json
+MF11.03 Adjust body, hood, gloves, boot stations, board and helmet locally in editable pose assets | ALPINE Implemented Verified | proof/blender.log proof/summary.txt proof/Compare63.jpg proof/Compare-54.jpg
+MF11.04 Recalculate transition displacements and stabilize cuff and fabric color | ALPINE Implemented Verified | proof/residuals.json proof/switches.json proof/landing.jpg
+MF11.05 Run all 13 states including carving, loading, jumping, grabs, contact and recovery | ALPINE Implemented Verified | proof/qa.json proof/Run.json proof/PoseAtlas-Phone.mp4 proof/Compare.mp4
+MF11.06 Preserve identity at every pose and switch | Operator Partial Pending | proof/Compare0.jpg proof/landing.jpg proof/Compare.mp4
+Outstanding
+1
+MF11.06 Partial Pending Compare hood, panel boundaries, hand volume, deck artwork and landing in motion. Independent surfaces still differ. Artistic acceptance reserved for John.
+Missing or stale
+0
+Artistic authority requires an explicit operator decision. Measurements cannot provide it.
+ALERT. Review these items before reporting. Repeat with --review bbfe3efa05bc6f39b64f09a9be52b143ce20a7457c8e56a0889f62d03da9828a
+Alerts acknowledged. Outstanding scope remains open.

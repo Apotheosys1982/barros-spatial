@@ -1,0 +1,121 @@
+{
+  "sha256": "737bde39a4c67ee6e905129fe58d82790d57e07cca66c64f7da2cde96a2ba589",
+  "checks": [
+    {
+      "behavior": {
+        "action": "groom",
+        "idleTime": 8.533000000000035,
+        "phase": 0.066625,
+        "sit": 1,
+        "groom": 1,
+        "lick": 0.6075799039780524,
+        "wipe": 0,
+        "inspect": 0,
+        "look": 0,
+        "sniff": 0,
+        "yarn": 0,
+        "nap": 0,
+        "load": 0,
+        "reach": 0,
+        "catchWeight": 0,
+        "settle": 0,
+        "dig": 0
+      },
+      "catVisible": true,
+      "yarnVisible": false
+    },
+    {
+      "behavior": {
+        "action": "inspect",
+        "idleTime": 21.63249999999974,
+        "phase": 0.9387500000000001,
+        "sit": 0,
+        "groom": 0,
+        "lick": 0,
+        "wipe": 0,
+        "inspect": 0.5374687499999994,
+        "look": 0.23134675781250022,
+        "sniff": 0.5066962506263676,
+        "yarn": 0,
+        "nap": 0,
+        "load": 0,
+        "reach": 0,
+        "catchWeight": 0,
+        "settle": 0,
+        "dig": 0
+      },
+      "catVisible": true,
+      "yarnVisible": false
+    },
+    {
+      "behavior": {
+        "action": "yarn",
+        "idleTime": 22.382499999999716,
+        "phase": 0.03825000000000003,
+        "sit": 0,
+        "groom": 0,
+        "lick": 0,
+        "wipe": 0,
+        "inspect": 0,
+        "look": 0,
+        "sniff": 0,
+        "yarn": 0.8107542216057556,
+        "nap": 0,
+        "load": 0,
+        "reach": 0,
+        "catchWeight": 0,
+        "settle": 0,
+        "dig": 0
+      },
+      "catVisible": true,
+      "yarnVisible": true
+    },
+    {
+      "behavior": {
+        "action": "nap",
+        "idleTime": 33.481999999999545,
+        "phase": 0.09262499999999996,
+        "sit": 0,
+        "groom": 0,
+        "lick": 0,
+        "wipe": 0,
+        "inspect": 0,
+        "look": 0,
+        "sniff": 0,
+        "yarn": 0,
+        "nap": 0.9011639038998929,
+        "load": 0,
+        "reach": 0,
+        "catchWeight": 0,
+        "settle": 0,
+        "dig": 0
+      },
+      "catVisible": true,
+      "yarnVisible": false
+    }
+  ],
+  "errors": [],
+  "trace": [
+    {
+      "action": "idle",
+      "time": 0.016700000000000045
+    },
+    {
+      "action": "groom",
+      "time": 8.016400000000042
+    },
+    {
+      "action": "inspect",
+      "time": 16.01599999999991
+    },
+    {
+      "action": "yarn",
+      "time": 22.015799999999725
+    },
+    {
+      "action": "nap",
+      "time": 32.01539999999946
+    }
+  ],
+  "passed": true
+}

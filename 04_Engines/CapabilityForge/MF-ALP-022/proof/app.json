@@ -1,0 +1,814 @@
+{
+  "app": true,
+  "errors": [],
+  "menus": [
+    {
+      "label": "document",
+      "through": true,
+      "first": true,
+      "opacity": 0.82,
+      "z": "2147483647",
+      "text": "BARROS Spatial",
+      "inside": true
+    },
+    {
+      "label": "riders",
+      "through": true,
+      "first": true,
+      "opacity": 0.82,
+      "z": "2147483647",
+      "text": "BARROS Spatial",
+      "inside": true
+    },
+    {
+      "label": "courses",
+      "through": true,
+      "first": true,
+      "opacity": 0.82,
+      "z": "2147483647",
+      "text": "BARROS Spatial",
+      "inside": true
+    },
+    {
+      "label": "studio",
+      "through": true,
+      "first": true,
+      "opacity": 0.82,
+      "z": "2147483647",
+      "text": "BARROS Spatial",
+      "inside": true
+    },
+    {
+      "label": "race",
+      "through": true,
+      "first": true,
+      "opacity": 0.82,
+      "z": "2147483647",
+      "text": "BARROS Spatial",
+      "inside": true
+    },
+    {
+      "label": "air",
+      "through": true,
+      "first": true,
+      "opacity": 0.82,
+      "z": "2147483647",
+      "text": "BARROS Spatial",
+      "inside": true
+    },
+    {
+      "label": "touchdown",
+      "through": true,
+      "first": true,
+      "opacity": 0.82,
+      "z": "2147483647",
+      "text": "BARROS Spatial",
+      "inside": true
+    },
+    {
+      "label": "paused",
+      "through": true,
+      "first": true,
+      "opacity": 0.82,
+      "z": "2147483647",
+      "text": "BARROS Spatial",
+      "inside": true
+    },
+    {
+      "label": "ridge film",
+      "through": true,
+      "first": true,
+      "opacity": 0.82,
+      "z": "2147483647",
+      "text": "BARROS Spatial",
+      "inside": true
+    },
+    {
+      "label": "lens director",
+      "through": true,
+      "first": true,
+      "opacity": 0.82,
+      "z": "2147483647",
+      "text": "BARROS Spatial",
+      "inside": true
+    },
+    {
+      "label": "lens reverse",
+      "through": true,
+      "first": true,
+      "opacity": 0.82,
+      "z": "2147483647",
+      "text": "BARROS Spatial",
+      "inside": true
+    },
+    {
+      "label": "lens chase",
+      "through": true,
+      "first": true,
+      "opacity": 0.82,
+      "z": "2147483647",
+      "text": "BARROS Spatial",
+      "inside": true
+    },
+    {
+      "label": "lens low",
+      "through": true,
+      "first": true,
+      "opacity": 0.82,
+      "z": "2147483647",
+      "text": "BARROS Spatial",
+      "inside": true
+    },
+    {
+      "label": "lens aerial",
+      "through": true,
+      "first": true,
+      "opacity": 0.82,
+      "z": "2147483647",
+      "text": "BARROS Spatial",
+      "inside": true
+    },
+    {
+      "label": "lens hero",
+      "through": true,
+      "first": true,
+      "opacity": 0.82,
+      "z": "2147483647",
+      "text": "BARROS Spatial",
+      "inside": true
+    },
+    {
+      "label": "lens reveal",
+      "through": true,
+      "first": true,
+      "opacity": 0.82,
+      "z": "2147483647",
+      "text": "BARROS Spatial",
+      "inside": true
+    },
+    {
+      "label": "clean replay",
+      "through": true,
+      "first": true,
+      "opacity": 0.82,
+      "z": "2147483647",
+      "text": "BARROS Spatial",
+      "inside": true
+    },
+    {
+      "label": "kestrel film",
+      "through": true,
+      "first": true,
+      "opacity": 0.82,
+      "z": "2147483647",
+      "text": "BARROS Spatial",
+      "inside": true
+    },
+    {
+      "label": "basin film",
+      "through": true,
+      "first": true,
+      "opacity": 0.82,
+      "z": "2147483647",
+      "text": "BARROS Spatial",
+      "inside": true
+    },
+    {
+      "label": "park film",
+      "through": true,
+      "first": true,
+      "opacity": 0.82,
+      "z": "2147483647",
+      "text": "BARROS Spatial",
+      "inside": true
+    },
+    {
+      "label": "air film",
+      "through": true,
+      "first": true,
+      "opacity": 0.82,
+      "z": "2147483647",
+      "text": "BARROS Spatial",
+      "inside": true
+    },
+    {
+      "label": "portrait",
+      "through": true,
+      "first": true,
+      "opacity": 0.82,
+      "z": "2147483647",
+      "text": "BARROS Spatial",
+      "inside": true
+    },
+    {
+      "label": "desktop",
+      "through": true,
+      "first": true,
+      "opacity": 0.82,
+      "z": "2147483647",
+      "text": "BARROS Spatial",
+      "inside": true
+    }
+  ],
+  "runs": [
+    {
+      "label": "race",
+      "width": 844,
+      "height": 390,
+      "details": {
+        "telemetry": {
+          "x": 21.9375,
+          "right": 241.375,
+          "y": 12,
+          "bottom": 92.015625,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "86 MPH\nTUCK\n1 / 66 · ← 23 m\n0:01.46\nExpert · 1 boost"
+        },
+        "actions": {
+          "x": 733.75,
+          "right": 831.0625,
+          "y": 3,
+          "bottom": 91,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "Pause\nTake control"
+        },
+        "moves": {
+          "x": 610.0625,
+          "right": 822.0625,
+          "y": 229,
+          "bottom": 355,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "↖︎ Weddle\n↑ Flip\nIndy ↗︎\n← 360\nJump\n360 →\n↓ Backflip"
+        },
+        "results": {
+          "x": 21.9375,
+          "right": 241.375,
+          "y": 318.3125,
+          "bottom": 365,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "Ramp · 33 m\nClean pass +1"
+        },
+        "pause": {
+          "x": 755.921875,
+          "right": 831.0625,
+          "y": 3,
+          "bottom": 47,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "Pause"
+        },
+        "look": {
+          "x": 733.75,
+          "right": 831.0625,
+          "y": 47,
+          "bottom": 91,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "Take control"
+        },
+        "swipe": {
+          "x": 610.0625,
+          "right": 822.0625,
+          "y": 229,
+          "bottom": 355,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "↖︎ Weddle\n↑ Flip\nIndy ↗︎\n← 360\nJump\n360 →\n↓ Backflip"
+        },
+        "goal": {
+          "x": 21.9375,
+          "right": 241.375,
+          "y": 40.21875,
+          "bottom": 56.46875,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "1 / 66 · ← 23 m"
+        },
+        "feedback": {
+          "x": 21.9375,
+          "right": 241.375,
+          "y": 347.53125,
+          "bottom": 365,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "Clean pass +1"
+        },
+        "air": {
+          "x": 0,
+          "right": 0,
+          "y": 0,
+          "bottom": 0,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": ""
+        },
+        "dial": {
+          "x": 21.9375,
+          "right": 75.859375,
+          "y": 12,
+          "bottom": 37.21875,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "86 MPH"
+        },
+        "pace": {
+          "x": 21.9375,
+          "right": 241.375,
+          "y": 59.46875,
+          "bottom": 92.015625,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "0:01.46\nExpert · 1 boost"
+        }
+      }
+    },
+    {
+      "label": "air",
+      "width": 844,
+      "height": 390,
+      "details": {
+        "telemetry": {
+          "x": 21.9375,
+          "right": 241.375,
+          "y": 12,
+          "bottom": 92.015625,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "91 MPH\nTUCK\n2 / 66 · → 23 m\n0:02.42\nExpert · 1 boost"
+        },
+        "actions": {
+          "x": 733.75,
+          "right": 831.0625,
+          "y": 3,
+          "bottom": 91,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "Pause\nTake control"
+        },
+        "moves": {
+          "x": 610.0625,
+          "right": 822.0625,
+          "y": 229,
+          "bottom": 355,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "↖︎ Weddle\n↑ Flip\nIndy ↗︎\n← 360\nJump\n360 →\n↓ Backflip"
+        },
+        "results": {
+          "x": 21.9375,
+          "right": 241.375,
+          "y": 347.53125,
+          "bottom": 365,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "Takeoff / 0.2 m"
+        },
+        "pause": {
+          "x": 755.921875,
+          "right": 831.0625,
+          "y": 3,
+          "bottom": 47,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "Pause"
+        },
+        "look": {
+          "x": 733.75,
+          "right": 831.0625,
+          "y": 47,
+          "bottom": 91,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "Take control"
+        },
+        "swipe": {
+          "x": 610.0625,
+          "right": 822.0625,
+          "y": 229,
+          "bottom": 355,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "↖︎ Weddle\n↑ Flip\nIndy ↗︎\n← 360\nJump\n360 →\n↓ Backflip"
+        },
+        "goal": {
+          "x": 21.9375,
+          "right": 241.375,
+          "y": 40.21875,
+          "bottom": 56.46875,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "2 / 66 · → 23 m"
+        },
+        "feedback": {
+          "x": 0,
+          "right": 0,
+          "y": 0,
+          "bottom": 0,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "Clean pass   +1"
+        },
+        "air": {
+          "x": 21.9375,
+          "right": 241.375,
+          "y": 347.53125,
+          "bottom": 365,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "Takeoff / 0.2 m"
+        },
+        "dial": {
+          "x": 21.9375,
+          "right": 75.859375,
+          "y": 12,
+          "bottom": 37.21875,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "91 MPH"
+        },
+        "pace": {
+          "x": 21.9375,
+          "right": 241.375,
+          "y": 59.46875,
+          "bottom": 92.015625,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "0:02.42\nExpert · 1 boost"
+        }
+      }
+    },
+    {
+      "label": "touchdown",
+      "width": 844,
+      "height": 390,
+      "details": {
+        "telemetry": {
+          "x": 21.9375,
+          "right": 241.375,
+          "y": 12,
+          "bottom": 92.015625,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "91 MPH\n4 / 66 · ← 24 m\n0:04.29\nExpert · 1 boost"
+        },
+        "actions": {
+          "x": 733.75,
+          "right": 831.0625,
+          "y": 3,
+          "bottom": 91,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "Pause\nTake control"
+        },
+        "moves": {
+          "x": 610.0625,
+          "right": 822.0625,
+          "y": 229,
+          "bottom": 355,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "↖︎ Weddle\n↑ Flip\nIndy ↗︎\n← 360\nJump\n360 →\n↓ Backflip"
+        },
+        "results": {
+          "x": 21.9375,
+          "right": 241.375,
+          "y": 347.53125,
+          "bottom": 365,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "Front flip Weddle +550"
+        },
+        "pause": {
+          "x": 755.921875,
+          "right": 831.0625,
+          "y": 3,
+          "bottom": 47,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "Pause"
+        },
+        "look": {
+          "x": 733.75,
+          "right": 831.0625,
+          "y": 47,
+          "bottom": 91,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "Take control"
+        },
+        "swipe": {
+          "x": 610.0625,
+          "right": 822.0625,
+          "y": 229,
+          "bottom": 355,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "↖︎ Weddle\n↑ Flip\nIndy ↗︎\n← 360\nJump\n360 →\n↓ Backflip"
+        },
+        "goal": {
+          "x": 21.9375,
+          "right": 241.375,
+          "y": 40.21875,
+          "bottom": 56.46875,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "4 / 66 · ← 24 m"
+        },
+        "feedback": {
+          "x": 21.9375,
+          "right": 241.375,
+          "y": 347.53125,
+          "bottom": 365,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "Front flip Weddle +550"
+        },
+        "air": {
+          "x": 0,
+          "right": 0,
+          "y": 0,
+          "bottom": 0,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "Reach   /   0.0 m"
+        },
+        "dial": {
+          "x": 21.9375,
+          "right": 75.859375,
+          "y": 12,
+          "bottom": 37.21875,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "91 MPH"
+        },
+        "pace": {
+          "x": 21.9375,
+          "right": 241.375,
+          "y": 59.46875,
+          "bottom": 92.015625,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "0:04.29\nExpert · 1 boost"
+        }
+      }
+    },
+    {
+      "label": "portrait",
+      "width": 390,
+      "height": 844,
+      "details": {
+        "telemetry": {
+          "x": 16,
+          "right": 172,
+          "y": 25.3125,
+          "bottom": 125.625,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "2 MPH\n0 / 42 · ↑ 25 m\n0:00.08\nSetting a time\nRival alongside"
+        },
+        "actions": {
+          "x": 299.390625,
+          "right": 383,
+          "y": 16.3125,
+          "bottom": 104.3125,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "Pause\nLook back"
+        },
+        "moves": {
+          "x": 186.8125,
+          "right": 374,
+          "y": 650,
+          "bottom": 809,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "↖︎ Weddle\n↑ Flip\nIndy ↗︎\n← 360\nJump\n360 →\n↓ Backflip"
+        },
+        "results": {
+          "x": 16,
+          "right": 172,
+          "y": 801.25,
+          "bottom": 801.25,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": ""
+        },
+        "pause": {
+          "x": 307.859375,
+          "right": 383,
+          "y": 16.3125,
+          "bottom": 60.3125,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "Pause"
+        },
+        "look": {
+          "x": 299.390625,
+          "right": 383,
+          "y": 60.3125,
+          "bottom": 104.3125,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "Look back"
+        },
+        "swipe": {
+          "x": 186.8125,
+          "right": 374,
+          "y": 650,
+          "bottom": 809,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "↖︎ Weddle\n↑ Flip\nIndy ↗︎\n← 360\nJump\n360 →\n↓ Backflip"
+        },
+        "goal": {
+          "x": 16,
+          "right": 172,
+          "y": 55.53125,
+          "bottom": 71.78125,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "0 / 42 · ↑ 25 m"
+        },
+        "feedback": {
+          "x": 0,
+          "right": 0,
+          "y": 0,
+          "bottom": 0,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "Your turn · Practice"
+        },
+        "air": {
+          "x": 0,
+          "right": 0,
+          "y": 0,
+          "bottom": 0,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "Reach   /   0.0 m"
+        },
+        "dial": {
+          "x": 16,
+          "right": 56.765625,
+          "y": 25.3125,
+          "bottom": 50.53125,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "2 MPH"
+        },
+        "pace": {
+          "x": 16,
+          "right": 172,
+          "y": 76.78125,
+          "bottom": 125.625,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "0:00.08\nSetting a time\nRival alongside"
+        }
+      }
+    },
+    {
+      "label": "desktop",
+      "width": 1280,
+      "height": 800,
+      "details": {
+        "telemetry": {
+          "x": 33.265625,
+          "right": 303.265625,
+          "y": 24,
+          "bottom": 82.640625,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "2 MPH\nTUCK\n0 m · Groomed"
+        },
+        "actions": {
+          "x": 1162.90625,
+          "right": 1255.734375,
+          "y": 15,
+          "bottom": 103,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "Pause\nLook back"
+        },
+        "moves": {
+          "x": 1021.734375,
+          "right": 1246.734375,
+          "y": 606,
+          "bottom": 765,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "↖︎ Weddle\n↑ Flip\nIndy ↗︎\n← 360\nJump\n360 →\n↓ Backflip"
+        },
+        "results": {
+          "x": 33.265625,
+          "right": 303.265625,
+          "y": 717.125,
+          "bottom": 768,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "SKY DECK\n0 m ↓\n0 PTS"
+        },
+        "pause": {
+          "x": 1175.046875,
+          "right": 1255.734375,
+          "y": 15,
+          "bottom": 59,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "Pause"
+        },
+        "look": {
+          "x": 1162.90625,
+          "right": 1255.734375,
+          "y": 59,
+          "bottom": 103,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "Look back"
+        },
+        "swipe": {
+          "x": 1021.734375,
+          "right": 1246.734375,
+          "y": 606,
+          "bottom": 765,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "↖︎ Weddle\n↑ Flip\nIndy ↗︎\n← 360\nJump\n360 →\n↓ Backflip"
+        },
+        "goal": {
+          "x": 33.265625,
+          "right": 303.265625,
+          "y": 63.765625,
+          "bottom": 82.640625,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "0 m · Groomed"
+        },
+        "feedback": {
+          "x": 0,
+          "right": 0,
+          "y": 0,
+          "bottom": 0,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "Your turn · Practice"
+        },
+        "air": {
+          "x": 0,
+          "right": 0,
+          "y": 0,
+          "bottom": 0,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "Reach   /   0.0 m"
+        },
+        "dial": {
+          "x": 33.265625,
+          "right": 83.28125,
+          "y": 24,
+          "bottom": 58.765625,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "2 MPH"
+        },
+        "pace": {
+          "x": 0,
+          "right": 0,
+          "y": 0,
+          "bottom": 0,
+          "box": "rgba(0, 0, 0, 0)",
+          "border": "0px",
+          "text": "0:00.18Setting a timeRival   alongside"
+        }
+      }
+    }
+  ],
+  "cameras": [
+    {
+      "course": "ridge",
+      "critical": 1529
+    },
+    {
+      "course": "kestrel",
+      "critical": 1227
+    },
+    {
+      "course": "basin",
+      "critical": 1234
+    },
+    {
+      "course": "park",
+      "critical": 1216
+    },
+    {
+      "course": "air",
+      "critical": 1453
+    }
+  ],
+  "tuck": true,
+  "trick": "↷ 360°"
+}

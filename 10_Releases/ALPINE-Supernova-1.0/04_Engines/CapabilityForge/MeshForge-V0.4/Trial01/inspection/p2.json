@@ -1,0 +1,45 @@
+{
+  "bytes": 12262388,
+  "sha256": "9faf29c494147c2876c5c96467e4b32ed6d379f8853a33f11d2c64ba6484a34e",
+  "triangles": 25512,
+  "vertices": 15909,
+  "primitives": 1,
+  "skins": 0,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ],
+  "materials": 1,
+  "maps": [
+    [
+      "image/jpeg",
+      2940146,
+      null
+    ],
+    [
+      "image/jpeg",
+      964688,
+      null
+    ],
+    [
+      "image/png",
+      8149141,
+      [
+        4096,
+        4096
+      ]
+    ]
+  ],
+  "attributes": [
+    "POSITION",
+    "NORMAL",
+    "TEXCOORD_0"
+  ],
+  "channels": [
+    [
+      "baseColorTexture",
+      "metallicRoughnessTexture",
+      "normalTexture"
+    ]
+  ]
+}

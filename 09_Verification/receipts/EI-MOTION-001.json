@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-20T19:49:01.101120+00:00",
+  "work_order_id": "EI-MOTION-001",
+  "operation": "EngineeringIntelligenceForge inventory-first policy and MotionForge backend qualification",
+  "method": "Read-only MCP schema and preset queries, Studio header inspection, isolated Blender fixtures, independent GLB playback and frozen hashes",
+  "input_references": [
+    "04_Engines/MotionForge/Inventory-001/sources.sha256",
+    "01_Protocols/capability-acquisition.md"
+  ],
+  "artifacts": [
+    "04_Engines/MotionForge/Inventory-001/README.md",
+    "04_Engines/MotionForge/Inventory-001/assets/Walk.html",
+    "04_Engines/MotionForge/Inventory-001/assets/Walk.glb",
+    "04_Engines/MotionForge/Inventory-001/assets/Retarget.blend",
+    "04_Engines/MotionForge/Inventory-001/assets/Control.blend",
+    "04_Engines/MotionForge/Inventory-001/proof/registry.log",
+    "04_Engines/MotionForge/Inventory-001/proof/frozen.json",
+    "04_Engines/MotionForge/Inventory-001/proof/tripo.json",
+    "04_Engines/MotionForge/Inventory-001/proof/cost.json",
+    "04_Engines/MotionForge/Inventory-001/proof/playback.json",
+    "04_Engines/CapabilityForge/EI/animation-inventory.json"
+  ],
+  "observed_results": [
+    "106 Tripo motion presets including 101 biped. No paid task. Costs indicative only.",
+    "Rigify control rig and weighted fixture confirmed",
+    "Both CC0 Standard libraries imported, 85 distinct names including T-pose",
+    "Rokoko 1.4.4 mapped 52 bones between related mannequins. Two skinned meshes sampled.",
+    "2532 archive and 8 runtime hashes matched"
+  ],
+  "errors": [
+    "Offline add-on warns of missing LZ4 and boto3",
+    "Initial NLA track clear, action slot and path alias tests failed",
+    "Minimum exported mesh height -0.01336 m",
+    "Historical MF-ALP-012 publication status prevented recovery"
+  ],
+  "corrective_actions": [
+    "Used supported offline retarget operators only",
+    "Removed tracks individually, assigned NLA slots, resolved test base path",
+    "Deferred contact quality to production testing",
+    "Read the single old event as observed during recovery. Kept journal and new-write validation intact."
+  ],
+  "next_authorized_action": "Reuse scoped evidence. Review new rigs and paid tasks separately. Keep ALPINE frozen.",
+  "environment": "macOS Apple Silicon 8 GiB, Blender 4.5.18 LTS, Three r187, Chrome 159",
+  "status": "passed",
+  "work_order_revision": "1.0.0",
+  "checks": [
+    "Local operation checks only",
+    "No paid Tripo outputs or artistic acceptance inferred",
+    "Offline evidence pin and regression tests"
+  ]
+}

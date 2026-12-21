@@ -1,0 +1,303 @@
+{
+  "mode": "live",
+  "pad": {
+    "x": 610.0625,
+    "y": 229,
+    "width": 212,
+    "height": 126
+  },
+  "errors": [],
+  "corners": [
+    {
+      "x": 0.98,
+      "y": 0.97,
+      "tx": 0.5,
+      "ty": 0.12,
+      "code": 2,
+      "latencies": [
+        [
+          13.300000011920929,
+          16.600000023841858
+        ]
+      ]
+    },
+    {
+      "x": 0.02,
+      "y": 0.97,
+      "tx": 0.5,
+      "ty": 0.91,
+      "code": 3,
+      "latencies": [
+        [
+          12.5,
+          15.599999964237213
+        ]
+      ]
+    },
+    {
+      "x": 0.98,
+      "y": 0.03,
+      "tx": 0.14,
+      "ty": 0.5,
+      "code": 4,
+      "latencies": [
+        [
+          12.300000011920929,
+          14.899999976158142
+        ]
+      ]
+    },
+    {
+      "x": 0.5,
+      "y": 0.5,
+      "tx": 0.87,
+      "ty": 0.5,
+      "code": 5,
+      "latencies": [
+        [
+          13,
+          15.800000011920929
+        ]
+      ]
+    },
+    {
+      "x": 0.5,
+      "y": 0.09,
+      "tx": 0.13,
+      "ty": 0.09,
+      "code": 6,
+      "latencies": [
+        [
+          12.899999976158142,
+          16.19999998807907
+        ]
+      ]
+    },
+    {
+      "x": 0.07,
+      "y": 0.5,
+      "tx": 0.83,
+      "ty": 0.1,
+      "code": 7,
+      "latencies": [
+        [
+          13.300000011920929,
+          16.5
+        ]
+      ]
+    },
+    {
+      "x": 0.9,
+      "y": 0.5,
+      "tx": 0.5,
+      "ty": 0.5,
+      "code": 2,
+      "latencies": [
+        [
+          13.900000035762787,
+          17.100000023841858
+        ]
+      ]
+    }
+  ],
+  "first": {
+    "s": 0.6797406765158942,
+    "q": 39,
+    "style": 0,
+    "phase": "Takeoff",
+    "roll": 0,
+    "hold": 0,
+    "angle": 0,
+    "spin": 0,
+    "logic": [
+      [
+        12.5,
+        17.19999998807907
+      ]
+    ],
+    "height": 0.07525000000000001,
+    "render": 0.07525000000000001,
+    "events": [
+      {
+        "name": "JumpPreparation",
+        "id": "1797824503790-3",
+        "tick": 38,
+        "lip": -1
+      },
+      {
+        "name": "JumpStarted",
+        "id": "1797824503790-4",
+        "tick": 38,
+        "lip": -1,
+        "pop": false,
+        "flip": 0,
+        "turns": 0
+      }
+    ]
+  },
+  "chain": {
+    "s": 2.490374728494939,
+    "q": 81,
+    "style": 0,
+    "phase": "Backflip + Weddle",
+    "roll": 3,
+    "hold": 6,
+    "angle": -4.071504079052372,
+    "spin": 0,
+    "logic": [
+      [
+        15.599999964237213,
+        20.399999976158142
+      ]
+    ],
+    "height": 0.9625000000000009,
+    "render": 0.9625000000000009,
+    "events": [
+      {
+        "name": "JumpPreparation",
+        "id": "1797824503790-3",
+        "tick": 38,
+        "lip": -1
+      },
+      {
+        "name": "JumpStarted",
+        "id": "1797824503790-4",
+        "tick": 38,
+        "lip": -1,
+        "pop": false,
+        "flip": 0,
+        "turns": 0
+      },
+      {
+        "name": "TrickStarted",
+        "id": "1797824503790-5",
+        "tick": 46,
+        "code": 3,
+        "label": "Backflip"
+      },
+      {
+        "name": "TrickStarted",
+        "id": "1797824503790-6",
+        "tick": 76,
+        "code": 6,
+        "label": "Weddle"
+      }
+    ]
+  },
+  "landed": {
+    "s": 5.085305838837592,
+    "q": 141,
+    "style": 1010,
+    "phase": "Absorb",
+    "roll": 0,
+    "hold": 0,
+    "angle": 0,
+    "spin": 0,
+    "logic": [
+      [
+        13.399999976158142,
+        16.30000001192093
+      ]
+    ],
+    "height": 0,
+    "render": 0,
+    "events": [
+      {
+        "name": "JumpPreparation",
+        "id": "1797824503790-3",
+        "tick": 38,
+        "lip": -1
+      },
+      {
+        "name": "JumpStarted",
+        "id": "1797824503790-4",
+        "tick": 38,
+        "lip": -1,
+        "pop": false,
+        "flip": 0,
+        "turns": 0
+      },
+      {
+        "name": "TrickStarted",
+        "id": "1797824503790-5",
+        "tick": 46,
+        "code": 3,
+        "label": "Backflip"
+      },
+      {
+        "name": "TrickStarted",
+        "id": "1797824503790-6",
+        "tick": 76,
+        "code": 6,
+        "label": "Weddle"
+      },
+      {
+        "name": "TrickCompleted",
+        "id": "1797824503790-7",
+        "tick": 83,
+        "code": 6,
+        "label": "Weddle",
+        "points": 100
+      },
+      {
+        "name": "TrickStarted",
+        "id": "1797824503790-8",
+        "tick": 96,
+        "code": 7,
+        "label": "Indy"
+      },
+      {
+        "name": "TrickCompleted",
+        "id": "1797824503790-9",
+        "tick": 105,
+        "code": 3,
+        "label": "Backflip",
+        "points": 450
+      },
+      {
+        "name": "TrickStarted",
+        "id": "1797824503790-10",
+        "tick": 106,
+        "code": 5,
+        "label": "↷ 360°"
+      },
+      {
+        "name": "TrickCompleted",
+        "id": "1797824503790-11",
+        "tick": 107,
+        "code": 7,
+        "label": "Indy",
+        "points": 100
+      },
+      {
+        "name": "TrickCompleted",
+        "id": "1797824503790-12",
+        "tick": 137,
+        "code": 5,
+        "label": "↷ 360°",
+        "points": 360
+      },
+      {
+        "name": "LandingCompleted",
+        "id": "1797824503790-13",
+        "tick": 140,
+        "lip": -1,
+        "pop": false,
+        "flip": -1,
+        "turns": 1,
+        "grab": true,
+        "grabName": "Indy",
+        "moves": "6375",
+        "peak": 0.9817500000000012,
+        "seconds": 0.8583333333333333,
+        "points": 1010,
+        "chain": 0
+      }
+    ]
+  },
+  "steering": {
+    "requested": 0.3103448275862069,
+    "tucked": true,
+    "flipAngle": 0.020478529890066797
+  }
+}

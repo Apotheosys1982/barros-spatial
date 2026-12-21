@@ -1,0 +1,1 @@
+Simulated garment construction review. The existing right upper arm narrows across the turquoise stripe. A fabric tube needs a continuous underarm and broad, smooth deltoid. Preserve the cloth folds through the elbow while rounding its outer contour. Reject the old forearm bulge. A loose sleeve should taper toward the cuff.

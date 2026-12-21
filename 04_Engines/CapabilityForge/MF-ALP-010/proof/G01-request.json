@@ -1,0 +1,9 @@
+{
+  "family": "hd",
+  "model_version": "v3.5-20261108",
+  "texture": true,
+  "pbr": true,
+  "geometry_quality": "detailed",
+  "texture_quality": "detailed",
+  "delight": true
+}

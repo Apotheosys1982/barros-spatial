@@ -1,0 +1,79 @@
+{
+  "app": "940e56f84190963c52d0a806f836b7934998eff60fb19b5cc4f173bf95c2d56a",
+  "width": 1280,
+  "height": 720,
+  "duration": 60,
+  "start": "2026-12-20T14:12:55.954Z",
+  "version": "159.0.8154.108",
+  "cpu": "Apple A18 Pro",
+  "memoryBytes": 8589934592,
+  "os": "26.5.2",
+  "scenario": "Headless offline Chrome, direct file, automated reversal, no input after start. rAF intervals and JS step-to-submit only.",
+  "samples": [
+    {
+      "at": 2808.899999976158,
+      "ticks": 242,
+      "geometry": 26,
+      "textures": 27,
+      "active": true,
+      "heap": 188000000,
+      "frames": 122,
+      "swap": "total = 3072.00M  used = 1835.88M  free = 1236.12M  (encrypted)",
+      "pressure": "System-wide memory free percentage: 58%"
+    },
+    {
+      "at": 32831.69999998808,
+      "ticks": 3846,
+      "geometry": 26,
+      "textures": 27,
+      "active": true,
+      "heap": 188000000,
+      "frames": 1924,
+      "swap": "total = 3072.00M  used = 1835.88M  free = 1236.12M  (encrypted)",
+      "pressure": "System-wide memory free percentage: 58%"
+    },
+    {
+      "at": 62832.19999998808,
+      "ticks": 7445,
+      "geometry": 26,
+      "textures": 27,
+      "active": true,
+      "heap": 188000000,
+      "frames": 3724,
+      "swap": "total = 3072.00M  used = 1835.88M  free = 1236.12M  (encrypted)",
+      "pressure": "System-wide memory free percentage: 58%"
+    }
+  ],
+  "errors": [],
+  "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+  "metrics": {
+    "count": 3603,
+    "seconds": 60.04769999999706,
+    "fps": 60.00229817295544,
+    "interval": {
+      "mean": 16.666028309741066,
+      "p50": 16.69999999999709,
+      "p95": 16.700000000004366,
+      "p99": 16.80000000000291,
+      "max": 16.80000000000291,
+      "over50": 0
+    },
+    "logic": {
+      "mean": 0.1017207878846246,
+      "p50": 0.10000002384185791,
+      "p95": 0.20000004768371582,
+      "p99": 0.2999999523162842,
+      "max": 0.5,
+      "over50": 0
+    },
+    "updateAndSubmit": {
+      "mean": 3.619289480627427,
+      "p50": 3.800000011920929,
+      "p95": 4.399999976158142,
+      "p99": 4.699999988079071,
+      "max": 7.699999988079071,
+      "over50": 0
+    }
+  },
+  "end": "2026-12-20T14:13:58.968Z"
+}

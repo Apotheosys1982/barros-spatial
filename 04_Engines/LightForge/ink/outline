@@ -1,0 +1,17 @@
+#version 300 es
+precision highp float;
+uniform sampler2D pigment,geometry;
+uniform float weight;
+out vec4 color;
+void main(){
+ vec2 px=1./vec2(textureSize(geometry,0)),uv=gl_FragCoord.xy*px;
+ vec4 f=texture(geometry,uv);
+ float edge=0.,r=weight*mix(1.85,.72,smoothstep(.13,.81,f.a))*clamp(.0014/px.y,.82,2.);
+ for(int i=0;i<COUNT;i++){
+ float a=6.2831853*float(i)/float(COUNT);
+ vec4 v=texture(geometry,uv+vec2(cos(a),sin(a))*px*r);
+ float jump=abs(v.a-f.a);
+ edge=max(edge,max(smoothstep(.009,.036,jump),.78*smoothstep(.24,.62,length(v.rgb-f.rgb))));
+ }
+ color=vec4(mix(texture(pigment,uv).rgb,vec3(.021,.033,.094),edge*min(1.,weight*1.5)),1);
+}

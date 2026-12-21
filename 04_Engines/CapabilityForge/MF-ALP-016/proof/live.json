@@ -1,0 +1,236 @@
+{
+  "app": false,
+  "errors": [],
+  "menus": [],
+  "runs": [
+    {
+      "label": "visible",
+      "bars": [
+        [
+          7.796875,
+          105.796875,
+          false
+        ],
+        [
+          325.203125,
+          382.203125,
+          false
+        ]
+      ],
+      "time": 16,
+      "rate": "1",
+      "cam": "director",
+      "paused": false
+    },
+    {
+      "label": "up playing",
+      "bars": [
+        [
+          -98.73759460449219,
+          -0.7375946044921875,
+          true
+        ],
+        [
+          393.355224609375,
+          450.355224609375,
+          true
+        ]
+      ],
+      "time": 52,
+      "rate": "1",
+      "cam": "director",
+      "paused": false
+    },
+    {
+      "label": "down playing",
+      "bars": [
+        [
+          0.5149369239807129,
+          98.51493692398071,
+          false
+        ],
+        [
+          329.86151123046875,
+          386.86151123046875,
+          false
+        ]
+      ],
+      "time": 88,
+      "rate": "1",
+      "cam": "director",
+      "paused": false
+    },
+    {
+      "label": "scrub",
+      "bars": [
+        [
+          7.796875,
+          105.796875,
+          false
+        ],
+        [
+          325.203125,
+          382.203125,
+          false
+        ]
+      ],
+      "time": 4978,
+      "rate": ".35",
+      "cam": "aerial",
+      "paused": true
+    },
+    {
+      "label": "horizontal, short, cancel",
+      "bars": [
+        [
+          7.796875,
+          105.796875,
+          false
+        ],
+        [
+          325.203125,
+          382.203125,
+          false
+        ]
+      ],
+      "time": 4978,
+      "rate": ".35",
+      "cam": "aerial",
+      "paused": true
+    },
+    {
+      "label": "up paused",
+      "bars": [
+        [
+          -98.7364730834961,
+          -0.7364730834960938,
+          true
+        ],
+        [
+          393.3545227050781,
+          450.3545227050781,
+          true
+        ]
+      ],
+      "time": 4978,
+      "rate": ".35",
+      "cam": "aerial",
+      "paused": true
+    },
+    {
+      "label": "portrait still hidden",
+      "bars": [
+        [
+          -86.00499725341797,
+          -8.004997253417969,
+          true
+        ],
+        [
+          852.0050048828125,
+          921.0050048828125,
+          true
+        ]
+      ],
+      "time": 4978,
+      "rate": ".35",
+      "cam": "aerial",
+      "paused": true
+    },
+    {
+      "label": "portrait restore",
+      "bars": [
+        [
+          1.9074039459228516,
+          79.90740394592285,
+          false
+        ],
+        [
+          771.783203125,
+          840.783203125,
+          false
+        ]
+      ],
+      "time": 4978,
+      "rate": ".35",
+      "cam": "aerial",
+      "paused": true
+    },
+    {
+      "label": "portrait up reduced motion",
+      "bars": [
+        [
+          -86.00499725341797,
+          -8.004997253417969,
+          true
+        ],
+        [
+          852.0050048828125,
+          921.0050048828125,
+          true
+        ]
+      ],
+      "time": 4978,
+      "rate": ".35",
+      "cam": "aerial",
+      "paused": true
+    },
+    {
+      "label": "reopen visible",
+      "bars": [
+        [
+          16.875,
+          94.875,
+          false
+        ],
+        [
+          758.125,
+          827.125,
+          false
+        ]
+      ],
+      "time": 4,
+      "rate": "1",
+      "cam": "director",
+      "paused": false
+    },
+    {
+      "label": "desktop up",
+      "bars": [
+        [
+          -65,
+          -8,
+          true
+        ],
+        [
+          808,
+          865,
+          true
+        ]
+      ],
+      "time": 10,
+      "rate": "1",
+      "cam": "director",
+      "paused": false
+    },
+    {
+      "label": "keyboard restore",
+      "bars": [
+        [
+          16,
+          73,
+          false
+        ],
+        [
+          727,
+          784,
+          false
+        ]
+      ],
+      "time": 10,
+      "rate": "1",
+      "cam": "director",
+      "paused": false
+    }
+  ],
+  "tuck": true
+}

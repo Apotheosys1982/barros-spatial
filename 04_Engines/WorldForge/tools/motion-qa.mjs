@@ -7,7 +7,7 @@ import {chromium} from 'playwright-core';
 
 const output=resolve(process.argv[2]??'../../09_Verification/motionforge/latest');
 const artifact=resolve(process.env.WORLDSHELL_HTML??'dist/index.html');
-const url=pathToFileURL(artifact).href;
+const url=pathToFileURL(artifact).href+'?quickplay=1';
 const viewport={width:1440,height:900};
 const receipt={started:new Date().toISOString(),status:'running',viewport,offline:true,checks:[],errors:[],
   consoleErrors:[],captureWarnings:[],externalRequests:[],screenshots:[]};
@@ -54,9 +54,12 @@ try {
     await page.mouse.up();
     await settle(150);
   }
+  const surveyScene=JSON.parse(await readFile(new URL('../fixtures/survey-scene.json',import.meta.url)));
+  const restoreSurvey=()=>page.evaluate(config=>worldShell.configure(config),surveyScene);
   await page.goto(url);
   await page.waitForFunction(()=>window.worldShell?.motion||!document.getElementById('error').hidden);
   if(await page.locator('#error').isVisible()) throw new Error(await page.locator('#error-message').innerText());
+  await restoreSurvey();
   const render=await page.evaluate(()=>({info:worldShell.capability,frame:worldShell.framebuffer().samples,
     network:navigator.onLine,title:document.title}));
   assert.match(render.title,/Frontier Ground/);
@@ -262,7 +265,7 @@ try {
   check('Free flight ascends, descends and returns without moving the physical player',
     {initialFlight:flightStart.camera,ascending:ascending.camera,descending:descending.camera,body:flightReturn.player.position});
 
-  await page.evaluate(()=>worldShell.restore());
+  await restoreSurvey();
   await page.click('#explore');
   await page.keyboard.press('r');
   await settle();

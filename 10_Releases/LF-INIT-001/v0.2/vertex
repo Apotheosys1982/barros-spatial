@@ -1,0 +1,16 @@
+#version 300 es
+layout(location=0)in vec3 pos;
+layout(location=1)in vec3 normal;
+layout(location=2)in float material;
+uniform vec4 rot;
+uniform vec2 res;
+uniform vec3 eye;
+uniform float flip;
+out vec3 p,n;
+out float m;
+void main(){
+ p=pos;n=normal;m=material;
+ vec3 q=p-eye;q.y-=flip*(2.*p.y+.22);
+ float d=dot(q.xz,vec2(rot.x,-rot.y)),z=d*rot.w+q.y*rot.z;
+ gl_Position=vec4(1.54*vec2(dot(q.xz,rot.yx)*res.y/res.x,q.y*rot.w-d*rot.z),z*1.001-.08,z);
+}

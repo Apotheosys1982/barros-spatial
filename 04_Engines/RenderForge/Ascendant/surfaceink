@@ -1,0 +1,15 @@
+#!/usr/bin/env python3
+"""Compile the operator's shortcut into a JSON-compatible YAML 1.2 production specification."""
+from pathlib import Path
+import json,sys,hashlib
+root=Path(__file__).resolve().parent
+d=root/'surface'
+macro=(d/'macro.txt').read_text().strip()
+if len(sys.argv)!=2 or sys.argv[1] not in ['@@SurfaceInk;Activate',macro]:raise SystemExit("Use ./surfaceink '@@SurfaceInk;Activate'")
+def sha(p): return hashlib.sha256(p.read_bytes()).hexdigest()
+zones={}
+for n in ('exterior','interior','alpine'):
+ doc=json.loads((root/(n+'.json')).read_text())
+ zones[n]={'selection':doc['selected'],'reference':sha(d/n/'refined.png'),'gateDigest':sha(root/(n+'.lock.json')),'files':{'exterior':['crown.js','gallery8.js','pavilion.js','summit.js'],'interior':['interior.js','envelope.js','library.js','salon.js'],'alpine':['alpine.js','sky.glsl','mist.glsl']}[n]}
+spec=dict(name='BARROSSurfaceInk',version='1.0',parent='BARROSOriginalInk',activation='@@SurfaceInk;Activate',shortcut='SurfaceInk',authority='surface/authority.md',guidance={'surface':80,'graphic':20,'shaderParameter':False},directives=macro.split(';')[2:-1],zones=zones,artwork={p.name:sha(p) for p in sorted((d/'maps').glob('*.png'))},scaleAndOptics=['tileMetres','roughness','metalness','reliefStrength'],materials=json.loads((d/'maps/recipes.json').read_text()),channels=['sRGB base','linear normal','linear packed AO roughness metal height','selective emission','view-dependent glazing'],scope='operator-authorized spatial projects only')
+print(json.dumps(spec,indent=2,ensure_ascii=False))

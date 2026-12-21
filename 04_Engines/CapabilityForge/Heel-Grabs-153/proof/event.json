@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-21T04:37:16.891725+00:00",
+  "work_order_id": "ALPINE-HEEL-153",
+  "operation": "ALPINE 1.5.3 automatic spins, heel grabs and segmented ponytail",
+  "method": "Simulate repeated commands and replay seeks, then use Chromium touch events on desktop resources and Netlify",
+  "input_references": [
+    "00_MissionControl/Approvals/ALPINE-Netlify-standing.md",
+    "04_Engines/CapabilityForge/Heel-Grabs-153/brief.md"
+  ],
+  "artifacts": [
+    "09_Verification/receipts/ALPINE-HEEL-153.json",
+    "04_Engines/CapabilityForge/Heel-Grabs-153/brief.md",
+    "04_Engines/CapabilityForge/Heel-Grabs-153/README.md",
+    "04_Engines/CapabilityForge/Heel-Grabs-153/web/index.html",
+    "04_Engines/CapabilityForge/Heel-Grabs-153/web/alpine-52f46a1e2ed7.js",
+    "04_Engines/CapabilityForge/Heel-Grabs-153/proof/deploy.json",
+    "04_Engines/CapabilityForge/Heel-Grabs-153/proof/regression.json",
+    "04_Engines/CapabilityForge/Heel-Grabs-153/proof/live-touch.json",
+    "04_Engines/CapabilityForge/Heel-Grabs-153/proof/app-touch.json",
+    "04_Engines/CapabilityForge/Heel-Grabs-153/proof/pad-trials.json",
+    "04_Engines/CapabilityForge/Heel-Grabs-153/proof/overlap.json",
+    "04_Engines/CapabilityForge/Heel-Grabs-153/proof/live-chain.jpg",
+    "04_Engines/CapabilityForge/Heel-Grabs-153/proof/inspection.jpg",
+    "04_Engines/CapabilityForge/Heel-Grabs-153/proof/credits.json",
+    "04_Engines/CapabilityForge/Heel-Grabs-153/proof/heel-trials.json",
+    "04_Engines/CapabilityForge/Heel-Grabs-153/proof/groom.json",
+    "04_Engines/CapabilityForge/Heel-Grabs-153/proof/hair-replay.json",
+    "04_Engines/CapabilityForge/Heel-Grabs-153/proof/chase.jpg",
+    "04_Engines/CapabilityForge/Heel-Grabs-153/proof/ALPINE-153.mp4"
+  ],
+  "observed_results": [
+    "380 ramp approaches, four Tripo reconstructions, 109 hair strands and six reverse seeks.",
+    "16 combined trajectories matched isolated angles. 103 older replay frames matched.",
+    "14 first-step contacts, 28 air presses, 1710 approaches and 1854 replay seeks",
+    "Six expert films and four archive imports. Steering, tuck, taps and holds passed on live site.",
+    "Published 6b28ac943099161de144eea6"
+  ],
+  "errors": [
+    "Assistance skipped pad takeoffs. Single-view deck estimates required correction. Earlier browser tests timed out during a short hop and during reload."
+  ],
+  "corrective_actions": [
+    "Schedule assisted moves on existing axes. Fit the deck plane before rigging. Separate jitter testing from timed touch bursts. Run reload tests serially."
+  ],
+  "next_authorized_action": "Collect physical-device feedback.",
+  "execution_environment": "Apple Silicon, Chrome 844 × 390 touch emulation on Netlify and offline",
+  "verification_status": "passed"
+}

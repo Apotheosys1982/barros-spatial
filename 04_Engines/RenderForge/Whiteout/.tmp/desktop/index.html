@@ -1,0 +1,90 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"><title>WHITEOUT — BARROS Spatial</title>
+<style>
+*{box-sizing:border-box;user-select:none;-webkit-user-select:none;touch-action:none}
+body{margin:0;background:#071328;color:#f3fbff;overflow:hidden;font:15px/1.45 -apple-system,BlinkMacSystemFont,Arial,sans-serif}
+canvas,#frame,#menu,#game,#cold,#hit{position:fixed;inset:0;width:100%;height:100%}
+[hidden]{display:none!important}
+#frame{background:radial-gradient(ellipse,transparent 49%,#02132a69);pointer-events:none}
+#menu{background:linear-gradient(90deg,#021021ef 0%,#061528c4 26%,#071c320f 66%),linear-gradient(0deg,#030e1e8c,transparent 34%);display:flex;align-items:center;padding:6vw}
+header,#foot{position:absolute;left:6vw;right:5vw;display:flex;align-items:center;justify-content:space-between;gap:10px}
+header{top:6vh}#foot{bottom:5vh;color:#cee2ef}
+small,header,#foot,.mono,#game,button,select{font:600 12px/1.45 'SFMono-Regular',Menlo,monospace;letter-spacing:.105em;text-transform:uppercase}
+.logo{display:flex;align-items:center;gap:15px;letter-spacing:.23em}
+svg{width:44px;fill:none;stroke:currentColor;stroke-width:4}
+#intro{max-width:620px}
+small{color:#73eaff;display:flex;align-items:center;gap:12px}
+small:before{content:"";display:block;width:34px;height:2px;background:#71e6f9}
+h1{font:1000 clamp(54px,8.55vw,155px)/1 'Helvetica Neue',Arial,sans-serif;letter-spacing:-.073em;margin:14px 0 17px;transform:skew(-8deg) scaleX(.92);transform-origin:left}
+p{color:#deebf6;font-size:clamp(15px,1.3vw,20px);max-width:400px;margin:0 0 28px;line-height:1.55;text-wrap:pretty}
+button,select{appearance:none;border:1px solid #bed9eb60;color:white;background:#071526a8;padding:0 19px;height:46px;cursor:pointer;border-radius:3px}
+button:hover,select:hover{background:#183456}
+#play{background:#89eef9;color:#02182e;border:0;padding:0 26px;font-size:14px}
+#play:hover{background:white}#play:disabled{opacity:.6}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:10px 0}
+#more{margin-top:21px}#more button,#more select{height:31px;font-size:10px;padding:0 11px}
+#help{max-width:450px;margin-top:14px;font-size:14px;line-height:1.6}
+#game{pointer-events:none;text-shadow:0 2px 6px #00122f}
+#task,#suit,#tool,#stop,#time{position:absolute;left:3vw}
+#task{top:4vh;border-left:3px solid #74ecff;padding:8px 17px;background:linear-gradient(90deg,#041324ca,#06162922);max-width:69vw}
+#task b{font:700 clamp(15px,1.45vw,24px)/1.4 Arial;display:block;letter-spacing:.01em;text-transform:none}
+#step,#tool span,#marker{color:#90f8ff}
+#stop,#time,#tool{left:auto;right:3vw}
+#stop{top:4vh;padding:0 14px;pointer-events:auto;height:38px}
+#time{top:calc(4vh + 10px);right:calc(3vw + 66px)}
+#tool,#suit{bottom:5vh;font-size:13px;padding:10px;background:#03142a9e}
+#suit i,#tool i{display:block;width:150px;height:6px;margin-top:6px;background:repeating-linear-gradient(to right,#79f7ff 0 13px,transparent 13px 15px);transform-origin:left}
+#tool i{background:#ffae61}#tool{text-align:right}
+#target,#marker,#notice,#prompt,#aim{position:absolute;transform:translate(-50%,-50%);left:50%;text-align:center}
+#aim,#target{top:50%;width:22px;height:22px;border:1px solid #f9ffffcc;border-radius:50%;box-shadow:0 0 3px #071632}
+#aim:after{content:'';width:4px;height:4px;background:#fff;display:block;border-radius:100%;margin:8px}
+#target{width:34px;height:34px;border:2px dashed #7dfaff}
+#marker{font-size:11px;white-space:nowrap;text-shadow:0 1px 4px #071831,0 0 5px black}
+#marker strong{display:block;font-size:21px}
+#notice{top:24%;letter-spacing:.05em;background:#08182cce}
+#notice:not(:empty),#prompt:not(:empty){padding:9px 14px}
+#prompt{top:72%;background:#071727cf;color:white}
+#hit,#cold{opacity:0;box-shadow:inset 0 0 110px #ff3e24;pointer-events:none}
+#cold{box-shadow:inset 0 0 120px #93dbff}
+#touch{display:none}
+@media(pointer:coarse){
+#touch{display:block}#touch button,#pad{position:absolute;pointer-events:auto;border-radius:100%;width:60px;height:60px;background:#04162f80;border:1px solid #d5f8ffad}
+#touch button{padding:0;font-size:10px}
+#pad{left:6vw;bottom:20%;width:104px;height:104px}
+#nub{width:40px;height:40px;background:#d1f7ff77;border-radius:100%;margin:31px}
+#fire{right:6vw;bottom:23%}#jump{right:calc(6vw + 69px);bottom:17%}#use{right:calc(6vw + 69px);bottom:calc(17% + 69px)}
+#time,.desktop{display:none}
+}
+@media(max-width:700px),(max-height:540px){
+header,#foot,#game,small{font-size:10px}header{top:4vh}#foot{bottom:3vh}svg{width:32px}
+h1{font-size:min(16vw,72px);margin:7px 0}p{font-size:14px;max-width:310px;margin-bottom:13px}#more{margin-top:8px}
+button,select,#play{height:39px;font-size:11px;padding:0 12px}
+#task{padding:6px 9px}#suit,#tool{font-size:10px;bottom:3vh;padding:6px}
+#tool i,#suit i{width:99px}#notice,#prompt{width:max-content;max-width:65%}
+#notice{top:29%}#prompt{top:64%}
+#help{font-size:11px}#time{display:none}
+}
+@media(max-height:540px){#menu{padding:3vw 6vw}#intro{margin-top:22px}#foot{display:none}h1{font-size:48px}#help{position:absolute;right:5%;width:32%;top:25%;background:#04162fd9;padding:14px}}
+#focus{right:6vw;bottom:calc(23% + 69px)}
+#focus.active{background:#268a9c}
+#aim.focus{border:0;box-shadow:none}#aim.focus:after{background:#ff2e31;margin:9px;box-shadow:0 0 6px #750703}
+#aim.hit:before{position:absolute;content:'×';font:26px/20px Arial;top:0;left:3px;color:white}
+#aim.hit:after{opacity:0}
+#target{border-width:1px}
+#tool{min-width:155px}
+@media(max-width:660px){#tool{min-width:110px}}
+</style></head><body>
+<div id="frame"></div><div id="game" hidden>
+<div id="cold"></div><div id="hit"></div>
+<div id="task"><span id="step"></span><b id="objective"></b><span id="hint"></span></div>
+<div id="time"></div><button id="stop" aria-label="Pause">Ⅱ</button>
+<div id="marker"></div><div id="aim"></div><div id="target"></div><div id="notice"></div><div id="prompt"></div>
+<div id="suit">Suit <span id="hp"></span><i id="health"></i></div>
+<div id="tool">Ion 07 / <span id="charge"></span><i id="energy"></i></div>
+<div id="touch"><div id="pad"><div id="nub"></div></div><button id="jump">Jump</button><button id="fire">Fire</button><button id="focus">Aim</button><button id="use">Link</button></div></div>
+<section id="menu"><header><div class="logo"><svg viewBox="0 0 56 40"><path d="M3 36 22 5 40 36H3M19 36 36 8 53 36H44"/></svg>BARROS SPATIAL</div><span>07 &nbsp; / &nbsp; KESTREL</span></header>
+<div id="intro"><small id="tag">Alpine recovery unit</small><h1 id="title">WHITEOUT</h1>
+<p id="story">Kestrel Station has gone silent. Disable the rogue drones with your ion rifle and bring the mountain relay back online.</p>
+<div class="row"><button id="play" disabled>Loading…</button><select id="level" aria-label="Difficulty"><option value="0">Story ▾</option><option value="1" selected>Standard ▾</option><option value="2">Storm ▾</option></select><button id="reset" hidden>New run</button></div>
+<div id="more" class="row"><button id="controls">Controls</button><select id="quality" aria-label="Rendering"><option value="native">Native ▾</option><option value="balanced">Balanced ▾</option></select><button id="sound">Audio on</button></div>
+<div id="help" hidden>Move with WASD or arrows. Drag to look if the mouse is free. Hold Shift to sprint. Space jumps. Left click or F fires. Hold right click or Q to aim. Hit the red drones to reboot them. Use E beside a switch. Esc pauses. R retries the checkpoint. On touch, move with the pad, drag to look and use Link at a switch.</div>
+</div><div id="foot"><span>67° 12′ N &nbsp;  / &nbsp; 3,810 M</span><span class="desktop">Single player &nbsp; • &nbsp; WebGL 2</span></div></section>

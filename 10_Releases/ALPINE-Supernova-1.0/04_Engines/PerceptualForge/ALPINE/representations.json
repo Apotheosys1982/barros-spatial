@@ -1,0 +1,19 @@
+{
+ "schema": 2,
+ "id": "PERCEPTUALFORGE-ALPINE-002",
+ "active": "supernova-3d",
+ "engine": "RenderForge WebGL2 HDR backend adapted for lab",
+ "camera": {"axis": "travel", "verticalFOV":49, "trailMetres":[4.3,5.45], "translation":"local chase", "orbit":"only in inspection", "headingScale":0.32, "maximumHeadingRadians":0.173},
+ "authority":{"distance":"positive down the practice lane", "lateral":"positive right", "tickHz":120, "events":"run-sequence", "effectsMayCommitProgress":false},
+ "entries":[
+  {"id":"supernova-3d","type":"skinned 3D model","asset":"control/Supernova.glb","editable":"control/Supernova.blend","targets":"src/kinematics.js","status":"standalone study",
+   "view":"chase in ride, 360-degree orbit and deck inspection in studio",
+   "interaction":"continuous carve, crouch, braking, jump and landing",
+   "depth":"scene depth and shadow map","lighting":"dynamic directional, sky and fill",
+   "failures":["joint and garment clearance requires review","estimated dimensions","no simulated cloth","no mountain integration"],
+   "resources":"one skeleton, 24 bones, 78452 triangles and 15 groups. Dispose on teardown."},
+  {"id":"practice-plane","type":"local plane with state-driven shading","view":"restricted downhill test","interaction":"free and gate run","materials":["Groomed","Powder","Packed","Rippled"],"lighting":["cool","warm"],"resources":"maximum 210 trace sections, 170 spray particles","limitations":"planar, no terrain relief or authored snow maps"}
+ ],
+ "lifecycle":["prepare via view()","activate by user","update via state snapshot","suspend on blur or pause","restore checkpoint","dispose on pagehide unless cached"],
+ "productionComparisons":{"fixed":"3D rider","spatial":"pending","cameraRelative":"pending","perceptualHybrid":"pending","cinematicReference":"pending"}
+}

@@ -1,0 +1,12 @@
+{
+  "status": "failed",
+  "sha256": "e7754b59de2c08ee7da157c7ff75e0916a1102cfc6d4774797d24edc56183e76",
+  "chrome": "158.0.8127.108",
+  "offline": true,
+  "checks": [],
+  "errors": [
+    "AssertionError [ERR_ASSERTION]: [-4.099183011051238,0,2.5181369943090015]\n    at file:///Users/johnbarros/Documents/Codex/2026-12-06/exactly-we-don-t-need-to/BARROS-Spatial/04_Engines/WorldForge/tools/cabin-qa.mjs:69:10"
+  ],
+  "backend": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+  "finished": "2026-12-11T05:45:37.138Z"
+}

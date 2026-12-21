@@ -1,0 +1,1 @@
+{"player":{"id":"player","x":1,"z":2,"dir":4,"y":0,"pose":"idle","jump":0,"clock":0.05,"turn":-0.9233999999761585},"edited":{"id":"gate-1","asset":"sign","x":0,"z":0,"scale":1,"rotation":0,"radius":0,"label":"Hidden stair","to":"meadow2","arrive":[1,2]},"destination":"meadow2"}

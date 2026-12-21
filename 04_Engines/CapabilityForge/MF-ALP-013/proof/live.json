@@ -1,0 +1,37 @@
+{
+  "mode": "live",
+  "errors": [],
+  "checks": [
+    [
+      1280,
+      1280,
+      800,
+      514.484375
+    ],
+    [
+      844,
+      844,
+      488,
+      348.625
+    ],
+    [
+      390,
+      390,
+      844,
+      683.671875
+    ]
+  ],
+  "js": [
+    "8684a4fa-cb92-4913-bdac-db95fae55741"
+  ],
+  "run": {
+    "pace": "expert",
+    "flip": -1,
+    "held": "Weddle",
+    "athlete": "female",
+    "opponent": "male",
+    "course": "park"
+  },
+  "touchLanded": true,
+  "restored": true
+}

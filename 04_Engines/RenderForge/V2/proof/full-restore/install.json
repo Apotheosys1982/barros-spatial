@@ -1,0 +1,28 @@
+{
+  "cmd": [
+    "npm",
+    "ci",
+    "--offline",
+    "--no-audit",
+    "--ignore-scripts",
+    "--no-fund"
+  ],
+  "startUTC": "2026-12-18T07:44:34.847597+00:00",
+  "wallSeconds": 0.8526,
+  "exit": 0,
+  "stdout": "\nadded 8 packages in 789ms\n",
+  "stderr": "",
+  "files": [
+    {
+      "file": "package-lock.json",
+      "bytes": 16682,
+      "sha256": "23eca3e33fbb4b4495e9f6966191720e2f4cce3c1c8668bcf974112b89df4ce2"
+    },
+    {
+      "file": "scenes/solace.json",
+      "bytes": 10573,
+      "sha256": "807e9331edf81e8de47e4a0103deba7b1eabe86a93c8009f3d0f522057d47379"
+    }
+  ],
+  "MiB": 108.125
+}

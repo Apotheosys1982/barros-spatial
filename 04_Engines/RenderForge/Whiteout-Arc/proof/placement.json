@@ -1,0 +1,31 @@
+{
+  "height": 540,
+  "downwardPx": [
+    [
+      183,
+      4.05
+    ],
+    [
+      184,
+      14.44
+    ],
+    [
+      185,
+      27.7
+    ],
+    [
+      186,
+      40.38
+    ],
+    [
+      187,
+      48.98
+    ],
+    [
+      188,
+      41.83
+    ]
+  ],
+  "openWristPositionsIdentical": true,
+  "sameRotationAndScale": true
+}

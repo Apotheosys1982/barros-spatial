@@ -1,0 +1,24 @@
+[
+  {
+    "course": "kestrel",
+    "first": 29.5,
+    "firstScore": 10,
+    "replayMatches": 3603,
+    "slower": 42.025,
+    "faster": 23.825,
+    "gates": 10,
+    "span": 17.202627734089795,
+    "maxDegrees": 14.952136034240942
+  },
+  {
+    "course": "ridge",
+    "first": 33.95,
+    "firstScore": 15,
+    "replayMatches": 3966,
+    "slower": 53.05,
+    "faster": 26.95,
+    "gates": 15,
+    "span": 35,
+    "maxDegrees": 41.45786936745472
+  }
+]

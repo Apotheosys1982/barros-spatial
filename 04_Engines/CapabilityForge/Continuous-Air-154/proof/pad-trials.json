@@ -1,0 +1,49 @@
+{
+  "contacts": 14,
+  "airTaps": 28,
+  "ramps": 1710,
+  "carry": 1121,
+  "late": 5,
+  "seeks": 1854,
+  "finishes": 30,
+  "male": [
+    {
+      "lip": -1,
+      "moves": "624",
+      "seconds": 0.8583333333333333,
+      "points": 910
+    },
+    {
+      "lip": -1,
+      "moves": "6",
+      "seconds": 0.8583333333333333,
+      "points": 100
+    },
+    {
+      "lip": 9,
+      "moves": "6572637525",
+      "seconds": 5.45,
+      "points": 2830
+    }
+  ],
+  "female": [
+    {
+      "lip": -1,
+      "moves": "624",
+      "seconds": 0.8583333333333333,
+      "points": 910
+    },
+    {
+      "lip": -1,
+      "moves": "6",
+      "seconds": 0.8583333333333333,
+      "points": 100
+    },
+    {
+      "lip": 9,
+      "moves": "6572637525",
+      "seconds": 5.45,
+      "points": 2830
+    }
+  ]
+}

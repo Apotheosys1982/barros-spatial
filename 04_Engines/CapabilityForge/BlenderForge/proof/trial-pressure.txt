@@ -1,0 +1,6 @@
+The system has 8589934592 (524288 pages with a page size of 16384).
+System-wide memory free percentage: 53%
+vm.swapusage: total = 2048.00M  used = 599.06M  free = 1448.94M  (encrypted)
+The system has 8589934592 (524288 pages with a page size of 16384).
+System-wide memory free percentage: 53%
+vm.swapusage: total = 2048.00M  used = 599.06M  free = 1448.94M  (encrypted)

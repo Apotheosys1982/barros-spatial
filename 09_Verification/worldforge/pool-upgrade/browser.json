@@ -1,0 +1,102 @@
+{
+  "sha256": "3891bd1e2b9080740d97652f62f815b6f22ceba57846fbd04f302abb8ae974fb",
+  "checks": [
+    {
+      "name": "Larger pool renders with visible water activity driven by wildlife NPCs",
+      "detail": {
+        "entries": 3,
+        "strokes": 6,
+        "splashes": 4,
+        "droplets": 27,
+        "ripples": 10,
+        "swimmers": [
+          "squirrel-14",
+          "rabbit-13",
+          "bird-12"
+        ]
+      }
+    },
+    {
+      "name": "cat physically enters, swims with a wake and gets out",
+      "detail": {
+        "entries": 4,
+        "strokes": 20,
+        "splashes": 8,
+        "droplets": 7,
+        "ripples": 12,
+        "swimmers": [
+          "squirrel-14",
+          "rabbit-13",
+          "bird-12"
+        ]
+      }
+    },
+    {
+      "name": "rabbit physically enters, swims with a wake and gets out",
+      "detail": {
+        "entries": 5,
+        "strokes": 23,
+        "splashes": 9,
+        "droplets": 9,
+        "ripples": 12,
+        "swimmers": [
+          "ash",
+          "squirrel-14",
+          "rabbit-13",
+          "bird-12"
+        ]
+      }
+    },
+    {
+      "name": "squirrel physically enters, swims with a wake and gets out",
+      "detail": {
+        "entries": 5,
+        "strokes": 23,
+        "splashes": 9,
+        "droplets": 8,
+        "ripples": 12,
+        "swimmers": [
+          "ash",
+          "squirrel-14",
+          "rabbit-13",
+          "bird-12"
+        ]
+      }
+    },
+    {
+      "name": "bird physically enters, swims with a wake and gets out",
+      "detail": {
+        "entries": 5,
+        "strokes": 10,
+        "splashes": 7,
+        "droplets": 23,
+        "ripples": 12,
+        "swimmers": [
+          "squirrel-14",
+          "rabbit-13",
+          "bird-12"
+        ]
+      }
+    },
+    {
+      "name": "club-board approach, automatic dive, splash and recovery",
+      "detail": {
+        "id": "club-board",
+        "landed": true,
+        "splash": true,
+        "skipped": false
+      }
+    },
+    {
+      "name": "high-platform approach, automatic dive, splash and recovery",
+      "detail": {
+        "id": "high-platform",
+        "landed": true,
+        "splash": true,
+        "skipped": false
+      }
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

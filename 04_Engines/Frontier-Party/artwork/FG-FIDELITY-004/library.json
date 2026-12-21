@@ -1,0 +1,152 @@
+{
+  "before": {
+    "records": [
+      {
+        "name": "terrain-map",
+        "width": 256,
+        "height": 256
+      },
+      {
+        "name": "Pool · reactive droplets-map",
+        "width": 32,
+        "height": 32
+      },
+      {
+        "name": "West deck pavers-map",
+        "width": 256,
+        "height": 256
+      },
+      {
+        "name": "Mosaic basin floor-map",
+        "width": 256,
+        "height": 256
+      },
+      {
+        "name": "Rift-sawn oak door-map",
+        "width": 256,
+        "height": 512
+      },
+      {
+        "name": "Stacked slate-map",
+        "width": 128,
+        "height": 512
+      }
+    ],
+    "baseBytes": 1576960
+  },
+  "after": {
+    "records": [
+      {
+        "name": "terrain-map",
+        "width": 256,
+        "height": 256
+      },
+      {
+        "name": "Pool · reactive droplets-map",
+        "width": 32,
+        "height": 32
+      },
+      {
+        "name": "West deck pavers-map",
+        "width": 256,
+        "height": 256
+      },
+      {
+        "name": "Mosaic basin floor-map",
+        "width": 256,
+        "height": 256
+      },
+      {
+        "name": "Ivory architectural concrete-map",
+        "width": 128,
+        "height": 128
+      },
+      {
+        "name": "Ivory architectural concrete-normalMap",
+        "width": 128,
+        "height": 128
+      },
+      {
+        "name": "Honey plank-map",
+        "width": 768,
+        "height": 768
+      },
+      {
+        "name": "Graphite window frames-map",
+        "width": 128,
+        "height": 128
+      },
+      {
+        "name": "Graphite window frames-normalMap",
+        "width": 128,
+        "height": 128
+      },
+      {
+        "name": "Rift-sawn oak door-map",
+        "width": 128,
+        "height": 128
+      },
+      {
+        "name": "Rift-sawn oak door-normalMap",
+        "width": 128,
+        "height": 128
+      },
+      {
+        "name": "Stacked slate-map",
+        "width": 128,
+        "height": 512
+      },
+      {
+        "name": "Ivory linen-map",
+        "width": 128,
+        "height": 128
+      },
+      {
+        "name": "Ivory linen-normalMap",
+        "width": 128,
+        "height": 128
+      },
+      {
+        "name": "Ivory quartz-map",
+        "width": 128,
+        "height": 128
+      },
+      {
+        "name": "Ivory quartz-normalMap",
+        "width": 128,
+        "height": 128
+      },
+      {
+        "name": "Sage ceramic-map",
+        "width": 128,
+        "height": 128
+      },
+      {
+        "name": "Sage ceramic-normalMap",
+        "width": 128,
+        "height": 128
+      },
+      {
+        "name": "Garden loam-map",
+        "width": 128,
+        "height": 128
+      },
+      {
+        "name": "Garden loam-normalMap",
+        "width": 128,
+        "height": 128
+      },
+      {
+        "name": "Limestone pavers-map",
+        "width": 128,
+        "height": 128
+      },
+      {
+        "name": "Limestone pavers-normalMap",
+        "width": 128,
+        "height": 128
+      }
+    ],
+    "baseBytes": 4460544
+  }
+}

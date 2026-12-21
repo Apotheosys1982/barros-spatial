@@ -1,0 +1,13 @@
+{
+ "version":1,"title":"Aether Observatory","profile":"summit",
+ "profiles":{"summit":{"octaves":6,"shadow":2048,"bloom":true},"mobile":{"octaves":4,"shadow":1024,"bloom":false}},
+ "world":{"plugins":["alpine","dome","retreat"],"spawn":[0,1.65,12],"sun":[-0.65,0.12,-0.75],"fog":[35,445]},
+ "controls":{"night":[0,1,0.16],"azimuth":[-3.14,3.14,0.32],"elevation":[0.33,1.36,0.68],"exposure":[0.55,1.8,1.08]},
+ "shots":[
+ [[-28,12,32],[-13,8,33],[0,4,6]],
+ [[-6.8,1.22,13.72],[-5.4,1.32,13.66],[-6,1.28,8.3]],
+ [[0,1.65,13],[0,1.67,5],[0,3.8,0]],
+ [[-4.8,1.65,3],[-4.4,2.2,-2],[0,3.7,0]],
+ [[25,6,22],[13,5,33],[0,5,5]]
+ ]
+}

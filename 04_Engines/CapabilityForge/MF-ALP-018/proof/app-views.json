@@ -1,0 +1,88 @@
+{
+  "app": true,
+  "errors": [],
+  "menus": [
+    {
+      "label": "document",
+      "through": true,
+      "first": true,
+      "opacity": 0.59,
+      "z": "2147483647",
+      "text": "BARROS Spatial",
+      "inside": true
+    },
+    {
+      "label": "riders",
+      "through": true,
+      "first": true,
+      "opacity": 0.59,
+      "z": "2147483647",
+      "text": "BARROS Spatial",
+      "inside": true
+    },
+    {
+      "label": "male",
+      "through": true,
+      "first": true,
+      "opacity": 0.59,
+      "z": "2147483647",
+      "text": "BARROS Spatial",
+      "inside": true
+    },
+    {
+      "label": "settings",
+      "through": true,
+      "first": true,
+      "opacity": 0.59,
+      "z": "2147483647",
+      "text": "BARROS Spatial",
+      "inside": true
+    },
+    {
+      "label": "competitive with duplicate ghost",
+      "through": true,
+      "first": true,
+      "opacity": 0.59,
+      "z": "2147483647",
+      "text": "BARROS Spatial",
+      "inside": true
+    },
+    {
+      "label": "freestyle",
+      "through": true,
+      "first": true,
+      "opacity": 0.59,
+      "z": "2147483647",
+      "text": "BARROS Spatial",
+      "inside": true
+    },
+    {
+      "label": "gates",
+      "through": true,
+      "first": true,
+      "opacity": 0.59,
+      "z": "2147483647",
+      "text": "BARROS Spatial",
+      "inside": true
+    },
+    {
+      "label": "versus",
+      "through": true,
+      "first": true,
+      "opacity": 0.59,
+      "z": "2147483647",
+      "text": "BARROS Spatial",
+      "inside": true
+    },
+    {
+      "label": "free",
+      "through": true,
+      "first": true,
+      "opacity": 0.59,
+      "z": "2147483647",
+      "text": "BARROS Spatial",
+      "inside": true
+    }
+  ],
+  "runs": []
+}

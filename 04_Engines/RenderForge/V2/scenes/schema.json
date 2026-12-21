@@ -1,0 +1,139 @@
+{
+  "title": "BARROS Spatial IR 1.0",
+  "type": "object",
+  "required": [
+    "version",
+    "units",
+    "axes",
+    "space",
+    "authority",
+    "assemblies",
+    "sun",
+    "practicals",
+    "id",
+    "kit",
+    "params",
+    "inputs",
+    "materials",
+    "cameras",
+    "compatibility",
+    "transport",
+    "interaction",
+    "probes",
+    "mirror",
+    "lighting",
+    "sources",
+    "route"
+  ],
+  "properties": {
+    "version": {
+      "const": "1.0"
+    },
+    "units": {
+      "const": "m"
+    },
+    "axes": {
+      "const": "Y up, south +Z"
+    },
+    "space": {
+      "const": "linear sRGB"
+    },
+    "authority": {
+      "const": "@@SurfaceInk;Activate"
+    },
+    "assemblies": {},
+    "sun": {},
+    "practicals": {},
+    "id": {},
+    "kit": {
+      "const": "courtyard-1"
+    },
+    "params": {
+      "type": "object",
+      "required": [
+        "length",
+        "terrace",
+        "windowWidth",
+        "frame",
+        "sofaOffset"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "frame": {
+          "enum": [
+            "iron",
+            "bronze"
+          ]
+        },
+        "length": {
+          "type": "number",
+          "minimum": 8.85,
+          "maximum": 9.6
+        },
+        "terrace": {
+          "type": "number",
+          "minimum": 1.83,
+          "maximum": 2.19
+        },
+        "windowWidth": {
+          "type": "number",
+          "minimum": 1.6,
+          "maximum": 2.55
+        },
+        "sofaOffset": {
+          "type": "number",
+          "minimum": -0.2,
+          "maximum": 0.15
+        }
+      }
+    },
+    "inputs": {
+      "const": [
+        "oak",
+        "mineral",
+        "woven",
+        "garden"
+      ]
+    },
+    "materials": {},
+    "cameras": {},
+    "compatibility": {
+      "const": [
+        "WebGL2",
+        "Mitsuba3"
+      ]
+    },
+    "transport": {},
+    "interaction": {},
+    "probes": {},
+    "mirror": {},
+    "lighting": {},
+    "sources": {
+      "const": {
+        "house": "house.json",
+        "rooms": "rooms.json",
+        "garden": "garden.json"
+      }
+    },
+    "route": {}
+  },
+  "additionalProperties": false,
+  "textureOrder": [
+    "oak",
+    "walnut",
+    "plaster",
+    "travertine",
+    "tile",
+    "clay",
+    "bronze",
+    "iron",
+    "boucle",
+    "linen",
+    "cedar",
+    "cane",
+    "gravel",
+    "rock",
+    "bark",
+    "meadow"
+  ]
+}

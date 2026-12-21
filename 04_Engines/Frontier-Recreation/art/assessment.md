@@ -1,0 +1,1 @@
+The yard and interior share jade and cream trim. The sports panel depth conflict was removed between the rejected and accepted detail images. The synthetic woven and embossed finishes retain the broad contrasting edges. The approved oak texture is reused at room scale. Review the differences and staging conditions in qa.md.

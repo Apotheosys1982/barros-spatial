@@ -1,0 +1,42 @@
+{
+  "package": "@playcanvas/splat-transform 3.13.1",
+  "peer": "playcanvas 2.25.0",
+  "license": "MIT",
+  "rows": 7079,
+  "latticeCentersMatched": 7079,
+  "frameCorrection": "Rotate 180 degrees around Z per file metadata",
+  "native": 70790,
+  "gzipNative": 64445,
+  "ply": 115936,
+  "gzipPLY": 63114,
+  "source": [
+    [
+      -0.897882342338562,
+      0.9317647218704224
+    ],
+    [
+      0.03435293957591057,
+      2.135058879852295
+    ],
+    [
+      -0.9317647218704224,
+      0.9995294213294983
+    ]
+  ],
+  "decoded": [
+    [
+      -0.897882342338562,
+      0.9317647218704224
+    ],
+    [
+      0.03435293957591057,
+      2.135058879852295
+    ],
+    [
+      -0.9317647218704224,
+      0.9995294213294983
+    ]
+  ],
+  "maxBoundsDeltaM": 0,
+  "limitations": "DC color only. No portable representation of the packed per-lobe plant normal and sun response. Point centers, bounds and counts only. No viewer certification."
+}

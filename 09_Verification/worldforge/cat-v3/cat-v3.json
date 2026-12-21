@@ -1,0 +1,672 @@
+{
+  "at": "2026-12-14T07:09:32.676Z",
+  "html": "/tmp/frontier-arcade-final/index.html",
+  "offline": true,
+  "passed": true,
+  "errors": [],
+  "sha256": "716de92b894f4b0eed6a195a4a94e3781e042f50497ae323ffc0535231fb22f5",
+  "chrome": "158.0.8127.108",
+  "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+  "initial": {
+    "mode": "third",
+    "avatar": "cat",
+    "coat": "lynx",
+    "following": true,
+    "targetAnimal": {
+      "id": "bird-1",
+      "species": "bird",
+      "position": [
+        0.9,
+        0,
+        4.85
+      ],
+      "state": "foraging",
+      "range": 2.7041634565979926
+    },
+    "pounce": null,
+    "behavior": {
+      "action": "idle",
+      "idleTime": 0.2,
+      "phase": 0,
+      "sit": 0,
+      "groom": 0,
+      "lick": 0,
+      "wipe": 0,
+      "inspect": 0,
+      "look": 0,
+      "sniff": 0,
+      "yarn": 0,
+      "nap": 0,
+      "load": 0,
+      "reach": 0,
+      "catchWeight": 0,
+      "settle": 0
+    },
+    "player": {
+      "position": [
+        0,
+        -0.06197531054059551,
+        7.4
+      ],
+      "velocity": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "height": 0.59,
+      "grounded": true,
+      "crouched": false,
+      "gait": "idle",
+      "duration": 0.19999999999999998,
+      "ticks": 24,
+      "groundDistance": 0,
+      "gaitPhase": 0,
+      "landings": 0,
+      "jumps": 0,
+      "impacts": 0,
+      "steps": 0,
+      "climbYaw": null,
+      "pouncing": false
+    },
+    "camera": [
+      4.876566483601806,
+      1.8429425726560305,
+      9.882309303489542
+    ],
+    "rotation": [
+      -0.07025371484779178,
+      0.1941065059285209,
+      0.005110592684982134,
+      0.9784482417321391
+    ],
+    "yaw": 0,
+    "pitch": -0.05235987755982989,
+    "fov": 57.298392021168326,
+    "flightSpeed": 10,
+    "flightVelocity": [
+      0,
+      0,
+      0
+    ],
+    "obstruction": 1,
+    "transitioning": true,
+    "cameraEffects": {
+      "eye": 0.47,
+      "bob": 0,
+      "lateral": 0,
+      "roll": 0,
+      "landing": 0,
+      "fov": 68
+    },
+    "settings": {
+      "intensity": 0.58,
+      "fov": 68,
+      "reducedMotion": false,
+      "enabled": true,
+      "sprintFov": true
+    },
+    "audio": {
+      "muted": true,
+      "volume": 0.34,
+      "played": 0,
+      "state": "inactive"
+    },
+    "captured": false,
+    "lookCapture": "released",
+    "solids": 489,
+    "attachmentVisible": true,
+    "proxyVisible": false,
+    "catVisible": true,
+    "stunt": null,
+    "lastStunt": null
+  },
+  "aim": {
+    "mode": "third",
+    "avatar": "cat",
+    "coat": "lynx",
+    "following": true,
+    "targetAnimal": {
+      "id": "squirrel-2",
+      "species": "squirrel",
+      "position": [
+        2.2,
+        -0.0041085841623813135,
+        6
+      ],
+      "state": "foraging",
+      "range": 3.6499999999999995
+    },
+    "pounce": null,
+    "behavior": {
+      "action": "idle",
+      "idleTime": 0.5,
+      "phase": 0,
+      "sit": 0,
+      "groom": 0,
+      "lick": 0,
+      "wipe": 0,
+      "inspect": 0,
+      "look": 0,
+      "sniff": 0,
+      "yarn": 0,
+      "nap": 0,
+      "load": 0,
+      "reach": 0,
+      "catchWeight": 0,
+      "settle": 0
+    },
+    "player": {
+      "position": [
+        5.85,
+        -0.005739244354646138,
+        6
+      ],
+      "velocity": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 1.5707963267948966,
+      "height": 0.59,
+      "grounded": true,
+      "crouched": false,
+      "gait": "idle",
+      "duration": 0.6666666666666667,
+      "ticks": 80,
+      "groundDistance": 0,
+      "gaitPhase": 0,
+      "landings": 0,
+      "jumps": 0,
+      "impacts": 0,
+      "steps": 0,
+      "climbYaw": null,
+      "pouncing": false
+    },
+    "camera": [
+      8.467298334116268,
+      1.3188026928012972,
+      6.000075265510576
+    ],
+    "rotation": [
+      -0.1025539153326393,
+      0.6996235339553376,
+      0.10255185873588152,
+      0.6996375643542921
+    ],
+    "yaw": 1.5707963267948966,
+    "pitch": -0.15707963267948966,
+    "fov": 68,
+    "flightSpeed": 10,
+    "flightVelocity": [
+      0,
+      0,
+      0
+    ],
+    "obstruction": 1,
+    "transitioning": false,
+    "cameraEffects": {
+      "eye": 0.47,
+      "bob": 0,
+      "lateral": 0,
+      "roll": 0,
+      "landing": 0,
+      "fov": 68
+    },
+    "settings": {
+      "intensity": 0.58,
+      "fov": 68,
+      "reducedMotion": false,
+      "enabled": true,
+      "sprintFov": true
+    },
+    "audio": {
+      "muted": true,
+      "volume": 0.34,
+      "played": 0,
+      "state": "inactive"
+    },
+    "captured": true,
+    "lookCapture": "locked",
+    "solids": 489,
+    "attachmentVisible": true,
+    "proxyVisible": false,
+    "catVisible": true,
+    "stunt": null,
+    "lastStunt": null
+  },
+  "pounce": {
+    "phase": "pounce",
+    "frames": 66,
+    "visibleFrames": 66,
+    "actions": [
+      {
+        "ms": 5,
+        "action": "prepare"
+      },
+      {
+        "ms": 139,
+        "action": "pounce"
+      },
+      {
+        "ms": 356,
+        "action": "tackle"
+      },
+      {
+        "ms": 539,
+        "action": "pounce"
+      },
+      {
+        "ms": 639,
+        "action": "recover"
+      },
+      {
+        "ms": 1005,
+        "action": "idle"
+      }
+    ],
+    "peaks": {
+      "load": 0.9815182503587683,
+      "reach": 1,
+      "catchWeight": 1,
+      "settle": 0.9999701460854352,
+      "groom": 0,
+      "lick": 0,
+      "wipe": 0,
+      "inspect": 0
+    },
+    "peakMs": {
+      "load": 122,
+      "reach": 239,
+      "catchWeight": 422,
+      "settle": 706
+    },
+    "errors": [],
+    "raf": 199,
+    "launch": {
+      "id": "squirrel-2",
+      "species": "squirrel",
+      "elapsed": 0.5166999999999999,
+      "speed": 12.57,
+      "heading": 1.5565130398386293
+    },
+    "contact": {
+      "ms": 339,
+      "confetti": 112,
+      "score": {
+        "points": 200,
+        "best": 200,
+        "combo": 1,
+        "remaining": 10,
+        "tags": 1,
+        "collection": [
+          "squirrel"
+        ],
+        "sets": 0,
+        "last": {
+          "species": "squirrel",
+          "points": 200,
+          "pounce": true,
+          "combo": 1,
+          "set": false
+        }
+      },
+      "animal": {
+        "id": "squirrel-2",
+        "species": "squirrel",
+        "position": [
+          2.074538517861253,
+          -0.0036752753776862898,
+          5.9773074846882706
+        ],
+        "state": "respawning"
+      }
+    }
+  },
+  "idleStart": {
+    "mode": "third",
+    "avatar": "cat",
+    "coat": "lynx",
+    "following": true,
+    "targetAnimal": null,
+    "pounce": null,
+    "behavior": {
+      "action": "idle",
+      "idleTime": 0.4665999999999999,
+      "phase": 0,
+      "sit": 0,
+      "groom": 0,
+      "lick": 0,
+      "wipe": 0,
+      "inspect": 0,
+      "look": 0,
+      "sniff": 0,
+      "yarn": 0,
+      "nap": 0,
+      "load": 0,
+      "reach": 0,
+      "catchWeight": 0,
+      "settle": 0
+    },
+    "player": {
+      "position": [
+        7.25,
+        -0.09232813694098205,
+        7.4
+      ],
+      "velocity": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "height": 0.59,
+      "grounded": true,
+      "crouched": false,
+      "gait": "idle",
+      "duration": 0.6583333333333334,
+      "ticks": 79,
+      "groundDistance": 0,
+      "gaitPhase": 0,
+      "landings": 0,
+      "jumps": 0,
+      "impacts": 0,
+      "steps": 0,
+      "climbYaw": null,
+      "pouncing": false
+    },
+    "camera": [
+      7.25,
+      1.2322054735541075,
+      10.017373153878374
+    ],
+    "rotation": [
+      -0.14502796528706074,
+      0,
+      0,
+      0.9894275563600881
+    ],
+    "yaw": 0,
+    "pitch": -0.15707963267948966,
+    "fov": 68,
+    "flightSpeed": 10,
+    "flightVelocity": [
+      0,
+      0,
+      0
+    ],
+    "obstruction": 1,
+    "transitioning": false,
+    "cameraEffects": {
+      "eye": 0.47,
+      "bob": 0,
+      "lateral": 0,
+      "roll": 0,
+      "landing": 0,
+      "fov": 68
+    },
+    "settings": {
+      "intensity": 0.58,
+      "fov": 68,
+      "reducedMotion": false,
+      "enabled": true,
+      "sprintFov": true
+    },
+    "audio": {
+      "muted": true,
+      "volume": 0.34,
+      "played": 0,
+      "state": "inactive"
+    },
+    "captured": true,
+    "lookCapture": "locked",
+    "solids": 489,
+    "attachmentVisible": true,
+    "proxyVisible": false,
+    "catVisible": true,
+    "stunt": null,
+    "lastStunt": null
+  },
+  "idleSeconds": 1,
+  "beforeInterrupt": {
+    "mode": "third",
+    "avatar": "cat",
+    "coat": "lynx",
+    "following": true,
+    "targetAnimal": null,
+    "pounce": null,
+    "behavior": {
+      "action": "groom",
+      "idleTime": 4.783200000000004,
+      "phase": 0.42035555555555554,
+      "sit": 1,
+      "groom": 1,
+      "lick": 0,
+      "wipe": 0.9729738722764837,
+      "inspect": 0,
+      "look": 0,
+      "sniff": 0,
+      "yarn": 0,
+      "nap": 0,
+      "load": 0,
+      "reach": 0,
+      "catchWeight": 0,
+      "settle": 0
+    },
+    "player": {
+      "position": [
+        7.25,
+        -0.09232813694098205,
+        7.4
+      ],
+      "velocity": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "height": 0.59,
+      "grounded": true,
+      "crouched": false,
+      "gait": "idle",
+      "duration": 4.975000000000037,
+      "ticks": 597,
+      "groundDistance": 0,
+      "gaitPhase": 0,
+      "landings": 0,
+      "jumps": 0,
+      "impacts": 0,
+      "steps": 0,
+      "climbYaw": null,
+      "pouncing": false
+    },
+    "camera": [
+      7.25,
+      1.2322231954156295,
+      10.017374102577113
+    ],
+    "rotation": [
+      -0.14503007444215282,
+      0,
+      0,
+      0.9894272472027964
+    ],
+    "yaw": 0,
+    "pitch": -0.15707963267948966,
+    "fov": 68,
+    "flightSpeed": 10,
+    "flightVelocity": [
+      0,
+      0,
+      0
+    ],
+    "obstruction": 1,
+    "transitioning": false,
+    "cameraEffects": {
+      "eye": 0.47,
+      "bob": 0,
+      "lateral": 0,
+      "roll": 0,
+      "landing": 0,
+      "fov": 68
+    },
+    "settings": {
+      "intensity": 0.58,
+      "fov": 68,
+      "reducedMotion": false,
+      "enabled": true,
+      "sprintFov": true
+    },
+    "audio": {
+      "muted": true,
+      "volume": 0.34,
+      "played": 0,
+      "state": "inactive"
+    },
+    "captured": true,
+    "lookCapture": "locked",
+    "solids": 489,
+    "attachmentVisible": true,
+    "proxyVisible": false,
+    "catVisible": true,
+    "stunt": null,
+    "lastStunt": null
+  },
+  "idle": {
+    "phase": "idle",
+    "frames": 258,
+    "visibleFrames": 258,
+    "actions": [
+      {
+        "ms": 9,
+        "action": "idle"
+      },
+      {
+        "ms": 525,
+        "action": "groom"
+      }
+    ],
+    "peaks": {
+      "load": 0,
+      "reach": 0,
+      "catchWeight": 0,
+      "settle": 0,
+      "groom": 1,
+      "lick": 0.9999962990397805,
+      "wipe": 0.9985338747182568,
+      "inspect": 0
+    },
+    "peakMs": {
+      "groom": 1709,
+      "lick": 2958,
+      "wipe": 4258
+    },
+    "errors": [],
+    "raf": 997
+  },
+  "interruptMs": 5.799999982118607,
+  "walk": {
+    "mode": "third",
+    "avatar": "cat",
+    "coat": "lynx",
+    "following": true,
+    "targetAnimal": null,
+    "pounce": null,
+    "behavior": {
+      "action": "idle",
+      "idleTime": 0,
+      "phase": 0,
+      "sit": 0,
+      "groom": 0,
+      "lick": 0,
+      "wipe": 0,
+      "inspect": 0,
+      "look": 0,
+      "sniff": 0,
+      "yarn": 0,
+      "nap": 0,
+      "load": 0,
+      "reach": 0,
+      "catchWeight": 0,
+      "settle": 0
+    },
+    "player": {
+      "position": [
+        7.25,
+        -0.09227094841341368,
+        7.396458333333333
+      ],
+      "velocity": [
+        0,
+        0,
+        -0.2833333333333333
+      ],
+      "yaw": 0,
+      "height": 0.59,
+      "grounded": true,
+      "crouched": false,
+      "gait": "walk",
+      "duration": 4.991666666666704,
+      "ticks": 599,
+      "groundDistance": 0.003542128358129553,
+      "gaitPhase": 0.03477023119207779,
+      "landings": 0,
+      "jumps": 0,
+      "impacts": 0,
+      "steps": 0,
+      "climbYaw": null,
+      "pouncing": false
+    },
+    "camera": [
+      7.25,
+      1.232238665082925,
+      10.016416071179323
+    ],
+    "rotation": [
+      -0.14493146538451807,
+      0,
+      0,
+      0.9894416962820478
+    ],
+    "yaw": 0,
+    "pitch": -0.15707963267948966,
+    "fov": 68,
+    "flightSpeed": 10,
+    "flightVelocity": [
+      0,
+      0,
+      0
+    ],
+    "obstruction": 1,
+    "transitioning": false,
+    "cameraEffects": {
+      "eye": 0.47,
+      "bob": 0.00009228830041213483,
+      "lateral": 0.000050983248918636215,
+      "roll": 0,
+      "landing": 0,
+      "fov": 68
+    },
+    "settings": {
+      "intensity": 0.58,
+      "fov": 68,
+      "reducedMotion": false,
+      "enabled": true,
+      "sprintFov": true
+    },
+    "audio": {
+      "muted": true,
+      "volume": 0.34,
+      "played": 0,
+      "state": "inactive"
+    },
+    "captured": true,
+    "lookCapture": "locked",
+    "solids": 489,
+    "attachmentVisible": true,
+    "proxyVisible": false,
+    "catVisible": true,
+    "stunt": null,
+    "lastStunt": null
+  }
+}

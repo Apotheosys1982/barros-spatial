@@ -1,0 +1,15 @@
+{
+  "log": [
+    "yard/bushC",
+    "yard/bushL",
+    "yard/bushR",
+    "guard",
+    "glow 0",
+    "glow 1",
+    "glow 2",
+    "glow 3",
+    "repeat cleared without duplicate payout"
+  ],
+  "errors": [],
+  "amount": 40
+}

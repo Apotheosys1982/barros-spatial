@@ -1,0 +1,9 @@
+# Asset and software provenance
+
+The two original boards art/concepts.png and art/refined.png were generated with OpenAI ImageGen for this order. Each text file of the same stem preserves the prompt. The first board supplies three composition regions, with the selection recorded by the two independent critiques and art/decision.md. The second board anchors construction, colors and scale. The standalone title screen uses its scene region. The runtime sprites, texture swatches, buildings, plants and musical material use original code. The model sheets are design references rather than measured orthographic views. No artwork or map was imported from the reference game.
+
+All shipped runtime assets are embedded or computed from data/characters.json, src/sprites.js, src/art.js, the world and src/audio.js. data/manifest.json maps their sources. The data/*.json clip files and study/*.png sprite sheets are derived from the atlas function. The control image from Frontier, when present, is an internal comparison only. No source from that rig ships in the playable game. The adjacent prior production is needed only to repeat the diagnostic render.
+
+The two files in inherited are local BARROS snapshots, detailed in Recovery.md. Three.js is the renderer and its MIT notice is in THREE-LICENSE.txt and in the current browser bundles. esbuild and playwright-core are development tools locked in package-lock.json. The gameplay and editor films are recordings of the local builds. No stock tracks, downloaded effects, web fonts or telemetry are required.
+
+The [technical reference](https://github.com/Leemonztuff/SoulDolls-Lumina#license-status) was consulted for general architecture. Its license was not treated as a source grant. No third-party reference code or assets were incorporated. See the research boundary and candidate values in Blueprint.txt. Generated artwork and source provenance do not constitute legal clearance or approval for external publication.

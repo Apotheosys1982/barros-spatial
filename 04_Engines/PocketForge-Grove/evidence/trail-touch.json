@@ -1,0 +1,36 @@
+{
+  "checks": [
+    {
+      "width": 844,
+      "height": 390,
+      "layout": [
+        0,
+        0
+      ],
+      "overlap": false,
+      "slot": 2
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "layout": [
+        0,
+        0
+      ],
+      "overlap": false,
+      "slot": 2
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "layout": [
+        0,
+        0
+      ],
+      "overlap": false,
+      "slot": 2
+    },
+    "touch travel and sling"
+  ],
+  "errors": []
+}

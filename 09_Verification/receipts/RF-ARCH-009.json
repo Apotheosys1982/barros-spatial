@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "work_order_id": "RF-ARCH-009",
+  "timestamp": "2026-12-18T06:39:15.467706+00:00",
+  "production": "Solace ADU",
+  "operation": "Local technical staging. Artistic approval pending.",
+  "physical_inputs_verified": true,
+  "hashes": {
+    "Solace.html": "b211997d52c97d2f625c701279436d9b2b15205483ce6cf67bdbfddd9b4121d2",
+    "Walk.mp4": "430ccb63d417749411f2476860f16a224d0131a4f46cec2cb81bbe580271e82e",
+    "field.raw": "8aef9ba870b3de39065c4ddc4a3cfe281d79fd2d6306f22b7db89f4cb3360a73",
+    "compiled.json": "85e674a9845fe2f2da811c990bb0080cc56039e5b7c7faf3c08a09c3d060ecc6",
+    "proof/benchmark.json": "f06acdea5af5925f862293cf16073a25736237191c01613772419549a2b86b6e",
+    "Review.html": "ecbd135d5f4c95d43e550f24242c39f0df22e8c5f42600d6792d6ae2fabb7bd4"
+  },
+  "evidence": "04_Engines/RenderForge/Solace/REPORT.md",
+  "hardware": "Apple A18 Pro 8 GiB",
+  "chrome": "159.0.8154.108",
+  "geometry": "d9a7a446c2b460c403773fdf6219972ecb6a17567a56c3547542e9a40ddf5b3e",
+  "runtime": 20633642,
+  "navigation": {
+    "sizes": [
+      2880,
+      1280
+    ],
+    "visits": [
+      [
+        "Living room",
+        true
+      ],
+      [
+        "Kitchen",
+        true
+      ],
+      [
+        "Bedroom",
+        true
+      ],
+      [
+        "Bathroom",
+        true
+      ],
+      [
+        "Front porch",
+        true
+      ]
+    ],
+    "errors": []
+  },
+  "performance": {
+    "1280": {
+      "inside": 59.16,
+      "outside": 59.91
+    },
+    "1920": {
+      "inside": 56.15,
+      "outside": 55.11
+    }
+  },
+  "remaining": "Local artistic review. Approximate reflections and indirect light. No sustained 60 or commercial certification."
+}

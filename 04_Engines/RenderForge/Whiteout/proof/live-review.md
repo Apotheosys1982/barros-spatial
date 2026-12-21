@@ -1,0 +1,12 @@
+# WHITEOUT · independent gameplay frame review
+
+Reviewer studiocritic compared the seven named gameplay captures with frost/art/1-Photo-1.jpg, 2-Photo-2.jpg, 5-Photo-5.jpg and the prior pose03/transition.jpg. The comparison uses the playable image inside the reference borders.
+
+**The earlier transition defect is substantially improved in the sampled frame.** The previous capture superimposed two translucent foreground silhouettes, doubled the cyan marks and let the snow show through the sleeve. The new transition.jpg presents a single solid form with continuous cloth and trim. The foreground briefly covers the centre cue’s background and most of the nearby drone. Fine branch clusters give the left trees more depth than the earlier angular white patches. The finer tips still need checking for shimmer in motion.
+
+- **start.jpg and focus.jpg.** The resting foreground begins about 60% down the image, close to references 1 and 2. The open centre in the second pose contains the actual drone and facade, with framing close to reference 5. Fine cloth seams, worn highlights and orange trim survive integration. The darker saturated blue scene, amber band, coral drones and sparse corner readouts give WHITEOUT a distinct identity. The distant ridgeline looks soft next to the crisp foreground. The window interiors have little variation.
+- **pulse.jpg.** The cyan flash reads clearly and leaves the gate outline intact. The orange effects near the central cue compete with the drone eye. In east.jpg the larger orange pulse reads as a flat polygon against the cabinets.
+- **threshold.jpg and east.jpg.** The luminous column and warm galleries separate the two routes. The central column partly obscures the distant NORTH label. The EAST panel is legible, but “EAST / SYNCHRONIZED” and “E / LINK EAST” appear simultaneously even though the objective has advanced. This is the clearest remaining interaction ambiguity. Show a completed state for the connected terminal.
+- **touch.jpg.** The centre stays open and the status strips are separated from the touch controls. The upper hint touches the foreground silhouette and the right controls overlap the UPLINK cabinet. Check that labels remain readable close to the terminal. The tower crown is cropped at this wide aspect.
+
+**Disposition.** Ready for operator visual review with the above caveats. These captures support the change in framing and opacity. They cannot establish smooth transitions over time, real-device touch usability, sustained performance or artistic acceptance.

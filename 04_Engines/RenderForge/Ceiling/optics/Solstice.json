@@ -1,0 +1,558 @@
+{
+  "file": "Solstice.html",
+  "hash": "82cf3cf8f4b94f33207400ab1efcdaf9cef374172c1f17d687b84b984da029b6",
+  "chrome": "159.0.8154.108",
+  "width": 640,
+  "height": 360,
+  "frames": [
+    {
+      "i": 0,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 0
+    },
+    {
+      "i": 1,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 1.9292534722222223
+    },
+    {
+      "i": 2,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 1.9842303240740742
+    },
+    {
+      "i": 3,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 1.9166666666666667
+    },
+    {
+      "i": 4,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 1.7786458333333333
+    },
+    {
+      "i": 5,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 1.7047164351851851
+    },
+    {
+      "i": 6,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 1.6984953703703705
+    },
+    {
+      "i": 7,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 1.5837673611111112
+    },
+    {
+      "i": 8,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 1.6420717592592593
+    },
+    {
+      "i": 9,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 1.5704571759259258
+    },
+    {
+      "i": 10,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 1.5574363425925926
+    },
+    {
+      "i": 11,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 1.5536747685185186
+    },
+    {
+      "i": 12,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 1.4606481481481481
+    },
+    {
+      "i": 13,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 1.4087094907407407
+    },
+    {
+      "i": 14,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 1.3025173611111112
+    },
+    {
+      "i": 15,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 1.3197337962962963
+    },
+    {
+      "i": 16,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 1.1455439814814814
+    },
+    {
+      "i": 17,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 1.1063368055555556
+    },
+    {
+      "i": 18,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 1.037037037037037
+    },
+    {
+      "i": 19,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 0.9864004629629629
+    },
+    {
+      "i": 20,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 0.9299768518518519
+    },
+    {
+      "i": 21,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 0.8773148148148148
+    },
+    {
+      "i": 22,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 0.9104456018518519
+    },
+    {
+      "i": 23,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 0.7874710648148148
+    },
+    {
+      "i": 24,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 0.7813946759259259
+    },
+    {
+      "i": 25,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 0.7313368055555556
+    },
+    {
+      "i": 26,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 0.6157407407407407
+    },
+    {
+      "i": 27,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 0.6895254629629629
+    },
+    {
+      "i": 28,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 0.5442708333333334
+    },
+    {
+      "i": 29,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 0.5131655092592593
+    },
+    {
+      "i": 30,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 0.5405092592592593
+    },
+    {
+      "i": 31,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 0.42997685185185186
+    },
+    {
+      "i": 32,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 0.4056712962962963
+    },
+    {
+      "i": 33,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 0.3666087962962963
+    },
+    {
+      "i": 34,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 0.24421296296296297
+    },
+    {
+      "i": 35,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 0.2955729166666667
+    },
+    {
+      "i": 36,
+      "active": true,
+      "clear": true,
+      "switch": false,
+      "mae": 0.22800925925925927
+    },
+    {
+      "i": 37,
+      "active": false,
+      "clear": true,
+      "switch": true,
+      "mae": 0.1255787037037037
+    },
+    {
+      "i": 38,
+      "active": false,
+      "clear": true,
+      "switch": false,
+      "mae": 0.15856481481481483
+    },
+    {
+      "i": 39,
+      "active": false,
+      "clear": true,
+      "switch": false,
+      "mae": 0.14554398148148148
+    },
+    {
+      "i": 40,
+      "active": false,
+      "clear": true,
+      "switch": false,
+      "mae": 0.16218171296296297
+    },
+    {
+      "i": 41,
+      "active": false,
+      "clear": true,
+      "switch": false,
+      "mae": 0.12977430555555555
+    },
+    {
+      "i": 42,
+      "active": false,
+      "clear": true,
+      "switch": false,
+      "mae": 0.1685474537037037
+    },
+    {
+      "i": 43,
+      "active": false,
+      "clear": true,
+      "switch": false,
+      "mae": 0.1267361111111111
+    },
+    {
+      "i": 44,
+      "active": false,
+      "clear": true,
+      "switch": false,
+      "mae": 0.18590856481481483
+    },
+    {
+      "i": 45,
+      "active": false,
+      "clear": true,
+      "switch": false,
+      "mae": 0.16825810185185186
+    },
+    {
+      "i": 46,
+      "active": false,
+      "clear": true,
+      "switch": false,
+      "mae": 0.1529224537037037
+    },
+    {
+      "i": 47,
+      "active": false,
+      "clear": true,
+      "switch": false,
+      "mae": 0.15075231481481483
+    },
+    {
+      "i": 48,
+      "active": false,
+      "clear": true,
+      "switch": false,
+      "mae": 0.16782407407407407
+    },
+    {
+      "i": 49,
+      "active": false,
+      "clear": true,
+      "switch": false,
+      "mae": 0.15625
+    },
+    {
+      "i": 50,
+      "active": false,
+      "clear": true,
+      "switch": false,
+      "mae": 0.17418981481481483
+    },
+    {
+      "i": 51,
+      "active": false,
+      "clear": true,
+      "switch": false,
+      "mae": 0.1511863425925926
+    },
+    {
+      "i": 52,
+      "active": false,
+      "clear": true,
+      "switch": false,
+      "mae": 0.18098958333333334
+    },
+    {
+      "i": 53,
+      "active": false,
+      "clear": true,
+      "switch": false,
+      "mae": 0.14930555555555555
+    },
+    {
+      "i": 54,
+      "active": false,
+      "clear": true,
+      "switch": false,
+      "mae": 0.19140625
+    },
+    {
+      "i": 55,
+      "active": false,
+      "clear": true,
+      "switch": false,
+      "mae": 0.20109953703703703
+    },
+    {
+      "i": 56,
+      "active": false,
+      "clear": true,
+      "switch": false,
+      "mae": 0.1300636574074074
+    },
+    {
+      "i": 57,
+      "active": false,
+      "clear": true,
+      "switch": false,
+      "mae": 0.15465856481481483
+    },
+    {
+      "i": 58,
+      "active": false,
+      "clear": true,
+      "switch": false,
+      "mae": 0.21715856481481483
+    }
+  ],
+  "snap": {
+    "mirror": {
+      "luma": 145.40645349816094,
+      "clear": true,
+      "mirror": {
+        "size": 512,
+        "samples": 2,
+        "frames": 2,
+        "skipped": 4,
+        "coverage": 0.15771255321938063
+      },
+      "disabledLuma": 147.53979207633787,
+      "delta": 3.9896137152777778,
+      "isolated": "planar"
+    },
+    "bath": {
+      "luma": 124.85859369523521,
+      "clear": true,
+      "mirror": {
+        "size": 512,
+        "samples": 2,
+        "frames": 4,
+        "skipped": 8,
+        "coverage": 0.0779778698753818
+      },
+      "disabledLuma": 82.76153414412327,
+      "delta": 39.554519675925924,
+      "isolated": "gi"
+    },
+    "shower": {
+      "luma": 123.25710712406327,
+      "clear": true,
+      "mirror": {
+        "size": 512,
+        "samples": 2,
+        "frames": 5,
+        "skipped": 11,
+        "coverage": 0.0779778698753818
+      },
+      "disabledLuma": 119.45848834799658,
+      "delta": 4.166633391203704,
+      "isolated": "glass"
+    },
+    "lounge": {
+      "luma": 72.00660462592174,
+      "clear": true,
+      "mirror": {
+        "size": 512,
+        "samples": 2,
+        "frames": 5,
+        "skipped": 11,
+        "coverage": 0.0779778698753818
+      },
+      "disabledLuma": 48.82061154164458,
+      "delta": 22.834674479166665,
+      "isolated": "gi"
+    },
+    "pane": {
+      "luma": 99.8290610347213,
+      "clear": true,
+      "mirror": {
+        "size": 512,
+        "samples": 2,
+        "frames": 5,
+        "skipped": 11,
+        "coverage": 0.0779778698753818
+      },
+      "disabledLuma": 90.76952455301375,
+      "delta": 10.669095775462964,
+      "isolated": "glass"
+    }
+  },
+  "costs": {
+    "enabled": [
+      19,
+      19,
+      16.5,
+      13.300000011920929,
+      17.799999952316284
+    ],
+    "disabled": [
+      13,
+      12.899999976158142,
+      9.699999988079071,
+      12.300000011920929,
+      13
+    ]
+  },
+  "seconds": 1.403,
+  "panes": [
+    {
+      "name": "windows",
+      "side": 0
+    },
+    {
+      "name": "bath",
+      "side": 0
+    }
+  ],
+  "stats": [
+    {
+      "invalid": 15,
+      "blocked": 4388,
+      "filtered": 40312,
+      "nonfinite": 0,
+      "edges": 4197,
+      "repaired": 12,
+      "unresolved": 3
+    },
+    {
+      "invalid": 15,
+      "blocked": 4570,
+      "filtered": 40130,
+      "nonfinite": 0,
+      "edges": 4260,
+      "repaired": 12,
+      "unresolved": 3
+    }
+  ],
+  "glError": 0,
+  "lost": false,
+  "size": 512,
+  "transferMax": 1.9842303240740742,
+  "transfer": {
+    "i": 37,
+    "active": false,
+    "clear": true,
+    "switch": true,
+    "mae": 0.1255787037037037
+  },
+  "targetEstimateBytes": 9437184,
+  "medianMs": {
+    "enabled": 17.799999952316284,
+    "disabled": 12.899999976158142
+  },
+  "limits": "Estimated RGBA16F + depth32 target with 2x MSAA plus resolve, excluding alignment and driver decisions. Costs are synchronized end-to-end draws with one-pixel readback at an unchanged pose. Five pairs after warmup cannot establish sustained speed or isolate GPU time. Luma and MAE are display-referred code values."
+}

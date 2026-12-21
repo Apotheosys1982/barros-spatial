@@ -1,0 +1,32 @@
+/* Top-level sibling of all scenes, including the boot screen and clean replay. */
+#watermark{
+ position:fixed;
+ z-index:2147483647;
+ right:calc(16px + env(safe-area-inset-right));
+ bottom:calc(14px + env(safe-area-inset-bottom));
+ display:flex;
+ align-items:center;
+ gap:.48em;
+ pointer-events:none;
+ user-select:none;
+ -webkit-user-select:none;
+ white-space:nowrap;
+ color:white;
+ opacity:.82;
+ filter:drop-shadow(0 1px 1px #041637) drop-shadow(0 0 1.6px #06172dba);
+ font:600 clamp(12px,1.2vw,16px)/1 Arial,sans-serif;
+ letter-spacing:.12em;
+ text-transform:uppercase
+}
+#watermark .mark{background:currentColor;width:1.7em;height:1.17em}
+#watermark strong{font-weight:900;letter-spacing:.045em}
+#watermark span:last-child{font-size:.93em}
+#ride #moves{bottom:max(var(--base),calc(env(safe-area-inset-bottom) + 35px))}
+#cinema{padding-bottom:max(2vh,calc(env(safe-area-inset-bottom) + 36px))}
+#cinema.unobstructed .cutbar:last-child{transform:translateY(calc(100% + max(2vh,env(safe-area-inset-bottom)) + 48px))}
+@media (orientation:landscape){
+ #menu #movie{bottom:max(25px,calc(env(safe-area-inset-bottom) + 36px))}
+}
+@media(pointer:fine) and (min-width:1100px) and (min-height:600px){
+ #ride #moves{bottom:max(var(--base),44px)}
+}

@@ -1,0 +1,627 @@
+{
+  "name": "radiance",
+  "errors": [],
+  "frames": [
+    {
+      "css": [
+        1280,
+        720
+      ],
+      "dpr": 1,
+      "buffer": [
+        1280,
+        720
+      ],
+      "scale": 1,
+      "boundFboSamples": [
+        0,
+        4
+      ],
+      "samples": [
+        0,
+        4
+      ],
+      "target": [
+        1280,
+        720,
+        1016
+      ],
+      "viewports": [
+        "1024x1024",
+        "2048x2048",
+        "1280x720"
+      ],
+      "allocations": [],
+      "bindings": [
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        }
+      ],
+      "exposure": 1.08,
+      "textures": [
+        "1024/1024/srgb/1008/1006/true/4",
+        "512/512//1008/1006/true/4",
+        "512/512/srgb/1008/1006/true/4",
+        "128/128/srgb/1008/1006/true/4",
+        "512/512//1008/1006/true/1"
+      ],
+      "materials": [
+        "MeshStandardMaterial",
+        "MeshBasicMaterial",
+        "MeshPhysicalMaterial",
+        "ShaderMaterial"
+      ],
+      "memory": 103000000,
+      "glError": 0
+    },
+    {
+      "css": [
+        1920,
+        1080
+      ],
+      "dpr": 1,
+      "buffer": [
+        1920,
+        1080
+      ],
+      "scale": 1,
+      "boundFboSamples": [
+        0,
+        4
+      ],
+      "samples": [
+        0,
+        4
+      ],
+      "target": [
+        1920,
+        1080,
+        1016
+      ],
+      "viewports": [
+        "1920x1080",
+        "1024x1024",
+        "2048x2048"
+      ],
+      "allocations": [
+        "renderbufferStorageMultisample,36161,4,34842,1920,1080",
+        "renderbufferStorageMultisample,36161,4,33190,1920,1080",
+        "renderbufferStorage,36161,33190,1920,1080"
+      ],
+      "bindings": [
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        }
+      ],
+      "exposure": 1.08,
+      "textures": [
+        "1024/1024/srgb/1008/1006/true/4",
+        "512/512//1008/1006/true/4",
+        "512/512/srgb/1008/1006/true/4",
+        "128/128/srgb/1008/1006/true/4",
+        "512/512//1008/1006/true/1"
+      ],
+      "materials": [
+        "MeshStandardMaterial",
+        "MeshBasicMaterial",
+        "MeshPhysicalMaterial",
+        "ShaderMaterial"
+      ],
+      "memory": 103000000,
+      "glError": 0
+    },
+    {
+      "css": [
+        2560,
+        1440
+      ],
+      "dpr": 1,
+      "buffer": [
+        2560,
+        1440
+      ],
+      "scale": 1,
+      "boundFboSamples": [
+        0,
+        4
+      ],
+      "samples": [
+        0,
+        4
+      ],
+      "target": [
+        2560,
+        1440,
+        1016
+      ],
+      "viewports": [
+        "2560x1440",
+        "1024x1024",
+        "2048x2048"
+      ],
+      "allocations": [
+        "renderbufferStorageMultisample,36161,4,34842,2560,1440",
+        "renderbufferStorageMultisample,36161,4,33190,2560,1440",
+        "renderbufferStorage,36161,33190,2560,1440"
+      ],
+      "bindings": [
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        }
+      ],
+      "exposure": 1.08,
+      "textures": [
+        "1024/1024/srgb/1008/1006/true/4",
+        "512/512//1008/1006/true/4",
+        "512/512/srgb/1008/1006/true/4",
+        "128/128/srgb/1008/1006/true/4",
+        "512/512//1008/1006/true/1"
+      ],
+      "materials": [
+        "MeshStandardMaterial",
+        "MeshBasicMaterial",
+        "MeshPhysicalMaterial",
+        "ShaderMaterial"
+      ],
+      "memory": 103000000,
+      "glError": 0
+    },
+    {
+      "css": [
+        3840,
+        2160
+      ],
+      "dpr": 1,
+      "buffer": [
+        3840,
+        2160
+      ],
+      "scale": 1,
+      "boundFboSamples": [
+        0,
+        4
+      ],
+      "samples": [
+        0,
+        4
+      ],
+      "target": [
+        3840,
+        2160,
+        1016
+      ],
+      "viewports": [
+        "3840x2160",
+        "1024x1024",
+        "2048x2048"
+      ],
+      "allocations": [
+        "renderbufferStorageMultisample,36161,4,34842,3840,2160",
+        "renderbufferStorageMultisample,36161,4,33190,3840,2160",
+        "renderbufferStorage,36161,33190,3840,2160"
+      ],
+      "bindings": [
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        }
+      ],
+      "exposure": 1.08,
+      "textures": [
+        "1024/1024/srgb/1008/1006/true/4",
+        "512/512//1008/1006/true/4",
+        "512/512/srgb/1008/1006/true/4",
+        "128/128/srgb/1008/1006/true/4",
+        "512/512//1008/1006/true/1"
+      ],
+      "materials": [
+        "MeshStandardMaterial",
+        "MeshBasicMaterial",
+        "MeshPhysicalMaterial",
+        "ShaderMaterial"
+      ],
+      "memory": 103000000,
+      "glError": 0
+    },
+    {
+      "css": [
+        1280,
+        720
+      ],
+      "dpr": 2,
+      "buffer": [
+        2560,
+        1440
+      ],
+      "scale": 1,
+      "boundFboSamples": [
+        0,
+        4
+      ],
+      "samples": [
+        0,
+        4
+      ],
+      "target": [
+        2560,
+        1440,
+        1016
+      ],
+      "viewports": [
+        "2560x1440",
+        "1024x1024",
+        "2048x2048"
+      ],
+      "allocations": [
+        "renderbufferStorageMultisample,36161,4,34842,2560,1440",
+        "renderbufferStorageMultisample,36161,4,33190,2560,1440",
+        "renderbufferStorage,36161,33190,2560,1440"
+      ],
+      "bindings": [
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        },
+        {
+          "lightSky": 2,
+          "lightBounce": 3,
+          "fieldSky": 4,
+          "fieldBounce": 5
+        }
+      ],
+      "exposure": 1.08,
+      "textures": [
+        "1024/1024/srgb/1008/1006/true/4",
+        "512/512//1008/1006/true/4",
+        "512/512/srgb/1008/1006/true/4",
+        "128/128/srgb/1008/1006/true/4",
+        "512/512//1008/1006/true/1"
+      ],
+      "materials": [
+        "MeshStandardMaterial",
+        "MeshBasicMaterial",
+        "MeshPhysicalMaterial",
+        "ShaderMaterial"
+      ],
+      "memory": 103000000,
+      "glError": 0
+    }
+  ]
+}

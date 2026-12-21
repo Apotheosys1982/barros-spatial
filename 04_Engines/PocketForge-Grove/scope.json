@@ -1,0 +1,328 @@
+{
+  "order": "PF-GROVE-004",
+  "continues": "PF-TRAIL-003",
+  "build": "dist/Lanternwood.html",
+  "inventory": [
+    "PF.Grove.01",
+    "PF.Grove.02",
+    "PF.Grove.03",
+    "PF.Grove.04",
+    "PF.Grove.05",
+    "PF.Grove.06",
+    "PF.Grove.07",
+    "PF.Grove.08",
+    "PF.Grove.09",
+    "PF.Grove.10",
+    "PF.Grove.11"
+  ],
+  "requirements": [
+    {
+      "RequirementId": "PF.Grove.01",
+      "OriginalInstruction": "Keep ground bushes visible and pass through them",
+      "Section": "Traversal",
+      "AssignedResponsibility": "Traversal",
+      "ImplementationLocation": [
+        "src/art.js",
+        "src/traversal.js",
+        "src/reveal.js"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/soft-cover.jpg",
+        "evidence/grove.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "PF.Grove.02",
+      "OriginalInstruction": "Reserve outlines for large obstructions",
+      "Section": "Visibility",
+      "AssignedResponsibility": "Visibility",
+      "ImplementationLocation": [
+        "src/reveal.js",
+        "src/art.js"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/canopy.jpg",
+        "evidence/cleared.jpg",
+        "evidence/building.jpg",
+        "evidence/roam.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "PF.Grove.03",
+      "OriginalInstruction": "Only show the selected item during its action",
+      "Section": "Animation",
+      "AssignedResponsibility": "Animation",
+      "ImplementationLocation": [
+        "src/gear.js",
+        "src/action-player.js",
+        "src/scene.js"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/cut-away.jpg",
+        "evidence/grove.json",
+        "evidence/film.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "PF.Grove.04",
+      "OriginalInstruction": "Author complete directional Pip images with integrated paws and gear for every action",
+      "Section": "Animation",
+      "AssignedResponsibility": "Animation",
+      "ImplementationLocation": [
+        "src/sprites.js",
+        "tools/paint.mjs",
+        "tools/action-frames.js",
+        "art/pip-actions.png",
+        "direction/motion-study.png"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/pip.png",
+        "evidence/frames.json",
+        "evidence/hero.png",
+        "evidence/alternate.png",
+        "evidence/kit.png",
+        "evidence/action-2.jpg",
+        "evidence/action-3.jpg",
+        "evidence/action-4.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "PF.Grove.05",
+      "OriginalInstruction": "Detailed responsive sword combinations with separate sweep and chop",
+      "Section": "Combos",
+      "AssignedResponsibility": "Combos",
+      "ImplementationLocation": [
+        "src/game.js",
+        "src/motion.js",
+        "tools/action-frames.js"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/swipe7.jpg",
+        "evidence/spin13.jpg",
+        "evidence/chop-contact.jpg",
+        "evidence/comet-9.jpg",
+        "evidence/grove.json",
+        "evidence/Lanternwood-combos.mp4"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "PF.Grove.06",
+      "OriginalInstruction": "Bushes vanish when cut and regrow later with pixel leaves",
+      "Section": "Harvest",
+      "AssignedResponsibility": "Harvest",
+      "ImplementationLocation": [
+        "src/grove.js",
+        "src/game.js",
+        "src/audio.js"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/grove.json",
+        "evidence/cut-away.jpg",
+        "evidence/regrown.jpg",
+        "evidence/continuous.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "PF.Grove.07",
+      "OriginalInstruction": "Selectable targets for sword, bow and sling",
+      "Section": "Selection",
+      "AssignedResponsibility": "Selection",
+      "ImplementationLocation": [
+        "src/targeting.js",
+        "src/game.js",
+        "src/trail.css"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/aim.json",
+        "evidence/target-cover.json",
+        "evidence/covered-plant.jpg",
+        "evidence/approach.jpg",
+        "evidence/pinned.jpg",
+        "evidence/auto.jpg",
+        "evidence/firefly-lock.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "PF.Grove.08",
+      "OriginalInstruction": "Shift is the sole keyboard equipment action. Retire X and C and move running",
+      "Section": "Input",
+      "AssignedResponsibility": "Input",
+      "ImplementationLocation": [
+        "src/game.js"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/aim.json",
+        "evidence/film.json",
+        "evidence/grove.json",
+        "evidence/continuous.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "PF.Grove.09",
+      "OriginalInstruction": "Retain keyboard, pointer, touch, story and saves",
+      "Section": "Regression",
+      "AssignedResponsibility": "Regression",
+      "ImplementationLocation": [
+        "src/game.js",
+        "src/trail.css"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/trail.json",
+        "evidence/trail-touch.json",
+        "evidence/regression.json",
+        "evidence/checked.json",
+        "evidence/play.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "PF.Grove.10",
+      "OriginalInstruction": "Update the same local app and preserve the previous build",
+      "Section": "Access",
+      "AssignedResponsibility": "Access",
+      "ImplementationLocation": [
+        "dist/Lanternwood.html"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "evidence/launcher.log",
+        "evidence/backup.txt",
+        "evidence/baseline.sha",
+        "evidence/integrity.log"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "PF.Grove.11",
+      "OriginalInstruction": "Operator play review and physical phone testing",
+      "Section": "Review",
+      "AssignedResponsibility": "Review",
+      "ImplementationLocation": [
+        "README.md"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "evidence/trail-touch.json",
+        "evidence/film-review.jpg"
+      ],
+      "OutstandingWork": "Operator visual acceptance remains pending. Touch tests used Chrome emulation only.",
+      "BlockerWhereApplicable": ""
+    }
+  ],
+  "pinned": {
+    "dist/Lanternwood.html": "4cb7fdf35a85be697f0498cd268469bba9b0b12172897806b716ce0242f0058a",
+    "src/art.js": "a2f96a620105a63ecb66075421caac21e4199eeaaed05d4b69e1ca34369f462f",
+    "src/traversal.js": "a5f937dfcfb47336621e32e23f1d3a22b0239ff05da65c26bdac83455f0a7b60",
+    "src/reveal.js": "f44e143b2c7b8e8ed0ec2994d9e274002a35767538c48c70efd65fe02c39fc17",
+    "evidence/soft-cover.jpg": "750478180a7530fdaac59a435ec5ba5a8c79eecb7020dfd86f4588a3578ac802",
+    "evidence/grove.json": "835cf6b2f451f718f6b09e6fea210d88fe958bdf4504b476ef5d64cc0a6f7355",
+    "evidence/canopy.jpg": "3d6da14771e6fcde9443bf0bff7a7d5c0e3f542ba30cc89653faee01e7b12bb1",
+    "evidence/cleared.jpg": "d21ac0c15a8281dad391e0b5604ce532f8be37f4c6e11723b9650737728cbd6b",
+    "evidence/building.jpg": "a95fbbe0ec438c851199098bff58c920abf3711e307f2031bad4ffa908af47ed",
+    "evidence/roam.json": "1a6e2ba982173e9de3673a42f3172956d8db0c6dc3645cd40b90e78a7225e331",
+    "src/gear.js": "eae717f6fa943c46dd9cad6094fc5c8cf72e36263187497f1dd8ccdeeb431701",
+    "src/action-player.js": "8c02df3843dd349e929577b843e1a87c9772d2affec86c5399e855e00592c5ab",
+    "src/scene.js": "b75101961c1b0e0ff357e4aaa43e768a9ba03185679a1432beaf1e375c0467d7",
+    "evidence/cut-away.jpg": "58de433a2adbf74cafe19c8ed08bd60032df94dc8eb1df4110256f4255b349d1",
+    "evidence/film.json": "3479455820047c2678f1a5e229318bc6633aa6d78f99a12ef553be47220571b7",
+    "src/sprites.js": "2dfe3703f7d17e00276e82617b13e712aaa58e15feb85c5b78bd161c0cf5c493",
+    "tools/paint.mjs": "fb88429feb12abff642cb297a6d954383a9994a10b1b1957fbc11d7f61e089ad",
+    "tools/action-frames.js": "9918abdd96a033ebf925c2dfe57f3fbf44e8b0bd4000b2878308d4aea64e86f5",
+    "art/pip-actions.png": "b45fcaa4651f29c0da92e43a0175278512b42ef13dd8ad61217190ebd409df1a",
+    "direction/motion-study.png": "5a8e7038fa3e916f2217155cfa5e518e757e9aebea3655d2643d2993153d9866",
+    "evidence/pip.png": "94f5e590094c2419ad98f5f4afd1a78d007772f0224c360dedc056d0ae91fc21",
+    "evidence/frames.json": "c9073ff207a47073c3462d5e3d8f09fbb35157f015bf4c7b3c882ae4376e44b0",
+    "evidence/hero.png": "1c7b13a65e2d446eb2efa691b61373197fdff13c9977d1f50bc6a78ce9e89e04",
+    "evidence/alternate.png": "3820ccb48c3750c052c70dec54597057652714a6fc7f14130c7deeb5b9d80e56",
+    "evidence/kit.png": "a965b6d2fda887f3d3e3e3b657d28fadcd2ec4960a93ec29d1da7b076a3b8212",
+    "evidence/action-2.jpg": "0e3e50f89a233302c75cf3ef1423325a43e78d7f0922025b110690442e3fbda1",
+    "evidence/action-3.jpg": "a0ce042e18e0903b8dddaca1cc3f4ec6ff5e8427a2fefc99d7288385fd96515e",
+    "evidence/action-4.jpg": "4a11f67baca301bd6acd22310f05a9bf6cf6c6fa6c6bef767e5b92974fb443db",
+    "src/game.js": "1bdeb04730ca07dec0b5be25f80ea22c80e9f34e26cdf91c40d30721872c7bc5",
+    "src/motion.js": "4e80912d1a630321fcd410a37d6af0642bcf8dedcf3ddd97fb30abf7c7b604cc",
+    "evidence/swipe7.jpg": "9bc2040ec472d3013c7afa2765dbc86294a84da99ad902623a9f9ee97db67de3",
+    "evidence/spin13.jpg": "fbb2eb1dbfabab0ad1d62430c8467d769391f2877d1f0efde737e4c698f1cdc1",
+    "evidence/chop-contact.jpg": "4c4c90b14a56f844b95b43bb56f738111354bb47ca86592596bdd1c91778b406",
+    "evidence/comet-9.jpg": "d3b75c94b1133acf9ef5f79829e088fdce4771ab7cdcc9c65f4721d71984ebd2",
+    "evidence/Lanternwood-combos.mp4": "7ee03c05610111c478018272eeeb9287fdc5263e872f0968a48e26207b0fd47d",
+    "src/grove.js": "f42db088f440bb142a9c5f393294b42ec6c3e8283a0313e0b27195e005a63172",
+    "src/audio.js": "82d2c17a46021bcdde42d6317a1e35b08b3a8000010eb5a09d2f2884ed0a63c7",
+    "evidence/regrown.jpg": "fef40891dd49cdd1f64864188f281166078ece95580fe98cd7361f018c073b08",
+    "evidence/continuous.json": "6b1d9a3b16cd06f670c91a463d926a6d9d39fbe6563cf1ca8ba77dd362458859",
+    "src/targeting.js": "f12462d9b16f4799aaf47a1a85f23b042f0c5eb183ff2e6ac2df9b5f6b84ea9b",
+    "src/trail.css": "6ac1c395f1f77f00171c69f13120680319f518740a1ba2bf490454afcab7baa6",
+    "evidence/aim.json": "2751e989b21bf73e90e01bd4b06d4114a8d0f8d55b71c2b83864a27b013f5898",
+    "evidence/target-cover.json": "eebe18f7c6ed7466dcfd62fd05b0926e8163df75561d92e89f5508e9632bff02",
+    "evidence/covered-plant.jpg": "93169559da27eebb78eaa83c4024404e384f4d5c008943c356fdb528d9ca963d",
+    "evidence/approach.jpg": "b335be1a47c379a2403020f03bd6c96fe804bfafb13bce213b2c1d34748fab52",
+    "evidence/pinned.jpg": "e2d79763ab425bf0d77e5fab5fb1d19bc50eb3078f7fc286b8f5378eb6bade15",
+    "evidence/auto.jpg": "fc3b116f9dc630b4d351ed285179093dd4132b1fe9a5462bee2acddbbc07734a",
+    "evidence/firefly-lock.jpg": "f731b6b51d3dfbe55cf8c06a826bd9f296431deeb3c28a0e76f3c2c5384e9959",
+    "evidence/trail.json": "264076abb393c3eeab51326a70e7d08755c231b623885b26bd82f1cc4a3e8191",
+    "evidence/trail-touch.json": "6751f4df296219980176de4ea5b6223a696032b8aa30b58195e8f1733349123d",
+    "evidence/regression.json": "f0e78c8c89a85862e8c51722398facd0a32ece2654c745cdd8bf8e273219f29d",
+    "evidence/checked.json": "cb872618603dd53f9614243dc58f09c022079f16b5b46a596f23f386ebf4637f",
+    "evidence/play.json": "8e3a47f67221c0ca89c7f3cee7064318cf48f52f486c9e2ef8bba58da0d8b63d",
+    "evidence/launcher.log": "71b7560baf002a767a43a1f997f62bb82fe95af35310e6f3a7c83e4bbb205e34",
+    "evidence/backup.txt": "9a4fef17cfa51f9f9c38cbcd9143e57b50d15f09768b1e6642467e19f30a275d",
+    "evidence/baseline.sha": "864c8b0600804e8a58a47c6354ce6e824784d86fee449c4fcc03d7dec9b3185f",
+    "evidence/integrity.log": "45922ac3e2a4bca28a49d8ba0046f926381480a0c169e3c5bc2de440479bc76c",
+    "README.md": "e0de8525222c3bc15fe30ae46d87f30bf62c38ef3134b9d556ae73c652c3066a",
+    "evidence/film-review.jpg": "945765d18dd5ba754966986d7e6439a7fbd8e0bb0d0b7adfbf7b6ebbb70e72e8",
+    "src/residents.js": "f5ab9cf8bdf65c493b225a4358172d368b34b8cdaac2821127580462f6ae9fca",
+    "src/world.js": "a25b0639e3a7bc3cd2cc48f5805b0407ffd2fe761f62c507402315783db3fea6",
+    "src/kit.js": "b4b9f3be8cc273e7dffb6b31f9d2dc331f5b223358e6ec40a6b972fef3c64ff9",
+    "src/editor.js": "fd46799756cc7b7941acc4d5bdb7432be4a097da20333c096fe5e65f885c5096",
+    "src/lab.js": "e4fb1e821276abec1415c017e47c0adaac8cdc46ddc36ca9214314d5b4eb39e3",
+    "src/app.js": "de8550a46c01f80614b92f3458efe359f70f57d3395497b46655bccc658f9aaa",
+    "tools/trail-test.mjs": "973dbe008935e0760353e497b6c96fcd9f4250a6ec7b4b34997b0babac075bc3",
+    "tools/continuous-trial.mjs": "66e1825a63e96f48ca1cb4b5ee1c599a9c52d04af97445f90aa31020337fbce9",
+    "tools/trail-touch.mjs": "cf2f0b754babcef85926b91040bbe43bcd7607060bbee76e6220ac8185751b8f",
+    "tools/traffic.mjs": "46f9628a00466ea5fa5dbc5050672326f273038c087c83971b8ee38bcbb7b23f",
+    "tools/roam.mjs": "6fa59849964e3d907c634e13c2fbbebc886e65764559190a4e66dcb025bbc618",
+    "tools/inputs.mjs": "a3348406c66fd5dc62a7d9e5ec8f99f38dbff1b606e92466090446f268911206",
+    "tools/surfaces.mjs": "1f0497a671acc3563bbe6da9fe64b72aa1e8e1a13db77ad346e5e802da5719e1",
+    "tools/aim-test.mjs": "d99b1ee72e0416471da2a8439a8c93ac84a672f9546b133f771911f4efe8b0c2",
+    "tools/target-cover.mjs": "76eda7107f7a3d652282b15451d57fb5ff470c132148a4fb5fe833f5e748a4ea",
+    "tools/inspect-actions.mjs": "d9264675502a8e51eac0debcd2598a463840f38b0049ef67789e81a8c1e780b3",
+    "tools/film.mjs": "0c8f98df77889c1090df21be890bf1f862b46ddcb9aecfb751c54551b08dcb53"
+  }
+}

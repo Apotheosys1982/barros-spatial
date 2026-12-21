@@ -1,0 +1,27 @@
+{
+  "verifiedPackedSources": 24,
+  "bones": 24,
+  "worstDistanceM": 9.555351461101412e-07,
+  "frames": 481,
+  "timeline": {
+    "Glide": 1,
+    "Shallow L": 46,
+    "Moderate L": 61,
+    "Deep L": 87,
+    "Recover": 109,
+    "Neutral": 145,
+    "Shallow R": 165,
+    "Moderate R": 181,
+    "Deep R": 211,
+    "Recover R": 235,
+    "Cruise": 271,
+    "Tuck L": 301,
+    "Tuck R": 331,
+    "Prepare": 370,
+    "Takeoff": 374,
+    "Air": 387,
+    "Land": 400,
+    "Recover landing": 408,
+    "Brake": 424
+  }
+}

@@ -1,0 +1,15 @@
+Latest authorized order: MF-ALP-006 • ALPINE / Switchback Ridge continues MF-ALP-005
+Inspect the latest playable at /Users/johnbarros/Documents/Codex/2026-12-06/exactly-we-don-t-need-to/BARROS-Spatial/04_Engines/CapabilityForge/MF-ALP-006/lab/ALPINE.html
+MF06.01 Keep Kestrel, add a separate selectable descent with more twists and turns | ALPINE Implemented Verified | lab/proof/menu.jpg lab/proof/course.json lab/proof/ghost.json proof/Switchback.mp4
+MF06.02 Race the previous best with course-specific recordings and a live animated ghost | ALPINE Implemented Verified | lab/proof/race.json lab/proof/inputs.json lab/proof/return.jpg proof/Switchback.mp4
+MF06.03 Check recording fidelity, slower and faster results, reload, pause, resume, ghost toggle and course isolation | ALPINE Implemented Verified | lab/proof/ghost.json lab/proof/course.json lab/proof/browser.json
+MF06.04 Preserve the existing grabs for inspection and extract reusable MotionForge inverse kinematics | ALPINE Implemented Verified | lab/proof/ik.json lab/proof/palm.json proof/ik-contract.md proof/ALPINE-Grabs.mp4 BLACKBOX.json
+MF06.05 Provide local playable, replay and instructions | ALPINE Implemented Verified | README.md proof/Switchback.json BLACKBOX.json
+MF06.06 Retain operator review of grab style and new course | Operator Partial Pending | proof/ALPINE-Grabs.mp4 proof/Switchback.mp4
+Outstanding
+1
+MF06.06 Partial Pending Operator approval pending John Barros retains artistic authority
+Missing or stale
+0
+Artistic authority requires an explicit operator decision. Measurements cannot provide it.
+ALERT. Review these items before reporting. Repeat with --review 7ecb61ddbe1173fdf8d2bf272c0a3a44181ea095eafd6a654604b54a455cfc56

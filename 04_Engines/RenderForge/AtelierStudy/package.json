@@ -1,0 +1,1 @@
+{"name":"aether-observatory","private":true,"type":"module","dependencies":{"@dimforge/rapier3d-compat":"0.21.0","postprocessing":"6.39.6","three":"0.187.0","three.quarks":"0.18.0","tone":"15.1.22"},"devDependencies":{"esbuild":"0.28.2","playwright-core":"1.65.2","three-gpu-pathtracer":"0.0.24","three-mesh-bvh":"0.10.1"}}

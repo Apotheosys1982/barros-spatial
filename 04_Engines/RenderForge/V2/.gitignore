@@ -1,0 +1,5 @@
+.cache/
+node_modules/
+generated/
+__pycache__/
+*.zip

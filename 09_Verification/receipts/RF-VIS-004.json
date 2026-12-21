@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-18T00:15:57.680923+00:00",
+  "work_order_id": "RF-VIS-004",
+  "work_order_revision": "1.0.0",
+  "operation": "Lounge technical verification only, artistic acceptance open",
+  "environment": "Chrome ANGLE Metal Apple A18 Pro 8 GiB",
+  "method": "Offline Chrome, C++ transport replay, framebuffer audit, navigation and matched image tests",
+  "input_references": [
+    "04_Engines/RenderForge/AtelierStudy/world.json",
+    "04_Engines/RenderForge/AtelierStudy/textures/study.png"
+  ],
+  "artifacts": [
+    "04_Engines/RenderForge/AtelierStudy/README.md",
+    "04_Engines/RenderForge/AtelierStudy/METRICS.md",
+    "04_Engines/RenderForge/AtelierStudy/evidence/SHA256",
+    "04_Engines/RenderForge/AtelierStudy/Atelier-Offline.zip",
+    "04_Engines/RenderForge/AtelierStudy/Atelier-Source.zip",
+    "04_Engines/RenderForge/AtelierStudy/Compare.html",
+    "04_Engines/RenderForge/AtelierStudy/Walk.mp4"
+  ],
+  "observed_results": [
+    "Native 3840x2160 HDR 4x MSAA",
+    "57.12% of lounge pixels crossed 5-code threshold",
+    "672 walkthrough frames",
+    "Re-export and build hashes matched"
+  ],
+  "errors": [],
+  "corrective_actions": [
+    "Rebaked after drape correction",
+    "Corrected glass alpha blending and texture scale"
+  ],
+  "status": "passed",
+  "checks": [
+    "Local technical scope only"
+  ],
+  "next_authorized_action": "Operator visual review"
+}

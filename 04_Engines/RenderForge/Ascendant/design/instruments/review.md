@@ -1,0 +1,6 @@
+# Instrument design review
+Simulated industrial review by instrument agent. Candidates read left to right in each row.
+
+Telescope A > B > C. A's dark compound forks and warm white tube make the altitude axis and silhouette clear against dark dome panels. The large uniform tube needs a collar and locking bosses to indicate assembly. Protect the cable from the slewing floor. B offers striking long triangles, but the girder's open ends need baffling, and the two separated footings require an extra azimuth stage. C's brass mount has beautiful gear detail. Its counterweight and extended tube would need more radial clearance than the current protected floor area.
+
+Console B > A > C. B offers real knee room, an isolating wrist rail and a strong visual connection to the pale telescope. Resolve heat dissipation and cable ports on the unillustrated rear and don't center the pillars under the user's legs. A has a remarkable rib structure but an implausibly thin top to accommodate the large analog instrument bodies. C is suited for a standing single-mode radar display. The full-height front panel provides no toe recess, and the available working area cannot separate spectra from telescope position.

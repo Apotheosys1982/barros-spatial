@@ -1,0 +1,35 @@
+{
+  "time": "2026-12-16T13:35:23.552846+00:00",
+  "inputs": {
+    "scene.json": "d63de5a2668e474ffbf5edc0ed36b3ff2f8176f8cc29f4654859ae7f328d1863",
+    "build.mjs": "7e890cbe0151c7d7bc363bcd79f63cd5a279eae3b5b4594e924817f00f9c85d7",
+    "runtime.js": "a083453307c1f0e76cbc074894d67818d70294345ac89dbc232e6524bc23d3e2",
+    "vertex": "baeff36747f186b9c0de647381464ae31597c8d7ef942ccfa0bc4a8d8f1bb50c",
+    "fragment": "a1d627ce3bb71d3717e626204dccdbb8a70f3be304ec7fae4884edbe4085d592",
+    "detail": "81aa0dfad318fd11df40b76dfd2ee5d9fcdf052fb4ea5a7d82488c13e1937875",
+    "sound.js": "31c2868b017961548d990012de6c976c27a481becac7beeffe147d89998fbc31",
+    "shafts": "13263e383253b4171a9a84e1ba5b61b54cf2a348c73246f287b7963a1e0c8767"
+  },
+  "outputs": {
+    "Micro.html.br": "1461456350e8dc0fb6928250da937351191a58dba4a52ae213d49d4ee667d16f",
+    "Fidelity.html.br": "6572647815aff158fb638dd89558f5116c5185fb62f984c4bbd74059ac54bfba",
+    "Micro.zip": "771b9d83728dae8a4e8a2795d0bcfa7ce1ab9d5710495835465a513db38c72fd",
+    "Fidelity.zip": "520c123e485ba01bbb5194e76c29cd18d37295cdbd8d936356fb7c5d51ec7ecb",
+    "Micro.html": "01ca0812808aa98e42a22360ffa24ce59e51700ff78230c3b209d6b535828d07",
+    "Fidelity.html": "71435807f9949645d8f4d408a367121025ad5a37c479c3829c3db54c111b4321",
+    "manifest.json": "f05e4306087d8bb7f541be1da524b8abb3fd46c73a1e25bb299136c50745726b",
+    "Micro.html.gz": "57591546711e8c53658512466a33b7cceeff7c3a193e15297e5cf5526b61dde1",
+    "Fidelity.html.gz": "f596a852298b60d03f258b43a7974dc53accdc8778004bd27b5d91cf45ecb715"
+  },
+  "checkpoint": {
+    "04_Engines/WorldForge/dist/index.html": "e6d95c28586b00d51eff09548492d5d268fee2c93484f431b08b49680394c86c",
+    "10_Releases/LF-INIT-001/frontier.tgz": "adec2756b75d26ff8dd1d8a84b8a885ffc1a8e44dfbc5c009afba288e0833b07"
+  },
+  "backupFiles": 258,
+  "changed": [],
+  "geometry": {
+    "triangles": 6468,
+    "bytes": 543312,
+    "sha256": "8857a0fbae393766ce3f4461943746cb598b2de3220f9c83c26ff18b7040d611"
+  }
+}

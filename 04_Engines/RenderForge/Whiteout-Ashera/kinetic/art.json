@@ -1,0 +1,64 @@
+{
+  "asset": "whiteout-kinetic-01",
+  "schema": 1,
+  "gates": [
+    {
+      "brief": "brief.md",
+      "decision": "decision.md",
+      "refinement": "pair.png",
+      "status": "pass"
+    },
+    {
+      "front": "pair.png",
+      "side": "pair.png",
+      "threeQuarter": "pair.png",
+      "closeup": "fracture.png",
+      "construction": "pair.png",
+      "specification": "spec.md",
+      "status": "pass"
+    },
+    {
+      "model": "pose.js",
+      "meshCheck": "mesh.json",
+      "comparison": "review.md",
+      "status": "pass"
+    },
+    {
+      "texture": "pair.webp",
+      "channels": "pose.js",
+      "detailRender": "cell.jpg",
+      "assessment": "review.md",
+      "status": "pass"
+    },
+    {
+      "hero": "cell.jpg",
+      "alternate": "pulse.jpg",
+      "comparison": "review.md",
+      "qa": "qa.md",
+      "qaReviewer": "kineticqa",
+      "status": "pass"
+    },
+    {
+      "status": "pending"
+    }
+  ],
+  "selected": "A",
+  "reviews": {
+    "color": "color.md",
+    "shape": "shape.md"
+  },
+  "candidates": {
+    "A": [
+      "concepts.png",
+      "top"
+    ],
+    "B": [
+      "concepts.png",
+      "middle"
+    ],
+    "C": [
+      "concepts.png",
+      "bottom"
+    ]
+  }
+}

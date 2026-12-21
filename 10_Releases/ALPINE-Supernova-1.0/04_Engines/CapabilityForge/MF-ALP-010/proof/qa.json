@@ -1,0 +1,759 @@
+{
+ "seen": {
+  "P01": 1218,
+  "G01": 463,
+  "G02": 225,
+  "P02": 1063,
+  "P03": 120,
+  "P04": 200,
+  "P05": 39,
+  "P06": 135,
+  "P07": 56,
+  "P08": 171,
+  "P09": 72,
+  "P10": 84,
+  "I01": 87
+ },
+ "switches": [
+  [
+   0,
+   "P01"
+  ],
+  [
+   7,
+   "G01"
+  ],
+  [
+   137,
+   "P01"
+  ],
+  [
+   466,
+   "G01"
+  ],
+  [
+   500,
+   "P01"
+  ],
+  [
+   700,
+   "G02"
+  ],
+  [
+   750,
+   "P02"
+  ],
+  [
+   775,
+   "P03"
+  ],
+  [
+   800,
+   "P04"
+  ],
+  [
+   821,
+   "P05"
+  ],
+  [
+   838,
+   "P06"
+  ],
+  [
+   899,
+   "P07"
+  ],
+  [
+   924,
+   "P08"
+  ],
+  [
+   957,
+   "P09"
+  ],
+  [
+   975,
+   "P10"
+  ],
+  [
+   996,
+   "P01"
+  ],
+  [
+   1022,
+   "G02"
+  ],
+  [
+   1081,
+   "P01"
+  ],
+  [
+   1276,
+   "G01"
+  ],
+  [
+   1413,
+   "P01"
+  ],
+  [
+   1472,
+   "P02"
+  ],
+  [
+   1865,
+   "P03"
+  ],
+  [
+   1908,
+   "P04"
+  ],
+  [
+   2031,
+   "P08"
+  ],
+  [
+   2086,
+   "P09"
+  ],
+  [
+   2104,
+   "P10"
+  ],
+  [
+   2125,
+   "P01"
+  ],
+  [
+   2206,
+   "G01"
+  ],
+  [
+   2331,
+   "P01"
+  ],
+  [
+   2474,
+   "G01"
+  ],
+  [
+   2511,
+   "P01"
+  ],
+  [
+   2689,
+   "G02"
+  ],
+  [
+   2805,
+   "P02"
+  ],
+  [
+   2835,
+   "P03"
+  ],
+  [
+   2862,
+   "P04"
+  ],
+  [
+   2887,
+   "P05"
+  ],
+  [
+   2909,
+   "P06"
+  ],
+  [
+   2983,
+   "P07"
+  ],
+  [
+   3014,
+   "P08"
+  ],
+  [
+   3053,
+   "P09"
+  ],
+  [
+   3071,
+   "P10"
+  ],
+  [
+   3092,
+   "P02"
+  ],
+  [
+   3697,
+   "P03"
+  ],
+  [
+   3722,
+   "P04"
+  ],
+  [
+   3753,
+   "I01"
+  ],
+  [
+   3840,
+   "P08"
+  ],
+  [
+   3884,
+   "P09"
+  ],
+  [
+   3902,
+   "P10"
+  ],
+  [
+   3923,
+   "P02"
+  ]
+ ],
+ "modes": {
+  "base": [
+   {
+    "t": 30,
+    "p": "",
+    "geo": 50,
+    "tex": 94,
+    "ghost": false,
+    "q": "{\"schema\":4,\"chain\":0,\"course\":\"ridge\",\"run\":0,\"mode\":\"gates\",\"surface\":\"Mountain\",\"ticks\":30,\"seq\":2,\"s\":0.19206742277542477,\"x\":-0.0343619439792031,\"v\":1.4426678718974664,\"heading\":-0.2787337858829132,\"edge\":-0.917915001376101,\"yaw\":-0.22340035239207945,\"camera\":-0.03035209090033586,\"compress\":0.38333655649660825,\"height\":0,\"vy\":0,\"jumpTick\":-1,\"initialFlex\":0,\"dip\":0,\"lift\":0,\"flight\":0,\"absorb\":0,\"phase\":\"\",\"transfer\":-0.6209924766755489,\"rampId\":-1,\"launchS\":0,\"launchY\":0,\"launchRate\":0,\"launchV\":0,\"hang\":0,\"runIn\":0,\"turns\":0,\"rotation\":0,\"grabbing\":\"\",\"grab\":0,\"style\":0,\"peak\":0,\"airtime\":0,\"tip\":-0.00169877597775029,\"manual\":false,\"fromStyle\":false,\"grabAt\":0,\"spinAt\":0,\"pendingSpin\":0,\"pendingGrab\":\"\",\"impact\":0,\"cool\":0,\"brake\":0,\"requested\":-1,\"gate\":0,\"score\":0,\"complete\":false,\"fromJump\":false,\"boundary\":false,\"segment\":\"Drop In\",\"drop\":0.010513653553657475,\"grade\":0.054744810507031255,\"snow\":\"Groomed\"}"
+   },
+   {
+    "t": 556,
+    "p": "",
+    "geo": 54,
+    "tex": 106,
+    "ghost": true,
+    "q": "{\"schema\":4,\"chain\":0,\"course\":\"ridge\",\"run\":0,\"mode\":\"gates\",\"surface\":\"Mountain\",\"ticks\":556,\"seq\":3,\"s\":36.20051412210642,\"x\":-4.336888432049619,\"v\":15.296446085199868,\"heading\":-0.08322204430592407,\"edge\":-0.004133287932950936,\"yaw\":-0.10253904964685166,\"camera\":-0.048218251028325304,\"compress\":0.09551440949691582,\"height\":0,\"vy\":0,\"jumpTick\":-1,\"initialFlex\":0,\"dip\":0,\"lift\":0,\"flight\":0,\"absorb\":0,\"phase\":\"\",\"transfer\":-0.052502765714403384,\"rampId\":-1,\"launchS\":0,\"launchY\":0,\"launchRate\":0,\"launchV\":0,\"hang\":0,\"runIn\":0,\"turns\":0,\"rotation\":0,\"grabbing\":\"\",\"grab\":0,\"style\":0,\"peak\":0,\"airtime\":0,\"tip\":0.0021376378687990027,\"manual\":false,\"fromStyle\":false,\"grabAt\":0,\"spinAt\":0,\"pendingSpin\":0,\"pendingGrab\":\"\",\"impact\":0,\"cool\":0,\"brake\":0,\"requested\":0,\"gate\":1,\"score\":1,\"complete\":false,\"fromJump\":false,\"boundary\":false,\"segment\":\"Drop In\",\"drop\":8.27324511536025,\"grade\":0.3885331690915164,\"snow\":\"Groomed\"}"
+   },
+   {
+    "t": 2806,
+    "p": "",
+    "geo": 54,
+    "tex": 106,
+    "ghost": false,
+    "q": "{\"schema\":4,\"chain\":0,\"course\":\"ridge\",\"run\":0,\"mode\":\"gates\",\"surface\":\"Mountain\",\"ticks\":2806,\"seq\":19,\"s\":309.544080376591,\"x\":0.5892660601277722,\"v\":14.946302887298495,\"heading\":0.4714190408664171,\"edge\":0.47233580873101033,\"yaw\":0.5591768805484416,\"camera\":0.14715835287025722,\"compress\":0.6007233361428411,\"height\":0,\"vy\":0,\"jumpTick\":8.609997585926529,\"initialFlex\":0.4699015336076786,\"dip\":0.22551654609389624,\"lift\":0,\"flight\":0,\"absorb\":0,\"phase\":\"Crouch\",\"transfer\":0.8561816841893997,\"rampId\":2,\"launchS\":189.06692098225926,\"launchY\":-54.37493928404969,\"launchRate\":16.28797088638179,\"launchV\":4.426960971315529,\"hang\":208,\"runIn\":4.341327786099271,\"turns\":2,\"rotation\":0,\"grabbing\":\"Weddle\",\"grab\":0,\"style\":820,\"peak\":0,\"airtime\":1.7333333333333334,\"tip\":0.3026851240367927,\"manual\":false,\"fromStyle\":false,\"grabAt\":0.13,\"spinAt\":0.055,\"pendingSpin\":0,\"pendingGrab\":\"\",\"impact\":0,\"cool\":0,\"brake\":0,\"requested\":0,\"gate\":10,\"score\":10,\"complete\":false,\"fromJump\":false,\"boundary\":false,\"segment\":\"Raven’s Arc\",\"drop\":92.89040512243452,\"grade\":-0.1314147809678287,\"snow\":\"Powder\"}"
+   },
+   {
+    "t": 2845,
+    "p": "",
+    "geo": 58,
+    "tex": 106,
+    "ghost": false,
+    "q": "{\"schema\":4,\"chain\":0,\"course\":\"ridge\",\"run\":0,\"mode\":\"gates\",\"surface\":\"Mountain\",\"ticks\":2845,\"seq\":20,\"s\":313.4713543201417,\"x\":1.9648672153891842,\"v\":13.833862810570274,\"heading\":0.16599471178185762,\"edge\":0.02127835144524812,\"yaw\":0.21882406522280437,\"camera\":0.10354746436932492,\"compress\":-0.11678901761804916,\"height\":0.26881742862879227,\"vy\":5.24,\"jumpTick\":47,\"initialFlex\":0.4699015336076786,\"dip\":0,\"lift\":0.9964079112174337,\"flight\":0.014705882352941176,\"absorb\":0,\"phase\":\"Takeoff\",\"transfer\":0.15603734275572273,\"rampId\":2,\"launchS\":313.07019654048554,\"launchY\":-92.00325917476837,\"launchRate\":12.034733389684154,\"launchV\":5.6,\"hang\":205,\"runIn\":4.341327786099271,\"turns\":2,\"rotation\":0,\"grabbing\":\"Weddle\",\"grab\":0,\"style\":820,\"peak\":0.26881742862879227,\"airtime\":1.7333333333333334,\"tip\":0.40395192448647865,\"manual\":false,\"fromStyle\":false,\"grabAt\":0.13,\"spinAt\":0.055,\"pendingSpin\":0,\"pendingGrab\":\"\",\"impact\":0,\"cool\":0,\"brake\":0,\"requested\":0,\"gate\":10,\"score\":10,\"complete\":false,\"fromJump\":false,\"boundary\":false,\"segment\":\"Raven’s Arc\",\"drop\":92.09520814046593,\"grade\":0.22717301025384898,\"snow\":\"Powder\"}"
+   },
+   {
+    "t": 2873,
+    "p": "",
+    "geo": 58,
+    "tex": 106,
+    "ghost": false,
+    "q": "{\"schema\":4,\"chain\":0,\"course\":\"ridge\",\"run\":0,\"mode\":\"gates\",\"surface\":\"Mountain\",\"ticks\":2873,\"seq\":20,\"s\":316.2794587777348,\"x\":2.3492795067883745,\"v\":13.833862810570274,\"heading\":0.0848333926965194,\"edge\":0.008367514261224755,\"yaw\":0.10679131529934496,\"camera\":0.06405268815418902,\"compress\":0.14993446074887223,\"height\":2.329083856532346,\"vy\":2.720000000000004,\"jumpTick\":75,\"initialFlex\":0.4699015336076786,\"dip\":0,\"lift\":0.7020051885039018,\"flight\":0.15196078431372548,\"absorb\":0,\"phase\":\"720°\",\"transfer\":0.04013802473585258,\"rampId\":2,\"launchS\":313.07019654048554,\"launchY\":-92.00325917476837,\"launchRate\":12.034733389684154,\"launchV\":5.6,\"hang\":205,\"runIn\":4.341327786099271,\"turns\":2,\"rotation\":0.41495068024510134,\"grabbing\":\"Weddle\",\"grab\":0.025609283502075426,\"style\":820,\"peak\":2.329083856532346,\"airtime\":1.7333333333333334,\"tip\":0.21798034926681817,\"manual\":false,\"fromStyle\":false,\"grabAt\":0.13,\"spinAt\":0.055,\"pendingSpin\":0,\"pendingGrab\":\"\",\"impact\":0,\"cool\":0,\"brake\":0,\"requested\":0,\"gate\":10,\"score\":10,\"complete\":false,\"fromJump\":false,\"boundary\":false,\"segment\":\"Raven’s Arc\",\"drop\":93.25249924594088,\"grade\":0.44294007846602657,\"snow\":\"Powder\"}"
+   },
+   {
+    "t": 2893,
+    "p": "",
+    "geo": 58,
+    "tex": 106,
+    "ghost": false,
+    "q": "{\"schema\":4,\"chain\":0,\"course\":\"ridge\",\"run\":0,\"mode\":\"gates\",\"surface\":\"Mountain\",\"ticks\":2893,\"seq\":20,\"s\":318.2852476760156,\"x\":2.5032889120228723,\"v\":13.833862810570274,\"heading\":0.053108899194104685,\"edge\":0.004296025065462141,\"yaw\":0.06613456439733571,\"camera\":0.04378651341426043,\"compress\":0.4696060293012774,\"height\":3.783340358042941,\"vy\":0.9200000000000045,\"jumpTick\":95,\"initialFlex\":0.4699015336076786,\"dip\":0,\"lift\":0.35887053233992017,\"flight\":0.25,\"absorb\":0,\"phase\":\"720° + Weddle\",\"transfer\":0.016378527724024112,\"rampId\":2,\"launchS\":313.07019654048554,\"launchY\":-92.00325917476837,\"launchRate\":12.034733389684154,\"launchV\":5.6,\"hang\":205,\"runIn\":4.341327786099271,\"turns\":2,\"rotation\":1.54541069629033,\"grabbing\":\"Weddle\",\"grab\":0.5325881482699104,\"style\":820,\"peak\":3.783340358042941,\"airtime\":1.7333333333333334,\"tip\":0.0377656371612778,\"manual\":false,\"fromStyle\":false,\"grabAt\":0.13,\"spinAt\":0.055,\"pendingSpin\":0,\"pendingGrab\":\"\",\"impact\":0,\"cool\":0,\"brake\":0,\"requested\":0,\"gate\":10,\"score\":10,\"complete\":false,\"fromJump\":false,\"boundary\":false,\"segment\":\"Raven’s Arc\",\"drop\":94.41485557058104,\"grade\":0.496259376158344,\"snow\":\"Powder\"}"
+   },
+   {
+    "t": 2944,
+    "p": "",
+    "geo": 58,
+    "tex": 106,
+    "ghost": false,
+    "q": "{\"schema\":4,\"chain\":0,\"course\":\"ridge\",\"run\":0,\"mode\":\"gates\",\"surface\":\"Mountain\",\"ticks\":2944,\"seq\":20,\"s\":323.40000936663165,\"x\":2.692119395014667,\"v\":13.833862810570274,\"heading\":0.01953329525481329,\"edge\":0.000784812998377504,\"yaw\":0.022562107593861742,\"camera\":0.01588061129587306,\"compress\":0.86,\"height\":5.480556632021153,\"vy\":-3.6699999999999937,\"jumpTick\":146,\"initialFlex\":0.4699015336076786,\"dip\":0,\"lift\":0,\"flight\":0.5,\"absorb\":0,\"phase\":\"720° + Weddle\",\"transfer\":0.0021339500038359063,\"rampId\":2,\"launchS\":313.07019654048554,\"launchY\":-92.00325917476837,\"launchRate\":12.034733389684154,\"launchV\":5.6,\"hang\":205,\"runIn\":4.341327786099271,\"turns\":2,\"rotation\":6.283185307179588,\"grabbing\":\"Weddle\",\"grab\":1,\"style\":820,\"peak\":5.528435804678788,\"airtime\":1.7333333333333334,\"tip\":-0.09,\"manual\":false,\"fromStyle\":false,\"grabAt\":0.13,\"spinAt\":0.055,\"pendingSpin\":0,\"pendingGrab\":\"\",\"impact\":0,\"cool\":0,\"brake\":0,\"requested\":0,\"gate\":10,\"score\":10,\"complete\":false,\"fromJump\":false,\"boundary\":false,\"segment\":\"Raven’s Arc\",\"drop\":96.69959859003802,\"grade\":0.1753373555655488,\"snow\":\"Powder\"}"
+   },
+   {
+    "t": 2990,
+    "p": "",
+    "geo": 58,
+    "tex": 106,
+    "ghost": false,
+    "q": "{\"schema\":4,\"chain\":0,\"course\":\"ridge\",\"run\":0,\"mode\":\"gates\",\"surface\":\"Mountain\",\"ticks\":2990,\"seq\":20,\"s\":328.0133238326775,\"x\":2.7742422060862997,\"v\":13.833862810570274,\"heading\":0.013522375002069953,\"edge\":0.00016937448269721677,\"yaw\":0.013720762092396645,\"camera\":0.00728120129145386,\"compress\":0.6545807513489215,\"height\":4.003179809031027,\"vy\":-7.809999999999987,\"jumpTick\":192,\"initialFlex\":0.4699015336076786,\"dip\":0,\"lift\":0,\"flight\":0.7254901960784313,\"absorb\":0,\"phase\":\"720° + Weddle\",\"transfer\":0.00041146034987469486,\"rampId\":2,\"launchS\":313.07019654048554,\"launchY\":-92.00325917476837,\"launchRate\":12.034733389684154,\"launchV\":5.6,\"hang\":205,\"runIn\":4.341327786099271,\"turns\":2,\"rotation\":10.650159119513297,\"grabbing\":\"Weddle\",\"grab\":0.5983566997271574,\"style\":820,\"peak\":5.528435804678788,\"airtime\":1.7333333333333334,\"tip\":-0.06834644249892366,\"manual\":false,\"fromStyle\":false,\"grabAt\":0.13,\"spinAt\":0.055,\"pendingSpin\":0,\"pendingGrab\":\"\",\"impact\":0,\"cool\":0,\"brake\":0,\"requested\":0,\"gate\":10,\"score\":10,\"complete\":false,\"fromJump\":false,\"boundary\":false,\"segment\":\"Raven’s Arc\",\"drop\":97.42401738120577,\"grade\":0.1147552297530216,\"snow\":\"Powder\"}"
+   },
+   {
+    "t": 3020,
+    "p": "",
+    "geo": 58,
+    "tex": 106,
+    "ghost": false,
+    "q": "{\"schema\":4,\"chain\":0,\"course\":\"ridge\",\"run\":0,\"mode\":\"gates\",\"surface\":\"Mountain\",\"ticks\":3020,\"seq\":20,\"s\":331.0220071800987,\"x\":2.821092640575962,\"v\":13.833862810570274,\"heading\":0.013880013020340856,\"edge\":0.00006230939004335425,\"yaw\":0.013328509613333003,\"camera\":0.005412379373974863,\"compress\":0.3159189080284883,\"height\":2.096852132783472,\"vy\":-10.509999999999984,\"jumpTick\":222,\"initialFlex\":0.4699015336076786,\"dip\":0,\"lift\":0,\"flight\":0.8725490196078431,\"absorb\":0,\"phase\":\"Reach\",\"transfer\":0.0001469537598889631,\"rampId\":2,\"launchS\":313.07019654048554,\"launchY\":-92.00325917476837,\"launchRate\":12.034733389684154,\"launchV\":5.6,\"hang\":205,\"runIn\":4.341327786099271,\"turns\":2,\"rotation\":12.330101680269667,\"grabbing\":\"Weddle\",\"grab\":0,\"style\":820,\"peak\":5.528435804678788,\"airtime\":1.7333333333333334,\"tip\":-0.03508072859634113,\"manual\":false,\"fromStyle\":false,\"grabAt\":0.13,\"spinAt\":0.055,\"pendingSpin\":0,\"pendingGrab\":\"\",\"impact\":0,\"cool\":0,\"brake\":0,\"requested\":0,\"gate\":10,\"score\":10,\"complete\":false,\"fromJump\":false,\"boundary\":false,\"segment\":\"Raven’s Arc\",\"drop\":97.79630130137578,\"grade\":0.12013878664407729,\"snow\":\"Powder\"}"
+   },
+   {
+    "t": 3060,
+    "p": "",
+    "geo": 58,
+    "tex": 106,
+    "ghost": false,
+    "q": "{\"schema\":4,\"chain\":0,\"course\":\"ridge\",\"run\":0,\"mode\":\"gates\",\"surface\":\"Mountain\",\"ticks\":3060,\"seq\":22,\"s\":335.12709062144916,\"x\":3.0727692834915348,\"v\":14.07249744982789,\"heading\":0.17516094674862498,\"edge\":0.8111325533659441,\"yaw\":0.16045084121101796,\"camera\":0.01784081831964582,\"compress\":1.0099797615331132,\"height\":0,\"vy\":0,\"jumpTick\":-1,\"initialFlex\":0.4699015336076786,\"dip\":0,\"lift\":0,\"flight\":0,\"absorb\":0.9999302121831489,\"phase\":\"Recover\",\"transfer\":0.44629376370745444,\"rampId\":2,\"launchS\":313.07019654048554,\"launchY\":-92.00325917476837,\"launchRate\":12.034733389684154,\"launchV\":5.6,\"hang\":205,\"runIn\":4.341327786099271,\"turns\":2,\"rotation\":0,\"grabbing\":\"Weddle\",\"grab\":0,\"style\":1640,\"peak\":5.528435804678788,\"airtime\":1.7083333333333333,\"tip\":0.04637136352776905,\"manual\":false,\"fromStyle\":false,\"grabAt\":0.13,\"spinAt\":0.055,\"pendingSpin\":0,\"pendingGrab\":\"\",\"impact\":0.4749999999999983,\"cool\":0.343333333333333,\"brake\":0,\"requested\":1,\"gate\":11,\"score\":11,\"complete\":false,\"fromJump\":false,\"boundary\":false,\"segment\":\"Raven’s Arc\",\"drop\":98.44417546237992,\"grade\":0.1855921615350842,\"snow\":\"Powder\"}"
+   },
+   {
+    "t": 3082,
+    "p": "",
+    "geo": 58,
+    "tex": 106,
+    "ghost": false,
+    "q": "{\"schema\":4,\"chain\":0,\"course\":\"ridge\",\"run\":0,\"mode\":\"gates\",\"surface\":\"Mountain\",\"ticks\":3082,\"seq\":22,\"s\":337.4610496719026,\"x\":3.783216984532983,\"v\":14.414000868357695,\"heading\":0.3550124857123605,\"edge\":0.969803920589427,\"yaw\":0.3681585929610452,\"camera\":0.05467794391406046,\"compress\":0.849266717198006,\"height\":0,\"vy\":0,\"jumpTick\":-1,\"initialFlex\":0.4699015336076786,\"dip\":0,\"lift\":0,\"flight\":0,\"absorb\":0.4457473006827791,\"phase\":\"Recover\",\"transfer\":0.7970008073871002,\"rampId\":2,\"launchS\":313.07019654048554,\"launchY\":-92.00325917476837,\"launchRate\":12.034733389684154,\"launchV\":5.6,\"hang\":205,\"runIn\":4.341327786099271,\"turns\":2,\"rotation\":0,\"grabbing\":\"Weddle\",\"grab\":0,\"style\":1640,\"peak\":5.528435804678788,\"airtime\":1.7083333333333333,\"tip\":0.009617816671763146,\"manual\":false,\"fromStyle\":false,\"grabAt\":0.13,\"spinAt\":0.055,\"pendingSpin\":0,\"pendingGrab\":\"\",\"impact\":0,\"cool\":0.1599999999999994,\"brake\":0,\"requested\":1,\"gate\":11,\"score\":11,\"complete\":false,\"fromJump\":false,\"boundary\":false,\"segment\":\"Raven’s Arc\",\"drop\":98.98026816338815,\"grade\":0.24184538150203172,\"snow\":\"Powder\"}"
+   },
+   {
+    "t": 3783,
+    "p": "",
+    "geo": 59,
+    "tex": 106,
+    "ghost": false,
+    "q": "{\"schema\":4,\"chain\":0,\"course\":\"ridge\",\"run\":0,\"mode\":\"gates\",\"surface\":\"Mountain\",\"ticks\":3783,\"seq\":27,\"s\":434.7811100033639,\"x\":0.2505670945267602,\"v\":20.627026873038346,\"heading\":0.34064419352813,\"edge\":0.5451136440437565,\"yaw\":0.4311795258019076,\"camera\":0.10338023501663472,\"compress\":0.86,\"height\":4.599632894803774,\"vy\":-3.0919489455737805,\"jumpTick\":122,\"initialFlex\":0.7200000000000004,\"dip\":0,\"lift\":0,\"flight\":0.45348837209302323,\"absorb\":0,\"phase\":\"360° + Indy\",\"transfer\":0.7960646312258486,\"rampId\":3,\"launchS\":422.1159403926155,\"launchY\":-121.32018614503765,\"launchRate\":19.238232320124972,\"launchV\":4.018051054426216,\"hang\":173,\"runIn\":7.676574478733016,\"turns\":1,\"rotation\":2.650844939237009,\"grabbing\":\"Indy\",\"grab\":1,\"style\":1640,\"peak\":4.599632894803774,\"airtime\":1.7083333333333333,\"tip\":-0.08904090312675991,\"manual\":false,\"fromStyle\":false,\"grabAt\":0.13,\"spinAt\":0.055,\"pendingSpin\":0,\"pendingGrab\":\"\",\"impact\":0,\"cool\":0,\"brake\":0,\"requested\":0,\"gate\":14,\"score\":14,\"complete\":false,\"fromJump\":false,\"boundary\":false,\"segment\":\"Station Run\",\"drop\":125.66275555938893,\"grade\":0.14935017219124966,\"snow\":\"Packed\"}"
+   },
+   {
+    "t": 3932,
+    "p": "",
+    "geo": 59,
+    "tex": 106,
+    "ghost": false,
+    "q": "{\"schema\":4,\"chain\":0,\"course\":\"ridge\",\"run\":0,\"mode\":\"gates\",\"surface\":\"Mountain\",\"ticks\":3932,\"seq\":30,\"s\":459,\"x\":0.6035368368267393,\"v\":20.217044846842363,\"heading\":-0.10589186033475105,\"edge\":-0.028653031929534677,\"yaw\":-0.14183853893138398,\"camera\":-0.03810476059111264,\"compress\":0.7200202384668868,\"height\":0,\"vy\":0,\"jumpTick\":-1,\"initialFlex\":0.7200000000000004,\"dip\":0,\"lift\":0,\"flight\":0,\"absorb\":0.00006978781685096358,\"phase\":\"Recover\",\"transfer\":-0.16939991416093458,\"rampId\":3,\"launchS\":422.1159403926155,\"launchY\":-121.32018614503765,\"launchRate\":19.238232320124972,\"launchV\":4.018051054426216,\"hang\":173,\"runIn\":7.676574478733016,\"turns\":1,\"rotation\":0,\"grabbing\":\"Indy\",\"grab\":0,\"style\":2100,\"peak\":4.599632894803774,\"airtime\":1.4416666666666667,\"tip\":-0.000026373265826226157,\"manual\":false,\"fromStyle\":false,\"grabAt\":0.13,\"spinAt\":0.055,\"pendingSpin\":0,\"pendingGrab\":\"\",\"impact\":0,\"cool\":0.001666666666666091,\"brake\":0,\"requested\":0,\"gate\":15,\"score\":15,\"complete\":true,\"fromJump\":false,\"boundary\":false,\"segment\":\"Station Run\",\"drop\":126.96926738820055,\"grade\":0.0068670498080817335,\"snow\":\"Packed\"}"
+   }
+  ],
+  "cut": [
+   {
+    "t": 30,
+    "p": "G01",
+    "geo": 59,
+    "tex": 106,
+    "ghost": false,
+    "q": "{\"schema\":4,\"chain\":0,\"course\":\"ridge\",\"run\":0,\"mode\":\"gates\",\"surface\":\"Mountain\",\"ticks\":30,\"seq\":2,\"s\":0.19206742277542477,\"x\":-0.0343619439792031,\"v\":1.4426678718974664,\"heading\":-0.2787337858829132,\"edge\":-0.917915001376101,\"yaw\":-0.22340035239207945,\"camera\":-0.03035209090033586,\"compress\":0.38333655649660825,\"height\":0,\"vy\":0,\"jumpTick\":-1,\"initialFlex\":0,\"dip\":0,\"lift\":0,\"flight\":0,\"absorb\":0,\"phase\":\"\",\"transfer\":-0.6209924766755489,\"rampId\":-1,\"launchS\":0,\"launchY\":0,\"launchRate\":0,\"launchV\":0,\"hang\":0,\"runIn\":0,\"turns\":0,\"rotation\":0,\"grabbing\":\"\",\"grab\":0,\"style\":0,\"peak\":0,\"airtime\":0,\"tip\":-0.00169877597775029,\"manual\":false,\"fromStyle\":false,\"grabAt\":0,\"spinAt\":0,\"pendingSpin\":0,\"pendingGrab\":\"\",\"impact\":0,\"cool\":0,\"brake\":0,\"requested\":-1,\"gate\":0,\"score\":0,\"complete\":false,\"fromJump\":false,\"boundary\":false,\"segment\":\"Drop In\",\"drop\":0.010513653553657475,\"grade\":0.054744810507031255,\"snow\":\"Groomed\"}"
+   },
+   {
+    "t": 556,
+    "p": "P01",
+    "geo": 59,
+    "tex": 107,
+    "ghost": true,
+    "q": "{\"schema\":4,\"chain\":0,\"course\":\"ridge\",\"run\":0,\"mode\":\"gates\",\"surface\":\"Mountain\",\"ticks\":556,\"seq\":3,\"s\":36.20051412210642,\"x\":-4.336888432049619,\"v\":15.296446085199868,\"heading\":-0.08322204430592407,\"edge\":-0.004133287932950936,\"yaw\":-0.10253904964685166,\"camera\":-0.048218251028325304,\"compress\":0.09551440949691582,\"height\":0,\"vy\":0,\"jumpTick\":-1,\"initialFlex\":0,\"dip\":0,\"lift\":0,\"flight\":0,\"absorb\":0,\"phase\":\"\",\"transfer\":-0.052502765714403384,\"rampId\":-1,\"launchS\":0,\"launchY\":0,\"launchRate\":0,\"launchV\":0,\"hang\":0,\"runIn\":0,\"turns\":0,\"rotation\":0,\"grabbing\":\"\",\"grab\":0,\"style\":0,\"peak\":0,\"airtime\":0,\"tip\":0.0021376378687990027,\"manual\":false,\"fromStyle\":false,\"grabAt\":0,\"spinAt\":0,\"pendingSpin\":0,\"pendingGrab\":\"\",\"impact\":0,\"cool\":0,\"brake\":0,\"requested\":0,\"gate\":1,\"score\":1,\"complete\":false,\"fromJump\":false,\"boundary\":false,\"segment\":\"Drop In\",\"drop\":8.27324511536025,\"grade\":0.3885331690915164,\"snow\":\"Groomed\"}"
+   },
+   {
+    "t": 2806,
+    "p": "P02",
+    "geo": 59,
+    "tex": 107,
+    "ghost": false,
+    "q": "{\"schema\":4,\"chain\":0,\"course\":\"ridge\",\"run\":0,\"mode\":\"gates\",\"surface\":\"Mountain\",\"ticks\":2806,\"seq\":19,\"s\":309.544080376591,\"x\":0.5892660601277722,\"v\":14.946302887298495,\"heading\":0.4714190408664171,\"edge\":0.47233580873101033,\"yaw\":0.5591768805484416,\"camera\":0.14715835287025722,\"compress\":0.6007233361428411,\"height\":0,\"vy\":0,\"jumpTick\":8.609997585926529,\"initialFlex\":0.4699015336076786,\"dip\":0.22551654609389624,\"lift\":0,\"flight\":0,\"absorb\":0,\"phase\":\"Crouch\",\"transfer\":0.8561816841893997,\"rampId\":2,\"launchS\":189.06692098225926,\"launchY\":-54.37493928404969,\"launchRate\":16.28797088638179,\"launchV\":4.426960971315529,\"hang\":208,\"runIn\":4.341327786099271,\"turns\":2,\"rotation\":0,\"grabbing\":\"Weddle\",\"grab\":0,\"style\":820,\"peak\":0,\"airtime\":1.7333333333333334,\"tip\":0.3026851240367927,\"manual\":false,\"fromStyle\":false,\"grabAt\":0.13,\"spinAt\":0.055,\"pendingSpin\":0,\"pendingGrab\":\"\",\"impact\":0,\"cool\":0,\"brake\":0,\"requested\":0,\"gate\":10,\"score\":10,\"complete\":false,\"fromJump\":false,\"boundary\":false,\"segment\":\"Raven’s Arc\",\"drop\":92.89040512243452,\"grade\":-0.1314147809678287,\"snow\":\"Powder\"}"
+   },
+   {
+    "t": 2845,
+    "p": "P03",
+    "geo": 59,
+    "tex": 107,
+    "ghost": false,
+    "q": "{\"schema\":4,\"chain\":0,\"course\":\"ridge\",\"run\":0,\"mode\":\"gates\",\"surface\":\"Mountain\",\"ticks\":2845,\"seq\":20,\"s\":313.4713543201417,\"x\":1.9648672153891842,\"v\":13.833862810570274,\"heading\":0.16599471178185762,\"edge\":0.02127835144524812,\"yaw\":0.21882406522280437,\"camera\":0.10354746436932492,\"compress\":-0.11678901761804916,\"height\":0.26881742862879227,\"vy\":5.24,\"jumpTick\":47,\"initialFlex\":0.4699015336076786,\"dip\":0,\"lift\":0.9964079112174337,\"flight\":0.014705882352941176,\"absorb\":0,\"phase\":\"Takeoff\",\"transfer\":0.15603734275572273,\"rampId\":2,\"launchS\":313.07019654048554,\"launchY\":-92.00325917476837,\"launchRate\":12.034733389684154,\"launchV\":5.6,\"hang\":205,\"runIn\":4.341327786099271,\"turns\":2,\"rotation\":0,\"grabbing\":\"Weddle\",\"grab\":0,\"style\":820,\"peak\":0.26881742862879227,\"airtime\":1.7333333333333334,\"tip\":0.40395192448647865,\"manual\":false,\"fromStyle\":false,\"grabAt\":0.13,\"spinAt\":0.055,\"pendingSpin\":0,\"pendingGrab\":\"\",\"impact\":0,\"cool\":0,\"brake\":0,\"requested\":0,\"gate\":10,\"score\":10,\"complete\":false,\"fromJump\":false,\"boundary\":false,\"segment\":\"Raven’s Arc\",\"drop\":92.09520814046593,\"grade\":0.22717301025384898,\"snow\":\"Powder\"}"
+   },
+   {
+    "t": 2873,
+    "p": "P04",
+    "geo": 59,
+    "tex": 107,
+    "ghost": false,
+    "q": "{\"schema\":4,\"chain\":0,\"course\":\"ridge\",\"run\":0,\"mode\":\"gates\",\"surface\":\"Mountain\",\"ticks\":2873,\"seq\":20,\"s\":316.2794587777348,\"x\":2.3492795067883745,\"v\":13.833862810570274,\"heading\":0.0848333926965194,\"edge\":0.008367514261224755,\"yaw\":0.10679131529934496,\"camera\":0.06405268815418902,\"compress\":0.14993446074887223,\"height\":2.329083856532346,\"vy\":2.720000000000004,\"jumpTick\":75,\"initialFlex\":0.4699015336076786,\"dip\":0,\"lift\":0.7020051885039018,\"flight\":0.15196078431372548,\"absorb\":0,\"phase\":\"720°\",\"transfer\":0.04013802473585258,\"rampId\":2,\"launchS\":313.07019654048554,\"launchY\":-92.00325917476837,\"launchRate\":12.034733389684154,\"launchV\":5.6,\"hang\":205,\"runIn\":4.341327786099271,\"turns\":2,\"rotation\":0.41495068024510134,\"grabbing\":\"Weddle\",\"grab\":0.025609283502075426,\"style\":820,\"peak\":2.329083856532346,\"airtime\":1.7333333333333334,\"tip\":0.21798034926681817,\"manual\":false,\"fromStyle\":false,\"grabAt\":0.13,\"spinAt\":0.055,\"pendingSpin\":0,\"pendingGrab\":\"\",\"impact\":0,\"cool\":0,\"brake\":0,\"requested\":0,\"gate\":10,\"score\":10,\"complete\":false,\"fromJump\":false,\"boundary\":false,\"segment\":\"Raven’s Arc\",\"drop\":93.25249924594088,\"grade\":0.44294007846602657,\"snow\":\"Powder\"}"
+   },
+   {
+    "t": 2893,
+    "p": "P05",
+    "geo": 59,
+    "tex": 107,
+    "ghost": false,
+    "q": "{\"schema\":4,\"chain\":0,\"course\":\"ridge\",\"run\":0,\"mode\":\"gates\",\"surface\":\"Mountain\",\"ticks\":2893,\"seq\":20,\"s\":318.2852476760156,\"x\":2.5032889120228723,\"v\":13.833862810570274,\"heading\":0.053108899194104685,\"edge\":0.004296025065462141,\"yaw\":0.06613456439733571,\"camera\":0.04378651341426043,\"compress\":0.4696060293012774,\"height\":3.783340358042941,\"vy\":0.9200000000000045,\"jumpTick\":95,\"initialFlex\":0.4699015336076786,\"dip\":0,\"lift\":0.35887053233992017,\"flight\":0.25,\"absorb\":0,\"phase\":\"720° + Weddle\",\"transfer\":0.016378527724024112,\"rampId\":2,\"launchS\":313.07019654048554,\"launchY\":-92.00325917476837,\"launchRate\":12.034733389684154,\"launchV\":5.6,\"hang\":205,\"runIn\":4.341327786099271,\"turns\":2,\"rotation\":1.54541069629033,\"grabbing\":\"Weddle\",\"grab\":0.5325881482699104,\"style\":820,\"peak\":3.783340358042941,\"airtime\":1.7333333333333334,\"tip\":0.0377656371612778,\"manual\":false,\"fromStyle\":false,\"grabAt\":0.13,\"spinAt\":0.055,\"pendingSpin\":0,\"pendingGrab\":\"\",\"impact\":0,\"cool\":0,\"brake\":0,\"requested\":0,\"gate\":10,\"score\":10,\"complete\":false,\"fromJump\":false,\"boundary\":false,\"segment\":\"Raven’s Arc\",\"drop\":94.41485557058104,\"grade\":0.496259376158344,\"snow\":\"Powder\"}"
+   },
+   {
+    "t": 2944,
+    "p": "P06",
+    "geo": 59,
+    "tex": 107,
+    "ghost": false,
+    "q": "{\"schema\":4,\"chain\":0,\"course\":\"ridge\",\"run\":0,\"mode\":\"gates\",\"surface\":\"Mountain\",\"ticks\":2944,\"seq\":20,\"s\":323.40000936663165,\"x\":2.692119395014667,\"v\":13.833862810570274,\"heading\":0.01953329525481329,\"edge\":0.000784812998377504,\"yaw\":0.022562107593861742,\"camera\":0.01588061129587306,\"compress\":0.86,\"height\":5.480556632021153,\"vy\":-3.6699999999999937,\"jumpTick\":146,\"initialFlex\":0.4699015336076786,\"dip\":0,\"lift\":0,\"flight\":0.5,\"absorb\":0,\"phase\":\"720° + Weddle\",\"transfer\":0.0021339500038359063,\"rampId\":2,\"launchS\":313.07019654048554,\"launchY\":-92.00325917476837,\"launchRate\":12.034733389684154,\"launchV\":5.6,\"hang\":205,\"runIn\":4.341327786099271,\"turns\":2,\"rotation\":6.283185307179588,\"grabbing\":\"Weddle\",\"grab\":1,\"style\":820,\"peak\":5.528435804678788,\"airtime\":1.7333333333333334,\"tip\":-0.09,\"manual\":false,\"fromStyle\":false,\"grabAt\":0.13,\"spinAt\":0.055,\"pendingSpin\":0,\"pendingGrab\":\"\",\"impact\":0,\"cool\":0,\"brake\":0,\"requested\":0,\"gate\":10,\"score\":10,\"complete\":false,\"fromJump\":false,\"boundary\":false,\"segment\":\"Raven’s Arc\",\"drop\":96.69959859003802,\"grade\":0.1753373555655488,\"snow\":\"Powder\"}"
+   },
+   {
+    "t": 2990,
+    "p": "P07",
+    "geo": 59,
+    "tex": 107,
+    "ghost": false,
+    "q": "{\"schema\":4,\"chain\":0,\"course\":\"ridge\",\"run\":0,\"mode\":\"gates\",\"surface\":\"Mountain\",\"ticks\":2990,\"seq\":20,\"s\":328.0133238326775,\"x\":2.7742422060862997,\"v\":13.833862810570274,\"heading\":0.013522375002069953,\"edge\":0.00016937448269721677,\"yaw\":0.013720762092396645,\"camera\":0.00728120129145386,\"compress\":0.6545807513489215,\"height\":4.003179809031027,\"vy\":-7.809999999999987,\"jumpTick\":192,\"initialFlex\":0.4699015336076786,\"dip\":0,\"lift\":0,\"flight\":0.7254901960784313,\"absorb\":0,\"phase\":\"720° + Weddle\",\"transfer\":0.00041146034987469486,\"rampId\":2,\"launchS\":313.07019654048554,\"launchY\":-92.00325917476837,\"launchRate\":12.034733389684154,\"launchV\":5.6,\"hang\":205,\"runIn\":4.341327786099271,\"turns\":2,\"rotation\":10.650159119513297,\"grabbing\":\"Weddle\",\"grab\":0.5983566997271574,\"style\":820,\"peak\":5.528435804678788,\"airtime\":1.7333333333333334,\"tip\":-0.06834644249892366,\"manual\":false,\"fromStyle\":false,\"grabAt\":0.13,\"spinAt\":0.055,\"pendingSpin\":0,\"pendingGrab\":\"\",\"impact\":0,\"cool\":0,\"brake\":0,\"requested\":0,\"gate\":10,\"score\":10,\"complete\":false,\"fromJump\":false,\"boundary\":false,\"segment\":\"Raven’s Arc\",\"drop\":97.42401738120577,\"grade\":0.1147552297530216,\"snow\":\"Powder\"}"
+   },
+   {
+    "t": 3020,
+    "p": "P08",
+    "geo": 59,
+    "tex": 107,
+    "ghost": false,
+    "q": "{\"schema\":4,\"chain\":0,\"course\":\"ridge\",\"run\":0,\"mode\":\"gates\",\"surface\":\"Mountain\",\"ticks\":3020,\"seq\":20,\"s\":331.0220071800987,\"x\":2.821092640575962,\"v\":13.833862810570274,\"heading\":0.013880013020340856,\"edge\":0.00006230939004335425,\"yaw\":0.013328509613333003,\"camera\":0.005412379373974863,\"compress\":0.3159189080284883,\"height\":2.096852132783472,\"vy\":-10.509999999999984,\"jumpTick\":222,\"initialFlex\":0.4699015336076786,\"dip\":0,\"lift\":0,\"flight\":0.8725490196078431,\"absorb\":0,\"phase\":\"Reach\",\"transfer\":0.0001469537598889631,\"rampId\":2,\"launchS\":313.07019654048554,\"launchY\":-92.00325917476837,\"launchRate\":12.034733389684154,\"launchV\":5.6,\"hang\":205,\"runIn\":4.341327786099271,\"turns\":2,\"rotation\":12.330101680269667,\"grabbing\":\"Weddle\",\"grab\":0,\"style\":820,\"peak\":5.528435804678788,\"airtime\":1.7333333333333334,\"tip\":-0.03508072859634113,\"manual\":false,\"fromStyle\":false,\"grabAt\":0.13,\"spinAt\":0.055,\"pendingSpin\":0,\"pendingGrab\":\"\",\"impact\":0,\"cool\":0,\"brake\":0,\"requested\":0,\"gate\":10,\"score\":10,\"complete\":false,\"fromJump\":false,\"boundary\":false,\"segment\":\"Raven’s Arc\",\"drop\":97.79630130137578,\"grade\":0.12013878664407729,\"snow\":\"Powder\"}"
+   },
+   {
+    "t": 3060,
+    "p": "P09",
+    "geo": 59,
+    "tex": 107,
+    "ghost": false,
+    "q": "{\"schema\":4,\"chain\":0,\"course\":\"ridge\",\"run\":0,\"mode\":\"gates\",\"surface\":\"Mountain\",\"ticks\":3060,\"seq\":22,\"s\":335.12709062144916,\"x\":3.0727692834915348,\"v\":14.07249744982789,\"heading\":0.17516094674862498,\"edge\":0.8111325533659441,\"yaw\":0.16045084121101796,\"camera\":0.01784081831964582,\"compress\":1.0099797615331132,\"height\":0,\"vy\":0,\"jumpTick\":-1,\"initialFlex\":0.4699015336076786,\"dip\":0,\"lift\":0,\"flight\":0,\"absorb\":0.9999302121831489,\"phase\":\"Recover\",\"transfer\":0.44629376370745444,\"rampId\":2,\"launchS\":313.07019654048554,\"launchY\":-92.00325917476837,\"launchRate\":12.034733389684154,\"launchV\":5.6,\"hang\":205,\"runIn\":4.341327786099271,\"turns\":2,\"rotation\":0,\"grabbing\":\"Weddle\",\"grab\":0,\"style\":1640,\"peak\":5.528435804678788,\"airtime\":1.7083333333333333,\"tip\":0.04637136352776905,\"manual\":false,\"fromStyle\":false,\"grabAt\":0.13,\"spinAt\":0.055,\"pendingSpin\":0,\"pendingGrab\":\"\",\"impact\":0.4749999999999983,\"cool\":0.343333333333333,\"brake\":0,\"requested\":1,\"gate\":11,\"score\":11,\"complete\":false,\"fromJump\":false,\"boundary\":false,\"segment\":\"Raven’s Arc\",\"drop\":98.44417546237992,\"grade\":0.1855921615350842,\"snow\":\"Powder\"}"
+   },
+   {
+    "t": 3082,
+    "p": "P10",
+    "geo": 59,
+    "tex": 107,
+    "ghost": false,
+    "q": "{\"schema\":4,\"chain\":0,\"course\":\"ridge\",\"run\":0,\"mode\":\"gates\",\"surface\":\"Mountain\",\"ticks\":3082,\"seq\":22,\"s\":337.4610496719026,\"x\":3.783216984532983,\"v\":14.414000868357695,\"heading\":0.3550124857123605,\"edge\":0.969803920589427,\"yaw\":0.3681585929610452,\"camera\":0.05467794391406046,\"compress\":0.849266717198006,\"height\":0,\"vy\":0,\"jumpTick\":-1,\"initialFlex\":0.4699015336076786,\"dip\":0,\"lift\":0,\"flight\":0,\"absorb\":0.4457473006827791,\"phase\":\"Recover\",\"transfer\":0.7970008073871002,\"rampId\":2,\"launchS\":313.07019654048554,\"launchY\":-92.00325917476837,\"launchRate\":12.034733389684154,\"launchV\":5.6,\"hang\":205,\"runIn\":4.341327786099271,\"turns\":2,\"rotation\":0,\"grabbing\":\"Weddle\",\"grab\":0,\"style\":1640,\"peak\":5.528435804678788,\"airtime\":1.7083333333333333,\"tip\":0.009617816671763146,\"manual\":false,\"fromStyle\":false,\"grabAt\":0.13,\"spinAt\":0.055,\"pendingSpin\":0,\"pendingGrab\":\"\",\"impact\":0,\"cool\":0.1599999999999994,\"brake\":0,\"requested\":1,\"gate\":11,\"score\":11,\"complete\":false,\"fromJump\":false,\"boundary\":false,\"segment\":\"Raven’s Arc\",\"drop\":98.98026816338815,\"grade\":0.24184538150203172,\"snow\":\"Powder\"}"
+   },
+   {
+    "t": 3783,
+    "p": "I01",
+    "geo": 59,
+    "tex": 107,
+    "ghost": false,
+    "q": "{\"schema\":4,\"chain\":0,\"course\":\"ridge\",\"run\":0,\"mode\":\"gates\",\"surface\":\"Mountain\",\"ticks\":3783,\"seq\":27,\"s\":434.7811100033639,\"x\":0.2505670945267602,\"v\":20.627026873038346,\"heading\":0.34064419352813,\"edge\":0.5451136440437565,\"yaw\":0.4311795258019076,\"camera\":0.10338023501663472,\"compress\":0.86,\"height\":4.599632894803774,\"vy\":-3.0919489455737805,\"jumpTick\":122,\"initialFlex\":0.7200000000000004,\"dip\":0,\"lift\":0,\"flight\":0.45348837209302323,\"absorb\":0,\"phase\":\"360° + Indy\",\"transfer\":0.7960646312258486,\"rampId\":3,\"launchS\":422.1159403926155,\"launchY\":-121.32018614503765,\"launchRate\":19.238232320124972,\"launchV\":4.018051054426216,\"hang\":173,\"runIn\":7.676574478733016,\"turns\":1,\"rotation\":2.650844939237009,\"grabbing\":\"Indy\",\"grab\":1,\"style\":1640,\"peak\":4.599632894803774,\"airtime\":1.7083333333333333,\"tip\":-0.08904090312675991,\"manual\":false,\"fromStyle\":false,\"grabAt\":0.13,\"spinAt\":0.055,\"pendingSpin\":0,\"pendingGrab\":\"\",\"impact\":0,\"cool\":0,\"brake\":0,\"requested\":0,\"gate\":14,\"score\":14,\"complete\":false,\"fromJump\":false,\"boundary\":false,\"segment\":\"Station Run\",\"drop\":125.66275555938893,\"grade\":0.14935017219124966,\"snow\":\"Packed\"}"
+   },
+   {
+    "t": 3932,
+    "p": "P02",
+    "geo": 59,
+    "tex": 107,
+    "ghost": false,
+    "q": "{\"schema\":4,\"chain\":0,\"course\":\"ridge\",\"run\":0,\"mode\":\"gates\",\"surface\":\"Mountain\",\"ticks\":3932,\"seq\":30,\"s\":459,\"x\":0.6035368368267393,\"v\":20.217044846842363,\"heading\":-0.10589186033475105,\"edge\":-0.028653031929534677,\"yaw\":-0.14183853893138398,\"camera\":-0.03810476059111264,\"compress\":0.7200202384668868,\"height\":0,\"vy\":0,\"jumpTick\":-1,\"initialFlex\":0.7200000000000004,\"dip\":0,\"lift\":0,\"flight\":0,\"absorb\":0.00006978781685096358,\"phase\":\"Recover\",\"transfer\":-0.16939991416093458,\"rampId\":3,\"launchS\":422.1159403926155,\"launchY\":-121.32018614503765,\"launchRate\":19.238232320124972,\"launchV\":4.018051054426216,\"hang\":173,\"runIn\":7.676574478733016,\"turns\":1,\"rotation\":0,\"grabbing\":\"Indy\",\"grab\":0,\"style\":2100,\"peak\":4.599632894803774,\"airtime\":1.4416666666666667,\"tip\":-0.000026373265826226157,\"manual\":false,\"fromStyle\":false,\"grabAt\":0.13,\"spinAt\":0.055,\"pendingSpin\":0,\"pendingGrab\":\"\",\"impact\":0,\"cool\":0.001666666666666091,\"brake\":0,\"requested\":0,\"gate\":15,\"score\":15,\"complete\":true,\"fromJump\":false,\"boundary\":false,\"segment\":\"Station Run\",\"drop\":126.96926738820055,\"grade\":0.0068670498080817335,\"snow\":\"Packed\"}"
+   }
+  ],
+  "atlas": [
+   {
+    "t": 30,
+    "p": "G01",
+    "geo": 59,
+    "tex": 107,
+    "ghost": false,
+    "q": "{\"schema\":4,\"chain\":0,\"course\":\"ridge\",\"run\":0,\"mode\":\"gates\",\"surface\":\"Mountain\",\"ticks\":30,\"seq\":2,\"s\":0.19206742277542477,\"x\":-0.0343619439792031,\"v\":1.4426678718974664,\"heading\":-0.2787337858829132,\"edge\":-0.917915001376101,\"yaw\":-0.22340035239207945,\"camera\":-0.03035209090033586,\"compress\":0.38333655649660825,\"height\":0,\"vy\":0,\"jumpTick\":-1,\"initialFlex\":0,\"dip\":0,\"lift\":0,\"flight\":0,\"absorb\":0,\"phase\":\"\",\"transfer\":-0.6209924766755489,\"rampId\":-1,\"launchS\":0,\"launchY\":0,\"launchRate\":0,\"launchV\":0,\"hang\":0,\"runIn\":0,\"turns\":0,\"rotation\":0,\"grabbing\":\"\",\"grab\":0,\"style\":0,\"peak\":0,\"airtime\":0,\"tip\":-0.00169877597775029,\"manual\":false,\"fromStyle\":false,\"grabAt\":0,\"spinAt\":0,\"pendingSpin\":0,\"pendingGrab\":\"\",\"impact\":0,\"cool\":0,\"brake\":0,\"requested\":-1,\"gate\":0,\"score\":0,\"complete\":false,\"fromJump\":false,\"boundary\":false,\"segment\":\"Drop In\",\"drop\":0.010513653553657475,\"grade\":0.054744810507031255,\"snow\":\"Groomed\"}"
+   },
+   {
+    "t": 556,
+    "p": "P01",
+    "geo": 59,
+    "tex": 107,
+    "ghost": true,
+    "q": "{\"schema\":4,\"chain\":0,\"course\":\"ridge\",\"run\":0,\"mode\":\"gates\",\"surface\":\"Mountain\",\"ticks\":556,\"seq\":3,\"s\":36.20051412210642,\"x\":-4.336888432049619,\"v\":15.296446085199868,\"heading\":-0.08322204430592407,\"edge\":-0.004133287932950936,\"yaw\":-0.10253904964685166,\"camera\":-0.048218251028325304,\"compress\":0.09551440949691582,\"height\":0,\"vy\":0,\"jumpTick\":-1,\"initialFlex\":0,\"dip\":0,\"lift\":0,\"flight\":0,\"absorb\":0,\"phase\":\"\",\"transfer\":-0.052502765714403384,\"rampId\":-1,\"launchS\":0,\"launchY\":0,\"launchRate\":0,\"launchV\":0,\"hang\":0,\"runIn\":0,\"turns\":0,\"rotation\":0,\"grabbing\":\"\",\"grab\":0,\"style\":0,\"peak\":0,\"airtime\":0,\"tip\":0.0021376378687990027,\"manual\":false,\"fromStyle\":false,\"grabAt\":0,\"spinAt\":0,\"pendingSpin\":0,\"pendingGrab\":\"\",\"impact\":0,\"cool\":0,\"brake\":0,\"requested\":0,\"gate\":1,\"score\":1,\"complete\":false,\"fromJump\":false,\"boundary\":false,\"segment\":\"Drop In\",\"drop\":8.27324511536025,\"grade\":0.3885331690915164,\"snow\":\"Groomed\"}"
+   },
+   {
+    "t": 2806,
+    "p": "P02",
+    "geo": 59,
+    "tex": 107,
+    "ghost": false,
+    "q": "{\"schema\":4,\"chain\":0,\"course\":\"ridge\",\"run\":0,\"mode\":\"gates\",\"surface\":\"Mountain\",\"ticks\":2806,\"seq\":19,\"s\":309.544080376591,\"x\":0.5892660601277722,\"v\":14.946302887298495,\"heading\":0.4714190408664171,\"edge\":0.47233580873101033,\"yaw\":0.5591768805484416,\"camera\":0.14715835287025722,\"compress\":0.6007233361428411,\"height\":0,\"vy\":0,\"jumpTick\":8.609997585926529,\"initialFlex\":0.4699015336076786,\"dip\":0.22551654609389624,\"lift\":0,\"flight\":0,\"absorb\":0,\"phase\":\"Crouch\",\"transfer\":0.8561816841893997,\"rampId\":2,\"launchS\":189.06692098225926,\"launchY\":-54.37493928404969,\"launchRate\":16.28797088638179,\"launchV\":4.426960971315529,\"hang\":208,\"runIn\":4.341327786099271,\"turns\":2,\"rotation\":0,\"grabbing\":\"Weddle\",\"grab\":0,\"style\":820,\"peak\":0,\"airtime\":1.7333333333333334,\"tip\":0.3026851240367927,\"manual\":false,\"fromStyle\":false,\"grabAt\":0.13,\"spinAt\":0.055,\"pendingSpin\":0,\"pendingGrab\":\"\",\"impact\":0,\"cool\":0,\"brake\":0,\"requested\":0,\"gate\":10,\"score\":10,\"complete\":false,\"fromJump\":false,\"boundary\":false,\"segment\":\"Raven’s Arc\",\"drop\":92.89040512243452,\"grade\":-0.1314147809678287,\"snow\":\"Powder\"}"
+   },
+   {
+    "t": 2845,
+    "p": "P03",
+    "geo": 59,
+    "tex": 107,
+    "ghost": false,
+    "q": "{\"schema\":4,\"chain\":0,\"course\":\"ridge\",\"run\":0,\"mode\":\"gates\",\"surface\":\"Mountain\",\"ticks\":2845,\"seq\":20,\"s\":313.4713543201417,\"x\":1.9648672153891842,\"v\":13.833862810570274,\"heading\":0.16599471178185762,\"edge\":0.02127835144524812,\"yaw\":0.21882406522280437,\"camera\":0.10354746436932492,\"compress\":-0.11678901761804916,\"height\":0.26881742862879227,\"vy\":5.24,\"jumpTick\":47,\"initialFlex\":0.4699015336076786,\"dip\":0,\"lift\":0.9964079112174337,\"flight\":0.014705882352941176,\"absorb\":0,\"phase\":\"Takeoff\",\"transfer\":0.15603734275572273,\"rampId\":2,\"launchS\":313.07019654048554,\"launchY\":-92.00325917476837,\"launchRate\":12.034733389684154,\"launchV\":5.6,\"hang\":205,\"runIn\":4.341327786099271,\"turns\":2,\"rotation\":0,\"grabbing\":\"Weddle\",\"grab\":0,\"style\":820,\"peak\":0.26881742862879227,\"airtime\":1.7333333333333334,\"tip\":0.40395192448647865,\"manual\":false,\"fromStyle\":false,\"grabAt\":0.13,\"spinAt\":0.055,\"pendingSpin\":0,\"pendingGrab\":\"\",\"impact\":0,\"cool\":0,\"brake\":0,\"requested\":0,\"gate\":10,\"score\":10,\"complete\":false,\"fromJump\":false,\"boundary\":false,\"segment\":\"Raven’s Arc\",\"drop\":92.09520814046593,\"grade\":0.22717301025384898,\"snow\":\"Powder\"}"
+   },
+   {
+    "t": 2873,
+    "p": "P04",
+    "geo": 59,
+    "tex": 107,
+    "ghost": false,
+    "q": "{\"schema\":4,\"chain\":0,\"course\":\"ridge\",\"run\":0,\"mode\":\"gates\",\"surface\":\"Mountain\",\"ticks\":2873,\"seq\":20,\"s\":316.2794587777348,\"x\":2.3492795067883745,\"v\":13.833862810570274,\"heading\":0.0848333926965194,\"edge\":0.008367514261224755,\"yaw\":0.10679131529934496,\"camera\":0.06405268815418902,\"compress\":0.14993446074887223,\"height\":2.329083856532346,\"vy\":2.720000000000004,\"jumpTick\":75,\"initialFlex\":0.4699015336076786,\"dip\":0,\"lift\":0.7020051885039018,\"flight\":0.15196078431372548,\"absorb\":0,\"phase\":\"720°\",\"transfer\":0.04013802473585258,\"rampId\":2,\"launchS\":313.07019654048554,\"launchY\":-92.00325917476837,\"launchRate\":12.034733389684154,\"launchV\":5.6,\"hang\":205,\"runIn\":4.341327786099271,\"turns\":2,\"rotation\":0.41495068024510134,\"grabbing\":\"Weddle\",\"grab\":0.025609283502075426,\"style\":820,\"peak\":2.329083856532346,\"airtime\":1.7333333333333334,\"tip\":0.21798034926681817,\"manual\":false,\"fromStyle\":false,\"grabAt\":0.13,\"spinAt\":0.055,\"pendingSpin\":0,\"pendingGrab\":\"\",\"impact\":0,\"cool\":0,\"brake\":0,\"requested\":0,\"gate\":10,\"score\":10,\"complete\":false,\"fromJump\":false,\"boundary\":false,\"segment\":\"Raven’s Arc\",\"drop\":93.25249924594088,\"grade\":0.44294007846602657,\"snow\":\"Powder\"}"
+   },
+   {
+    "t": 2893,
+    "p": "P05",
+    "geo": 59,
+    "tex": 107,
+    "ghost": false,
+    "q": "{\"schema\":4,\"chain\":0,\"course\":\"ridge\",\"run\":0,\"mode\":\"gates\",\"surface\":\"Mountain\",\"ticks\":2893,\"seq\":20,\"s\":318.2852476760156,\"x\":2.5032889120228723,\"v\":13.833862810570274,\"heading\":0.053108899194104685,\"edge\":0.004296025065462141,\"yaw\":0.06613456439733571,\"camera\":0.04378651341426043,\"compress\":0.4696060293012774,\"height\":3.783340358042941,\"vy\":0.9200000000000045,\"jumpTick\":95,\"initialFlex\":0.4699015336076786,\"dip\":0,\"lift\":0.35887053233992017,\"flight\":0.25,\"absorb\":0,\"phase\":\"720° + Weddle\",\"transfer\":0.016378527724024112,\"rampId\":2,\"launchS\":313.07019654048554,\"launchY\":-92.00325917476837,\"launchRate\":12.034733389684154,\"launchV\":5.6,\"hang\":205,\"runIn\":4.341327786099271,\"turns\":2,\"rotation\":1.54541069629033,\"grabbing\":\"Weddle\",\"grab\":0.5325881482699104,\"style\":820,\"peak\":3.783340358042941,\"airtime\":1.7333333333333334,\"tip\":0.0377656371612778,\"manual\":false,\"fromStyle\":false,\"grabAt\":0.13,\"spinAt\":0.055,\"pendingSpin\":0,\"pendingGrab\":\"\",\"impact\":0,\"cool\":0,\"brake\":0,\"requested\":0,\"gate\":10,\"score\":10,\"complete\":false,\"fromJump\":false,\"boundary\":false,\"segment\":\"Raven’s Arc\",\"drop\":94.41485557058104,\"grade\":0.496259376158344,\"snow\":\"Powder\"}"
+   },
+   {
+    "t": 2944,
+    "p": "P06",
+    "geo": 59,
+    "tex": 107,
+    "ghost": false,
+    "q": "{\"schema\":4,\"chain\":0,\"course\":\"ridge\",\"run\":0,\"mode\":\"gates\",\"surface\":\"Mountain\",\"ticks\":2944,\"seq\":20,\"s\":323.40000936663165,\"x\":2.692119395014667,\"v\":13.833862810570274,\"heading\":0.01953329525481329,\"edge\":0.000784812998377504,\"yaw\":0.022562107593861742,\"camera\":0.01588061129587306,\"compress\":0.86,\"height\":5.480556632021153,\"vy\":-3.6699999999999937,\"jumpTick\":146,\"initialFlex\":0.4699015336076786,\"dip\":0,\"lift\":0,\"flight\":0.5,\"absorb\":0,\"phase\":\"720° + Weddle\",\"transfer\":0.0021339500038359063,\"rampId\":2,\"launchS\":313.07019654048554,\"launchY\":-92.00325917476837,\"launchRate\":12.034733389684154,\"launchV\":5.6,\"hang\":205,\"runIn\":4.341327786099271,\"turns\":2,\"rotation\":6.283185307179588,\"grabbing\":\"Weddle\",\"grab\":1,\"style\":820,\"peak\":5.528435804678788,\"airtime\":1.7333333333333334,\"tip\":-0.09,\"manual\":false,\"fromStyle\":false,\"grabAt\":0.13,\"spinAt\":0.055,\"pendingSpin\":0,\"pendingGrab\":\"\",\"impact\":0,\"cool\":0,\"brake\":0,\"requested\":0,\"gate\":10,\"score\":10,\"complete\":false,\"fromJump\":false,\"boundary\":false,\"segment\":\"Raven’s Arc\",\"drop\":96.69959859003802,\"grade\":0.1753373555655488,\"snow\":\"Powder\"}"
+   },
+   {
+    "t": 2990,
+    "p": "P07",
+    "geo": 59,
+    "tex": 107,
+    "ghost": false,
+    "q": "{\"schema\":4,\"chain\":0,\"course\":\"ridge\",\"run\":0,\"mode\":\"gates\",\"surface\":\"Mountain\",\"ticks\":2990,\"seq\":20,\"s\":328.0133238326775,\"x\":2.7742422060862997,\"v\":13.833862810570274,\"heading\":0.013522375002069953,\"edge\":0.00016937448269721677,\"yaw\":0.013720762092396645,\"camera\":0.00728120129145386,\"compress\":0.6545807513489215,\"height\":4.003179809031027,\"vy\":-7.809999999999987,\"jumpTick\":192,\"initialFlex\":0.4699015336076786,\"dip\":0,\"lift\":0,\"flight\":0.7254901960784313,\"absorb\":0,\"phase\":\"720° + Weddle\",\"transfer\":0.00041146034987469486,\"rampId\":2,\"launchS\":313.07019654048554,\"launchY\":-92.00325917476837,\"launchRate\":12.034733389684154,\"launchV\":5.6,\"hang\":205,\"runIn\":4.341327786099271,\"turns\":2,\"rotation\":10.650159119513297,\"grabbing\":\"Weddle\",\"grab\":0.5983566997271574,\"style\":820,\"peak\":5.528435804678788,\"airtime\":1.7333333333333334,\"tip\":-0.06834644249892366,\"manual\":false,\"fromStyle\":false,\"grabAt\":0.13,\"spinAt\":0.055,\"pendingSpin\":0,\"pendingGrab\":\"\",\"impact\":0,\"cool\":0,\"brake\":0,\"requested\":0,\"gate\":10,\"score\":10,\"complete\":false,\"fromJump\":false,\"boundary\":false,\"segment\":\"Raven’s Arc\",\"drop\":97.42401738120577,\"grade\":0.1147552297530216,\"snow\":\"Powder\"}"
+   },
+   {
+    "t": 3020,
+    "p": "P08",
+    "geo": 59,
+    "tex": 107,
+    "ghost": false,
+    "q": "{\"schema\":4,\"chain\":0,\"course\":\"ridge\",\"run\":0,\"mode\":\"gates\",\"surface\":\"Mountain\",\"ticks\":3020,\"seq\":20,\"s\":331.0220071800987,\"x\":2.821092640575962,\"v\":13.833862810570274,\"heading\":0.013880013020340856,\"edge\":0.00006230939004335425,\"yaw\":0.013328509613333003,\"camera\":0.005412379373974863,\"compress\":0.3159189080284883,\"height\":2.096852132783472,\"vy\":-10.509999999999984,\"jumpTick\":222,\"initialFlex\":0.4699015336076786,\"dip\":0,\"lift\":0,\"flight\":0.8725490196078431,\"absorb\":0,\"phase\":\"Reach\",\"transfer\":0.0001469537598889631,\"rampId\":2,\"launchS\":313.07019654048554,\"launchY\":-92.00325917476837,\"launchRate\":12.034733389684154,\"launchV\":5.6,\"hang\":205,\"runIn\":4.341327786099271,\"turns\":2,\"rotation\":12.330101680269667,\"grabbing\":\"Weddle\",\"grab\":0,\"style\":820,\"peak\":5.528435804678788,\"airtime\":1.7333333333333334,\"tip\":-0.03508072859634113,\"manual\":false,\"fromStyle\":false,\"grabAt\":0.13,\"spinAt\":0.055,\"pendingSpin\":0,\"pendingGrab\":\"\",\"impact\":0,\"cool\":0,\"brake\":0,\"requested\":0,\"gate\":10,\"score\":10,\"complete\":false,\"fromJump\":false,\"boundary\":false,\"segment\":\"Raven’s Arc\",\"drop\":97.79630130137578,\"grade\":0.12013878664407729,\"snow\":\"Powder\"}"
+   },
+   {
+    "t": 3060,
+    "p": "P09",
+    "geo": 59,
+    "tex": 107,
+    "ghost": false,
+    "q": "{\"schema\":4,\"chain\":0,\"course\":\"ridge\",\"run\":0,\"mode\":\"gates\",\"surface\":\"Mountain\",\"ticks\":3060,\"seq\":22,\"s\":335.12709062144916,\"x\":3.0727692834915348,\"v\":14.07249744982789,\"heading\":0.17516094674862498,\"edge\":0.8111325533659441,\"yaw\":0.16045084121101796,\"camera\":0.01784081831964582,\"compress\":1.0099797615331132,\"height\":0,\"vy\":0,\"jumpTick\":-1,\"initialFlex\":0.4699015336076786,\"dip\":0,\"lift\":0,\"flight\":0,\"absorb\":0.9999302121831489,\"phase\":\"Recover\",\"transfer\":0.44629376370745444,\"rampId\":2,\"launchS\":313.07019654048554,\"launchY\":-92.00325917476837,\"launchRate\":12.034733389684154,\"launchV\":5.6,\"hang\":205,\"runIn\":4.341327786099271,\"turns\":2,\"rotation\":0,\"grabbing\":\"Weddle\",\"grab\":0,\"style\":1640,\"peak\":5.528435804678788,\"airtime\":1.7083333333333333,\"tip\":0.04637136352776905,\"manual\":false,\"fromStyle\":false,\"grabAt\":0.13,\"spinAt\":0.055,\"pendingSpin\":0,\"pendingGrab\":\"\",\"impact\":0.4749999999999983,\"cool\":0.343333333333333,\"brake\":0,\"requested\":1,\"gate\":11,\"score\":11,\"complete\":false,\"fromJump\":false,\"boundary\":false,\"segment\":\"Raven’s Arc\",\"drop\":98.44417546237992,\"grade\":0.1855921615350842,\"snow\":\"Powder\"}"
+   },
+   {
+    "t": 3082,
+    "p": "P10",
+    "geo": 59,
+    "tex": 107,
+    "ghost": false,
+    "q": "{\"schema\":4,\"chain\":0,\"course\":\"ridge\",\"run\":0,\"mode\":\"gates\",\"surface\":\"Mountain\",\"ticks\":3082,\"seq\":22,\"s\":337.4610496719026,\"x\":3.783216984532983,\"v\":14.414000868357695,\"heading\":0.3550124857123605,\"edge\":0.969803920589427,\"yaw\":0.3681585929610452,\"camera\":0.05467794391406046,\"compress\":0.849266717198006,\"height\":0,\"vy\":0,\"jumpTick\":-1,\"initialFlex\":0.4699015336076786,\"dip\":0,\"lift\":0,\"flight\":0,\"absorb\":0.4457473006827791,\"phase\":\"Recover\",\"transfer\":0.7970008073871002,\"rampId\":2,\"launchS\":313.07019654048554,\"launchY\":-92.00325917476837,\"launchRate\":12.034733389684154,\"launchV\":5.6,\"hang\":205,\"runIn\":4.341327786099271,\"turns\":2,\"rotation\":0,\"grabbing\":\"Weddle\",\"grab\":0,\"style\":1640,\"peak\":5.528435804678788,\"airtime\":1.7083333333333333,\"tip\":0.009617816671763146,\"manual\":false,\"fromStyle\":false,\"grabAt\":0.13,\"spinAt\":0.055,\"pendingSpin\":0,\"pendingGrab\":\"\",\"impact\":0,\"cool\":0.1599999999999994,\"brake\":0,\"requested\":1,\"gate\":11,\"score\":11,\"complete\":false,\"fromJump\":false,\"boundary\":false,\"segment\":\"Raven’s Arc\",\"drop\":98.98026816338815,\"grade\":0.24184538150203172,\"snow\":\"Powder\"}"
+   },
+   {
+    "t": 3783,
+    "p": "I01",
+    "geo": 59,
+    "tex": 107,
+    "ghost": false,
+    "q": "{\"schema\":4,\"chain\":0,\"course\":\"ridge\",\"run\":0,\"mode\":\"gates\",\"surface\":\"Mountain\",\"ticks\":3783,\"seq\":27,\"s\":434.7811100033639,\"x\":0.2505670945267602,\"v\":20.627026873038346,\"heading\":0.34064419352813,\"edge\":0.5451136440437565,\"yaw\":0.4311795258019076,\"camera\":0.10338023501663472,\"compress\":0.86,\"height\":4.599632894803774,\"vy\":-3.0919489455737805,\"jumpTick\":122,\"initialFlex\":0.7200000000000004,\"dip\":0,\"lift\":0,\"flight\":0.45348837209302323,\"absorb\":0,\"phase\":\"360° + Indy\",\"transfer\":0.7960646312258486,\"rampId\":3,\"launchS\":422.1159403926155,\"launchY\":-121.32018614503765,\"launchRate\":19.238232320124972,\"launchV\":4.018051054426216,\"hang\":173,\"runIn\":7.676574478733016,\"turns\":1,\"rotation\":2.650844939237009,\"grabbing\":\"Indy\",\"grab\":1,\"style\":1640,\"peak\":4.599632894803774,\"airtime\":1.7083333333333333,\"tip\":-0.08904090312675991,\"manual\":false,\"fromStyle\":false,\"grabAt\":0.13,\"spinAt\":0.055,\"pendingSpin\":0,\"pendingGrab\":\"\",\"impact\":0,\"cool\":0,\"brake\":0,\"requested\":0,\"gate\":14,\"score\":14,\"complete\":false,\"fromJump\":false,\"boundary\":false,\"segment\":\"Station Run\",\"drop\":125.66275555938893,\"grade\":0.14935017219124966,\"snow\":\"Packed\"}"
+   },
+   {
+    "t": 3932,
+    "p": "P02",
+    "geo": 59,
+    "tex": 107,
+    "ghost": false,
+    "q": "{\"schema\":4,\"chain\":0,\"course\":\"ridge\",\"run\":0,\"mode\":\"gates\",\"surface\":\"Mountain\",\"ticks\":3932,\"seq\":30,\"s\":459,\"x\":0.6035368368267393,\"v\":20.217044846842363,\"heading\":-0.10589186033475105,\"edge\":-0.028653031929534677,\"yaw\":-0.14183853893138398,\"camera\":-0.03810476059111264,\"compress\":0.7200202384668868,\"height\":0,\"vy\":0,\"jumpTick\":-1,\"initialFlex\":0.7200000000000004,\"dip\":0,\"lift\":0,\"flight\":0,\"absorb\":0.00006978781685096358,\"phase\":\"Recover\",\"transfer\":-0.16939991416093458,\"rampId\":3,\"launchS\":422.1159403926155,\"launchY\":-121.32018614503765,\"launchRate\":19.238232320124972,\"launchV\":4.018051054426216,\"hang\":173,\"runIn\":7.676574478733016,\"turns\":1,\"rotation\":0,\"grabbing\":\"Indy\",\"grab\":0,\"style\":2100,\"peak\":4.599632894803774,\"airtime\":1.4416666666666667,\"tip\":-0.000026373265826226157,\"manual\":false,\"fromStyle\":false,\"grabAt\":0.13,\"spinAt\":0.055,\"pendingSpin\":0,\"pendingGrab\":\"\",\"impact\":0,\"cool\":0.001666666666666091,\"brake\":0,\"requested\":0,\"gate\":15,\"score\":15,\"complete\":true,\"fromJump\":false,\"boundary\":false,\"segment\":\"Station Run\",\"drop\":126.96926738820055,\"grade\":0.0068670498080817335,\"snow\":\"Packed\"}"
+   }
+  ]
+ },
+ "spin": [
+  [
+   -2,
+   "",
+   [
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "P08",
+    "P09",
+    "P10"
+   ]
+  ],
+  [
+   -2,
+   "Indy",
+   [
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "I01",
+    "P08",
+    "P09",
+    "P10"
+   ]
+  ],
+  [
+   -2,
+   "Weddle",
+   [
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "P05",
+    "P06",
+    "P07",
+    "P08",
+    "P09",
+    "P10"
+   ]
+  ],
+  [
+   -1,
+   "",
+   [
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "P08",
+    "P09",
+    "P10"
+   ]
+  ],
+  [
+   -1,
+   "Indy",
+   [
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "I01",
+    "P08",
+    "P09",
+    "P10"
+   ]
+  ],
+  [
+   -1,
+   "Weddle",
+   [
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "P05",
+    "P06",
+    "P07",
+    "P08",
+    "P09",
+    "P10"
+   ]
+  ],
+  [
+   0,
+   "",
+   [
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "P08",
+    "P09",
+    "P10"
+   ]
+  ],
+  [
+   0,
+   "Indy",
+   [
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "I01",
+    "P08",
+    "P09",
+    "P10"
+   ]
+  ],
+  [
+   0,
+   "Weddle",
+   [
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "P05",
+    "P06",
+    "P07",
+    "P08",
+    "P09",
+    "P10"
+   ]
+  ],
+  [
+   1,
+   "",
+   [
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "P08",
+    "P09",
+    "P10"
+   ]
+  ],
+  [
+   1,
+   "Indy",
+   [
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "I01",
+    "P08",
+    "P09",
+    "P10"
+   ]
+  ],
+  [
+   1,
+   "Weddle",
+   [
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "P05",
+    "P06",
+    "P07",
+    "P08",
+    "P09",
+    "P10"
+   ]
+  ],
+  [
+   2,
+   "",
+   [
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "P08",
+    "P09",
+    "P10"
+   ]
+  ],
+  [
+   2,
+   "Indy",
+   [
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "I01",
+    "P08",
+    "P09",
+    "P10"
+   ]
+  ],
+  [
+   2,
+   "Weddle",
+   [
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "P05",
+    "P06",
+    "P07",
+    "P08",
+    "P09",
+    "P10"
+   ]
+  ]
+ ],
+ "gates": 15,
+ "loadMs": 585.9000000357628,
+ "ArrowLeft": "G01",
+ "ArrowRight": "G02",
+ "KeyW": "P02",
+ "KeyG": "P02",
+ "remount": "P10"
+}

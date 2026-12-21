@@ -1,0 +1,8 @@
+[STREAM]
+width=1280
+height=720
+duration=28.000000
+nb_read_frames=672
+[SIDE_DATA]
+[/SIDE_DATA]
+[/STREAM]

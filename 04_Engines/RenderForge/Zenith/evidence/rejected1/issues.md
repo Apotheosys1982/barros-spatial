@@ -1,0 +1,1 @@
+Reject. Arm cap intersects the wood at its end plane. The rear underside has a small squared deck protrusion. The left pad and back exhibit repeated flute patterns. Bolster rim is indistinct. Under a point-like key, grounding is harsh. Separate the cap front, recess deck corners, break up textile compression, stitch the bolster and rerender under distributed key samples.

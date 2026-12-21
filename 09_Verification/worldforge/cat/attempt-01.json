@@ -1,0 +1,52 @@
+{
+  "passed": [
+    {
+      "name": "3D model and first/third-person controls",
+      "detail": 62
+    },
+    {
+      "name": "Cat uses E and walks into the cabin",
+      "detail": [
+        0,
+        0.14,
+        1.3604166666666622
+      ]
+    },
+    {
+      "name": "Cabin climb and walkable actual roof slope",
+      "detail": {
+        "eave": [
+          2.451916666666659,
+          3.5877506721788768,
+          1.5
+        ],
+        "slope": [
+          0.9789999999999951,
+          4.35991607621928,
+          1.5
+        ]
+      }
+    },
+    {
+      "name": "Swimming, diving, surfacing and climbing out onto patio",
+      "detail": {
+        "surface": [
+          1.4475069444444493,
+          -0.45999999999999996,
+          -8.25
+        ],
+        "patio": [
+          -4.6444166666666495,
+          0.11699999999999999,
+          -8.25
+        ]
+      }
+    }
+  ],
+  "errors": [
+    "page.evaluate: TypeError: Cannot read properties of undefined (reading 'position')\n    at eval (eval at evaluate (:370:30), <anonymous>:3:5)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)\n    at /private/tmp/frontier-cat.lbEK9y/cat-qa.mjs:113:35"
+  ],
+  "chrome": "158.0.8127.108",
+  "offline": true,
+  "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)"
+}

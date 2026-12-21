@@ -1,0 +1,60 @@
+{
+  "CapabilityAcquisitionDoctrine": {
+    "Version": 1,
+    "WorkOrder": null,
+    "RequiredOutput": null,
+    "AcceptanceCriteria": [],
+    "InputRevision": null,
+    "TargetHardware": null,
+    "ExpectedUses": null,
+    "ExistingBARROSPath": {
+      "Contract": null,
+      "Receipt": null,
+      "DriftCheck": null
+    },
+    "Comparison": [
+      {
+        "Role": "Baseline",
+        "PathAndVersion": null,
+        "LicenseAndOutputTerms": null,
+        "HardwareFit": null,
+        "IntegrationAndMaintenance": null,
+        "DependencyBoundary": null,
+        "OneTimeMinutes": null,
+        "RepeatMinutesPerAcceptedOutput": [],
+        "AgentUsageUnit": null,
+        "OneTimeAgentUsage": null,
+        "RepeatAgentUsage": [],
+        "PeakMemoryMiB": null,
+        "QualityEvidence": [],
+        "RuntimeEvidence": [],
+        "ReproductionEvidence": [],
+        "Limitations": []
+      },
+      {
+        "Role": "Candidate",
+        "PathAndVersion": null,
+        "LicenseAndOutputTerms": null,
+        "HardwareFit": null,
+        "IntegrationAndMaintenance": null,
+        "DependencyBoundary": null,
+        "OneTimeMinutes": null,
+        "RepeatMinutesPerAcceptedOutput": [],
+        "AgentUsageUnit": null,
+        "OneTimeAgentUsage": null,
+        "RepeatAgentUsage": [],
+        "PeakMemoryMiB": null,
+        "QualityEvidence": [],
+        "RuntimeEvidence": [],
+        "ReproductionEvidence": [],
+        "Limitations": []
+      }
+    ],
+    "Decision": null,
+    "ReasonAndRemainingGap": null,
+    "MeasuredTimeSavedMinutes": null,
+    "MeasuredAgentUsageSaved": null,
+    "Rollback": null,
+    "RecheckWhen": []
+  }
+}

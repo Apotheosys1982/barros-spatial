@@ -1,0 +1,186 @@
+{
+  "before": {
+    "male": {
+      "all": {
+        "n": 122,
+        "low": -125,
+        "high": 187,
+        "tail": 193,
+        "rearHalf": 127
+      },
+      "powderTuck": {
+        "n": 3,
+        "low": 0,
+        "high": 14,
+        "tail": 40,
+        "rearHalf": 11
+      },
+      "untucked": {
+        "n": 3,
+        "low": -3,
+        "high": 65,
+        "tail": 109,
+        "rearHalf": 65
+      },
+      "takeoffs": {
+        "n": 86,
+        "low": -125,
+        "high": 187,
+        "tail": 193,
+        "rearHalf": 127
+      }
+    },
+    "female": {
+      "all": {
+        "n": 122,
+        "low": -127,
+        "high": 162,
+        "tail": 198,
+        "rearHalf": 125
+      },
+      "powderTuck": {
+        "n": 3,
+        "low": -4,
+        "high": 8,
+        "tail": 34,
+        "rearHalf": 7
+      },
+      "untucked": {
+        "n": 3,
+        "low": -4,
+        "high": 8,
+        "tail": 32,
+        "rearHalf": 7
+      },
+      "takeoffs": {
+        "n": 86,
+        "low": -127,
+        "high": 162,
+        "tail": 198,
+        "rearHalf": 125
+      }
+    },
+    "base": {
+      "all": {
+        "n": 122,
+        "low": -122,
+        "high": 168,
+        "tail": 187,
+        "rearHalf": 131
+      },
+      "powderTuck": {
+        "n": 3,
+        "low": -2,
+        "high": 7,
+        "tail": 17,
+        "rearHalf": 4
+      },
+      "untucked": {
+        "n": 3,
+        "low": -3,
+        "high": 7,
+        "tail": 16,
+        "rearHalf": 3
+      },
+      "takeoffs": {
+        "n": 86,
+        "low": -122,
+        "high": 168,
+        "tail": 187,
+        "rearHalf": 131
+      }
+    }
+  },
+  "after": {
+    "male": {
+      "all": {
+        "n": 122,
+        "low": -14,
+        "high": 10,
+        "tail": 11,
+        "rearHalf": 9
+      },
+      "powderTuck": {
+        "n": 3,
+        "low": -4,
+        "high": 2,
+        "tail": 10,
+        "rearHalf": 2
+      },
+      "untucked": {
+        "n": 3,
+        "low": -4,
+        "high": 0,
+        "tail": 11,
+        "rearHalf": 0
+      },
+      "takeoffs": {
+        "n": 86,
+        "low": -9,
+        "high": 10,
+        "tail": 11,
+        "rearHalf": 4
+      }
+    },
+    "female": {
+      "all": {
+        "n": 122,
+        "low": -10,
+        "high": 10,
+        "tail": 8,
+        "rearHalf": 10
+      },
+      "powderTuck": {
+        "n": 3,
+        "low": -4,
+        "high": 3,
+        "tail": 5,
+        "rearHalf": 3
+      },
+      "untucked": {
+        "n": 3,
+        "low": -4,
+        "high": 3,
+        "tail": 6,
+        "rearHalf": 3
+      },
+      "takeoffs": {
+        "n": 86,
+        "low": -10,
+        "high": 8,
+        "tail": 8,
+        "rearHalf": 8
+      }
+    },
+    "base": {
+      "all": {
+        "n": 122,
+        "low": -7,
+        "high": 7,
+        "tail": 5,
+        "rearHalf": 7
+      },
+      "powderTuck": {
+        "n": 3,
+        "low": -2,
+        "high": -1,
+        "tail": 0,
+        "rearHalf": -1
+      },
+      "untucked": {
+        "n": 3,
+        "low": -2,
+        "high": -1,
+        "tail": 1,
+        "rearHalf": -1
+      },
+      "takeoffs": {
+        "n": 86,
+        "low": -7,
+        "high": 4,
+        "tail": 5,
+        "rearHalf": 4
+      }
+    }
+  }
+}

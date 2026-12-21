@@ -1,0 +1,77 @@
+{
+  "app": false,
+  "errors": [],
+  "menus": [
+    {
+      "label": "document",
+      "through": true,
+      "first": true,
+      "opacity": 0.82,
+      "z": "2147483647",
+      "text": "BARROS Spatial",
+      "inside": true
+    },
+    {
+      "label": "riders",
+      "through": true,
+      "first": true,
+      "opacity": 0.82,
+      "z": "2147483647",
+      "text": "BARROS Spatial",
+      "inside": true
+    },
+    {
+      "label": "courses",
+      "through": true,
+      "first": true,
+      "opacity": 0.82,
+      "z": "2147483647",
+      "text": "BARROS Spatial",
+      "inside": true
+    },
+    {
+      "label": "boosted flight",
+      "through": true,
+      "first": true,
+      "opacity": 0.82,
+      "z": "2147483647",
+      "text": "BARROS Spatial",
+      "inside": true
+    }
+  ],
+  "runs": [],
+  "course": "TRAIL 05 / 05\nBig Air\n2,115 m   ·   14 jumps   ·   42 gates\n‹\n›",
+  "first": {
+    "name": "LandingCompleted",
+    "id": "1797811660734-15",
+    "tick": 595,
+    "lip": 0,
+    "pop": true,
+    "flip": 1,
+    "turns": 0,
+    "grab": true,
+    "grabName": "Weddle",
+    "peak": 11.235816380716825,
+    "seconds": 2.6333333333333333,
+    "points": 550,
+    "chain": 0
+  },
+  "touch": [
+    {
+      "name": "PerfectPop",
+      "id": "1797811660735-6",
+      "tick": 450,
+      "lip": 0
+    },
+    {
+      "name": "JumpStarted",
+      "id": "1797811660735-7",
+      "tick": 490,
+      "lip": 0,
+      "pop": true,
+      "flip": 0,
+      "turns": 1
+    }
+  ],
+  "rival": true
+}

@@ -1,0 +1,1 @@
+Zenith • use REPORT.md, evidence/independent.md, evidence/stations.json and Review.html. The Meridian sofa remains at its previous transform. All 10 environmental decisions are open for operator review.

@@ -1,0 +1,46 @@
+{
+  "order": "MF-ALP-006",
+  "desktop": {
+    "ALPINE-Switchback.html": "53dedc84e1d2f197e51b1d82a20b7d715380f52582fd171cbb68ab5f58587f30",
+    "ALPINE-Switchback.mp4": "0ee1999732b1edc42f07f77b34b572da755ff2d56cd3695b7dd18c24485c1ddb",
+    "ALPINE-Grabs.mp4": "9992e0f9e4a1f959c3c64ed0ddfa272e24ba227f2fd21b4024117a81ea0ff1e9"
+  },
+  "rider": "ad6e046ad9813e96b85ce8ebf78bd0ec9bc37687fa4ae8fc549285c4c24f8e4b",
+  "reference": "9992e0f9e4a1f959c3c64ed0ddfa272e24ba227f2fd21b4024117a81ea0ff1e9",
+  "first": 34.875,
+  "second": 32.766666666666666,
+  "gates": 15,
+  "style": 2100,
+  "solver": "7fc7749b30a1c426b065cf487e80dcc51b7b2579d7e60402f8f221536f6e4dbd",
+  "regression": {
+    "poses": 3782,
+    "delta": 0,
+    "unreachable": "rejected",
+    "degenerate": "rejected"
+  },
+  "replay": [
+    {
+      "course": "kestrel",
+      "first": 29.5,
+      "firstScore": 10,
+      "replayMatches": 3603,
+      "slower": 42.025,
+      "faster": 23.825,
+      "gates": 10,
+      "span": 17.202627734089795,
+      "maxDegrees": 14.952136034240942
+    },
+    {
+      "course": "ridge",
+      "first": 33.95,
+      "firstScore": 15,
+      "replayMatches": 3966,
+      "slower": 53.05,
+      "faster": 26.95,
+      "gates": 15,
+      "span": 35,
+      "maxDegrees": 41.45786936745472
+    }
+  ],
+  "acceptance": "Local gameplay study. Operator decision pending."
+}

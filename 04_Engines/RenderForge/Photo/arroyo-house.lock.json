@@ -1,0 +1,129 @@
+[
+  {
+    "gate": 1,
+    "asset": "Arroyo-012-house",
+    "decision": {
+      "status": "pass",
+      "brief": "art/concepts.txt",
+      "refinement": "art/refined.png",
+      "decision": "art/decision.md"
+    },
+    "files": {
+      "brief": "89b8e4b3bebdad1eb25f1e43219d66542f29ab7394f99b79a9f33f8cd31f363d",
+      "refinement": "d0b6e0d8b8965c08084798311a90f52ae896769dae432600f7f88fc3fd4063c7",
+      "decision": "1622a9c449fe28856a64facfb15e00f94d0b7b0434355e7a2ad0c8732b9c785c",
+      "candidate/A": "0df5ea47d18c801c87d9fb25d6733863299978aaf0cdd722e93db2b2c722a5a6",
+      "candidate/B": "0df5ea47d18c801c87d9fb25d6733863299978aaf0cdd722e93db2b2c722a5a6",
+      "candidate/C": "0df5ea47d18c801c87d9fb25d6733863299978aaf0cdd722e93db2b2c722a5a6"
+    },
+    "parent": null,
+    "candidates": {
+      "A": [
+        "art/concepts.png",
+        "row A"
+      ],
+      "B": [
+        "art/concepts.png",
+        "row B"
+      ],
+      "C": [
+        "art/concepts.png",
+        "row C"
+      ]
+    },
+    "selected": "A",
+    "reviews": {
+      "Creative": "art/decision.md",
+      "Reference": "reference/critique.md"
+    },
+    "reviewHashes": {
+      "Creative": "1622a9c449fe28856a64facfb15e00f94d0b7b0434355e7a2ad0c8732b9c785c",
+      "Reference": "3d3334e791778e24cfb50bc153e54ecb3f25b34a0b24fa6eb01296f07749393c"
+    },
+    "corrections": [],
+    "sha256": "77587b10a15f3f03d73aca18c4997ba970b8059f1317c5bb97db41d7eaaee393"
+  },
+  {
+    "gate": 2,
+    "asset": "Arroyo-012-house",
+    "decision": {
+      "status": "pass",
+      "front": "art/refined.png",
+      "side": "art/refined.png",
+      "threeQuarter": "art/refined.png",
+      "closeup": "art/refined.png",
+      "construction": "art/refined.png",
+      "specification": "art/spec.md"
+    },
+    "files": {
+      "front": "d0b6e0d8b8965c08084798311a90f52ae896769dae432600f7f88fc3fd4063c7",
+      "side": "d0b6e0d8b8965c08084798311a90f52ae896769dae432600f7f88fc3fd4063c7",
+      "threeQuarter": "d0b6e0d8b8965c08084798311a90f52ae896769dae432600f7f88fc3fd4063c7",
+      "closeup": "d0b6e0d8b8965c08084798311a90f52ae896769dae432600f7f88fc3fd4063c7",
+      "construction": "d0b6e0d8b8965c08084798311a90f52ae896769dae432600f7f88fc3fd4063c7",
+      "specification": "683276f6eb7931030392b03ae005edd8ef5f53df77ae0e42088e684adbf2e300"
+    },
+    "parent": "77587b10a15f3f03d73aca18c4997ba970b8059f1317c5bb97db41d7eaaee393",
+    "corrections": [],
+    "sha256": "e79b1b58f7064baaa54a2e016a0c054814a76c623fff59923bc157fe50c7bf00"
+  },
+  {
+    "gate": 3,
+    "asset": "Arroyo-012-house",
+    "decision": {
+      "status": "pass",
+      "model": "src/house.js",
+      "meshCheck": "proof/stage/checks.json",
+      "comparison": "proof/stage/compare.md"
+    },
+    "files": {
+      "model": "92fafea09bb3e63cd916e12f3fcba50164001d6629d7790f60bd8295d05ce759",
+      "meshCheck": "4ed54cccc626c9f30b1658511f0140c155cad2fc8cab0d2053126231acb9c24d",
+      "comparison": "3a23baaceeb42420119c6121709c5173d95e0d207e52303d9aa20de23bdb31b8"
+    },
+    "parent": "e79b1b58f7064baaa54a2e016a0c054814a76c623fff59923bc157fe50c7bf00",
+    "corrections": [],
+    "sha256": "569acda7c42842fe22d965e006a54a64e6907d163cf0f163abbd18f2ab3be67e"
+  },
+  {
+    "gate": 4,
+    "asset": "Arroyo-012-house",
+    "decision": {
+      "status": "pass",
+      "texture": "maps/oak.png",
+      "channels": "src/materials.js",
+      "detailRender": "proof/stage/house-detail.jpg",
+      "assessment": "proof/stage/compare.md"
+    },
+    "files": {
+      "texture": "d906aeea7861a857ace865acdf171da6192c8b8635dc058324748aab48264879",
+      "channels": "ac8c0ea1ce37ae866e53f84d3b3aef9babb16b395382009f442659aa220071a9",
+      "detailRender": "dea8396792b9cf24455fbf996f8336a26c6773f0294dcdad237ef173ee11efa6",
+      "assessment": "3a23baaceeb42420119c6121709c5173d95e0d207e52303d9aa20de23bdb31b8"
+    },
+    "parent": "569acda7c42842fe22d965e006a54a64e6907d163cf0f163abbd18f2ab3be67e",
+    "corrections": [],
+    "sha256": "6d9435ec55526f9b9b52bb6996d977373a612d3c48473255ba34059bee0a0bbf"
+  },
+  {
+    "gate": 5,
+    "asset": "Arroyo-012-house",
+    "decision": {
+      "status": "pass",
+      "hero": "proof/stage/house-hero.jpg",
+      "alternate": "proof/stage/house-alternate.jpg",
+      "comparison": "proof/stage/compare.md",
+      "qa": "proof/stage/independent.md",
+      "qaReviewer": "blind_final12"
+    },
+    "files": {
+      "hero": "d49a0ab4a85b8d862007853ee2229d725da898e4c6856ad5bcbfa533ed80b537",
+      "alternate": "faca0a3a36c9c98d26740506a9d53df73a23e9b9c0cdb69d5f58a472f359a0d7",
+      "comparison": "3a23baaceeb42420119c6121709c5173d95e0d207e52303d9aa20de23bdb31b8",
+      "qa": "69b500c35119018de2ce04cad83c5c92b0d7a4e0cdfaa7d6484ab065142403ff"
+    },
+    "parent": "6d9435ec55526f9b9b52bb6996d977373a612d3c48473255ba34059bee0a0bbf",
+    "corrections": [],
+    "sha256": "41f0507e96c83185f04129ea9f9902554ec0aaac7a69dfffd34fc5a75565f84c"
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-19T17:44:52.859731+00:00",
+  "work_order_id": "BF-QUAL-001",
+  "work_order_revision": "1.0.0",
+  "environment": "Local Apple A18 Pro, 8 GiB, macOS arm64, Chrome 159.0.8154.108, Blender 4.5.18 LTS",
+  "operation": "BlenderForge development backend comparison. Local study identifier only.",
+  "method": "Reconstruct existing designs, measure expanded GLBs and alternatives in isolated offline browser builds, compare two Blender exports and reopen the assets.",
+  "input_references": [
+    "04_Engines/CapabilityForge/BlenderForge/inputs.sha256",
+    "04_Engines/CapabilityForge/BlenderForge/blender.sha256"
+  ],
+  "artifacts": [
+    "04_Engines/CapabilityForge/BlenderForge/BlenderForge.html",
+    "04_Engines/CapabilityForge/BlenderForge/README.md",
+    "04_Engines/CapabilityForge/BlenderForge/recipes.json",
+    "04_Engines/CapabilityForge/BlenderForge/proof/summary.json",
+    "04_Engines/CapabilityForge/BlenderForge/scope.json"
+  ],
+  "observed_results": [
+    "4 original fixtures, two export runs, 7 review modes. Three Blender GLBs byte-identical, one within UV tolerance.",
+    "Candidate only. Unmeasured author labor and agent consumption. Live body deformation absent."
+  ],
+  "errors": [
+    "First browser loader and rig attempts failed. Initial house sampler blurred the pixel finish and Aether retained stale depth."
+  ],
+  "corrective_actions": [
+    "Normalized source texture inputs, retained pivots through rig assembly, restored original sampler and cleared the direct test pass. Reran technical checks."
+  ],
+  "status": "passed",
+  "checks": [
+    "Scoped technical trial only",
+    "Reference and output inspection",
+    "Reopen and numeric replay",
+    "Short local render timing"
+  ],
+  "next_authorized_action": "Retain candidate recipes and original production backends. Await review before promotion."
+}

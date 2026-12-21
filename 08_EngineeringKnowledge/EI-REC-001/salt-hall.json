@@ -1,0 +1,27 @@
+{
+  "project": "salt-hall",
+  "status": "passed",
+  "checked_at": "2026-12-21T01:50:32.807538+00:00",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "node": "v22.22.3",
+  "npm": "10.9.8",
+  "lock_sha256": "d49c1a8c74fa6dec27144cb88922bd59af1da9d5fcf9e7305ed2a6ac473732b1",
+  "input_manifest": "f07c73d50d88559b587ec3fdf9e15ebcfceb08193944eea0ec7438a4b1ff924f",
+  "offline_install": true,
+  "used_saved_lighting": false,
+  "checks": "Fidelity and Micro offline boot, four profile hashes",
+  "matched_outputs": {
+    "LightForge/dist/Fidelity.html": "71435807f9949645d8f4d408a367121025ad5a37c479c3829c3db54c111b4321",
+    "LightForge/dist/Micro.html": "01ca0812808aa98e42a22360ffa24ce59e51700ff78230c3b209d6b535828d07",
+    "LightForge/ink/dist/Standard.html": "7044cb93fabd045c629a04aaea42ae94d532ce55959d7a4b49f1663ca08898c2",
+    "LightForge/ink/dist/Ultra.html": "f5daa5f5c1ca723b1cef70d5cf5cc67c57f53f9c6be14bb56b2ee0d4b51205af"
+  },
+  "elapsed_seconds": 2.75,
+  "max_child_rss_native_units": 209256448,
+  "limit": "Peak is the largest child reported by getrusage, bytes on macOS. No visual approval, external deployment or sustained performance test.",
+  "source_commit": "852d5de4185f347c00057c23616e0eafebc33655",
+  "method": "Git archive into a fresh directory, isolated npm cache, build, project checks, SHA-256 comparison",
+  "reference": "Preserved local product",
+  "artistic_approval": "not assessed",
+  "history": null
+}

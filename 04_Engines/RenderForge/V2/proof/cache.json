@@ -1,0 +1,95 @@
+{
+  "cold": {
+    "ms": 41121.221334,
+    "miss": [
+      "mesh-house",
+      "mesh-rooms",
+      "mesh-garden",
+      "diffuse-oak",
+      "diffuse-walnut",
+      "diffuse-plaster",
+      "diffuse-travertine",
+      "diffuse-tile",
+      "diffuse-clay",
+      "diffuse-bronze",
+      "diffuse-iron",
+      "diffuse-boucle",
+      "diffuse-linen",
+      "diffuse-cedar",
+      "diffuse-cane",
+      "diffuse-gravel",
+      "diffuse-rock",
+      "diffuse-bark",
+      "diffuse-meadow",
+      "native-code",
+      "export-closed",
+      "GI-closed",
+      "export-open",
+      "GI-open",
+      "material-recipes",
+      "distribution"
+    ],
+    "output": "56be01f4cc4f2ed97b984fbbe6d80df2de89d6343cf3a5aa1eeca869456bb5cd"
+  },
+  "warm": {
+    "ms": 743.8848750000034,
+    "miss": [],
+    "output": "56be01f4cc4f2ed97b984fbbe6d80df2de89d6343cf3a5aa1eeca869456bb5cd"
+  },
+  "camera": {
+    "ms": 4417.403082999997,
+    "miss": [
+      "distribution"
+    ],
+    "output": "4806ef71266844c7217089bd440039213b84b530e910bfe3f89015c493fbeb11"
+  },
+  "corruption": {
+    "ms": 1500.1230840000062,
+    "miss": [
+      "mesh-rooms"
+    ],
+    "output": "56be01f4cc4f2ed97b984fbbe6d80df2de89d6343cf3a5aa1eeca869456bb5cd"
+  },
+  "material": {
+    "ms": 29646.032291999996,
+    "miss": [
+      "diffuse-iron",
+      "export-closed",
+      "GI-closed",
+      "export-open",
+      "GI-open",
+      "material-recipes",
+      "distribution"
+    ],
+    "output": "6cd6182c699595f602291c39e238d5c1d26433f98da70ef23c53621125b710e6"
+  },
+  "geometry": {
+    "ms": 14801.848624999999,
+    "miss": [
+      "mesh-house",
+      "export-closed",
+      "GI-closed",
+      "export-open",
+      "GI-open",
+      "distribution"
+    ],
+    "output": "011b9492fd07bb3b5737c3c1ef35a067c02d916b3ffa6bbd7b5ee4eb3874dcbb"
+  },
+  "lighting": {
+    "ms": 19154.009042000005,
+    "miss": [
+      "export-closed",
+      "GI-closed",
+      "export-open",
+      "GI-open",
+      "distribution"
+    ],
+    "output": "1de883d138d51cc1c86e53ed993a86054c7717c55dc14c0670c8fe4a391eb797"
+  },
+  "restored": {
+    "ms": 659.6460829999996,
+    "miss": [],
+    "output": "56be01f4cc4f2ed97b984fbbe6d80df2de89d6343cf3a5aa1eeca869456bb5cd"
+  },
+  "ratio": 55.27901254075076
+}

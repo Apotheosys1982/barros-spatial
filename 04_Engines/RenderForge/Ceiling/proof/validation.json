@@ -1,0 +1,80 @@
+{
+  "release": "82cf3cf8f4b94f33207400ab1efcdaf9cef374172c1f17d687b84b984da029b6",
+  "production": "Solace Garden Residence / Solstice",
+  "preservation": {
+    "compared": 704,
+    "continuityReceipt": 207
+  },
+  "authoringFeatures": 39,
+  "reference": {
+    "fresh": 4,
+    "coarse": 4,
+    "fine": 0,
+    "matchedDevelopmentInputs": 5,
+    "groveTraceFrom": "3a9d5da93fa2b90976562afa3a5b914bda24312adaedc3def8f5ae55027d2d4e",
+    "groveTraceInputKey": "ce174079196c0769e07e809876704cd996795ecfce74bf33e8c6cf9bcd49b73e"
+  },
+  "offline": [
+    "Solstice.html",
+    "Solstice-compact.html"
+  ],
+  "reproduction": "pass",
+  "endurance": {
+    "n": 37971,
+    "fps": 42.189343721313705,
+    "median": 16.70000000001164,
+    "p95": 33.40000000002328,
+    "p99": 33.40000000002328,
+    "max": 83.40000000002328,
+    "over50": 19,
+    "over100": 0
+  },
+  "zones": {
+    "porch": {
+      "n": 7291,
+      "fps": 39.01513408342006,
+      "median": 33.29999999993015,
+      "p95": 33.40000000002328,
+      "p99": 33.40000000002328,
+      "max": 83.39999999999418,
+      "over50": 10,
+      "over100": 0
+    },
+    "living": {
+      "n": 15477,
+      "fps": 44.84751930367296,
+      "median": 16.70000000001164,
+      "p95": 33.40000000002328,
+      "p99": 33.40000000002328,
+      "max": 83.40000000002328,
+      "over50": 5,
+      "over100": 0
+    },
+    "bed": {
+      "n": 8880,
+      "fps": 42.90709068664921,
+      "median": 16.70000000001164,
+      "p95": 33.40000000002328,
+      "p99": 33.40000000002328,
+      "max": 66.70000000001164,
+      "over50": 2,
+      "over100": 0
+    },
+    "bath": {
+      "n": 6323,
+      "fps": 39.25468861651269,
+      "median": 33.20000000006985,
+      "p95": 33.40000000002328,
+      "p99": 33.40000000002328,
+      "max": 66.60000000009313,
+      "over50": 2,
+      "over100": 0
+    }
+  },
+  "route": "proof/routes.json",
+  "galleryWidths": [
+    1360,
+    390
+  ],
+  "operatorAccepted": false
+}

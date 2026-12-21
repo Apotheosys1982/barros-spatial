@@ -1,0 +1,103 @@
+varying vec3 P;
+varying vec2 W;
+uniform float surface,sun,autoSnow,studio;
+uniform vec3 crown[24];
+uniform sampler2D track;
+float hash(vec2 p){
+ vec3 t=fract(p.xyx*vec3(.1031,.11369,.13787));t+=dot(t,t.yzx+19.19);
+ return fract((t.x+t.y)*t.z);
+}
+float n(vec2 p){
+ vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);
+ return mix(mix(hash(i),hash(i+vec2(1,0)),f.x),mix(hash(i+vec2(0,1)),hash(i+1.),f.x),f.y);
+}
+vec4 rut(float i){
+ vec4 a=texelFetch(track,ivec2(int(mod(i,4096.)),0),0);
+ return abs(a.w-i-1.)<.1?a:vec4(0.);
+}
+void main(){
+ vec2 w=W;
+ float d=length(P.xz);
+ float bump=n(w*.65),cloud=n(w*.22),b=n(w*vec2(4.,2.75)),grain=n(w*67.);
+ float margin=smoothstep(8.,14.,abs(w.x)+cloud*2.);
+ float pack=surface==2.?1.:0.,lumps=surface==3.?1.:0.;
+ float powder=surface==1.?1.:0.;
+ if(autoSnow>.5){
+   powder=.89*(smoothstep(52.,74.,w.y)-smoothstep(100.,122.,w.y)+smoothstep(264.,280.,w.y)-smoothstep(353.,385.,w.y));
+   pack=smoothstep(396.,418.,w.y);
+   lumps=smoothstep(142.,160.,w.y)-smoothstep(200.,221.,w.y);
+ }
+ if(autoSnow==2.){powder=.62+.38*smoothstep(1.,7.,abs(w.x-3.*sin(.062*w.y)));pack=0.;lumps=.68;}
+ if(autoSnow==3.){powder=.02;pack=.08;lumps=.06;}
+ powder=clamp(powder+margin+.37*(bump-.48),0.,1.);
+ float r=w.x+.14*sin(w.y*.13)+.043*sin(w.y*.32)+.008*b+.004*grain;
+ float frequency=91.;
+ float grooves=sin(frequency*r)+.39*sin(2.*frequency*r-.76);
+ float near=1.-smoothstep(.01,.058,fwidth(r));
+ float light=.91+.14*cloud+.14*(bump-.5)+.10*(b-.5);
+ float drift=n(vec2(w.x*.8+w.y*.19,w.y*.32)+cloud*.6);
+ light+=powder*(drift-.5)*.33+.065*smoothstep(.92,.99,grain)*(1.-smoothstep(3.,17.,d));
+ float cord=grooves*near*(.21+.09*n(w*vec2(2.,.22)));
+ float gravel=(grain-.5)*.29+(n(w*vec2(16.,1.7))-.5)*.13;
+ light+=mix(cord*(1.-pack*.82-lumps*.64)+gravel,(b-.5)*.23+.37*gravel,powder)*(1.-smoothstep(9.,39.,d));
+ light+=lumps*.23*(n(w*vec2(1.1,4.))-.5);
+ float channel=abs(fract((r+.063*sin(.15*w.y))/3.85)-.5);
+ light-=(1.-powder)*.18*(1.-smoothstep(.002,.014,channel))*(1.-smoothstep(11.,42.,d));
+ // Soft old traverse marks, then the actual player's compacted cut and kicked-up banks.
+ if(d<50.&&studio<.5){
+  for(int k=0;k<3;k++){
+   float j=float(k),t=abs(w.x+sin(w.y*.098+1.8*j)*4.9+(j-1.)*4.8);
+   light+=.09*(smoothstep(.076,.112,t)-smoothstep(.112,.158,t))-.11*(1.-smoothstep(.06,.111,t));
+  }
+ }
+ float groove=0.;
+ if(studio<.5){
+  float row=floor(w.y*8.);
+  vec4 a=rut(row),z=rut(row+1.);
+  if(min(a.y,z.y)>0.){
+   vec4 cut=mix(a,z,fract(w.y*8.));
+   float t=w.x-cut.x+.008*(grain-.5),s=abs(t)-cut.y;
+   float roll=1.-smoothstep(.003,.052,abs(s-.035));
+   groove=1.-smoothstep(-.025,.016,s);
+   light=light*(1.-.51*groove)+roll*(t<0.?-.32:.53)*(1.+powder);
+  }
+ }
+ float shade=0.;
+ if(d<33.&&studio<.5){
+  for(int i=0;i<24;i++){
+    vec2 delta=w-crown[i].xy;
+    float len=crown[i].z*1.23;
+    float along=-delta.x-.33*delta.y;
+    float off=abs(delta.y-.33*delta.x);
+    float canopy=max(0.,len-along)*(.058+.17*bump+.089*b+.049*grain);
+    shade=max(shade,(1.-smoothstep(canopy*.53,canopy+.24,off))*smoothstep(-1.9,.26,along)*(1.-smoothstep(len-.54,len+.28,along)));
+    shade=max(shade,.76*(1.-smoothstep(.25,2.75,length(delta))));
+  }
+  shade*=1.-smoothstep(19.,33.,d);
+ }
+ if(autoSnow==3.){
+  float stripe=abs(abs(w.x)-8.25);
+  if(stripe<.11&&fract(w.y*.25)<.65)light*=.49;
+ }
+ vec3 N=normalize(cross(dFdx(P),dFdy(P)));
+ N=normalize(mix(N,vec3(0.,1.,0.),.52*margin));
+ float slopeLight=clamp(dot(N,normalize(vec3(.79,.80,-.24)))*1.41,.32,1.29);
+ float ambient=clamp(.17+cloud*.22+margin*.34+.24*groove,0.,1.);
+ float darkness=clamp(shade*.81+ambient*.63,0.,1.);
+ vec3 lit=mix(vec3(1.31,1.35,1.44),vec3(1.54,1.07,.69),sun);
+ vec3 col=mix(lit,vec3(.225,.35,.545),darkness)*max(.19,light)*slopeLight;
+ col+=smoothstep(.86,.98,grain)*1.28*(1.-darkness)*(1.-smoothstep(3.,14.,d));
+ if(studio<.5){
+  float lip=w.y<126.?63.:w.y<251.?189.:w.y<371.?313.:422.;
+  float approach=lip-w.y;
+  if(approach>0.&&approach<11.&&abs(w.x)<12.45){
+   float band=1.-smoothstep(.12,.23,abs(approach-.27));
+   float chev=abs(approach-5.5-abs(w.x)*.48);
+   float triangle=(1.-smoothstep(.11,.24,chev))*(1.-smoothstep(1.95,2.12,abs(w.x)));
+   float sides=step(11.7,abs(w.x))*step(.44,fract(approach*.8));
+   col=mix(col,vec3(.017,.29,.54),.84*band+.66*triangle);
+   col=mix(col,vec3(1.48,.167,.023),.94*sides);
+  }
+ }
+ gl_FragColor=vec4(mix(col,vec3(.55,.77,1.02),smoothstep(38.,186.,d)*.62),1.);
+}

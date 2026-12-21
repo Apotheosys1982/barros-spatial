@@ -1,0 +1,77 @@
+{
+  "rows": [
+    {
+      "camera": [
+        1.78,
+        1.46,
+        -0.73
+      ],
+      "fov": 75,
+      "pair": 25,
+      "worstUVError": 2.498001805406602e-16,
+      "hiddenSideNDC": -1.2189792411130094,
+      "coverage": 0.07429138387373205
+    },
+    {
+      "camera": [
+        2.63,
+        1.44,
+        -1.24
+      ],
+      "fov": 63,
+      "pair": 25,
+      "worstUVError": 4.440892098500626e-16,
+      "hiddenSideNDC": -1.281790279346516,
+      "coverage": 0.13688169217407478
+    },
+    {
+      "camera": [
+        1.39,
+        1.46,
+        -1.28
+      ],
+      "fov": 65,
+      "pair": 25,
+      "worstUVError": 5.551115123125783e-16,
+      "hiddenSideNDC": -1.3053698973991075,
+      "coverage": 0.15771255246674748
+    },
+    {
+      "camera": [
+        1.725,
+        1.56,
+        1.75
+      ],
+      "fov": 53,
+      "pair": 25,
+      "worstUVError": 7.771561172376096e-16,
+      "hiddenSideNDC": -1.097330391067674,
+      "coverage": 0.02824815323216533
+    },
+    {
+      "camera": [
+        2.4,
+        1.27,
+        -1.12
+      ],
+      "fov": 58,
+      "pair": 25,
+      "worstUVError": 4.440892098500626e-16,
+      "hiddenSideNDC": -1.2260789675819719,
+      "coverage": 0.22220194527193524
+    },
+    {
+      "camera": [
+        1.887,
+        1.587,
+        -1.2
+      ],
+      "fov": 50,
+      "pair": 15,
+      "worstUVError": 1.7763568394002505e-15,
+      "hiddenSideNDC": -1.3369718717509087,
+      "coverage": 0.27828594967222275
+    }
+  ],
+  "limit": "Dry run of virtual projection and clip plane without GPU rasterization or scene occlusion."
+}

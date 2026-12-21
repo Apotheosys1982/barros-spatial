@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-19T17:27:35.161625+00:00",
+  "work_order_id": "BS-CAP-001",
+  "work_order_revision": "1.0.0",
+  "environment": "Darwin arm64",
+  "operation": "Repository doctrine and local evidence check only. BS-CAP-001 is the local tracking ID for this policy change.",
+  "method": "Read existing qualification and exchange records. Compare fixture bytes, inspect import and dependencies, check the planning entry points and run the existing offline registry regression.",
+  "input_references": [
+    "04_Engines/ScultaForge/qualification.json",
+    "04_Engines/WorldForge/package.json",
+    "04_Engines/WorldForge/src/frontier-materials.js",
+    "04_Engines/CapabilityForge/EI/registry.json",
+    "04_Engines/RenderForge/Ceiling/gaussian/proof/exchange.json",
+    "09_Verification/receipts/FG-FIDELITY-004.json",
+    "04_Engines/ScultaForge/output/light.glb",
+    "04_Engines/WorldForge/fixtures/light.glb",
+    "04_Engines/ScultaForge/output/planter.glb",
+    "04_Engines/WorldForge/fixtures/planter.glb"
+  ],
+  "artifacts": [
+    "01_Protocols/capability-acquisition.md",
+    "01_Protocols/capability-decision.example.json",
+    "AGENTS.md",
+    "01_Protocols/operations.md",
+    ".agents/skills/engineering-intelligence/SKILL.md"
+  ],
+  "observed_results": [
+    "light.glb matches qualified output and WorldForge import, 29364 bytes, SHA-256 6adb574b2bdd5baa50f3d08416d46e39b83807b7e21294c01c8fce809a436b60.",
+    "planter.glb matches qualified output and WorldForge import, 34932 bytes, SHA-256 d5e8ece1d9a944ce5de93aea32fa098b901fa017ff787aef3c73c4d7cd6f29a0.",
+    "WorldForge declares Three.js as its only runtime dependency.",
+    "PlayCanvas compressed PLY evidence covers 7,079 matched centers. No runtime adoption or speed conclusion.",
+    "blender PATH result None, matching entries at top level of system and home Applications folders [].",
+    "godot PATH result None, matching entries at top level of system and home Applications folders [].",
+    "No new installation or matched production trial. Credit savings, time savings and relative runtime performance are unknown."
+  ],
+  "errors": [],
+  "corrective_actions": [],
+  "status": "passed",
+  "checks": [
+    "Lab resume",
+    "CapabilityForge EI regression.py",
+    "Decision template defaults and local links",
+    "GLB imports, hashes and sizes",
+    "Research and integration scope"
+  ],
+  "next_authorized_action": "Apply this decision process to future authorized tasks. Existing production authorizations remain unchanged."
+}

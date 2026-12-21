@@ -1,0 +1,64 @@
+{
+  "asset": "Ascendant-interior-01",
+  "schema": 1,
+  "selected": "A",
+  "candidates": {
+    "A": [
+      "surface/interior/candidates.png",
+      "row A"
+    ],
+    "B": [
+      "surface/interior/candidates.png",
+      "row B"
+    ],
+    "C": [
+      "surface/interior/candidates.png",
+      "row C"
+    ]
+  },
+  "reviews": {
+    "ArtLead": "surface/interior/review.md",
+    "Director": "surface/interior/selection.md"
+  },
+  "gates": [
+    {
+      "status": "pass",
+      "brief": "surface/interior/candidates.txt",
+      "refinement": "surface/interior/refined.png",
+      "decision": "surface/interior/selection.md"
+    },
+    {
+      "status": "pass",
+      "front": "surface/interior/refined.png",
+      "side": "surface/interior/refined.png",
+      "threeQuarter": "surface/interior/refined.png",
+      "closeup": "surface/interior/refined.png",
+      "construction": "surface/interior/refined.png",
+      "specification": "surface/interior/spec.md"
+    },
+    {
+      "status": "pass",
+      "model": "interior.js",
+      "meshCheck": "surface/interior/mesh.json",
+      "comparison": "surface/interior/comparison.md"
+    },
+    {
+      "status": "pass",
+      "texture": "surface/maps/cabin.png",
+      "channels": "surface.js",
+      "detailRender": "surface/interior/detail.jpg",
+      "assessment": "surface/interior/comparison.md"
+    },
+    {
+      "status": "pass",
+      "hero": "surface/interior/hero.jpg",
+      "alternate": "surface/interior/alternate.jpg",
+      "comparison": "surface/interior/comparison.md",
+      "qa": "surface/interior/qa.md",
+      "qaReviewer": "Alpine reviewer"
+    },
+    {
+      "status": "pending"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+Sat Dec 19 19:36:38 UTC 2026
+arm64
+Filesystem      Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s5   228Gi   184Gi    20Gi    91%    1.8M  211M    1%   /System/Volumes/Data
+Apple A18 Pro
+8589934592
+vm.swapusage: total = 2048.00M  used = 636.31M  free = 1411.69M  (encrypted)
+The system has 8589934592 (524288 pages with a page size of 16384).
+System-wide memory free percentage: 48%
+cpython-3.14.6-macos-aarch64-none     /opt/homebrew/bin/python3.14 -> ../Cellar/python@3.14/3.14.6/bin/python3.14
+cpython-3.14.6-macos-aarch64-none     /opt/homebrew/bin/python3 -> ../Cellar/python@3.14/3.14.6/bin/python3
+cpython-3.13.13-macos-aarch64-none    /opt/homebrew/bin/python3.13 -> ../Cellar/python@3.13/3.13.13_1/bin/python3.13
+cpython-3.12.13-macos-aarch64-none    /Users/johnbarros/.local/share/uv/python/cpython-3.12-macos-aarch64-none/bin/python3.12
+cpython-3.11.15-macos-aarch64-none    /Users/johnbarros/.local/bin/python3.11 -> /Users/johnbarros/.local/share/uv/python/cpython-3.11-macos-aarch64-none/bin/python3.11
+cpython-3.11.15-macos-aarch64-none    /Users/johnbarros/.local/share/uv/python/cpython-3.11-macos-aarch64-none/bin/python3.11
+cpython-3.10.20-macos-aarch64-none    /Users/johnbarros/.local/share/uv/python/cpython-3.10-macos-aarch64-none/bin/python3.10
+cpython-3.9.6-macos-aarch64-none      /usr/bin/python3
+{'mlx': True, 'torch': False, 'trimesh': False, 'huggingface_hub': False}
+4.0K	/Users/johnbarros/.cache/huggingface/hub/CACHEDIR.TAG
+/Library/Developer/CommandLineTools/usr/bin/clang

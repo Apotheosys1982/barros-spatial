@@ -1,0 +1,19 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body{margin:0}
+main{width:640px;height:360px;background:#101d2a;color:#fff5df;position:relative;overflow:hidden}
+header{position:absolute;top:32px;left:36px;letter-spacing:3px;font:12px monospace;color:#ffa351}
+strong{position:absolute;left:34px;bottom:37px;font:700 56px/1 Arial;letter-spacing:-3px}
+i{position:absolute;left:394px;top:66px;width:174px;height:228px;border:1.5px solid #61efd5;border-radius:50%;animation:spin 3s linear infinite}
+@keyframes spin{to{transform:rotate(180deg)}}
+</style></head><body>
+<main data-no-timeline data-composition-id="orbit" data-start="0" data-duration="3" data-width="640" data-height="360">
+<header>BARROS SPATIAL / 01</header><strong>Orbital<br>study</strong>
+<script>
+for(let j=0;j<18;j++){
+const ring=document.createElement('i');
+ring.style.animationDelay=-j*.065+'s';
+ring.style.left=294+j*6+'px';
+ring.style.borderColor=j<3?'#ffa351':'#61efd5';
+document.querySelector('main').append(ring)
+}
+</script></main></body></html>

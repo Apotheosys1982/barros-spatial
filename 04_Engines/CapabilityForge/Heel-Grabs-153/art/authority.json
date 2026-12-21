@@ -1,0 +1,19 @@
+{
+  "scope": "Alternate grabs for two existing Supernova athletes",
+  "source": [
+    "MF-ALP-010/art/P06.png",
+    "MF-ALP-013/art/Riding.png"
+  ],
+  "image": "art/Heel.png",
+  "prompt": "art/prompt.txt",
+  "crops": [
+    "M01",
+    "S01",
+    "M02",
+    "S02"
+  ],
+  "authority": "John Barros",
+  "technicalInspection": "proof/inspection.jpg",
+  "artisticApproval": "pending operator review",
+  "notes": "Male uses new PoseAtlas geometry. Female uses the existing canonical rig with measured grip and balance vectors. No separate athlete identity."
+}

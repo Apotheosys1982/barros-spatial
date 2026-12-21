@@ -1,0 +1,134 @@
+[
+  {
+    "gate": 1,
+    "asset": "whiteout-ridge-01",
+    "decision": {
+      "brief": "brief.md",
+      "decision": "decision.md",
+      "refinement": "ridge.png",
+      "status": "pass"
+    },
+    "files": {
+      "brief": "e35365de037a10a26ebcd53681b53747787c8b5d9933239a4a28cb8ce5333988",
+      "refinement": "c2e2c69c8e56a0543ec8f8e365159b198b5f764b77923b4ac9816a048caecd4c",
+      "decision": "77055c2e7c3177db2047e088e0bf790cb5ff54e4e7602a54d19c37aee5eccf53",
+      "candidate/A": "ac408adc9a985a9c72eefa0ff1b49e8bcf90d987a3763927a6c5d91fdb89d0ff",
+      "candidate/B": "ac408adc9a985a9c72eefa0ff1b49e8bcf90d987a3763927a6c5d91fdb89d0ff",
+      "candidate/C": "ac408adc9a985a9c72eefa0ff1b49e8bcf90d987a3763927a6c5d91fdb89d0ff",
+      "candidate/D": "8ffeae8b72c89d070abf40171c6de3bf2d71965071ea2283a8a41711bf3648f2"
+    },
+    "parent": null,
+    "candidates": {
+      "A": [
+        "candidates.png",
+        "top"
+      ],
+      "B": [
+        "candidates.png",
+        "middle"
+      ],
+      "C": [
+        "candidates.png",
+        "bottom"
+      ],
+      "D": [
+        "1-Photo-1.jpg",
+        "supplied pose"
+      ]
+    },
+    "selected": "D",
+    "reviews": {
+      "ridgecomposition": "composition.md",
+      "ridgepalette": "palette.md"
+    },
+    "reviewHashes": {
+      "ridgecomposition": "a7a736591acfbdccff097d78105815ad3784a59543fd7ff269781c5941e4020c",
+      "ridgepalette": "7cd2bc2c7528e65d404a5f1df0ad361b9c68e68c6506bd1bff4163801180f031"
+    },
+    "corrections": [],
+    "sha256": "078ca823a79a294283188c3cfc8b75a2dccdc05bad6fb2400ef8b99ab8a70d48"
+  },
+  {
+    "gate": 2,
+    "asset": "whiteout-ridge-01",
+    "decision": {
+      "front": "6-Photo-6.jpg",
+      "side": "lift.png",
+      "threeQuarter": "return.png",
+      "closeup": "reach.png",
+      "construction": "5-Photo-5.jpg",
+      "specification": "spec.md",
+      "status": "pass"
+    },
+    "files": {
+      "front": "33e0e7eecec6d2da3b62f759ab0f46c007b5addf385197ea4cfac29bbc0965bb",
+      "side": "120794efad6da8d7449ea1d34cb6087803ab89ff7f442c89f5130d52de0aee90",
+      "threeQuarter": "c0dec23e61b6e453e8e1ff001c005b4270d3a4d8a1e8ff2dbc33ae26fc31137c",
+      "closeup": "0a928b0edae061bf974b2186d042c543b8a0c6f91435a48611300d448c48e7de",
+      "construction": "257a88bd9c65d4f661c98b9961a6b80ae874af406388589d06ba96bc9f43ba15",
+      "specification": "adb49643b623bcb3efd560a190c722d258c5e14e69a5524bb7a71722e7582d57"
+    },
+    "parent": "078ca823a79a294283188c3cfc8b75a2dccdc05bad6fb2400ef8b99ab8a70d48",
+    "corrections": [],
+    "sha256": "d0c938eafb3e7b1c4340a5e51a570ddbd1bf23f1dc5c05c2b682da63d796e0c1"
+  },
+  {
+    "gate": 3,
+    "asset": "whiteout-ridge-01",
+    "decision": {
+      "model": "view.js",
+      "meshCheck": "mesh.json",
+      "comparison": "geometry.md",
+      "status": "pass"
+    },
+    "files": {
+      "model": "10573266dc94e83635b26da20a1b2865bf46a8ee08537f4d3b308cf2a319f680",
+      "meshCheck": "98fb8660d60f6fdb3bfd6eff44ee90d6968085312d026adbab2ae89157989e63",
+      "comparison": "88a281bd8ec9e4dc33ec5a6ec6d39e09ffb1f1d33933753da9c26ce2e2eb82cd"
+    },
+    "parent": "d0c938eafb3e7b1c4340a5e51a570ddbd1bf23f1dc5c05c2b682da63d796e0c1",
+    "corrections": [],
+    "sha256": "826ddc0637d1d4c2bc43c08b8f779b441ea08c3da77a2cfb3a22f961e67d6ea5"
+  },
+  {
+    "gate": 4,
+    "asset": "whiteout-ridge-01",
+    "decision": {
+      "texture": "ridge.webp",
+      "channels": "view.js",
+      "detailRender": "hand.jpg",
+      "assessment": "material.md",
+      "status": "pass"
+    },
+    "files": {
+      "texture": "25ea57bf712628c77cc8e2c1e9acde96948902298d1d4c5949131cb5786c656b",
+      "channels": "10573266dc94e83635b26da20a1b2865bf46a8ee08537f4d3b308cf2a319f680",
+      "detailRender": "43778b352b9e3c6cb857ace8d2a5e2dae92120197f93e4b5bdc51d2b399f9620",
+      "assessment": "8dba702c458f9cfdb013ce0b1878e2b6ea08618f4aa8c71d78be5623daa83fe3"
+    },
+    "parent": "826ddc0637d1d4c2bc43c08b8f779b441ea08c3da77a2cfb3a22f961e67d6ea5",
+    "corrections": [],
+    "sha256": "16783a22e591b3aa71c5f953262451772fa46fc89b07c24fedddfc253d693354"
+  },
+  {
+    "gate": 5,
+    "asset": "whiteout-ridge-01",
+    "decision": {
+      "hero": "hip.jpg",
+      "alternate": "reload.jpg",
+      "comparison": "comparison.md",
+      "qa": "qa.md",
+      "qaReviewer": "ridgeqa",
+      "status": "pass"
+    },
+    "files": {
+      "hero": "14989a48f6ba3aaf9698fcaf60f006574f1bc36297584ba12b8c2e302fda80e4",
+      "alternate": "dec0803995422b778f3b50c26bcee7c9bbc08a59d9841d8bd31a08dcb0ad5a4b",
+      "comparison": "617d4926be49f53381c7f813a3befe9b034a101b86b7ab4abb3a10d4ff3070d2",
+      "qa": "ca72cbaad78cfe21c07b4a0c93a2518dba7a364a866ccff196e650b333f474df"
+    },
+    "parent": "16783a22e591b3aa71c5f953262451772fa46fc89b07c24fedddfc253d693354",
+    "corrections": [],
+    "sha256": "650fe134c4afe243d9cc4430d42b52384e01c021cb99cee515becf0086292ffe"
+  }
+]

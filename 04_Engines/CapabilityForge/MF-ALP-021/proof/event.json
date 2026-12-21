@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-20T23:03:08.678284+00:00",
+  "work_order_id": "MF-ALP-021",
+  "operation": "ALPINE 1.3.0 Big Air and timed takeoffs",
+  "method": "Physics simulation, Chrome input, layout and replay checks on desktop, offline web and Netlify",
+  "input_references": [
+    "04_Engines/CapabilityForge/MF-ALP-020/README.md"
+  ],
+  "artifacts": [
+    "09_Verification/receipts/MF-ALP-021.json",
+    "04_Engines/CapabilityForge/MF-ALP-021/README.md",
+    "04_Engines/CapabilityForge/MF-ALP-021/web/index.html",
+    "04_Engines/CapabilityForge/MF-ALP-021/web/trail-air.jpg",
+    "04_Engines/CapabilityForge/MF-ALP-021/proof/ramps.json",
+    "04_Engines/CapabilityForge/MF-ALP-021/proof/expert.json",
+    "04_Engines/CapabilityForge/MF-ALP-021/proof/web-air.json",
+    "04_Engines/CapabilityForge/MF-ALP-021/proof/app-air.json",
+    "04_Engines/CapabilityForge/MF-ALP-021/proof/live-air.json",
+    "04_Engines/CapabilityForge/MF-ALP-021/proof/deploy.json"
+  ],
+  "observed_results": [
+    "344 matched takeoff trials",
+    "Big Air expert hit all 42 gates, 14 pads and 14 timed jumps",
+    "Touch success in Chrome on desktop bundle, offline web and Netlify",
+    "Published 6b285e5fe0c16943d2dba5cf"
+  ],
+  "errors": [
+    "Early oblique shot revealed distant terrain at end of ice wall."
+  ],
+  "corrective_actions": [
+    "Tapered crevasses within snowfield and inspected revised director view."
+  ],
+  "next_authorized_action": "Retain previous build and await operator feedback.",
+  "execution_environment": "macOS Apple Silicon, headless Chrome and Playwright touch emulation",
+  "verification_status": "passed"
+}

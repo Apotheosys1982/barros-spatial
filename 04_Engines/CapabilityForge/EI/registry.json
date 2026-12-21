@@ -1,0 +1,247 @@
+{
+  "Rapier": {
+    "system": "Spatial",
+    "source": "https://github.com/dimforge/rapier",
+    "npm": "@dimforge/rapier3d-compat",
+    "version": "0.21.0",
+    "license": "Apache-2.0",
+    "role": "WASM rigid body contacts",
+    "stage": "benchmarked in specimen",
+    "installedKiB": 14820,
+    "evidence": "evidence/run.json",
+    "production": false
+  },
+  "postprocessing": {
+    "system": "LightForge",
+    "source": "https://github.com/pmndrs/postprocessing",
+    "npm": "postprocessing",
+    "version": "6.39.6",
+    "license": "Zlib",
+    "role": "optional bloom composer",
+    "stage": "benchmarked in specimen",
+    "installedKiB": 2720,
+    "evidence": "evidence/run.json",
+    "production": false
+  },
+  "Three.js": {
+    "system": "Spatial",
+    "source": "https://github.com/mrdoob/three.js",
+    "npm": "three",
+    "version": "0.187.0",
+    "license": "MIT",
+    "role": "existing rendering baseline",
+    "stage": "benchmarked in specimen",
+    "installedKiB": 23392,
+    "evidence": "evidence/run.json",
+    "production": false
+  },
+  "three.quarks": {
+    "system": "LightForge",
+    "source": "https://github.com/Alchemist0823/three.quarks",
+    "npm": "three.quarks",
+    "version": "0.18.0",
+    "license": "MIT",
+    "role": "batched impact particles",
+    "stage": "benchmarked in specimen",
+    "installedKiB": 1552,
+    "evidence": "evidence/run.json",
+    "production": false
+  },
+  "Tone.js": {
+    "system": "SONIC",
+    "source": "https://github.com/Tonejs/Tone.js",
+    "npm": "tone",
+    "version": "15.1.22",
+    "license": "MIT",
+    "role": "polyphonic collision audio",
+    "stage": "benchmarked in specimen",
+    "installedKiB": 7204,
+    "evidence": "evidence/run.json",
+    "production": false
+  },
+  "HyperFrames": {
+    "system": "MotionForge",
+    "source": "https://github.com/heygen-com/hyperframes",
+    "npm": "hyperframes",
+    "version": "0.10.46",
+    "license": "Apache-2.0",
+    "role": "trusted HTML animation",
+    "stage": "benchmarked in specimen",
+    "installedKiB": 29256,
+    "evidence": "hyper/README.md",
+    "production": false
+  },
+  "Godot": {
+    "system": "Spatial",
+    "source": "https://github.com/godotengine/godot",
+    "stage": "researched only",
+    "evidence": "interop/README.md",
+    "production": false
+  },
+  "JoltPhysics": {
+    "system": "Spatial",
+    "source": "https://github.com/jrouwe/JoltPhysics",
+    "stage": "researched only",
+    "evidence": "interop/README.md",
+    "production": false
+  },
+  "BlenderMCP": {
+    "system": "Spatial",
+    "source": "https://github.com/ahujasid/mcp-for-blender",
+    "stage": "researched only",
+    "evidence": "interop/README.md",
+    "production": false
+  },
+  "EngineWire": {
+    "system": "Spatial",
+    "source": "https://www.enginewire.dev/",
+    "stage": "researched only",
+    "evidence": "interop/README.md",
+    "production": false
+  },
+  "Remotion": {
+    "system": "MotionForge",
+    "source": "https://github.com/remotion-dev/remotion",
+    "stage": "researched only",
+    "evidence": "interop/README.md",
+    "production": false
+  },
+  "TRELLIS.2": {
+    "system": "Spatial",
+    "source": "https://github.com/microsoft/TRELLIS.2",
+    "stage": "researched only",
+    "evidence": "models.md",
+    "production": false
+  },
+  "ComfyUI": {
+    "system": "ImageForge",
+    "source": "https://github.com/Comfy-Org/ComfyUI",
+    "stage": "researched only",
+    "evidence": "models.md",
+    "production": false
+  },
+  "Wan2.2": {
+    "system": "ImageForge",
+    "source": "https://github.com/Wan-Video/Wan2.2",
+    "stage": "researched only",
+    "evidence": "models.md",
+    "production": false
+  },
+  "LTX-2": {
+    "system": "ImageForge",
+    "source": "https://github.com/Lightricks/LTX-2",
+    "stage": "researched only",
+    "evidence": "models.md",
+    "production": false
+  },
+  "ACE-Step1.5": {
+    "system": "SONIC",
+    "source": "https://github.com/ACE-Music/ACE-Step-1.5",
+    "stage": "researched only",
+    "evidence": "models.md",
+    "production": false
+  },
+  "Chatterbox": {
+    "system": "SONIC",
+    "source": "https://github.com/resemble-ai/chatterbox",
+    "stage": "researched only",
+    "evidence": "models.md",
+    "production": false
+  },
+  "MMAudio": {
+    "system": "SONIC",
+    "source": "https://github.com/hkchengrex/MMAudio",
+    "stage": "researched only",
+    "evidence": "models.md",
+    "production": false
+  },
+  "LYGIA": {
+    "system": "LightForge",
+    "source": "https://github.com/patriciogonzalezvivo/lygia",
+    "npm": "lygia",
+    "version": "1.4.1",
+    "stage": "license hold",
+    "evidence": "review/LYGIA-license.md",
+    "production": false
+  },
+  "FFmpeg": {
+    "system": "MotionForge",
+    "source": "https://ffmpeg.org/",
+    "version": "8.1.1",
+    "stage": "existing host decoder verified",
+    "evidence": "hyper/probe.log",
+    "production": false
+  },
+  "Spark-RF011": {
+    "system": "RenderForge",
+    "source": "https://github.com/sparkjsdev/spark",
+    "npm": "@sparkjsdev/spark",
+    "version": "2.4.0",
+    "license": "MIT",
+    "role": "Local offline still control with test-only adapter",
+    "stage": "executed on Solstice, external evaluation only",
+    "evidence": "../../RenderForge/Ceiling/gaussian/proof/spark.json",
+    "production": false
+  },
+  "SplatTransform-RF011": {
+    "system": "RenderForge",
+    "source": "https://github.com/playcanvas/splat-transform",
+    "npm": "@playcanvas/splat-transform",
+    "version": "3.13.1",
+    "license": "MIT",
+    "role": "Compressed PLY exchange and coordinate round trip",
+    "stage": "executed on Solstice, external evaluation only",
+    "evidence": "../../RenderForge/Ceiling/gaussian/proof/exchange.json",
+    "production": false
+  },
+  "Tripo Studio MCP": {
+    "system": "MotionForge",
+    "source": "https://www.tripo3d.ai/product-doc/studio/mcp/mcp-guide",
+    "version": "skill 0.1.16",
+    "license": "Studio entitlement",
+    "role": "OAuth catalog and presets only",
+    "stage": "isolated test",
+    "evidence": "animation-inventory.json",
+    "production": false
+  },
+  "Blender Rigify": {
+    "system": "MotionForge",
+    "source": "https://docs.blender.org/manual/en/4.5/addons/rigging/rigify/",
+    "version": "4.5.18 LTS bundle",
+    "license": "Blender GPL",
+    "role": "Human rig generation and automated weight fixture",
+    "stage": "isolated test",
+    "evidence": "animation-inventory.json",
+    "production": false
+  },
+  "Rokoko": {
+    "system": "MotionForge",
+    "source": "https://github.com/Rokoko/rokoko-studio-live-blender",
+    "version": "1.4.4",
+    "license": "LGPL-3.0",
+    "role": "Offline retarget on related rigs",
+    "stage": "isolated test",
+    "evidence": "animation-inventory.json",
+    "production": false
+  },
+  "Quaternius UAL 1": {
+    "system": "MotionForge",
+    "source": "https://quaternius.itch.io/universal-animation-library",
+    "version": "Standard 1",
+    "license": "CC0-1.0",
+    "role": "Animation GLB import",
+    "stage": "isolated test",
+    "evidence": "animation-inventory.json",
+    "production": false
+  },
+  "Quaternius UAL 2": {
+    "system": "MotionForge",
+    "source": "https://quaternius.itch.io/universal-animation-library-2",
+    "version": "Standard 2",
+    "license": "CC0-1.0",
+    "role": "Animation GLB import",
+    "stage": "isolated test",
+    "evidence": "animation-inventory.json",
+    "production": false
+  }
+}

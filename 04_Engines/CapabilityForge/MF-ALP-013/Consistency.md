@@ -1,0 +1,17 @@
+# SupernovaFemale001 · identity and motion
+
+The female mannequin supplied anatomical landmarks only. Neither her garment surfaces nor her snowboard were taken from the male. The operator authorized new image generation. The reconstruction used a multi-view dressed underlay, leaving room for hair animation, and a separate binding. The H3.5 masters in archive/ retain the original geometry. The reduced runtime body uses a fitted 25-joint skeleton, a compression shape key, fixed garments, a curved 1.53 m deck with the new graphic, and an eight-link chestnut ponytail. The helmet, goggles and boots belong to the reconstructed surface. The player, opponent and ghost each require their own rest matrices and skeleton. Cloning a posed player led to a visible broken stance. Both clones now initialize before the first preview.
+
+The existing MotionForge targets drive fixed limb lengths on this rider. The pelvis lowers for maximum leg reach. The leading hand targets a Weddle and the trailing hand targets an Indy. A separate parent rotates the full assembly for spins and flips around the tucked center, independently of camera steering. The 120 Hz spring chain responds to speed, edge change, vertical speed, rotation and landing. It is deterministic secondary motion without cloth or collision simulation. The original male uses the existing PoseAtlas.
+
+## Feet and movement
+
+The 52 cm stance uses +13.75° and −8.59° positions in deck space. Measured overhang at the boot envelope is 3.67 mm toe and 3.60 mm heel on the left, 10.01 mm toe and 10.05 mm heel on the right. The two reconstructed boot shapes differ slightly. Both soles sit 35 mm above deck origin. The contact check compared 4,578 low boot vertices and 9,608 vertices per binding in board coordinates across 300 samples in each of the animated export and the runtime sequence. Maximum drift was under 0.002 mm. That measures attachment stability. It cannot prove perfect strap fit.
+
+The centered crouch and two carves retain the orange body panels, continuous sleeves, chevron, ponytail and dark wrist cuffs. In deep grabs the forward knee and forearm overlap. The highback can stand off the cuff. The turquoise seam softens at the waist, the jacket is glossy, and the glove does not animate individual fingers. There is one near-zero-area face in the reduced torso asset. Shoulder seam splits found during early testing were addressed by welding duplicate positions before smoothing weights. See local/v1 for rejected views and art/qa.md for the independent findings.
+
+The [24 course and pace trials](proof/simulation.json) exercise all four flip/grab combinations on both riders. Hand contact numbers describe IK target error. They do not measure finger curl, jacket penetration or an operator verdict. The release supports simultaneous rival and ghost playback. It preloads both athletes for immediate switching and shares buffers between instances.
+
+## Snow
+
+The player and solid rival each stamp a separate field at eight rows per downhill metre. Each row intersects the two rails and both ends in projected course coordinates. The union includes substeps, edge spray, brake and impact. Rows stay empty during flight. A straight test cut measured about 27 cm across. Holding the travel line fixed and yawing the board ±0.50 rad produced cuts about 1.07–1.11 m wide. These are visual surface marks with kicked-up banks. They do not modify the physics mesh. The ghost leaves no track. See [carve](proof/trail-400.jpg) and [second view](proof/trail-3100.jpg).

@@ -1,0 +1,4 @@
+interface:
+  display_name: "BARROS · MotionForge"
+  short_description: "Connect stance-relative grips, balance and interruptible athle"
+  default_prompt: "Use $barros-v1-motion to review the current work and apply the verified MotionForge procedure."

@@ -1,0 +1,114 @@
+{
+  "count": 1800,
+  "unit": "one presentation per two 120Hz simulation ticks, 120 warmup frames excluded, no HUD or audio",
+  "sources": {
+    "view": "f17497abb246530cea446640c0fb722bcd142a724965610ccb18978765454d80",
+    "state": "6f54201c7ba8569ce245dce85b0b3a180acc7c4e910078a155e094fd3fe7ae35",
+    "athlete": "b27097d83b58f5887eca57903eb485570e8da0fa53666638be7822cd9a7794fb",
+    "kinematics": "5e16d2de11930ab22c364c32c541bf71d15516598bc30f03c203b91c013053ed",
+    "renderforge": "5ef5b1a1c139432bd2b1e81f5d75588861d6a907c4bf827fd5ff2e3f86d0edb9"
+  },
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "runs": [
+    {
+      "name": "procedural",
+      "model": "9fae35ebd288e0c9d54567852048b9a4f93a315a010e951c9268b5d694eefbb6",
+      "before": {
+        "source": "Now drawing from 'AC Power'",
+        "mode": "lowpowermode         1"
+      },
+      "after": {
+        "source": "Now drawing from 'AC Power'",
+        "mode": "lowpowermode         1"
+      },
+      "trace": "6feff5ae8b3774c14c2ba3bb22ecf8eb508b0b4f4fd22dfa8d10309f1b2ab5d9",
+      "fps": 60.002200080669624,
+      "p50": 16.69999999999891,
+      "p95": 16.700000000000728,
+      "p99": 16.80000000000109,
+      "submit95": 2,
+      "over50": 0,
+      "triangles": 78452,
+      "bones": 24,
+      "geometry": 22,
+      "textures": 5,
+      "heap": 44700000
+    },
+    {
+      "name": "tripo",
+      "model": "b025522904aefae0962fb9bfc208d868eeb561b0d847493023352a4f2b9a274f",
+      "before": {
+        "source": "Now drawing from 'AC Power'",
+        "mode": "lowpowermode         1"
+      },
+      "after": {
+        "source": "Now drawing from 'AC Power'",
+        "mode": "lowpowermode         1"
+      },
+      "trace": "6feff5ae8b3774c14c2ba3bb22ecf8eb508b0b4f4fd22dfa8d10309f1b2ab5d9",
+      "fps": 60.00240009600383,
+      "p50": 16.69999999999891,
+      "p95": 16.700000000000728,
+      "p99": 16.800000000000182,
+      "submit95": 2.099999964237213,
+      "over50": 0,
+      "triangles": 28596,
+      "bones": 24,
+      "geometry": 19,
+      "textures": 6,
+      "heap": 37300000
+    },
+    {
+      "name": "tripo",
+      "model": "b025522904aefae0962fb9bfc208d868eeb561b0d847493023352a4f2b9a274f",
+      "before": {
+        "source": "Now drawing from 'AC Power'",
+        "mode": "lowpowermode         1"
+      },
+      "after": {
+        "source": "Now drawing from 'AC Power'",
+        "mode": "lowpowermode         1"
+      },
+      "trace": "6feff5ae8b3774c14c2ba3bb22ecf8eb508b0b4f4fd22dfa8d10309f1b2ab5d9",
+      "fps": 60.00240009600384,
+      "p50": 16.699999999999818,
+      "p95": 16.700000000000728,
+      "p99": 16.800000000000182,
+      "submit95": 1.9000000357627869,
+      "over50": 0,
+      "triangles": 28596,
+      "bones": 24,
+      "geometry": 19,
+      "textures": 6,
+      "heap": 37300000
+    },
+    {
+      "name": "procedural",
+      "model": "9fae35ebd288e0c9d54567852048b9a4f93a315a010e951c9268b5d694eefbb6",
+      "before": {
+        "source": "Now drawing from 'AC Power'",
+        "mode": "lowpowermode         1"
+      },
+      "after": {
+        "source": "Now drawing from 'AC Power'",
+        "mode": "lowpowermode         1"
+      },
+      "trace": "6feff5ae8b3774c14c2ba3bb22ecf8eb508b0b4f4fd22dfa8d10309f1b2ab5d9",
+      "fps": 60.00240009600383,
+      "p50": 16.699999999999818,
+      "p95": 16.700000000000728,
+      "p99": 16.800000000000182,
+      "submit95": 2.100000023841858,
+      "over50": 0,
+      "triangles": 78452,
+      "bones": 24,
+      "geometry": 22,
+      "textures": 5,
+      "heap": 42100000
+    }
+  ],
+  "browser": "159.0.8154.108"
+}

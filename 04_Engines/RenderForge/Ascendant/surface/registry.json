@@ -1,0 +1,47 @@
+{
+  "art.surface-ink-v1": {
+    "engine": "RenderForge",
+    "version": "1.0.0",
+    "contract": "08_EngineeringKnowledge/SurfaceInk.md",
+    "entry": "04_Engines/RenderForge/Ascendant/surfaceink",
+    "verified_scope": "Operator shortcut compiles the Ascendant material recipes and concept locks into YAML 1.2.",
+    "receipt": "09_Verification/receipts/RF-SURFACE-008.json",
+    "dependency_graph": "03_Registries/art-dependencies.json"
+  },
+  "image.surface-driven": {
+    "engine": "ImageForge",
+    "version": "1.0.0",
+    "contract": "08_EngineeringKnowledge/SurfaceInk.md",
+    "entry": "04_Engines/RenderForge/Ascendant/surface/maps/metal.txt",
+    "verified_scope": "Original perpendicular material masters and checked channel contact sheets. Image generation is an authoring dependency only.",
+    "receipt": "09_Verification/receipts/RF-SURFACE-008.json",
+    "dependency_graph": "03_Registries/art-dependencies.json"
+  },
+  "material.reference-compilation": {
+    "engine": "MaterialForge",
+    "version": "1.0.0",
+    "contract": "08_EngineeringKnowledge/SurfaceInk.md",
+    "entry": "04_Engines/RenderForge/Ascendant/surface.js",
+    "verified_scope": "16 authored finish recipes compiled in offline Chrome from four masters.",
+    "receipt": "09_Verification/receipts/RF-SURFACE-008.json",
+    "dependency_graph": "03_Registries/art-dependencies.json"
+  },
+  "asset.spatial-hybrids": {
+    "engine": "AssetForge",
+    "version": "1.0.0",
+    "contract": "08_EngineeringKnowledge/SurfaceInk.md",
+    "entry": "04_Engines/RenderForge/Ascendant/summit.js",
+    "verified_scope": "Reference-locked studio models integrated with RenderForge in physical units.",
+    "receipt": "09_Verification/receipts/RF-SURFACE-008.json",
+    "dependency_graph": "03_Registries/art-dependencies.json"
+  },
+  "verification.concept-to-runtime": {
+    "engine": "CapabilityForge",
+    "version": "1.0.0",
+    "contract": "08_EngineeringKnowledge/SurfaceInk.md",
+    "entry": "04_Engines/RenderForge/Ascendant/blackbox8.js",
+    "verified_scope": "Offline material bindings, rendered camera pairs, local interaction tests and independent review. No automated artistic approval.",
+    "receipt": "09_Verification/receipts/RF-SURFACE-008.json",
+    "dependency_graph": "03_Registries/art-dependencies.json"
+  }
+}

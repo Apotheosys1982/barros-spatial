@@ -1,0 +1,59 @@
+{
+  "build": "82a936417bf221c9b848f94762af53f319dc260267e4b8c3f0e7063843e72678",
+  "grid": {
+    "lo": [
+      -4.28,
+      0.11,
+      -2.59
+    ],
+    "hi": [
+      4.28,
+      2.63,
+      2.59
+    ],
+    "counts": [
+      36,
+      10,
+      22
+    ],
+    "walls": [
+      1.05,
+      -0.61
+    ]
+  },
+  "fields": {
+    "closed": {
+      "invalid": 15,
+      "blocked": 4198,
+      "filtered": 40502,
+      "nonfinite": 0,
+      "nearDirections": 7617,
+      "allDirections": 47520,
+      "veryCloseDirections": 1199
+    },
+    "open": {
+      "invalid": 15,
+      "blocked": 4380,
+      "filtered": 40320,
+      "nonfinite": 0,
+      "nearDirections": 7783,
+      "allDirections": 47520,
+      "veryCloseDirections": 1287
+    }
+  },
+  "control": {
+    "division": {
+      "oneChannelFromBrightNeighborWithoutBlocking": 0.25,
+      "withBlocking": 0
+    },
+    "wet": {
+      "oneChannelFromBrightNeighborWithoutBlocking": 0.25,
+      "withBlocking": 0
+    },
+    "obstacle": {
+      "oneChannelFromBrightNeighborWithoutBlocking": 0.25,
+      "withBlocking": 0
+    }
+  },
+  "limit": "Synthetic unit step through production denoiser on actual grid. The two architectural checks use the built-in partition coordinates. The obstacle check uses short first-hit clearance. Does not establish correctness of all geometry or continuous shader lookups."
+}

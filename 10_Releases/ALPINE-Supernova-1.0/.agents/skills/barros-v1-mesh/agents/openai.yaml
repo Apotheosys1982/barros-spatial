@@ -1,0 +1,4 @@
+interface:
+  display_name: "BARROS · MeshForge"
+  short_description: "Prepare same-pose reconstruction views and qualify archived 3D"
+  default_prompt: "Use $barros-v1-mesh to review the current work and apply the verified MeshForge procedure."

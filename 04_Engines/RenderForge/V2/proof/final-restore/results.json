@@ -1,0 +1,122 @@
+{
+  "archiveSHA256": "e237a94643143cbd6ebbd283990b1c0c95268c144adfe7d8f4ada0d5ba66f54d",
+  "host": {
+    "os": "macOS 26.5.2 arm64",
+    "node": "v22.22.3",
+    "npm": "10.9.8",
+    "compiler": "Apple clang 21.0.0",
+    "python": "3.14.6"
+  },
+  "dependencies": "No missing dependencies for the tested commands. The offline install reused the populated host npm cache.",
+  "commands": [
+    {
+      "name": "install",
+      "command": "npm ci --offline --no-audit --ignore-scripts --no-fund",
+      "start": "Fri Dec 18 08:53:53 UTC 2026",
+      "end": "Fri Dec 18 08:53:55 UTC 2026",
+      "elapsedSeconds": 1.85,
+      "exit": 0
+    },
+    {
+      "name": "cold",
+      "command": "env RF_THREADS=2 nice -n 10 node compile.js scenes/continuity.json",
+      "start": "Fri Dec 18 08:53:55 UTC 2026",
+      "end": "Fri Dec 18 09:04:36 UTC 2026",
+      "elapsedSeconds": 641.26,
+      "exit": 0
+    },
+    {
+      "name": "warm",
+      "command": "env RF_THREADS=2 nice -n 10 node compile.js scenes/continuity.json",
+      "start": "Fri Dec 18 09:04:37 UTC 2026",
+      "end": "Fri Dec 18 09:04:38 UTC 2026",
+      "elapsedSeconds": 0.97,
+      "exit": 0
+    },
+    {
+      "name": "smoke",
+      "command": "node tests/smoke.js Continuity.html",
+      "start": "Fri Dec 18 09:04:38 UTC 2026",
+      "end": "Fri Dec 18 09:04:50 UTC 2026",
+      "elapsedSeconds": 11.12,
+      "exit": 0
+    },
+    {
+      "name": "preview",
+      "command": "env RF_THREADS=2 nice -n 10 node compile.js scenes/juniper.json --preview",
+      "start": "Fri Dec 18 09:04:50 UTC 2026",
+      "end": "Fri Dec 18 09:05:23 UTC 2026",
+      "elapsedSeconds": 33.27,
+      "exit": 0
+    },
+    {
+      "name": "preview-smoke",
+      "command": "node tests/smoke.js Juniper-preview.html",
+      "start": "Fri Dec 18 09:05:24 UTC 2026",
+      "end": "Fri Dec 18 09:05:47 UTC 2026",
+      "elapsedSeconds": 22.9,
+      "exit": 0
+    }
+  ],
+  "builds": {
+    "cold": {
+      "id": "Continuity",
+      "fileSHA256": "82a936417bf221c9b848f94762af53f319dc260267e4b8c3f0e7063843e72678",
+      "milliseconds": 640945.5871669999,
+      "stages": 26,
+      "cacheHits": 0
+    },
+    "warm": {
+      "id": "Continuity",
+      "fileSHA256": "82a936417bf221c9b848f94762af53f319dc260267e4b8c3f0e7063843e72678",
+      "milliseconds": 690.1804999999999,
+      "stages": 26,
+      "cacheHits": 26
+    },
+    "preview": {
+      "id": "Juniper",
+      "fileSHA256": "cf4472722614a4f03610ddb3f96632888257222ea9d0070de4eedf02fac72c3e",
+      "milliseconds": 32829.310375,
+      "stages": 26,
+      "cacheHits": 18
+    }
+  },
+  "offlineChrome": [
+    {
+      "file": "Continuity.html",
+      "chrome": "159.0.8154.108",
+      "routeSamples": 391,
+      "blockedRouteSamples": 0,
+      "cameraPoses": 10,
+      "glErrors": 0,
+      "assemblies": 15,
+      "mirrorFrames": 1,
+      "probes": 2,
+      "params": {
+        "length": 9,
+        "terrace": 1.93,
+        "windowWidth": 2.2,
+        "frame": "iron",
+        "sofaOffset": 0
+      }
+    },
+    {
+      "file": "Juniper-preview.html",
+      "chrome": "159.0.8154.108",
+      "routeSamples": 391,
+      "blockedRouteSamples": 0,
+      "cameraPoses": 10,
+      "glErrors": 0,
+      "assemblies": 15,
+      "mirrorFrames": 1,
+      "probes": 2,
+      "params": {
+        "length": 9.21,
+        "terrace": 2.07,
+        "windowWidth": 1.97,
+        "frame": "bronze",
+        "sofaOffset": 0.06
+      }
+    }
+  ]
+}

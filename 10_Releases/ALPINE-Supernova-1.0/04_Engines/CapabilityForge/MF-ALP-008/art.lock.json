@@ -1,0 +1,129 @@
+[
+  {
+    "gate": 1,
+    "asset": "Supernova-Weddle-held-008",
+    "decision": {
+      "status": "pass",
+      "brief": "art/brief.md",
+      "decision": "art/selection.md",
+      "refinement": "art/Weddle.png"
+    },
+    "files": {
+      "brief": "9c0bb04f48dc653a0ab79c95165903aae6d4daa127df002ca675bdf9e2cd0c9f",
+      "refinement": "ccbec6d1314bd848bb0aba54f0ceb4852cb6a51553fa24413aacc34c7238b325",
+      "decision": "16965bc751419c0e9e150b04f45d2d88c2cca0eecbf0f59a8b627994b60a4eb3",
+      "candidate/A": "d5eff5c3c8a828fef5092e62c2ffbedff991e7574300441fe432d34a0f4e6032",
+      "candidate/B": "6de5e3df825373e0d52859da160cc48cc6c049ae23aa7735c0318e3b79283504",
+      "candidate/C": "a1e418f46c15aa8647dbc908182ee37d36ec0bc17a4af78fc63b6e594ccdb421"
+    },
+    "parent": null,
+    "candidates": {
+      "A": [
+        "art/hero.jpg",
+        "elbow high over tail"
+      ],
+      "B": [
+        "art/aerial.jpg",
+        "compact lateral reach"
+      ],
+      "C": [
+        "art/concept.jpg",
+        "long balance line in lower right jump"
+      ]
+    },
+    "selected": "C",
+    "reviews": {
+      "silhouette": "art/silhouette.md",
+      "garment-construction": "art/seams.md"
+    },
+    "reviewHashes": {
+      "silhouette": "9ca67ec70d2e4a0f97483ca1e03788468d125a8cffb02851eb7179c60993db56",
+      "garment-construction": "7f1efe906f9ad44326f6e67b441ac8189cecd70f8af3738b782ccebee1f58ff9"
+    },
+    "corrections": [],
+    "sha256": "643a200449627e824ef2ec7d3d0a48c26db18780b93803f98b8ab88b7142b01b"
+  },
+  {
+    "gate": 2,
+    "asset": "Supernova-Weddle-held-008",
+    "decision": {
+      "status": "pass",
+      "front": "art/front.png",
+      "side": "art/side.png",
+      "threeQuarter": "art/back.png",
+      "closeup": "art/sleeve.png",
+      "construction": "art/components.jpg",
+      "specification": "art/spec.md"
+    },
+    "files": {
+      "front": "63e282a4e13428a048d82115fbf1cdf81f9117896455eccf94259922952845e2",
+      "side": "297804c9a1407af15c5087364510534f3bf54631568865a7cc0e95e862a61cc7",
+      "threeQuarter": "8b58a9bf5fbd0857a689048bba6d3066fed2ed8963dbd1aec7c5a659310fdbde",
+      "closeup": "d6842624480b5a5ed26d8269f834884a183fba192d63fe68877ab33e56c27f3f",
+      "construction": "e8e87a9b775b2bbeab8c8d72c83959541299a86903272a73e2ac39b31d453e36",
+      "specification": "3ec2b7be8f733a67139f8b8d7fe3e307453a15c3c397158306b6ae2ba77f532e"
+    },
+    "parent": "643a200449627e824ef2ec7d3d0a48c26db18780b93803f98b8ab88b7142b01b",
+    "corrections": [],
+    "sha256": "077ffb32d8a7298e8e570fa7a7a761435820e2049b2c11d7e371a1d2806409db"
+  },
+  {
+    "gate": 3,
+    "asset": "Supernova-Weddle-held-008",
+    "decision": {
+      "status": "pass",
+      "model": "masters/Three.glb",
+      "meshCheck": "proof/triple-reduce.json",
+      "comparison": "art/geometry.md"
+    },
+    "files": {
+      "model": "11d7272923e20336f091357edce8ff414d29d56ccc51367c8917d3e3a118c7e4",
+      "meshCheck": "2654f7410ca0dde518741a33acb1c562daa16aab1002e87089a7acd132fcf004",
+      "comparison": "814be443b2dc17315d31884884954f6424a4845d165e4b91912462962d10c910"
+    },
+    "parent": "077ffb32d8a7298e8e570fa7a7a761435820e2049b2c11d7e371a1d2806409db",
+    "corrections": [],
+    "sha256": "f6a30362e1a0bafd4b3f556826cea5354cd5806d0d8a27143086130662669757"
+  },
+  {
+    "gate": 4,
+    "asset": "Supernova-Weddle-held-008",
+    "decision": {
+      "status": "pass",
+      "texture": "art/front.png",
+      "channels": "proof/triple-request.json",
+      "detailRender": "proof/triple-toe.jpg",
+      "assessment": "art/material.md"
+    },
+    "files": {
+      "texture": "63e282a4e13428a048d82115fbf1cdf81f9117896455eccf94259922952845e2",
+      "channels": "a31e029671e6a551427b6ea7ad2e27fac782315980b8d96c749d9ed5aec62aff",
+      "detailRender": "778c314089f8bf9d7852811716302859028f15f3c5c7f45fbe48eecd878de05c",
+      "assessment": "52738ac2f7561417fb3e35d80c862f2b78b7d047bf999ee175ced01cbe9837b7"
+    },
+    "parent": "f6a30362e1a0bafd4b3f556826cea5354cd5806d0d8a27143086130662669757",
+    "corrections": [],
+    "sha256": "b6605ff6fd4aa3c45d71ccbbf347ca532398aa7f4cce4030a02029a303b528a8"
+  },
+  {
+    "gate": 5,
+    "asset": "Supernova-Weddle-held-008",
+    "decision": {
+      "status": "pass",
+      "hero": "proof/triple-hero.jpg",
+      "alternate": "proof/triple-rear.jpg",
+      "comparison": "art/standalone.md",
+      "qaReviewer": "Independent bounds test in src/framing.cjs (automated)",
+      "qa": "proof/framing.json"
+    },
+    "files": {
+      "hero": "9a0d16aea9822ab1a0ddc401a7401e6db21e365185b90cf98975f985c0c5baab",
+      "alternate": "f49feb6b955141236adcb349f6564a8c05dbebdf4fc119a9cda64b65fb5d613c",
+      "comparison": "01e51350e66d6ed5ef2265bc49e4ee26fc9ad386aa973e062be3c1a5b5a71154",
+      "qa": "904153e180181f8c2b86e48fe578721845898a371d805c75ecc206c5f7d4b324"
+    },
+    "parent": "b6605ff6fd4aa3c45d71ccbbf347ca532398aa7f4cce4030a02029a303b528a8",
+    "corrections": [],
+    "sha256": "f0240eb8ce2a3b7ebbb68f4f1e4aa757cb3064a2a1658306cbf95b11a8dee00b"
+  }
+]

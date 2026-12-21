@@ -1,0 +1,47 @@
+{
+  "grid": {
+    "lo": [
+      -4.28,
+      0.11,
+      -2.59
+    ],
+    "hi": [
+      4.28,
+      2.63,
+      2.59
+    ],
+    "counts": [
+      36,
+      10,
+      22
+    ],
+    "walls": [
+      1.05,
+      -0.61
+    ]
+  },
+  "controls": {
+    "division": {
+      "unprotected": 0.25,
+      "prior": 0,
+      "filtered": 0
+    },
+    "bath": {
+      "unprotected": 0.25,
+      "prior": 0,
+      "filtered": 0
+    },
+    "obstacle": {
+      "unprotected": 0.25,
+      "prior": 0,
+      "filtered": 0
+    },
+    "contact": {
+      "unprotected": 0.25,
+      "prior": 0.25,
+      "filtered": 0.0259246826171875
+    }
+  },
+  "production": {},
+  "limits": "Controls are synthetic unit steps on production grid before hardware interpolation. Contact is an AO discontinuity without a ray barrier. Export taps establish texture variation, not measured reflectance. Sample allocation inferred from stored directional distances and compiler settings."
+}

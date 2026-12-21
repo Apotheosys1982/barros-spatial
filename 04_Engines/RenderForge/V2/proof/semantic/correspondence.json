@@ -1,0 +1,6163 @@
+{
+  "version": 2,
+  "build": "bfe60ba73f8188ef46e8c5c5f24a5cb4970d59d7da0314159d09d95dda0c8dda",
+  "records": {
+    "house": {
+      "artwork": "art/refined.png",
+      "sha256": "d0b6e0d8b8965c08084798311a90f52ae896769dae432600f7f88fc3fd4063c7",
+      "width": 1536,
+      "height": 1024
+    },
+    "rooms": {
+      "artwork": "art/rooms/refined.png",
+      "sha256": "054a669aa2d62ad84409cbe123d496c6d77dabad185fb5312a6180e485e0145d",
+      "width": 1536,
+      "height": 1024
+    },
+    "garden": {
+      "artwork": "art/garden/refined.png",
+      "sha256": "58e9abff15eeec77f391a52adf7386050ce1dee27a93fa4be22fb330f87602e7",
+      "width": 1536,
+      "height": 1024
+    }
+  },
+  "resolution": [
+    960,
+    540
+  ],
+  "tests": [
+    "missing-object",
+    "incorrect-material",
+    "lattice-needs-review",
+    "unseen-or-too-small"
+  ],
+  "nodes": [
+    null,
+    {
+      "id": "shell/1",
+      "assembly": "shell",
+      "material": "travertine",
+      "tint": 16777215,
+      "mesh": "shell · travertine",
+      "bounds": [
+        [
+          -4.5,
+          -0.4320000112056732,
+          -2.799999952316284
+        ],
+        [
+          4.5,
+          -0.052000001072883606,
+          2.799999952316284
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/travertine/color",
+        "SurfaceInk/travertine/normal",
+        "SurfaceInk/travertine/ORMH"
+      ]
+    },
+    {
+      "id": "shell/2",
+      "assembly": "shell",
+      "material": "plaster",
+      "tint": 16777215,
+      "mesh": "shell · plaster",
+      "bounds": [
+        [
+          -4.5,
+          -2.3841858265427618e-8,
+          -2.799999952316284
+        ],
+        [
+          4.5,
+          2.7799999713897705,
+          2.799999952316284
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/plaster/color",
+        "SurfaceInk/plaster/normal",
+        "SurfaceInk/plaster/ORMH"
+      ]
+    },
+    {
+      "id": "shell/3",
+      "assembly": "shell",
+      "material": "oak",
+      "tint": 16777215,
+      "mesh": "shell · oak",
+      "bounds": [
+        [
+          0.9750000238418579,
+          4.76837147544984e-9,
+          -2.7750000953674316
+        ],
+        [
+          4.55049991607666,
+          2.565000057220459,
+          2.7750000953674316
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/oak/color",
+        "SurfaceInk/oak/normal",
+        "SurfaceInk/oak/ORMH"
+      ]
+    },
+    {
+      "id": "shell/4",
+      "assembly": "shell",
+      "material": "walnut",
+      "tint": 16777215,
+      "mesh": "shell · walnut",
+      "bounds": [
+        [
+          -4.328000068664551,
+          -0.0010000000474974513,
+          -2.630000114440918
+        ],
+        [
+          4.328000068664551,
+          0.09700000286102295,
+          2.6424999237060547
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/walnut/color",
+        "SurfaceInk/walnut/normal",
+        "SurfaceInk/walnut/ORMH"
+      ]
+    },
+    {
+      "id": "shell/5",
+      "assembly": "shell",
+      "material": "bronze",
+      "tint": 16777215,
+      "mesh": "shell · bronze",
+      "bounds": [
+        [
+          1.2649999856948853,
+          -2.607703289414509e-11,
+          -0.6625000238418579
+        ],
+        [
+          2.2149999141693115,
+          0.006000000052154064,
+          -0.5575000047683716
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/bronze/color",
+        "SurfaceInk/bronze/normal",
+        "SurfaceInk/bronze/ORMH"
+      ]
+    },
+    {
+      "id": "shell/6",
+      "assembly": "shell",
+      "material": "cedar",
+      "tint": 16777215,
+      "mesh": "shell · cedar",
+      "bounds": [
+        [
+          -4.502999782562256,
+          0.675000011920929,
+          -2.8450000286102295
+        ],
+        [
+          4.55049991607666,
+          2.736999988555908,
+          2.7750000953674316
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/cedar/color",
+        "SurfaceInk/cedar/normal",
+        "SurfaceInk/cedar/ORMH"
+      ]
+    },
+    {
+      "id": "shell/7",
+      "assembly": "shell",
+      "material": "iron",
+      "tint": 16777215,
+      "mesh": "shell · iron",
+      "bounds": [
+        [
+          -4.5,
+          0.7829999923706055,
+          -2.8559999465942383
+        ],
+        [
+          2.6999998092651367,
+          0.8169999718666077,
+          -2.7839999198913574
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/iron/color",
+        "SurfaceInk/iron/normal",
+        "SurfaceInk/iron/ORMH"
+      ]
+    },
+    {
+      "id": "floor/9",
+      "assembly": "floor",
+      "material": "walnut",
+      "tint": 16777215,
+      "mesh": "floor · walnut",
+      "bounds": [
+        [
+          -4.349999904632568,
+          -0.08250000327825546,
+          -2.6449999809265137
+        ],
+        [
+          4.349999904632568,
+          -0.027499999850988388,
+          2.6449999809265137
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/walnut/color",
+        "SurfaceInk/walnut/normal",
+        "SurfaceInk/walnut/ORMH"
+      ]
+    },
+    {
+      "id": "floor/10",
+      "assembly": "floor",
+      "material": "oak",
+      "tint": 14930367,
+      "mesh": "floor · oak",
+      "bounds": [
+        [
+          -4.34220027923584,
+          -0.03200000151991844,
+          -2.639400005340576
+        ],
+        [
+          4.34119987487793,
+          7.599592066753758e-10,
+          2.639400005340576
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/oak/color",
+        "SurfaceInk/oak/normal",
+        "SurfaceInk/oak/ORMH"
+      ]
+    },
+    {
+      "id": "floor/11",
+      "assembly": "floor",
+      "material": "oak",
+      "tint": 14405312,
+      "mesh": "floor · oak",
+      "bounds": [
+        [
+          -4.34220027923584,
+          -0.03200000151991844,
+          -2.639400005340576
+        ],
+        [
+          4.34119987487793,
+          7.599592066753758e-10,
+          2.639400005340576
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/oak/color",
+        "SurfaceInk/oak/normal",
+        "SurfaceInk/oak/ORMH"
+      ]
+    },
+    {
+      "id": "floor/12",
+      "assembly": "floor",
+      "material": "oak",
+      "tint": 14273211,
+      "mesh": "floor · oak",
+      "bounds": [
+        [
+          -4.342199802398682,
+          -0.03200000151991844,
+          -2.639400005340576
+        ],
+        [
+          4.34119987487793,
+          7.599592066753758e-10,
+          2.639400005340576
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/oak/color",
+        "SurfaceInk/oak/normal",
+        "SurfaceInk/oak/ORMH"
+      ]
+    },
+    {
+      "id": "floor/13",
+      "assembly": "floor",
+      "material": "oak",
+      "tint": 14667196,
+      "mesh": "floor · oak",
+      "bounds": [
+        [
+          -4.34220027923584,
+          -0.03200000151991844,
+          -1.3193999528884888
+        ],
+        [
+          4.34119987487793,
+          7.599592066753758e-10,
+          2.639400005340576
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/oak/color",
+        "SurfaceInk/oak/normal",
+        "SurfaceInk/oak/ORMH"
+      ]
+    },
+    {
+      "id": "floor/14",
+      "assembly": "floor",
+      "material": "travertine",
+      "tint": 16777215,
+      "mesh": "floor · travertine",
+      "bounds": [
+        [
+          1.0509999990463257,
+          -0.03400000184774399,
+          -2.6389999389648438
+        ],
+        [
+          4.348999977111816,
+          9.238719789195216e-10,
+          -0.6209999918937683
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/travertine/color",
+        "SurfaceInk/travertine/normal",
+        "SurfaceInk/travertine/ORMH"
+      ]
+    },
+    {
+      "id": "windows/16",
+      "assembly": "windows",
+      "material": "iron",
+      "tint": 16777215,
+      "mesh": "windows · iron",
+      "bounds": [
+        [
+          -4.49399995803833,
+          0.013500001281499863,
+          -2.7839999198913574
+        ],
+        [
+          4.0970001220703125,
+          2.492500066757202,
+          2.7909998893737793
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/iron/color",
+        "SurfaceInk/iron/normal",
+        "SurfaceInk/iron/ORMH"
+      ]
+    },
+    {
+      "id": "windows/17",
+      "assembly": "windows",
+      "material": "bronze",
+      "tint": 16777215,
+      "mesh": "windows · bronze",
+      "bounds": [
+        [
+          -4.447999954223633,
+          0.0820000022649765,
+          -2.73799991607666
+        ],
+        [
+          4.070000171661377,
+          2.4240000247955322,
+          2.7809998989105225
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/bronze/color",
+        "SurfaceInk/bronze/normal",
+        "SurfaceInk/bronze/ORMH"
+      ]
+    },
+    {
+      "id": "windows/18",
+      "assembly": "windows",
+      "material": "glass",
+      "tint": 13690856,
+      "mesh": "windows · glass",
+      "bounds": [
+        [
+          -4.426000118255615,
+          0.07849998772144318,
+          -2.7160000801086426
+        ],
+        [
+          4.043000221252441,
+          2.427500009536743,
+          2.7230000495910645
+        ]
+      ],
+      "maps": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "windows/19",
+      "assembly": "windows",
+      "material": "EPDM",
+      "tint": 2104857,
+      "mesh": "windows · EPDM",
+      "bounds": [
+        [
+          -4.432000160217285,
+          0.07750006020069122,
+          -2.7219998836517334
+        ],
+        [
+          4.043499946594238,
+          2.428499937057495,
+          2.7290000915527344
+        ]
+      ],
+      "maps": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "windows/20",
+      "assembly": "windows",
+      "material": "travertine",
+      "tint": 16777215,
+      "mesh": "windows · travertine",
+      "bounds": [
+        [
+          -4.565000057220459,
+          0.47850000858306885,
+          -2.8550000190734863
+        ],
+        [
+          4.125,
+          1.933500051498413,
+          2.861999988555908
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/travertine/color",
+        "SurfaceInk/travertine/normal",
+        "SurfaceInk/travertine/ORMH"
+      ]
+    },
+    {
+      "id": "windows/21",
+      "assembly": "windows",
+      "material": "linen",
+      "tint": 16777215,
+      "mesh": "windows · linen",
+      "bounds": [
+        [
+          -4.094799995422363,
+          0.04302334412932396,
+          2.508005142211914
+        ],
+        [
+          -3.7332000732421875,
+          2.559999942779541,
+          2.6248669624328613
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/linen/color",
+        "SurfaceInk/linen/normal",
+        "SurfaceInk/linen/ORMH"
+      ]
+    },
+    {
+      "id": "windows/22",
+      "assembly": "windows",
+      "material": "linen",
+      "tint": 16777215,
+      "mesh": "windows · linen",
+      "bounds": [
+        [
+          -1.457550048828125,
+          0.04302334412932396,
+          2.508005142211914
+        ],
+        [
+          -1.1524499654769897,
+          2.559999942779541,
+          2.6248669624328613
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/linen/color",
+        "SurfaceInk/linen/normal",
+        "SurfaceInk/linen/ORMH"
+      ]
+    },
+    {
+      "id": "windows/23",
+      "assembly": "windows",
+      "material": "linen",
+      "tint": 16777215,
+      "mesh": "windows · linen",
+      "bounds": [
+        [
+          3.3752999305725098,
+          0.5280234217643738,
+          2.508005142211914
+        ],
+        [
+          3.8046998977661133,
+          2.559999942779541,
+          2.6248669624328613
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/linen/color",
+        "SurfaceInk/linen/normal",
+        "SurfaceInk/linen/ORMH"
+      ]
+    },
+    {
+      "id": "windows/24",
+      "assembly": "windows",
+      "material": "linen",
+      "tint": 16777215,
+      "mesh": "windows · linen",
+      "bounds": [
+        [
+          1.5930999517440796,
+          0.5280234217643738,
+          2.508005142211914
+        ],
+        [
+          1.8868999481201172,
+          2.559999942779541,
+          2.6248669624328613
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/linen/color",
+        "SurfaceInk/linen/normal",
+        "SurfaceInk/linen/ORMH"
+      ]
+    },
+    {
+      "id": "fins/26",
+      "assembly": "fins",
+      "material": "cedar",
+      "tint": 15784121,
+      "mesh": "fins · cedar",
+      "bounds": [
+        [
+          1.0015000104904175,
+          -1.1444091896350983e-8,
+          2.799999952316284
+        ],
+        [
+          4.482500076293945,
+          2.7799999713897705,
+          2.934000015258789
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/cedar/color",
+        "SurfaceInk/cedar/normal",
+        "SurfaceInk/cedar/ORMH"
+      ]
+    },
+    {
+      "id": "fins/27",
+      "assembly": "fins",
+      "material": "cedar",
+      "tint": 16573376,
+      "mesh": "fins · cedar",
+      "bounds": [
+        [
+          1.0894999504089355,
+          -1.1444091896350983e-8,
+          2.799999952316284
+        ],
+        [
+          4.30649995803833,
+          2.7799999713897705,
+          2.934000015258789
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/cedar/color",
+        "SurfaceInk/cedar/normal",
+        "SurfaceInk/cedar/ORMH"
+      ]
+    },
+    {
+      "id": "fins/28",
+      "assembly": "fins",
+      "material": "cedar",
+      "tint": 15189149,
+      "mesh": "fins · cedar",
+      "bounds": [
+        [
+          1.1775000095367432,
+          -1.1444091896350983e-8,
+          2.799999952316284
+        ],
+        [
+          4.394499778747559,
+          2.7799999713897705,
+          2.934000015258789
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/cedar/color",
+        "SurfaceInk/cedar/normal",
+        "SurfaceInk/cedar/ORMH"
+      ]
+    },
+    {
+      "id": "fins/29",
+      "assembly": "fins",
+      "material": "walnut",
+      "tint": 16777215,
+      "mesh": "fins · walnut",
+      "bounds": [
+        [
+          0.9570000171661377,
+          9.53674295089968e-9,
+          2.799499988555908
+        ],
+        [
+          4.497000217437744,
+          2.7799999713897705,
+          2.81850004196167
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/walnut/color",
+        "SurfaceInk/walnut/normal",
+        "SurfaceInk/walnut/ORMH"
+      ]
+    },
+    {
+      "id": "fins/30",
+      "assembly": "fins",
+      "material": "iron",
+      "tint": 16777215,
+      "mesh": "fins · iron",
+      "bounds": [
+        [
+          1.5329999923706055,
+          0.5040000081062317,
+          2.756500005722046
+        ],
+        [
+          3.867000102996826,
+          2.492000102996826,
+          2.948499917984009
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/iron/color",
+        "SurfaceInk/iron/normal",
+        "SurfaceInk/iron/ORMH"
+      ]
+    },
+    {
+      "id": "screen/32",
+      "assembly": "screen",
+      "material": "travertine",
+      "tint": 16777215,
+      "mesh": "screen · travertine",
+      "bounds": [
+        [
+          -4.783999919891357,
+          6.109476258231439e-10,
+          4.051499843597412
+        ],
+        [
+          -3.934000015258789,
+          2.819000005722046,
+          4.208499908447266
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/travertine/color",
+        "SurfaceInk/travertine/normal",
+        "SurfaceInk/travertine/ORMH"
+      ]
+    },
+    {
+      "id": "screen/33",
+      "assembly": "screen",
+      "material": "iron",
+      "tint": 16777215,
+      "mesh": "screen · iron",
+      "bounds": [
+        [
+          -4.493000030517578,
+          2.3841858265427618e-8,
+          3.927000045776367
+        ],
+        [
+          4.493000030517578,
+          2.799999952316284,
+          4.013000011444092
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/iron/color",
+        "SurfaceInk/iron/normal",
+        "SurfaceInk/iron/ORMH"
+      ]
+    },
+    {
+      "id": "portal/35",
+      "assembly": "portal",
+      "material": "plaster",
+      "tint": 16777215,
+      "mesh": "portal · plaster",
+      "bounds": [
+        [
+          -1.1200000047683716,
+          1.907348590179936e-8,
+          2.799999952316284
+        ],
+        [
+          0.9800000190734863,
+          2.7899999618530273,
+          3.509999990463257
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/plaster/color",
+        "SurfaceInk/plaster/normal",
+        "SurfaceInk/plaster/ORMH"
+      ]
+    },
+    {
+      "id": "portal/36",
+      "assembly": "portal",
+      "material": "oak",
+      "tint": 16777215,
+      "mesh": "portal · oak",
+      "bounds": [
+        [
+          -0.7605000138282776,
+          4.2915345943583816e-8,
+          2.7899999618530273
+        ],
+        [
+          0.6205000281333923,
+          2.3405001163482666,
+          3.490000009536743
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/oak/color",
+        "SurfaceInk/oak/normal",
+        "SurfaceInk/oak/ORMH"
+      ]
+    },
+    {
+      "id": "portal/37",
+      "assembly": "portal",
+      "material": "iron",
+      "tint": 16777215,
+      "mesh": "portal · iron",
+      "bounds": [
+        [
+          -0.9614999890327454,
+          1.7039999961853027,
+          3.071000099182129
+        ],
+        [
+          0.8215000033378601,
+          2.313999891281128,
+          3.5880000591278076
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/iron/color",
+        "SurfaceInk/iron/normal",
+        "SurfaceInk/iron/ORMH"
+      ]
+    },
+    {
+      "id": "portal/38",
+      "assembly": "portal",
+      "material": "bronze",
+      "tint": 16777215,
+      "mesh": "portal · bronze",
+      "bounds": [
+        [
+          -1.0010000467300415,
+          1.6239999532699585,
+          3.5460000038146973
+        ],
+        [
+          0.8610000014305115,
+          1.9639999866485596,
+          3.6679999828338623
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/bronze/color",
+        "SurfaceInk/bronze/normal",
+        "SurfaceInk/bronze/ORMH"
+      ]
+    },
+    {
+      "id": "portal/39",
+      "assembly": "portal",
+      "material": "",
+      "tint": 16770990,
+      "mesh": "portal · ",
+      "bounds": [
+        [
+          -0.9940000176429749,
+          1.6169999837875366,
+          3.0859999656677246
+        ],
+        [
+          0.8539999723434448,
+          2.2869999408721924,
+          3.6610000133514404
+        ]
+      ],
+      "maps": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "portal/40",
+      "assembly": "portal",
+      "material": "walnut",
+      "tint": 16777215,
+      "mesh": "portal · walnut",
+      "bounds": [
+        [
+          -0.7354999780654907,
+          0.0004999761586077511,
+          2.6419999599456787
+        ],
+        [
+          0.6154999732971191,
+          2.3369998931884766,
+          2.813999891281128
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/walnut/color",
+        "SurfaceInk/walnut/normal",
+        "SurfaceInk/walnut/ORMH"
+      ]
+    },
+    {
+      "id": "portal/41",
+      "assembly": "portal",
+      "material": "cane",
+      "tint": 16777215,
+      "mesh": "portal · cane",
+      "bounds": [
+        [
+          -0.5899999737739563,
+          5.960464066756543e-11,
+          3.0390000343322754
+        ],
+        [
+          0.44999998807907104,
+          0.02199999988079071,
+          3.5989999771118164
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/cane/color",
+        "SurfaceInk/cane/normal",
+        "SurfaceInk/cane/ORMH"
+      ]
+    },
+    {
+      "id": "portal/43",
+      "assembly": "portal",
+      "material": "walnut",
+      "tint": 16777215,
+      "mesh": "Opening · walnut",
+      "bounds": [
+        [
+          -0.6405000066594221,
+          0.006999962963163853,
+          2.704499999657273
+        ],
+        [
+          0.5205000495910644,
+          2.2790000438690186,
+          2.7655000003427266
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/walnut/color",
+        "SurfaceInk/walnut/normal",
+        "SurfaceInk/walnut/ORMH"
+      ]
+    },
+    {
+      "id": "portal/44",
+      "assembly": "portal",
+      "material": "oak",
+      "tint": 16777215,
+      "mesh": "Opening · oak",
+      "bounds": [
+        [
+          -0.6393500005220994,
+          0.00900005642324686,
+          2.6939999988675116
+        ],
+        [
+          0.52034996509552,
+          2.2769999504089355,
+          2.776000001132488
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/oak/color",
+        "SurfaceInk/oak/normal",
+        "SurfaceInk/oak/ORMH"
+      ]
+    },
+    {
+      "id": "portal/45",
+      "assembly": "portal",
+      "material": "iron",
+      "tint": 16777215,
+      "mesh": "Opening · iron",
+      "bounds": [
+        [
+          0.3899999713897705,
+          0.8454999923706055,
+          2.614000000655651
+        ],
+        [
+          0.41799996852874755,
+          1.3205000162124634,
+          2.855999999344349
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/iron/color",
+        "SurfaceInk/iron/normal",
+        "SurfaceInk/iron/ORMH"
+      ]
+    },
+    {
+      "id": "roof/47",
+      "assembly": "roof",
+      "material": "plaster",
+      "tint": 16777215,
+      "mesh": "roof · plaster",
+      "bounds": [
+        [
+          -4.559999942779541,
+          2.7799999713897705,
+          -2.859999895095825
+        ],
+        [
+          4.559999942779541,
+          2.9179999828338623,
+          2.859999895095825
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/plaster/color",
+        "SurfaceInk/plaster/normal",
+        "SurfaceInk/plaster/ORMH"
+      ]
+    },
+    {
+      "id": "roof/48",
+      "assembly": "roof",
+      "material": "iron",
+      "tint": 16777215,
+      "mesh": "roof · iron",
+      "bounds": [
+        [
+          -5.021500110626221,
+          2.759500026702881,
+          -3.4059998989105225
+        ],
+        [
+          5.021500110626221,
+          3.0759999752044678,
+          4.446000099182129
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/iron/color",
+        "SurfaceInk/iron/normal",
+        "SurfaceInk/iron/ORMH"
+      ]
+    },
+    {
+      "id": "roof/49",
+      "assembly": "roof",
+      "material": "walnut",
+      "tint": 16777215,
+      "mesh": "roof · walnut",
+      "bounds": [
+        [
+          -4.974999904632568,
+          2.814500093460083,
+          -3.3450000286102295
+        ],
+        [
+          4.974999904632568,
+          2.875499963760376,
+          4.385000228881836
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/walnut/color",
+        "SurfaceInk/walnut/normal",
+        "SurfaceInk/walnut/ORMH"
+      ]
+    },
+    {
+      "id": "roof/50",
+      "assembly": "roof",
+      "material": "cedar",
+      "tint": 16777215,
+      "mesh": "roof · cedar",
+      "bounds": [
+        [
+          -4.963500022888184,
+          2.7769999504089355,
+          -3.3310000896453857
+        ],
+        [
+          4.9664998054504395,
+          2.821000099182129,
+          4.374000072479248
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/cedar/color",
+        "SurfaceInk/cedar/normal",
+        "SurfaceInk/cedar/ORMH"
+      ]
+    },
+    {
+      "id": "roof/51",
+      "assembly": "roof",
+      "material": "",
+      "tint": 16770990,
+      "mesh": "roof · ",
+      "bounds": [
+        [
+          -3.4539999961853027,
+          2.753000020980835,
+          -1.7139999866485596
+        ],
+        [
+          2.753999948501587,
+          2.760999917984009,
+          3.563999891281128
+        ]
+      ],
+      "maps": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "deck/53",
+      "assembly": "deck",
+      "material": "walnut",
+      "tint": 16777215,
+      "mesh": "deck · walnut",
+      "bounds": [
+        [
+          -4.822000026702881,
+          -0.28200000524520874,
+          2.802500009536743
+        ],
+        [
+          4.822000026702881,
+          -0.04200000315904617,
+          4.727499961853027
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/walnut/color",
+        "SurfaceInk/walnut/normal",
+        "SurfaceInk/walnut/ORMH"
+      ]
+    },
+    {
+      "id": "deck/54",
+      "assembly": "deck",
+      "material": "cedar",
+      "tint": 13681582,
+      "mesh": "deck · cedar",
+      "bounds": [
+        [
+          -4.828499794006348,
+          -0.04500000178813934,
+          2.801833391189575
+        ],
+        [
+          4.828499794006348,
+          8.940696516468449e-10,
+          4.728166580200195
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/cedar/color",
+        "SurfaceInk/cedar/normal",
+        "SurfaceInk/cedar/ORMH"
+      ]
+    },
+    {
+      "id": "deck/55",
+      "assembly": "deck",
+      "material": "cedar",
+      "tint": 13351326,
+      "mesh": "deck · cedar",
+      "bounds": [
+        [
+          -4.828499794006348,
+          -0.04500000178813934,
+          2.930500030517578
+        ],
+        [
+          4.828499794006348,
+          8.940696516468449e-10,
+          4.5995001792907715
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/cedar/color",
+        "SurfaceInk/cedar/normal",
+        "SurfaceInk/cedar/ORMH"
+      ]
+    },
+    {
+      "id": "deck/56",
+      "assembly": "deck",
+      "material": "travertine",
+      "tint": 16777215,
+      "mesh": "deck · travertine",
+      "bounds": [
+        [
+          -2.7039999961853027,
+          -0.30000001192092896,
+          3.367000102996826
+        ],
+        [
+          1.1799999475479126,
+          0.6664999723434448,
+          5.389500141143799
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/travertine/color",
+        "SurfaceInk/travertine/normal",
+        "SurfaceInk/travertine/ORMH"
+      ]
+    },
+    {
+      "id": "deck/57",
+      "assembly": "deck",
+      "material": "iron",
+      "tint": 16777215,
+      "mesh": "deck · iron",
+      "bounds": [
+        [
+          -4.809999942779541,
+          -0.08100000023841858,
+          4.730999946594238
+        ],
+        [
+          4.809999942779541,
+          -0.05700000002980232,
+          4.738999843597412
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/iron/color",
+        "SurfaceInk/iron/normal",
+        "SurfaceInk/iron/ORMH"
+      ]
+    },
+    {
+      "id": "deck/58",
+      "assembly": "deck",
+      "material": "clay",
+      "tint": 16777215,
+      "mesh": "deck · clay",
+      "bounds": [
+        [
+          -2.4609999656677246,
+          0.6625000238418579,
+          3.609999895095825
+        ],
+        [
+          -2.309000015258789,
+          0.843500018119812,
+          3.76200008392334
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/clay/color",
+        "SurfaceInk/clay/normal",
+        "SurfaceInk/clay/ORMH"
+      ]
+    },
+    {
+      "id": "deck/59",
+      "assembly": "deck",
+      "material": "iron",
+      "tint": 9016128,
+      "mesh": "deck · iron",
+      "bounds": [
+        [
+          -2.503227710723877,
+          0.807705283164978,
+          3.606668710708618
+        ],
+        [
+          -2.254720687866211,
+          1.053350806236267,
+          3.7589004039764404
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/iron/color",
+        "SurfaceInk/iron/normal",
+        "SurfaceInk/iron/ORMH"
+      ]
+    },
+    {
+      "id": "deck/60",
+      "assembly": "deck",
+      "material": "clay",
+      "tint": 16764277,
+      "mesh": "deck · clay",
+      "bounds": [
+        [
+          -2.537672519683838,
+          0.8700007200241089,
+          3.57201886177063
+        ],
+        [
+          -2.2200000286102295,
+          1.0892231464385986,
+          3.7932968139648438
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/clay/color",
+        "SurfaceInk/clay/normal",
+        "SurfaceInk/clay/ORMH"
+      ]
+    },
+    {
+      "id": "deck/61",
+      "assembly": "deck",
+      "material": "cane",
+      "tint": 16777215,
+      "mesh": "deck · cane",
+      "bounds": [
+        [
+          -3.357367515563965,
+          0.41200000047683716,
+          3.370201826095581
+        ],
+        [
+          -1.4126324653625488,
+          0.8178953528404236,
+          4.001798152923584
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/cane/color",
+        "SurfaceInk/cane/normal",
+        "SurfaceInk/cane/ORMH"
+      ]
+    },
+    {
+      "id": "deck/62",
+      "assembly": "deck",
+      "material": "oak",
+      "tint": 16777215,
+      "mesh": "deck · oak",
+      "bounds": [
+        [
+          -3.371000051498413,
+          0.0005099056870676577,
+          3.357067584991455
+        ],
+        [
+          -1.3990000486373901,
+          0.8379999995231628,
+          4.014932632446289
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/oak/color",
+        "SurfaceInk/oak/normal",
+        "SurfaceInk/oak/ORMH"
+      ]
+    },
+    {
+      "id": "kitchen/1",
+      "assembly": "kitchen",
+      "material": "walnut",
+      "tint": 16777215,
+      "mesh": "kitchen · walnut",
+      "bounds": [
+        [
+          -4.275000095367432,
+          1.6689301052252858e-9,
+          -2.628999948501587
+        ],
+        [
+          0.8974999189376831,
+          1.462499976158142,
+          -2.065999984741211
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/walnut/color",
+        "SurfaceInk/walnut/normal",
+        "SurfaceInk/walnut/ORMH"
+      ]
+    },
+    {
+      "id": "kitchen/2",
+      "assembly": "kitchen",
+      "material": "oak",
+      "tint": 13217685,
+      "mesh": "kitchen · oak",
+      "bounds": [
+        [
+          -4.28000020980835,
+          0.09000004082918167,
+          -2.638000011444092
+        ],
+        [
+          0.8970000147819519,
+          2.328000068664551,
+          -2.0374999046325684
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/oak/color",
+        "SurfaceInk/oak/normal",
+        "SurfaceInk/oak/ORMH"
+      ]
+    },
+    {
+      "id": "kitchen/3",
+      "assembly": "kitchen",
+      "material": "oak",
+      "tint": 16777215,
+      "mesh": "kitchen · oak",
+      "bounds": [
+        [
+          -4.27400016784668,
+          0.10700000077486038,
+          -2.4509999752044678
+        ],
+        [
+          0.8939999938011169,
+          2.323499917984009,
+          -2.0234999656677246
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/oak/color",
+        "SurfaceInk/oak/normal",
+        "SurfaceInk/oak/ORMH"
+      ]
+    },
+    {
+      "id": "kitchen/4",
+      "assembly": "kitchen",
+      "material": "oak",
+      "tint": 16774374,
+      "mesh": "kitchen · oak",
+      "bounds": [
+        [
+          -4.234363555908203,
+          0.10700000077486038,
+          -2.2695000171661377
+        ],
+        [
+          0.8939999938011169,
+          2.323499917984009,
+          -2.0234999656677246
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/oak/color",
+        "SurfaceInk/oak/normal",
+        "SurfaceInk/oak/ORMH"
+      ]
+    },
+    {
+      "id": "kitchen/5",
+      "assembly": "kitchen",
+      "material": "oak",
+      "tint": 15391435,
+      "mesh": "kitchen · oak",
+      "bounds": [
+        [
+          -4.155090808868408,
+          0.10700000077486038,
+          -2.2695000171661377
+        ],
+        [
+          0.8505918383598328,
+          2.323499917984009,
+          -2.0234999656677246
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/oak/color",
+        "SurfaceInk/oak/normal",
+        "SurfaceInk/oak/ORMH"
+      ]
+    },
+    {
+      "id": "kitchen/6",
+      "assembly": "kitchen",
+      "material": "Satin steel",
+      "tint": 11972516,
+      "mesh": "kitchen · Satin steel",
+      "bounds": [
+        [
+          -4.270999908447266,
+          0.10499999672174454,
+          -2.622499942779541
+        ],
+        [
+          0.28442856669425964,
+          1.9399999380111694,
+          -1.937999963760376
+        ]
+      ],
+      "maps": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "kitchen/7",
+      "assembly": "kitchen",
+      "material": "iron",
+      "tint": 16777215,
+      "mesh": "kitchen · iron",
+      "bounds": [
+        [
+          -3.875999927520752,
+          0.16600000858306885,
+          -2.571500062942505
+        ],
+        [
+          0.2684285640716553,
+          1.6749999523162842,
+          -1.934999942779541
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/iron/color",
+        "SurfaceInk/iron/normal",
+        "SurfaceInk/iron/ORMH"
+      ]
+    },
+    {
+      "id": "kitchen/8",
+      "assembly": "kitchen",
+      "material": "bronze",
+      "tint": 16777215,
+      "mesh": "kitchen · bronze",
+      "bounds": [
+        [
+          -3.3038058280944824,
+          0.2874999940395355,
+          -2.5810000896453857
+        ],
+        [
+          0.802668571472168,
+          1.587499976158142,
+          -1.9950000047683716
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/bronze/color",
+        "SurfaceInk/bronze/normal",
+        "SurfaceInk/bronze/ORMH"
+      ]
+    },
+    {
+      "id": "kitchen/9",
+      "assembly": "kitchen",
+      "material": "plaster",
+      "tint": 16777215,
+      "mesh": "kitchen · plaster",
+      "bounds": [
+        [
+          -3.3945000171661377,
+          0.9204999804496765,
+          -2.6394999027252197
+        ],
+        [
+          0.8945000171661377,
+          1.44350004196167,
+          -2.632499933242798
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/plaster/color",
+        "SurfaceInk/plaster/normal",
+        "SurfaceInk/plaster/ORMH"
+      ]
+    },
+    {
+      "id": "kitchen/10",
+      "assembly": "kitchen",
+      "material": "travertine",
+      "tint": 16777215,
+      "mesh": "kitchen · travertine",
+      "bounds": [
+        [
+          -3.3959999084472656,
+          0.8579999804496765,
+          -2.63700008392334
+        ],
+        [
+          0.8994999527931213,
+          1.125,
+          -1.9930000305175781
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/travertine/color",
+        "SurfaceInk/travertine/normal",
+        "SurfaceInk/travertine/ORMH"
+      ]
+    },
+    {
+      "id": "kitchen/11",
+      "assembly": "kitchen",
+      "material": "ceramic",
+      "tint": 16777215,
+      "mesh": "kitchen · ceramic",
+      "bounds": [
+        [
+          -2.7484285831451416,
+          0.7475000023841858,
+          -2.502000093460083
+        ],
+        [
+          -2.2024285793304443,
+          0.8799999952316284,
+          -2.128000020980835
+        ]
+      ],
+      "maps": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "kitchen/12",
+      "assembly": "kitchen",
+      "material": "Opal",
+      "tint": 16769726,
+      "mesh": "kitchen · Opal",
+      "bounds": [
+        [
+          -3.3949999809265137,
+          1.4240000247955322,
+          -2.365999937057495
+        ],
+        [
+          0.8949999809265137,
+          1.4359999895095825,
+          -2.3480000495910645
+        ]
+      ],
+      "maps": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "kitchen/13",
+      "assembly": "kitchen",
+      "material": "tile",
+      "tint": 16777215,
+      "mesh": "kitchen · tile",
+      "bounds": [
+        [
+          -3.3945999145507812,
+          0.921500027179718,
+          -2.638000011444092
+        ],
+        [
+          0.899399995803833,
+          1.4644999504089355,
+          -2.618000030517578
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/tile/color",
+        "SurfaceInk/tile/normal",
+        "SurfaceInk/tile/ORMH"
+      ]
+    },
+    {
+      "id": "kitchen/14",
+      "assembly": "kitchen",
+      "material": "clay",
+      "tint": 16777215,
+      "mesh": "kitchen · clay",
+      "bounds": [
+        [
+          0.5503000020980835,
+          0.9200000166893005,
+          -2.4137001037597656
+        ],
+        [
+          0.6776999831199646,
+          1.0746999979019165,
+          -2.28629994392395
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/clay/color",
+        "SurfaceInk/clay/normal",
+        "SurfaceInk/clay/ORMH"
+      ]
+    },
+    {
+      "id": "kitchen/15",
+      "assembly": "kitchen",
+      "material": "tile",
+      "tint": 9477226,
+      "mesh": "kitchen · tile",
+      "bounds": [
+        [
+          0.5008330345153809,
+          1.090511441230774,
+          -2.4646546840667725
+        ],
+        [
+          0.7368292212486267,
+          1.3890241384506226,
+          -2.2296199798583984
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/tile/color",
+        "SurfaceInk/tile/normal",
+        "SurfaceInk/tile/ORMH"
+      ]
+    },
+    {
+      "id": "kitchen/16",
+      "assembly": "kitchen",
+      "material": "linen",
+      "tint": 8421450,
+      "mesh": "kitchen · linen",
+      "bounds": [
+        [
+          0.5330104231834412,
+          1.139426589012146,
+          -2.4307844638824463
+        ],
+        [
+          0.694877028465271,
+          1.2482880353927612,
+          -2.2633090019226074
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/linen/color",
+        "SurfaceInk/linen/normal",
+        "SurfaceInk/linen/ORMH"
+      ]
+    },
+    {
+      "id": "living/18",
+      "assembly": "living",
+      "material": "travertine",
+      "tint": 16777215,
+      "mesh": "living · travertine",
+      "bounds": [
+        [
+          -2.9100000858306885,
+          0,
+          -1.149999976158142
+        ],
+        [
+          -1.2899999618530273,
+          0.9223600029945374,
+          1.7100000381469727
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/travertine/color",
+        "SurfaceInk/travertine/normal",
+        "SurfaceInk/travertine/ORMH"
+      ]
+    },
+    {
+      "id": "living/19",
+      "assembly": "living",
+      "material": "bronze",
+      "tint": 16777215,
+      "mesh": "living · bronze",
+      "bounds": [
+        [
+          -1.8420000076293945,
+          0.925000011920929,
+          -0.7620000243186951
+        ],
+        [
+          0.5400000214576721,
+          2.7799999713897705,
+          0.9490000009536743
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/bronze/color",
+        "SurfaceInk/bronze/normal",
+        "SurfaceInk/bronze/ORMH"
+      ]
+    },
+    {
+      "id": "living/20",
+      "assembly": "living",
+      "material": "Opal",
+      "tint": 16769726,
+      "mesh": "living · Opal",
+      "bounds": [
+        [
+          -1.906000018119812,
+          1.8240000009536743,
+          -0.8259999752044678
+        ],
+        [
+          -1.6139999628067017,
+          2.115999937057495,
+          -0.5339999794960022
+        ]
+      ],
+      "maps": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "living/21",
+      "assembly": "living",
+      "material": "walnut",
+      "tint": 16777215,
+      "mesh": "living · walnut",
+      "bounds": [
+        [
+          -4.2179999351501465,
+          1.3411045607369942e-9,
+          -1.6970000267028809
+        ],
+        [
+          0.9900000095367432,
+          2.3415000438690186,
+          2.180000066757202
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/walnut/color",
+        "SurfaceInk/walnut/normal",
+        "SurfaceInk/walnut/ORMH"
+      ]
+    },
+    {
+      "id": "living/22",
+      "assembly": "living",
+      "material": "tile",
+      "tint": 9477226,
+      "mesh": "living · tile",
+      "bounds": [
+        [
+          -2.5153541564941406,
+          0.5748741626739502,
+          -1.6439999341964722
+        ],
+        [
+          0.9179999828338623,
+          1.506324052810669,
+          1.2733440399169922
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/tile/color",
+        "SurfaceInk/tile/normal",
+        "SurfaceInk/tile/ORMH"
+      ]
+    },
+    {
+      "id": "living/23",
+      "assembly": "living",
+      "material": "linen",
+      "tint": 8421450,
+      "mesh": "living · linen",
+      "bounds": [
+        [
+          -3.906569719314575,
+          0.41444987058639526,
+          -0.7694842219352722
+        ],
+        [
+          -1.6704131364822388,
+          1.1146421432495117,
+          1.2360271215438843
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/linen/color",
+        "SurfaceInk/linen/normal",
+        "SurfaceInk/linen/ORMH"
+      ]
+    },
+    {
+      "id": "living/24",
+      "assembly": "living",
+      "material": "oak",
+      "tint": 16777215,
+      "mesh": "living · oak",
+      "bounds": [
+        [
+          -2.702523708343506,
+          0.0023098797537386417,
+          -0.9011120796203613
+        ],
+        [
+          0.9900000095367432,
+          2.2960000038146973,
+          1.0080000162124634
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/oak/color",
+        "SurfaceInk/oak/normal",
+        "SurfaceInk/oak/ORMH"
+      ]
+    },
+    {
+      "id": "living/25",
+      "assembly": "living",
+      "material": "oak",
+      "tint": 13217685,
+      "mesh": "living · oak",
+      "bounds": [
+        [
+          -4.190999984741211,
+          0.0139999995008111,
+          -1.6439999341964722
+        ],
+        [
+          0.9240000247955322,
+          1.6519999504089355,
+          2.3559999465942383
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/oak/color",
+        "SurfaceInk/oak/normal",
+        "SurfaceInk/oak/ORMH"
+      ]
+    },
+    {
+      "id": "living/26",
+      "assembly": "living",
+      "material": "cane",
+      "tint": 16777215,
+      "mesh": "living · cane",
+      "bounds": [
+        [
+          -4.21999979019165,
+          -2.1606683109354208e-10,
+          -0.8769999742507935
+        ],
+        [
+          -0.9375,
+          0.47600001096725464,
+          2.380000114440918
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/cane/color",
+        "SurfaceInk/cane/normal",
+        "SurfaceInk/cane/ORMH"
+      ]
+    },
+    {
+      "id": "living/27",
+      "assembly": "living",
+      "material": "boucle",
+      "tint": 16777215,
+      "mesh": "living · boucle",
+      "bounds": [
+        [
+          -4.28000020980835,
+          0.10099998861551285,
+          0.0899999588727951
+        ],
+        [
+          -3.3369998931884766,
+          0.8645042181015015,
+          2.25
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/boucle/color",
+        "SurfaceInk/boucle/normal",
+        "SurfaceInk/boucle/ORMH"
+      ]
+    },
+    {
+      "id": "living/28",
+      "assembly": "living",
+      "material": "linen",
+      "tint": 12609600,
+      "mesh": "living · linen",
+      "bounds": [
+        [
+          -3.906323194503784,
+          0.4126969277858734,
+          1.4413883686065674
+        ],
+        [
+          -3.6373510360717773,
+          0.9373828768730164,
+          2.0246124267578125
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/linen/color",
+        "SurfaceInk/linen/normal",
+        "SurfaceInk/linen/ORMH"
+      ]
+    },
+    {
+      "id": "living/29",
+      "assembly": "living",
+      "material": "plaster",
+      "tint": 16777215,
+      "mesh": "living · plaster",
+      "bounds": [
+        [
+          -2.701145887374878,
+          0.3869999945163727,
+          -1.6790000200271606
+        ],
+        [
+          0.9490000009536743,
+          1.997499942779541,
+          1.513251543045044
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/plaster/color",
+        "SurfaceInk/plaster/normal",
+        "SurfaceInk/plaster/ORMH"
+      ]
+    },
+    {
+      "id": "living/30",
+      "assembly": "living",
+      "material": "clay",
+      "tint": 16777215,
+      "mesh": "living · clay",
+      "bounds": [
+        [
+          0.925000011920929,
+          1.5429999828338623,
+          -1.378999948501587
+        ],
+        [
+          0.9399999976158142,
+          1.847000002861023,
+          -1.0750000476837158
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/clay/color",
+        "SurfaceInk/clay/normal",
+        "SurfaceInk/clay/ORMH"
+      ]
+    },
+    {
+      "id": "bedroom/32",
+      "assembly": "bedroom",
+      "material": "cane",
+      "tint": 16777215,
+      "mesh": "bedroom · cane",
+      "bounds": [
+        [
+          1.852000117301941,
+          -5.215406578829018e-11,
+          -0.15500004589557648
+        ],
+        [
+          4.248000144958496,
+          0.012000000104308128,
+          2.245000123977661
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/cane/color",
+        "SurfaceInk/cane/normal",
+        "SurfaceInk/cane/ORMH"
+      ]
+    },
+    {
+      "id": "bedroom/33",
+      "assembly": "bedroom",
+      "material": "walnut",
+      "tint": 16777215,
+      "mesh": "bedroom · walnut",
+      "bounds": [
+        [
+          3.7980000972747803,
+          -4.291534239087014e-9,
+          -0.3564999997615814
+        ],
+        [
+          4.340000152587891,
+          1.4160000085830688,
+          2.446500062942505
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/walnut/color",
+        "SurfaceInk/walnut/normal",
+        "SurfaceInk/walnut/ORMH"
+      ]
+    },
+    {
+      "id": "bedroom/34",
+      "assembly": "bedroom",
+      "material": "oak",
+      "tint": 16777215,
+      "mesh": "bedroom · oak",
+      "bounds": [
+        [
+          3.7834999561309814,
+          -4.291534239087014e-9,
+          -0.36900004744529724
+        ],
+        [
+          4.308000087738037,
+          1.3969999551773071,
+          2.4590001106262207
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/oak/color",
+        "SurfaceInk/oak/normal",
+        "SurfaceInk/oak/ORMH"
+      ]
+    },
+    {
+      "id": "bedroom/35",
+      "assembly": "bedroom",
+      "material": "bronze",
+      "tint": 16777215,
+      "mesh": "bedroom · bronze",
+      "bounds": [
+        [
+          3.746999979019165,
+          0.43700000643730164,
+          -0.1759999543428421
+        ],
+        [
+          4.342556953430176,
+          1.6660000085830688,
+          2.2660000324249268
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/bronze/color",
+        "SurfaceInk/bronze/normal",
+        "SurfaceInk/bronze/ORMH"
+      ]
+    },
+    {
+      "id": "bedroom/36",
+      "assembly": "bedroom",
+      "material": "Opal",
+      "tint": 16769726,
+      "mesh": "bedroom · Opal",
+      "bounds": [
+        [
+          4.063000202178955,
+          1.4129999876022339,
+          -0.2069999724626541
+        ],
+        [
+          4.256999969482422,
+          1.6069999933242798,
+          2.296999931335449
+        ]
+      ],
+      "maps": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "bedroom/37",
+      "assembly": "bedroom",
+      "material": "travertine",
+      "tint": 16777215,
+      "mesh": "bedroom · travertine",
+      "bounds": [
+        [
+          3.9645960330963135,
+          0.5879999995231628,
+          -0.17840400338172913
+        ],
+        [
+          4.168000221252441,
+          0.7541239857673645,
+          2.2839999198913574
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/travertine/color",
+        "SurfaceInk/travertine/normal",
+        "SurfaceInk/travertine/ORMH"
+      ]
+    },
+    {
+      "id": "bedroom/38",
+      "assembly": "bedroom",
+      "material": "tile",
+      "tint": 9477226,
+      "mesh": "bedroom · tile",
+      "bounds": [
+        [
+          3.9037303924560547,
+          0.771103024482727,
+          -0.23152388632297516
+        ],
+        [
+          4.156121253967285,
+          1.0916597843170166,
+          0.021899685263633728
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/tile/color",
+        "SurfaceInk/tile/normal",
+        "SurfaceInk/tile/ORMH"
+      ]
+    },
+    {
+      "id": "bedroom/39",
+      "assembly": "bedroom",
+      "material": "linen",
+      "tint": 8421450,
+      "mesh": "bedroom · linen",
+      "bounds": [
+        [
+          3.4740331172943115,
+          0.5906592011451721,
+          -0.1969703584909439
+        ],
+        [
+          4.119750022888184,
+          0.9405308365821838,
+          1.437984585762024
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/linen/color",
+        "SurfaceInk/linen/normal",
+        "SurfaceInk/linen/ORMH"
+      ]
+    },
+    {
+      "id": "bedroom/40",
+      "assembly": "bedroom",
+      "material": "plaster",
+      "tint": 16777215,
+      "mesh": "bedroom · plaster",
+      "bounds": [
+        [
+          3.9933948516845703,
+          0.5899999737739563,
+          2.082749605178833
+        ],
+        [
+          4.184605121612549,
+          0.6650000214576721,
+          2.3172502517700195
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/plaster/color",
+        "SurfaceInk/plaster/normal",
+        "SurfaceInk/plaster/ORMH"
+      ]
+    },
+    {
+      "id": "bedroom/41",
+      "assembly": "bedroom",
+      "material": "oak",
+      "tint": 13217685,
+      "mesh": "bedroom · oak",
+      "bounds": [
+        [
+          2.244999885559082,
+          0.008000003173947334,
+          0.2879999577999115
+        ],
+        [
+          4.204999923706055,
+          0.21799999475479126,
+          1.8020000457763672
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/oak/color",
+        "SurfaceInk/oak/normal",
+        "SurfaceInk/oak/ORMH"
+      ]
+    },
+    {
+      "id": "bedroom/42",
+      "assembly": "bedroom",
+      "material": "linen",
+      "tint": 16777215,
+      "mesh": "bedroom · linen",
+      "bounds": [
+        [
+          2.140133857727051,
+          0.042979996651411057,
+          0.12338481843471527
+        ],
+        [
+          4.216000080108643,
+          1.1528866291046143,
+          1.952191710472107
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/linen/color",
+        "SurfaceInk/linen/normal",
+        "SurfaceInk/linen/ORMH"
+      ]
+    },
+    {
+      "id": "bedroom/43",
+      "assembly": "bedroom",
+      "material": "linen",
+      "tint": 16777215,
+      "mesh": "bedroom · linen",
+      "bounds": [
+        [
+          2.140841245651245,
+          0.04611871764063835,
+          0.12376140058040619
+        ],
+        [
+          4.192999839782715,
+          0.6105139255523682,
+          1.9549652338027954
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/linen/color",
+        "SurfaceInk/linen/normal",
+        "SurfaceInk/linen/ORMH"
+      ]
+    },
+    {
+      "id": "bedroom/44",
+      "assembly": "bedroom",
+      "material": "linen",
+      "tint": 12609600,
+      "mesh": "bedroom · linen",
+      "bounds": [
+        [
+          2.077601432800293,
+          0.2688840925693512,
+          0.09432242810726166
+        ],
+        [
+          3.2500674724578857,
+          0.7093985080718994,
+          1.9997520446777344
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/linen/color",
+        "SurfaceInk/linen/normal",
+        "SurfaceInk/linen/ORMH"
+      ]
+    },
+    {
+      "id": "bedroom/45",
+      "assembly": "bedroom",
+      "material": "linen",
+      "tint": 12609600,
+      "mesh": "bedroom · linen",
+      "bounds": [
+        [
+          2.073796033859253,
+          0.266372948884964,
+          0.09129498898983002
+        ],
+        [
+          3.2367913722991943,
+          0.6747506260871887,
+          2.0029139518737793
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/linen/color",
+        "SurfaceInk/linen/normal",
+        "SurfaceInk/linen/ORMH"
+      ]
+    },
+    {
+      "id": "bath/47",
+      "assembly": "bath",
+      "material": "oak",
+      "tint": 13217685,
+      "mesh": "bath · oak",
+      "bounds": [
+        [
+          1.2014999389648438,
+          0.3720000088214874,
+          -2.631500005722046
+        ],
+        [
+          2.4084999561309814,
+          0.8159999847412109,
+          -2.1384999752044678
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/oak/color",
+        "SurfaceInk/oak/normal",
+        "SurfaceInk/oak/ORMH"
+      ]
+    },
+    {
+      "id": "bath/48",
+      "assembly": "bath",
+      "material": "oak",
+      "tint": 16777215,
+      "mesh": "bath · oak",
+      "bounds": [
+        [
+          1.2044999599456787,
+          0.375,
+          -2.140500068664551
+        ],
+        [
+          2.3160924911499023,
+          0.8130000233650208,
+          -2.124500036239624
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/oak/color",
+        "SurfaceInk/oak/normal",
+        "SurfaceInk/oak/ORMH"
+      ]
+    },
+    {
+      "id": "bath/49",
+      "assembly": "bath",
+      "material": "oak",
+      "tint": 16774374,
+      "mesh": "bath · oak",
+      "bounds": [
+        [
+          1.2492036819458008,
+          0.375,
+          -2.140500068664551
+        ],
+        [
+          2.3607962131500244,
+          0.8130000233650208,
+          -2.124500036239624
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/oak/color",
+        "SurfaceInk/oak/normal",
+        "SurfaceInk/oak/ORMH"
+      ]
+    },
+    {
+      "id": "bath/50",
+      "assembly": "bath",
+      "material": "oak",
+      "tint": 15391435,
+      "mesh": "bath · oak",
+      "bounds": [
+        [
+          2.3667962551116943,
+          0.375,
+          -2.140500068664551
+        ],
+        [
+          2.4054999351501465,
+          0.8130000233650208,
+          -2.124500036239624
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/oak/color",
+        "SurfaceInk/oak/normal",
+        "SurfaceInk/oak/ORMH"
+      ]
+    },
+    {
+      "id": "bath/51",
+      "assembly": "bath",
+      "material": "travertine",
+      "tint": 16777215,
+      "mesh": "bath · travertine",
+      "bounds": [
+        [
+          1.1924999952316284,
+          0.828000009059906,
+          -2.635999917984009
+        ],
+        [
+          2.4175000190734863,
+          1.0277559757232666,
+          -2.0799999237060547
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/travertine/color",
+        "SurfaceInk/travertine/normal",
+        "SurfaceInk/travertine/ORMH"
+      ]
+    },
+    {
+      "id": "bath/52",
+      "assembly": "bath",
+      "material": "ceramic",
+      "tint": 16777215,
+      "mesh": "bath · ceramic",
+      "bounds": [
+        [
+          1.5579999685287476,
+          0,
+          -2.638000011444092
+        ],
+        [
+          3.0164999961853027,
+          0.8550000190734863,
+          -1.9399700164794922
+        ]
+      ],
+      "maps": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "bath/53",
+      "assembly": "bath",
+      "material": "iron",
+      "tint": 16777215,
+      "mesh": "bath · iron",
+      "bounds": [
+        [
+          1.7790000438690186,
+          0.7319999933242798,
+          -2.384000062942505
+        ],
+        [
+          3.9539999961853027,
+          2.1005001068115234,
+          -1.996000051498413
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/iron/color",
+        "SurfaceInk/iron/normal",
+        "SurfaceInk/iron/ORMH"
+      ]
+    },
+    {
+      "id": "bath/54",
+      "assembly": "bath",
+      "material": "bronze",
+      "tint": 16777215,
+      "mesh": "bath · bronze",
+      "bounds": [
+        [
+          1.2799999713897705,
+          0.0015000191051512957,
+          -2.640000104904175
+        ],
+        [
+          4.330999851226807,
+          2.2053356170654297,
+          -1.4709999561309814
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/bronze/color",
+        "SurfaceInk/bronze/normal",
+        "SurfaceInk/bronze/ORMH"
+      ]
+    },
+    {
+      "id": "bath/55",
+      "assembly": "bath",
+      "material": "Vanity mirror",
+      "tint": 15263200,
+      "mesh": "bath · Vanity mirror",
+      "bounds": [
+        [
+          1.4580000638961792,
+          1.1579999923706055,
+          -2.5810000896453857
+        ],
+        [
+          2.315999984741211,
+          2.0160000324249268,
+          -2.5759999752044678
+        ]
+      ],
+      "maps": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "bath/56",
+      "assembly": "bath",
+      "material": "Opal",
+      "tint": 16769726,
+      "mesh": "bath · Opal",
+      "bounds": [
+        [
+          1.2489999532699585,
+          1.7589999437332153,
+          -2.549999952316284
+        ],
+        [
+          1.4429999589920044,
+          1.9529999494552612,
+          -2.3559999465942383
+        ]
+      ],
+      "maps": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "bath/57",
+      "assembly": "bath",
+      "material": "walnut",
+      "tint": 16777215,
+      "mesh": "bath · walnut",
+      "bounds": [
+        [
+          1.3008900880813599,
+          0.9943753480911255,
+          -2.4323084354400635
+        ],
+        [
+          1.4678778648376465,
+          1.2766931056976318,
+          -2.283533811569214
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/walnut/color",
+        "SurfaceInk/walnut/normal",
+        "SurfaceInk/walnut/ORMH"
+      ]
+    },
+    {
+      "id": "bath/58",
+      "assembly": "bath",
+      "material": "tile",
+      "tint": 9477226,
+      "mesh": "bath · tile",
+      "bounds": [
+        [
+          1.2861541509628296,
+          1.0414267778396606,
+          -2.448132038116455
+        ],
+        [
+          1.4902000427246094,
+          1.299525499343872,
+          -2.244917631149292
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/tile/color",
+        "SurfaceInk/tile/normal",
+        "SurfaceInk/tile/ORMH"
+      ]
+    },
+    {
+      "id": "bath/59",
+      "assembly": "bath",
+      "material": "linen",
+      "tint": 8421450,
+      "mesh": "bath · linen",
+      "bounds": [
+        [
+          1.313975214958191,
+          1.0837196111679077,
+          -2.4188473224639893
+        ],
+        [
+          1.4539275169372559,
+          1.1778428554534912,
+          -2.274045467376709
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/linen/color",
+        "SurfaceInk/linen/normal",
+        "SurfaceInk/linen/ORMH"
+      ]
+    },
+    {
+      "id": "bath/60",
+      "assembly": "bath",
+      "material": "clay",
+      "tint": 16777215,
+      "mesh": "bath · clay",
+      "bounds": [
+        [
+          2.187999963760376,
+          0.8920000195503235,
+          -2.4030001163482666
+        ],
+        [
+          2.2880001068115234,
+          1.0260000228881836,
+          -2.302999973297119
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/clay/color",
+        "SurfaceInk/clay/normal",
+        "SurfaceInk/clay/ORMH"
+      ]
+    },
+    {
+      "id": "bath/61",
+      "assembly": "bath",
+      "material": "Satin steel",
+      "tint": 11972516,
+      "mesh": "bath · Satin steel",
+      "bounds": [
+        [
+          2.7909998893737793,
+          -1.8998980166884394e-10,
+          -2.575000047683716
+        ],
+        [
+          4.171999931335449,
+          0.8650000095367432,
+          -2.3580000400543213
+        ]
+      ],
+      "maps": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "bath/62",
+      "assembly": "bath",
+      "material": "plaster",
+      "tint": 12103318,
+      "mesh": "bath · plaster",
+      "bounds": [
+        [
+          3.318000078201294,
+          -2.8610229740877458e-9,
+          -2.6449999809265137
+        ],
+        [
+          4.340000152587891,
+          2.444000005722046,
+          -0.675000011920929
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/plaster/color",
+        "SurfaceInk/plaster/normal",
+        "SurfaceInk/plaster/ORMH"
+      ]
+    },
+    {
+      "id": "bath/63",
+      "assembly": "bath",
+      "material": "tile",
+      "tint": 16777215,
+      "mesh": "bath · tile",
+      "bounds": [
+        [
+          3.310499906539917,
+          0.0014999974519014359,
+          -2.621000051498413
+        ],
+        [
+          4.327499866485596,
+          2.446500062942505,
+          -0.6909999847412109
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/tile/color",
+        "SurfaceInk/tile/normal",
+        "SurfaceInk/tile/ORMH"
+      ]
+    },
+    {
+      "id": "bath/64",
+      "assembly": "bath",
+      "material": "glass",
+      "tint": 13690856,
+      "mesh": "bath · glass",
+      "bounds": [
+        [
+          3.2920000553131104,
+          0.005499967373907566,
+          -2.63100004196167
+        ],
+        [
+          3.303999900817871,
+          2.1625001430511475,
+          -1.4769999980926514
+        ]
+      ],
+      "maps": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "terrain/1",
+      "assembly": "terrain",
+      "material": "gravel",
+      "tint": 14405050,
+      "mesh": "Decomposed granite",
+      "bounds": [
+        [
+          -9.100000381469727,
+          -0.30000001192092896,
+          -6.100000381469727
+        ],
+        [
+          9.100000381469727,
+          -0.30000001192092896,
+          13.100000381469727
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/gravel/color",
+        "SurfaceInk/gravel/normal",
+        "SurfaceInk/gravel/ORMH"
+      ]
+    },
+    {
+      "id": "terrain/2",
+      "assembly": "terrain",
+      "material": "cedar",
+      "tint": 12368052,
+      "mesh": "Western red cedar battens",
+      "bounds": [
+        [
+          -9.017000000923872,
+          -0.3100000023841858,
+          -6.017000000923872
+        ],
+        [
+          9.017000000923872,
+          1.3699999451637268,
+          13.017000000923872
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/cedar/color",
+        "SurfaceInk/cedar/normal",
+        "SurfaceInk/cedar/ORMH"
+      ]
+    },
+    {
+      "id": "terrain/3",
+      "assembly": "terrain",
+      "material": "walnut",
+      "tint": 16777215,
+      "mesh": "Fence rails",
+      "bounds": [
+        [
+          -9.086000442504883,
+          -0.1599999964237213,
+          -6.085999965667725
+        ],
+        [
+          9.086000442504883,
+          1.149999976158142,
+          13.086000442504883
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/walnut/color",
+        "SurfaceInk/walnut/normal",
+        "SurfaceInk/walnut/ORMH"
+      ]
+    },
+    {
+      "id": "terrain/4",
+      "assembly": "terrain",
+      "material": "iron",
+      "tint": 16777215,
+      "mesh": "Court surround",
+      "bounds": [
+        [
+          -8.989999771118164,
+          -0.3089999854564667,
+          -5.989999771118164
+        ],
+        [
+          8.989999771118164,
+          1.5800000429153442,
+          12.989999771118164
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/iron/color",
+        "SurfaceInk/iron/normal",
+        "SurfaceInk/iron/ORMH"
+      ]
+    },
+    {
+      "id": "terrain/5",
+      "assembly": "terrain",
+      "material": "walnut",
+      "tint": 11838337,
+      "mesh": "Walnut gate • closed",
+      "bounds": [
+        [
+          -0.7390000224113464,
+          -0.29500001668930054,
+          12.914999961853027
+        ],
+        [
+          0.7390000224113464,
+          1.3949999809265137,
+          12.958999633789062
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/walnut/color",
+        "SurfaceInk/walnut/normal",
+        "SurfaceInk/walnut/ORMH"
+      ]
+    },
+    {
+      "id": "terrain/6",
+      "assembly": "terrain",
+      "material": "bronze",
+      "tint": 16777215,
+      "mesh": "Bronze pull",
+      "bounds": [
+        [
+          0.5674999952316284,
+          0.48499998450279236,
+          12.817999839782715
+        ],
+        [
+          0.5924999713897705,
+          0.9150000214576721,
+          12.920000076293945
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/bronze/color",
+        "SurfaceInk/bronze/normal",
+        "SurfaceInk/bronze/ORMH"
+      ]
+    },
+    {
+      "id": "terrain/7",
+      "assembly": "terrain",
+      "material": "meadow",
+      "tint": 16777215,
+      "mesh": "Chaparral ridges",
+      "bounds": [
+        [
+          -85.80000305175781,
+          -2.5780978202819824,
+          -85.80000305175781
+        ],
+        [
+          85.80000305175781,
+          16.071575164794922,
+          85.80000305175781
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/meadow/color",
+        "SurfaceInk/meadow/normal",
+        "SurfaceInk/meadow/ORMH"
+      ]
+    },
+    {
+      "id": "terrain/8",
+      "assembly": "terrain",
+      "material": "",
+      "tint": 16777215,
+      "mesh": "Scree",
+      "bounds": [
+        [
+          -8.011197852960322,
+          -0.31621469371020794,
+          5.430669097229838
+        ],
+        [
+          8.0486143771559,
+          -0.28178529627621174,
+          12.02332286350429
+        ]
+      ],
+      "maps": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "path/10",
+      "assembly": "path",
+      "material": "travertine",
+      "tint": 16777215,
+      "mesh": "Honed limestone • 9 courses",
+      "bounds": [
+        [
+          -0.8100000023841858,
+          -0.3490000069141388,
+          5.4670000076293945
+        ],
+        [
+          0.8100000023841858,
+          -0.27900001406669617,
+          11.656999588012695
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/travertine/color",
+        "SurfaceInk/travertine/normal",
+        "SurfaceInk/travertine/ORMH"
+      ]
+    },
+    {
+      "id": "path/11",
+      "assembly": "path",
+      "material": "plaster",
+      "tint": 16777215,
+      "mesh": "Cast seat • asymmetrical arcs",
+      "bounds": [
+        [
+          -3.9466216564178467,
+          -0.3330000042915344,
+          6.477731227874756
+        ],
+        [
+          3.9285366535186768,
+          0.17000000178813934,
+          11.062955856323242
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/plaster/color",
+        "SurfaceInk/plaster/normal",
+        "SurfaceInk/plaster/ORMH"
+      ]
+    },
+    {
+      "id": "planting/13",
+      "assembly": "planting",
+      "material": "Sun reed • cuticles",
+      "tint": 16777215,
+      "mesh": "Olea • shoots",
+      "bounds": [
+        [
+          -6.173173245483358,
+          1.2220094042280083,
+          4.10609320090069
+        ],
+        [
+          -1.0778090560782945,
+          4.427258691326761,
+          9.174729772414596
+        ]
+      ],
+      "maps": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "planting/14",
+      "assembly": "planting",
+      "material": "Sun reed • cuticles",
+      "tint": 16777215,
+      "mesh": "Olea • shoots",
+      "bounds": [
+        [
+          4.7566364687771046,
+          0.7374326189026057,
+          2.91487475382827
+        ],
+        [
+          9.525562618284056,
+          3.860710028381046,
+          7.513469831957137
+        ]
+      ],
+      "maps": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "planting/15",
+      "assembly": "planting",
+      "material": "Sun reed • cuticles",
+      "tint": 16777215,
+      "mesh": "Olea • shoots",
+      "bounds": [
+        [
+          -10.306477696046528,
+          1.0848587740733968,
+          -5.036360597272702
+        ],
+        [
+          -5.918813431810454,
+          3.7107188639035273,
+          -0.61629790016858
+        ]
+      ],
+      "maps": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "planting/16",
+      "assembly": "planting",
+      "material": "Sun reed • cuticles",
+      "tint": 16777215,
+      "mesh": "Olea • shoots",
+      "bounds": [
+        [
+          3.3728486395306376,
+          0.7649330372129679,
+          -7.124851567503694
+        ],
+        [
+          7.543982858888777,
+          3.723518974209923,
+          -2.5852252594878804
+        ]
+      ],
+      "maps": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "planting/17",
+      "assembly": "planting",
+      "material": "Sun reed • cuticles",
+      "tint": 16777215,
+      "mesh": "Olea • shoots",
+      "bounds": [
+        [
+          5.733872747785689,
+          0.8958446173268921,
+          9.794905678909497
+        ],
+        [
+          9.474629178175839,
+          3.4252407425102582,
+          13.697559253904544
+        ]
+      ],
+      "maps": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "planting/18",
+      "assembly": "planting",
+      "material": "Sun reed • cuticles",
+      "tint": 16777215,
+      "mesh": "Olea • shoots",
+      "bounds": [
+        [
+          -9.794425327912759,
+          0.8173911016191573,
+          10.0181611174831
+        ],
+        [
+          -6.055310831301143,
+          3.2583173320933705,
+          13.7337788562865
+        ]
+      ],
+      "maps": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "planting/19",
+      "assembly": "planting",
+      "material": "bark",
+      "tint": 16777215,
+      "mesh": "Olea • forks",
+      "bounds": [
+        [
+          -9.791101455688477,
+          -0.500945508480072,
+          -6.708136558532715
+        ],
+        [
+          9.304043769836426,
+          3.945070505142212,
+          13.40760326385498
+        ]
+      ],
+      "maps": [
+        "SurfaceInk/bark/color",
+        "SurfaceInk/bark/normal",
+        "SurfaceInk/bark/ORMH"
+      ]
+    },
+    {
+      "id": "planting/20",
+      "assembly": "planting",
+      "material": "Sun reed • cuticles",
+      "tint": 16777215,
+      "mesh": "Agave • folded blades",
+      "bounds": [
+        [
+          -8.777388176144163,
+          -0.33000001311302185,
+          -5.762742726996452
+        ],
+        [
+          9.036160409588934,
+          1.0018097868141211,
+          11.072721498767388
+        ]
+      ],
+      "maps": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "planting/21",
+      "assembly": "planting",
+      "material": "Sun reed • cuticles",
+      "tint": 16777215,
+      "mesh": "Sage • companion planting",
+      "bounds": [
+        [
+          -7.731917166424842,
+          -0.32499998807907104,
+          5.443574439775743
+        ],
+        [
+          7.636641875546544,
+          -0.016097595920996355,
+          13.068772775284973
+        ]
+      ],
+      "maps": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "planting/22",
+      "assembly": "planting",
+      "material": "Sun reed • cuticles",
+      "tint": 16777215,
+      "mesh": "Stipa • panicles",
+      "bounds": [
+        [
+          -9.903732557502885,
+          -0.41814492330838693,
+          -6.260892694301134
+        ],
+        [
+          9.624970306447835,
+          0.7693006621765477,
+          13.063785984015958
+        ]
+      ],
+      "maps": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "planting/23",
+      "assembly": "planting",
+      "material": "Sun reed • cuticles",
+      "tint": 16749086,
+      "mesh": "Meadow • drift 0",
+      "bounds": [
+        [
+          -3.04483735540102,
+          -0.3148086582517382,
+          6.355894086922825
+        ],
+        [
+          3.095367122140029,
+          0.3723351603388636,
+          11.987405935234703
+        ]
+      ],
+      "maps": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "planting/24",
+      "assembly": "planting",
+      "material": "Sun reed • cuticles",
+      "tint": 16775132,
+      "mesh": "Meadow • drift 1",
+      "bounds": [
+        [
+          -2.9013694141659867,
+          -0.31482607759011594,
+          5.406185207802574
+        ],
+        [
+          3.052736163858718,
+          0.37312602491940794,
+          11.729686097013778
+        ]
+      ],
+      "maps": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "id": "planting/25",
+      "assembly": "planting",
+      "material": "Sun reed • cuticles",
+      "tint": 11701441,
+      "mesh": "Meadow • drift 2",
+      "bounds": [
+        [
+          -3.0648073589399196,
+          -0.31479327167018356,
+          5.4886246747789915
+        ],
+        [
+          3.11980399303585,
+          0.3716365860243087,
+          12.095431666692711
+        ]
+      ],
+      "maps": [
+        null,
+        null,
+        null
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "knife-edge",
+      "zone": "house",
+      "assembly": "roof",
+      "material": "iron",
+      "views": [
+        "street",
+        "east"
+      ],
+      "polygon": [
+        27,
+        28,
+        665,
+        28,
+        661,
+        39,
+        26,
+        39
+      ],
+      "feature": "Fascia line reads across shaded lining",
+      "match": "",
+      "tint": null,
+      "minimum": 24,
+      "artworkROI": {
+        "points": [
+          61,
+          63,
+          1507,
+          63,
+          1497,
+          88,
+          59,
+          88
+        ],
+        "pixels": 36052,
+        "paletteIndex": 1
+      },
+      "contract": {
+        "zone": "house",
+        "parent": "shell",
+        "measure": "10 m eave",
+        "construction": "standing seams behind dark knife edge, shaded timber lining",
+        "material": "iron",
+        "representation": "mesh + relief + roughness",
+        "test": "shadow breaks over both bays",
+        "id": "roof",
+        "art": "art/refined.png",
+        "artHash": "d0b6e0d8b8965c08084798311a90f52ae896769dae432600f7f88fc3fd4063c7",
+        "dimensions": "art/spec.md",
+        "source": "src/house.js",
+        "modelHash": "0bcb1b95c89438abb8e21e659fcd076f75313789ce061ad8e89a971a706e074b"
+      },
+      "nodes": [
+        "roof/48"
+      ],
+      "counts": {
+        "street": {
+          "pixels": 13306,
+          "rectangle": [
+            173,
+            114,
+            919,
+            159
+          ]
+        },
+        "east": {
+          "pixels": 8878,
+          "rectangle": [
+            143,
+            107,
+            744,
+            188
+          ]
+        }
+      },
+      "visible": 2,
+      "finding": "observed"
+    },
+    {
+      "id": "lining",
+      "zone": "house",
+      "assembly": "roof",
+      "material": "cedar",
+      "views": [
+        "porch",
+        "east",
+        "street"
+      ],
+      "polygon": [
+        31,
+        41,
+        662,
+        41,
+        647,
+        56,
+        47,
+        56
+      ],
+      "feature": "Warm slatted eaves return under dark fascia",
+      "match": "",
+      "tint": null,
+      "minimum": 24,
+      "artworkROI": {
+        "points": [
+          70,
+          93,
+          1500,
+          93,
+          1466,
+          127,
+          106,
+          127
+        ],
+        "pixels": 47449,
+        "paletteIndex": 2
+      },
+      "contract": {
+        "zone": "house",
+        "parent": "shell",
+        "measure": "10 m eave",
+        "construction": "standing seams behind dark knife edge, shaded timber lining",
+        "material": "iron",
+        "representation": "mesh + relief + roughness",
+        "test": "shadow breaks over both bays",
+        "id": "roof",
+        "art": "art/refined.png",
+        "artHash": "d0b6e0d8b8965c08084798311a90f52ae896769dae432600f7f88fc3fd4063c7",
+        "dimensions": "art/spec.md",
+        "source": "src/house.js",
+        "modelHash": "0bcb1b95c89438abb8e21e659fcd076f75313789ce061ad8e89a971a706e074b"
+      },
+      "nodes": [
+        "roof/50"
+      ],
+      "counts": {
+        "porch": {
+          "pixels": 25845,
+          "rectangle": [
+            416,
+            0,
+            684,
+            196
+          ]
+        },
+        "east": {
+          "pixels": 6739,
+          "rectangle": [
+            147,
+            138,
+            730,
+            195
+          ]
+        },
+        "street": {
+          "pixels": 12481,
+          "rectangle": [
+            140,
+            140,
+            909,
+            178
+          ]
+        }
+      },
+      "visible": 3,
+      "finding": "observed"
+    },
+    {
+      "id": "screen-lattice",
+      "zone": "house",
+      "assembly": "screen",
+      "material": "travertine",
+      "views": [
+        "street",
+        "detail"
+      ],
+      "polygon": [
+        35,
+        64,
+        92,
+        64,
+        91,
+        221,
+        35,
+        221
+      ],
+      "feature": "Ten pierced courses across three columns",
+      "match": "",
+      "tint": null,
+      "minimum": 24,
+      "thresholdCounts": [
+        30,
+        30,
+        30
+      ],
+      "openings": [
+        {
+          "x": 110,
+          "y": 162,
+          "area": 467
+        },
+        {
+          "x": 147,
+          "y": 162,
+          "area": 486
+        },
+        {
+          "x": 183,
+          "y": 162,
+          "area": 425
+        },
+        {
+          "x": 111,
+          "y": 198,
+          "area": 371
+        },
+        {
+          "x": 148,
+          "y": 199,
+          "area": 405
+        },
+        {
+          "x": 185,
+          "y": 200,
+          "area": 348
+        },
+        {
+          "x": 113,
+          "y": 234,
+          "area": 403
+        },
+        {
+          "x": 149,
+          "y": 235,
+          "area": 388
+        },
+        {
+          "x": 185,
+          "y": 236,
+          "area": 288
+        },
+        {
+          "x": 112,
+          "y": 271,
+          "area": 404
+        },
+        {
+          "x": 150,
+          "y": 271,
+          "area": 394
+        },
+        {
+          "x": 186,
+          "y": 271,
+          "area": 379
+        },
+        {
+          "x": 113,
+          "y": 307,
+          "area": 401
+        },
+        {
+          "x": 150,
+          "y": 307,
+          "area": 400
+        },
+        {
+          "x": 186,
+          "y": 308,
+          "area": 371
+        },
+        {
+          "x": 113,
+          "y": 343,
+          "area": 370
+        },
+        {
+          "x": 150,
+          "y": 344,
+          "area": 365
+        },
+        {
+          "x": 186,
+          "y": 344,
+          "area": 392
+        },
+        {
+          "x": 113,
+          "y": 380,
+          "area": 371
+        },
+        {
+          "x": 150,
+          "y": 380,
+          "area": 376
+        },
+        {
+          "x": 186,
+          "y": 380,
+          "area": 381
+        },
+        {
+          "x": 113,
+          "y": 415,
+          "area": 367
+        },
+        {
+          "x": 149,
+          "y": 415,
+          "area": 397
+        },
+        {
+          "x": 186,
+          "y": 416,
+          "area": 407
+        },
+        {
+          "x": 113,
+          "y": 451,
+          "area": 355
+        },
+        {
+          "x": 149,
+          "y": 451,
+          "area": 391
+        },
+        {
+          "x": 186,
+          "y": 451,
+          "area": 386
+        },
+        {
+          "x": 113,
+          "y": 487,
+          "area": 353
+        },
+        {
+          "x": 150,
+          "y": 487,
+          "area": 363
+        },
+        {
+          "x": 186,
+          "y": 487,
+          "area": 389
+        }
+      ],
+      "artworkROI": {
+        "points": [
+          79,
+          145,
+          208,
+          145,
+          206,
+          501,
+          79,
+          501
+        ],
+        "pixels": 45746,
+        "paletteIndex": 3
+      },
+      "contract": {
+        "zone": "house",
+        "parent": "roof",
+        "measure": "three columns",
+        "construction": "perforated masonry between deck and roof",
+        "material": "travertine",
+        "representation": "mesh + relief + roughness",
+        "test": "see sky or shadows through circular voids",
+        "id": "screen",
+        "art": "art/refined.png",
+        "artHash": "d0b6e0d8b8965c08084798311a90f52ae896769dae432600f7f88fc3fd4063c7",
+        "dimensions": "art/spec.md",
+        "source": "src/house.js",
+        "modelHash": "0bcb1b95c89438abb8e21e659fcd076f75313789ce061ad8e89a971a706e074b"
+      },
+      "nodes": [
+        "screen/32"
+      ],
+      "counts": {
+        "street": {
+          "pixels": 7733,
+          "rectangle": [
+            84,
+            162,
+            156,
+            379
+          ],
+          "holes": 16
+        },
+        "detail": {
+          "pixels": 156916,
+          "rectangle": [
+            217,
+            0,
+            557,
+            539
+          ],
+          "holes": 12
+        },
+        "screenElevation": {
+          "pixels": 45030,
+          "rectangle": [
+            409,
+            39,
+            547,
+            498
+          ],
+          "holes": 30
+        }
+      },
+      "visible": 2,
+      "finding": "observed"
+    },
+    {
+      "id": "entry-reveal",
+      "zone": "house",
+      "assembly": "portal",
+      "material": "plaster",
+      "views": [
+        "street",
+        "east"
+      ],
+      "polygon": [
+        338,
+        61,
+        464,
+        61,
+        464,
+        220,
+        442,
+        220,
+        441,
+        74,
+        362,
+        74,
+        362,
+        219,
+        338,
+        219
+      ],
+      "feature": "Deep rendered portal around timber return",
+      "match": "",
+      "tint": null,
+      "minimum": 24,
+      "artworkROI": {
+        "points": [
+          766,
+          138,
+          1051,
+          138,
+          1051,
+          498,
+          1001,
+          498,
+          999,
+          168,
+          820,
+          168,
+          820,
+          496,
+          766,
+          496
+        ],
+        "pixels": 42097,
+        "paletteIndex": 4
+      },
+      "contract": {
+        "zone": "house",
+        "parent": "shell",
+        "measure": "1.4 m rough opening",
+        "construction": "paired lit returns and pivoting wood leaf",
+        "material": "oak",
+        "representation": "mesh + hinge",
+        "test": "door clears approach and reveals interior",
+        "id": "portal",
+        "art": "art/refined.png",
+        "artHash": "d0b6e0d8b8965c08084798311a90f52ae896769dae432600f7f88fc3fd4063c7",
+        "dimensions": "art/spec.md",
+        "source": "src/house.js",
+        "modelHash": "0bcb1b95c89438abb8e21e659fcd076f75313789ce061ad8e89a971a706e074b"
+      },
+      "nodes": [
+        "portal/35"
+      ],
+      "counts": {
+        "street": {
+          "pixels": 14875,
+          "rectangle": [
+            387,
+            158,
+            548,
+            375
+          ]
+        },
+        "east": {
+          "pixels": 12968,
+          "rectangle": [
+            301,
+            175,
+            418,
+            373
+          ]
+        }
+      },
+      "visible": 2,
+      "finding": "observed"
+    },
+    {
+      "id": "entry-sconce",
+      "zone": "house",
+      "assembly": "portal",
+      "material": "bronze",
+      "views": [
+        "street",
+        "porch"
+      ],
+      "polygon": [
+        346,
+        95,
+        353,
+        95,
+        353,
+        118,
+        346,
+        118
+      ],
+      "feature": "Projecting bronze barrel beside return",
+      "match": "",
+      "tint": null,
+      "minimum": 24,
+      "artworkROI": {
+        "points": [
+          784,
+          215,
+          800,
+          215,
+          800,
+          267,
+          784,
+          267
+        ],
+        "pixels": 832,
+        "paletteIndex": 5
+      },
+      "contract": {
+        "zone": "house",
+        "parent": "shell",
+        "measure": "1.4 m rough opening",
+        "construction": "paired lit returns and pivoting wood leaf",
+        "material": "oak",
+        "representation": "mesh + hinge",
+        "test": "door clears approach and reveals interior",
+        "id": "portal",
+        "art": "art/refined.png",
+        "artHash": "d0b6e0d8b8965c08084798311a90f52ae896769dae432600f7f88fc3fd4063c7",
+        "dimensions": "art/spec.md",
+        "source": "src/house.js",
+        "modelHash": "0bcb1b95c89438abb8e21e659fcd076f75313789ce061ad8e89a971a706e074b"
+      },
+      "nodes": [
+        "portal/38"
+      ],
+      "counts": {
+        "street": {
+          "pixels": 503,
+          "rectangle": [
+            394,
+            222,
+            538,
+            248
+          ]
+        },
+        "porch": {
+          "pixels": 1117,
+          "rectangle": [
+            491,
+            178,
+            536,
+            239
+          ]
+        }
+      },
+      "visible": 2,
+      "finding": "observed"
+    },
+    {
+      "id": "leaf",
+      "zone": "house",
+      "assembly": "portal",
+      "material": "oak",
+      "views": [
+        "street",
+        "east"
+      ],
+      "polygon": [
+        372,
+        92,
+        423,
+        92,
+        423,
+        214,
+        372,
+        214
+      ],
+      "feature": "Timber leaf within inset entrance",
+      "match": "",
+      "tint": null,
+      "minimum": 24,
+      "artworkROI": {
+        "points": [
+          843,
+          208,
+          958,
+          208,
+          958,
+          485,
+          843,
+          485
+        ],
+        "pixels": 31855,
+        "paletteIndex": 6
+      },
+      "contract": {
+        "zone": "house",
+        "parent": "shell",
+        "measure": "1.4 m rough opening",
+        "construction": "paired lit returns and pivoting wood leaf",
+        "material": "oak",
+        "representation": "mesh + hinge",
+        "test": "door clears approach and reveals interior",
+        "id": "portal",
+        "art": "art/refined.png",
+        "artHash": "d0b6e0d8b8965c08084798311a90f52ae896769dae432600f7f88fc3fd4063c7",
+        "dimensions": "art/spec.md",
+        "source": "src/house.js",
+        "modelHash": "0bcb1b95c89438abb8e21e659fcd076f75313789ce061ad8e89a971a706e074b"
+      },
+      "nodes": [
+        "portal/36",
+        "portal/44"
+      ],
+      "counts": {
+        "street": {
+          "pixels": 15932,
+          "rectangle": [
+            414,
+            194,
+            519,
+            374
+          ]
+        },
+        "east": {
+          "pixels": 7077,
+          "rectangle": [
+            315,
+            208,
+            370,
+            358
+          ]
+        }
+      },
+      "visible": 2,
+      "finding": "observed"
+    },
+    {
+      "id": "front-lite",
+      "zone": "house",
+      "assembly": "windows",
+      "material": "glass",
+      "views": [
+        "street",
+        "east"
+      ],
+      "polygon": [
+        510,
+        91,
+        612,
+        91,
+        612,
+        185,
+        510,
+        185
+      ],
+      "feature": "Glazing on secondary front bay and main lounge opening",
+      "match": "",
+      "tint": null,
+      "minimum": 24,
+      "artworkROI": {
+        "points": [
+          1155,
+          206,
+          1386,
+          206,
+          1386,
+          419,
+          1155,
+          419
+        ],
+        "pixels": 49203,
+        "paletteIndex": 7
+      },
+      "contract": {
+        "zone": "house",
+        "parent": "shell",
+        "measure": "2.91 m lounge opening",
+        "construction": "deep reveal, slim dark metal rails and inset panes",
+        "material": "glass",
+        "representation": "mesh + optical",
+        "test": "layered planting reflected against visible living space",
+        "id": "windows",
+        "art": "art/refined.png",
+        "artHash": "d0b6e0d8b8965c08084798311a90f52ae896769dae432600f7f88fc3fd4063c7",
+        "dimensions": "art/spec.md",
+        "source": "src/house.js",
+        "modelHash": "0bcb1b95c89438abb8e21e659fcd076f75313789ce061ad8e89a971a706e074b"
+      },
+      "nodes": [
+        "windows/18"
+      ],
+      "counts": {
+        "street": {
+          "pixels": 45663,
+          "rectangle": [
+            200,
+            192,
+            751,
+            358
+          ]
+        },
+        "east": {
+          "pixels": 17673,
+          "rectangle": [
+            253,
+            197,
+            567,
+            344
+          ]
+        }
+      },
+      "visible": 2,
+      "finding": "observed"
+    },
+    {
+      "id": "gasket",
+      "zone": "house",
+      "assembly": "windows",
+      "material": "EPDM",
+      "views": [
+        "street",
+        "east",
+        "porch"
+      ],
+      "polygon": [
+        508,
+        86,
+        617,
+        86,
+        617,
+        190,
+        613,
+        190,
+        613,
+        90,
+        508,
+        90
+      ],
+      "feature": "Dark compressed edge at glazed reveals",
+      "match": "",
+      "tint": null,
+      "minimum": 6,
+      "artworkROI": {
+        "points": [
+          1151,
+          195,
+          1398,
+          195,
+          1398,
+          430,
+          1389,
+          430,
+          1389,
+          204,
+          1151,
+          204
+        ],
+        "pixels": 4257,
+        "paletteIndex": 8
+      },
+      "contract": {
+        "zone": "house",
+        "parent": "shell",
+        "measure": "2.91 m lounge opening",
+        "construction": "deep reveal, slim dark metal rails and inset panes",
+        "material": "glass",
+        "representation": "mesh + optical",
+        "test": "layered planting reflected against visible living space",
+        "id": "windows",
+        "art": "art/refined.png",
+        "artHash": "d0b6e0d8b8965c08084798311a90f52ae896769dae432600f7f88fc3fd4063c7",
+        "dimensions": "art/spec.md",
+        "source": "src/house.js",
+        "modelHash": "0bcb1b95c89438abb8e21e659fcd076f75313789ce061ad8e89a971a706e074b"
+      },
+      "nodes": [
+        "windows/19"
+      ],
+      "counts": {
+        "street": {
+          "pixels": 474,
+          "rectangle": [
+            199,
+            192,
+            752,
+            334
+          ]
+        },
+        "east": {
+          "pixels": 155,
+          "rectangle": [
+            253,
+            211,
+            459,
+            330
+          ]
+        },
+        "porch": {
+          "pixels": 701,
+          "rectangle": [
+            718,
+            68,
+            722,
+            403
+          ]
+        }
+      },
+      "visible": 3,
+      "finding": "observed"
+    },
+    {
+      "id": "vertical-fins",
+      "zone": "house",
+      "assembly": "fins",
+      "material": "cedar",
+      "views": [
+        "street",
+        "east"
+      ],
+      "polygon": [
+        467,
+        60,
+        503,
+        60,
+        503,
+        220,
+        467,
+        220
+      ],
+      "feature": "Upright slats at bedroom reveal",
+      "match": "",
+      "tint": null,
+      "minimum": 24,
+      "artworkROI": {
+        "points": [
+          1058,
+          136,
+          1140,
+          136,
+          1140,
+          498,
+          1058,
+          498
+        ],
+        "pixels": 29684,
+        "paletteIndex": 9
+      },
+      "contract": {
+        "zone": "house",
+        "parent": "shell",
+        "measure": "2.2 m bedroom opening",
+        "construction": "continuous vertical spacing across sill and head",
+        "material": "cedar",
+        "representation": "mesh + relief + roughness",
+        "test": "fin edges cast occlusion",
+        "id": "fins",
+        "art": "art/refined.png",
+        "artHash": "d0b6e0d8b8965c08084798311a90f52ae896769dae432600f7f88fc3fd4063c7",
+        "dimensions": "art/spec.md",
+        "source": "src/house.js",
+        "modelHash": "0bcb1b95c89438abb8e21e659fcd076f75313789ce061ad8e89a971a706e074b"
+      },
+      "nodes": [
+        "fins/26",
+        "fins/27",
+        "fins/28"
+      ],
+      "counts": {
+        "street": {
+          "pixels": 21765,
+          "rectangle": [
+            549,
+            163,
+            812,
+            370
+          ]
+        },
+        "east": {
+          "pixels": 19509,
+          "rectangle": [
+            418,
+            160,
+            635,
+            407
+          ]
+        }
+      },
+      "visible": 2,
+      "finding": "observed"
+    },
+    {
+      "id": "terrace",
+      "zone": "house",
+      "assembly": "deck",
+      "material": "cedar",
+      "views": [
+        "street",
+        "porch"
+      ],
+      "polygon": [
+        112,
+        226,
+        469,
+        226,
+        466,
+        235,
+        111,
+        235
+      ],
+      "feature": "Timber planking continues from both bays",
+      "match": "",
+      "tint": null,
+      "minimum": 24,
+      "artworkROI": {
+        "points": [
+          254,
+          512,
+          1063,
+          512,
+          1056,
+          532,
+          251,
+          532
+        ],
+        "pixels": 16142,
+        "paletteIndex": 10
+      },
+      "contract": {
+        "zone": "house",
+        "parent": "shell",
+        "measure": "1.93 m depth",
+        "construction": "deck boards, stone treads, cane conversation pair",
+        "material": "cedar",
+        "representation": "mesh + relief + roughness",
+        "test": "stairs meet path on centre",
+        "id": "deck",
+        "art": "art/refined.png",
+        "artHash": "d0b6e0d8b8965c08084798311a90f52ae896769dae432600f7f88fc3fd4063c7",
+        "dimensions": "art/spec.md",
+        "source": "src/house.js",
+        "modelHash": "0bcb1b95c89438abb8e21e659fcd076f75313789ce061ad8e89a971a706e074b"
+      },
+      "nodes": [
+        "deck/54",
+        "deck/55"
+      ],
+      "counts": {
+        "street": {
+          "pixels": 16107,
+          "rectangle": [
+            63,
+            363,
+            914,
+            401
+          ]
+        },
+        "porch": {
+          "pixels": 40322,
+          "rectangle": [
+            343,
+            327,
+            712,
+            539
+          ]
+        }
+      },
+      "visible": 2,
+      "finding": "observed"
+    },
+    {
+      "id": "steps",
+      "zone": "house",
+      "assembly": "deck",
+      "material": "travertine",
+      "views": [
+        "street",
+        "east"
+      ],
+      "polygon": [
+        340,
+        246,
+        489,
+        246,
+        500,
+        262,
+        318,
+        262
+      ],
+      "feature": "Two layered stone treads",
+      "match": "",
+      "tint": null,
+      "minimum": 24,
+      "artworkROI": {
+        "points": [
+          770,
+          557,
+          1108,
+          557,
+          1133,
+          594,
+          720,
+          594
+        ],
+        "pixels": 13856,
+        "paletteIndex": 11
+      },
+      "contract": {
+        "zone": "house",
+        "parent": "shell",
+        "measure": "1.93 m depth",
+        "construction": "deck boards, stone treads, cane conversation pair",
+        "material": "cedar",
+        "representation": "mesh + relief + roughness",
+        "test": "stairs meet path on centre",
+        "id": "deck",
+        "art": "art/refined.png",
+        "artHash": "d0b6e0d8b8965c08084798311a90f52ae896769dae432600f7f88fc3fd4063c7",
+        "dimensions": "art/spec.md",
+        "source": "src/house.js",
+        "modelHash": "0bcb1b95c89438abb8e21e659fcd076f75313789ce061ad8e89a971a706e074b"
+      },
+      "nodes": [
+        "deck/56"
+      ],
+      "counts": {
+        "street": {
+          "pixels": 8496,
+          "rectangle": [
+            262,
+            321,
+            572,
+            434
+          ]
+        },
+        "east": {
+          "pixels": 2935,
+          "rectangle": [
+            186,
+            309,
+            316,
+            421
+          ]
+        }
+      },
+      "visible": 2,
+      "finding": "observed"
+    },
+    {
+      "id": "base-wall",
+      "zone": "house",
+      "assembly": "shell",
+      "material": "plaster",
+      "views": [
+        "street",
+        "east"
+      ],
+      "polygon": [
+        94,
+        72,
+        107,
+        72,
+        107,
+        203,
+        94,
+        203
+      ],
+      "feature": "Solid perimeter returns beside main window",
+      "match": "",
+      "tint": null,
+      "minimum": 24,
+      "artworkROI": {
+        "points": [
+          213,
+          163,
+          242,
+          163,
+          242,
+          460,
+          213,
+          460
+        ],
+        "pixels": 8613,
+        "paletteIndex": 12
+      },
+      "contract": {
+        "zone": "house",
+        "parent": "site",
+        "measure": "9 × 5.6 × 2.78 m",
+        "construction": "160 mm perimeter, 120 mm partitions and cut openings",
+        "material": "plaster",
+        "representation": "mesh + relief + roughness",
+        "test": "clear route from entry to both sleeping and wash areas",
+        "id": "shell",
+        "art": "art/refined.png",
+        "artHash": "d0b6e0d8b8965c08084798311a90f52ae896769dae432600f7f88fc3fd4063c7",
+        "dimensions": "art/spec.md",
+        "source": "src/house.js",
+        "modelHash": "0bcb1b95c89438abb8e21e659fcd076f75313789ce061ad8e89a971a706e074b"
+      },
+      "nodes": [
+        "shell/2"
+      ],
+      "counts": {
+        "street": {
+          "pixels": 8061,
+          "rectangle": [
+            166,
+            169,
+            386,
+            363
+          ]
+        },
+        "east": {
+          "pixels": 8800,
+          "rectangle": [
+            237,
+            166,
+            785,
+            405
+          ]
+        }
+      },
+      "visible": 2,
+      "finding": "observed"
+    },
+    {
+      "id": "sofa",
+      "zone": "rooms",
+      "assembly": "living",
+      "material": "boucle",
+      "views": [
+        "living"
+      ],
+      "polygon": [
+        22,
+        392,
+        39,
+        390,
+        39,
+        406,
+        168,
+        406,
+        168,
+        391,
+        201,
+        391,
+        201,
+        431,
+        23,
+        431
+      ],
+      "feature": "Tactile ivory seat with raised arms",
+      "match": "",
+      "tint": null,
+      "minimum": 24,
+      "artworkROI": {
+        "points": [
+          50,
+          888,
+          88,
+          884,
+          88,
+          920,
+          381,
+          920,
+          381,
+          886,
+          455,
+          886,
+          455,
+          976,
+          52,
+          976
+        ],
+        "pixels": 26338,
+        "paletteIndex": 13
+      },
+      "contract": {
+        "zone": "rooms",
+        "parent": "floor",
+        "measure": "2.16 m seating",
+        "construction": "lounging and dining groups offset west of entry",
+        "material": "boucle",
+        "representation": "mesh + relief + roughness",
+        "test": "clear east bypass and fabric relief",
+        "id": "living",
+        "art": "art/rooms/refined.png",
+        "artHash": "054a669aa2d62ad84409cbe123d496c6d77dabad185fb5312a6180e485e0145d",
+        "dimensions": "art/rooms/spec.md",
+        "source": "src/rooms.js",
+        "modelHash": "8e720b7f8c3fb299fedfc6cbb8144a2326f0c5d15ff80feeec2ab4fc078c9c3e"
+      },
+      "nodes": [
+        "living/27"
+      ],
+      "counts": {
+        "living": {
+          "pixels": 20109,
+          "rectangle": [
+            67,
+            280,
+            361,
+            417
+          ]
+        }
+      },
+      "visible": 1,
+      "finding": "observed"
+    },
+    {
+      "id": "table",
+      "zone": "rooms",
+      "assembly": "living",
+      "material": "travertine",
+      "views": [
+        "living"
+      ],
+      "polygon": [
+        127,
+        184,
+        148,
+        177,
+        197,
+        181,
+        206,
+        195,
+        185,
+        204,
+        151,
+        205,
+        127,
+        198
+      ],
+      "feature": "Pale round stone coffee table",
+      "match": "",
+      "tint": null,
+      "minimum": 24,
+      "artworkROI": {
+        "points": [
+          288,
+          417,
+          335,
+          401,
+          446,
+          410,
+          467,
+          442,
+          419,
+          462,
+          342,
+          464,
+          288,
+          449
+        ],
+        "pixels": 8832,
+        "paletteIndex": 14
+      },
+      "contract": {
+        "zone": "rooms",
+        "parent": "floor",
+        "measure": "2.16 m seating",
+        "construction": "lounging and dining groups offset west of entry",
+        "material": "boucle",
+        "representation": "mesh + relief + roughness",
+        "test": "clear east bypass and fabric relief",
+        "id": "living",
+        "art": "art/rooms/refined.png",
+        "artHash": "054a669aa2d62ad84409cbe123d496c6d77dabad185fb5312a6180e485e0145d",
+        "dimensions": "art/rooms/spec.md",
+        "source": "src/rooms.js",
+        "modelHash": "8e720b7f8c3fb299fedfc6cbb8144a2326f0c5d15ff80feeec2ab4fc078c9c3e"
+      },
+      "nodes": [
+        "living/18"
+      ],
+      "counts": {
+        "living": {
+          "pixels": 12239,
+          "rectangle": [
+            195,
+            284,
+            586,
+            443
+          ]
+        }
+      },
+      "visible": 1,
+      "finding": "observed"
+    },
+    {
+      "id": "floorboards",
+      "zone": "rooms",
+      "assembly": "floor",
+      "material": "oak",
+      "views": [
+        "living",
+        "kitchen",
+        "bedroom"
+      ],
+      "polygon": [
+        178,
+        164,
+        218,
+        159,
+        219,
+        181,
+        207,
+        181,
+        196,
+        171
+      ],
+      "feature": "Pale directional boards visible past rug",
+      "match": "",
+      "tint": null,
+      "minimum": 24,
+      "artworkROI": {
+        "points": [
+          403,
+          372,
+          494,
+          360,
+          496,
+          410,
+          469,
+          410,
+          444,
+          387
+        ],
+        "pixels": 2503,
+        "paletteIndex": 15
+      },
+      "contract": {
+        "zone": "house",
+        "parent": "shell",
+        "measure": "50.4 m² gross slab",
+        "construction": "continuous datum at top stair",
+        "material": "oak",
+        "representation": "mesh + relief + roughness",
+        "test": "directional grain and perimeter trim",
+        "id": "floor",
+        "art": "art/refined.png",
+        "artHash": "d0b6e0d8b8965c08084798311a90f52ae896769dae432600f7f88fc3fd4063c7",
+        "dimensions": "art/spec.md",
+        "source": "src/house.js",
+        "modelHash": "0bcb1b95c89438abb8e21e659fcd076f75313789ce061ad8e89a971a706e074b"
+      },
+      "nodes": [
+        "floor/10",
+        "floor/11",
+        "floor/12",
+        "floor/13"
+      ],
+      "counts": {
+        "living": {
+          "pixels": 81166,
+          "rectangle": [
+            0,
+            320,
+            893,
+            539
+          ]
+        },
+        "kitchen": {
+          "pixels": 29984,
+          "rectangle": [
+            0,
+            464,
+            959,
+            539
+          ]
+        },
+        "bedroom": {
+          "pixels": 14885,
+          "rectangle": [
+            28,
+            375,
+            797,
+            539
+          ]
+        }
+      },
+      "visible": 3,
+      "finding": "observed"
+    },
+    {
+      "id": "timber-fronts",
+      "zone": "rooms",
+      "assembly": "kitchen",
+      "material": "oak",
+      "views": [
+        "kitchen",
+        "living"
+      ],
+      "polygon": [
+        53,
+        248,
+        215,
+        248,
+        215,
+        279,
+        53,
+        279
+      ],
+      "feature": "Upper cabinet doors with vertical grain",
+      "match": "",
+      "tint": null,
+      "minimum": 24,
+      "artworkROI": {
+        "points": [
+          120,
+          562,
+          487,
+          562,
+          487,
+          632,
+          120,
+          632
+        ],
+        "pixels": 25690,
+        "paletteIndex": 16
+      },
+      "contract": {
+        "zone": "rooms",
+        "parent": "shell",
+        "measure": "5.18 m run",
+        "construction": "fitted joinery, working top and backsplash",
+        "material": "tile",
+        "representation": "mesh + relief + roughness",
+        "test": "inspect counter and task strip",
+        "id": "kitchen",
+        "art": "art/rooms/refined.png",
+        "artHash": "054a669aa2d62ad84409cbe123d496c6d77dabad185fb5312a6180e485e0145d",
+        "dimensions": "art/rooms/spec.md",
+        "source": "src/rooms.js",
+        "modelHash": "8e720b7f8c3fb299fedfc6cbb8144a2326f0c5d15ff80feeec2ab4fc078c9c3e"
+      },
+      "nodes": [
+        "kitchen/2",
+        "kitchen/3",
+        "kitchen/4",
+        "kitchen/5"
+      ],
+      "counts": {
+        "kitchen": {
+          "pixels": 162027,
+          "rectangle": [
+            83,
+            106,
+            935,
+            496
+          ]
+        },
+        "living": {
+          "pixels": 56828,
+          "rectangle": [
+            456,
+            103,
+            925,
+            403
+          ]
+        }
+      },
+      "visible": 2,
+      "finding": "observed"
+    },
+    {
+      "id": "splash",
+      "zone": "rooms",
+      "assembly": "kitchen",
+      "material": "tile",
+      "views": [
+        "kitchen",
+        "living"
+      ],
+      "polygon": [
+        56,
+        282,
+        214,
+        282,
+        214,
+        307,
+        56,
+        307
+      ],
+      "feature": "Green tile field between oak units",
+      "match": "",
+      "tint": null,
+      "minimum": 24,
+      "artworkROI": {
+        "points": [
+          127,
+          639,
+          485,
+          639,
+          485,
+          696,
+          127,
+          696
+        ],
+        "pixels": 20406,
+        "paletteIndex": 17
+      },
+      "contract": {
+        "zone": "rooms",
+        "parent": "shell",
+        "measure": "5.18 m run",
+        "construction": "fitted joinery, working top and backsplash",
+        "material": "tile",
+        "representation": "mesh + relief + roughness",
+        "test": "inspect counter and task strip",
+        "id": "kitchen",
+        "art": "art/rooms/refined.png",
+        "artHash": "054a669aa2d62ad84409cbe123d496c6d77dabad185fb5312a6180e485e0145d",
+        "dimensions": "art/rooms/spec.md",
+        "source": "src/rooms.js",
+        "modelHash": "8e720b7f8c3fb299fedfc6cbb8144a2326f0c5d15ff80feeec2ab4fc078c9c3e"
+      },
+      "nodes": [
+        "kitchen/13",
+        "kitchen/15"
+      ],
+      "counts": {
+        "kitchen": {
+          "pixels": 40172,
+          "rectangle": [
+            257,
+            259,
+            874,
+            334
+          ]
+        },
+        "living": {
+          "pixels": 17073,
+          "rectangle": [
+            526,
+            227,
+            913,
+            287
+          ]
+        }
+      },
+      "visible": 2,
+      "finding": "observed"
+    },
+    {
+      "id": "refrigerator",
+      "zone": "rooms",
+      "assembly": "kitchen",
+      "material": "Satin steel",
+      "views": [
+        "kitchen",
+        "living"
+      ],
+      "polygon": [
+        15,
+        264,
+        51,
+        264,
+        51,
+        345,
+        15,
+        345
+      ],
+      "feature": "Metal appliance within timber carcass",
+      "match": "",
+      "tint": null,
+      "minimum": 24,
+      "artworkROI": {
+        "points": [
+          34,
+          598,
+          116,
+          598,
+          116,
+          782,
+          34,
+          782
+        ],
+        "pixels": 15088,
+        "paletteIndex": 18
+      },
+      "contract": {
+        "zone": "rooms",
+        "parent": "shell",
+        "measure": "5.18 m run",
+        "construction": "fitted joinery, working top and backsplash",
+        "material": "tile",
+        "representation": "mesh + relief + roughness",
+        "test": "inspect counter and task strip",
+        "id": "kitchen",
+        "art": "art/rooms/refined.png",
+        "artHash": "054a669aa2d62ad84409cbe123d496c6d77dabad185fb5312a6180e485e0145d",
+        "dimensions": "art/rooms/spec.md",
+        "source": "src/rooms.js",
+        "modelHash": "8e720b7f8c3fb299fedfc6cbb8144a2326f0c5d15ff80feeec2ab4fc078c9c3e"
+      },
+      "nodes": [
+        "kitchen/6"
+      ],
+      "counts": {
+        "kitchen": {
+          "pixels": 37334,
+          "rectangle": [
+            80,
+            178,
+            817,
+            492
+          ]
+        },
+        "living": {
+          "pixels": 7842,
+          "rectangle": [
+            455,
+            191,
+            855,
+            395
+          ]
+        }
+      },
+      "visible": 2,
+      "finding": "observed"
+    },
+    {
+      "id": "headboard",
+      "zone": "rooms",
+      "assembly": "bedroom",
+      "material": "oak",
+      "views": [
+        "bedroom"
+      ],
+      "polygon": [
+        276,
+        59,
+        374,
+        59,
+        374,
+        86,
+        276,
+        86
+      ],
+      "feature": "Reeded oak backing behind pillows",
+      "match": "",
+      "tint": null,
+      "minimum": 24,
+      "artworkROI": {
+        "points": [
+          625,
+          134,
+          847,
+          134,
+          847,
+          195,
+          625,
+          195
+        ],
+        "pixels": 13542,
+        "paletteIndex": 19
+      },
+      "contract": {
+        "zone": "rooms",
+        "parent": "floor",
+        "measure": "2.14 × 1.62 m",
+        "construction": "folded quilt, pillows at east wall and paired bedside units",
+        "material": "linen",
+        "representation": "sculpted mesh + relief",
+        "test": "no suspended bed, foot clearance",
+        "id": "bedroom",
+        "art": "art/rooms/refined.png",
+        "artHash": "054a669aa2d62ad84409cbe123d496c6d77dabad185fb5312a6180e485e0145d",
+        "dimensions": "art/rooms/spec.md",
+        "source": "src/rooms.js",
+        "modelHash": "8e720b7f8c3fb299fedfc6cbb8144a2326f0c5d15ff80feeec2ab4fc078c9c3e"
+      },
+      "nodes": [
+        "bedroom/34",
+        "bedroom/41"
+      ],
+      "counts": {
+        "bedroom": {
+          "pixels": 17828,
+          "rectangle": [
+            218,
+            199,
+            687,
+            539
+          ]
+        }
+      },
+      "visible": 1,
+      "finding": "observed"
+    },
+    {
+      "id": "coverlet",
+      "zone": "rooms",
+      "assembly": "bedroom",
+      "material": "linen",
+      "views": [
+        "bedroom"
+      ],
+      "polygon": [
+        261,
+        136,
+        395,
+        136,
+        411,
+        164,
+        243,
+        164
+      ],
+      "feature": "Terracotta quilt folds across foot of mattress",
+      "match": "",
+      "tint": 12609600,
+      "minimum": 24,
+      "artworkROI": {
+        "points": [
+          591,
+          308,
+          895,
+          308,
+          931,
+          372,
+          551,
+          372
+        ],
+        "pixels": 21852,
+        "paletteIndex": 20
+      },
+      "contract": {
+        "zone": "rooms",
+        "parent": "floor",
+        "measure": "2.14 × 1.62 m",
+        "construction": "folded quilt, pillows at east wall and paired bedside units",
+        "material": "linen",
+        "representation": "sculpted mesh + relief",
+        "test": "no suspended bed, foot clearance",
+        "id": "bedroom",
+        "art": "art/rooms/refined.png",
+        "artHash": "054a669aa2d62ad84409cbe123d496c6d77dabad185fb5312a6180e485e0145d",
+        "dimensions": "art/rooms/spec.md",
+        "source": "src/rooms.js",
+        "modelHash": "8e720b7f8c3fb299fedfc6cbb8144a2326f0c5d15ff80feeec2ab4fc078c9c3e"
+      },
+      "nodes": [
+        "bedroom/44",
+        "bedroom/45"
+      ],
+      "counts": {
+        "bedroom": {
+          "pixels": 80750,
+          "rectangle": [
+            129,
+            321,
+            683,
+            539
+          ]
+        }
+      },
+      "visible": 1,
+      "finding": "observed"
+    },
+    {
+      "id": "bed-linen",
+      "zone": "rooms",
+      "assembly": "bedroom",
+      "material": "linen",
+      "views": [
+        "bedroom"
+      ],
+      "polygon": [
+        241,
+        172,
+        417,
+        172,
+        418,
+        200,
+        238,
+        200
+      ],
+      "feature": "Ivory underlayer visible below coverlet",
+      "match": "",
+      "tint": 16777215,
+      "minimum": 24,
+      "artworkROI": {
+        "points": [
+          546,
+          390,
+          945,
+          390,
+          947,
+          453,
+          539,
+          453
+        ],
+        "pixels": 25419,
+        "paletteIndex": 21
+      },
+      "contract": {
+        "zone": "rooms",
+        "parent": "floor",
+        "measure": "2.14 × 1.62 m",
+        "construction": "folded quilt, pillows at east wall and paired bedside units",
+        "material": "linen",
+        "representation": "sculpted mesh + relief",
+        "test": "no suspended bed, foot clearance",
+        "id": "bedroom",
+        "art": "art/rooms/refined.png",
+        "artHash": "054a669aa2d62ad84409cbe123d496c6d77dabad185fb5312a6180e485e0145d",
+        "dimensions": "art/rooms/spec.md",
+        "source": "src/rooms.js",
+        "modelHash": "8e720b7f8c3fb299fedfc6cbb8144a2326f0c5d15ff80feeec2ab4fc078c9c3e"
+      },
+      "nodes": [
+        "bedroom/42",
+        "bedroom/43"
+      ],
+      "counts": {
+        "bedroom": {
+          "pixels": 24406,
+          "rectangle": [
+            165,
+            231,
+            593,
+            539
+          ]
+        }
+      },
+      "visible": 1,
+      "finding": "observed"
+    },
+    {
+      "id": "vanity-mirror",
+      "zone": "rooms",
+      "assembly": "bath",
+      "material": "Vanity mirror",
+      "views": [
+        "bath"
+      ],
+      "polygon": [
+        498,
+        55,
+        511,
+        30,
+        533,
+        20,
+        559,
+        22,
+        579,
+        41,
+        586,
+        66,
+        575,
+        93,
+        552,
+        108,
+        522,
+        104,
+        503,
+        87
+      ],
+      "feature": "Round mirror above basin",
+      "match": "",
+      "tint": null,
+      "minimum": 24,
+      "artworkROI": {
+        "points": [
+          1128,
+          125,
+          1158,
+          68,
+          1208,
+          45,
+          1266,
+          50,
+          1312,
+          93,
+          1328,
+          150,
+          1303,
+          211,
+          1251,
+          245,
+          1183,
+          236,
+          1140,
+          197
+        ],
+        "pixels": 30262,
+        "paletteIndex": 22
+      },
+      "contract": {
+        "zone": "rooms",
+        "parent": "shell",
+        "measure": "1.21 m vanity",
+        "construction": "grouted wet bay, screen, vanity and taps",
+        "material": "tile",
+        "representation": "mesh + relief + roughness",
+        "test": "verify sightline past screen and metal fittings",
+        "id": "bath",
+        "art": "art/rooms/refined.png",
+        "artHash": "054a669aa2d62ad84409cbe123d496c6d77dabad185fb5312a6180e485e0145d",
+        "dimensions": "art/rooms/spec.md",
+        "source": "src/rooms.js",
+        "modelHash": "8e720b7f8c3fb299fedfc6cbb8144a2326f0c5d15ff80feeec2ab4fc078c9c3e"
+      },
+      "nodes": [
+        "bath/55"
+      ],
+      "counts": {
+        "bath": {
+          "pixels": 24609,
+          "rectangle": [
+            282,
+            118,
+            460,
+            292
+          ]
+        }
+      },
+      "visible": 1,
+      "finding": "observed"
+    },
+    {
+      "id": "shower",
+      "zone": "rooms",
+      "assembly": "bath",
+      "material": "glass",
+      "views": [
+        "bath"
+      ],
+      "polygon": [
+        600,
+        5,
+        618,
+        5,
+        618,
+        212,
+        600,
+        212
+      ],
+      "feature": "Thin forward glazing separating shower",
+      "match": "",
+      "tint": null,
+      "minimum": 24,
+      "artworkROI": {
+        "points": [
+          1359,
+          11,
+          1400,
+          11,
+          1400,
+          480,
+          1359,
+          480
+        ],
+        "pixels": 17267,
+        "paletteIndex": 23
+      },
+      "contract": {
+        "zone": "rooms",
+        "parent": "shell",
+        "measure": "1.21 m vanity",
+        "construction": "grouted wet bay, screen, vanity and taps",
+        "material": "tile",
+        "representation": "mesh + relief + roughness",
+        "test": "verify sightline past screen and metal fittings",
+        "id": "bath",
+        "art": "art/rooms/refined.png",
+        "artHash": "054a669aa2d62ad84409cbe123d496c6d77dabad185fb5312a6180e485e0145d",
+        "dimensions": "art/rooms/spec.md",
+        "source": "src/rooms.js",
+        "modelHash": "8e720b7f8c3fb299fedfc6cbb8144a2326f0c5d15ff80feeec2ab4fc078c9c3e"
+      },
+      "nodes": [
+        "bath/64"
+      ],
+      "counts": {
+        "bath": {
+          "pixels": 94967,
+          "rectangle": [
+            597,
+            18,
+            845,
+            539
+          ]
+        }
+      },
+      "visible": 1,
+      "finding": "observed"
+    },
+    {
+      "id": "vanity",
+      "zone": "rooms",
+      "assembly": "bath",
+      "material": "oak",
+      "views": [
+        "bath"
+      ],
+      "polygon": [
+        482,
+        162,
+        608,
+        162,
+        608,
+        199,
+        482,
+        199
+      ],
+      "feature": "Reeded vanity front below stone deck",
+      "match": "",
+      "tint": null,
+      "minimum": 24,
+      "artworkROI": {
+        "points": [
+          1092,
+          367,
+          1377,
+          367,
+          1377,
+          451,
+          1092,
+          451
+        ],
+        "pixels": 23940,
+        "paletteIndex": 24
+      },
+      "contract": {
+        "zone": "rooms",
+        "parent": "shell",
+        "measure": "1.21 m vanity",
+        "construction": "grouted wet bay, screen, vanity and taps",
+        "material": "tile",
+        "representation": "mesh + relief + roughness",
+        "test": "verify sightline past screen and metal fittings",
+        "id": "bath",
+        "art": "art/rooms/refined.png",
+        "artHash": "054a669aa2d62ad84409cbe123d496c6d77dabad185fb5312a6180e485e0145d",
+        "dimensions": "art/rooms/spec.md",
+        "source": "src/rooms.js",
+        "modelHash": "8e720b7f8c3fb299fedfc6cbb8144a2326f0c5d15ff80feeec2ab4fc078c9c3e"
+      },
+      "nodes": [
+        "bath/47",
+        "bath/48",
+        "bath/49",
+        "bath/50"
+      ],
+      "counts": {
+        "bath": {
+          "pixels": 33122,
+          "rectangle": [
+            184,
+            380,
+            508,
+            539
+          ]
+        }
+      },
+      "visible": 1,
+      "finding": "observed"
+    },
+    {
+      "id": "basin",
+      "zone": "rooms",
+      "assembly": "bath",
+      "material": "travertine",
+      "views": [
+        "bath"
+      ],
+      "polygon": [
+        480,
+        146,
+        608,
+        146,
+        608,
+        157,
+        480,
+        157
+      ],
+      "feature": "Sink deck above timber front",
+      "match": "",
+      "tint": null,
+      "minimum": 24,
+      "artworkROI": {
+        "points": [
+          1087,
+          331,
+          1377,
+          331,
+          1377,
+          356,
+          1087,
+          356
+        ],
+        "pixels": 7250,
+        "paletteIndex": 25
+      },
+      "contract": {
+        "zone": "rooms",
+        "parent": "shell",
+        "measure": "1.21 m vanity",
+        "construction": "grouted wet bay, screen, vanity and taps",
+        "material": "tile",
+        "representation": "mesh + relief + roughness",
+        "test": "verify sightline past screen and metal fittings",
+        "id": "bath",
+        "art": "art/rooms/refined.png",
+        "artHash": "054a669aa2d62ad84409cbe123d496c6d77dabad185fb5312a6180e485e0145d",
+        "dimensions": "art/rooms/spec.md",
+        "source": "src/rooms.js",
+        "modelHash": "8e720b7f8c3fb299fedfc6cbb8144a2326f0c5d15ff80feeec2ab4fc078c9c3e"
+      },
+      "nodes": [
+        "bath/51"
+      ],
+      "counts": {
+        "bath": {
+          "pixels": 17010,
+          "rectangle": [
+            171,
+            332,
+            515,
+            428
+          ]
+        }
+      },
+      "visible": 1,
+      "finding": "observed"
+    },
+    {
+      "id": "path-stones",
+      "zone": "garden",
+      "assembly": "path",
+      "material": "travertine",
+      "views": [
+        "garden",
+        "street"
+      ],
+      "polygon": [
+        194,
+        209,
+        282,
+        209,
+        299,
+        235,
+        157,
+        235
+      ],
+      "feature": "Separated stone paving courses",
+      "match": "",
+      "tint": null,
+      "minimum": 24,
+      "artworkROI": {
+        "points": [
+          440,
+          473,
+          639,
+          473,
+          677,
+          532,
+          356,
+          532
+        ],
+        "pixels": 15279,
+        "paletteIndex": 26
+      },
+      "contract": {
+        "zone": "garden",
+        "parent": "terrain",
+        "measure": "2.36 m stair interface",
+        "construction": "paving aligned to entry",
+        "material": "travertine",
+        "representation": "mesh + relief + roughness",
+        "test": "legible continuous approach",
+        "id": "path",
+        "art": "art/garden/refined.png",
+        "artHash": "58e9abff15eeec77f391a52adf7386050ce1dee27a93fa4be22fb330f87602e7",
+        "dimensions": "art/garden/spec.md",
+        "source": "src/garden.js",
+        "modelHash": "78d589ead2b9883bed6078de5a02125b4341012a3fae9bc18d53f097fd2ac317"
+      },
+      "nodes": [
+        "path/10"
+      ],
+      "counts": {
+        "garden": {
+          "pixels": 33603,
+          "rectangle": [
+            170,
+            362,
+            455,
+            539
+          ]
+        },
+        "street": {
+          "pixels": 22344,
+          "rectangle": [
+            279,
+            432,
+            538,
+            539
+          ]
+        }
+      },
+      "visible": 2,
+      "finding": "observed"
+    },
+    {
+      "id": "planter",
+      "zone": "garden",
+      "assembly": "path",
+      "material": "plaster",
+      "views": [
+        "garden",
+        "street"
+      ],
+      "polygon": [
+        336,
+        146,
+        394,
+        166,
+        394,
+        213,
+        348,
+        186
+      ],
+      "feature": "Cast curved planter wall",
+      "match": "",
+      "tint": null,
+      "minimum": 24,
+      "artworkROI": {
+        "points": [
+          761,
+          331,
+          893,
+          376,
+          893,
+          483,
+          788,
+          421
+        ],
+        "pixels": 10900,
+        "paletteIndex": 27
+      },
+      "contract": {
+        "zone": "garden",
+        "parent": "terrain",
+        "measure": "2.36 m stair interface",
+        "construction": "paving aligned to entry",
+        "material": "travertine",
+        "representation": "mesh + relief + roughness",
+        "test": "legible continuous approach",
+        "id": "path",
+        "art": "art/garden/refined.png",
+        "artHash": "58e9abff15eeec77f391a52adf7386050ce1dee27a93fa4be22fb330f87602e7",
+        "dimensions": "art/garden/spec.md",
+        "source": "src/garden.js",
+        "modelHash": "78d589ead2b9883bed6078de5a02125b4341012a3fae9bc18d53f097fd2ac317"
+      },
+      "nodes": [
+        "path/11"
+      ],
+      "counts": {
+        "garden": {
+          "pixels": 12018,
+          "rectangle": [
+            552,
+            327,
+            837,
+            476
+          ]
+        },
+        "street": {
+          "pixels": 6910,
+          "rectangle": [
+            0,
+            409,
+            959,
+            539
+          ]
+        }
+      },
+      "visible": 2,
+      "finding": "observed"
+    },
+    {
+      "id": "olive-crown",
+      "zone": "garden",
+      "assembly": "planting",
+      "material": "Sun reed • cuticles",
+      "views": [
+        "street",
+        "garden"
+      ],
+      "polygon": [
+        16,
+        10,
+        170,
+        10,
+        156,
+        43,
+        108,
+        66,
+        20,
+        72
+      ],
+      "feature": "Silvery green shoots on gnarled boughs",
+      "match": "Olea • shoots",
+      "tint": null,
+      "minimum": 24,
+      "artworkROI": {
+        "points": [
+          36,
+          23,
+          385,
+          23,
+          353,
+          97,
+          245,
+          150,
+          45,
+          163
+        ],
+        "pixels": 39541,
+        "paletteIndex": 28
+      },
+      "contract": {
+        "zone": "garden",
+        "parent": "terrain",
+        "measure": "human to canopy",
+        "construction": "boulders, branching and herbaceous clusters framing walk",
+        "material": "bark",
+        "representation": "mesh + instances + vertex colour",
+        "test": "clear centre, varied foliage silhouettes",
+        "id": "planting",
+        "art": "art/garden/refined.png",
+        "artHash": "58e9abff15eeec77f391a52adf7386050ce1dee27a93fa4be22fb330f87602e7",
+        "dimensions": "art/garden/spec.md",
+        "source": "src/garden.js",
+        "modelHash": "78d589ead2b9883bed6078de5a02125b4341012a3fae9bc18d53f097fd2ac317"
+      },
+      "nodes": [
+        "planting/13",
+        "planting/14",
+        "planting/15",
+        "planting/16",
+        "planting/17",
+        "planting/18"
+      ],
+      "counts": {
+        "street": {
+          "pixels": 46723,
+          "rectangle": [
+            0,
+            0,
+            959,
+            274
+          ]
+        },
+        "garden": {
+          "pixels": 64776,
+          "rectangle": [
+            560,
+            0,
+            959,
+            273
+          ]
+        }
+      },
+      "visible": 2,
+      "finding": "observed"
+    },
+    {
+      "id": "olive-limbs",
+      "zone": "garden",
+      "assembly": "planting",
+      "material": "bark",
+      "views": [
+        "street",
+        "garden"
+      ],
+      "polygon": [
+        76,
+        154,
+        92,
+        119,
+        82,
+        71,
+        111,
+        111,
+        138,
+        91,
+        102,
+        129,
+        93,
+        154
+      ],
+      "feature": "Forking trunks beside path",
+      "match": "Olea • forks",
+      "tint": null,
+      "minimum": 24,
+      "artworkROI": {
+        "points": [
+          172,
+          349,
+          208,
+          270,
+          186,
+          161,
+          251,
+          251,
+          313,
+          206,
+          231,
+          292,
+          211,
+          349
+        ],
+        "pixels": 6459,
+        "paletteIndex": 29
+      },
+      "contract": {
+        "zone": "garden",
+        "parent": "terrain",
+        "measure": "human to canopy",
+        "construction": "boulders, branching and herbaceous clusters framing walk",
+        "material": "bark",
+        "representation": "mesh + instances + vertex colour",
+        "test": "clear centre, varied foliage silhouettes",
+        "id": "planting",
+        "art": "art/garden/refined.png",
+        "artHash": "58e9abff15eeec77f391a52adf7386050ce1dee27a93fa4be22fb330f87602e7",
+        "dimensions": "art/garden/spec.md",
+        "source": "src/garden.js",
+        "modelHash": "78d589ead2b9883bed6078de5a02125b4341012a3fae9bc18d53f097fd2ac317"
+      },
+      "nodes": [
+        "planting/19"
+      ],
+      "counts": {
+        "street": {
+          "pixels": 18905,
+          "rectangle": [
+            0,
+            5,
+            959,
+            463
+          ]
+        },
+        "garden": {
+          "pixels": 43051,
+          "rectangle": [
+            592,
+            0,
+            959,
+            532
+          ]
+        }
+      },
+      "visible": 2,
+      "finding": "observed"
+    },
+    {
+      "id": "agave",
+      "zone": "garden",
+      "assembly": "planting",
+      "material": "Sun reed • cuticles",
+      "views": [
+        "street",
+        "garden"
+      ],
+      "polygon": [
+        320,
+        113,
+        339,
+        115,
+        343,
+        79,
+        361,
+        108,
+        380,
+        82,
+        373,
+        129,
+        335,
+        126
+      ],
+      "feature": "Blue folded blade rosettes",
+      "match": "Agave",
+      "tint": null,
+      "minimum": 24,
+      "artworkROI": {
+        "points": [
+          725,
+          256,
+          768,
+          261,
+          777,
+          179,
+          818,
+          245,
+          861,
+          186,
+          845,
+          292,
+          759,
+          285
+        ],
+        "pixels": 6778,
+        "paletteIndex": 30
+      },
+      "contract": {
+        "zone": "garden",
+        "parent": "terrain",
+        "measure": "human to canopy",
+        "construction": "boulders, branching and herbaceous clusters framing walk",
+        "material": "bark",
+        "representation": "mesh + instances + vertex colour",
+        "test": "clear centre, varied foliage silhouettes",
+        "id": "planting",
+        "art": "art/garden/refined.png",
+        "artHash": "58e9abff15eeec77f391a52adf7386050ce1dee27a93fa4be22fb330f87602e7",
+        "dimensions": "art/garden/spec.md",
+        "source": "src/garden.js",
+        "modelHash": "78d589ead2b9883bed6078de5a02125b4341012a3fae9bc18d53f097fd2ac317"
+      },
+      "nodes": [
+        "planting/20"
+      ],
+      "counts": {
+        "street": {
+          "pixels": 11309,
+          "rectangle": [
+            0,
+            290,
+            959,
+            470
+          ]
+        },
+        "garden": {
+          "pixels": 2231,
+          "rectangle": [
+            599,
+            307,
+            846,
+            378
+          ]
+        }
+      },
+      "visible": 2,
+      "finding": "observed"
+    },
+    {
+      "id": "grasses",
+      "zone": "garden",
+      "assembly": "planting",
+      "material": "Sun reed • cuticles",
+      "views": [
+        "street",
+        "garden"
+      ],
+      "polygon": [
+        50,
+        170,
+        112,
+        148,
+        160,
+        148,
+        137,
+        193,
+        96,
+        232
+      ],
+      "feature": "Graded drifts of flower spikes",
+      "match": "Stipa",
+      "tint": null,
+      "minimum": 24,
+      "artworkROI": {
+        "points": [
+          113,
+          385,
+          254,
+          335,
+          362,
+          335,
+          310,
+          437,
+          217,
+          526
+        ],
+        "pixels": 25337,
+        "paletteIndex": 31
+      },
+      "contract": {
+        "zone": "garden",
+        "parent": "terrain",
+        "measure": "human to canopy",
+        "construction": "boulders, branching and herbaceous clusters framing walk",
+        "material": "bark",
+        "representation": "mesh + instances + vertex colour",
+        "test": "clear centre, varied foliage silhouettes",
+        "id": "planting",
+        "art": "art/garden/refined.png",
+        "artHash": "58e9abff15eeec77f391a52adf7386050ce1dee27a93fa4be22fb330f87602e7",
+        "dimensions": "art/garden/spec.md",
+        "source": "src/garden.js",
+        "modelHash": "78d589ead2b9883bed6078de5a02125b4341012a3fae9bc18d53f097fd2ac317"
+      },
+      "nodes": [
+        "planting/22"
+      ],
+      "counts": {
+        "street": {
+          "pixels": 43430,
+          "rectangle": [
+            0,
+            304,
+            959,
+            539
+          ]
+        },
+        "garden": {
+          "pixels": 47734,
+          "rectangle": [
+            0,
+            295,
+            959,
+            539
+          ]
+        }
+      },
+      "visible": 2,
+      "finding": "observed"
+    },
+    {
+      "id": "surround",
+      "zone": "garden",
+      "assembly": "terrain",
+      "material": "cedar",
+      "views": [
+        "garden"
+      ],
+      "polygon": [
+        656,
+        16,
+        672,
+        16,
+        672,
+        142,
+        656,
+        142
+      ],
+      "feature": "Vertical boundary boards",
+      "match": "battens",
+      "tint": null,
+      "minimum": 24,
+      "artworkROI": {
+        "points": [
+          1486,
+          36,
+          1522,
+          36,
+          1522,
+          322,
+          1486,
+          322
+        ],
+        "pixels": 10296,
+        "paletteIndex": 32
+      },
+      "contract": {
+        "zone": "garden",
+        "parent": "site",
+        "measure": "18.2 × 19.2 m",
+        "construction": "gravel court bounded by privacy wall",
+        "material": "gravel",
+        "representation": "mesh + relief + roughness",
+        "test": "coherent edge at grade",
+        "id": "terrain",
+        "art": "art/garden/refined.png",
+        "artHash": "58e9abff15eeec77f391a52adf7386050ce1dee27a93fa4be22fb330f87602e7",
+        "dimensions": "art/garden/spec.md",
+        "source": "src/garden.js",
+        "modelHash": "78d589ead2b9883bed6078de5a02125b4341012a3fae9bc18d53f097fd2ac317"
+      },
+      "nodes": [
+        "terrain/2"
+      ],
+      "counts": {
+        "garden": {
+          "pixels": 62351,
+          "rectangle": [
+            0,
+            251,
+            959,
+            370
+          ]
+        }
+      },
+      "visible": 1,
+      "finding": "observed"
+    },
+    {
+      "id": "ridges",
+      "zone": "garden",
+      "assembly": "terrain",
+      "material": "meadow",
+      "views": [
+        "street",
+        "garden"
+      ],
+      "polygon": [
+        226,
+        31,
+        301,
+        8,
+        365,
+        25,
+        349,
+        38,
+        246,
+        37
+      ],
+      "feature": "Distant scrub silhouette above fence",
+      "match": "ridges",
+      "tint": null,
+      "minimum": 24,
+      "artworkROI": {
+        "points": [
+          512,
+          70,
+          682,
+          18,
+          827,
+          57,
+          791,
+          86,
+          557,
+          84
+        ],
+        "pixels": 13013,
+        "paletteIndex": 33
+      },
+      "contract": {
+        "zone": "garden",
+        "parent": "site",
+        "measure": "18.2 × 19.2 m",
+        "construction": "gravel court bounded by privacy wall",
+        "material": "gravel",
+        "representation": "mesh + relief + roughness",
+        "test": "coherent edge at grade",
+        "id": "terrain",
+        "art": "art/garden/refined.png",
+        "artHash": "58e9abff15eeec77f391a52adf7386050ce1dee27a93fa4be22fb330f87602e7",
+        "dimensions": "art/garden/spec.md",
+        "source": "src/garden.js",
+        "modelHash": "78d589ead2b9883bed6078de5a02125b4341012a3fae9bc18d53f097fd2ac317"
+      },
+      "nodes": [
+        "terrain/7"
+      ],
+      "counts": {
+        "street": {
+          "pixels": 13371,
+          "rectangle": [
+            0,
+            168,
+            959,
+            267
+          ]
+        },
+        "garden": {
+          "pixels": 59287,
+          "rectangle": [
+            0,
+            136,
+            959,
+            339
+          ]
+        }
+      },
+      "visible": 2,
+      "finding": "observed"
+    }
+  ],
+  "flags": []
+}

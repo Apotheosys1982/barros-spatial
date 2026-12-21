@@ -1,0 +1,16 @@
+ vec2 local=vec2(-1.),cell=vec2(0.);
+ if(m<.5&&N.y>.9){
+ local=vec2(p.x+2.,p.z-11.65)/1.05+.5;
+ if(abs(p.x)>4.2){local=vec2(abs(p.x)-4.9,mod(p.z+1.,8.)-3.)/1.32+.5;cell.x=1.;}
+ }
+ if(abs(m-7.)<.1&&abs(N.x)>.9){
+ local=vec2(mod(p.z+15.,6.)-2.,1.-p.y)/1.45+.5;cell.y=1.;
+ }
+ if(abs(m-1.)<.1&&abs(N.x)>.9){
+ local=vec2(mod(p.z+15.,6.)-4.5,4.-p.y)/2.1+.5;cell=vec2(1.);
+ }
+ if(abs(m-1.)<.1&&abs(N.z)>.9&&abs(p.z)>14.8){
+ local=vec2(p.x,2.67-p.y)/2.36+.5;cell=vec2(0.);
+ }
+ vec4 stamp=texture(art,(clamp(local,.01,.99)+cell)*.5);
+ if(all(equal(clamp(local,0.,1.),local)))base=mix(base,stamp.rgb,stamp.a);

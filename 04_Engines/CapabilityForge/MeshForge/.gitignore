@@ -1,0 +1,5 @@
+local/
+__pycache__/
+*.blend1
+trial/node_modules
+*.zip

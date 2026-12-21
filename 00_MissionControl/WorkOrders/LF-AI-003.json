@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "id": "LF-AI-003",
+  "revision": "1.0.0",
+  "issuing_authority": "BARROS Mission Control",
+  "assigned_engine": "LightForge",
+  "objective": "Salt Hall Arcade Ink rendering and material preview",
+  "authorized_scope": [
+    "LightForge only, no publication"
+  ],
+  "required_inputs": [
+    "04_Engines/LightForge/ink/authority/production.yaml",
+    "04_Engines/LightForge/ink/art.json"
+  ],
+  "source_authority": [
+    "04_Engines/LightForge/ink/authority/macro.txt"
+  ],
+  "dependencies": [
+    "Chrome",
+    "esbuild",
+    "Playwright Core"
+  ],
+  "implementation_stages": [
+    "Preserve",
+    "Recover authority",
+    "Author assets",
+    "Entry slice",
+    "Integrate",
+    "Verify"
+  ],
+  "resource_constraints": [
+    "8 GiB serial"
+  ],
+  "acceptance_criteria": [
+    "Offline playable build",
+    "Visual approval pending"
+  ],
+  "deliverables": [
+    "04_Engines/LightForge/ink/dist/Standard.html",
+    "04_Engines/LightForge/ink/dist/Ultra.html",
+    "04_Engines/LightForge/ink/hashes.txt",
+    "04_Engines/LightForge/ink/evidence/acceptance/walk.mp4",
+    "04_Engines/LightForge/ink/README.md"
+  ],
+  "verification_procedures": [
+    "Offline",
+    "Route",
+    "Lighting",
+    "Controls",
+    "Preservation"
+  ],
+  "release_authorization": null,
+  "scope_approval": "LF-AI-003 operator instruction",
+  "state": "verification_pending",
+  "history": [
+    {
+      "timestamp": "2026-12-16T14:17:40.012704+00:00",
+      "from": "draft",
+      "to": "authorized",
+      "reason": "LF-AI-003 consolidated evidence record",
+      "evidence": [
+        {
+          "path": "04_Engines/LightForge/ink/authority/macro.txt",
+          "sha256": "67b4300c93dbfea1ae96c9c8573c3359ed6aff8d0c482974ebb2c8f01c8fdd0e"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-16T14:17:40.012704+00:00",
+      "from": "authorized",
+      "to": "in_progress",
+      "reason": "LF-AI-003 consolidated evidence record",
+      "evidence": [
+        {
+          "path": "04_Engines/LightForge/ink/art.json",
+          "sha256": "2e4e6c10275af0e51c3985d2922fa7e7388075fd58fda2ee33a912ba69dc7b64"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-16T14:17:40.012704+00:00",
+      "from": "in_progress",
+      "to": "verification_pending",
+      "reason": "LF-AI-003 consolidated evidence record",
+      "evidence": [
+        {
+          "path": "09_Verification/receipts/LF-AI-003.json",
+          "sha256": "f3d15a0a8211d85b380907bd979aab072094a2992bb4c59ca3a92d52d0865ce5"
+        }
+      ]
+    }
+  ]
+}

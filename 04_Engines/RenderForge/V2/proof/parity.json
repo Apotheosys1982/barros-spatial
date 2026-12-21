@@ -1,0 +1,32 @@
+{
+  "Solace-V2": {
+    "expected": "bfe60ba73f8188ef46e8c5c5f24a5cb4970d59d7da0314159d09d95dda0c8dda",
+    "rebuilt": "bfe60ba73f8188ef46e8c5c5f24a5cb4970d59d7da0314159d09d95dda0c8dda",
+    "ms": 6712.808,
+    "changed": [
+      "mesh-house",
+      "mesh-rooms",
+      "mesh-garden",
+      "distribution"
+    ]
+  },
+  "Continuity": {
+    "expected": "82a936417bf221c9b848f94762af53f319dc260267e4b8c3f0e7063843e72678",
+    "rebuilt": "82a936417bf221c9b848f94762af53f319dc260267e4b8c3f0e7063843e72678",
+    "ms": 3804.581625,
+    "changed": [
+      "distribution"
+    ]
+  },
+  "Courtyard": {
+    "expected": "ef3ffea5dd36228eeca258096486cc61eabe5c59b3979b7530f598c2512012ab",
+    "rebuilt": "ef3ffea5dd36228eeca258096486cc61eabe5c59b3979b7530f598c2512012ab",
+    "ms": 5605.0025829999995,
+    "changed": [
+      "mesh-house",
+      "mesh-rooms",
+      "mesh-garden",
+      "distribution"
+    ]
+  }
+}

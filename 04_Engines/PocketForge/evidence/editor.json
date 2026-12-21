@@ -1,0 +1,29 @@
+{
+ "steps": [
+  "place oak",
+  "place glasshouse",
+  "place lamp",
+  "place blossom",
+  "place hare",
+  "place star"
+ ],
+ "errors": [],
+ "roundTrip": true,
+ "playtests": [
+  "Firefly Bend",
+  "Spruce Landing"
+ ],
+ "translation": {
+  "id": "lamp-4",
+  "asset": "lamp",
+  "x": 1,
+  "z": 2,
+  "scale": 1.12,
+  "rotation": 38,
+  "radius": 0.17
+ },
+ "terrain": {
+  "kind": "bridge",
+  "y": 0
+ }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "BARROS · ProductionArchival"
+  short_description: "Freeze and rehydrate a BARROS game while keeping private asset"
+  default_prompt: "Use $barros-v1-archive to review the current work and apply the verified ProductionArchival procedure."

@@ -1,0 +1,10 @@
+{
+  "site_id": "77fb77af-1971-4acc-9d98-4e0ab27cdcb5",
+  "site_name": "barros-arroyo",
+  "deploy_id": "6b251cce9aa88b27c2826f5e",
+  "deploy_url": "https://6b251cce9aa88b27c2826f5e--barros-arroyo.netlify.app",
+  "logs": "https://app.netlify.com/projects/barros-arroyo/deploys/6b251cce9aa88b27c2826f5e",
+  "function_logs": "https://app.netlify.com/projects/barros-arroyo/logs/functions",
+  "edge_function_logs": "https://app.netlify.com/projects/barros-arroyo/logs/edge-functions",
+  "url": "https://barros-arroyo.netlify.app"
+}

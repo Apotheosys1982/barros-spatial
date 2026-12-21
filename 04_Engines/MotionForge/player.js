@@ -1,3 +1,4 @@
+import {catSwimDraft} from './waterline.js';
 const radians=degree=>degree*Math.PI/180;
 const clamp=(v,min,max)=>Math.min(max,Math.max(min,v));
 const approach=(from,to,delta)=>from+clamp(to-from,-delta,delta);
@@ -13,10 +14,20 @@ export function createPlayer(config,world) {
   };
   const events=new EventTarget();
   let accumulator=0, pendingJump=false;
+  let traversal=null;
   const emit=(type,detail={})=>events.dispatchEvent(new CustomEvent(type,{detail}));
+  const setGait=(gait,wasGrounded)=>{
+    if(wasGrounded!==state.grounded) emit('grounded',{grounded:state.grounded});
+    if(gait===state.gait) return;
+    const previous=state.gait;
+    state.gait=gait;
+    if(gait!=='swim')state.swimPhase=state.swimEffort=0;
+    emit('gait',{gait,previous});
+  };
 
   function recover(position=spawn.position) {
     const [width,depth]=world.size;
+    state.climbYaw=null;
     const candidate=(x,z)=>[
       clamp(x,-width/2+body.edgeInset,width/2-body.edgeInset),
       0,clamp(z,-depth/2+body.edgeInset,depth/2-body.edgeInset),
@@ -27,14 +38,21 @@ export function createPlayer(config,world) {
       for(let i=0;i<12;i++){
         const angle=i*Math.PI/6;
         const [x,,z]=candidate(origin[0]+ring*.35*Math.cos(angle),origin[2]+ring*.35*Math.sin(angle));
-        const y=world.floor(x,z,world.heightAt(x,z)+body.stepHeight,body.radius*.94);
-        if(world.contacts(x,y,z,body.height,body.radius).length) continue;
+        const terrain=world.heightAt(x,z);
+        const surface=world.waterAt?.(x,z)??null;
+        const floating=surface!==null&&traversal?.waterDraft!=null;
+        const y=Math.max(world.floor(x,z,terrain+body.stepHeight,body.radius*.94),
+          floating?surface-traversal.waterDraft:-Infinity);
+        if(bodyContacts(x,y,z,body.height,state.yaw).length) continue;
         state.position=[x,y,z];
         state.velocity=[0,0,0];
         state.height=body.height;
-        state.grounded=true;
+        state.grounded=!floating;
         state.crouched=false;
-        state.gait='idle';
+        state.gait=floating?'swim':'idle';
+        state.swimPhase=state.swimEffort=0;
+        state.climbYaw=null;
+        traversal?.reset();
         accumulator=0;
         pendingJump=false;
         return true;
@@ -50,9 +68,31 @@ export function createPlayer(config,world) {
     emit('reset');
   }
 
-  function horizontal(x,y,z,dx,dz) {
+  function bodyContacts(x,y,z,height=state.height,heading=state.yaw){
+    const hits=world.contacts(x,y,z,height,body.radius);
+    if(!traversal||traversal.hasCatBody===false||state.climbYaw!=null)return hits;
+    const s=-Math.sin(heading),c=-Math.cos(heading);
+    const stance=Math.min(1,height/body.height);
+    for(const {offset,level,depth,radius} of [
+      {offset:.382,level:.223,depth:.300,radius:.158},
+      {offset:-.232,level:.13,depth:.32,radius:.143},
+    ]){
+      const px=x+s*offset,pz=z+c*offset;
+      hits.push(...world.upperBodyContacts(px,y+level*stance,pz,Math.max(depth*stance,radius*2),radius));
+    }
+    return hits;
+  }
+
+  function horizontal(x,y,z,dx,dz,stepUp=state.grounded){
+    // Fixed-step movement still subdivides fast sweeps for small collision bodies.
+    const count=Math.max(1,Math.ceil(Math.hypot(dx,dz)/(body.radius*.48)));
+    for(let i=0;i<count;i++) [x,y,z]=moveStep(x,y,z,dx/count,dz/count,stepUp);
+    return [x,y,z];
+  }
+
+  function moveStep(x,y,z,dx,dz,stepUp) {
     const [width,depth]=world.size;
-    if(state.grounded){
+    if(state.grounded && y<=world.heightAt(x,z)+EPS){
       const gradientX=(world.heightAt(x+.07,z)-world.heightAt(x-.07,z))/.14;
       const gradientZ=(world.heightAt(x,z+.07)-world.heightAt(x,z-.07))/.14;
       const slope=Math.hypot(gradientX,gradientZ);
@@ -68,12 +108,19 @@ export function createPlayer(config,world) {
     };
     let nextX=x+dx,nextZ=z+dz;
     limit();
+    if(stepUp){
+      const ramp=world.rampSupport?.(nextX,nextZ,body.radius);
+      // Evaluate neighboring strips together on a curve. Choosing a single
+      // overlap can trap the capsule between two successive elevations.
+      if(ramp>y&&ramp-y<=body.stepHeight&&
+        !bodyContacts(nextX,ramp,nextZ).length)y=ramp;
+    }
     for(let iteration=0;iteration<4;iteration++){
-      const hits=world.contacts(nextX,y,nextZ,state.height,body.radius);
+      const hits=bodyContacts(nextX,y,nextZ);
       if(!hits.length) break;
       const hit=hits.reduce((a,b)=>a.depth>b.depth?a:b);
       const rise=hit.top-y;
-      if(state.grounded&&rise>0&&rise<=body.stepHeight&&!world.contacts(nextX,hit.top,nextZ,state.height,body.radius).length){
+      if(stepUp&&rise>0&&rise<=body.stepHeight&&!bodyContacts(nextX,hit.top,nextZ).length){
         y=hit.top;
         break;
       }
@@ -87,7 +134,7 @@ export function createPlayer(config,world) {
       state.impacts++;
       limit();
     }
-    if(world.contacts(nextX,y,nextZ,state.height,body.radius).length) return [x,y,z];
+    if(bodyContacts(nextX,y,nextZ).length) return [x,y,z];
     return [nextX,y,nextZ];
   }
 
@@ -101,7 +148,7 @@ export function createPlayer(config,world) {
     }
     const desiredHeight=input.crouch?body.crouchHeight:body.height;
     const newHeight=approach(state.height,desiredHeight,body.stanceRate*tick);
-    if(newHeight<=state.height || !world.contacts(oldX,oldY,oldZ,newHeight,body.radius).length) state.height=newHeight;
+    if(newHeight<=state.height || !bodyContacts(oldX,oldY,oldZ,newHeight).length) state.height=newHeight;
     state.crouched=Boolean(input.crouch)||state.height<body.height-.04;
     const sprint=Boolean(input.sprint)&&!state.crouched;
     const desiredSpeed=state.crouched?body.crouchSpeed:sprint?body.sprintSpeed:body.walkSpeed;
@@ -110,8 +157,17 @@ export function createPlayer(config,world) {
     const inputLength=Math.max(1,Math.hypot(forward,strafe));
     const dx=(Math.cos(yaw)*strafe-Math.sin(yaw)*forward)/inputLength;
     const dz=(-Math.sin(yaw)*strafe-Math.cos(yaw)*forward)/inputLength;
-    const rate=((forward||strafe)?body.acceleration:body.deceleration)*(state.grounded?1:body.airControl);
-    const deltaX=dx*desiredSpeed-state.velocity[0], deltaZ=dz*desiredSpeed-state.velocity[2];
+    if(traversal?.step(state,input,dx,dz,tick,horizontal,setGait)){
+      pendingJump=false;
+      return;
+    }
+    // A brief guided jump still runs through the same fixed-step gravity,
+    // capsule sweep, floor and ceiling handling as a normal jump.
+    const pursuit=!state.grounded&&traversal?input.pursuit:null;
+    const rate=pursuit?43:((forward||strafe)?body.acceleration:body.deceleration)*(state.grounded?1:body.airControl);
+    const vx=pursuit?-Math.sin(pursuit.heading)*pursuit.speed:dx*desiredSpeed;
+    const vz=pursuit?-Math.cos(pursuit.heading)*pursuit.speed:dz*desiredSpeed;
+    const deltaX=vx-state.velocity[0], deltaZ=vz-state.velocity[2];
     const ratio=Math.min(1,rate*tick/Math.max(EPS,Math.hypot(deltaX,deltaZ)));
     state.velocity[0]+=deltaX*ratio;
     state.velocity[2]+=deltaZ*ratio;
@@ -131,7 +187,8 @@ export function createPlayer(config,world) {
     if(!state.grounded) state.velocity[1]=Math.max(-body.terminalSpeed,state.velocity[1]-body.gravity*tick);
     else state.velocity[1]=0;
     let nextY=y+state.velocity[1]*tick;
-    const floor=world.floor(x,z,Math.max(y,nextY)+EPS,body.radius*.98);
+    const surfaceRise=canSnap?body.stepHeight:0;
+    const floor=world.floor(x,z,Math.max(y,nextY)+EPS,body.radius*.98,surfaceRise);
     if(rising){
       const roof=world.ceiling(x,z,y+state.height,nextY+state.height,body.radius*.98);
       if(Number.isFinite(roof)){
@@ -151,14 +208,12 @@ export function createPlayer(config,world) {
       state.velocity[1]=-body.gravity*tick;
       nextY+=state.velocity[1]*tick;
     }
-    if(supported!==wasGrounded) emit('grounded',{grounded:supported});
     state.grounded=supported;
     state.position=[x,nextY,z];
     const distance=Math.hypot(x-oldX,z-oldZ);
     const moving=distance/tick>.09;
     const gait=!supported?'airborne':state.crouched?(moving?'crouch-walk':'crouch'):moving?(sprint?'sprint':'walk'):'idle';
-    if(gait!==state.gait) emit('gait',{gait,previous:state.gait});
-    state.gait=gait;
+    setGait(gait,wasGrounded);
     if(supported&&wasGrounded&&moving){
       const effects=config.effects;
       const stride=state.crouched?effects.crouchStride:sprint?effects.sprintStride:effects.walkStride;
@@ -174,7 +229,37 @@ export function createPlayer(config,world) {
 
   reset();
   return {
-    state,events,reset,recover,
+    state,events,reset,recover,bodyContacts,
+    launch(heading,speed,lift){
+      if(!traversal||!state.grounded||state.crouched) return false;
+      pendingJump=false;
+      state.velocity=[-Math.sin(heading)*speed,lift,-Math.cos(heading)*speed];
+      state.yaw=heading;
+      state.grounded=false;
+      state.jumps++;
+      setGait('airborne',true);
+      emit('jump',{pounce:true});
+      return true;
+    },
+    setTraversal(next){traversal=next;reset();},
+    landInWater(x,z,yaw){
+      const surface=world.waterAt?.(x,z)??null;
+      if(!traversal||surface===null) return false;
+      const wasGrounded=state.grounded;
+      state.position=[x,surface-(traversal?.waterDraft??catSwimDraft),z];
+      state.velocity=[0,0,0];
+      state.yaw=yaw;
+      state.climbYaw=null;
+      state.grounded=false;
+      state.crouched=false;
+      state.height=body.height;
+      accumulator=0;
+      pendingJump=false;
+      traversal.reset();
+      state.swimPhase=state.swimEffort=0;
+      setGait('swim',wasGrounded);
+      return true;
+    },
     advance(seconds,input={}) {
       if(input.jump) pendingJump=true;
       if(!Number.isFinite(seconds)||seconds<0) return;

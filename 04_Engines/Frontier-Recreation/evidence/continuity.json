@@ -1,0 +1,181 @@
+{
+  "errors": [],
+  "room": [
+    {
+      "name": "classic",
+      "before": [
+        0.12,
+        0,
+        -0.66
+      ],
+      "after": [
+        0.12,
+        0,
+        -0.66
+      ],
+      "room": 0,
+      "occupants": [
+        "classic",
+        "lynx"
+      ]
+    },
+    {
+      "name": "lynx",
+      "before": [
+        0,
+        0,
+        2.08
+      ],
+      "after": [
+        0,
+        0,
+        2.08
+      ],
+      "room": 0,
+      "occupants": [
+        "classic",
+        "lynx"
+      ]
+    },
+    {
+      "name": "classic",
+      "before": [
+        0.12,
+        0,
+        -0.66
+      ],
+      "after": [
+        0.12,
+        0,
+        -0.66
+      ],
+      "room": 0,
+      "occupants": [
+        "classic",
+        "lynx"
+      ]
+    },
+    {
+      "name": "lynx",
+      "before": [
+        0,
+        0,
+        2.08
+      ],
+      "after": [
+        0,
+        0,
+        2.08
+      ],
+      "room": 0,
+      "occupants": [
+        "classic",
+        "lynx"
+      ]
+    }
+  ],
+  "edit": {
+    "ok": true,
+    "piece": {
+      "kind": "pendant",
+      "id": "d1",
+      "x": 0,
+      "z": -0.1,
+      "angle": 0,
+      "tint": 3,
+      "finish": 1,
+      "level": 0.37,
+      "on": true
+    }
+  },
+  "saved": {
+    "kind": "pendant",
+    "id": "d1",
+    "x": 0,
+    "z": -0.1,
+    "angle": 0,
+    "tint": 3,
+    "finish": 1,
+    "level": 0.37,
+    "on": true,
+    "native": false
+  },
+  "handoffs": [
+    {
+      "id": "rabbit",
+      "room": -1,
+      "before": [
+        5,
+        0.014,
+        6
+      ],
+      "after": [
+        5,
+        0.032,
+        6
+      ],
+      "planar": 0
+    },
+    {
+      "id": "squirrel",
+      "room": -1,
+      "before": [
+        7,
+        -0.0005367162137063734,
+        7
+      ],
+      "after": [
+        7,
+        0.017463283786293624,
+        7
+      ],
+      "planar": 0
+    },
+    {
+      "id": "bird",
+      "room": -1,
+      "before": [
+        6,
+        0.014,
+        6.5
+      ],
+      "after": [
+        6,
+        0.016,
+        6.5
+      ],
+      "planar": 0
+    },
+    {
+      "id": "classic",
+      "room": -1,
+      "before": [
+        6.00797569220305,
+        0.014,
+        4.292024307796951
+      ],
+      "after": [
+        6.00797569220305,
+        0.014,
+        4.292024307796951
+      ],
+      "planar": 0
+    },
+    {
+      "id": "lynx",
+      "room": 0,
+      "before": [
+        0,
+        0,
+        2.08
+      ],
+      "after": [
+        0,
+        0,
+        2.08
+      ],
+      "planar": 0
+    }
+  ],
+  "finished": true
+}

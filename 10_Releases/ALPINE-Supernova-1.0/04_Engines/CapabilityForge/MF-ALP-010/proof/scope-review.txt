@@ -1,0 +1,17 @@
+Latest authorized order: MF-ALP-010 • ALPINE PoseAtlas continues MF-ALP-008
+Inspect the latest playable at /Users/johnbarros/Documents/Codex/2026-12-06/exactly-we-don-t-need-to/BARROS-Spatial/04_Engines/CapabilityForge/MF-ALP-010/lab/ALPINE.html
+MF10.01 Use ImageGen sheets for the entire athlete based on the selected Weddle | ALPINE Implemented Verified | manifest.json Supernova-References.zip
+MF10.02 Reconstruct full poses with Tripo and preserve masters | ALPINE Implemented Verified | manifest.json proof/credits.json masters/Supernova-Atlas.blend
+MF10.03 Remove the detached arm and verify all playable meshes | ALPINE Implemented Verified | proof/connected.txt proof/build-check.txt proof/Recovery.jpg proof/Recovery.mp4
+MF10.04 Stabilize the right wrist and review close up | ALPINE Implemented Verified | proof/Right-Wrist.mp4 proof/wrist-before.jpg proof/wrist-after.jpg
+MF10.05 Replace the full body in both turns, crouch, jump, hold, recovery and Indy | ALPINE Implemented Verified | proof/qa.json proof/residuals.json proof/orbit.jpg proof/matched.jpg
+MF10.06 Play and compare the same run while retaining older editions | ALPINE Implemented Verified | proof/PoseAtlas.mp4 proof/PoseAtlas-Phone.mp4 BLACKBOX.json
+MF10.07 Judge full action against selected P06 | Operator Partial Pending | proof/Recovery-Orbit.jpg proof/matched.jpg
+Outstanding
+1
+MF10.07 Partial Pending Review motion and switch continuity Visual approval reserved to John
+Missing or stale
+0
+Artistic authority requires an explicit operator decision. Measurements cannot provide it.
+ALERT. Review these items before reporting. Repeat with --review 3c83f0c975f3af6ce07dfbbe2b6a0a06dd07096f20eed6cfa39ac30acf8ac8ff
+Alerts acknowledged. Outstanding scope remains open.

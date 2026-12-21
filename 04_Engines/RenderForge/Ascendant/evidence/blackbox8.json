@@ -1,0 +1,393 @@
+{
+  "errors": [],
+  "build": "591378843c9ed1412567e4011489fa98f25b7e79f73bdab44d9901c7b4317d60",
+  "chrome": "159.0.8154.108",
+  "materials": {
+    "records": {
+      "bronze": {
+        "sources": [
+          "SurfaceInk/bronze/color",
+          "SurfaceInk/bronze/normal",
+          "SurfaceInk/bronze/ORMH"
+        ],
+        "colors": [
+          "srgb",
+          "",
+          ""
+        ],
+        "size": 615,
+        "packed": true,
+        "aniso": 8,
+        "mips": true,
+        "uv": true,
+        "compiled": true
+      },
+      "metal": {
+        "sources": [
+          "SurfaceInk/metal/color",
+          "SurfaceInk/metal/normal",
+          "SurfaceInk/metal/ORMH"
+        ],
+        "colors": [
+          "srgb",
+          "",
+          ""
+        ],
+        "size": 615,
+        "packed": true,
+        "aniso": 8,
+        "mips": true,
+        "uv": true,
+        "compiled": true
+      },
+      "panel": {
+        "sources": [
+          "SurfaceInk/panel/color",
+          "SurfaceInk/panel/normal",
+          "SurfaceInk/panel/ORMH"
+        ],
+        "colors": [
+          "srgb",
+          "",
+          ""
+        ],
+        "size": 615,
+        "packed": true,
+        "aniso": 8,
+        "mips": true,
+        "uv": true,
+        "compiled": true
+      },
+      "stone": {
+        "sources": [
+          "SurfaceInk/stone/color",
+          "SurfaceInk/stone/normal",
+          "SurfaceInk/stone/ORMH"
+        ],
+        "colors": [
+          "srgb",
+          "",
+          ""
+        ],
+        "size": 615,
+        "packed": true,
+        "aniso": 8,
+        "mips": true,
+        "uv": true,
+        "compiled": true
+      },
+      "ornament": {
+        "sources": [
+          "SurfaceInk/ornament/color",
+          "SurfaceInk/ornament/normal",
+          "SurfaceInk/ornament/ORMH"
+        ],
+        "colors": [
+          "srgb",
+          "",
+          ""
+        ],
+        "size": 615,
+        "packed": true,
+        "aniso": 8,
+        "mips": true,
+        "uv": true,
+        "compiled": true
+      },
+      "inlay": {
+        "sources": [
+          "SurfaceInk/inlay/color",
+          "SurfaceInk/inlay/normal",
+          "SurfaceInk/inlay/ORMH"
+        ],
+        "colors": [
+          "srgb",
+          "",
+          ""
+        ],
+        "size": 615,
+        "packed": true,
+        "aniso": 8,
+        "mips": true,
+        "uv": true,
+        "compiled": true
+      },
+      "concrete": {
+        "sources": [
+          "SurfaceInk/concrete/color",
+          "SurfaceInk/concrete/normal",
+          "SurfaceInk/concrete/ORMH"
+        ],
+        "colors": [
+          "srgb",
+          "",
+          ""
+        ],
+        "size": 615,
+        "packed": true,
+        "aniso": 8,
+        "mips": true,
+        "uv": true,
+        "compiled": true
+      },
+      "copper": {
+        "sources": [
+          "SurfaceInk/copper/color",
+          "SurfaceInk/copper/normal",
+          "SurfaceInk/copper/ORMH"
+        ],
+        "colors": [
+          "srgb",
+          "",
+          ""
+        ],
+        "size": 615,
+        "packed": true,
+        "aniso": 8,
+        "mips": true,
+        "uv": true,
+        "compiled": true
+      },
+      "grille": {
+        "sources": [
+          "SurfaceInk/grille/color",
+          "SurfaceInk/grille/normal",
+          "SurfaceInk/grille/ORMH"
+        ],
+        "colors": [
+          "srgb",
+          "",
+          ""
+        ],
+        "size": 615,
+        "packed": true,
+        "aniso": 8,
+        "mips": true,
+        "uv": true,
+        "compiled": true
+      },
+      "chart": {
+        "sources": [
+          "SurfaceInk/chart/color",
+          "SurfaceInk/chart/normal",
+          "SurfaceInk/chart/ORMH"
+        ],
+        "colors": [
+          "srgb",
+          "",
+          ""
+        ],
+        "size": 615,
+        "packed": true,
+        "aniso": 8,
+        "mips": true,
+        "uv": true,
+        "compiled": true
+      },
+      "hardwood": {
+        "sources": [
+          "SurfaceInk/hardwood/color",
+          "SurfaceInk/hardwood/normal",
+          "SurfaceInk/hardwood/ORMH"
+        ],
+        "colors": [
+          "srgb",
+          "",
+          ""
+        ],
+        "size": 615,
+        "packed": true,
+        "aniso": 8,
+        "mips": true,
+        "uv": true,
+        "compiled": true
+      },
+      "leather": {
+        "sources": [
+          "SurfaceInk/leather/color",
+          "SurfaceInk/leather/normal",
+          "SurfaceInk/leather/ORMH"
+        ],
+        "colors": [
+          "srgb",
+          "",
+          ""
+        ],
+        "size": 615,
+        "packed": true,
+        "aniso": 8,
+        "mips": true,
+        "uv": true,
+        "compiled": true
+      },
+      "walnut": {
+        "sources": [
+          "SurfaceInk/walnut/color",
+          "SurfaceInk/walnut/normal",
+          "SurfaceInk/walnut/ORMH"
+        ],
+        "colors": [
+          "srgb",
+          "",
+          ""
+        ],
+        "size": 615,
+        "packed": true,
+        "aniso": 8,
+        "mips": true,
+        "uv": true,
+        "compiled": true
+      },
+      "textile": {
+        "sources": [
+          "SurfaceInk/textile/color",
+          "SurfaceInk/textile/normal",
+          "SurfaceInk/textile/ORMH"
+        ],
+        "colors": [
+          "srgb",
+          "",
+          ""
+        ],
+        "size": 615,
+        "packed": true,
+        "aniso": 8,
+        "mips": true,
+        "uv": true,
+        "compiled": true
+      }
+    },
+    "terrain": {
+      "slateColor": 2,
+      "slateRelief": 3,
+      "slateORM": 4,
+      "firnColor": 5,
+      "firnRelief": 6,
+      "firnORM": 7
+    },
+    "webgl": 0,
+    "memory": {
+      "geometries": 273,
+      "textures": 111
+    },
+    "heap": 491000000
+  },
+  "route": {
+    "door": [
+      3.118409779290232e-7,
+      1.649999976158142,
+      13.664899826049805
+    ],
+    "rail": [
+      -0.0003872990782838315,
+      1.649999976158142,
+      17.680057525634766
+    ],
+    "east": [
+      9.6650390625,
+      1.649999976158142,
+      17.675495147705078
+    ],
+    "west": [
+      -9.665139198303223,
+      1.649999976158142,
+      17.674209594726562
+    ],
+    "return": [
+      0.05486094951629639,
+      1.649999976158142,
+      17.674209594726562
+    ],
+    "chamber": [
+      0.05498292297124863,
+      1.649999976158142,
+      2.4749412536621094
+    ]
+  },
+  "captures": [
+    {
+      "id": "solstice",
+      "width": 3840,
+      "height": 2160,
+      "target": [
+        3840,
+        2160
+      ],
+      "msaa": 4,
+      "azimuth": 2.49,
+      "error": 0
+    },
+    {
+      "id": "roof",
+      "width": 3840,
+      "height": 2160,
+      "target": [
+        3840,
+        2160
+      ],
+      "msaa": 4,
+      "azimuth": 0.32,
+      "error": 0
+    },
+    {
+      "id": "rear",
+      "width": 3840,
+      "height": 2160,
+      "target": [
+        3840,
+        2160
+      ],
+      "msaa": 4,
+      "azimuth": 0.32,
+      "error": 0
+    },
+    {
+      "id": "terrace",
+      "width": 3840,
+      "height": 2160,
+      "target": [
+        3840,
+        2160
+      ],
+      "msaa": 4,
+      "azimuth": 0.32,
+      "error": 0
+    },
+    {
+      "id": "range",
+      "width": 3840,
+      "height": 2160,
+      "target": [
+        3840,
+        2160
+      ],
+      "msaa": 4,
+      "azimuth": 0.32,
+      "error": 0
+    },
+    {
+      "id": "buttress",
+      "width": 3840,
+      "height": 2160,
+      "target": [
+        3840,
+        2160
+      ],
+      "msaa": 4,
+      "azimuth": 0.32,
+      "error": 0
+    },
+    {
+      "id": "vesper",
+      "width": 3840,
+      "height": 2160,
+      "target": [
+        3840,
+        2160
+      ],
+      "msaa": 4,
+      "azimuth": 0.32,
+      "error": 0
+    }
+  ]
+}

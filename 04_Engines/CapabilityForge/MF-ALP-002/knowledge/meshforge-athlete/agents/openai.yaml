@@ -1,0 +1,4 @@
+interface:
+  display_name: "MeshForge Athlete"
+  short_description: "Fit and qualify a skinned BARROS rider from Tripo parts"
+  default_prompt: "Use $meshforge-athlete to inspect and qualify a component-built rider against the supplied views."

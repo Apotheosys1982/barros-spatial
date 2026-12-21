@@ -1,0 +1,38 @@
+{
+  "frames": 481,
+  "events": [
+    {
+      "name": "DescentStarted",
+      "id": "1-1",
+      "tick": 1
+    },
+    {
+      "name": "RouteSelected",
+      "id": "1-2",
+      "tick": 1,
+      "mode": "free"
+    },
+    {
+      "name": "JumpPreparation",
+      "id": "1-3",
+      "tick": 1476
+    },
+    {
+      "name": "JumpStarted",
+      "id": "1-4",
+      "tick": 1519
+    },
+    {
+      "name": "LandingCompleted",
+      "id": "1-5",
+      "tick": 1621
+    }
+  ],
+  "errors": {
+    "length": 4.440892098500626e-16,
+    "contact": 2.0816681711721685e-17,
+    "peakFrameDelta": 0.0648696978771685
+  },
+  "units": "metres",
+  "frameDeltaAtHz": 120
+}

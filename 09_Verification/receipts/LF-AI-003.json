@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-16T14:17:40.012704+00:00",
+  "work_order_id": "LF-AI-003",
+  "operation": "Arcade Ink Salt Hall preview integration",
+  "method": "Offline Chrome, controlled route, pixel readback and rebuild checks",
+  "input_references": [
+    "04_Engines/LightForge/ink/authority/production.yaml",
+    "04_Engines/LightForge/ink/art.json"
+  ],
+  "artifacts": [
+    "04_Engines/LightForge/ink/dist/Standard.html",
+    "04_Engines/LightForge/ink/dist/Ultra.html",
+    "04_Engines/LightForge/ink/hashes.txt",
+    "04_Engines/LightForge/ink/evidence/acceptance/walk.mp4",
+    "04_Engines/LightForge/ink/README.md"
+  ],
+  "observed_results": [
+    "245 matched route frames",
+    "Six live adjustments verified",
+    "Both profiles below 4 MiB"
+  ],
+  "errors": [],
+  "corrective_actions": [
+    "Reduced wear noise following slice inspection"
+  ],
+  "next_authorized_action": "Review Salt Hall Arcade Ink preview. Human visual acceptance pending. Frontier Ground suspended.",
+  "work_order_revision": "1.0.0",
+  "environment": "Chrome 159 Metal",
+  "checks": [
+    "Offline",
+    "Route",
+    "Lighting",
+    "Controls",
+    "Preservation"
+  ],
+  "status": "passed"
+}

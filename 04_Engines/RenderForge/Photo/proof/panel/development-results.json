@@ -1,0 +1,88 @@
+[
+  {
+    "facade": {
+      "width": 1024,
+      "height": 448,
+      "bytesEstimate": 5505024,
+      "planes": [
+        2.7190001010894775,
+        2.7230000495910645
+      ],
+      "z": 2.721000075340271,
+      "frames": 4,
+      "coverage": 0.20133543474804014,
+      "skipped": 0,
+      "active": true
+    },
+    "clear": true,
+    "contextGeometry": [
+      "Decomposed granite",
+      "Western red cedar battens",
+      "Fence rails",
+      "Court surround",
+      "Walnut gate \u2022 closed",
+      "Bronze pull",
+      "Chaparral ridges",
+      "Scree",
+      "Mown openings \u2022 mixed fescues",
+      "Scree \u2022 cut margin",
+      "Service walk 0",
+      "Service walk 1",
+      "Service walk 2",
+      "Service walk 3",
+      "Service walk 4",
+      "Service walk 5",
+      "Service walk 6",
+      "Service walk 7",
+      "Service walk 8",
+      "Phoenix \u2022 arching fronds",
+      "California oaks \u2022 distant foliage",
+      "Terrace \u2022 lemon and stonecrop",
+      "Residential context \u2022 plaster",
+      "Residential context \u2022 plain"
+    ],
+    "roi": {
+      "box": [
+        0.28,
+        0.36,
+        0.45,
+        0.64
+      ],
+      "linear": {
+        "mae_channels": [
+          0.058274585753679276,
+          0.03967156633734703,
+          0.0322248749434948
+        ],
+        "absolute_mean": 0.04339034482836723,
+        "p95": 0.1136510893702507,
+        "avg_rt": 0.10612925887107849,
+        "avg_path": 0.0792948454618454
+      },
+      "displayMae": 27.618345431192658,
+      "pathMean": 50.401382330275226,
+      "browserMean": 74.8086796146789
+    },
+    "adapterDelta": 0.013480902649462223,
+    "peakRSS": 1392902144,
+    "instanceCount": 10369,
+    "id": "facade",
+    "cacheHit": false,
+    "key": "e7c6a55226d8bc3f6078a4abb38f6fa51c43dbc54e245b9ecfab591031173d8a",
+    "build": "e84e919e456f8fc6524ff3b3c8abb7aeecf59e2ec0e26e0a24cc545bc6c27d5c",
+    "path_origin": "e84e919e456f8fc6524ff3b3c8abb7aeecf59e2ec0e26e0a24cc545bc6c27d5c",
+    "seconds": 134.58854662498925,
+    "tier": "facade",
+    "geometry": "0e3741898ef327133adac1f880c7b395333ac50a7d622c40a073604c520bdb63",
+    "spp": 256,
+    "seed_convergence": {
+      "coarse": true,
+      "fine": false
+    },
+    "linear_delta": 0.11584071069955826,
+    "display_delta": {
+      "coarse": 23.14633472222222,
+      "fine": 28.111256960937496
+    }
+  }
+]

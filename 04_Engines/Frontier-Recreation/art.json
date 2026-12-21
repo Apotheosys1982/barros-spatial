@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "asset": "fg-recreation-001-set-a",
+  "selected": "A",
+  "candidates": {
+    "A": [
+      "art/concepts.png",
+      "top"
+    ],
+    "B": [
+      "art/concepts.png",
+      "center"
+    ],
+    "C": [
+      "art/concepts.png",
+      "bottom"
+    ]
+  },
+  "reviews": {
+    "sports": "art/review-1.md",
+    "physics": "art/review-2.md"
+  },
+  "gates": [
+    {
+      "status": "pass",
+      "brief": "art/brief.md",
+      "refinement": "art/refined.png",
+      "decision": "art/decision.md"
+    },
+    {
+      "status": "pass",
+      "front": "art/refined.png",
+      "side": "art/refined.png",
+      "threeQuarter": "art/refined.png",
+      "closeup": "art/refined.png",
+      "construction": "art/refined.png",
+      "specification": "art/spec.md"
+    },
+    {
+      "status": "pass",
+      "model": "art/sources.json",
+      "meshCheck": "art/mesh.json",
+      "comparison": "art/qa.md"
+    },
+    {
+      "status": "pass",
+      "texture": "artwork/FG-FIDELITY-004/oak.jpg",
+      "channels": "src/habitat-studio.js",
+      "detailRender": "evidence/sports-foot.jpg",
+      "assessment": "art/assessment.md"
+    },
+    {
+      "status": "pass",
+      "hero": "evidence/habitat-hero.jpg",
+      "alternate": "evidence/bounce-deck.jpg",
+      "comparison": "art/assessment.md",
+      "qaReviewer": "fgreview",
+      "qa": "art/qa.md"
+    },
+    {
+      "status": "pending",
+      "playable": "dist/index.html",
+      "room": "evidence/play-08-lodge.jpg",
+      "performance": "evidence/desktop.json",
+      "assessment": "evidence/independent.md",
+      "operatorApproval": "operator.md"
+    }
+  ],
+  "corrections": [
+    {
+      "gate": 4,
+      "failure": "evidence/sports-foot-rejected.jpg",
+      "action": "art/assessment.md",
+      "recheck": "evidence/sports-foot.jpg"
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+[
+  {
+    "facade": {
+      "width": 1024,
+      "height": 448,
+      "bytesEstimate": 5505024,
+      "planes": [
+        2.7190001010894775,
+        2.7230000495910645
+      ],
+      "z": 2.721000075340271,
+      "frames": 4,
+      "coverage": 0.3856092957335219,
+      "skipped": 0,
+      "active": true
+    },
+    "clear": true,
+    "contextGeometry": [
+      "Decomposed granite",
+      "Western red cedar battens",
+      "Fence rails",
+      "Court surround",
+      "Walnut gate \u2022 closed",
+      "Bronze pull",
+      "Chaparral ridges",
+      "Scree",
+      "Mown openings \u2022 mixed fescues",
+      "Scree \u2022 cut margin",
+      "Service walk 0",
+      "Service walk 1",
+      "Service walk 2",
+      "Service walk 3",
+      "Service walk 4",
+      "Service walk 5",
+      "Service walk 6",
+      "Service walk 7",
+      "Service walk 8",
+      "Phoenix \u2022 arching fronds",
+      "California oaks \u2022 distant foliage",
+      "Terrace \u2022 lemon and stonecrop",
+      "Residential context \u2022 plaster",
+      "Residential context \u2022 plain"
+    ],
+    "roi": {
+      "box": [
+        0.35,
+        0.32,
+        0.65,
+        0.64
+      ],
+      "linear": {
+        "mae_channels": [
+          0.05912790820002556,
+          0.03982190415263176,
+          0.02890200726687908
+        ],
+        "absolute_mean": 0.04261729493737221,
+        "p95": 0.09839008748531342,
+        "avg_rt": 0.059824761003255844,
+        "avg_path": 0.02206726372241974
+      },
+      "displayMae": 35.522473515325665,
+      "pathMean": 20.900397621328224,
+      "browserMean": 54.180880140485314
+    },
+    "adapterDelta": 0.0047736624255776405,
+    "peakRSS": 1453211648,
+    "instanceCount": 11159,
+    "id": "blind-glass",
+    "cacheHit": false,
+    "key": "977c6549440a77b8ed4c4d9645dd96856f1c7f211a87fc4b02a845fa0a0c981e",
+    "build": "54756b9e689b28a7fdfc2f622cc29db99bd9bdbd3f9f33f2120799b62654d8b8",
+    "path_origin": "54756b9e689b28a7fdfc2f622cc29db99bd9bdbd3f9f33f2120799b62654d8b8",
+    "seconds": 20.006509458005894,
+    "tier": "preview",
+    "geometry": "0f682fcd186e45fe3f97c2156c7805bb01a442a3f19b49bd3e345e85babad90f",
+    "spp": 24,
+    "seed_convergence": {
+      "coarse": true,
+      "fine": false
+    },
+    "linear_delta": 0.05449919402599335,
+    "display_delta": {
+      "coarse": 24.59255486111111,
+      "fine": 31.823869717592594
+    }
+  },
+  {
+    "facade": {
+      "width": 1024,
+      "height": 448,
+      "bytesEstimate": 5505024,
+      "planes": [
+        2.7190001010894775,
+        2.7230000495910645
+      ],
+      "z": 2.721000075340271,
+      "frames": 3,
+      "coverage": 0,
+      "skipped": 1,
+      "active": false
+    },
+    "clear": true,
+    "contextGeometry": [
+      "Decomposed granite",
+      "Western red cedar battens",
+      "Fence rails",
+      "Court surround",
+      "Walnut gate \u2022 closed",
+      "Bronze pull",
+      "Chaparral ridges",
+      "Scree",
+      "Mown openings \u2022 mixed fescues",
+      "Scree \u2022 cut margin",
+      "Service walk 0",
+      "Service walk 1",
+      "Service walk 2",
+      "Service walk 3",
+      "Service walk 4",
+      "Service walk 5",
+      "Service walk 6",
+      "Service walk 7",
+      "Service walk 8",
+      "Phoenix \u2022 arching fronds",
+      "California oaks \u2022 distant foliage",
+      "Terrace \u2022 lemon and stonecrop",
+      "Residential context \u2022 plaster",
+      "Residential context \u2022 plain"
+    ],
+    "roi": {
+      "box": [
+        0.22,
+        0.29,
+        0.7,
+        0.59
+      ],
+      "linear": {
+        "mae_channels": [
+          0.06825240701436996,
+          0.03858444094657898,
+          0.03260697424411774
+        ],
+        "absolute_mean": 0.04648125544190407,
+        "p95": 0.1079297661781311,
+        "avg_rt": 0.06210899353027344,
+        "avg_path": 0.036271508783102036
+      },
+      "displayMae": 33.659476790123456,
+      "pathMean": 28.323052399355873,
+      "browserMean": 57.97308676328502
+    },
+    "adapterDelta": 0.0024151233956217766,
+    "peakRSS": 1453506560,
+    "instanceCount": 11159,
+    "id": "blind-interior",
+    "cacheHit": false,
+    "key": "9e17fe899300fd5816c276cb5acd3a3e51637e29b67457dc805cb1da435ba4e5",
+    "build": "54756b9e689b28a7fdfc2f622cc29db99bd9bdbd3f9f33f2120799b62654d8b8",
+    "path_origin": "54756b9e689b28a7fdfc2f622cc29db99bd9bdbd3f9f33f2120799b62654d8b8",
+    "seconds": 21.00038979196688,
+    "tier": "preview",
+    "geometry": "0f682fcd186e45fe3f97c2156c7805bb01a442a3f19b49bd3e345e85babad90f",
+    "spp": 24,
+    "seed_convergence": {
+      "coarse": true,
+      "fine": false
+    },
+    "linear_delta": 0.15128710865974426,
+    "display_delta": {
+      "coarse": 29.31944097222222,
+      "fine": 34.10630782098766
+    }
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "video": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 960,
+        "height": 600,
+        "r_frame_rate": "8/1"
+      }
+    ],
+    "format": {
+      "duration": "931.625000",
+      "size": "76565126"
+    }
+  },
+  "validatedHash": "7f6114c5802676b9b84dca15c5592b1873c38a6c0cbbffb8f43b08a0d67c44fb",
+  "suites": [
+    "dusk",
+    "paired",
+    "resources",
+    "mobile",
+    "continuity",
+    "portals",
+    "habitat-qa",
+    "habitat-villa",
+    "architecture",
+    "bounce",
+    "sports",
+    "cat-behavior-checks",
+    "climb-and-ramp-checks",
+    "park-checks",
+    "house-and-ride-checks",
+    "ride-surface-checks",
+    "tag-score-checks",
+    "versus-checks",
+    "wildwood-checks",
+    "preservation"
+  ],
+  "soakSeconds": 1800.0999999995227,
+  "circuits": 2,
+  "loops": 15,
+  "pairs": 19
+}

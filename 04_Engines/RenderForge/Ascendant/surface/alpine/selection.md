@@ -1,0 +1,1 @@
+Select B. A loses contrast in the snowfields. C looks like a red sandstone mesa. B gives a clear counter-diagonal to the dome, a violet distance and snow picked out in the clefts. Avoid regimented teeth. Anchor both piers in an uninterrupted rock shoulder.

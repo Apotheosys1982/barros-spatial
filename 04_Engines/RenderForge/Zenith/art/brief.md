@@ -1,0 +1,6 @@
+# Meridian / a seat at the horizon
+RF-ART-005. Aether is a private alpine observatory. The defining view of this piece is its back against the windows as one approaches from the telescope. From the hearth the low line must leave the horizon visible. From the seated height of the opposite club chair the base, upholstery turn and welts need to survive scrutiny.
+ 
+Commission three structurally distinct solutions within about 3100 × 1120 × 860 mm. Aim for a 430–460 mm seated height. Compare the warmth of a swept walnut cradle carrying two oat cushions with channelled hide on an asymmetric chaise and an exposed sling frame with slate loose fills. Reject unresolved support, default puffy boxes, extra decoration that conceals construction and materials with no visible scale. This is a new commission, independent of the cream sofa in Atelier. The operator images illustrate quality and process only.
+
+Photograph on a warm neutral sweep under a large side source. Allow a restrained fill and delineate the back edge. Preserve the entire silhouette for comparisons. Require a long-lens front three-quarter, elevation, side, reverse and tight junction study. Test visually and in metres before any room test. The original scene is the dimensional constraint. No approval for wider replacement is implied.

@@ -1,0 +1,33 @@
+{
+  "sha256": "112ab8538d7620a60630d7ddc1c69f9ec476b28393b2c1e8c216661ec167ff53",
+  "errors": [],
+  "titleSwimming": {
+    "lynx": {
+      "samples": 32,
+      "minHeadClearance": 0.33370553980065437,
+      "minPaddle": 0.3573961310670326,
+      "maxPaddle": 1.1276346972443552,
+      "wake": true,
+      "exited": true
+    },
+    "classic": {
+      "samples": 35,
+      "minHeadClearance": 0.24721547788091525,
+      "minPaddle": -1.261503898886023,
+      "maxPaddle": 0.31411355608704444,
+      "wake": true,
+      "exited": true
+    }
+  },
+  "passed": true,
+  "checks": [
+    "live rendering at title",
+    "both title cats paddle above the waterline, make wakes and exit",
+    "keyboard input in live game",
+    "menu and resume",
+    "title returns on refresh",
+    "both cats",
+    "Director tour",
+    "mobile layout"
+  ]
+}

@@ -1,0 +1,372 @@
+{
+  "inventory": {
+    "Rapier": {
+      "system": "Spatial",
+      "source": "https://github.com/dimforge/rapier",
+      "npm": "@dimforge/rapier3d-compat",
+      "version": "0.21.0",
+      "license": "Apache-2.0",
+      "role": "WASM rigid body contacts",
+      "stage": "benchmarked in specimen",
+      "installedKiB": 14820,
+      "evidence": "evidence/run.json",
+      "production": false
+    },
+    "postprocessing": {
+      "system": "LightForge",
+      "source": "https://github.com/pmndrs/postprocessing",
+      "npm": "postprocessing",
+      "version": "6.39.6",
+      "license": "Zlib",
+      "role": "optional bloom composer",
+      "stage": "benchmarked in specimen",
+      "installedKiB": 2720,
+      "evidence": "evidence/run.json",
+      "production": false
+    },
+    "Three.js": {
+      "system": "Spatial",
+      "source": "https://github.com/mrdoob/three.js",
+      "npm": "three",
+      "version": "0.187.0",
+      "license": "MIT",
+      "role": "existing rendering baseline",
+      "stage": "benchmarked in specimen",
+      "installedKiB": 23392,
+      "evidence": "evidence/run.json",
+      "production": false
+    },
+    "three.quarks": {
+      "system": "LightForge",
+      "source": "https://github.com/Alchemist0823/three.quarks",
+      "npm": "three.quarks",
+      "version": "0.18.0",
+      "license": "MIT",
+      "role": "batched impact particles",
+      "stage": "benchmarked in specimen",
+      "installedKiB": 1552,
+      "evidence": "evidence/run.json",
+      "production": false
+    },
+    "Tone.js": {
+      "system": "SONIC",
+      "source": "https://github.com/Tonejs/Tone.js",
+      "npm": "tone",
+      "version": "15.1.22",
+      "license": "MIT",
+      "role": "polyphonic collision audio",
+      "stage": "benchmarked in specimen",
+      "installedKiB": 7204,
+      "evidence": "evidence/run.json",
+      "production": false
+    },
+    "HyperFrames": {
+      "system": "MotionForge",
+      "source": "https://github.com/heygen-com/hyperframes",
+      "npm": "hyperframes",
+      "version": "0.10.46",
+      "license": "Apache-2.0",
+      "role": "trusted HTML animation",
+      "stage": "benchmarked in specimen",
+      "installedKiB": 29256,
+      "evidence": "hyper/README.md",
+      "production": false
+    },
+    "Godot": {
+      "system": "Spatial",
+      "source": "https://github.com/godotengine/godot",
+      "stage": "researched only",
+      "evidence": "interop/README.md",
+      "production": false
+    },
+    "JoltPhysics": {
+      "system": "Spatial",
+      "source": "https://github.com/jrouwe/JoltPhysics",
+      "stage": "researched only",
+      "evidence": "interop/README.md",
+      "production": false
+    },
+    "BlenderMCP": {
+      "system": "Spatial",
+      "source": "https://github.com/ahujasid/mcp-for-blender",
+      "stage": "researched only",
+      "evidence": "interop/README.md",
+      "production": false
+    },
+    "EngineWire": {
+      "system": "Spatial",
+      "source": "https://www.enginewire.dev/",
+      "stage": "researched only",
+      "evidence": "interop/README.md",
+      "production": false
+    },
+    "Remotion": {
+      "system": "MotionForge",
+      "source": "https://github.com/remotion-dev/remotion",
+      "stage": "researched only",
+      "evidence": "interop/README.md",
+      "production": false
+    },
+    "TRELLIS.2": {
+      "system": "Spatial",
+      "source": "https://github.com/microsoft/TRELLIS.2",
+      "stage": "researched only",
+      "evidence": "models.md",
+      "production": false
+    },
+    "ComfyUI": {
+      "system": "ImageForge",
+      "source": "https://github.com/Comfy-Org/ComfyUI",
+      "stage": "researched only",
+      "evidence": "models.md",
+      "production": false
+    },
+    "Wan2.2": {
+      "system": "ImageForge",
+      "source": "https://github.com/Wan-Video/Wan2.2",
+      "stage": "researched only",
+      "evidence": "models.md",
+      "production": false
+    },
+    "LTX-2": {
+      "system": "ImageForge",
+      "source": "https://github.com/Lightricks/LTX-2",
+      "stage": "researched only",
+      "evidence": "models.md",
+      "production": false
+    },
+    "ACE-Step1.5": {
+      "system": "SONIC",
+      "source": "https://github.com/ACE-Music/ACE-Step-1.5",
+      "stage": "researched only",
+      "evidence": "models.md",
+      "production": false
+    },
+    "Chatterbox": {
+      "system": "SONIC",
+      "source": "https://github.com/resemble-ai/chatterbox",
+      "stage": "researched only",
+      "evidence": "models.md",
+      "production": false
+    },
+    "MMAudio": {
+      "system": "SONIC",
+      "source": "https://github.com/hkchengrex/MMAudio",
+      "stage": "researched only",
+      "evidence": "models.md",
+      "production": false
+    },
+    "LYGIA": {
+      "system": "LightForge",
+      "source": "https://github.com/patriciogonzalezvivo/lygia",
+      "npm": "lygia",
+      "version": "1.4.1",
+      "stage": "license hold",
+      "evidence": "review/LYGIA-license.md",
+      "production": false
+    },
+    "FFmpeg": {
+      "system": "MotionForge",
+      "source": "https://ffmpeg.org/",
+      "version": "8.1.1",
+      "stage": "existing host decoder verified",
+      "evidence": "hyper/probe.log",
+      "production": false
+    },
+    "Spark-RF011": {
+      "system": "RenderForge",
+      "source": "https://github.com/sparkjsdev/spark",
+      "npm": "@sparkjsdev/spark",
+      "version": "2.4.0",
+      "license": "MIT",
+      "role": "Local offline still control with test-only adapter",
+      "stage": "executed on Solstice, external evaluation only",
+      "evidence": "../../RenderForge/Ceiling/gaussian/proof/spark.json",
+      "production": false
+    },
+    "SplatTransform-RF011": {
+      "system": "RenderForge",
+      "source": "https://github.com/playcanvas/splat-transform",
+      "npm": "@playcanvas/splat-transform",
+      "version": "3.13.1",
+      "license": "MIT",
+      "role": "Compressed PLY exchange and coordinate round trip",
+      "stage": "executed on Solstice, external evaluation only",
+      "evidence": "../../RenderForge/Ceiling/gaussian/proof/exchange.json",
+      "production": false
+    },
+    "Tripo Studio MCP": {
+      "system": "MotionForge",
+      "source": "https://www.tripo3d.ai/product-doc/studio/mcp/mcp-guide",
+      "version": "skill 0.1.16",
+      "license": "Studio entitlement",
+      "role": "OAuth catalog and presets only",
+      "stage": "isolated test",
+      "evidence": "animation-inventory.json",
+      "production": false
+    },
+    "Blender Rigify": {
+      "system": "MotionForge",
+      "source": "https://docs.blender.org/manual/en/4.5/addons/rigging/rigify/",
+      "version": "4.5.18 LTS bundle",
+      "license": "Blender GPL",
+      "role": "Human rig generation and automated weight fixture",
+      "stage": "isolated test",
+      "evidence": "animation-inventory.json",
+      "production": false
+    },
+    "Rokoko": {
+      "system": "MotionForge",
+      "source": "https://github.com/Rokoko/rokoko-studio-live-blender",
+      "version": "1.4.4",
+      "license": "LGPL-3.0",
+      "role": "Offline retarget on related rigs",
+      "stage": "isolated test",
+      "evidence": "animation-inventory.json",
+      "production": false
+    },
+    "Quaternius UAL 1": {
+      "system": "MotionForge",
+      "source": "https://quaternius.itch.io/universal-animation-library",
+      "version": "Standard 1",
+      "license": "CC0-1.0",
+      "role": "Animation GLB import",
+      "stage": "isolated test",
+      "evidence": "animation-inventory.json",
+      "production": false
+    },
+    "Quaternius UAL 2": {
+      "system": "MotionForge",
+      "source": "https://quaternius.itch.io/universal-animation-library-2",
+      "version": "Standard 2",
+      "license": "CC0-1.0",
+      "role": "Animation GLB import",
+      "stage": "isolated test",
+      "evidence": "animation-inventory.json",
+      "production": false
+    }
+  },
+  "operations": {
+    "asOf": "2026-12-20",
+    "workspace": "04_Engines/MotionForge/Inventory-001/",
+    "operations": {
+      "Tripo Studio preset discovery": {
+        "availability": "Studio MCP OAuth",
+        "access": "tripo_list_motion_presets · python3 src/presets.py",
+        "observed": "106 distinct presets, 101 bipeds, paged retrieval",
+        "limits": "Refresh IDs before choosing a production clip",
+        "cost": "Read only",
+        "evidence": {
+          "04_Engines/MotionForge/Inventory-001/proof/presets.json": "469cf04e763eda1ab5ae257ebb723a357685f161b5daa01a5916607ae58ec181",
+          "04_Engines/MotionForge/Inventory-001/proof/tripo.json": "7b3bc40941b52844cb2a52a7933d8566f8c8c001e9a22588d33e99c044a51fac"
+        }
+      },
+      "Tripo rigging and animation": {
+        "availability": "Studio MCP OAuth",
+        "access": "tripo_rig_model",
+        "observed": "Schema offers 8 topologies and 6 rig conventions including Mixamo",
+        "limits": "No paid execution or quality verification",
+        "cost": "20 reference row",
+        "evidence": {
+          "04_Engines/MotionForge/Inventory-001/proof/tripo.json": "7b3bc40941b52844cb2a52a7933d8566f8c8c001e9a22588d33e99c044a51fac",
+          "04_Engines/MotionForge/Inventory-001/proof/cost.json": "7d29c6824a3ff9c7667ed06140aa109ac59bc0ebe1b8878baf1e035a1cf7c60a"
+        }
+      },
+      "Tripo text-to-motion": {
+        "availability": "Studio MCP OAuth",
+        "access": "tripo_text_to_motion",
+        "observed": "Schema accepts 1–5 segments, 1–10 seconds each",
+        "limits": "Motion creation untested",
+        "cost": "20 reference, unit unspecified",
+        "evidence": {
+          "04_Engines/MotionForge/Inventory-001/proof/tripo.json": "7b3bc40941b52844cb2a52a7933d8566f8c8c001e9a22588d33e99c044a51fac",
+          "04_Engines/MotionForge/Inventory-001/proof/cost.json": "7d29c6824a3ff9c7667ed06140aa109ac59bc0ebe1b8878baf1e035a1cf7c60a"
+        }
+      },
+      "Tripo retargeting": {
+        "availability": "Studio MCP OAuth",
+        "access": "tripo_retarget_model",
+        "observed": "Schema accepts preset and user-generated motion IDs on a rigged model",
+        "limits": "Application untested",
+        "cost": "10 per task",
+        "evidence": {
+          "04_Engines/MotionForge/Inventory-001/proof/tripo.json": "7b3bc40941b52844cb2a52a7933d8566f8c8c001e9a22588d33e99c044a51fac",
+          "04_Engines/MotionForge/Inventory-001/proof/cost.json": "7d29c6824a3ff9c7667ed06140aa109ac59bc0ebe1b8878baf1e035a1cf7c60a"
+        }
+      },
+      "Tripo animated export": {
+        "availability": "Studio MCP OAuth",
+        "access": "tripo_export_model",
+        "observed": "Schema offers baked GLB, FBX and USDZ",
+        "limits": "Account quota and export untested",
+        "cost": "0 credits, plan quota may apply",
+        "evidence": {
+          "04_Engines/MotionForge/Inventory-001/proof/tripo.json": "7b3bc40941b52844cb2a52a7933d8566f8c8c001e9a22588d33e99c044a51fac",
+          "04_Engines/MotionForge/Inventory-001/proof/cost.json": "7d29c6824a3ff9c7667ed06140aa109ac59bc0ebe1b8878baf1e035a1cf7c60a"
+        }
+      },
+      "Blender Rigify automatic skinning": {
+        "availability": "BlenderForge 4.5.18 LTS · isolated offline profile",
+        "access": "./blender control",
+        "observed": "Generated human rig, 706 bones, 160 deform, automatic weights on all 362 fixture vertices",
+        "limits": "Test volume only. Human deformation and manual weight painting unqualified",
+        "cost": "Local execution",
+        "evidence": {
+          "04_Engines/MotionForge/Inventory-001/proof/rigify.json": "d03c387686005675fe3f8629e0165331d62da29a19f6d281f58a7759b1143cf8",
+          "04_Engines/MotionForge/Inventory-001/assets/Control.blend": "23eb11a217b236ab48a1dfc597a24956459a70047eb993f4e6e186216603e193"
+        }
+      },
+      "Blender animation and simulation": {
+        "availability": "BlenderForge 4.5.18 LTS · isolated offline profile",
+        "access": "./blender native",
+        "observed": "Shape keys, vertex group weight, Geometry Nodes offset, two NLA strips, motion paths, gravity cloth",
+        "limits": "Small test scenes only. Layer blending and cloth fit untested",
+        "cost": "Local execution",
+        "evidence": {
+          "04_Engines/MotionForge/Inventory-001/proof/native.json": "f23389f68ed705beaf9b6713da925b5b1b3cf9d28c30b14da9ebbfc324b63512"
+        }
+      },
+      "Quaternius Universal Animation Library 1 and 2": {
+        "availability": "CC0 Standard archives locally pinned",
+        "access": "python3 src/restore.py and ./blender retarget",
+        "observed": "Both GLBs imported. 85 distinct clip names including shared A_TPose",
+        "limits": "Root-motion editions catalogued separately. FBX playback untested",
+        "cost": "Local execution",
+        "evidence": {
+          "04_Engines/MotionForge/Inventory-001/proof/libraries.json": "baca5e055ac83bf34a2cfed323dfea366449abe32f6a385eda997d490fd298fa",
+          "04_Engines/MotionForge/Inventory-001/sources.sha256": "dd2f6602aa460e8880b8c7302e0f6e96a9e106ef1e88da31fd3c34d71cf1c04a",
+          "04_Engines/MotionForge/Inventory-001/proof/retarget.json": "f051d7b02ecfd27199f740f6a8d62e48ba0b621b5ff81a6524986f6bc39bcc3c",
+          "04_Engines/MotionForge/Inventory-001/assets/Sources/Q1.zip": "cc73fc4e495b82958207316596317a3f40b9fa38065bde1027937452da537724",
+          "04_Engines/MotionForge/Inventory-001/assets/Sources/Q2.zip": "4008ea208a604773a2b2177d965f0f5d3195498b5bf838c3f5785d68e95f2a68"
+        }
+      },
+      "Rokoko offline retargeting": {
+        "availability": "1.4.4 in isolated BlenderForge profile",
+        "access": "./blender retarget · bpy.ops.rsl.retarget_animation",
+        "observed": "Walk_Loop baked on separate mannequin via 52 mapped bones",
+        "limits": "Shared naming convention. Login, live streaming and unrelated rigs unqualified",
+        "cost": "Local execution",
+        "evidence": {
+          "04_Engines/MotionForge/Inventory-001/assets/Sources/rokoko.zip": "70d7631e2116f773bd7539501c335462116d256a912cf619dfcbcb348e34948a",
+          "04_Engines/MotionForge/Inventory-001/proof/retarget.json": "f051d7b02ecfd27199f740f6a8d62e48ba0b621b5ff81a6524986f6bc39bcc3c",
+          "04_Engines/MotionForge/Inventory-001/assets/Retarget.blend": "8f5d47eae250be121c79730a6b67fcd590dbb374113314fe44b5f43aaed6d047"
+        }
+      },
+      "Baked GLB animation playback": {
+        "availability": "BlenderForge + Three.js r187",
+        "access": "node src/check.mjs and assets/Walk.html",
+        "observed": "33 sampled poses, 65 bones, 2 skinned meshes, 195 tracks",
+        "limits": "Floor crosses y=0 by 1.34 cm. No production integration or sign-off",
+        "cost": "Local execution",
+        "evidence": {
+          "04_Engines/MotionForge/Inventory-001/proof/playback.json": "af70a4f43364d4213c1f6f6aa89800460759174471e13f28f3285b7973bdf566",
+          "04_Engines/MotionForge/Inventory-001/assets/Walk.glb": "b31a1d16421c9440d65164ca53ac3e2a719a085681887a92123d0a0e8d0cb05b",
+          "04_Engines/MotionForge/Inventory-001/assets/Walk.html": "d8101979f1b164689319875c514f69899df36ba5f7aefe8888239ccb90aa1b2f",
+          "04_Engines/MotionForge/Inventory-001/proof/preview.txt": "7e116a6502168a61106ac35cc67f4ffa0cc0e7c418a05212a9b96f60a349d2bf"
+        }
+      }
+    }
+  },
+  "source": "04_Engines/CapabilityForge/EI",
+  "check": "python3 -B 04_Engines/CapabilityForge/EI/inventory.py --check"
+}

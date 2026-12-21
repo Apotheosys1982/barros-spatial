@@ -1,0 +1,62 @@
+[
+  {
+    "id": "blind-A",
+    "cacheHit": false,
+    "key": "309bfe9f99e12a25df0f603e203680e06833e7de0688c6084ab42d60fee89023",
+    "build": "bfe60ba73f8188ef46e8c5c5f24a5cb4970d59d7da0314159d09d95dda0c8dda",
+    "path_origin": "bfe60ba73f8188ef46e8c5c5f24a5cb4970d59d7da0314159d09d95dda0c8dda",
+    "seconds": 64.57107604097109,
+    "tier": "preview",
+    "geometry": "bc7cf889db19e9fd9b2d55c8a505afc18df6d0250a320961d1cbd3ba4a5d1780",
+    "spp": 49,
+    "seed_convergence": {
+      "coarse": true,
+      "fine": false
+    },
+    "linear_delta": 0.07325731962919235,
+    "display_delta": {
+      "coarse": 20.41334409722222,
+      "fine": 26.722226769965282
+    }
+  },
+  {
+    "id": "blind-B",
+    "cacheHit": false,
+    "key": "a152ab61e8604334407b9b41c3a4415b128917f19f0f961113be2bce1b8d61f3",
+    "build": "bfe60ba73f8188ef46e8c5c5f24a5cb4970d59d7da0314159d09d95dda0c8dda",
+    "path_origin": "bfe60ba73f8188ef46e8c5c5f24a5cb4970d59d7da0314159d09d95dda0c8dda",
+    "seconds": 53.1358258749824,
+    "tier": "preview",
+    "geometry": "bc7cf889db19e9fd9b2d55c8a505afc18df6d0250a320961d1cbd3ba4a5d1780",
+    "spp": 49,
+    "seed_convergence": {
+      "coarse": true,
+      "fine": false
+    },
+    "linear_delta": 0.042427532374858856,
+    "display_delta": {
+      "coarse": 15.982328125,
+      "fine": 21.650221192708333
+    }
+  },
+  {
+    "id": "blind-C",
+    "cacheHit": false,
+    "key": "d98360b13f8a0d5a276f5b5a4b5f07f59e15c7a98ef1ef8dfd3fbea914f047d4",
+    "build": "bfe60ba73f8188ef46e8c5c5f24a5cb4970d59d7da0314159d09d95dda0c8dda",
+    "path_origin": "bfe60ba73f8188ef46e8c5c5f24a5cb4970d59d7da0314159d09d95dda0c8dda",
+    "seconds": 45.425514000002295,
+    "tier": "preview",
+    "geometry": "bc7cf889db19e9fd9b2d55c8a505afc18df6d0250a320961d1cbd3ba4a5d1780",
+    "spp": 49,
+    "seed_convergence": {
+      "coarse": true,
+      "fine": false
+    },
+    "linear_delta": 0.1937892585992813,
+    "display_delta": {
+      "coarse": 20.453545138888888,
+      "fine": 30.4000425
+    }
+  }
+]

@@ -1,0 +1,189 @@
+{
+  "report": {
+    "blocked": {
+      "p": {
+        "id": "player",
+        "x": 4.73,
+        "z": 3.989999999999998,
+        "dir": 4,
+        "y": 0,
+        "pose": "idle",
+        "jump": 0,
+        "clock": 0.9333000000000004,
+        "support": null,
+        "turn": -0.41329999999999995
+      },
+      "hidden": [],
+      "calls": 80
+    },
+    "atop": {
+      "p": {
+        "id": "player",
+        "x": 4.73,
+        "z": 3.3133799999999987,
+        "dir": 4,
+        "y": 0.8214,
+        "pose": "idle",
+        "jump": 0,
+        "clock": 1.9498999999999993,
+        "support": "mill-14",
+        "turn": -1.4299000000000008
+      },
+      "hidden": [
+        "mill-frame-1"
+      ],
+      "calls": 82
+    },
+    "restored": {
+      "p": {
+        "id": "player",
+        "x": 4.73,
+        "z": 3.3133799999999987,
+        "dir": 4,
+        "y": 0.8214,
+        "pose": "idle",
+        "jump": 0,
+        "clock": 0.46663800000000005,
+        "support": "mill-14",
+        "turn": -1.9799379999999998
+      },
+      "hidden": [],
+      "calls": 80
+    },
+    "trunk": {
+      "p": {
+        "id": "player",
+        "x": 7,
+        "z": 2.8,
+        "dir": 4,
+        "y": 0.5772,
+        "pose": "idle",
+        "jump": 0,
+        "clock": 0.4332999999999999,
+        "support": "mill-20",
+        "turn": -2.4798380000000004
+      },
+      "hidden": [
+        "mill-frame-1"
+      ],
+      "calls": 69
+    },
+    "canopy": {
+      "p": {
+        "id": "player",
+        "x": 7,
+        "z": -1,
+        "dir": 4,
+        "y": 0,
+        "pose": "idle",
+        "jump": 0,
+        "clock": 0.4334000000000001,
+        "support": null,
+        "turn": -2.9633380000000016
+      },
+      "hidden": [
+        "mill-frame-1"
+      ],
+      "calls": 64
+    },
+    "cleared": {
+      "p": {
+        "id": "player",
+        "x": 3.3600000000000216,
+        "z": -1,
+        "dir": 6,
+        "y": 0,
+        "pose": "walk",
+        "jump": 0,
+        "clock": 1.7999000000000014,
+        "support": null,
+        "turn": -1.2300000000000006
+      },
+      "hidden": [],
+      "calls": 70
+    },
+    "building": {
+      "p": {
+        "id": "player",
+        "x": -3,
+        "z": -4.5,
+        "dir": 6,
+        "y": 0.42,
+        "pose": "idle",
+        "jump": 0,
+        "clock": 0.43329999999999974,
+        "support": null,
+        "turn": -1.7300000000000004
+      },
+      "hidden": [
+        "mill-frame-6"
+      ],
+      "calls": 75
+    },
+    "treetop": {
+      "p": {
+        "id": "player",
+        "x": 7,
+        "z": 3.0199999999999996,
+        "dir": 4,
+        "y": 4.9398,
+        "pose": "idle",
+        "jump": 0,
+        "clock": 1.7665999999999982,
+        "support": "mill-frame-1",
+        "turn": -1.2632999999999996
+      },
+      "hidden": [],
+      "calls": 69
+    },
+    "roof": {
+      "p": {
+        "id": "player",
+        "x": 4.55,
+        "z": -3.7498600000000004,
+        "dir": 4,
+        "y": 4.33,
+        "pose": "idle",
+        "jump": 0,
+        "clock": 1.8000000000000007,
+        "support": "mill-frame-7",
+        "turn": -3.113299999999995
+      },
+      "hidden": [],
+      "calls": 63
+    },
+    "river": {
+      "p": {
+        "id": "player",
+        "x": 3,
+        "z": 1.6,
+        "dir": 4,
+        "y": -0.19,
+        "pose": "idle",
+        "jump": 0,
+        "clock": 0.4331999999999998,
+        "support": null,
+        "turn": -3.596499999999993
+      },
+      "hidden": [],
+      "calls": 90
+    },
+    "edge": {
+      "p": {
+        "id": "player",
+        "x": 11,
+        "z": 9,
+        "dir": 4,
+        "y": 0,
+        "pose": "idle",
+        "jump": 0,
+        "clock": 0.43330000000000124,
+        "support": null,
+        "turn": -4.096499999999993
+      },
+      "hidden": [],
+      "calls": 61
+    }
+  },
+  "errors": []
+}

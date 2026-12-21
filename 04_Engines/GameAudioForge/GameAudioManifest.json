@@ -1,0 +1,21 @@
+{
+  "version": "1.0.0",
+  "work": "GAME-AUDIO-001",
+  "samples": 49,
+  "routes": 35,
+  "states": 7,
+  "sha256": {
+    "AudioEventRegistry.json": "6541d2e676882f18aecd436fba2472f26b9f8678d80ea5792e5260229e49bc37",
+    "AudioMixConfiguration.json": "7065bb7cc03889a0c348ebddc2040685c328da4f1766c0bd5acd2cdfeb09748d",
+    "AudioLicenseRegistry.json": "325975b708148b9351640df18fa0ca7acfb8b5c8a42de9476d22f54769ce43ce",
+    "SoundtrackRegistry.json": "438bdee326688f2712bb6aee772ba91aa91eade585f0095b267f69dd9ac6c735",
+    "SoundAssetRegistry.json": "b82e1b598f5c822f5c5425360b9504c97fb863e0fde87f9def57466db38c1bf0",
+    "embedded.json": "cf0a65cddd10d3e806e064b5df56c15740704ec17576bfbcc8053a33afead092",
+    "produce.py": "5e50578af54eb969bf61802661c768d161f7dcf9c3599437e68857acb8eb439b",
+    "GameAudioManager.js": "1719a8c49b5fce19b4be4c6be6a19c8f24c43e4df743903c4ca4f997b63ea09f",
+    "../WorldForge/dist/index.html": "59a592591616d274853882d09355f0beda2a833c7dea518d7137e0a273688be7",
+    "../../10_Releases/frontier-before-GAME-AUDIO-001.html": "535b203213d60c08a92e8b55316d794aa4a7a15cce9100d042c9259daace2b1d",
+    "../WorldForge/tools/game-audio-qa.mjs": "992e2d3fa4391f9eb2016c89ecf45b0fcb04c4e9bf642d53a3962ff3d081bbe6",
+    "../WorldForge/tools/audio-perf.mjs": "31f5ce0413e421aef333bb0297efc06ea8dd18d5720608e07a2aaa4b1edacfd6"
+  }
+}

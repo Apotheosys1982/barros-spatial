@@ -1,0 +1,691 @@
+{
+  "at": "2026-12-14T06:54:19.799Z",
+  "sha256": "4cdfb4aceec114aac1a73a55a79239a77fbbace6b9f468b5d2118390c15135c6",
+  "errors": [],
+  "before": {
+    "mode": "third",
+    "avatar": "cat",
+    "coat": "lynx",
+    "following": true,
+    "targetAnimal": {
+      "id": "squirrel-2",
+      "species": "squirrel",
+      "position": [
+        2.2,
+        -0.0041085841623813135,
+        6
+      ],
+      "state": "foraging",
+      "range": 3.6499999999999995
+    },
+    "pounce": null,
+    "player": {
+      "position": [
+        5.85,
+        -0.005739244354646138,
+        6
+      ],
+      "velocity": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 1.5707963267948966,
+      "height": 0.59,
+      "grounded": true,
+      "crouched": false,
+      "gait": "idle",
+      "duration": 0.6916666666666667,
+      "ticks": 83,
+      "groundDistance": 0,
+      "gaitPhase": 0,
+      "landings": 0,
+      "jumps": 0,
+      "impacts": 0,
+      "steps": 0,
+      "climbYaw": null,
+      "pouncing": false
+    },
+    "camera": [
+      8.467333934116647,
+      1.3188071071597731,
+      6.000039901822639
+    ],
+    "rotation": [
+      -0.1025528975220998,
+      0.6996269084951697,
+      0.10255180723848593,
+      0.6996343466064494
+    ],
+    "yaw": 1.5707963267948966,
+    "pitch": -0.15707963267948966,
+    "fov": 68,
+    "flightSpeed": 10,
+    "flightVelocity": [
+      0,
+      0,
+      0
+    ],
+    "obstruction": 1,
+    "transitioning": false,
+    "cameraEffects": {
+      "eye": 0.47,
+      "bob": 0,
+      "lateral": 0,
+      "roll": 0,
+      "landing": 0,
+      "fov": 68
+    },
+    "settings": {
+      "intensity": 0.58,
+      "fov": 68,
+      "reducedMotion": false,
+      "enabled": true,
+      "sprintFov": true
+    },
+    "audio": {
+      "muted": true,
+      "volume": 0.34,
+      "played": 0,
+      "state": "inactive"
+    },
+    "captured": true,
+    "lookCapture": "locked",
+    "solids": 489,
+    "attachmentVisible": true,
+    "proxyVisible": false,
+    "catVisible": true,
+    "stunt": null,
+    "lastStunt": null
+  },
+  "launch": {
+    "mode": "third",
+    "avatar": "cat",
+    "coat": "lynx",
+    "following": true,
+    "targetAnimal": null,
+    "pounce": {
+      "id": "squirrel-2",
+      "species": "squirrel",
+      "elapsed": 0.01669999999999982,
+      "speed": 12.27,
+      "heading": 1.5707963267948966
+    },
+    "player": {
+      "position": [
+        5.6455,
+        0.07138575564535385,
+        6
+      ],
+      "velocity": [
+        -12.27,
+        4.553333333333333,
+        -7.513208112769011e-16
+      ],
+      "yaw": 1.5707963267948966,
+      "height": 0.59,
+      "grounded": false,
+      "crouched": false,
+      "gait": "airborne",
+      "duration": 1.7833333333333294,
+      "ticks": 214,
+      "groundDistance": 0,
+      "gaitPhase": 0,
+      "landings": 0,
+      "jumps": 1,
+      "impacts": 0,
+      "steps": 0,
+      "climbYaw": null,
+      "pouncing": true
+    },
+    "camera": [
+      8.411773065610253,
+      1.339781427738228,
+      6.000000000000035
+    ],
+    "rotation": [
+      -0.09419762852206538,
+      0.7008043998012675,
+      0.09419762852206456,
+      0.7008043998012736
+    ],
+    "yaw": 1.5707963267948966,
+    "pitch": -0.15707963267948966,
+    "fov": 68,
+    "flightSpeed": 10,
+    "flightVelocity": [
+      0,
+      0,
+      0
+    ],
+    "obstruction": 1,
+    "transitioning": false,
+    "cameraEffects": {
+      "eye": 0.47,
+      "bob": 0,
+      "lateral": 0,
+      "roll": 0,
+      "landing": 0,
+      "fov": 68
+    },
+    "settings": {
+      "intensity": 0.58,
+      "fov": 68,
+      "reducedMotion": false,
+      "enabled": true,
+      "sprintFov": true
+    },
+    "audio": {
+      "muted": true,
+      "volume": 0.34,
+      "played": 0,
+      "state": "inactive"
+    },
+    "captured": true,
+    "lookCapture": "locked",
+    "solids": 489,
+    "attachmentVisible": true,
+    "proxyVisible": false,
+    "catVisible": true,
+    "stunt": null,
+    "lastStunt": null
+  },
+  "contact": {
+    "total": 21,
+    "tags": 1,
+    "lastTag": "squirrel",
+    "respawns": 0,
+    "confetti": 112,
+    "fleeing": 0,
+    "animals": [
+      {
+        "id": "rabbit-0",
+        "species": "rabbit",
+        "position": [
+          -1.55,
+          0,
+          5.15
+        ],
+        "state": "foraging"
+      },
+      {
+        "id": "bird-1",
+        "species": "bird",
+        "position": [
+          0.9,
+          0,
+          4.85
+        ],
+        "state": "foraging"
+      },
+      {
+        "id": "squirrel-2",
+        "species": "squirrel",
+        "position": [
+          2.112144786823512,
+          -0.003479280288819422,
+          5.9654302690643
+        ],
+        "state": "respawning"
+      },
+      {
+        "id": "bird-3",
+        "species": "bird",
+        "position": [
+          -4.587890166065757,
+          -0.16605884833596762,
+          6.895608596647603
+        ],
+        "state": "roaming"
+      },
+      {
+        "id": "rabbit-4",
+        "species": "rabbit",
+        "position": [
+          -8,
+          -1.313645315476496,
+          9
+        ],
+        "state": "foraging"
+      },
+      {
+        "id": "bird-5",
+        "species": "bird",
+        "position": [
+          11.863480791078395,
+          0.8754281053394309,
+          18.130393832652047
+        ],
+        "state": "roaming"
+      },
+      {
+        "id": "squirrel-6",
+        "species": "squirrel",
+        "position": [
+          -14,
+          -1.509386845768669,
+          0
+        ],
+        "state": "foraging"
+      },
+      {
+        "id": "bird-7",
+        "species": "bird",
+        "position": [
+          -17,
+          -0.7311966915795286,
+          -7
+        ],
+        "state": "foraging"
+      },
+      {
+        "id": "rabbit-8",
+        "species": "rabbit",
+        "position": [
+          -28,
+          0.6065285594118464,
+          15
+        ],
+        "state": "foraging"
+      },
+      {
+        "id": "rabbit-9",
+        "species": "rabbit",
+        "position": [
+          7.826781238718131,
+          0.006650883785161828,
+          -5.954211043131222
+        ],
+        "state": "roaming"
+      },
+      {
+        "id": "bird-10",
+        "species": "bird",
+        "position": [
+          10.70432035656334,
+          0.29000295223875483,
+          -3.63160842572589
+        ],
+        "state": "roaming"
+      },
+      {
+        "id": "squirrel-11",
+        "species": "squirrel",
+        "position": [
+          16.6083924600275,
+          -0.05904319881675554,
+          -13.273917982083837
+        ],
+        "state": "foraging"
+      },
+      {
+        "id": "bird-12",
+        "species": "bird",
+        "position": [
+          4.722569986046968,
+          1.8692690724015062,
+          -15.158212777910562
+        ],
+        "state": "flying"
+      },
+      {
+        "id": "rabbit-13",
+        "species": "rabbit",
+        "position": [
+          -3.7528132512496755,
+          1.0681318791644674,
+          -16.323761350378252
+        ],
+        "state": "foraging"
+      },
+      {
+        "id": "squirrel-14",
+        "species": "squirrel",
+        "position": [
+          -12,
+          -0.3830323134690909,
+          -19
+        ],
+        "state": "foraging"
+      },
+      {
+        "id": "rabbit-15",
+        "species": "rabbit",
+        "position": [
+          22.951280578746104,
+          -0.38505323058859403,
+          22.84362289183128
+        ],
+        "state": "roaming"
+      },
+      {
+        "id": "bird-16",
+        "species": "bird",
+        "position": [
+          -20.152719724225587,
+          1.106510735850162,
+          28.71957120749287
+        ],
+        "state": "foraging"
+      },
+      {
+        "id": "squirrel-17",
+        "species": "squirrel",
+        "position": [
+          2,
+          -0.684743170531324,
+          18
+        ],
+        "state": "foraging"
+      },
+      {
+        "id": "bird-18",
+        "species": "bird",
+        "position": [
+          18,
+          -0.7871499839106428,
+          -30
+        ],
+        "state": "foraging"
+      },
+      {
+        "id": "rabbit-19",
+        "species": "rabbit",
+        "position": [
+          -22.280064544864633,
+          -0.6185975292827184,
+          -32.74464909418591
+        ],
+        "state": "roaming"
+      },
+      {
+        "id": "squirrel-20",
+        "species": "squirrel",
+        "position": [
+          -13.134845019133737,
+          0.7417983826331277,
+          29.04448962877298
+        ],
+        "state": "roaming"
+      }
+    ],
+    "bats": 0,
+    "score": {
+      "points": 200,
+      "best": 200,
+      "combo": 1,
+      "remaining": 10,
+      "tags": 1,
+      "collection": [
+        "squirrel"
+      ],
+      "sets": 0,
+      "last": {
+        "species": "squirrel",
+        "points": 200,
+        "pounce": true,
+        "combo": 1,
+        "set": false
+      }
+    }
+  },
+  "after": {
+    "total": 21,
+    "tags": 1,
+    "lastTag": "squirrel",
+    "respawns": 1,
+    "confetti": 0,
+    "fleeing": 1,
+    "animals": [
+      {
+        "id": "rabbit-0",
+        "species": "rabbit",
+        "position": [
+          -1.2351571299106099,
+          0,
+          5.220411732528264
+        ],
+        "state": "roaming"
+      },
+      {
+        "id": "bird-1",
+        "species": "bird",
+        "position": [
+          -11.24130033898293,
+          2.58903484170615,
+          4.966528235951467
+        ],
+        "state": "fleeing"
+      },
+      {
+        "id": "squirrel-2",
+        "species": "squirrel",
+        "position": [
+          21.608402953948826,
+          -0.12784202920988616,
+          23.371936860028654
+        ],
+        "state": "foraging"
+      },
+      {
+        "id": "bird-3",
+        "species": "bird",
+        "position": [
+          -4.204284227081289,
+          -0.11980762225915395,
+          6.798437505332923
+        ],
+        "state": "foraging"
+      },
+      {
+        "id": "rabbit-4",
+        "species": "rabbit",
+        "position": [
+          -8.528755669660926,
+          -1.4561753771126977,
+          8.445729930806959
+        ],
+        "state": "roaming"
+      },
+      {
+        "id": "bird-5",
+        "species": "bird",
+        "position": [
+          11.414741969022023,
+          0.7785392472439907,
+          18.558998534729486
+        ],
+        "state": "foraging"
+      },
+      {
+        "id": "squirrel-6",
+        "species": "squirrel",
+        "position": [
+          -13.017258075357208,
+          -0.8302494296346586,
+          -0.9489273450338875
+        ],
+        "state": "roaming"
+      },
+      {
+        "id": "bird-7",
+        "species": "bird",
+        "position": [
+          -16.60685238900271,
+          -0.713198309197899,
+          -6.639434323922676
+        ],
+        "state": "foraging"
+      },
+      {
+        "id": "rabbit-8",
+        "species": "rabbit",
+        "position": [
+          -27.407871576015985,
+          0.47032749971879817,
+          15.6921408612307
+        ],
+        "state": "foraging"
+      },
+      {
+        "id": "rabbit-9",
+        "species": "rabbit",
+        "position": [
+          7.746209841462194,
+          0.005333653441605505,
+          -5.882390952735048
+        ],
+        "state": "foraging"
+      },
+      {
+        "id": "bird-10",
+        "species": "bird",
+        "position": [
+          10.968761048386614,
+          0.29701130763138206,
+          -3.7271424074805095
+        ],
+        "state": "foraging"
+      },
+      {
+        "id": "squirrel-11",
+        "species": "squirrel",
+        "position": [
+          16.589316316685753,
+          -0.06295154643682947,
+          -13.308059630619024
+        ],
+        "state": "foraging"
+      },
+      {
+        "id": "bird-12",
+        "species": "bird",
+        "position": [
+          6.638406023958717,
+          0.1937936668939209,
+          -15.212164059539862
+        ],
+        "state": "roaming"
+      },
+      {
+        "id": "rabbit-13",
+        "species": "rabbit",
+        "position": [
+          -4.147792208289459,
+          0.32127069686010573,
+          -14.576831606208934
+        ],
+        "state": "foraging"
+      },
+      {
+        "id": "squirrel-14",
+        "species": "squirrel",
+        "position": [
+          -12.82810191682021,
+          -0.4224842458075573,
+          -17.95934644873102
+        ],
+        "state": "foraging"
+      },
+      {
+        "id": "rabbit-15",
+        "species": "rabbit",
+        "position": [
+          23.12174368349808,
+          -0.28649439296974466,
+          21.819454578565093
+        ],
+        "state": "foraging"
+      },
+      {
+        "id": "bird-16",
+        "species": "bird",
+        "position": [
+          -20.153703374890192,
+          1.1058489084788714,
+          28.724205885168427
+        ],
+        "state": "foraging"
+      },
+      {
+        "id": "squirrel-17",
+        "species": "squirrel",
+        "position": [
+          2.7283443493076844,
+          -0.49396075693479513,
+          19.630614220843334
+        ],
+        "state": "foraging"
+      },
+      {
+        "id": "bird-18",
+        "species": "bird",
+        "position": [
+          17.053721425786478,
+          -0.5088914671929778,
+          -30.214543380547315
+        ],
+        "state": "foraging"
+      },
+      {
+        "id": "rabbit-19",
+        "species": "rabbit",
+        "position": [
+          -22.732729017588746,
+          -0.6100528486313679,
+          -32.3319289364243
+        ],
+        "state": "foraging"
+      },
+      {
+        "id": "squirrel-20",
+        "species": "squirrel",
+        "position": [
+          -14.308621870461339,
+          0.9976811742664913,
+          29.431755667321244
+        ],
+        "state": "foraging"
+      }
+    ],
+    "bats": 0,
+    "score": {
+      "points": 200,
+      "best": 200,
+      "combo": 1,
+      "remaining": 7.58349999999997,
+      "tags": 1,
+      "collection": [
+        "squirrel"
+      ],
+      "sets": 0,
+      "last": {
+        "species": "squirrel",
+        "points": 200,
+        "pounce": true,
+        "combo": 1,
+        "set": false
+      }
+    }
+  },
+  "respawnDistance": 26.13600111379868,
+  "classic": {
+    "points": 150,
+    "best": 200,
+    "combo": 1,
+    "remaining": 10,
+    "tags": 1,
+    "collection": [
+      "rabbit"
+    ],
+    "sets": 0,
+    "last": {
+      "species": "rabbit",
+      "points": 150,
+      "pounce": true,
+      "combo": 1,
+      "set": false
+    }
+  },
+  "passed": true
+}

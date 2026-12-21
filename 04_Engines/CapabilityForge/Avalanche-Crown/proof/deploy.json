@@ -1,0 +1,10 @@
+{
+  "site_id": "d0a41123-cd35-45d2-9eee-6a830257bb1f",
+  "site_name": "alpine-supernova",
+  "deploy_id": "6b28993790b1de4ed90e83b1",
+  "deploy_url": "https://6b28993790b1de4ed90e83b1--alpine-supernova.netlify.app",
+  "logs": "https://app.netlify.com/projects/alpine-supernova/deploys/6b28993790b1de4ed90e83b1",
+  "function_logs": "https://app.netlify.com/projects/alpine-supernova/logs/functions",
+  "edge_function_logs": "https://app.netlify.com/projects/alpine-supernova/logs/edge-functions",
+  "url": "https://alpine-supernova.netlify.app"
+}

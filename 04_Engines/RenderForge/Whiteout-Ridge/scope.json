@@ -1,0 +1,319 @@
+{
+  "order": "RF-GAME-014C",
+  "continues": [
+    "RF-GAME-014B"
+  ],
+  "build": "WHITEOUT.html",
+  "inventory": [
+    "baseline",
+    "snowFoley",
+    "reportFoley",
+    "sourceLicenses",
+    "threeRoundBurst",
+    "projectile",
+    "sceneryCollision",
+    "droneCollision",
+    "orangeFlash",
+    "hotSparks",
+    "gesture",
+    "zoom",
+    "desktop",
+    "touchRoute",
+    "offline",
+    "netlify",
+    "artReview",
+    "projection",
+    "reload",
+    "anatomy",
+    "brass",
+    "scope2x",
+    "cycle"
+  ],
+  "pinned": {
+    "WHITEOUT.html": "ffaf3ad66d83ff9f95303b61a19512ed48cff24b31faf0daad3fb4c58ee9d8cc",
+    "BLACKBOX.json": "1a0a5e9210d3cd75d207fe2e68a4d6f993069e9aab6bf503e35f597438e2d88f"
+  },
+  "requirements": [
+    {
+      "RequirementId": "baseline",
+      "OriginalInstruction": "baseline",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/legacy-check.json",
+        "proof/other-preserved.log"
+      ]
+    },
+    {
+      "RequirementId": "snowFoley",
+      "OriginalInstruction": "snowFoley",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "foley/snow.bin",
+        "proof/demo.mp3"
+      ]
+    },
+    {
+      "RequirementId": "reportFoley",
+      "OriginalInstruction": "reportFoley",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "foley/shot.bin",
+        "proof/demo.mp3"
+      ]
+    },
+    {
+      "RequirementId": "sourceLicenses",
+      "OriginalInstruction": "sourceLicenses",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "foley/sources.json"
+      ]
+    },
+    {
+      "RequirementId": "threeRoundBurst",
+      "OriginalInstruction": "threeRoundBurst",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/live/gestures.json"
+      ]
+    },
+    {
+      "RequirementId": "projectile",
+      "OriginalInstruction": "projectile",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/collision.json"
+      ]
+    },
+    {
+      "RequirementId": "sceneryCollision",
+      "OriginalInstruction": "sceneryCollision",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/collision.json"
+      ]
+    },
+    {
+      "RequirementId": "droneCollision",
+      "OriginalInstruction": "droneCollision",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/collision.json"
+      ]
+    },
+    {
+      "RequirementId": "orangeFlash",
+      "OriginalInstruction": "orangeFlash",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/flash.jpg"
+      ]
+    },
+    {
+      "RequirementId": "hotSparks",
+      "OriginalInstruction": "hotSparks",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/impact.jpg"
+      ]
+    },
+    {
+      "RequirementId": "gesture",
+      "OriginalInstruction": "gesture",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/live/gestures.json"
+      ]
+    },
+    {
+      "RequirementId": "zoom",
+      "OriginalInstruction": "zoom",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/live/zoom.jpg"
+      ]
+    },
+    {
+      "RequirementId": "desktop",
+      "OriginalInstruction": "desktop",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/desktop-check.log"
+      ]
+    },
+    {
+      "RequirementId": "touchRoute",
+      "OriginalInstruction": "touchRoute",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/phone/mission.json"
+      ]
+    },
+    {
+      "RequirementId": "offline",
+      "OriginalInstruction": "offline",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/clean.log"
+      ]
+    },
+    {
+      "RequirementId": "netlify",
+      "OriginalInstruction": "netlify",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/hosting.json",
+        "proof/live.log"
+      ]
+    },
+    {
+      "RequirementId": "artReview",
+      "OriginalInstruction": "artReview",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Pending",
+      "VerificationStatus": "Pending",
+      "OutstandingWork": "Operator review of visuals and sound on device",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/live/game.jpg"
+      ]
+    },
+    {
+      "RequirementId": "projection",
+      "OriginalInstruction": "Matched foreground",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "ridge/art.lock.json",
+        "proof/hip.jpg"
+      ]
+    },
+    {
+      "RequirementId": "reload",
+      "OriginalInstruction": "Frames 2\u20135 reload",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/reload.jpg"
+      ]
+    },
+    {
+      "RequirementId": "anatomy",
+      "OriginalInstruction": "Replace hand with relaxed five digit grip",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/hand.jpg"
+      ]
+    },
+    {
+      "RequirementId": "brass",
+      "OriginalInstruction": "Rightward casings",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/cases.jpg"
+      ]
+    },
+    {
+      "RequirementId": "scope2x",
+      "OriginalInstruction": "Circular zoom with white dot",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/live/zoom.jpg"
+      ]
+    },
+    {
+      "RequirementId": "cycle",
+      "OriginalInstruction": "Manual and automatic reload",
+      "AssignedResponsibility": "RF-GAME-014",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/cycle.json"
+      ]
+    }
+  ]
+}

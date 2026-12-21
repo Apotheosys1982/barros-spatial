@@ -1,0 +1,7 @@
+# Independent landscape review · architecture
+
+Inspected refined.png, hero.jpg and alternate.jpg at their supplied sizes, plus shelf.jpg and sun.jpg. The strongest correspondence to the selected middle study is the left foreground face of hero. Copper bedding cuts through deeper violet slate, interrupted by vertical joints, and follows the tilted ridgeline. The pale right saddle recedes behind successive cooler shadow planes. Snow caps remain faceted in a few places. Their repeated patches on the centre ridge have less variation than the reference.
+
+The alternate angle confirms that directional detail persists around the terrain. The high flat centre is a building seat, so verify its concealment beneath the drum. Vertical grooves and sheltered deposits at the edge of shelf read better than the distant peaks, whose pointed crests are still quite regular. The skyward exposure in sun.jpg holds the warm saddle. The cloud layer is softer and more continuous than the reference billows and can read as a rippled surface. The fixed light leaves these camera-facing rock planes cooler than the concept. Do not invent a second sun to paint them orange.
+
+Proceed to integrated review. The real-time geometry, slope deposition and mineral detail justify inspection with the architecture. The differences in skyline, cloud depth and snow silhouettes remain open artistic limitations. This review does not confer operator approval.

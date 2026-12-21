@@ -1,0 +1,24 @@
+{
+  "demo": "https://microsoft-trellis-2.hf.space/gradio_api/",
+  "sha256": "e3e1ed5fa56a19a1244a61a551ba0f3b3304da505f534381003d1028cec88500",
+  "params": [
+    0,
+    "1024",
+    7.5,
+    0.7,
+    12,
+    5.0,
+    7.5,
+    0.5,
+    12,
+    3.0,
+    1.0,
+    0.0,
+    12,
+    3.0,
+    300000,
+    2048
+  ],
+  "failure": "preprocess_image data: \"404: Not Found\"",
+  "seconds": 0.6882857910241
+}

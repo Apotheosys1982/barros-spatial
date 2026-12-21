@@ -1,0 +1,11 @@
+Sat Dec 19 20:04:23 UTC 2026
+Now drawing from 'AC Power'
+ -InternalBattery-0 (id=22610019)	22%; charging; 7:43 remaining present: true
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+Note: No CPU power status has been recorded
+vm.swapusage: total = 2048.00M  used = 805.38M  free = 1242.62M  (encrypted)
+The system has 8589934592 (524288 pages with a page size of 16384).
+System-wide memory free percentage: 52%
+Filesystem      Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s5   228Gi   186Gi    19Gi    91%    1.9M  195M    1%   /System/Volumes/Data

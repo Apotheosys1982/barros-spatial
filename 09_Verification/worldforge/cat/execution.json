@@ -1,0 +1,69 @@
+{
+  "passed": [
+    {
+      "name": "3D model and first/third-person controls",
+      "detail": 62
+    },
+    {
+      "name": "Third-person cat uses E at the front door",
+      "detail": true
+    },
+    {
+      "name": "Cat uses E and walks into the cabin",
+      "detail": [
+        0,
+        0.14,
+        1.3604166666666622
+      ]
+    },
+    {
+      "name": "Cabin climb and walkable actual roof slope",
+      "detail": {
+        "eave": [
+          2.4198333333333255,
+          3.6045701166233215,
+          1.5
+        ],
+        "slope": [
+          0.9789999999999949,
+          4.35991607621928,
+          1.5
+        ]
+      }
+    },
+    {
+      "name": "Swimming, diving, surfacing and climbing out onto patio",
+      "detail": {
+        "surface": [
+          1.4475069444444493,
+          -0.45999999999999996,
+          -8.25
+        ],
+        "patio": [
+          -4.6444166666666495,
+          0.11699999999999999,
+          -8.25
+        ]
+      }
+    },
+    {
+      "name": "Climb a tree trunk",
+      "detail": [
+        -26.26427798909445,
+        1.1674290552752928,
+        -22.441128722392023
+      ]
+    },
+    {
+      "name": "Human mode and offline runtime preserved",
+      "detail": 1.82
+    }
+  ],
+  "errors": [],
+  "chrome": "158.0.8127.108",
+  "offline": true,
+  "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+  "buildSHA256": "fa41b4145fdb2a04bb85bdc8b30e1bc13f24b7a956813f8dcf54ee576e484071",
+  "method": "Offline local Google Chrome driven by WorldForge cat-qa.mjs",
+  "results": "passed"
+}

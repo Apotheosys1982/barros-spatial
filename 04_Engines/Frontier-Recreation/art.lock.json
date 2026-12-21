@@ -1,0 +1,143 @@
+[
+  {
+    "gate": 1,
+    "asset": "fg-recreation-001-set-a",
+    "decision": {
+      "status": "pass",
+      "brief": "art/brief.md",
+      "refinement": "art/refined.png",
+      "decision": "art/decision.md"
+    },
+    "files": {
+      "brief": "931a78c12ae248af63df67df179d3d57934c75c2b9842dd3c9fa49f2d6e5c8e7",
+      "refinement": "ec4711cfbb06ea2f739a1eb7be05e5ae196d9dd88d21c0ec41bed23825f8cbe7",
+      "decision": "8b8b60ec83d10f141a2ac2f3560c543e3a077258f5004d70e1f4600d2480c42a",
+      "candidate/A": "6d3433473d7ba1586beb89647654bd2948d50c92a6c3e3ff4e47a43577997079",
+      "candidate/B": "6d3433473d7ba1586beb89647654bd2948d50c92a6c3e3ff4e47a43577997079",
+      "candidate/C": "6d3433473d7ba1586beb89647654bd2948d50c92a6c3e3ff4e47a43577997079"
+    },
+    "parent": null,
+    "candidates": {
+      "A": [
+        "art/concepts.png",
+        "top"
+      ],
+      "B": [
+        "art/concepts.png",
+        "center"
+      ],
+      "C": [
+        "art/concepts.png",
+        "bottom"
+      ]
+    },
+    "selected": "A",
+    "reviews": {
+      "sports": "art/review-1.md",
+      "physics": "art/review-2.md"
+    },
+    "reviewHashes": {
+      "sports": "ec809d9367a59f928c14aa221630712bdfa5ab3fe1ad77948f59052b96016c9a",
+      "physics": "437d28dfd8ca4d5e5fd270438a58ab5f635c7541a972fd717fef23922b8cee71"
+    },
+    "corrections": [],
+    "sha256": "65df69bce2a76cd6868f05226941d3649c8a9755104033c961807da412e64a9b"
+  },
+  {
+    "gate": 2,
+    "asset": "fg-recreation-001-set-a",
+    "decision": {
+      "status": "pass",
+      "front": "art/refined.png",
+      "side": "art/refined.png",
+      "threeQuarter": "art/refined.png",
+      "closeup": "art/refined.png",
+      "construction": "art/refined.png",
+      "specification": "art/spec.md"
+    },
+    "files": {
+      "front": "ec4711cfbb06ea2f739a1eb7be05e5ae196d9dd88d21c0ec41bed23825f8cbe7",
+      "side": "ec4711cfbb06ea2f739a1eb7be05e5ae196d9dd88d21c0ec41bed23825f8cbe7",
+      "threeQuarter": "ec4711cfbb06ea2f739a1eb7be05e5ae196d9dd88d21c0ec41bed23825f8cbe7",
+      "closeup": "ec4711cfbb06ea2f739a1eb7be05e5ae196d9dd88d21c0ec41bed23825f8cbe7",
+      "construction": "ec4711cfbb06ea2f739a1eb7be05e5ae196d9dd88d21c0ec41bed23825f8cbe7",
+      "specification": "03cfeb284cd7b941d6116bb5f86758d22993d95c14d243b887570b590e74065a"
+    },
+    "parent": "65df69bce2a76cd6868f05226941d3649c8a9755104033c961807da412e64a9b",
+    "corrections": [],
+    "sha256": "03f2f598234ca44fe18c8b75a03370d9ed2c7c37f3302123c5576e6e940b3e95"
+  },
+  {
+    "gate": 3,
+    "asset": "fg-recreation-001-set-a",
+    "decision": {
+      "status": "pass",
+      "model": "art/sources.json",
+      "meshCheck": "art/mesh.json",
+      "comparison": "art/qa.md"
+    },
+    "files": {
+      "model": "12e0844445a4ed67864f5b0ffe485e3e7732e2bc558defee9bad2a6e9385fd06",
+      "meshCheck": "84992f339e878cc66c6f1e0d68ef6b17e1ca1e628585eea23415b39c0e152b55",
+      "comparison": "469df0d9ec472674ac644870523d5eafda34259c9d487b086a7dbfc6d96c7261"
+    },
+    "parent": "03f2f598234ca44fe18c8b75a03370d9ed2c7c37f3302123c5576e6e940b3e95",
+    "corrections": [],
+    "sha256": "e729e03dec7940135b93ff1414a1db4f8ae395b8241c678289e63f57e7e7563d"
+  },
+  {
+    "gate": 4,
+    "asset": "fg-recreation-001-set-a",
+    "decision": {
+      "status": "pass",
+      "texture": "artwork/FG-FIDELITY-004/oak.jpg",
+      "channels": "src/habitat-studio.js",
+      "detailRender": "evidence/sports-foot.jpg",
+      "assessment": "art/assessment.md"
+    },
+    "files": {
+      "texture": "5485901b1b68249379f290d190607d7632f1b9953122f3c55ed99f53731b116b",
+      "channels": "6b295c76faea1472b7d433dd668ebda79667b2c332d4fdbde7d68bfe0ec6a4ef",
+      "detailRender": "898af29ec72af2755a1677a0796f1d8bde3e3cdfedf7868c45a871e38d7db617",
+      "assessment": "82d3ba2e5c9b8a7a6c14775e392e299525a181c45c357ae4176696fc74c8d1b7"
+    },
+    "parent": "e729e03dec7940135b93ff1414a1db4f8ae395b8241c678289e63f57e7e7563d",
+    "corrections": [
+      {
+        "record": {
+          "gate": 4,
+          "failure": "evidence/sports-foot-rejected.jpg",
+          "action": "art/assessment.md",
+          "recheck": "evidence/sports-foot.jpg"
+        },
+        "files": {
+          "failure": "3039f3617b193225844b6ca0d4a34f058bd55df32a6b9280d39778794bca010c",
+          "action": "82d3ba2e5c9b8a7a6c14775e392e299525a181c45c357ae4176696fc74c8d1b7",
+          "recheck": "898af29ec72af2755a1677a0796f1d8bde3e3cdfedf7868c45a871e38d7db617"
+        }
+      }
+    ],
+    "sha256": "148f8cee1cc0bf818610e4333461f3eac769032070f07362148b50e0da3b92b6"
+  },
+  {
+    "gate": 5,
+    "asset": "fg-recreation-001-set-a",
+    "decision": {
+      "status": "pass",
+      "hero": "evidence/habitat-hero.jpg",
+      "alternate": "evidence/bounce-deck.jpg",
+      "comparison": "art/assessment.md",
+      "qaReviewer": "fgreview",
+      "qa": "art/qa.md"
+    },
+    "files": {
+      "hero": "a5b97805c0fd2154981e1ebc05ed50ee3c0e67142b16034a96bca7b645a98ce2",
+      "alternate": "3107331a92f288dd1bab0dcf4018f708761c0b2fd3d223491982d01538783b19",
+      "comparison": "82d3ba2e5c9b8a7a6c14775e392e299525a181c45c357ae4176696fc74c8d1b7",
+      "qa": "469df0d9ec472674ac644870523d5eafda34259c9d487b086a7dbfc6d96c7261"
+    },
+    "parent": "148f8cee1cc0bf818610e4333461f3eac769032070f07362148b50e0da3b92b6",
+    "corrections": [],
+    "sha256": "126badc510a3b82c2ca5e6c1c4166c98035a3f437648dbde76f7acfe6de0494c"
+  }
+]

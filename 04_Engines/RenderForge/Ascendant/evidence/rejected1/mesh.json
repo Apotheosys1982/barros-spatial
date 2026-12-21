@@ -1,0 +1,318 @@
+{
+  "parts": [
+    {
+      "name": "Steam formed wrap",
+      "triangles": 11890,
+      "zero": 0,
+      "badNormals": 0,
+      "uvZero": 0,
+      "material": "Oiled walnut"
+    },
+    {
+      "name": "Torsion deck",
+      "triangles": 972,
+      "zero": 0,
+      "badNormals": 0,
+      "uvZero": 0,
+      "material": "Oiled walnut"
+    },
+    {
+      "name": "Saddle pad",
+      "triangles": 4156,
+      "zero": 0,
+      "badNormals": 0,
+      "uvZero": 0,
+      "material": "Alpine fleece"
+    },
+    {
+      "name": "Pad binding",
+      "triangles": 960,
+      "zero": 0,
+      "badNormals": 0,
+      "uvZero": 0,
+      "material": "Twisted binding"
+    },
+    {
+      "name": "Pad binding",
+      "triangles": 960,
+      "zero": 0,
+      "badNormals": 0,
+      "uvZero": 0,
+      "material": "Twisted binding"
+    },
+    {
+      "name": "Splayed ash tenon",
+      "triangles": 220,
+      "zero": 0,
+      "badNormals": 0,
+      "uvZero": 0,
+      "material": "Ebonized ash"
+    },
+    {
+      "name": "Splayed ash tenon",
+      "triangles": 220,
+      "zero": 0,
+      "badNormals": 0,
+      "uvZero": 0,
+      "material": "Ebonized ash"
+    },
+    {
+      "name": "Butterfly inlay",
+      "triangles": 20,
+      "zero": 0,
+      "badNormals": 0,
+      "uvZero": 0,
+      "material": "Ebonized ash"
+    },
+    {
+      "name": "Butterfly inlay",
+      "triangles": 20,
+      "zero": 0,
+      "badNormals": 0,
+      "uvZero": 0,
+      "material": "Ebonized ash"
+    },
+    {
+      "name": "Saddle pad",
+      "triangles": 4156,
+      "zero": 0,
+      "badNormals": 0,
+      "uvZero": 0,
+      "material": "Alpine fleece"
+    },
+    {
+      "name": "Pad binding",
+      "triangles": 960,
+      "zero": 0,
+      "badNormals": 0,
+      "uvZero": 0,
+      "material": "Twisted binding"
+    },
+    {
+      "name": "Pad binding",
+      "triangles": 960,
+      "zero": 0,
+      "badNormals": 0,
+      "uvZero": 0,
+      "material": "Twisted binding"
+    },
+    {
+      "name": "Splayed ash tenon",
+      "triangles": 220,
+      "zero": 0,
+      "badNormals": 0,
+      "uvZero": 0,
+      "material": "Ebonized ash"
+    },
+    {
+      "name": "Splayed ash tenon",
+      "triangles": 220,
+      "zero": 0,
+      "badNormals": 0,
+      "uvZero": 0,
+      "material": "Ebonized ash"
+    },
+    {
+      "name": "Butterfly inlay",
+      "triangles": 20,
+      "zero": 0,
+      "badNormals": 0,
+      "uvZero": 0,
+      "material": "Ebonized ash"
+    },
+    {
+      "name": "Butterfly inlay",
+      "triangles": 20,
+      "zero": 0,
+      "badNormals": 0,
+      "uvZero": 0,
+      "material": "Ebonized ash"
+    },
+    {
+      "name": "Port underside",
+      "triangles": 9856,
+      "zero": 0,
+      "badNormals": 0,
+      "uvZero": 0,
+      "material": "Alpine fleece"
+    },
+    {
+      "name": "Port double welt 0",
+      "triangles": 8064,
+      "zero": 0,
+      "badNormals": 0,
+      "uvZero": 0,
+      "material": "Twisted binding"
+    },
+    {
+      "name": "Port crown",
+      "triangles": 9856,
+      "zero": 0,
+      "badNormals": 0,
+      "uvZero": 0,
+      "material": "Alpine fleece"
+    },
+    {
+      "name": "Port double welt 1",
+      "triangles": 8064,
+      "zero": 0,
+      "badNormals": 0,
+      "uvZero": 0,
+      "material": "Twisted binding"
+    },
+    {
+      "name": "Port boxing",
+      "triangles": 5760,
+      "zero": 0,
+      "badNormals": 0,
+      "uvZero": 0,
+      "material": "Alpine fleece"
+    },
+    {
+      "name": "Port reverse",
+      "triangles": 14336,
+      "zero": 0,
+      "badNormals": 0,
+      "uvZero": 0,
+      "material": "Alpine fleece"
+    },
+    {
+      "name": "Port pressure folds",
+      "triangles": 14336,
+      "zero": 0,
+      "badNormals": 0,
+      "uvZero": 0,
+      "material": "Alpine fleece"
+    },
+    {
+      "name": "Port pillow knife edge",
+      "triangles": 8064,
+      "zero": 0,
+      "badNormals": 0,
+      "uvZero": 0,
+      "material": "Twisted binding"
+    },
+    {
+      "name": "Starboard underside",
+      "triangles": 9856,
+      "zero": 0,
+      "badNormals": 0,
+      "uvZero": 0,
+      "material": "Alpine fleece"
+    },
+    {
+      "name": "Starboard double welt 0",
+      "triangles": 8064,
+      "zero": 0,
+      "badNormals": 0,
+      "uvZero": 0,
+      "material": "Twisted binding"
+    },
+    {
+      "name": "Starboard crown",
+      "triangles": 9856,
+      "zero": 0,
+      "badNormals": 0,
+      "uvZero": 0,
+      "material": "Alpine fleece"
+    },
+    {
+      "name": "Starboard double welt 1",
+      "triangles": 8064,
+      "zero": 0,
+      "badNormals": 0,
+      "uvZero": 0,
+      "material": "Twisted binding"
+    },
+    {
+      "name": "Starboard boxing",
+      "triangles": 5760,
+      "zero": 0,
+      "badNormals": 0,
+      "uvZero": 0,
+      "material": "Alpine fleece"
+    },
+    {
+      "name": "Starboard reverse",
+      "triangles": 14336,
+      "zero": 0,
+      "badNormals": 0,
+      "uvZero": 0,
+      "material": "Alpine fleece"
+    },
+    {
+      "name": "Starboard pressure folds",
+      "triangles": 14336,
+      "zero": 0,
+      "badNormals": 0,
+      "uvZero": 0,
+      "material": "Alpine fleece"
+    },
+    {
+      "name": "Starboard pillow knife edge",
+      "triangles": 8064,
+      "zero": 0,
+      "badNormals": 0,
+      "uvZero": 0,
+      "material": "Twisted binding"
+    },
+    {
+      "name": "Espresso bolster",
+      "triangles": 5760,
+      "zero": 0,
+      "badNormals": 0,
+      "uvZero": 0,
+      "material": "Umber"
+    },
+    {
+      "name": "Lumbar ring 0",
+      "triangles": 2240,
+      "zero": 0,
+      "badNormals": 0,
+      "uvZero": 0,
+      "material": "Umber"
+    },
+    {
+      "name": "Espresso end 0",
+      "triangles": 80,
+      "zero": 0,
+      "badNormals": 0,
+      "uvZero": 0,
+      "material": "Umber"
+    },
+    {
+      "name": "Lumbar ring 1",
+      "triangles": 2240,
+      "zero": 0,
+      "badNormals": 0,
+      "uvZero": 0,
+      "material": "Umber"
+    },
+    {
+      "name": "Espresso end 1",
+      "triangles": 80,
+      "zero": 0,
+      "badNormals": 0,
+      "uvZero": 0,
+      "material": "Umber"
+    }
+  ],
+  "bounds": {
+    "isBox3": true,
+    "min": {
+      "x": -1.553222417831421,
+      "y": 0,
+      "z": -0.5368000268936157
+    },
+    "max": {
+      "x": 1.553222417831421,
+      "y": 0.8600000143051147,
+      "z": 0.5562474727630615
+    }
+  },
+  "dimensions": [
+    3.106444835662842,
+    0.8600000143051147,
+    1.0930474996566772
+  ]
+}

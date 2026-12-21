@@ -1,0 +1,17 @@
+Latest authorized order: MF-ALP-008 • ALPINE Weddle study continues MF-ALP-007
+Inspect the latest playable at /Users/johnbarros/Documents/Codex/2026-12-06/exactly-we-don-t-need-to/BARROS-Spatial/04_Engines/CapabilityForge/MF-ALP-008/lab/ALPINE.html
+MF08.01 Check posture and equipment registration before using three full views | ALPINE Implemented Verified | art/Weddle.png triple.json art.lock.json art/standalone.md
+MF08.02 Preserve both Tripo results and cost evidence | ALPINE Implemented Verified | archive/triple.glb archive/weddle.glb proof/credits.json proof/triple.json proof/weddle.json proof/triple-reduce.json
+MF08.03 Use close-up only as inspection reference | ALPINE Implemented Verified | masters/Tripo-Study.blend masters/Weddle.blend art/sleeve.png proof/inspection.json proof/isolated.json proof/framing.json
+MF08.04 Compare the original with a continuous right sleeve corrective | ALPINE Implemented Verified | lab/proof/sculpt.json lab/proof/corrected-palm.json proof/volume-hero.jpg proof/base-hero.jpg
+MF08.05 Compare Weddle using matched views, lighting, timing and a live-speed replay | ALPINE Implemented Verified | lab/proof/continuous.json lab/proof/compare.json proof/Weddle-Comparison.mp4 proof/Weddle-Phone.mp4 proof/transitions.json
+MF08.06 Keep gameplay animation unchanged and stage separately | ALPINE Implemented Verified | BLACKBOX.json README.md lab/control/D.glb
+MF08.07 Operator artistic review | Operator Partial Pending | lab/proof/triple-hero.jpg lab/proof/volume-hero.jpg
+Outstanding
+1
+MF08.07 Partial Pending Review B continuity and C silhouette Hard cut visible at both ends. Live game retains A.
+Missing or stale
+0
+Artistic authority requires an explicit operator decision. Measurements cannot provide it.
+ALERT. Review these items before reporting. Repeat with --review 15bf522131b041e119546a45bfa03673baac44ab91ff8a888b3feddf03e7d9fb
+Alerts acknowledged. Outstanding scope remains open.

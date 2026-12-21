@@ -1,0 +1,45 @@
+# WHITEOUT • Kestrel Station
+RF-GAME-014 • BARROS Spatial • RenderForge V2 interactive profile
+
+[Play online](https://barros-whiteout.netlify.app/) or open WHITEOUT.html in desktop Chrome. A browser with WebGL 2 and floating-point color buffers is required. The HTML has all runtime data. The hosted launch package adds a Home Screen manifest and three icons. For offline play save the HTML locally. The installed link alone does not guarantee cached offline availability.
+
+## Mobile
+Rotate to landscape. Tap Start Mission. If fullscreen is unavailable, install the web app from the browser. In Safari, tap Share → Add to Home Screen, enable Open as Web App and launch the icon. The OS can retain system indicators.
+
+- Drag anywhere on the left to move. Lift to stop. Tap there for a pulse grenade with a 2.4 second cooldown.
+- Drag anywhere on the right to look. A quick tap fires at the center dot. Hold two fingers still for 650 milliseconds to pause. The pause screen shows the objective.
+- Approach the glowing FEED station, cross the orange sill, then visit EAST, NORTH and WEST. The game handles jumps and links. Reconnect all seven drones and return to UPLINK. The rings brighten at your next destination.
+- A gesture stays on its starting side even when the thumb crosses the middle. Movement of 9 CSS pixels cancels the tap. Taps expire at 330 milliseconds. A canceled pointer never fires.
+
+## Desktop
+Move with WASD and aim with the mouse. If pointer lock is unavailable drag the scene. Left click or F fires, right click or Q focuses, G triggers a pulse grenade, Shift sprints, Space jumps and E connects. P or Escape pauses, R restores a checkpoint. Checkpoints last for the session. The three difficulties change drone durability, attack cadence and suit damage.
+
+## Reproduce from the private source ZIP
+On the tested Apple machine use Node 22, npm 10, Chrome, Python 3, and a C++17 clang compiler for rebaking. FFmpeg with libx264 is needed only for movie export. Extract to a fresh folder and run the following there.
+
+```sh
+npm ci --offline --no-fund --no-audit
+npm run build
+npm test
+node phone.mjs
+node standalone.mjs
+node run.mjs --phone
+node run.mjs
+node run.mjs --challenge
+```
+
+The offline dependency restore requires a primed npm cache. With an empty cache, use npm ci with registry access. The lock pins Three 0.187.0, esbuild 0.28.2 and playwright-core 1.65.2. Move assets/field.bin aside to force a native rebuild. Run sh qualify.sh on macOS for the scripted film and two separate real-time motion samples. Use node web.mjs in an empty output directory supplied as an argument to build the hosting bundle. This command does not publish. The desktop route uses fixed simulation steps, keyboard events and driven camera angles. The mobile route submits synthetic pointer events to the game and uses automatic jumps and links. The separate phone test dispatches multi-touch via Chromium and checks pointer capture, cancellation, centering and rotation. The standalone test substitutes browser capabilities. Neither substitutes for a phone in hand.
+
+## Architecture and reuse
+
+The data path runs from ImageGen source art and plan.json through the geometry kit, SurfaceInk materials and the native field baker into WebGL 2, then through the foreground pass and the HDR display transform. The test scripts operate the resulting HTML.
+
+- plan.json supplies metres, world Y up, positions, light inputs, relay order and random seed. station.js exports the shared static solids for the visible station, native export and collision. weather.js adds detail. Moving the building itself also requires retuning authored dressing, collision proxies and scripted routes.
+- native.mjs emits float32 lights and triangles for lib/bake.cpp. A content key checks the compiler source, exported proxies and parameters. The 36 × 10 × 22 RGBA8 field models static indirect light from simplified solids. The density and transforms also appear in render.js and must remain aligned. The moving gate, small props and dynamic effects have no live bounce. One static local environment capture supplies floor reflection.
+- lib/hdr.js retains the RenderForge half-float target, negotiated MSAA and display transform. surface.js derives material-specific detail and packed channels. valley.js and fir.js batch the seeded forest into spatial cells, with fewer folded branches outdoors at distance. The hall prewarms textures and shader programs on approach. This is GPU preparation of embedded data. Local Gaussian falloff is used for grounding and snow. A trained splat environment was unnecessary for the route.
+- lib/player.js and lib/collision.js supply fixed-step movement. The CharacterForge wrist pose driver is in lib/pose.js. game.js manages the controls, progression and bot simulation. sound.js synthesizes cues and ambience with the GameAudioForge mix. nova.js handles the fictional area pulse. mobile.js owns the split gesture surface and fullscreen lifecycle.
+- frost/view.js projects two ImageGen masters onto authored camera-space depth shells. motion.js chooses the opaque pose while registering the moving frame. The game draws the foreground into the existing HDR target after resetting depth. This gives a stable first-person silhouette and an actual open window. The two poses have a visible handoff. No free-orbit model, measured reflectance or reconstruction of hidden geometry is implied. The white dot stays fixed at the sight line. The arcade hit tolerance is wider on phones.
+- To vary the patrol, move one enemies entry in plan.json and rebuild. To change the setting, modify a light entry and confirm the native key changes. Rerun the movement, interaction and visual tests at native and balanced profiles. Inspect the low-light interior and bright snow separately.
+
+## Provenance and boundaries
+The supplied reference frames guided the perspective and generated artwork. Their local copies are private review evidence. The service drones, station, encounter layout and effects are original. The sky, station concept, fir texture and foreground artwork came through ImageGen. Earlier BARROS surface work and V2, MotionForge, CharacterForge and GameAudioForge code are retained as local source snapshots. The inactive ring and rejected concept studies remain in local evidence only. Three.js licensing is embedded in the application. The source package includes private stage references. Publish only the five-file web bundle. No certification or artistic approval is implied.

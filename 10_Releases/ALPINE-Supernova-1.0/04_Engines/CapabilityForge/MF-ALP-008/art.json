@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "asset": "Supernova-Weddle-held-008",
+  "selected": "C",
+  "candidates": {
+    "A": [
+      "art/hero.jpg",
+      "elbow high over tail"
+    ],
+    "B": [
+      "art/aerial.jpg",
+      "compact lateral reach"
+    ],
+    "C": [
+      "art/concept.jpg",
+      "long balance line in lower right jump"
+    ]
+  },
+  "reviews": {
+    "silhouette": "art/silhouette.md",
+    "garment-construction": "art/seams.md"
+  },
+  "gates": [
+    {
+      "status": "pass",
+      "brief": "art/brief.md",
+      "decision": "art/selection.md",
+      "refinement": "art/Weddle.png"
+    },
+    {
+      "status": "pass",
+      "front": "art/front.png",
+      "side": "art/side.png",
+      "threeQuarter": "art/back.png",
+      "closeup": "art/sleeve.png",
+      "construction": "art/components.jpg",
+      "specification": "art/spec.md"
+    },
+    {
+      "status": "pass",
+      "model": "masters/Three.glb",
+      "meshCheck": "proof/triple-reduce.json",
+      "comparison": "art/geometry.md"
+    },
+    {
+      "status": "pass",
+      "texture": "art/front.png",
+      "channels": "proof/triple-request.json",
+      "detailRender": "proof/triple-toe.jpg",
+      "assessment": "art/material.md"
+    },
+    {
+      "status": "pass",
+      "hero": "proof/triple-hero.jpg",
+      "alternate": "proof/triple-rear.jpg",
+      "comparison": "art/standalone.md",
+      "qaReviewer": "Independent bounds test in src/framing.cjs (automated)",
+      "qa": "proof/framing.json"
+    },
+    {
+      "status": "pending"
+    }
+  ],
+  "corrections": []
+}

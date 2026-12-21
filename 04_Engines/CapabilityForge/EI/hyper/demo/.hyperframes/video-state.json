@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "historyId": "ea7565df-ce69-4b65-be90-c3461299f2d3",
+  "currentRevision": "57790d61-c77a-4fc5-bd1a-1506aa07d42a",
+  "pendingChanges": false,
+  "files": {
+    "index.html": {
+      "hash": "bc46aef7a844b0fadcf0518f95c5aa4c5c4b93c2255d8202a4b6c6b9ef692849",
+      "content": "/Users/johnbarros/.cache/hyperframes/history/ea7565df-ce69-4b65-be90-c3461299f2d3/blobs/bc/bc46aef7a844b0fadcf0518f95c5aa4c5c4b93c2255d8202a4b6c6b9ef692849"
+    }
+  },
+  "revisions": {
+    "72aca661-ee73-4a14-9569-01d35a1debcf": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797546054129,
+      "endedAt": 1797546054130,
+      "files": {
+        "index.html": {
+          "before": "/Users/johnbarros/.cache/hyperframes/history/ea7565df-ce69-4b65-be90-c3461299f2d3/blobs/8f/8fd94ccb9ab2d752524b7edff1293c85c2477e449e3689a314914814a353394a",
+          "after": "/Users/johnbarros/.cache/hyperframes/history/ea7565df-ce69-4b65-be90-c3461299f2d3/blobs/54/546b6c52e47af7461de5a9880566f857c94a39f4b55fac22590619644e0092e3"
+        }
+      }
+    },
+    "57790d61-c77a-4fc5-bd1a-1506aa07d42a": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797546069044,
+      "endedAt": 1797546069044,
+      "files": {
+        "index.html": {
+          "before": "/Users/johnbarros/.cache/hyperframes/history/ea7565df-ce69-4b65-be90-c3461299f2d3/blobs/54/546b6c52e47af7461de5a9880566f857c94a39f4b55fac22590619644e0092e3",
+          "after": "/Users/johnbarros/.cache/hyperframes/history/ea7565df-ce69-4b65-be90-c3461299f2d3/blobs/bc/bc46aef7a844b0fadcf0518f95c5aa4c5c4b93c2255d8202a4b6c6b9ef692849"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "bd9db784-dced-4deb-a822-40dac2d67eee",
+      "completedAt": 1797546275910,
+      "output": "/tmp/ei-replay.mp4",
+      "status": "completed",
+      "revision": "57790d61-c77a-4fc5-bd1a-1506aa07d42a"
+    },
+    "retainedRevisions": [
+      "57790d61-c77a-4fc5-bd1a-1506aa07d42a",
+      "72aca661-ee73-4a14-9569-01d35a1debcf"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}

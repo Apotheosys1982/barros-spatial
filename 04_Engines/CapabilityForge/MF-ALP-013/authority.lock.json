@@ -1,0 +1,129 @@
+[
+  {
+    "gate": 1,
+    "asset": "SupernovaFemale001-r1",
+    "decision": {
+      "status": "pass",
+      "brief": "art/brief.md",
+      "refinement": "art/Riding.png",
+      "decision": "art/decision.md"
+    },
+    "files": {
+      "brief": "c285bdc7fed0a322a1d2f111fb9f91a90309e523f8dbc26fdd4320789a21985d",
+      "refinement": "80645b7c24b1c02f48dd8e315d612e285edb2846a3440e58ddfef17256e46726",
+      "decision": "d372c6f341da1fa35518e67c283735f65db40755bfa7a8aed4f9bfb70fc66d25",
+      "candidate/A": "9e36a3ee60a842e9f6602b5aa7bd60f7b01353a1b384114d3265cc06493c4d1f",
+      "candidate/B": "d9adf33aeb711bb3e4a3719aa9117848df9f0c72f4fdb280b5f241689702b5c5",
+      "candidate/C": "f7c498f65475607d20a9071d3fedeb6f093bdd75825907106ab3d124922d7f92"
+    },
+    "parent": null,
+    "candidates": {
+      "A": [
+        "art/option-A.png",
+        "whole"
+      ],
+      "B": [
+        "art/option-B.png",
+        "whole"
+      ],
+      "C": [
+        "art/Turnaround.png",
+        "whole"
+      ]
+    },
+    "selected": "C",
+    "reviews": {
+      "concept_direction": "art/direction.md",
+      "concept_pixels": "art/technical.md"
+    },
+    "reviewHashes": {
+      "concept_direction": "f3a9f35fb792bf04b66fc3b33b4bb530f7443165915741dd1511e54da9df54cc",
+      "concept_pixels": "c418bde7ef236d5c370eba15956ea430141c157ba8b4524c6e37eb8d982ce57d"
+    },
+    "corrections": [],
+    "sha256": "393be31017c0b394cd22577c3d0f2af6a8ad16ae9ce8c0002d3befe48ed6d7d7"
+  },
+  {
+    "gate": 2,
+    "asset": "SupernovaFemale001-r1",
+    "decision": {
+      "status": "pass",
+      "front": "art/rider-front.png",
+      "side": "art/rider-left.png",
+      "threeQuarter": "art/Riding.png",
+      "closeup": "art/Equipment.png",
+      "construction": "art/Underlay.png",
+      "specification": "art/spec.md"
+    },
+    "files": {
+      "front": "ffd816c8b06bb8935dd8dcb98bd3018ec4890970d29d08a38e6b3e08ac6eaa28",
+      "side": "3ac4d6b331ac9706ae2649d542b4fa0e6f880b283b7637ae5d2485e99ae59165",
+      "threeQuarter": "80645b7c24b1c02f48dd8e315d612e285edb2846a3440e58ddfef17256e46726",
+      "closeup": "eaabb25286db0d04a014ebc4376e5046c2b202e4306f7edd3629b8fa966c2b37",
+      "construction": "50afd6076a0bd97592618d5d4850eb9e0cef8066016090024173b0f47077b18e",
+      "specification": "e3309e44b869306b59c9b8655d68e0e4f121394467570260d22f08d05eff0873"
+    },
+    "parent": "393be31017c0b394cd22577c3d0f2af6a8ad16ae9ce8c0002d3befe48ed6d7d7",
+    "corrections": [],
+    "sha256": "89b36a3413657c65fd6e8c349b79896c455f4b04dcd9c1ee191cabc5e23b629e"
+  },
+  {
+    "gate": 3,
+    "asset": "SupernovaFemale001-r1",
+    "decision": {
+      "status": "pass",
+      "model": "assets/Canonical.blend",
+      "meshCheck": "proof/mesh.json",
+      "comparison": "geometry.md"
+    },
+    "files": {
+      "model": "e73a007b95d3dcdb5b8ffe303eed522a52d6bf7c54f2045b398d08aba5a47c84",
+      "meshCheck": "4cd7e0e9e6a52de8e5d2bcabdf43dd77b159611ae7a8c0eb26d6296aba7da8b8",
+      "comparison": "362ddb39aa2d0d64d6e682f228065ae3954f90a56f179aca7cecc2de12968786"
+    },
+    "parent": "89b36a3413657c65fd6e8c349b79896c455f4b04dcd9c1ee191cabc5e23b629e",
+    "corrections": [],
+    "sha256": "3c278734d395f30376be0310f8b34ae1f1ee4e14eb8b36dd7bf8927d1ea67e53"
+  },
+  {
+    "gate": 4,
+    "asset": "SupernovaFemale001-r1",
+    "decision": {
+      "status": "pass",
+      "texture": "art/deck.png",
+      "channels": "src/master.py",
+      "detailRender": "proof/run--23-197.jpg",
+      "assessment": "material.md"
+    },
+    "files": {
+      "texture": "4ea09c8b4d04f7cff25da20c01cfcb05f2b9428814eab91a307b08f77cfe8fcf",
+      "channels": "7ea53891d19d6f95cbdbaf1dd734ed2e9bb402ab4d810d1b97d738cdd3da760a",
+      "detailRender": "1c21324acb157951dceb5743389c90797c50ab51f0a23b95abeefb522b2fcfd1",
+      "assessment": "8ce75560a67b6dc5a811f5d392fcb8ccb01c3e300acac4e46be7d6c207fcefc5"
+    },
+    "parent": "3c278734d395f30376be0310f8b34ae1f1ee4e14eb8b36dd7bf8927d1ea67e53",
+    "corrections": [],
+    "sha256": "075d8b5055a97b7071d516b3f670110fcdde833ca0586346de56e5b53a8bb4ec"
+  },
+  {
+    "gate": 5,
+    "asset": "SupernovaFemale001-r1",
+    "decision": {
+      "status": "pass",
+      "hero": "proof/Turnaround.jpg",
+      "alternate": "proof/Sequence.jpg",
+      "comparison": "match.md",
+      "qaReviewer": "independent_qa",
+      "qa": "art/qa.md"
+    },
+    "files": {
+      "hero": "256234b046be89ed7c73ac73389a0039f3df646d84ddf34c4dde1eb3906445a5",
+      "alternate": "4ffeaa850ce335849d01a4a00c9d3ddc46cdd8d3b6b01ddaa414c62b13ed1f7e",
+      "comparison": "733c41b98e87322d84afa6337987cda3a94214e2ed4fda56818ae6bcfb1a93be",
+      "qa": "c51af7b329e3e98186491f12db8423659f9cf75a103660fe114775dbd3d5fa64"
+    },
+    "parent": "075d8b5055a97b7071d516b3f670110fcdde833ca0586346de56e5b53a8bb4ec",
+    "corrections": [],
+    "sha256": "91b870c5b0475bae718de0aa8126d319e04c78cef1b65da70f825dc9f5fabd76"
+  }
+]

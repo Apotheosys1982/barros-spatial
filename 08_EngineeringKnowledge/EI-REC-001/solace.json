@@ -1,0 +1,24 @@
+{
+  "project": "solace",
+  "status": "passed",
+  "checked_at": "2026-12-21T01:49:22.551332+00:00",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "node": "v22.22.3",
+  "npm": "10.9.8",
+  "lock_sha256": "128a7abc1476d81be58f578a4f69658660771794046351f51710f0f78c579ed2",
+  "input_manifest": "14ed856707d1834ea900cf25ed21038c11bd3fd9b1716d6830919ed3cdee5c3c",
+  "offline_install": true,
+  "used_saved_lighting": false,
+  "checks": "Compiler negative contracts, browser room switching and scene interaction",
+  "matched_outputs": {
+    "Solace.html": "b211997d52c97d2f625c701279436d9b2b15205483ce6cf67bdbfddd9b4121d2"
+  },
+  "elapsed_seconds": 10.89,
+  "max_child_rss_native_units": 439697408,
+  "limit": "Peak is the largest child reported by getrusage, bytes on macOS. No visual approval, external deployment or sustained performance test.",
+  "source_commit": "852d5de4185f347c00057c23616e0eafebc33655",
+  "method": "Git archive into a fresh directory, isolated npm cache, build, project checks, SHA-256 comparison",
+  "reference": "Preserved local product",
+  "artistic_approval": "not assessed",
+  "history": null
+}

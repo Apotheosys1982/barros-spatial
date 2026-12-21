@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-15T21:46:54.059510+00:00",
+  "work_order_id": "TS-WF-001",
+  "work_order_revision": "1.0.0",
+  "environment": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+  "operation": "Frontier Ground house renovation, roof garden, and automatic weather",
+  "method": "Actual controller traversal, use and collision regressions, and offline Chrome rendering and keyboard interaction",
+  "input_references": [
+    "04_Engines/WorldForge/src/cabin.js",
+    "04_Engines/WorldForge/src/house-interior.js",
+    "04_Engines/WorldForge/src/roof-garden.js",
+    "04_Engines/WorldForge/src/weather.js",
+    "04_Engines/WorldForge/tools/house-and-ride-checks.mjs",
+    "04_Engines/WorldForge/tools/house-renovation-qa.mjs"
+  ],
+  "artifacts": [
+    "09_Verification/worldforge/house-renovation/browser.json",
+    "09_Verification/worldforge/house-renovation/kitchen.png",
+    "09_Verification/worldforge/house-renovation/entry-interior.png",
+    "09_Verification/worldforge/house-renovation/roof-garden.png",
+    "09_Verification/worldforge/house-renovation/rooftop-evening.png",
+    "04_Engines/WorldForge/dist/index.html"
+  ],
+  "observed_results": [
+    "Both human and cat controllers reached the powder room, upstairs bedroom, full bath, terrace, and garden via the physical stairs.",
+    "Shower mixer, garden sprinkler, and bird feeder interactions passed controller-level checks. Chrome verified the refrigerator and jingle ball.",
+    "Three resident cat rigs stayed within the indoor play nook during the browser scenario.",
+    "Chrome verified rain particles, the clock moving into evening, and return to a fixed daylight preset. Accelerated weather timing was used for this check.",
+    "Pool stunt traversal and the surface overlap regression passed. Installed HTML SHA-256 535b203213d60c08a92e8b55316d794aa4a7a15cce9100d042c9259daace2b1d"
+  ],
+  "errors": [
+    "Initial layout tests found tight door and bed clearances, a roof stair guard across the walking line, and overlapping terrace approach and deck faces."
+  ],
+  "corrective_actions": [
+    "Move the bed clear of the door, reverse the full bath hinge to avoid the shower path, and clear and square the roof stair approach."
+  ],
+  "status": "passed",
+  "checks": [
+    "Both controller routes",
+    "Shower mixer",
+    "Garden sprinkler",
+    "Bird feeder",
+    "Surface scan",
+    "Pool stunt traversal",
+    "In-game E opens and closes the refrigerator",
+    "Three indoor cats and an operable jingle ball",
+    "Simulated clock advances, showers render, manual sunlight stops rain"
+  ],
+  "next_authorized_action": "Mission Control can walk through the local build and review room layout, cat activities and weather pacing."
+}

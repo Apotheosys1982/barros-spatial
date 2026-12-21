@@ -1,0 +1,48 @@
+{
+  "report": [
+    "journal opens south path",
+    "bag equips shield",
+    "hedge 0 clears",
+    "hedge 1 clears",
+    "hedge 2 clears",
+    "collected three hidden prizes",
+    "timed guard",
+    "firefly 0",
+    "firefly 1",
+    "firefly 2",
+    "firefly 3",
+    "claim once",
+    "berry buy sell exchange",
+    "quill buy sell exchange",
+    "saved equipment, rewards, quest, shops",
+    "overlapping save repaired {\"min\":1.118033988749895,\"steps\":151}",
+    "zero runtime exceptions"
+  ],
+  "errors": [],
+  "before": {
+    "slot": 3,
+    "coins": 29,
+    "bag": {
+      "8": 1,
+      "9": 2,
+      "10": 0,
+      "11": 2
+    },
+    "cut": {
+      "yard/bushL": true,
+      "yard/bushC": true,
+      "yard/bushR": true
+    },
+    "marks": {
+      "spark1": true,
+      "spark3": true,
+      "spark2": true,
+      "spark0": true
+    },
+    "tasks": {
+      "guard": true,
+      "paid": true
+    },
+    "trades": 8
+  }
+}

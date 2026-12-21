@@ -1,0 +1,82 @@
+{
+  "sha256": "dcc53a353fdb719626ce6adb05326d511f1a6f75facfb94be6cb064830d82413",
+  "checks": [
+    {
+      "name": "Rabbit enters a linked burrow and appears at a physical perimeter exit",
+      "data": {
+        "start": [
+          -8,
+          -0.6012516127660563,
+          12.4
+        ],
+        "end": [
+          -35,
+          -1.1437463595948292,
+          -31.6
+        ],
+        "population": 21
+      }
+    },
+    {
+      "name": "Both cats hunt the shared wildlife and can catch the controlled rabbit, with confetti and respawn",
+      "data": {
+        "species": "rabbit",
+        "caught": 1,
+        "hunted": 5,
+        "escapeTime": 2.933199999999996,
+        "grace": 2.2,
+        "transit": null,
+        "message": "Back in the wild",
+        "refuge": null,
+        "kind": null,
+        "nearest": {
+          "label": "Rabbit burrow",
+          "position": [
+            -8,
+            -0.6012516127660563,
+            12.4
+          ],
+          "distance": 45
+        },
+        "hunters": [
+          {
+            "name": "Ash",
+            "target": "bird-5",
+            "position": [
+              12.561732836437335,
+              0.923912866626504,
+              7.15572460158529
+            ]
+          },
+          {
+            "name": "Rusty",
+            "target": "bird-10",
+            "position": [
+              13.552659096915123,
+              0.4698510327522044,
+              -4.034211507458753
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Squirrel climbs a perimeter tree under actual keyboard input",
+      "data": [
+        -39,
+        5.87455897249913,
+        13
+      ]
+    },
+    {
+      "name": "Bird can enter a raised nest and relaunch while two cats hunt below",
+      "data": [
+        -39.82,
+        4.3075589724991294,
+        14.1
+      ]
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

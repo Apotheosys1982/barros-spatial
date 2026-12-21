@@ -1,0 +1,1 @@
+Hip and focus use the generated masters in sRGB WebP with alpha. Finger seams, sleeve folds, fine lettering-like marks, paint wear and broad highlights come from the art. The HDR pass adds zone color, normal response, six changing cells and blue pulse spill. These are appearance textures with limited relighting. Studio detail.jpg shows a bright transient clear of the lower edge.

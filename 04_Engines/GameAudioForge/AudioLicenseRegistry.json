@@ -1,0 +1,71 @@
+{
+  "cat_": {
+    "url": "https://opengameart.org/content/cat-purr-meow",
+    "creator": "kerzoven",
+    "license": "CC0",
+    "attribution": false,
+    "files": [
+      "https://opengameart.org/sites/default/files/cat_purrsleepy_loop.ogg",
+      "https://opengameart.org/sites/default/files/cat_purrsleepy_loop.wav",
+      "https://opengameart.org/sites/default/files/cat_purractive_loop.wav",
+      "https://opengameart.org/sites/default/files/cat_mewfood.wav",
+      "https://opengameart.org/sites/default/files/cat_mewpurr.wav",
+      "https://opengameart.org/sites/default/files/cat_mewpurr2.wav",
+      "https://opengameart.org/sites/default/files/cat_softmew.wav"
+    ]
+  },
+  "park_": {
+    "url": "https://opengameart.org/content/park-ambiences",
+    "creator": "thimras",
+    "license": "CC0",
+    "attribution": false,
+    "files": [
+      "https://opengameart.org/sites/default/files/ambience_preview.ogg",
+      "https://opengameart.org/sites/default/files/park_ambience_birds.wav",
+      "https://opengameart.org/sites/default/files/park_ambience_river.wav",
+      "https://opengameart.org/sites/default/files/park_ambience_wind.wav"
+    ]
+  },
+  "steps.zip": {
+    "url": "https://opengameart.org/content/different-steps-on-wood-stone-leaves-gravel-and-mud",
+    "creator": "tinyworlds",
+    "license": "CC0",
+    "attribution": false,
+    "files": [
+      "https://opengameart.org/sites/default/files/%5Bkdd%5DDifferentSteps_0.zip"
+    ]
+  },
+  "water": {
+    "url": "https://opengameart.org/content/40-cc0-water-splash-slime-sfx",
+    "creator": "rubberduck",
+    "license": "CC0",
+    "attribution": false,
+    "files": [
+      "https://opengameart.org/sites/default/files/water_sfx_prev.ogg",
+      "https://opengameart.org/sites/default/files/water-splash-slime-sfx.zip"
+    ]
+  },
+  "Door": {
+    "url": "https://opengameart.org/content/door-lock-sounds",
+    "creator": "cough-e",
+    "license": "CC0",
+    "attribution": false,
+    "files": [
+      "https://opengameart.org/sites/default/files/DoorLockSounds.zip"
+    ]
+  },
+  "amb_": {
+    "url": "https://opengameart.org/content/amb-rain-loop-2",
+    "creator": "kresiek-the-furry",
+    "license": "CC0",
+    "attribution": false,
+    "files": [
+      "https://opengameart.org/sites/default/files/amb_rain2.ogg"
+    ]
+  },
+  "score": {
+    "creator": "BARROS \u2022 Sunpatch \u2022 GAME-AUDIO-001",
+    "instrument": "Jeff Learman jRhodes3d https://github.com/sfzinstruments/jlearman.jRhodes3d",
+    "license": "Original composition. Musical use permitted, see licenses/Rhodes.txt. No source samples bundled."
+  }
+}

@@ -1,0 +1,15 @@
+Latest authorized order: MF-ALP-005 • ALPINE / Kestrel Pass continues MF-ALP-004
+Inspect the latest playable at /Users/johnbarros/Documents/Codex/2026-12-06/exactly-we-don-t-need-to/BARROS-Spatial/04_Engines/CapabilityForge/MF-ALP-005/lab/ALPINE.html
+MF05.01 Check the hand positions against coaching references and keep both grabs | ALPINE Implemented Verified | lab/proof/park.json proof/Grabs.mp4
+MF05.02 Prefer the left-hand Weddle for the first and double spin, retain the right-hand Indy | ALPINE Implemented Verified | lab/proof/inputs.json proof/Kestrel.mp4
+MF05.03 Allow selection of either grab on approach and in manual play | ALPINE Implemented Verified | lab/proof/browser.json lab/proof/trick-inputs.json
+MF05.04 Open the opposite arm with the palm down for each grab on Supernova | ALPINE Implemented Verified | proof/glove-basis.png lab/proof/palm.json lab/proof/roll.json proof/Grabs.mp4
+MF05.05 Keep the prior build, supply playable revision and a slow-motion replay | ALPINE Implemented Verified | BLACKBOX.json lab/proof/grabs.json proof/Grabs.mp4.json
+MF05.06 Review athletic style and the airborne poses | Operator Partial Pending | proof/Grabs.mp4
+Outstanding
+1
+MF05.06 Partial Pending Operator artistic review pending John Barros retains visual approval
+Missing or stale
+0
+Artistic authority requires an explicit operator decision. Measurements cannot provide it.
+ALERT. Review these items before reporting. Repeat with --review ffd4e05218d0228f6895764655a1cd5656ad56fc335fc6b72d22b4fcdde3c2b2

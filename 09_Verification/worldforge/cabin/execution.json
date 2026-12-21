@@ -1,0 +1,69 @@
+{
+  "status": "passed",
+  "sha256": "e7754b59de2c08ee7da157c7ff75e0916a1102cfc6d4774797d24edc56183e76",
+  "chrome": "158.0.8127.108",
+  "offline": true,
+  "checks": [
+    {
+      "name": "Closed door blocks the path; E opens it; player walks across the floor, hits the rear wall, exits and relatches",
+      "detail": {
+        "closed": [
+          0,
+          0.14,
+          3.1290001000000003
+        ],
+        "inside": [
+          0,
+          0.14,
+          -0.6289165666666695
+        ],
+        "rear": [
+          -2.8562800273116764e-16,
+          0.14,
+          -2.3049999
+        ],
+        "outside": [
+          1.0616507672978108e-16,
+          0,
+          4.752916766666674
+        ],
+        "interiorCamera": [
+          0,
+          1.8199999999999998,
+          -0.6289165666666695
+        ],
+        "interiorAim": [
+          -0.91,
+          -0.2798598775598299
+        ]
+      }
+    },
+    {
+      "name": "Right front window opens and closes via a center-ray E interaction",
+      "detail": {
+        "panelTransformChange": 1.6714519755010915
+      }
+    },
+    {
+      "name": "Left front window opens and closes via a center-ray E interaction",
+      "detail": {
+        "panelTransformChange": 1.6714519755010915
+      }
+    },
+    {
+      "name": "Side window opens and closes via a center-ray E interaction",
+      "detail": {
+        "panelTransformChange": 1.7092778763987453
+      }
+    },
+    {
+      "name": "Existing offline GLB loader can replace the procedural asset and restore the cabin",
+      "detail": {
+        "externalRequests": []
+      }
+    }
+  ],
+  "errors": [],
+  "backend": "ANGLE (Apple, ANGLE Metal Renderer: Apple A18 Pro, Unspecified Version)",
+  "finished": "2026-12-11T05:48:38.328Z"
+}

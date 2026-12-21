@@ -1,0 +1,37 @@
+# Solstice lighting and optical qualification
+
+Run from the Ceiling root. Keep approved distributions and caches read-only. The verification scripts write into this optics directory. Chrome runs offline through the shared Playwright harness. Run browser jobs serially, after the compiler has finished.
+
+```sh
+node optics/geometry.mjs
+node optics/slab.mjs
+node optics/transport.mjs Solstice
+node optics/runtime.mjs ../V2/Continuity.html
+node optics/runtime.mjs Solstice.html
+node optics/differential.mjs
+```
+
+The projection check requires installed Node packages only. The slab test consumes the local compiler's tracer, creates and removes private fixture inputs, and never recompiles. The transport check expects the compiled scene, proof log and local cache. Before the first build it can run just the analytic controls. The old JS denoiser and previous HTML are optional historical comparisons when the sibling V2 directory is available. The new distribution itself needs no historical files.
+
+## Native path
+
+The existing C++ executable reads little-endian IEEE Float32. Keep the 56-byte light stride, the directional light last, and 72-byte triangles. Positions occupy slots 0–8. Slots 9–11 were zero. They now encode three 24-bit triplets in Float32 integers, with R in the low byte. Component c stores round(255 sqrt(clamp(c, 0, 1))). The taps lie 80% from the UV centroid toward each corner, from the existing 16×16 diffuse summaries. The receiver interpolates squared components at the actual hit and blends 70% of this estimate with 30% of the original linear centroid at 12–14. Zero triples retain legacy centroid behavior. Slot 9 set to -1 identifies glass. Emission remains at 15–17. Never pass a new scene to an old tracer, which would treat glass as opaque. The native source digest is part of the bake key.
+
+The six direction-major fields still store RGB sky, average visibility, RGB bounce and first-hit clearance in metres per site. Each raw field is 1,520,640 bytes. The shader uses two RGBA16F textures per door state. Four fields together occupy 1,520,640 bytes of texture payload, before alignment. Near surfaces receive more angular samples on the same lattice. This allocates work unevenly without adding another texture indirection. The bilateral CPU filter accounts for changes in visibility, room transitions and opposed clearance. Invalid sites may receive light from valid neighbours but cannot forward it. An unreachable invalid site contributes no light. Coordinates are still clamped at both known partitions during hardware interpolation.
+
+This is diffuse transport through the house and rooms with straight transmission through up to eight pane interfaces. Shadow rays use a fixed interface loss. The sky path accounts for incidence. The ambient visibility moment uses remaining distance after glass. Reflectance samples approximate low-frequency variation. Geometry, shadows and runtime shading preserve full material detail separately. Directional clearances truncate at 48 cm. A short synthetic partition test cannot bound leakage at arbitrary walls, furniture or openings. No dynamic sky, continuously retraced GI, specular caustics, adaptive lattice, or joint surface lightmap is claimed. Alternate door states interpolate fixed precomputations. The denser directional allocation and bilateral filter can be tested against the legacy lattice with no second UV set.
+
+## Optical path
+
+The vanity mirror remains a positive-Z planar surface. Its projection fits the visible aperture plus a guard band. Three's existing oblique near plane clips geometry behind the mirror. The guarded projection preserves UV correspondence when the view shifts. A fixed 512 square half-float target with two samples replaces 768 square, avoiding resize oscillation. At extremely close range the projected mirror can exceed target resolution. Low occupancy views gain angular detail from the fitted sub-frustum. Rendering skips a fully offscreen projected rectangle and falls back to the standard full projection when the aperture crosses the near plane. The existing distance fade and local reflection fallback remain. The reflected view re-renders on every eligible draw, including changing door states. This is not a cached static image.
+
+Twelve-millimetre, solid window and shower meshes use their entering faces only. Each front surface approximates both air/glass interfaces at index 1.51, with a thickness-dependent scalar loss. Inward reflections select the lounge, bedroom or washroom cube. Outer panes use the existing garden cube. Room box projection approximates parallax, not live reflected motion. The reduced washroom fill is a scene-specific adjustment, not a physical transport law. The renderer does not bend transmitted rays through the thin panes. The direct projector and slab controls isolate geometric and numeric behavior. A whole-build image comparison also includes other modeling and material changes. No metric grants artistic approval.
+
+## Verification notes
+
+The first projection test missed the intended offscreen condition twice because the camera was too wide and then crossed the near plane. Switching to a narrow camera with an analytic yaw offset exposed an actual clipping defect. Clamping extrema to NDC before testing for an empty rectangle could reserve a narrow strip on an invisible aperture. Explicit edge rejection fixed it. The test now also checks partially visible apertures, hidden-side clipping and six perspectives. The controls use actual Three camera transforms on CPU. The browser evidence separately exercises the GPU. In the runtime JSON, disabled controls keep the pose fixed while replacing planar rendering with the fallback, hiding panes, or removing the indirect field. Pixel statistics are display-referred. They demonstrate a signal, not fidelity.
+
+The 414360f0 browser run showed a crisp reflected opening with the distant ridge visible in the vanity mirror. The static room cube produced an oversized dark circular reflection in the shower. The bath capture is close to the vanity mirror and the single room box cannot reconstruct the depth of every reflected feature. Treat this as an optical limitation. The door approach passed the inherited switch threshold, but the worst centre-patch step increased from 1.512 to 1.811. The smaller 512-square target saves 55.6% of the prior mirror pixel budget. The initial-cold and initial-transport files document the first drape build. The final volume hashes are in transport.json and final uncached timing is in ../proof/full.json.
+
+## Final glass correction
+In 3a9d5da9, repositioning the capture shrank the oval, but its placement was still tied to the cube. A secondary reflector in the fixed probe also left a dark ellipse. The accepted engineering change in 82cf3cf8 is a separate live panel reflection from core/pane.js, blended into the thin-pane Fresnel calculation. It is culled outside its local region and falls back to the room cube between 2.5 and 3.1 m. The two live cameras exclude recursive rendering of one another. The reflected disk, when visible, can therefore still be approximate. The shader assumes parallel interfaces with no displacement of the transmitted ray. The extra 320² single-sample half-float color and estimated 32-bit depth add 1.17 MiB, excluding driver allocations. This replaces neither the 512² cropped mirror nor the static local probes.

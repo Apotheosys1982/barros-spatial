@@ -1,0 +1,36 @@
+{
+  "Twitterbot/1.0": {
+    "og:type": "website",
+    "og:site_name": "BARROS Spatial",
+    "og:title": "ALPINE \u2014 Supernova Edition",
+    "og:url": "https://alpine-supernova.netlify.app/",
+    "og:description": "Race your ghost, link grabs and spins, or ride four mountain trails at your own pace. Play in your browser.",
+    "og:image": "https://alpine-supernova.netlify.app/alpine-card.jpg",
+    "og:image:width": "1200",
+    "og:image:height": "630",
+    "og:image:type": "image/jpeg",
+    "og:image:alt": "Supernova holding a Weddle grab above Switchback Ridge in ALPINE",
+    "twitter:card": "summary_large_image",
+    "twitter:title": "ALPINE \u2014 Supernova Edition",
+    "twitter:description": "Race your ghost, link grabs and spins, or ride four mountain trails at your own pace. Play in your browser.",
+    "twitter:image": "https://alpine-supernova.netlify.app/alpine-card.jpg",
+    "twitter:image:alt": "Supernova in flight over a snowy alpine forest"
+  },
+  "facebookexternalhit/1.1": {
+    "og:type": "website",
+    "og:site_name": "BARROS Spatial",
+    "og:title": "ALPINE \u2014 Supernova Edition",
+    "og:url": "https://alpine-supernova.netlify.app/",
+    "og:description": "Race your ghost, link grabs and spins, or ride four mountain trails at your own pace. Play in your browser.",
+    "og:image": "https://alpine-supernova.netlify.app/alpine-card.jpg",
+    "og:image:width": "1200",
+    "og:image:height": "630",
+    "og:image:type": "image/jpeg",
+    "og:image:alt": "Supernova holding a Weddle grab above Switchback Ridge in ALPINE",
+    "twitter:card": "summary_large_image",
+    "twitter:title": "ALPINE \u2014 Supernova Edition",
+    "twitter:description": "Race your ghost, link grabs and spins, or ride four mountain trails at your own pace. Play in your browser.",
+    "twitter:image": "https://alpine-supernova.netlify.app/alpine-card.jpg",
+    "twitter:image:alt": "Supernova in flight over a snowy alpine forest"
+  }
+}

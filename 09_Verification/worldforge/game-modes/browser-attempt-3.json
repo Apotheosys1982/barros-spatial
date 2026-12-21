@@ -1,0 +1,178 @@
+{
+  "sha256": "03d881e47808045195fd99d319a4d5842412d61d187f726b3fe6a0441a7e8934",
+  "checks": [
+    {
+      "label": "Tap Shift on and off during continuous movement",
+      "detail": true
+    },
+    {
+      "label": "Actual X key triggers animated paw swipe and opens then closes the villa door",
+      "detail": true
+    },
+    {
+      "label": "Third-person bluebird pecks, takes off, translates, glides and lands",
+      "detail": {
+        "start": [
+          0,
+          -0.04597531054059551,
+          7.4
+        ],
+        "glide": [
+          0,
+          2.393508048494489,
+          4.855697083751052
+        ],
+        "landed": [
+          0,
+          0.15600000000000003,
+          3.067289075427794
+        ]
+      }
+    }
+  ],
+  "errors": [
+    "page.waitForFunction: Timeout 28000ms exceeded."
+  ],
+  "state": {
+    "motion": {
+      "mode": "third",
+      "avatar": "cat",
+      "coat": "lynx",
+      "sprinting": false,
+      "swipe": 0,
+      "bird": null,
+      "titleAnimals": [],
+      "following": true,
+      "targetAnimal": {
+        "id": "rabbit-0",
+        "species": "rabbit",
+        "position": [
+          2.1808465319796886,
+          0,
+          4.888490854696551
+        ],
+        "state": "roaming",
+        "range": 3.3262245539035242
+      },
+      "pounce": null,
+      "behavior": {
+        "action": "yarn",
+        "idleTime": 31.032100000000156,
+        "phase": 0.90321,
+        "sit": 0,
+        "groom": 0,
+        "lick": 0,
+        "wipe": 0,
+        "inspect": 0,
+        "look": 0,
+        "sniff": 0,
+        "yarn": 1,
+        "nap": 0,
+        "load": 0,
+        "reach": 0,
+        "catchWeight": 0,
+        "settle": 0,
+        "dig": 0
+      },
+      "climbTarget": null,
+      "closeUp": false,
+      "player": {
+        "position": [
+          0,
+          -0.06197531054059551,
+          7.4
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "yaw": 0,
+        "height": 0.59,
+        "grounded": true,
+        "crouched": false,
+        "gait": "idle",
+        "duration": 31.02499999999888,
+        "ticks": 3723,
+        "groundDistance": 0,
+        "gaitPhase": 0,
+        "landings": 0,
+        "jumps": 0,
+        "impacts": 0,
+        "steps": 0,
+        "climbYaw": null,
+        "pouncing": false,
+        "climbMantle": 0
+      },
+      "camera": [
+        0.21999999999999997,
+        0.7554819046989615,
+        8.877971711436771
+      ],
+      "rotation": [
+        -0.12762992718032878,
+        0.063862205076724,
+        0.008235309677054988,
+        0.9897294580465945
+      ],
+      "yaw": 0,
+      "pitch": -0.05235987755982989,
+      "fov": 68,
+      "cameraContact": false,
+      "cameraCatClearance": 0.9219731171117619,
+      "flightSpeed": 10,
+      "flightVelocity": [
+        0,
+        0,
+        0
+      ],
+      "obstruction": 1,
+      "transitioning": false,
+      "cameraEffects": {
+        "eye": 0.47,
+        "bob": 0,
+        "lateral": 0,
+        "roll": 0,
+        "landing": 0,
+        "fov": 68
+      },
+      "settings": {
+        "intensity": 0.58,
+        "fov": 68,
+        "reducedMotion": false,
+        "enabled": true,
+        "sprintFov": true
+      },
+      "audio": {
+        "muted": true,
+        "volume": 0.34,
+        "played": 0,
+        "state": "inactive"
+      },
+      "captured": false,
+      "lookCapture": "released",
+      "solids": 586,
+      "attachmentVisible": true,
+      "proxyVisible": false,
+      "catVisible": true,
+      "stunt": null,
+      "lastStunt": null
+    },
+    "activity": {
+      "state": "running",
+      "left": 32.001100000000626,
+      "player": 0,
+      "opponent": 0,
+      "catches": [
+        0,
+        0
+      ],
+      "rival": [
+        23.637171591846315,
+        0.5427864569226146,
+        40.53746329110784
+      ],
+      "target": "squirrel-17"
+    }
+  }
+}

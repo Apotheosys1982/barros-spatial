@@ -1,0 +1,253 @@
+{
+ "marks": [
+  {
+   "id": "post",
+   "used": "action",
+   "here": "village",
+   "seconds": 4.677
+  },
+  {
+   "id": "crown",
+   "used": "marker",
+   "here": "village",
+   "seconds": 11.709
+  },
+  {
+   "id": "upstairs",
+   "used": "marker",
+   "here": "oak",
+   "seconds": 14.915
+  },
+  {
+   "id": "brass",
+   "used": "marker",
+   "here": "loft",
+   "seconds": 18.079
+  },
+  {
+   "id": "down",
+   "used": "Journal",
+   "here": "loft",
+   "seconds": 24.719
+  },
+  {
+   "id": "stamp1",
+   "used": "marker",
+   "here": "oak",
+   "seconds": 27.645
+  },
+  {
+   "id": "home",
+   "used": "Journal",
+   "here": "oak",
+   "seconds": 33.622
+  },
+  {
+   "id": "west",
+   "used": "marker",
+   "here": "village",
+   "seconds": 37.063
+  },
+  {
+   "id": "wheel",
+   "used": "marker",
+   "here": "mill",
+   "seconds": 40.247
+  },
+  {
+   "id": "wheel",
+   "used": "action",
+   "here": "mill",
+   "seconds": 43.068
+  },
+  {
+   "id": "stamp2",
+   "used": "marker",
+   "here": "mill",
+   "seconds": 47.293
+  },
+  {
+   "id": "ford",
+   "used": "Journal",
+   "here": "mill",
+   "seconds": 53.025
+  },
+  {
+   "id": "orchard",
+   "used": "marker",
+   "here": "village",
+   "seconds": 57.168
+  },
+  {
+   "id": "library",
+   "used": "Journal",
+   "here": "garden",
+   "seconds": 62.076
+  },
+  {
+   "id": "book",
+   "used": "marker",
+   "here": "seed",
+   "seconds": 65.493
+  },
+  {
+   "id": "out",
+   "used": "Journal",
+   "here": "seed",
+   "seconds": 70.783
+  },
+  {
+   "id": "bell2",
+   "used": "marker",
+   "here": "garden",
+   "seconds": 72.677
+  },
+  {
+   "id": "bell0",
+   "used": "marker",
+   "here": "garden",
+   "seconds": 77.21
+  },
+  {
+   "id": "bell1",
+   "used": "marker",
+   "here": "garden",
+   "seconds": 80.943
+  },
+  {
+   "id": "pond",
+   "used": "marker",
+   "here": "garden",
+   "seconds": 86.078
+  },
+  {
+   "id": "stamp3",
+   "used": "Journal",
+   "here": "secret",
+   "seconds": 90.008
+  },
+  {
+   "id": "rest",
+   "used": "marker",
+   "here": "secret",
+   "seconds": 93.807
+  },
+  {
+   "id": "arch",
+   "used": "Journal",
+   "here": "secret",
+   "seconds": 99.784
+  },
+  {
+   "id": "south",
+   "used": "action",
+   "here": "garden",
+   "seconds": 101.337
+  },
+  {
+   "id": "east",
+   "used": "marker",
+   "here": "village",
+   "seconds": 104.296
+  },
+  {
+   "id": "lens",
+   "used": "marker",
+   "here": "hill",
+   "seconds": 107.708
+  }
+ ],
+ "state": {
+  "version": 1,
+  "world": "lanternwood",
+  "map": "hill",
+  "flags": {
+   "letter": true,
+   "key": true,
+   "stamp1": true,
+   "turn": true,
+   "mill": true,
+   "stamp2": true,
+   "bloom": true,
+   "stamp3": true,
+   "finished": true
+  },
+  "talks": {
+   "villagepost": true,
+   "loftbrass": true,
+   "oakstamp1": true,
+   "millwheel": true,
+   "millstamp2": true,
+   "seedbook": true,
+   "gardenbell2": true,
+   "gardenbell0": true,
+   "gardenbell1": true,
+   "secretstamp3": true,
+   "secretrest": true,
+   "hilllens": true
+  },
+  "residents": {
+   "village/post": {
+    "id": "post",
+    "x": 2.0401804892085695e-10,
+    "z": -0.9956991809213196,
+    "dir": 2,
+    "i": 2,
+    "wait": 0.17339999999999559,
+    "pose": "react",
+    "activity": "visit",
+    "turn": 0.07,
+    "y": 0
+   },
+   "village/river": {
+    "id": "river",
+    "x": 0.4674999999999992,
+    "z": -1,
+    "dir": 6,
+    "i": 2,
+    "wait": 2.5833999999999993,
+    "pose": "react",
+    "activity": "visit",
+    "turn": 0.07,
+    "y": 0
+   },
+   "oak/peach": {
+    "id": "peach",
+    "x": 1.9075000000000026,
+    "z": 0,
+    "dir": 5,
+    "i": 1,
+    "wait": 0.27449999991655766,
+    "pose": "interact",
+    "activity": "sort",
+    "turn": 0.07,
+    "y": 0.58
+   },
+   "garden/linn": {
+    "id": "linn",
+    "x": 2.590752331823396,
+    "z": 2.000169685868013,
+    "dir": 2,
+    "i": 3,
+    "wait": 3.4,
+    "pose": "walk",
+    "activity": "travel",
+    "turn": 0.07,
+    "y": 0
+   }
+  },
+  "time": 77.73238000052895,
+  "bells": [],
+  "player": {
+   "id": "player",
+   "x": -1,
+   "z": -1,
+   "dir": 4,
+   "y": 0.44999999999999996,
+   "pose": "idle",
+   "jump": 0,
+   "clock": 3.462999999999996,
+   "turn": -5.042899999999994
+  }
+ }
+}

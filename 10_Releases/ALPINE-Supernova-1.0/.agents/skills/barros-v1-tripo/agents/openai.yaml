@@ -1,0 +1,4 @@
+interface:
+  display_name: "BARROS · TripoProduction"
+  short_description: "Audit Tripo Studio reconstruction provenance or plan an explic"
+  default_prompt: "Use $barros-v1-tripo to review the current work and apply the verified TripoProduction procedure."

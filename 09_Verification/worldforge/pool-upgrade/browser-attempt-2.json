@@ -1,0 +1,223 @@
+{
+  "sha256": "760c0e63b52b39fcf27275c64a7b130078c0276ee53e729da0b53b7d1fe4d46c",
+  "checks": [
+    {
+      "name": "Larger pool renders with visible water activity driven by wildlife NPCs",
+      "detail": {
+        "entries": 3,
+        "strokes": 6,
+        "splashes": 4,
+        "droplets": 27,
+        "ripples": 10,
+        "swimmers": [
+          "squirrel-14",
+          "rabbit-13",
+          "bird-12"
+        ]
+      }
+    },
+    {
+      "name": "cat physically enters, swims with a wake and gets out",
+      "detail": {
+        "entries": 4,
+        "strokes": 20,
+        "splashes": 8,
+        "droplets": 7,
+        "ripples": 12,
+        "swimmers": [
+          "squirrel-14",
+          "rabbit-13",
+          "bird-12"
+        ]
+      }
+    },
+    {
+      "name": "rabbit physically enters, swims with a wake and gets out",
+      "detail": {
+        "entries": 5,
+        "strokes": 25,
+        "splashes": 10,
+        "droplets": 11,
+        "ripples": 12,
+        "swimmers": [
+          "ash",
+          "squirrel-14",
+          "rabbit-13",
+          "bird-12"
+        ]
+      }
+    },
+    {
+      "name": "squirrel physically enters, swims with a wake and gets out",
+      "detail": {
+        "entries": 5,
+        "strokes": 24,
+        "splashes": 9,
+        "droplets": 6,
+        "ripples": 12,
+        "swimmers": [
+          "ash",
+          "squirrel-14",
+          "rabbit-13",
+          "bird-12"
+        ]
+      }
+    },
+    {
+      "name": "bird physically enters, swims with a wake and gets out",
+      "detail": {
+        "entries": 5,
+        "strokes": 10,
+        "splashes": 7,
+        "droplets": 23,
+        "ripples": 12,
+        "swimmers": [
+          "squirrel-14",
+          "rabbit-13",
+          "bird-12"
+        ]
+      }
+    },
+    {
+      "name": "club-board approach, automatic dive, splash and recovery",
+      "detail": {
+        "id": "club-board",
+        "landed": true,
+        "splash": true,
+        "skipped": false
+      }
+    }
+  ],
+  "errors": [
+    "page.waitForFunction: Timeout 10500ms exceeded."
+  ],
+  "state": {
+    "motion": {
+      "mode": "third",
+      "avatar": "cat",
+      "coat": "lynx",
+      "sprinting": false,
+      "swipe": 0,
+      "bird": null,
+      "critter": null,
+      "critterHidden": false,
+      "titleAnimals": [],
+      "following": true,
+      "targetAnimal": null,
+      "pounce": null,
+      "behavior": {
+        "action": "idle",
+        "idleTime": 0,
+        "phase": 0,
+        "sit": 0,
+        "groom": 0,
+        "lick": 0,
+        "wipe": 0,
+        "inspect": 0,
+        "look": 0,
+        "sniff": 0,
+        "yarn": 0,
+        "nap": 0,
+        "load": 0,
+        "reach": 0,
+        "catchWeight": 0,
+        "settle": 0,
+        "dig": 0
+      },
+      "climbTarget": null,
+      "closeUp": false,
+      "player": {
+        "position": [
+          2.18,
+          2.3150000000000004,
+          -15.0050001
+        ],
+        "velocity": [
+          -4.71489017671731e-16,
+          0,
+          0
+        ],
+        "yaw": 3.141592653589793,
+        "height": 0.59,
+        "grounded": true,
+        "crouched": false,
+        "gait": "idle",
+        "duration": 10.683333333333367,
+        "ticks": 1282,
+        "groundDistance": 3.3011325215407537,
+        "gaitPhase": 15.36435058971486,
+        "landings": 0,
+        "jumps": 0,
+        "impacts": 1198,
+        "steps": 4,
+        "climbYaw": null,
+        "climbMantle": 0,
+        "pouncing": false
+      },
+      "camera": [
+        2.180000000000001,
+        3.4098546554219316,
+        -17.648544833188538
+      ],
+      "rotation": [
+        -1.2088583719922407e-17,
+        0.9946618608302757,
+        0.1031880933521549,
+        1.1652558727512817e-16
+      ],
+      "yaw": 3.141592653589793,
+      "pitch": -0.06981317007977318,
+      "fov": 68,
+      "cameraContact": false,
+      "cameraCatClearance": 2.0874556927865755,
+      "flightSpeed": 10,
+      "flightVelocity": [
+        0,
+        0,
+        0
+      ],
+      "obstruction": 1,
+      "transitioning": false,
+      "cameraEffects": {
+        "eye": 0.47,
+        "bob": -8.015632049461842e-56,
+        "lateral": 2.3245144049866724e-55,
+        "roll": 0,
+        "landing": 0,
+        "fov": 68
+      },
+      "settings": {
+        "intensity": 0.58,
+        "fov": 68,
+        "reducedMotion": false,
+        "enabled": true,
+        "sprintFov": true
+      },
+      "audio": {
+        "muted": true,
+        "volume": 0.34,
+        "played": 0,
+        "state": "inactive"
+      },
+      "captured": false,
+      "lookCapture": "released",
+      "solids": 655,
+      "attachmentVisible": true,
+      "proxyVisible": false,
+      "catVisible": true,
+      "stunt": null,
+      "lastStunt": null
+    },
+    "pool": {
+      "entries": 6,
+      "strokes": 134,
+      "splashes": 32,
+      "droplets": 20,
+      "ripples": 12,
+      "swimmers": [
+        "rabbit-13",
+        "squirrel-14"
+      ]
+    }
+  }
+}

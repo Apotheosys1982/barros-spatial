@@ -1,0 +1,42 @@
+{
+  "1": [
+    "porch",
+    "before",
+    "rt"
+  ],
+  "2": [
+    "lawn",
+    "rt",
+    "before"
+  ],
+  "3": [
+    "glass",
+    "before",
+    "rt"
+  ],
+  "4": [
+    "threshold",
+    "rt",
+    "before"
+  ],
+  "5": [
+    "garden",
+    "rt",
+    "before"
+  ],
+  "6": [
+    "listing",
+    "before",
+    "rt"
+  ],
+  "7": [
+    "east",
+    "before",
+    "rt"
+  ],
+  "8": [
+    "street",
+    "before",
+    "rt"
+  ]
+}

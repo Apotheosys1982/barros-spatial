@@ -1,0 +1,40 @@
+# Supernova • visual review and failure registry
+
+**Disposition — playable study for John. Artistic approval pending.** The title screen uses supplied concept artwork. Use the live 3D inspector and the recorded run for the decision. No additional artwork was generated. The supplied front and back design, hardware, separated components and underlying athlete remain in sources A through D.
+
+## Read the comparisons
+
+Open Review.html. In the two matched contact sheets under proof, columns are always the original procedural athlete, TripoSR, the earlier full rider and this assembly. Rows in matched-0 show glide, right turn, flight and landing. Rows in matched-4 show tuck, braking, warm light and left turn. Each is a uniform central crop from an unaltered gameplay still. Full frames live in lab/proof. The four views at 0°, 115°, −65° and 0° with increasing bank are from the inspector. Full-frame samples use matched state snapshots without accumulated tracks. Movement.mp4 shows actual temporal behavior including spray and tracks.
+
+A retains a readable silhouette but has simplified surfaces. B shows smeared panels crossing limbs. C recovers clothing and shape, with holes and patchy shading during deformation. C is the saved Studio retopology fitted to this rig using the earlier boot/board assembly. Those adaptations mean it is a comparison of playable candidates. It cannot adjudicate the quality of the untouched high-poly master. The original C master and remesh still reside in the adjacent MeshForge-V0.4 Trial01 archive. No new P2 job was purchased. D is the only candidate here with individually reconstructed garments and gear.
+
+## Inspection findings
+
+* **Anatomical base** — Four uncalibrated views differ by two pixels in visible height. The master preserves an adult head-to-body ratio, broad shoulders, narrower waist, separate legs and forward-facing feet. Wrist and hip heights correspond across views. Fingers, toes and joint centers lack reliable fine landmarks. No anatomical measurements supplied. The known 24-bone rig and board stance control deformation. The editable, fully weighted body is hidden under the visible gear. Only a trimmed head and neck surface with a dark gaiter material remains visible underneath. This avoids skin protrusion during gameplay. It does not establish cloth clearance on a fully visible undressed body.
+* **Helmet and eyewear** — Separate shell, vents, padded ear shapes, chin strap, turquoise accents, fabric band and amber visor survive the front and side inspections. The vent shapes on the back are inferred. The goggle reflection is a view-dependent shader approximation on amber texels and differs from a physical reflection of the snowfield. Hardware can intersect where the band wraps the shell.
+* **Outerwear** — Cobalt shoulders, turquoise panels, orange back and hood, sleeve and trouser folds, orange pocket accents read clearly from the trailing camera. The front zipper and small seams remain less distinct than the turnaround. The jacket uses a green-channel lift on warm panels in RenderForge to bring the red reconstruction closer to tangerine. The stand-alone GLB retains the ungraded color. Strong sunlight produces saturated blues. The hood is shallower, and the lower jacket flares in a tuck. Cloth moves with skinning. No dynamic fabric simulation or second layer of lining is claimed.
+* **Hands and hardware** — The insulated glove has finger separation, an orange dorsal panel and an adjustable cuff. The hand uses the forearm transform with no finger controls. Inspect the extended wrist from the side. The opposite glove, boot and binding are mirrored fitted variants. The master boot retained orange laces, tread and panels. The binding retains its highback, straps, buckle and toe opening. Overlaps are visible at the closures. Sole and ankle/boot materials share atlases. Independent material tuning for every fastener remains open.
+* **Deck** — The source C print follows a 1.58 m curved board with raised tips, 0.54 m binding spacing and the left foot leading. Source B guides palette and mounted appearance. C differs from B in stripe arrangement. C supplies the actual unoccluded print. Its effective sampling is limited by the diagonal crop. Fine edges soften at high zoom and the side and underside repeat the available print. No independent underside art was supplied.
+* **Gameplay** — The nose points downhill with torso turned across the travel axis. The route-relative camera follows heading with a lag and a fixed horizon. The jumper clears the contact effects and regains them on landing. Inspect the aggressive right bank and landing in motion for shoulder compression and hip shape. The short movement study cannot establish a production-quality rider under every speed, camera or lighting condition.
+
+## Corrections and open risks
+
+| Issue | Evidence and disposition |
+| --- | --- |
+| Waist protrusion | proof/waist records the earlier pose. Adjusted hem volume and trouser blending. Compare lab/proof/D--65--88.png. |
+| Boot cuff breakthrough | proof/fit shows the original tall shaft. Lowered it and moved the rigid influence higher on the shin. Highbacks intentionally remain outside. |
+| Sleeve stretching | proof/sleeves/D-left.png and D--65--88.png show a spurious bridge. src/slices.py found three distinct mesh regions below the armpit. Labeling those by connectivity before shoulder blending eliminated the long spike in the repeat capture. Residual compression remains. |
+| Joint topology | UV-aware decimation produced triangles, including residual non-manifold edges even after seam welding. See proof/topology.json and proof/assembly-notes.json. This is a skinned test mesh, unsuitable as a certified watertight garment pattern. Further close-up work should rebuild local joint loops and transfer the saved UV detail before any additional generation. |
+| Export warnings | Blender printed matrix multiplication warnings during normal export. All float accessors of both D exports and all sampled runtime positions were checked. The live skin reports zero out-of-tolerance normal lengths. Retain the warnings for regression checks. |
+| Clip time origin | Blender began at frame one, delaying playback by 1/30 second. A zero-origin comparison showed 0.213 m peak target error. src/normalize.py now maps the shared time accessors to 0–16 s. The final 481-frame GLB check is in lab/proof/exchange.json. |
+| Entitlement and reuse | No retries, purchases or changes to subscription. Do not rerun the paid queue for replay. A future athlete needs its own approved references and calibrated fit, especially at the hips, thumbs and shoulders. |
+
+A wardrobe change or additional generations require a new decision. Identified shortcomings relate mainly to joint fitting, inferred detail and material response. The supplied images are sufficient for this review.
+
+## Physical attachment check
+
+After triangulating the board quads for the diagnostic, I sampled the 19 Blender timeline markers. The greatest change of any boot, binding or board vertex relative to the board frame was below 0.0002 mm. At all 19 markers, each boot touched its binding, each binding touched the deck and the gloves overlapped the jacket cuffs. No boot passed through the deck and neither glove intersected the trousers at these markers. The layer tests detected surface intersections at the strap and shell, both boot closures, jacket hem, and occasionally hood and helmet. See proof/contact.json. These tests count triangle pairs. They do not measure penetration depth or certify a collision-free fit.
+
+## Playback checks
+
+The first browser fixture flagged two canceled video metadata reads. A second test recorded Chrome's media request cancellations separately, sought two-thirds into both local files and confirmed advancing playback and decoded dimensions on both the packaged and desktop review pages. See lab/proof/review.json. The four-panel clip is rendered at matching state snapshots, without wall-time pacing or accumulated tracks. Its 30 FPS encoding is independent of the sustained test.

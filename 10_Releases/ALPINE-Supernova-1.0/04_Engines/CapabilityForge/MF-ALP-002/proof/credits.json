@@ -1,0 +1,115 @@
+{
+  "order": "MF-ALP-002",
+  "provider": "Tripo Studio Pro, Codex MCP via OAuth",
+  "observedBalance": [
+    3040,
+    2830,
+    2480
+  ],
+  "basis": "Studio credit display at start, after first three submissions and after all eight. 70 per task is an allocation based on the detailed HD quote and observed aggregate. Individual billing lines unavailable.",
+  "quotedTotal": 560,
+  "observedDebit": 560,
+  "additionalPurchases": 0,
+  "boardCredit": 0,
+  "jobs": {
+    "body": {
+      "id": "01a292d1-1271-7d95-858f-e28fc567fad3",
+      "method": "multiview_to_model",
+      "returnedVersion": "v3.5-20261108",
+      "crops": [
+        "front",
+        "back",
+        "left",
+        "right"
+      ],
+      "studioEstimate": 70,
+      "elapsedSeconds": 200.978,
+      "exportSeconds": 0.0,
+      "master": "archive/body.glb"
+    },
+    "jacket": {
+      "id": "01a292d1-1aa8-702a-891d-d69396680312",
+      "method": "image_to_model",
+      "returnedVersion": "v3.5-20261108",
+      "crops": [
+        "jacket"
+      ],
+      "studioEstimate": 70,
+      "elapsedSeconds": 212.432,
+      "exportSeconds": 0.0,
+      "master": "archive/jacket.glb"
+    },
+    "pants": {
+      "id": "01a292d1-23e2-74c2-84f3-71de4049841f",
+      "method": "image_to_model",
+      "returnedVersion": "v3.5-20261108",
+      "crops": [
+        "pants"
+      ],
+      "studioEstimate": 70,
+      "elapsedSeconds": 213.874,
+      "exportSeconds": 0.0,
+      "master": "archive/pants.glb"
+    },
+    "helmet": {
+      "id": "01a292d5-1110-79de-b50a-94fb5af1312a",
+      "method": "image_to_model",
+      "returnedVersion": "v3.5-20261108",
+      "crops": [
+        "helmet"
+      ],
+      "studioEstimate": 70,
+      "elapsedSeconds": 293.887,
+      "exportSeconds": 0.0,
+      "master": "archive/helmet.glb"
+    },
+    "goggles": {
+      "id": "01a292d5-2407-79d3-9f05-5c9013e24ef2",
+      "method": "image_to_model",
+      "returnedVersion": "v3.5-20261108",
+      "crops": [
+        "goggles"
+      ],
+      "studioEstimate": 70,
+      "elapsedSeconds": 237.64,
+      "exportSeconds": 0.0,
+      "master": "archive/goggles.glb"
+    },
+    "boot": {
+      "id": "01a292d5-3376-7d24-b9df-c8a15fd20292",
+      "method": "image_to_model",
+      "returnedVersion": "v3.5-20261108",
+      "crops": [
+        "boot"
+      ],
+      "studioEstimate": 70,
+      "elapsedSeconds": 285.787,
+      "exportSeconds": 0.0,
+      "master": "archive/boot.glb"
+    },
+    "binding": {
+      "id": "01a292d9-88b6-78dc-aef5-58bd4cd65080",
+      "method": "image_to_model",
+      "returnedVersion": "v3.5-20261108",
+      "crops": [
+        "binding"
+      ],
+      "studioEstimate": 70,
+      "elapsedSeconds": 287.148,
+      "exportSeconds": 0.0,
+      "master": "archive/binding.glb"
+    },
+    "glove": {
+      "id": "01a292da-768b-7abf-8ac2-ec8e99379008",
+      "method": "image_to_model",
+      "returnedVersion": "v3.5-20261108",
+      "crops": [
+        "glove"
+      ],
+      "studioEstimate": 70,
+      "elapsedSeconds": 216.636,
+      "exportSeconds": 0.0,
+      "master": "archive/glove.glb"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+ "title":"Salt Hall","units":"m","axes":"RH Y-up","seed":174,
+ "hall":[7,7,15],"pool":[4,10],"spawn":[-2,1.62,13,0.16,-0.19],
+ "materials":["porcelain","lime","oxide","bronze","glass","water","chalk","navy"],
+ "sun":[1,0.66,0.38],"bounce":1,"sound":true,"stairs":6,"debris":140,
+ "interaction":["walk","look","bounce","capture","reset"],"budgets":[13,64,96,256,1024]
+}

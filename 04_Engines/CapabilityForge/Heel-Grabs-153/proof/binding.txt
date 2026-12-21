@@ -1,0 +1,8 @@
+art/M01.png: OK
+art/M02.png: OK
+art/S01.png: OK
+art/S02.png: OK
+47 13450
+Filesystem      Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s5   228Gi   203Gi   322Mi   100%    1.9M  3.3M   37%   /System/Volumes/Data
+vm.swapusage: total = 3584.00M  used = 2203.06M  free = 1380.94M  (encrypted)

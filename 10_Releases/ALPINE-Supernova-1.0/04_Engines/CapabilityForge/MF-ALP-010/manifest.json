@@ -1,0 +1,579 @@
+{
+  "P01": {
+    "reference": {
+      "id": "P01",
+      "src": "art/P01.png",
+      "sha256": "ef398e4e1d40f39676d4e00382eb656ccb0dee79f47628e93375abf94ef2c53b",
+      "assets": {
+        "front": {
+          "file": "art/P01-front.png",
+          "sha256": "d940500bc4e095c15adf2dd1e06aaab6581b94855154ea58cf11889e6e1c625f"
+        },
+        "back": {
+          "file": "art/P01-back.png",
+          "sha256": "ee5f4e2d806dc6034adfc3001a4eb38d86b5eeee6f2e3f1189661dfe8e38f00a"
+        },
+        "right": {
+          "file": "art/P01-right.png",
+          "sha256": "cc711160a41e95dfc4e275aaf95de2469dc8e685d2bb394c3c5cffdacc6ca871"
+        }
+      }
+    },
+    "source": {
+      "task_id": "01a29448-39a6-7c50-bb23-5223b96bf541",
+      "task_type": "multiview_to_model",
+      "status": "success",
+      "model_version": "v3.5-20261108",
+      "model_ids": [
+        "01a2944c-79e0-7736-b452-c8bdd23da471"
+      ],
+      "create_time": "2026-12-20T16:28:11.731Z",
+      "finish_time": "2026-12-20T16:32:49.634Z",
+      "update_time": "2026-12-20T16:32:49.634Z"
+    },
+    "master": "5e1aa245f2a59fe8ba27df9f1cc79b0dbbd818c77b1e91311ce3d793d0622245",
+    "playable": "d0c2e599eebf9e058ffb8b59d85eedf80a97c6a03cb8a7a889206f2589082f38",
+    "geometry": {
+      "faces": 124786,
+      "dimensions": [
+        0.9944692850112915,
+        1.4733291864395142,
+        1.6335422992706299
+      ],
+      "materials": 1,
+      "uv": 1
+    }
+  },
+  "G01": {
+    "reference": {
+      "id": "G01",
+      "src": "art/G01.png",
+      "sha256": "3401a93d6c33395057c8ec6c1de1ab64c95b413e2fee2640f9f2074bba3f4ccb",
+      "assets": {
+        "front": {
+          "file": "art/G01-front.png",
+          "sha256": "75f058436851ff1f722a14a3d8863ab6ead28b76156968d2f186d3b03e8e4491"
+        },
+        "back": {
+          "file": "art/G01-back.png",
+          "sha256": "15773e1cdf313d197e39ca5773c5818fb6cc10b52ff12c9e2db76774f993d1cb"
+        }
+      }
+    },
+    "source": {
+      "task_id": "01a29449-19f9-7932-ab75-3cbd20c0ff04",
+      "task_type": "multiview_to_model",
+      "status": "success",
+      "model_version": "v3.5-20261108",
+      "model_ids": [
+        "01a2944d-8002-7a8c-ae71-249556b92269"
+      ],
+      "create_time": "2026-12-20T16:29:09.27Z",
+      "finish_time": "2026-12-20T16:33:56.74Z",
+      "update_time": "2026-12-20T16:33:56.74Z"
+    },
+    "master": "75b75ff72c57dccf5fd8a866259c00148d475ef770f5b8c87b8c6dcc2e91be7e",
+    "playable": "c273cb09e23d3ddb0c282bc2649c8f5eac27cec44985d9ea1c9301453f5d6fda",
+    "geometry": {
+      "faces": 124880,
+      "dimensions": [
+        1.2742536067962646,
+        1.5149259567260742,
+        1.2396092414855957
+      ],
+      "materials": 1,
+      "uv": 1
+    }
+  },
+  "G02": {
+    "reference": {
+      "id": "G02",
+      "src": "art/G02.png",
+      "sha256": "614d5bf13fcde641fdada122635474bfb5e39235f4aded944871557ae81b1635",
+      "assets": {
+        "front": {
+          "file": "art/G02-front.png",
+          "sha256": "5566ac1d5f7fbc4dfc81427ccd3cfcb1a801792226baa939467368243cd49412"
+        },
+        "back": {
+          "file": "art/G02-back.png",
+          "sha256": "764a02f0cad548ea1696135946b7b95e0bedbe5aba260dbcb2dea3fbcefc3320"
+        },
+        "right": {
+          "file": "art/G02-right.png",
+          "sha256": "bdeda609bad0529ceb032054c48e2cf612da0db1015ec96acb0bf90c4dfc83ad"
+        }
+      }
+    },
+    "source": {
+      "task_id": "01a2944c-d5d7-7415-944f-9de1e7619187",
+      "task_type": "multiview_to_model",
+      "status": "success",
+      "model_version": "v3.5-20261108",
+      "model_ids": [
+        "01a29451-389a-79de-a4f7-419e46a35d14"
+      ],
+      "create_time": "2026-12-20T16:33:14.477Z",
+      "finish_time": "2026-12-20T16:38:00.604Z",
+      "update_time": "2026-12-20T16:38:00.604Z"
+    },
+    "master": "9c1f871bfa47661db8181d0518418cb2ab26d807ad3aa15ab07c7a8c81084c9a",
+    "playable": "50153b9d4cf473e4943067dc8d07262f2dcf0c8e0d9a583ac161b1bc67a17fa4",
+    "geometry": {
+      "faces": 124861,
+      "dimensions": [
+        1.1768909692764282,
+        2.2097389698028564,
+        1.5098060369491577
+      ],
+      "materials": 1,
+      "uv": 1
+    }
+  },
+  "P02": {
+    "reference": {
+      "id": "P02",
+      "src": "art/P02.png",
+      "sha256": "edfdbeecf8e4abc67e79e09634ce36ffcd8bab5da496e69f12c83a69fc422656",
+      "assets": {
+        "front": {
+          "file": "art/P02-inspection.png",
+          "sha256": "c4b69539eaf6faf220ef8ea3f85326ebc82b8206b651809c1332f62d0af7733d"
+        },
+        "back": {
+          "file": "art/P02-right.png",
+          "sha256": "2252cd44c6cdbf35319cbb0757b1f693deda499d2166e80b3dfda9b67353ac02"
+        }
+      }
+    },
+    "source": {
+      "task_id": "01a2944c-e226-7b25-aa4e-5756382b4e5e",
+      "task_type": "multiview_to_model",
+      "status": "success",
+      "model_version": "v3.5-20261108",
+      "model_ids": [
+        "01a29451-79b0-7761-bd64-0bb51a101f7b"
+      ],
+      "create_time": "2026-12-20T16:33:17.333Z",
+      "finish_time": "2026-12-20T16:38:17.266Z",
+      "update_time": "2026-12-20T16:38:17.266Z"
+    },
+    "master": "1d4ff7092bf52f148094694eb10fc9b4b368ea04c69fe5bbc7d7da809fb9198d",
+    "playable": "9e0553b1421ca1c700e2d96f9dc4df8a5ad09e57c0aca20ce0b306a4650dafee",
+    "geometry": {
+      "faces": 124885,
+      "dimensions": [
+        0.9503214359283447,
+        1.579837441444397,
+        1.2038682699203491
+      ],
+      "materials": 1,
+      "uv": 1
+    }
+  },
+  "P03": {
+    "reference": {
+      "id": "P03",
+      "src": "art/P03.png",
+      "sha256": "9df02a9e67cd7f32bf3b51c96f54f687991558810c7d9d8329b9f77ffe9dc0fa",
+      "assets": {
+        "front": {
+          "file": "art/P03-front.png",
+          "sha256": "968124a9009bad948d120386ba2033bfcbc1a7097ade0a8682abb54b574b205b"
+        },
+        "back": {
+          "file": "art/P03-back.png",
+          "sha256": "4b5a1bd7c7bb163844a39a3d44736e4c6c3338711afeb78607d3ff72cc434252"
+        },
+        "right": {
+          "file": "art/P03-right.png",
+          "sha256": "d102b8231b54354104298adee00b926fbe2aef34d6e8f610f7f689b299a31c44"
+        }
+      }
+    },
+    "source": {
+      "task_id": "01a29448-4ddf-744e-a017-562ae7d0ac7e",
+      "task_type": "multiview_to_model",
+      "status": "success",
+      "model_version": "v3.5-20261108",
+      "model_ids": [
+        "01a2944c-5a19-730c-8512-f6d0c5f836a9"
+      ],
+      "create_time": "2026-12-20T16:28:17.204Z",
+      "finish_time": "2026-12-20T16:32:41.498Z",
+      "update_time": "2026-12-20T16:32:41.498Z"
+    },
+    "master": "b96d47242e354ecc917c3bdd8d441200a0f7f591a19e356586a979a093005ed8",
+    "playable": "f7d3bb36607f9d00b5be8e69ba18c7260f1790f31da77f1c410190b83e403345",
+    "geometry": {
+      "faces": 124773,
+      "dimensions": [
+        0.5122309327125549,
+        1.550209403038025,
+        1.9571082592010498
+      ],
+      "materials": 1,
+      "uv": 1
+    }
+  },
+  "P04": {
+    "reference": {
+      "id": "P04",
+      "src": "art/P04.png",
+      "sha256": "5d4d50c3eb59277455b8172c6766612ada4377e63bde46a0bafbf957c7184b84",
+      "assets": {
+        "front": {
+          "file": "art/P04-front.png",
+          "sha256": "618fdd960d5b65ae6434e7f58068557fb41914891a414fbfe11f2456d9aba5a0"
+        },
+        "back": {
+          "file": "art/P04-back.png",
+          "sha256": "4df9a15c313dcd18bc40d46db840da620ce29a8c6b454a9be4b79a632e72d4ad"
+        },
+        "right": {
+          "file": "art/P04-right.png",
+          "sha256": "e883b6abd9c6bff5091cc635340eb8424d62913aee4e832a33975fae21d1706c"
+        }
+      }
+    },
+    "source": {
+      "task_id": "01a2944d-bbfa-7ba6-bcfc-f71cd882227c",
+      "task_type": "multiview_to_model",
+      "status": "success",
+      "model_version": "v3.5-20261108",
+      "model_ids": [
+        "01a29452-3975-7426-9634-7900ace58a83"
+      ],
+      "create_time": "2026-12-20T16:34:12.76Z",
+      "finish_time": "2026-12-20T16:39:06.358Z",
+      "update_time": "2026-12-20T16:39:06.358Z"
+    },
+    "master": "557e579a0977eb274d18083d20bcf88bbcd8a149eccd3789a37b6d7142596919",
+    "playable": "0b1f34a411c9c1dd7e791372ecc960d8e7efe498609a302d482d93cec2a0466e",
+    "geometry": {
+      "faces": 124852,
+      "dimensions": [
+        0.8455895185470581,
+        1.575626254081726,
+        1.21548593044281
+      ],
+      "materials": 1,
+      "uv": 1
+    }
+  },
+  "P05": {
+    "reference": {
+      "id": "P05",
+      "src": "art/P05.png",
+      "sha256": "9b1c18197a67ac855aeb4eea64b07134a7bf7734e8170afc1f872cf1b41c0de3",
+      "assets": {
+        "front": {
+          "file": "art/P05-front.png",
+          "sha256": "cd35e7b683a568e137b335ad45a1d1d827722e96354dea6ca28cf0938f275b3b"
+        },
+        "back": {
+          "file": "art/P05-back.png",
+          "sha256": "745b7e17e19688f90dee1de89f434be4be182a760f71ba634dcb39e942595d6b"
+        },
+        "right": {
+          "file": "art/P05-right.png",
+          "sha256": "ed1600b814dacc0d5e12e421f8789e9acfe7df6cb346d3c06209d903e8fc7942"
+        }
+      }
+    },
+    "source": {
+      "task_id": "01a29451-5d3c-7c0c-a74c-35521e857f12",
+      "task_type": "multiview_to_model",
+      "status": "success",
+      "model_version": "v3.5-20261108",
+      "model_ids": [
+        "01a29455-ca9a-70ca-866d-3dc11793adad"
+      ],
+      "create_time": "2026-12-20T16:38:11.042Z",
+      "finish_time": "2026-12-20T16:43:00.123Z",
+      "update_time": "2026-12-20T16:43:00.123Z"
+    },
+    "master": "84ee74150f374e34673a405e0c666fe2ee5ab89ba4ee962f641ac7ebe4041c1a",
+    "playable": "1640e1ab0ea5a4abe38c4f48a6470414c6ddeffac3b6186d6bb1ba2cabce5930",
+    "geometry": {
+      "faces": 124892,
+      "dimensions": [
+        0.9093641042709351,
+        1.5745457410812378,
+        1.2233619689941406
+      ],
+      "materials": 1,
+      "uv": 1
+    }
+  },
+  "P06": {
+    "reference": {
+      "id": "P06",
+      "src": "art/P06.png",
+      "sha256": "ccbec6d1314bd848bb0aba54f0ceb4852cb6a51553fa24413aacc34c7238b325",
+      "assets": {
+        "front": {
+          "file": "art/P06-front.png",
+          "sha256": "63e282a4e13428a048d82115fbf1cdf81f9117896455eccf94259922952845e2"
+        },
+        "back": {
+          "file": "art/P06-back.png",
+          "sha256": "8b58a9bf5fbd0857a689048bba6d3066fed2ed8963dbd1aec7c5a659310fdbde"
+        },
+        "right": {
+          "file": "art/P06-right.png",
+          "sha256": "297804c9a1407af15c5087364510534f3bf54631568865a7cc0e95e862a61cc7"
+        }
+      }
+    },
+    "source": {
+      "task_id": "01a29425-4da5-7153-9545-2f643a6cf625",
+      "task_type": "multiview_to_model",
+      "status": "success",
+      "model_version": "v3.5-20261108",
+      "model_ids": [
+        "01a2942a-3b7e-765d-8042-6b23ad8e70e4"
+      ],
+      "create_time": "2026-12-20T15:50:03.012Z",
+      "finish_time": "2026-12-20T15:55:25.441Z",
+      "update_time": "2026-12-20T15:55:25.441Z"
+    },
+    "master": "4b6f6fb8766f209daf460b37020793e75fa78ed340857e7ecd27e31de2c63497",
+    "playable": "739534de31031119e4c6b11c763da0e74609d1dc471a38a55fa231144bb6afae",
+    "geometry": {
+      "faces": 124858,
+      "dimensions": [
+        0.880843460559845,
+        1.4704819917678833,
+        1.167564868927002
+      ],
+      "materials": 1,
+      "uv": 1
+    }
+  },
+  "P07": {
+    "reference": {
+      "id": "P07",
+      "src": "art/P07.png",
+      "sha256": "f61da0fd7e5303fd25977afcab91ed1b38be6cd40696df42ae43aadf68ebdc62",
+      "assets": {
+        "front": {
+          "file": "art/P07-front.png",
+          "sha256": "0e462a1eac2fe7a4541d83f2b5b58178915a7cc60b7247d82e0e27242172af2b"
+        },
+        "back": {
+          "file": "art/P07-back.png",
+          "sha256": "59c1b1de8f61f074cf2508c07e48c971298353e1c6f986f632deb0b0908c550f"
+        },
+        "right": {
+          "file": "art/P07-right.png",
+          "sha256": "9934fcf670ce68eae7f098b6fa0cfa3148d90b4042907a34fc25c5526b41bca9"
+        }
+      }
+    },
+    "source": {
+      "task_id": "01a29452-1cad-7ade-8c77-13840503778f",
+      "task_type": "multiview_to_model",
+      "status": "success",
+      "model_version": "v3.5-20261108",
+      "model_ids": [
+        "01a29456-68ce-7608-9c7c-63e5a36dcb80"
+      ],
+      "create_time": "2026-12-20T16:38:59.627Z",
+      "finish_time": "2026-12-20T16:43:40.623Z",
+      "update_time": "2026-12-20T16:43:40.623Z"
+    },
+    "master": "0c7b377e6a74fdc304e42d4e12bbee6d6e30005bac020a886755082fd476dbd6",
+    "playable": "d96aa052eadec8593fd97e783bb04ad9a2153440598805d4a7a147dddb79ae01",
+    "geometry": {
+      "faces": 124886,
+      "dimensions": [
+        0.9498104453086853,
+        1.577486515045166,
+        1.3685557842254639
+      ],
+      "materials": 1,
+      "uv": 1
+    }
+  },
+  "P08": {
+    "reference": {
+      "id": "P08",
+      "src": "art/P08.png",
+      "sha256": "c09c2a5f42aba384a4da4a1faf5b148a838fa883fbb9d78699746c7ec38d7cf1",
+      "assets": {
+        "front": {
+          "file": "art/P08-front.png",
+          "sha256": "80140fa010c77952a9ac52bb93d8e27868cebdf2be81df0008db9f6cefb92388"
+        },
+        "back": {
+          "file": "art/P08-back.png",
+          "sha256": "914cfa3dcfe29e7b85a643a85dce858c8d9d7e218555f8a3d696d83c4f4f41fe"
+        },
+        "right": {
+          "file": "art/P08-right.png",
+          "sha256": "8a3f52eeb85b67964714322394675d3ac2b4fe52f49c45c8f5df67ba0e3d226d"
+        }
+      }
+    },
+    "source": {
+      "task_id": "01a29452-dd99-7c8b-b452-665b71264106",
+      "task_type": "multiview_to_model",
+      "status": "success",
+      "model_version": "v3.5-20261108",
+      "model_ids": [
+        "01a29457-72bd-732e-aaa0-371634101635"
+      ],
+      "create_time": "2026-12-20T16:39:49.568Z",
+      "finish_time": "2026-12-20T16:44:48.702Z",
+      "update_time": "2026-12-20T16:44:48.702Z"
+    },
+    "master": "ea992322e13019a35585e05451673c757834ae72a7dc975d32aba4d00f698e1f",
+    "playable": "f110e95118db6e3172be43879aae5404d89444656c987fac43ae8355b5c82e74",
+    "geometry": {
+      "faces": 124834,
+      "dimensions": [
+        1.2927556037902832,
+        1.3962125778198242,
+        1.3252570629119873
+      ],
+      "materials": 1,
+      "uv": 1
+    }
+  },
+  "P09": {
+    "reference": {
+      "id": "P09",
+      "src": "art/P09.png",
+      "sha256": "49d64d4e4ead7e74aaeacb6080b3b09ca1aedb1c298c8e9c3a86c5da86b6a1f7",
+      "assets": {
+        "front": {
+          "file": "art/P09-front.png",
+          "sha256": "767992aebcda6239f9e0a031c691133ca7eb68ad437c6382d3ee100c2d1d7804"
+        },
+        "back": {
+          "file": "art/P09-back.png",
+          "sha256": "7d015e23003a1184da55ebcb63d3f5cc6d162f0183b8f161a18d5e17672e8b5b"
+        },
+        "right": {
+          "file": "art/P09-right.png",
+          "sha256": "9daa81ba4a7dcd23dd48905e208a4446488af335c57ec39cfa052c8c0c7728cf"
+        }
+      }
+    },
+    "source": {
+      "task_id": "01a29456-6ea3-711a-9e04-1633396f75c2",
+      "task_type": "multiview_to_model",
+      "status": "success",
+      "model_version": "v3.5-20261108",
+      "model_ids": [
+        "01a2945b-1aeb-77c1-b1aa-e9ea5939de01"
+      ],
+      "create_time": "2026-12-20T16:43:43.288Z",
+      "finish_time": "2026-12-20T16:48:48.364Z",
+      "update_time": "2026-12-20T16:48:48.364Z"
+    },
+    "master": "367b7f62b53fd245a7af0186f369daf1dab73b97c9e9211c3481ad1593d47fd5",
+    "playable": "faeb5763cdd589841b9448bd05bd120946386e600c3495d475df39f4bff468b1",
+    "geometry": {
+      "faces": 124892,
+      "dimensions": [
+        1.297027587890625,
+        1.5677193403244019,
+        1.2410845756530762
+      ],
+      "materials": 1,
+      "uv": 1
+    }
+  },
+  "P10": {
+    "reference": {
+      "id": "P10",
+      "src": "art/P10.png",
+      "sha256": "b7cbf42bed79ab242f1c8cad3380996fe9fb7659be8fa364ff05571ca707f268",
+      "assets": {
+        "front": {
+          "file": "art/P10-front.png",
+          "sha256": "791e742d5af0f8c93abd7719105d90cd1a25f9557ed78a55cd2473f5a865082e"
+        },
+        "back": {
+          "file": "art/P10-back.png",
+          "sha256": "b4a7fe6c396a8ebf549c3e5b364bf0529441edd7d8966d934d9fa615ecd3fa7f"
+        },
+        "right": {
+          "file": "art/P10-right.png",
+          "sha256": "34c68bad7ceb32c2acb3daca0a76c9b3e14f443f1eae972b062458dd3187e763"
+        }
+      }
+    },
+    "source": {
+      "task_id": "01a29457-2e45-7b34-ab41-d638d537cd9b",
+      "task_type": "multiview_to_model",
+      "status": "success",
+      "model_version": "v3.5-20261108",
+      "model_ids": [
+        "01a2945b-dd06-7b93-9199-2489677a0f42"
+      ],
+      "create_time": "2026-12-20T16:44:32.247Z",
+      "finish_time": "2026-12-20T16:49:38.055Z",
+      "update_time": "2026-12-20T16:49:38.055Z"
+    },
+    "master": "7c01252a252d24d073e13b503166f2ed675bbf7c4b6da00fea3599bd230a0b54",
+    "playable": "e8dcef1804023d60029b2679568a4473ae4f104571e45007e6fc7fccdc7c2b64",
+    "geometry": {
+      "faces": 124846,
+      "dimensions": [
+        0.9666128158569336,
+        1.5794826745986938,
+        1.5045758485794067
+      ],
+      "materials": 1,
+      "uv": 1
+    }
+  },
+  "I01": {
+    "reference": {
+      "id": "I01",
+      "src": "art/I01.png",
+      "sha256": "93ba25a13cedf6ce0c028caa06505da91eef8e3425d9a8668db8b271f051a6a6",
+      "assets": {
+        "front": {
+          "file": "art/I01-front.png",
+          "sha256": "176ae5efd4bb4d436cda3e528f3af18be24957456737fad10e29cf0372a40cf3"
+        },
+        "back": {
+          "file": "art/I01-back.png",
+          "sha256": "1f9a773bd46455016b75116a9eef2c2d2905d60c5bacaba9a5c3299f31202330"
+        },
+        "right": {
+          "file": "art/I01-right.png",
+          "sha256": "4e04c3067526825dfd7abf4abcc8cd41bdef1f699afc94f2c255ab8980726392"
+        }
+      }
+    },
+    "source": {
+      "task_id": "01a29458-0f91-75f1-9804-0d4fe5f0a469",
+      "task_type": "multiview_to_model",
+      "status": "success",
+      "model_version": "v3.5-20261108",
+      "model_ids": [
+        "01a2945c-8fbd-7e49-90e0-c33195ff559e"
+      ],
+      "create_time": "2026-12-20T16:45:30.316Z",
+      "finish_time": "2026-12-20T16:50:23.806Z",
+      "update_time": "2026-12-20T16:50:23.806Z"
+    },
+    "master": "f5a93ee867602f0d979d9193a5b19ba4a09eb20c291e98d91d10f1bc9aefcddc",
+    "playable": "f12fd450413ea3667e74214247a82378047a788e965e6365910a967ef91ea942",
+    "geometry": {
+      "faces": 124889,
+      "dimensions": [
+        1.0608494281768799,
+        1.698659062385559,
+        1.3879718780517578
+      ],
+      "materials": 1,
+      "uv": 1
+    }
+  }
+}

@@ -1,0 +1,4 @@
+#!/bin/sh
+export HYPERFRAMES_BROWSER_PATH='/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
+export HYPERFRAMES_NO_TELEMETRY=1 HYPERFRAMES_NO_UPDATE_CHECK=1 HF_CLI_TELEMETRY_DISABLED=1
+exec ./node_modules/.bin/hyperframes "$@"
