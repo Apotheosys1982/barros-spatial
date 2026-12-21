@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-21T05:51:10.413830+00:00",
+  "work_order_id": "BS-SHIELDCN-001",
+  "work_order_revision": "1.0.0",
+  "operation": "BARROS GitHub presentation and local release preflight",
+  "environment": "Local macOS, Python 3, GitHub Markdown API and offline Chromium previews",
+  "method": "Inspect existing showcase sources, compare approved images and ShieldCN responses byte for byte, exercise layout and check outgoing Git trees.",
+  "input_references": [
+    "00_MissionControl/WorkOrders/BS-SHIELDCN-001.json",
+    "docs/badges/sources.txt"
+  ],
+  "artifacts": [
+    "README.md",
+    "01_Protocols/github-presentation.md",
+    "docs/badges/architecture.svg",
+    "docs/badges/compact.svg",
+    "docs/badges/header.svg",
+    "docs/badges/quickstart.svg",
+    "docs/badges/sources.txt",
+    "docs/badges/vault.svg",
+    "docs/gallery/README.md",
+    "docs/gallery/aether.jpg",
+    "docs/gallery/alpine.jpg",
+    "docs/gallery/arroyo.jpg",
+    "docs/gallery/frontier.jpg",
+    "09_Verification/shieldcn.py",
+    "09_Verification/install-shieldcn.py",
+    "09_Verification/test_shieldcn.py"
+  ],
+  "observed_results": [
+    "Both headers and three linked badges matched shieldcn.dev responses. Four gallery frames matched previously published originals.",
+    "Wide preview at 900 px and mobile preview at 390 px. The compact header was selected in the mobile preview.",
+    "Six unit tests passed. Five existing showcase trees passed. The local pre-push check rejected the prior unbadged Spatial commit."
+  ],
+  "checks": [
+    "Rendered previews approximate GitHub CSS. No physical device test.",
+    "Local hooks in six checkouts and three showcase push scripts. Install the hook in new clones. No server-side enforcement."
+  ],
+  "errors": [],
+  "corrective_actions": [
+    "Serve a more legible compact header below 601 px."
+  ],
+  "next_authorized_action": "Verify the private commit and rendered links after publishing.",
+  "status": "passed"
+}

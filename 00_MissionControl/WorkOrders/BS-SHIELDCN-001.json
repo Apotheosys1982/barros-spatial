@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "id": "BS-SHIELDCN-001",
+  "revision": "1.0.0",
+  "issuing_authority": "John Barros",
+  "assigned_engine": "CapabilityForge",
+  "objective": "Use ShieldCN on the private Spatial GitHub entry point and require it for every BARROS GitHub presentation.",
+  "authorized_scope": [
+    "Update the private README and local BARROS publishing preflight. No public release or game changes."
+  ],
+  "required_inputs": [
+    "Existing showcase badge records and approved project captures"
+  ],
+  "source_authority": [
+    "01_Protocols/github-presentation.md"
+  ],
+  "dependencies": [
+    "VerificationForge"
+  ],
+  "implementation_stages": [
+    "Recover prior usage",
+    "Generate and inspect ShieldCN artwork",
+    "Validate and publish private documentation"
+  ],
+  "resource_constraints": [
+    "No metered runners or new installations. Keep the existing development index and archive intact."
+  ],
+  "acceptance_criteria": [
+    "Clickable ShieldCN actions, correct generation records and local push protection"
+  ],
+  "deliverables": [
+    "README.md",
+    "01_Protocols/github-presentation.md",
+    "09_Verification/shieldcn.py",
+    "09_Verification/install-shieldcn.py",
+    "09_Verification/test_shieldcn.py"
+  ],
+  "verification_procedures": [
+    "python3 -B 09_Verification/test_shieldcn.py",
+    "python3 -B 09_Verification/shieldcn.py . --ref HEAD"
+  ],
+  "scope_approval": "Direct operator instruction",
+  "release_authorization": "Private BARROS Spatial README and policy only",
+  "state": "verification_pending",
+  "history": [
+    {
+      "from": "draft",
+      "to": "authorized",
+      "timestamp": "2026-12-21T05:51:10.412123+00:00",
+      "reason": "Direct operator request recorded retrospectively",
+      "evidence": [
+        {
+          "path": "01_Protocols/github-presentation.md",
+          "sha256": "d6963ce1de385e4a66c27c7eda966503e68ee0bdfe0e5aaeb67fa30cb2650aad"
+        }
+      ]
+    },
+    {
+      "from": "authorized",
+      "to": "in_progress",
+      "timestamp": "2026-12-21T05:51:10.412414+00:00",
+      "reason": "Recovered the existing badge pattern and recorded new sources",
+      "evidence": [
+        {
+          "path": "docs/badges/sources.txt",
+          "sha256": "72039104b4a16253abaf3278ed63a4c68cab268efcafff67db9cb1462fba0991"
+        }
+      ]
+    },
+    {
+      "from": "in_progress",
+      "to": "verification_pending",
+      "timestamp": "2026-12-21T05:51:10.412478+00:00",
+      "reason": "Preflight and visual review completed. Verify remote after push.",
+      "evidence": [
+        {
+          "path": "README.md",
+          "sha256": "a8ae43c2f63d671988c16b967f6e7413624a487d3d9391bacc50436bebec6838"
+        }
+      ]
+    }
+  ]
+}

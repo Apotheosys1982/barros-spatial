@@ -1,0 +1,111 @@
+{
+  "order": "BS-SHIELDCN-001",
+  "continues": "BS-REPOSITORY-001",
+  "priorScope": "13_Archive/scope.json at 4373f76098e1cb2beafa1dc410f9b7d6fa3fee0c",
+  "build": "../../README.md",
+  "pinned": {
+    "../../README.md": "a8ae43c2f63d671988c16b967f6e7413624a487d3d9391bacc50436bebec6838",
+    "../../docs/badges/architecture.svg": "0946b438c9c454ad0cc846ea5b388d43cf4bddd347d888938b5862fd28318018",
+    "../../docs/badges/compact.svg": "f365da8902393ce6b2c28975ea5f5e7c0dd5ecb250d6662486cf238dcdf2a3a6",
+    "../../docs/badges/header.svg": "dcf8da6f3b61cc2870f10565cc2da21080af0558d68d2e7500c556383e54c983",
+    "../../docs/badges/quickstart.svg": "15998c4cdc55a32d83455691c5c3bf280618785f3fdba159272aeea10d81924c",
+    "../../docs/badges/sources.txt": "72039104b4a16253abaf3278ed63a4c68cab268efcafff67db9cb1462fba0991",
+    "../../docs/badges/vault.svg": "8260b7e99f6ebe8df87bcf85a9f3de8645f1e6993fe2e9b3e6698c4ec522c093",
+    "../../docs/gallery/README.md": "66d46dd18c7ea85cf912377ef690def6c69f93d939b8a7e0bde03868e780f861",
+    "../../docs/gallery/aether.jpg": "cf64aed4bcd5c48ff794ddf5deffe454f07819293cad0cc47f0fcfeec67558ce",
+    "../../docs/gallery/alpine.jpg": "87976bcc26a40a366ebdf287671b66d625bad0e400ddc2b98f3d3911b182a68e",
+    "../../docs/gallery/arroyo.jpg": "727ad81f481cb9ffa95f731ec9bd75dbe86196ff51a748e57022586bfa2e8411",
+    "../../docs/gallery/frontier.jpg": "ff373c470ba0ce06e5595ed404e04cecc9b09db210cf584e57abf7bd6ee01116",
+    "../../AGENTS.md": "c7d368589596604699e4023e32e2e473a042c27785da286e50c028693ffe8a63",
+    "../../01_Protocols/github-presentation.md": "d6963ce1de385e4a66c27c7eda966503e68ee0bdfe0e5aaeb67fa30cb2650aad",
+    "../../09_Verification/shieldcn.py": "85d78b539831c219b40d429706cbb6c7ebecb6db179501bdd536b4f905195562",
+    "../../09_Verification/install-shieldcn.py": "bcdd99a555be5d9afd6a31d655378be273e81f89b398a471680aa51359cec442",
+    "../../09_Verification/test_shieldcn.py": "4842098a587581d76fbdb8533564e86c488c89f466275bcb5e0a57fd62e5522c",
+    "../../09_Verification/receipts/BS-SHIELDCN-001.json": "6e86f5a6c30d95e06eaf20436de1cf647f77ecb0a7df3bcf5202ca92e8822bcd"
+  },
+  "inventory": [
+    "ShieldCN.1",
+    "ShieldCN.2",
+    "ShieldCN.3"
+  ],
+  "requirements": [
+    {
+      "RequirementId": "ShieldCN.1",
+      "Section": "BS-SHIELDCN-001",
+      "OriginalInstruction": "Apply ShieldCN to BARROS Spatial",
+      "AssignedResponsibility": "CapabilityForge",
+      "ImplementationLocation": [
+        "../../README.md",
+        "../../docs/badges/architecture.svg",
+        "../../docs/badges/compact.svg",
+        "../../docs/badges/header.svg",
+        "../../docs/badges/quickstart.svg",
+        "../../docs/badges/sources.txt",
+        "../../docs/badges/vault.svg",
+        "../../docs/gallery/README.md",
+        "../../docs/gallery/aether.jpg",
+        "../../docs/gallery/alpine.jpg",
+        "../../docs/gallery/arroyo.jpg",
+        "../../docs/gallery/frontier.jpg"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "../../README.md",
+        "../../docs/badges/architecture.svg",
+        "../../docs/badges/compact.svg",
+        "../../docs/badges/header.svg",
+        "../../docs/badges/quickstart.svg",
+        "../../docs/badges/sources.txt",
+        "../../docs/badges/vault.svg",
+        "../../docs/gallery/README.md",
+        "../../docs/gallery/aether.jpg",
+        "../../docs/gallery/alpine.jpg",
+        "../../docs/gallery/arroyo.jpg",
+        "../../docs/gallery/frontier.jpg"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "ShieldCN.2",
+      "Section": "BS-SHIELDCN-001",
+      "OriginalInstruction": "Require ShieldCN on future BARROS repositories",
+      "AssignedResponsibility": "CapabilityForge",
+      "ImplementationLocation": [
+        "../../AGENTS.md",
+        "../../01_Protocols/github-presentation.md",
+        "../../09_Verification/shieldcn.py",
+        "../../09_Verification/install-shieldcn.py",
+        "../../09_Verification/test_shieldcn.py"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "../../AGENTS.md",
+        "../../01_Protocols/github-presentation.md",
+        "../../09_Verification/shieldcn.py",
+        "../../09_Verification/install-shieldcn.py",
+        "../../09_Verification/test_shieldcn.py"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "ShieldCN.3",
+      "Section": "BS-SHIELDCN-001",
+      "OriginalInstruction": "Check the presentation and release preflight",
+      "AssignedResponsibility": "CapabilityForge",
+      "ImplementationLocation": [
+        "../../09_Verification/receipts/BS-SHIELDCN-001.json"
+      ],
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "../../09_Verification/receipts/BS-SHIELDCN-001.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    }
+  ]
+}

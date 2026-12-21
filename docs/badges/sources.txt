@@ -1,0 +1,6 @@
+ShieldCN • generated SVG badges and header
+header.svg  https://shieldcn.dev/header/graph.svg?title=BARROS+Spatial&subtitle=Real-time+rendering+%C2%B7+Character+animation+%C2%B7+World+design&mode=dark&width=960&height=240&logo=lu:MountainSnow&logoColor=ff873e&bg=0b1b30&subtitleColor=b7d9ea&border=false
+quickstart.svg  https://shieldcn.dev/badge/Read-Quickstart-ba4811.svg?logo=lu:BookOpen&variant=default&mode=light
+architecture.svg  https://shieldcn.dev/badge/Explore-Architecture-164e78.svg?logo=lu:Layers&variant=default&mode=light
+vault.svg  https://shieldcn.dev/badge/Open-Asset_vault-087a74.svg?logo=lu:Archive&variant=default&mode=light
+compact.svg  https://shieldcn.dev/header/graph.svg?title=BARROS+Spatial&subtitle=Rendering+%C2%B7+Animation+%C2%B7+World+design&mode=dark&width=480&height=210&logo=lu:MountainSnow&logoColor=ff873e&bg=0b1b30&subtitleColor=b7d9ea&border=false

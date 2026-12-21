@@ -1,3 +1,7 @@
+## GitHub presentation · standing BARROS instruction
+
+Every new or updated BARROS GitHub repository requires **ShieldCN** from **shieldcn.dev**. Follow [the presentation standard](01_Protocols/github-presentation.md). Run `python3 -B 09_Verification/shieldcn.py "$PROJECT" --ref "$COMMIT"` against the outgoing tree before publishing. Fix any failure first. Keep the approved status and visibility of each production.
+
 # Recovery preflight · BS-REPOSITORY-001
 
 1. Read QUICKSTART.md, ARCHITECTURE.md, 13_Archive/README.md and the current work order. Run `./barros doctor`, `./barros catalog` and `python3 -B lab.py resume`. Compare the older checkpoint with the latest work orders, local changes, receipts and BLACKBOX events. Do not reset the worktree.

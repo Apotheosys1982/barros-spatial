@@ -1,12 +1,36 @@
-# BARROS Spatial
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="docs/badges/compact.svg">
+    <img src="docs/badges/header.svg" width="100%" alt="BARROS Spatial — Real-time rendering, character animation and world design">
+  </picture>
+</p>
 
-**Private engineering repository** · Spatial production, motion research and recovery
+<p align="center">
+  <a href="QUICKSTART.md"><img src="docs/badges/quickstart.svg" alt="Read the quickstart"></a> &nbsp;
+  <a href="ARCHITECTURE.md"><img src="docs/badges/architecture.svg" alt="Explore the architecture"></a> &nbsp;
+  <a href="13_Archive/README.md"><img src="docs/badges/vault.svg" alt="Open the asset vault guide"></a>
+</p>
 
-[Quickstart](QUICKSTART.md) · [Architecture](ARCHITECTURE.md) · [Agent instructions](AGENTS.md) · [Recovery evidence](13_Archive/README.md) · [Private releases](https://github.com/Apotheosys1982/barros-spatial/releases)
+<p align="center"><a href="13_Archive/productions.json">Productions</a> &nbsp; · &nbsp; <a href="AGENTS.md">Agent guide</a> &nbsp; · &nbsp; <a href="https://github.com/Apotheosys1982/barros-spatial/releases">Releases</a></p>
 
-![ALPINE • Avalanche Crown](04_Engines/CapabilityForge/Continuous-Air-154/web/trail-crown.jpg)
+## Inside the worlds
 
-The main branch carries source, operational skills, tests, dependency pins and project records. Retrieve models, media and frozen builds by original path using the release manifest. Check the recovery receipt before relying on any snapshot.
+Follow each scene into the code that powers it.
+
+<table>
+<tr>
+<td width="50%"><a href="04_Engines/CapabilityForge/Continuous-Air-154/README.md"><img src="docs/gallery/alpine.jpg" width="100%" alt="Supernova rotating above a snowy alpine ridge"><br><strong>ALPINE</strong></a><br><sub>Board contact, aerial rotation and replay</sub></td>
+<td width="50%"><a href="04_Engines/RenderForge/Ascendant/README.md"><img src="docs/gallery/aether.jpg" width="100%" alt="Firelight in Aether Observatory’s circular lounge"><br><strong>Aether Observatory</strong></a><br><sub>Interior lighting and material studies</sub></td>
+</tr>
+<tr>
+<td width="50%"><a href="04_Engines/RenderForge/Photo/README.md"><img src="docs/gallery/arroyo.jpg" width="100%" alt="Sunlit terrace and glass doors at Arroyo"><br><strong>Solace · Arroyo</strong></a><br><sub>Architectural visualization and glazing</sub></td>
+<td width="50%"><a href="04_Engines/WorldForge/README.md"><img src="docs/gallery/frontier.jpg" width="100%" alt="Frontier Ground’s curving blue flume from above"><br><strong>Frontier Ground</strong></a><br><sub>Traversal, swimming and camera control</sub></td>
+</tr>
+</table>
+
+## Engineering guide
+
+This private collection includes source, tests, skills and dependency locks. Use the [recovery guide](13_Archive/README.md) to retrieve specific models, recordings or frozen builds. Check the [verification receipt](13_Archive/BLACKBOX.json) before relying on a clean rebuild.
 
 | Start with | Implementation | Evidence |
 | --- | --- | --- |
@@ -15,19 +39,20 @@ The main branch carries source, operational skills, tests, dependency pins and p
 | Rendering | [Zenith](04_Engines/RenderForge/Zenith/README.md) · [LightForge](04_Engines/LightForge/README.md) | [Research](13_Archive/research.json) |
 | Spatial production | [Production catalog](13_Archive/productions.json) · [Skills](.agents/skills) | [Capabilities](13_Archive/capabilities.json) · [Continuity](13_Archive/continuity.json) |
 
-The original lab instructions follow. References to large files require hydration.
+<details>
+<summary><strong>Original lab instructions and verification commands</strong></summary>
 
----
+References to large artifacts require hydration.
 
-# BARROS Spatial · TERMINUS Spatial
+### TERMINUS Spatial
 
 Local AI-assisted spatial engineering infrastructure on ComputeNode-001. Mission Control owns visual authority and approvals. Codex implements. BlackBox, contract validation, browser/mesh qualification and local transfers operate on the Mac without native ComputeBridge.
 
-## WorldShell · Frontier Ground
+#### WorldShell · Frontier Ground
 
 [Open the offline Chrome artifact](04_Engines/WorldForge/dist/index.html) with [MotionForge four-camera locomotion](04_Engines/MotionForge/README.md). See the [WorldForge operating guide](04_Engines/WorldForge/README.md) and [commissioning SITREP](12_BlackBox/TS-WF-001-SITREP.md) for the original receiving environment and [the MotionForge SITREP](12_BlackBox/TS-MF-001-SITREP.md) for the current candidate.
 
-## Start here
+#### Start here
 
 Open a fresh Codex session at this repository root and enter `@@Spatial;Activate` or explicitly invoke `$barros-spatial`. The [canonical operator guide](AGENTS.md) and [checkpoint](12_BlackBox/state.json) govern resumption. For a machine-readable report, run `python3 lab.py resume`. The [bootstrap SITREP](12_BlackBox/TS-BOOT-001-SITREP.md) covers commissioning evidence and open gates.
 
@@ -43,3 +68,9 @@ Open a fresh Codex session at this repository root and enter `@@Spatial;Activate
 Production-side dependencies observed during bootstrap are Python 3.14.6 with jsonschema 4.26.0, macOS Ruby/Psych for restricted YAML, Git for source packaging, and Chrome for rendering. Other supported versions require qualification. The offline laboratory tools use installed software. The Codex model turn uses the existing ChatGPT-authenticated CLI and requires that service connection.
 
 The registry preserves defined engine responsibilities without empty executable wrappers. Scope and status for each capability are in [the engine registry](03_Registries/engines.json) and [the capability registry](03_Registries/capabilities.json). MaterialForge, RigForge, SimulationForge and VectorForge will get code and directories tracked when authorized work establishes a capability. The local mirror initially reserves their directory names. The next proposed assignment is [TS-AF-001](00_MissionControl/WorkOrders/TS-AF-001.json).
+
+</details>
+
+---
+
+<sub>John Barros · BARROS Spatial &nbsp; / &nbsp; <a href="docs/badges/sources.txt">ShieldCN artwork</a> · <a href="docs/gallery/README.md">Capture credits</a> · <a href="01_Protocols/github-presentation.md">Repository standard</a></sub>
