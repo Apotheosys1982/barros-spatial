@@ -1,0 +1,33 @@
+{
+  "order": "MF-HUMAN-INTEGRITY-001",
+  "step": 34,
+  "stage": "Independent private recovery",
+  "recorded_utc": "2026-12-22T19:12:44.875754+00:00",
+  "operatorAccepted": null,
+  "repository": "Apotheosys1982/barros-spatial",
+  "visibility": "PRIVATE",
+  "branch": "review/mf-human-integrity-001",
+  "verifiedBuildCommit": "ab3c30afd3469628f5ded2562c6f5ed2381accfa",
+  "previous": "0718648ec38fecae9db93182a3054b411f97187e",
+  "unchangedMain": "50e5b59ee49acc68616a6bc487bb3986998c0f31",
+  "method": "New shallow GitHub clone. Checked commit identity, pinned files, schema, integrity gate and byte-for-byte HTML comparison. Opened clone by file URL in offline Chrome and selected Wheel and right-hand focus.",
+  "htmlSha256": "8a64d15273668cdc31921abf5258652cea97cf8da10b3b6dd0adc90647171fa1",
+  "results": [
+    "Verified 267 pinned files",
+    "Verified 49 pose definitions",
+    "Verified numeric screening, hand and foot regressions, projection, offline UI and film frame count",
+    "Restored offline [ 49, 8, 113, 2 ]",
+    "PASSED ab3c30afd3469628f5ded2562c6f5ed2381accfa"
+  ],
+  "runtimeFields": [
+    "postures",
+    "gestures per hand",
+    "nodes",
+    "locked hands in Wheel"
+  ],
+  "remaining": [
+    "Human review",
+    "Physical phone",
+    "Production withheld"
+  ]
+}

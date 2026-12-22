@@ -28,7 +28,8 @@
     "HumanFoundationLab.html": "8a64d15273668cdc31921abf5258652cea97cf8da10b3b6dd0adc90647171fa1",
     "MotionForge.mjs": "a358b9b6a2020e1a256daf94aee98434015d6780068b01bdf78eaa3198bf37ab",
     "Postures.json": "64ac7f468f348982ca44fba77e806d9a5c358eccdefdc7fa759580c0cf529d72",
-    "proof/BLACKBOX.json": "be1b30685ca4c8e577291c156e232655bd101d6dc2fd65c8ad1f3cfba3a8389b"
+    "proof/BLACKBOX.json": "be1b30685ca4c8e577291c156e232655bd101d6dc2fd65c8ad1f3cfba3a8389b",
+    "proof/integrity/recovery.json": "32d632caf541f90c15b9bcb38f3a67cb023da85f8b79b61fa44461c08bce442c"
   },
   "requirements": [
     {
@@ -252,10 +253,11 @@
       "OriginalInstruction": "Establish independently verified private checkpoint",
       "AssignedResponsibility": "MotionForge",
       "ImplementationStatus": "Implemented",
-      "VerificationStatus": "Pending",
-      "OutstandingWork": "Separate post-push receipt required for immutable commit identity",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
       "BlockerWhereApplicable": "",
       "EvidencePath": [
+        "proof/integrity/recovery.json",
         "docs/Integrity-recovery.md"
       ]
     },
