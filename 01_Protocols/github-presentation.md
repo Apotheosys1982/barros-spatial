@@ -2,6 +2,12 @@
 
 Every new or refreshed BARROS GitHub repository, public or private, must use [ShieldCN](https://shieldcn.dev/) in its README. This applies to source releases, product showcases and engineering collections. Treat a failed preflight as a publication blocker. Repository visibility, permissions, licensing and release approvals remain independent.
 
+## Release notes for every BARROS update
+
+Lead each release with **What’s new in [product] [version]**. List the main features, fixes and behavior changes in plain language. Explain what users will notice, how to try new controls or modes, and any important compatibility limits. Cover the main changes since the previous public release, including intervening builds.
+
+Keep the technical notes, verification scope, known issues, credits, downloads and checksums below the highlights. For GitHub releases, put the highlights in the published release description and keep the repository’s versioned notes in sync. Read the published page back and check it against the shipped changes. Preserve existing visibility and publication permissions.
+
 ## Design the entry points
 
 1. Put the name, a short description and original art or an approved in-engine capture first. A ShieldCN header works well for technical collections.
