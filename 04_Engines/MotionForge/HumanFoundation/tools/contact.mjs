@@ -13,9 +13,10 @@ function audit(s){
   for(const [i,z] of m.cuffs[c.joint]){
    if(z<-.012)continue
    const v=V().fromBufferAttribute(p,i).sub(c.point),d=-v.dot(c.normal)
-   gap=Math.min(gap,d)
-   if(d<.0001)pad++
-   if(Math.abs(v.dot(c.distal))<.009)end=Math.min(end,d)
+   const slab=c.kind==='grip'?Math.max(d,-v.dot(c.distal),v.dot(c.distal)-.012):d
+   gap=Math.min(gap,slab)
+   if(slab<.0001)pad++
+   if(Math.abs(v.dot(c.distal))<.009)end=Math.min(end,slab)
   }
   rows.push({joint:c.joint,twist:c.twistDeg,...c.result,gap,end,pad})
  }
@@ -34,12 +35,12 @@ for(const i of [34,44,47,26,27,28,29]){
   for(let t=0;t<=32;t++){
    const s=sample(l,(j+t/32)/(l.length-1)),f=audit(s)
    r.steps++
-   if(!s.board)for(const [k,v] of Object.entries(s.nodes))if(/Hand|Wrist/.test(k))r.lowestJoint=Math.min(r.lowestJoint,v.p.y)
+   if(!s.board)for(const [k,v] of Object.entries(s.nodes))if(/Hand|Wrist|Tip/.test(k))r.lowestJoint=Math.min(r.lowestJoint,v.p.y)
    if(!s.board)for(const v of Object.values(m.cuffs))for(const [k,z] of v)if(z>=-.04)r.low=Math.min(r.low,m.geo.attributes.position.getY(k))
    const next={}
    for(const [k,c] of s.contacts.filter(c=>c.normal).entries()){
     const a=f[k],p=s.nodes[c.joint].p.clone().sub(V(0,s.air,0)).applyAxisAngle(V(1,0,0),-s.edge*Math.PI/180)
-    if(!a.locked)r.failures++
+    if(!a.locked||!Object.values(c.digits).every(d=>d.engaged))r.failures++
     else r.locked++
     if(last[c.joint])r.drift=Math.max(r.drift,p.distanceTo(last[c.joint]))
     next[c.joint]=p

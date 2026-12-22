@@ -11,6 +11,6 @@ await open(async p=>{
   ink.draw(c.getContext('2d'),s,1,{span:.31,ctr:s.nodes.LeftWrist.p.clone().add(s.nodes.LeftWrist.p.clone().set(0,.067,.053)),yaw:-90,tilt:0},420,370)
   return c.toDataURL()
  },i)
- fs.writeFileSync('proof/'+(i?'C02':'pre-C02')+'/Profile.png',Buffer.from(data.split(',')[1],'base64'))
+ fs.writeFileSync('proof/'+(i?'Fingers':'pre-C02')+'/Profile.png',Buffer.from(data.split(',')[1],'base64'))
  }
 })

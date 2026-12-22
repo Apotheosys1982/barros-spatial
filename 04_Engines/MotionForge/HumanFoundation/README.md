@@ -1,8 +1,12 @@
-# MotionForge Human Foundation Lab · C02
+# MotionForge Human Foundation Lab · C03
 
-**The mannequin now plants a single smooth mitt on the supporting plane.** Wheel has a visible wrist crease and a flatter palm. A shared contact solver aligns both hands in five floor poses and positions the designated hand at the appropriate edge in four moving snowboard grabs. The C01 neck and shoulder changes apply across all 49 poses.
+**Both hands now have five independently articulated digits.** Inspect 15 joints per hand, thumb opposition, finger articulation and the difference between a planted palm and a board grip. All 49 body poses share this anatomy. The eight hand shapes can be selected independently for each side.
 
-[Download the offline lab](HumanFoundationLab.html) · [Movement clip](proof/Contact.mp4) · [After-action report](docs/after-action.md) · [Restore](docs/recovery.md)
+[Download the offline lab](HumanFoundationLab.html) · [Watch the joints move](proof/Digits.mp4) · [Hand instructions and evidence](docs/C03.md) · [After-action report](docs/after-action.md) · [Restore](docs/recovery.md)
+
+![Eight hand shapes drawn by the C03 study](proof/Hands.png)
+
+On mobile, tap the sliders beside **Posture**. Under **Inspect**, select **Left** or **Right** and choose a **Hand posture**. Use **Auto** for the contact controls supplied by the body pose.
 
 ![Wheel with the earlier hand on the left and the corrected hand on the right](proof/Wheel.png)
 

@@ -1,3 +1,5 @@
+import {digitKey,ranges,buildDigits,clearance,digits} from './digits.js'
+export * from './digits.js'
 import {contactSolver} from './contact.js'
 export * from './contact.js'
 import * as T from 'three'
@@ -14,10 +16,10 @@ const lerp=(a,b,t)=>a.map((v,i)=>mix(v,b[i]??0,t))
 export const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x))
 export const smooth=x=>x*x*(3-2*x)
 const sides=['Left','Right']
-export const lengths={thigh:.44,shin:.435,arm:.305,forearm:.259,hand:.146}
-const properties={Pelvis:[32,56,32],Lumbar:[28,23,25],Thorax:[35,44,28],Cervical:[28,36,23],Head:[39,65,27],Hip:[78,48,46],Knee:[149,0,0],Ankle:[40,24,20],Clavicle:[12,21,21],Shoulder:[105,73,103],Elbow:[146,0,0],Wrist:[57,55,37],Hand:[8,0,8],Toe:[30,0,0]}
+export const lengths={thigh:.44,shin:.435,arm:.305,forearm:.259,hand:.048}
+const properties={Pelvis:[32,56,32],Lumbar:[28,23,25],Thorax:[35,44,28],Cervical:[28,36,23],Head:[39,65,27],Hip:[78,48,46],Knee:[149,0,0],Ankle:[40,24,20],Clavicle:[12,21,21],Shoulder:[105,73,103],Elbow:[146,85,0],Wrist:[26,0,70],Hand:[8,0,8],Toe:[30,0,0]}
 const suffix=k=>k.replace(/^(Left|Right)/,'')
-export const limits=key=>properties[suffix(key)]
+export const limits=key=>digitKey(key)?ranges(key).map(([lo,hi])=>Math.max(-lo,hi)):properties[suffix(key)]
 function chain(base,target,pole,a,b,max){
  const delta=target.clone().sub(base),r=delta.length(),min=Math.sqrt(a*a+b*b+2*a*b*Math.cos(max*rad))
  if(r<1e-6)delta.copy(down)
@@ -27,7 +29,7 @@ function chain(base,target,pole,a,b,max){
  return [twoBone(base,tip,guide,a,b),tip]
 }
 export function evaluate(a,b=a,t=0,opt={}){
- const nodes={},rolls={},contacts=[],pa=profiles[opt.profile||a.profile],pb=profiles[opt.profile||b.profile]
+ const nodes={},digitAngles={},rolls={},contacts=[],pa=profiles[opt.profile||a.profile],pb=profiles[opt.profile||b.profile]
  const prof=pa.slice(0,3).map((v,i)=>mix(v,pb[i],t)),qMix=(f)=>f(a).slerp(f(b),t)
  const air=mix(a.air||0,b.air||0,t),edge=mix(a.edge||0,b.edge||0,t),global=rot(edge)
  const put=(k,parent,p,q=Q())=>{nodes[k]={p,q:q.clone(),parent};return p}
@@ -95,7 +97,13 @@ export function evaluate(a,b=a,t=0,opt={}){
    qh=qb.clone().multiply(coordinates[2])
    const unedge=rot(-(end.edge||0))
    const to=k=>unedge.clone().multiply(anchor[side+k].q)
-   qa.slerp(to('Shoulder'),amt);qb.slerp(to('Elbow'),amt);qh.slerp(to('Wrist'),amt)
+   qa.slerp(to('Shoulder'),amt);qb.slerp(to('Elbow'),amt);qh.slerp(to('Wrist'),end.board?amt:smooth(clamp(amt/.79)))
+   if(!end.board){
+    // Stage the palm before loading it. Arc the entire arm upward on approach
+    // and release, while preserving elbow flexion and both segment lengths.
+    const arc=rot(-27*amt*amt*(1-amt))
+    qa.premultiply(arc);qb.premultiply(arc)
+   }
    elbow=at(shoulder,qa,0,-lengths.arm,0);wrist=at(elbow,qb,0,-lengths.forearm,0)
   }else if(amt){
    const values=lerp(ha||hb,hb||ha,t),aim=V(...values.slice(0,3))
@@ -110,12 +118,13 @@ export function evaluate(a,b=a,t=0,opt={}){
   }
   add('Shoulder','Clavicle',shoulder,qa);add('Elbow','Shoulder',elbow,qb);add('Wrist','Elbow',wrist,qh)
   add('Hand','Wrist',at(wrist,qh,0,-lengths.hand,0),qh)
+  Object.assign(digitAngles,buildDigits(side,s,nodes,add,rot,at,opt,a.board?0:amt,a.board?amt:0))
  })
  const world=v=>v.applyQuaternion(global).addScaledVector(Y,air)
  for(const n of Object.values(nodes)){world(n.p);n.q.premultiply(global)}
  const edits=opt.edits||{}
  for(const [key,n] of Object.entries(nodes)){
-  if(!edits[key])continue
+  if(!edits[key]||digitKey(key))continue
   const v=edits[key].map((x,i)=>clamp(x,-limits(key)[i],limits(key)[i]))
   if(key.endsWith('Knee')||key.endsWith('Elbow')){
    const isK=key.endsWith('Knee'),u=n.p.clone().sub(nodes[n.parent].p).normalize(),d=down.clone().applyQuaternion(n.q)
@@ -123,6 +132,11 @@ export function evaluate(a,b=a,t=0,opt={}){
    if(axis.lengthSq()<1e-8)axis.copy(X).multiplyScalar(isK?1:-1)
    const change=clamp(angle+v[0],0,isK?prof[1]:prof[2])-angle
    apply(Q().setFromAxisAngle(axis.normalize(),change*rad))
+   if(!isK&&v[1]){
+    const wrist=key.replace('Elbow','Wrist')
+    apply(Q().setFromAxisAngle(nodes[wrist].p.clone().sub(n.p).normalize(),v[1]*rad))
+    rolls[wrist]+=v[1]
+   }
   }else apply(n.q.clone().multiply(rot(...v)).multiply(n.q.clone().invert()))
   function apply(delta){
    for(const [id,node] of Object.entries(nodes)){
@@ -135,9 +149,26 @@ export function evaluate(a,b=a,t=0,opt={}){
   if(c.normal){
    world(c.point);c.normal.applyQuaternion(global);c.distal.applyQuaternion(global)
    c.result=(opt.solver||contactSolver).measure(c,nodes)
+   c.digits=(opt.solver||contactSolver).digits(c,nodes,digits)
   }
  }
- return {nodes,rolls,contacts,correction:opt.correct===false?0:prof[0],board:a.board,air,edge}
+ const blocked=[]
+ for(const side of sides){
+  if(!Object.keys(edits).some(k=>digitKey(k)&&k.startsWith(side)))continue
+  if(clearance(nodes,side).minimum<0){
+   const next=Object.fromEntries(Object.entries(edits).filter(([k])=>!digitKey(k)||!k.startsWith(side)))
+   const safe=evaluate(a,b,t,{...opt,edits:next})
+   safe.blocked.push(side)
+   return safe
+  }
+ }
+ const grasps={}
+ for(const side of sides){
+  const g=opt.hands?.[side]
+  const grasp=(opt.solver||contactSolver).grasp(side,g,nodes,digits)
+  if(grasp)grasps[side]=grasp
+ }
+ return {nodes,grasps,blocked,digitAngles,rolls,contacts,correction:opt.correct===false?0:prof[0],board:a.board,air,edge}
 }
 export function sample(list,x,opt={}){
  const v=clamp(x)*(list.length-1),i=Math.min(list.length-2,Math.floor(v)),t=smooth(v-i)
@@ -148,9 +179,9 @@ export function serialize(state,pose,list,profile){
  const local={},landmarks={}
  for(const [k,n] of Object.entries(state.nodes)){
   const p=state.nodes[n.parent],q=p?p.q.clone().invert():Q()
-  local[k]={parent:n.parent,position:n.p.clone().sub(p?p.p:V()).applyQuaternion(q).toArray(),rotation:q.multiply(n.q).toArray(),editLimits:limits(k)}
+  local[k]={parent:n.parent,position:n.p.clone().sub(p?p.p:V()).applyQuaternion(q).toArray(),rotation:q.multiply(n.q).toArray(),editLimits:limits(k),digitBounds:digitKey(k)?ranges(k):undefined,anatomicalAngles:state.digitAngles[k]}
   landmarks[k]=n.p.toArray()
  }
  const i=list.indexOf(pose)
- return {schema:'MotionForge/HumanFoundation/1',id:pose.id,family:pose.family,profile:profile||pose.profile,bodyScale:1,space:'metres, +Y up, +Z forward, anatomical left +X. Quaternion XYZW',local,landmarks,contacts:state.contacts,movementEnvelope:profiles[profile||pose.profile].slice(0,3),entry:list[(i+list.length-1)%list.length]?.id,exit:list[(i+1)%list.length]?.id}
+ return {schema:'MotionForge/HumanFoundation/2',id:pose.id,family:pose.family,profile:profile||pose.profile,bodyScale:1,space:'metres, +Y up, +Z forward, anatomical left +X. Quaternion XYZW',local,landmarks,grasps:state.grasps,blocked:state.blocked,contacts:state.contacts,movementEnvelope:profiles[profile||pose.profile].slice(0,3),entry:list[(i+list.length-1)%list.length]?.id,exit:list[(i+1)%list.length]?.id}
 }

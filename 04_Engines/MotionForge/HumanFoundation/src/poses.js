@@ -58,7 +58,7 @@ ride('AirborneExtension',.852,14,82,{air:.325,profile:X})
 for(const [id,role,edge] of [['Weddle','lead','toe'],['Indy','trail','toe'],['Melon','lead','heel'],['Stalefish','trail','heel']]){
  const target=attachment('regular',role,edge,.31,.54,0,0)
  const i=target.hand==='Left'?0:1,s=i?-1:1,toe=edge==='toe'
- const hands=[null,null];hands[i]=[0,.146,target.local[0]+Math.sign(target.local[0])*pad,0,-1,0]
+ const hands=[null,null];hands[i]=[0,.103,target.local[0]+Math.sign(target.local[0])*pad,0,-1,0]
  ride(id,.34,0,68,{z:toe?-.105:-.185,air:.57,edge:s*(toe?11:-13),spine:[toe?52:32,12,12*s,-s*(toe?30:51),-20],poles:[[.7,0,1],[-.7,0,1]],hands,grip:target,profile:C})
 }
 ride('TrickRelease',.611,32,70,{air:.385,profile:X})

@@ -15,14 +15,16 @@
     "C01",
     "C02",
     "Evidence",
+    "C03",
     "Recovery",
     "Acceptance"
   ],
   "pinned": {
-    "HumanFoundationLab.html": "1b3336867757451379cbc2bb09eb3becca8ee1616109052459232ca4a226b804",
-    "proof/BLACKBOX.json": "f04f075ad0b50cddf081188b54ff707ee855079d7e611f8101f220f1ed2899a6",
-    "Postures.json": "1b76f6a3e8193cf12d730bb0c52e7de21beeec82fe5982222fa85f0538a08cd5",
-    "MotionForge.mjs": "aa129e49f53c476b0141faee575bbdc2fdec327d3c3d1b2a85b0271b4731bcc8"
+    "HumanFoundationLab.html": "ff51bb10614201d77c3a8ea812b0df8aeeb0273be583278c602b4fc206f7e33d",
+    "proof/BLACKBOX.json": "28944e4311192d017f89eafe0d74d5700d1f74c63b711d64056693b969d4b0a2",
+    "Postures.json": "47f861cb6c41af2bee01f916d478cec1edc7dc428dae49d9e8ddf0238b63d3ac",
+    "MotionForge.mjs": "b5d38325e4cc5fe0e653d7f116ab87ddfaad31812fd87160c9813057dd6ef68b",
+    "HandProfiles.json": "9e97320918e2583a4b7f3c12698b6be97fe2f42aed1518cd43aca7827f35dd28"
   },
   "requirements": [
     {
@@ -165,6 +167,21 @@
       "VerificationStatus": "Verified",
       "EvidencePath": [
         "proof/BLACKBOX.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "C03",
+      "OriginalInstruction": "Independent fingers, thumb and wrist authority",
+      "AssignedResponsibility": "MotionForge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/digits.json",
+        "proof/hand-ui.json",
+        "proof/pads.json",
+        "proof/Digits.mp4"
       ],
       "OutstandingWork": "",
       "BlockerWhereApplicable": ""

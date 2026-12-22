@@ -1,5 +1,5 @@
 import * as T from 'three'
-import {V,Q,rad,rest} from './motion.js'
+import {V,Q,rad,rest,digitKey} from './motion.js'
 import {body} from './anatomy.js'
 import vertexShader from '../../../InkForge/src/vertex.glsl'
 import ink from '../../../InkForge/src/post.glsl'
@@ -31,6 +31,12 @@ export function renderer(){
  geom=vec4(N*.5+.5,log2(1.-(viewMatrix*vec4(p,1.)).z)/8.);
  label=vec4(0.,0.,0.,1.);
  }`})
+ const allIndices=skin.geo.index,hands={}
+ for(const side of ['Left','Right']){
+  const selected=new Set(skin.cuffs[side+'Wrist'].filter(([,z])=>z>-.134).map(([i])=>i)),a=allIndices.array,b=[]
+  for(let j=0;j<a.length;j+=3)if(selected.has(a[j])&&selected.has(a[j+1])&&selected.has(a[j+2]))b.push(a[j],a[j+1],a[j+2])
+  hands[side]=new T.Uint32BufferAttribute(b,1)
+ }
  const mesh=new T.Mesh(skin.geo,mat);mesh.frustumCulled=false;scene.add(mesh)
  const post=new T.ShaderMaterial({glslVersion:T.GLSL3,depthWrite:false,depthTest:false,
  vertexShader:'void main(){gl_Position=vec4(position.xy,0.,1.);}',fragmentShader:mono,
@@ -38,7 +44,7 @@ export function renderer(){
  final.add(new T.Mesh(new T.PlaneGeometry(2,2),post))
  let last
  function prepare(s){
-  if(s!==last){skin.deform(s);last=s}
+  if(s!==last){skin.geo.setIndex(allIndices);skin.deform(s);last=s}
   return skin.geo.boundingBox
  }
  function fit(state,yaw=0,tilt=0,ratio=.9,all=false){
@@ -59,18 +65,23 @@ export function renderer(){
   if(gl.domElement.width!==w||gl.domElement.height!==h){gl.setSize(w,h,false);main.setSize(w,h)}
   Object.assign(cam,{top:span*.5,bottom:-span*.5,left:-span*ratio*.5,right:span*ratio*.5})
   cam.rotation.set(-tilt*rad,yaw*rad,0,'YXZ')
+  skin.geo.setIndex(hands[view.hand]||allIndices)
+  if(view.hand){
+   const wrist=s.nodes[view.hand+'Wrist'],sign=view.hand==='Left'?1:-1
+   cam.quaternion.copy(wrist.q).multiply(new T.Quaternion().setFromEuler(new T.Euler(-tilt*rad,(yaw-90*sign)*rad,Math.PI,'YXZ')))
+  }
   cam.position.copy(V(0,0,4).applyQuaternion(cam.quaternion).add(ctr));cam.updateProjectionMatrix()
   mat.uniforms.diagnostic.value=mode
   post.uniforms.mode.value=mode===0?1:0
   post.uniforms.style.value.y=mode===2?.32:.91
   post.uniforms.pen.value.w=mode===2?0:.67
   gl.setClearColor(0xffffff,1);gl.setRenderTarget(main);gl.render(scene,cam);gl.setRenderTarget(null);gl.render(final,ortho)
-  ctx.drawImage(gl.domElement,0,0)
+  skin.geo.setIndex(allIndices);ctx.drawImage(gl.domElement,0,0)
   const xy=v=>{const p=v.clone().project(cam);return [(1+p.x)*w/2,(1-p.y)*h/2]}
   const points=Object.fromEntries(Object.entries(s.nodes).map(([k,v])=>[k,xy(v.p)]))
   const size=Math.max(1,h/span/295)
   ctx.save()
-  if(s.board&&mode!==0){
+  if(!view.hand&&s.board&&mode!==0){
    ctx.lineWidth=size;ctx.strokeStyle='#777';ctx.beginPath()
    for(let x of [-1,1])for(let i=0;i<=16;i++){
     const f=Math.PI*(i/16-.5)
@@ -78,10 +89,11 @@ export function renderer(){
    }
    ctx.closePath();ctx.stroke()
   }
+  if(view.hand)for(const key of Object.keys(points))if(!key.startsWith(view.hand)||(!digitKey(key)&&!key.endsWith('Wrist')&&!key.endsWith('Hand')))delete points[key]
   if(mode===2){
-   for(const [key,n] of Object.entries(s.nodes))if(n.parent){
+   for(const [key,n] of Object.entries(s.nodes))if(n.parent&&points[key]&&points[n.parent]){
     const [x,y]=points[key],[u,v]=points[n.parent],a=Math.atan2(y-v,x-u)
-    const b=Math.min(5*size,Math.hypot(y-v,x-u)*.12)
+    const b=Math.min(digitKey(key)?(view.hand?5:1.1):5*size,Math.hypot(y-v,x-u)*.12)
     ctx.beginPath();ctx.moveTo(u,v)
     for(const k of [1,-1]){
      ctx.lineTo(.72*u+.28*x-k*b*Math.sin(a),.72*v+.28*y+k*b*Math.cos(a));ctx.lineTo(...(k>0?[x,y]:[u,v]))
@@ -89,11 +101,15 @@ export function renderer(){
     ctx.fillStyle='#37393b';ctx.fill()
    }
    for(const [key,[x,y]] of Object.entries(points)){
-    ctx.beginPath();ctx.arc(x,y,(key===selected?6:3.15)*size,0,Math.PI*2)
-    ctx.fillStyle=key===selected?'#151619':'white';ctx.fill();ctx.lineWidth=size*1.45;ctx.strokeStyle='#1d2023';ctx.stroke()
+    ctx.beginPath();ctx.arc(x,y,(key===selected?6:digitKey(key)&&!view.hand?1:3.15)*Math.min(size,1.55),0,Math.PI*2)
+    ctx.fillStyle=key===selected?'#151619':'white';ctx.fill();ctx.lineWidth=Math.min(1.7,size*1.45);ctx.strokeStyle='#1d2023';ctx.stroke()
    }
   }
   ctx.restore();return points
  }
- return {draw,fit,prepare,skin,gl}
+ function handView(state,side,yaw=0,tilt=0,ratio=1){
+  const w=state.nodes[side+'Wrist']
+  return {hand:side,span:Math.max(.254,.232/ratio),ctr:V(side==='Left'?-.028:.028,-.086,.014).applyQuaternion(w.q).add(w.p),yaw,tilt}
+ }
+ return {draw,fit,prepare,skin,gl,handView}
 }

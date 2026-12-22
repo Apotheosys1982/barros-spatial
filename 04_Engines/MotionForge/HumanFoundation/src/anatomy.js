@@ -1,20 +1,31 @@
 import * as T from 'three'
-import {rest,V,Q,rad} from './motion.js'
+import {rest,V,Q,rad,digits,stages} from './motion.js'
 // A single continuous surface net over the union of anatomical fields in the rest frame.
 export function body(){
  const keys=Object.keys(rest.nodes),ref=Object.values(rest.nodes)
- const step=.008,nx=100,ny=242,nz=62,m=nx*ny,total=m*nz,origin=[-.396,-.063,-.198]
+ // Refine the sampling grid only in the ranges occupied by the spread hands.
+ const grid=(n,origin,refine)=>Array.from({length:n},(_,i)=>{
+  const x=origin+i*.008,divisions=refine(x)
+  return Array.from({length:divisions},(_,j)=>x+.008*j/divisions)
+ }).flat()
+ const xs=grid(100,-.396,x=>Math.abs(x)>.24&&Math.abs(x)<.383?2:1)
+ const ys=grid(242,-.063,y=>y>.625&&y<.85?2:1),zs=grid(62,-.198,z=>z>-.045&&z<.15?3:1)
+ const nx=xs.length,ny=ys.length,nz=zs.length,m=nx*ny,total=m*nz
  const field=new Float32Array(total).fill(1),owner=new Uint8Array(total)
- const loc=(i,j,k)=>V(i*step+origin[0],j*step+origin[1],k*step+origin[2])
+ const value=(a,i)=>a[Math.floor(i)]+(i%1)*(a[Math.ceil(i)]-a[Math.floor(i)])
+ const loc=(i,j,k)=>V(value(xs,i),value(ys,j),value(zs,k))
+ const grids=[xs,ys,zs]
+ const lower=(i,v)=>{const k=grids[i].findIndex(x=>x>=v);return k<0?grids[i].length:Math.max(0,k-1)}
+ const upper=(i,v)=>{const k=grids[i].findIndex(x=>x>=v);return k<0?grids[i].length-1:k}
  function mass(key,x,y,z,a,b,c,k=.025,tilt=0,side=0){
   const id=keys.indexOf(key),{q,p}=ref[id],v=V(x,y,z).applyQuaternion(q).add(p)
   const mat=new T.Matrix4().makeRotationFromQuaternion(q.clone().multiply(Q().setFromEuler(new T.Euler(tilt*rad,0,side*rad))).invert()).elements
   const r=[a,b,c],min=Math.min(a,b,c),center=v.toArray()
   const extent=center.map((_,i)=>Math.hypot(...r.map((z,j)=>z*mat[i*4+j]))*(1+(k+.012)/min))
-  const [x0,y0,z0]=center.map((c,i)=>Math.max(0,Math.floor((c-extent[i]-origin[i])/step)))
-  const [x1,y1,z1]=center.map((c,i)=>Math.min([nx,ny,nz][i]-1,Math.ceil((c+extent[i]-origin[i])/step)))
+  const [x0,y0,z0]=center.map((c,i)=>lower(i,c-extent[i]))
+  const [x1,y1,z1]=center.map((c,i)=>upper(i,c+extent[i]))
   for(let iz=z0;iz<=z1;iz++)for(let iy=y0;iy<=y1;iy++)for(let ix=x0;ix<=x1;ix++){
-   const X=ix*step+origin[0]-v.x,Y=iy*step+origin[1]-v.y,Z=iz*step+origin[2]-v.z
+   const X=xs[ix]-v.x,Y=ys[iy]-v.y,Z=zs[iz]-v.z
    const u=(mat[0]*X+mat[4]*Y+mat[8]*Z)/a,w=(mat[1]*X+mat[5]*Y+mat[9]*Z)/b,l=(mat[2]*X+mat[6]*Y+mat[10]*Z)/c
    const d=(Math.sqrt(u*u+w*w+l*l)-1)*min,index=ix+iy*nx+iz*m,prev=field[index]
    if(d<prev)owner[index]=id
@@ -45,10 +56,30 @@ export function body(){
   add('Elbow',0,.006,-.005,.042,.057,.046,.017)
   add('Elbow',0,-.083,.002,.045,.111,.045,.022)
   add('Elbow',0,-.174,0,.032,.115,.033,.022)
-  // One smooth, closed hand envelope. Distal direction is a frame axis.
-  add('Wrist',0,-.007,0,.024,.057,.032,.012)
-  add('Wrist',0,-.068,0,.026,.070,.048,.015)
-  add('Wrist',-.007,-.124,0,.019,.056,.043,.015)
+  add('Wrist',0,-.007,0,.024,.052,.032,.012)
+  add('Hand',-.002,-.007,0,.023,.052,.044,.011)
+  add('Hand',-.005,-.031,0,.018,.023,.044,.009)
+  add('Hand',-.009,-.005,.023,.016,.036,.019,.009,-18)
+  // Tapered phalanges share one implicit skin with the palm. Keep joint IDs
+  // separate from the field labels so the diffusion never welds adjacent digits.
+  for(const [finger,,,,radii] of digits){
+   const names=stages(finger).map(stage=>name+finger+stage)
+   for(let j=0;j<3;j++){
+    const a=rest.nodes[names[j]].p,b=rest.nodes[names[j+1]].p
+    const r=radii[j],delta=b.clone().sub(a),len2=delta.lengthSq()
+    const lo=a.clone().min(b).addScalar(-r-.005).toArray().map((v,i)=>lower(i,v))
+    const hi=a.clone().max(b).addScalar(r+.005).toArray().map((v,i)=>upper(i,v))
+    const root=keys.indexOf(name+'Hand')
+    for(let iz=lo[2];iz<=hi[2];iz++)for(let iy=lo[1];iy<=hi[1];iy++)for(let ix=lo[0];ix<=hi[0];ix++){
+     const x=xs[ix]-a.x,y=ys[iy]-a.y,z=zs[iz]-a.z
+     const u=Math.min(1,Math.max(0,(x*delta.x+y*delta.y+z*delta.z)/len2))
+     const d=Math.hypot(x-u*delta.x,y-u*delta.y,z-u*delta.z)-r*(1-.095*u)
+     const idx=ix+iy*nx+iz*m,prev=field[idx],k=.0035,h=Math.max(0,k-Math.abs(d-prev))
+     field[idx]=Math.min(d,prev)-h*h/(4*k)
+     if(d<prev)owner[idx]=root
+    }
+   }
+  }
   add('Hip',0,-.052,-.039,.087,.122,.092,.046)
   mass('Pelvis',s*.072,.01,-.058,.093,.101,.073,.024)
   add('Hip',0,-.151,.004,.088,.23,.1,.03)
@@ -120,6 +151,12 @@ export function body(){
  }
  const geo=new T.BufferGeometry(),pos=new T.BufferAttribute(smooth.slice(),3)
  geo.setAttribute('position',pos);geo.setIndex(tri)
+ const chains={}
+ for(const side of ['Left','Right'])chains[side]=digits.map(([name,,,lengths],j)=>{
+  const ids=stages(name).map(stage=>keys.indexOf(side+name+stage)),base=ref[ids[0]]
+  return {ids,p:base.p,axis:V(0,-1,0).applyQuaternion(base.q),lengths,thumb:j===0}
+ })
+ const region=new Int16Array(count).fill(-1)
  const armMask=new Float32Array(count),ids=new Uint8Array(count*4),wt=new Float32Array(count*4)
  for(let i=0;i<count;i++){
   const y=smooth[i*3+1]
@@ -127,6 +164,43 @@ export function body(){
   const top=used.map((id,j)=>[id,w[i*N+j]]).filter(x=>x[1]>.001).sort((a,b)=>b[1]-a[1]).slice(0,4)
   const sum=top.reduce((a,b)=>a+b[1],0)
   top.forEach(([id,v],j)=>{ids[i*4+j]=id;wt[i*4+j]=v/sum})
+ }
+ // Skin each digit along its own centerline with smooth overlaps at knuckles.
+ const probe=V(),ease=(x,r)=>{const t=Math.max(0,Math.min(1,.5+.5*x/r));return t*t*(3-2*t)}
+ for(let i=0;i<count;i++){
+  const k=keys[ids[4*i]]
+  if(!k.endsWith('Hand'))continue
+  let score=Infinity,choice,h
+  for(const a of chains[k.slice(0,-4)]){
+   const v=probe.fromArray(smooth,i*3).sub(a.p),u=v.dot(a.axis)
+   const dist=v.addScaledVector(a.axis,-Math.max(0,u)).length()-(a.thumb?.002:0)
+   if(dist<score){score=dist;choice=a;h=u}
+  }
+  const {ids:chain,lengths,thumb}=choice
+  if(h<-(thumb?.014:.012)||score>(thumb?.022:.019))continue
+  const base=keys.indexOf(k),j=4*i
+  const flex=thumb?ease(h-.007,.018)*ease(.021-score,.009):ease(h,.012)
+  const mid=ease(h-lengths[0],.009),last=ease(h-lengths[0]-lengths[1],.007)
+  const weights=[[base,1-flex],[chain[0],flex*(1-mid)],[chain[1],flex*(mid-last)],[chain[2],flex*last]].sort((a,b)=>b[1]-a[1])
+  weights.forEach(([n,v],q)=>{ids[j+q]=n;wt[j+q]=v})
+  if(h>0)region[i]=chain[0]
+ }
+ // Relax influence gradients across the thenar eminence and the finger webs.
+ // Follow surface neighbors so close fingers do not acquire each other's weights.
+ const web=[]
+ for(let i=0;i<count;i++)if(/Hand|Thumb|Middle|Index|Ring|Little/.test(keys[ids[4*i]]))web.push(i)
+ for(let n=0;n<5;n++){
+  const oldId=ids.slice(),oldWt=wt.slice()
+  for(const i of web){
+   const blend=new Map()
+   for(const j of [i,...neighbors[i]])for(let k=j*4;k<j*4+4&&oldWt[k]>0;k++){
+    const id=oldId[k]
+    blend.set(id,(blend.get(id)||0)+oldWt[k]*(i===j?2:1))
+   }
+   const rank=[...blend].sort((a,b)=>b[1]-a[1]).slice(0,4),total=rank.reduce((v,r)=>v+r[1],0)
+   wt.fill(0,i*4,i*4+4)
+   rank.forEach(([id,v],k)=>{ids[4*i+k]=id;wt[4*i+k]=v/total})
+  }
  }
  const transforms=keys.map(()=>new T.Matrix4()),dq=keys.map(()=>Q()),dual=keys.map(()=>Q())
  const aux=Q(),sum=Q(),P=V(),U=V(),L=V(),R=V(),q=Q()
@@ -138,8 +212,8 @@ export function body(){
  const cuffs={LeftWrist:[],RightWrist:[]}
  for(let i=0;i<count;i++){
   const key=keys[ids[i*4]]
-  if(!/Elbow|Wrist/.test(key))continue
-  const k=key.replace('Elbow','Wrist'),b=rest.nodes[k]
+  if(!/Elbow|Wrist|Hand|Thumb|Index|Middle|Ring|Little/.test(key))continue
+  const k=key.startsWith('Left')?'LeftWrist':'RightWrist',b=rest.nodes[k]
   const z=-P.fromArray(smooth,i*3).sub(b.p).applyQuaternion(q.copy(b.q).invert()).y
   if(z>-.255){
    const ramp=Math.max(0,Math.min(1,(z+.255)/.090))
@@ -195,6 +269,7 @@ export function body(){
    const wrist=state.nodes[key],elbow=state.nodes[wrist.parent]
    const forearm=U.copy(wrist.p).sub(elbow.p).normalize()
    const contact=state.contacts.find(c=>c.joint===key&&c.result?.locked)
+   const study=state.grasps[key.slice(0,-5)]
    const twist=state.rolls[key]*rad
    for(const [i,z,fade] of verts){
     P.fromBufferAttribute(pos,i)
@@ -203,9 +278,40 @@ export function body(){
      P.sub(elbow.p).applyAxisAngle(forearm,-twist*u*u*(3-2*u)*.78*fade).add(elbow.p)
     }
     // Flatten only the pad against the active support plane. No mesh substitution.
+    if(study?.surface==='cylinder'&&z>0){
+     const radial=L.copy(P).sub(study.center).projectOnPlane(study.axis)
+     const d=radial.length()
+     if(d>0&&d<study.radius)P.addScaledVector(radial,study.radius/d-1)
+    }
+    if(contact&&region[i]>=0&&z>0){
+     // Keep all digits touching on a solved grasp. Conform soft tissue only
+     // within the measured pad tolerance. Never pull a released digit back.
+     const digit=keys[region[i]].replace(/^(Left|Right)|(?:CMC|MCP)$/g,'')
+     if(contact.digits[digit]?.engaged){
+      const d=L.copy(P).sub(contact.point).dot(contact.normal),y=L.dot(contact.distal)
+      if(contact.kind==='support'&&d<0&&d>-.004){
+       P.addScaledVector(contact.normal,Math.min(-d,.0006)*Math.min(1,(.004+d)/.002))
+      }else if(contact.kind==='grip'&&d>.003){
+       const top=digit==='Thumb',gap=top?-y:y-.012
+       if(gap>0&&gap<.011){
+        const t=Math.min(1,(.011-gap)/.007)
+        P.addScaledVector(contact.distal,(top?1:-1)*Math.min(.0035,gap)*t*t*(3-2*t))
+       }
+      }
+     }
+    }
     if(contact&&z>-.062){
      const d=L.copy(P).sub(contact.point).dot(contact.normal)
-     if(d>0)P.addScaledVector(contact.normal,-d)
+     if(contact.kind==='support'){
+      if(d>0)P.addScaledVector(contact.normal,-d)
+     }else if(d>0){
+      // Allow a grip around the underside and over the top of the board.
+      const y=L.dot(contact.distal)
+      if(y>=0&&y<.012){
+       if(d<=Math.min(y,.012-y))P.addScaledVector(contact.normal,-d)
+       else P.addScaledVector(contact.distal,y<.006?-y:.012-y)
+      }
+     }
     }
     if(!state.board&&P.y<0)P.y=0
     pos.setXYZ(i,P.x,P.y,P.z)
@@ -213,5 +319,5 @@ export function body(){
   }
   pos.needsUpdate=true;geo.computeVertexNormals();geo.computeBoundingBox();return geo
  }
- return {geo,cuffs,deform,count,islands,triangles:tri.length/3}
+ return {geo,region,keys,cuffs,deform,count,islands,triangles:tri.length/3}
 }

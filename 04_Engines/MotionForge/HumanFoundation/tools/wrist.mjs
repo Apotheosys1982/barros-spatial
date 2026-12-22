@@ -14,7 +14,7 @@ await open(async p=>{
   stats[name]={wrist:w.p.toArray(),palm:palm.toArray(),finger:finger.toArray(),bend:w.p.clone().sub(e.p).angleTo(finger)*180/Math.PI,relative:e.q.clone().invert().multiply(w.q).toArray()}
   for(let [j,yaw] of [-90,-52].entries()){
    const c=canvas(420,370)
-   const ctr=w.p.clone().lerp(h.p,.36);ctr.y+=.068
+   const ctr=w.p.clone().lerp(h.p,s.board?1.9:1.1);ctr.y+=s.board?0:.068
    ink.draw(c.getContext('2d'),s,1,{span:.31,ctr,yaw:r?yaw:-yaw,tilt:7},420,370)
    out[name+j]=c.toDataURL()
   }

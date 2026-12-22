@@ -24,7 +24,7 @@ await open(async p=>{
     out['comparison'+j+'.png']=sheet.url()
    }
    const layout=[[0,0],[0,180],[0,-90],[0,36],[8,0],[9,-88],[46,-90],[10,-53],[38,-90],[40,-90],[44,-90],[27,-30]]
-   const ref=plate(4,3,400,404,'MotionForge   /   Human foundation     •     C02 movement study')
+   const ref=plate(4,3,400,404,'MotionForge   /   Human foundation     •     C03 movement study')
    layout.forEach(([n,a],i)=>{
     const s=evaluate(poses[n]),c=canvas(400,404)
     const view=ink.fit(s,a,n===27?12:0,400/404)

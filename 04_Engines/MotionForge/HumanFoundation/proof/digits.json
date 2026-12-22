@@ -1,0 +1,519 @@
+{
+  "time": "2026-12-22T18:35:33.131Z",
+  "metric": "Segment capsule clearance in exposed phalanges, metres. Excludes common proximal web and uses 96% nominal radii.",
+  "cases": {
+    "LeftRelaxedHand": {
+      "frames": 81,
+      "clearance": 0.001894483276687689,
+      "maxDisplacement": 0.000679533236248263
+    },
+    "LeftOpenHand": {
+      "frames": 81,
+      "clearance": 0.0037167030726302785,
+      "maxDisplacement": 0
+    },
+    "LeftClosedFist": {
+      "frames": 81,
+      "clearance": 0.00009777086719689465,
+      "maxDisplacement": 0.002629622343565658
+    },
+    "LeftExtendedIndexFinger": {
+      "frames": 81,
+      "clearance": 0.0017071840013146433,
+      "maxDisplacement": 0.002629622343565658
+    },
+    "LeftPinchGrip": {
+      "frames": 81,
+      "clearance": 0.0001205894969236003,
+      "maxDisplacement": 0.0016047086354220041,
+      "grasp": {
+        "surface": "pinch",
+        "separation": 0.016910152521039643,
+        "gap": 0.00011015252103964424,
+        "engaged": true
+      }
+    },
+    "LeftCylindricalGrip": {
+      "frames": 81,
+      "clearance": 0.0009159999999999897,
+      "maxDisplacement": 0.0019074075090632055,
+      "grasp": {
+        "surface": "cylinder",
+        "center": {
+          "x": 0.28333365098735624,
+          "y": 0.7358820667649077,
+          "z": 0.03642118984981997
+        },
+        "axis": {
+          "x": -0.0217326895365599,
+          "y": 0.10224426555364706,
+          "z": 0.9945218953682734
+        },
+        "radius": 0.016,
+        "tips": {
+          "Thumb": {
+            "gap": 0.0016778445635123856,
+            "engaged": true
+          },
+          "Index": {
+            "gap": 0.000018541308593781995,
+            "engaged": true
+          },
+          "Middle": {
+            "gap": -0.000006368998531726573,
+            "engaged": true
+          },
+          "Ring": {
+            "gap": 0.00004408316827384483,
+            "engaged": true
+          },
+          "Little": {
+            "gap": 0.000516109629475639,
+            "engaged": true
+          }
+        }
+      }
+    },
+    "LeftFlatPalmContact": {
+      "frames": 81,
+      "clearance": 0.003361210469120718,
+      "maxDisplacement": 0.00019759731653512562,
+      "grasp": {
+        "surface": "hand-local reference",
+        "kind": "support",
+        "point": {
+          "x": 0.2960334783522262,
+          "y": 0.7578995604196123,
+          "z": 0.03443514904773456
+        },
+        "normal": {
+          "x": -0.9781476007338057,
+          "y": -0.20791169081775954,
+          "z": 1.734723475976807e-18
+        },
+        "distal": {
+          "x": 0.20677272882130063,
+          "y": -0.9727892058317135,
+          "z": 0.10452846326765357
+        },
+        "tips": {
+          "Thumb": {
+            "surface": "floor",
+            "gap": 0.0010357190425759246,
+            "engaged": true
+          },
+          "Index": {
+            "surface": "floor",
+            "gap": -0.0008866261332989575,
+            "engaged": true
+          },
+          "Middle": {
+            "surface": "floor",
+            "gap": -0.0009339750997905448,
+            "engaged": true
+          },
+          "Ring": {
+            "surface": "floor",
+            "gap": -0.001148138578422343,
+            "engaged": true
+          },
+          "Little": {
+            "surface": "floor",
+            "gap": -0.00114632337959936,
+            "engaged": true
+          }
+        }
+      }
+    },
+    "LeftSnowboardEdgeGrip": {
+      "frames": 81,
+      "clearance": 0.00023275090889431777,
+      "maxDisplacement": 0.001205330179729394,
+      "grasp": {
+        "surface": "hand-local reference",
+        "kind": "grip",
+        "point": {
+          "x": 0.3007892511151161,
+          "y": 0.7355254086854828,
+          "z": 0.03683930370289059
+        },
+        "normal": {
+          "x": -0.9781476007338057,
+          "y": -0.20791169081775954,
+          "z": 1.734723475976807e-18
+        },
+        "distal": {
+          "x": 0.20677272882130063,
+          "y": -0.9727892058317135,
+          "z": 0.10452846326765357
+        },
+        "tips": {
+          "Thumb": {
+            "surface": "board top",
+            "gap": 0.00043771119777053814,
+            "engaged": true
+          },
+          "Index": {
+            "surface": "board underside",
+            "gap": 0.001126161614743301,
+            "engaged": true
+          },
+          "Middle": {
+            "surface": "board underside",
+            "gap": 0.0005702400002009249,
+            "engaged": true
+          },
+          "Ring": {
+            "surface": "board underside",
+            "gap": 0.0014056620625063545,
+            "engaged": true
+          },
+          "Little": {
+            "surface": "board underside",
+            "gap": 0.0004110918439487604,
+            "engaged": true
+          }
+        }
+      }
+    },
+    "RightRelaxedHand": {
+      "frames": 81,
+      "clearance": 0.001894483276687689,
+      "maxDisplacement": 0.000679533236248263
+    },
+    "RightOpenHand": {
+      "frames": 81,
+      "clearance": 0.0037167030726302785,
+      "maxDisplacement": 0
+    },
+    "RightClosedFist": {
+      "frames": 81,
+      "clearance": 0.00009777086719689465,
+      "maxDisplacement": 0.002629622343565658
+    },
+    "RightExtendedIndexFinger": {
+      "frames": 81,
+      "clearance": 0.0017071840013146433,
+      "maxDisplacement": 0.002629622343565658
+    },
+    "RightPinchGrip": {
+      "frames": 81,
+      "clearance": 0.0001205894969236003,
+      "maxDisplacement": 0.0016047086354220041,
+      "grasp": {
+        "surface": "pinch",
+        "separation": 0.016910152521039643,
+        "gap": 0.00011015252103964424,
+        "engaged": true
+      }
+    },
+    "RightCylindricalGrip": {
+      "frames": 81,
+      "clearance": 0.0009159999999999897,
+      "maxDisplacement": 0.0019074075090632055,
+      "grasp": {
+        "surface": "cylinder",
+        "center": {
+          "x": -0.28333365098735624,
+          "y": 0.7358820667649077,
+          "z": 0.03642118984981997
+        },
+        "axis": {
+          "x": 0.0217326895365599,
+          "y": 0.10224426555364706,
+          "z": 0.9945218953682734
+        },
+        "radius": 0.016,
+        "tips": {
+          "Thumb": {
+            "gap": 0.0016778445635123856,
+            "engaged": true
+          },
+          "Index": {
+            "gap": 0.000018541308593781995,
+            "engaged": true
+          },
+          "Middle": {
+            "gap": -0.000006368998531726573,
+            "engaged": true
+          },
+          "Ring": {
+            "gap": 0.00004408316827384483,
+            "engaged": true
+          },
+          "Little": {
+            "gap": 0.000516109629475639,
+            "engaged": true
+          }
+        }
+      }
+    },
+    "RightFlatPalmContact": {
+      "frames": 81,
+      "clearance": 0.003361210469120718,
+      "maxDisplacement": 0.00019759731653512562,
+      "grasp": {
+        "surface": "hand-local reference",
+        "kind": "support",
+        "point": {
+          "x": -0.2960334783522262,
+          "y": 0.7578995604196123,
+          "z": 0.03443514904773456
+        },
+        "normal": {
+          "x": 0.9781476007338057,
+          "y": -0.20791169081775954,
+          "z": 1.734723475976807e-18
+        },
+        "distal": {
+          "x": -0.20677272882130063,
+          "y": -0.9727892058317135,
+          "z": 0.10452846326765357
+        },
+        "tips": {
+          "Thumb": {
+            "surface": "floor",
+            "gap": 0.0010357190425759246,
+            "engaged": true
+          },
+          "Index": {
+            "surface": "floor",
+            "gap": -0.0008866261332989575,
+            "engaged": true
+          },
+          "Middle": {
+            "surface": "floor",
+            "gap": -0.0009339750997905448,
+            "engaged": true
+          },
+          "Ring": {
+            "surface": "floor",
+            "gap": -0.001148138578422343,
+            "engaged": true
+          },
+          "Little": {
+            "surface": "floor",
+            "gap": -0.00114632337959936,
+            "engaged": true
+          }
+        }
+      }
+    },
+    "RightSnowboardEdgeGrip": {
+      "frames": 81,
+      "clearance": 0.00023275090889431777,
+      "maxDisplacement": 0.001205330179729394,
+      "grasp": {
+        "surface": "hand-local reference",
+        "kind": "grip",
+        "point": {
+          "x": -0.3007892511151161,
+          "y": 0.7355254086854828,
+          "z": 0.03683930370289059
+        },
+        "normal": {
+          "x": 0.9781476007338057,
+          "y": -0.20791169081775954,
+          "z": 1.734723475976807e-18
+        },
+        "distal": {
+          "x": -0.20677272882130063,
+          "y": -0.9727892058317135,
+          "z": 0.10452846326765357
+        },
+        "tips": {
+          "Thumb": {
+            "surface": "board top",
+            "gap": 0.00043771119777053814,
+            "engaged": true
+          },
+          "Index": {
+            "surface": "board underside",
+            "gap": 0.001126161614743301,
+            "engaged": true
+          },
+          "Middle": {
+            "surface": "board underside",
+            "gap": 0.0005702400002009249,
+            "engaged": true
+          },
+          "Ring": {
+            "surface": "board underside",
+            "gap": 0.0014056620625063545,
+            "engaged": true
+          },
+          "Little": {
+            "surface": "board underside",
+            "gap": 0.0004110918439487604,
+            "engaged": true
+          }
+        }
+      }
+    }
+  },
+  "motion": {
+    "General.NeutralStanding": {
+      "frames": 541,
+      "min": 0.002525662619624943
+    },
+    "Athletic.AthleticReadyStance": {
+      "frames": 421,
+      "min": 0.002525662619624884
+    },
+    "Snowboard.Weddle": {
+      "frames": 541,
+      "min": 0.00023275090889421715
+    },
+    "Snowboard.Indy": {
+      "frames": 541,
+      "min": 0.00023275090889423797
+    },
+    "Snowboard.Melon": {
+      "frames": 541,
+      "min": 0.00023275090889421368
+    },
+    "Snowboard.Stalefish": {
+      "frames": 541,
+      "min": 0.00023275090889422756
+    },
+    "Yoga.Mountain": {
+      "frames": 661,
+      "min": 0.0025256626196248355
+    },
+    "Yoga.WarriorThree": {
+      "frames": 661,
+      "min": 0.0025256626196248355
+    },
+    "Yoga.Wheel": {
+      "frames": 121,
+      "min": 0.003361210469120711
+    },
+    "Yoga.Plank": {
+      "frames": 241,
+      "min": 0.002525662619625193
+    }
+  },
+  "tests": [
+    {
+      "k": "LeftThumbCMC",
+      "delta": 0.049693256659683965
+    },
+    {
+      "k": "LeftThumbMCP",
+      "delta": 0.02847009496127726
+    },
+    {
+      "k": "LeftThumbIP",
+      "delta": 0.012423314164920981
+    },
+    {
+      "k": "LeftIndexMCP",
+      "delta": 0.04244632339681342
+    },
+    {
+      "k": "LeftIndexPIP",
+      "delta": 0.021740799788611757
+    },
+    {
+      "k": "LeftIndexDIP",
+      "delta": 0.009317485623690754
+    },
+    {
+      "k": "LeftMiddleMCP",
+      "delta": 0.04606979002824869
+    },
+    {
+      "k": "LeftMiddlePIP",
+      "delta": 0.023293714059226863
+    },
+    {
+      "k": "LeftMiddleDIP",
+      "delta": 0.009835123713895772
+    },
+    {
+      "k": "LeftRingMCP",
+      "delta": 0.04296396148701843
+    },
+    {
+      "k": "LeftRingPIP",
+      "delta": 0.021740799788611747
+    },
+    {
+      "k": "LeftRingDIP",
+      "delta": 0.009317485623690724
+    },
+    {
+      "k": "LeftLittleMCP",
+      "delta": 0.035717028224147865
+    },
+    {
+      "k": "LeftLittlePIP",
+      "delta": 0.018117333157176438
+    },
+    {
+      "k": "LeftLittleDIP",
+      "delta": 0.008282209443280673
+    },
+    {
+      "k": "RightThumbCMC",
+      "delta": 0.049693256659683965
+    },
+    {
+      "k": "RightThumbMCP",
+      "delta": 0.02847009496127726
+    },
+    {
+      "k": "RightThumbIP",
+      "delta": 0.012423314164920981
+    },
+    {
+      "k": "RightIndexMCP",
+      "delta": 0.04244632339681342
+    },
+    {
+      "k": "RightIndexPIP",
+      "delta": 0.021740799788611757
+    },
+    {
+      "k": "RightIndexDIP",
+      "delta": 0.009317485623690754
+    },
+    {
+      "k": "RightMiddleMCP",
+      "delta": 0.04606979002824869
+    },
+    {
+      "k": "RightMiddlePIP",
+      "delta": 0.023293714059226863
+    },
+    {
+      "k": "RightMiddleDIP",
+      "delta": 0.009835123713895772
+    },
+    {
+      "k": "RightRingMCP",
+      "delta": 0.04296396148701843
+    },
+    {
+      "k": "RightRingPIP",
+      "delta": 0.021740799788611747
+    },
+    {
+      "k": "RightRingDIP",
+      "delta": 0.009317485623690724
+    },
+    {
+      "k": "RightLittleMCP",
+      "delta": 0.035717028224147865
+    },
+    {
+      "k": "RightLittlePIP",
+      "delta": 0.018117333157176438
+    },
+    {
+      "k": "RightLittleDIP",
+      "delta": 0.008282209443280673
+    }
+  ],
+  "min": 0.00009777086719689465
+}
