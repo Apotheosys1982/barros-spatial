@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "timestamp": "2026-12-22T06:25:08.703829+00:00",
+  "work_order_id": "ALPINE-RAILS-155",
+  "operation": "ALPINE 1.5.5 · Expert grabs, fresh duels, Glacier Divide rails and menu preparation",
+  "method": "120 Hz deterministic replay and paired simulations, offline and production browser checks. First animation callback after a menu click, one sample per mode after 2.25 seconds of menu time.",
+  "input_references": [
+    "00_MissionControl/Approvals/ALPINE-Netlify-standing.md",
+    "04_Engines/CapabilityForge/Glacier-Rails-155/README.md",
+    "04_Engines/CapabilityForge/Glacier-Rails-155/../Continuous-Air-154/proof/BLACKBOX.json"
+  ],
+  "artifacts": [
+    "04_Engines/CapabilityForge/Glacier-Rails-155/web/index.html",
+    "04_Engines/CapabilityForge/Glacier-Rails-155/web/alpine-9f78615c0068.js",
+    "04_Engines/CapabilityForge/Glacier-Rails-155/proof/deploy.json",
+    "04_Engines/CapabilityForge/Glacier-Rails-155/proof/rail-tests.json",
+    "04_Engines/CapabilityForge/Glacier-Rails-155/proof/start-before.json",
+    "04_Engines/CapabilityForge/Glacier-Rails-155/proof/start-final.json",
+    "04_Engines/CapabilityForge/Glacier-Rails-155/proof/regression.json",
+    "04_Engines/CapabilityForge/Glacier-Rails-155/proof/live-rails.jpg",
+    "04_Engines/CapabilityForge/Glacier-Rails-155/proof/live-films.json",
+    "04_Engines/CapabilityForge/Glacier-Rails-155/proof/live-touch.json",
+    "04_Engines/CapabilityForge/Glacier-Rails-155/proof/switch-test.json"
+  ],
+  "observed_results": [
+    "https://6b2a17780866f2b9c9ce74d8--alpine-supernova.netlify.app",
+    "52 duels, Crown outcomes {'male': 16, 'female': 15, 'tie': 1}, 37854 grinding ticks without speed loss.",
+    "Time Attack, Versus, Expert duel callback milliseconds [171, 143, 129] to [15, 16, 23].",
+    "Live touch and duel checks passed. The offline Mac app was left unchanged."
+  ],
+  "errors": [
+    "1.5.4 expert recordings only used toe grabs. The fork applied 0.997 speed per contact tick.",
+    "First candidate assigned fixed sides. An early variable planner still sent both riders left. Initial menu preparation missed the Versus start.",
+    "One later Expert duel interval was 54 ms in the final opening test."
+  ],
+  "corrective_actions": [
+    "Reuse original hand targets, allow each racer to choose independently, evaluate proximity before committing to a rail and preserve unbraked momentum.",
+    "Prepare one selected course, audio and race data before the tap."
+  ],
+  "next_authorized_action": "Collect iPhone feedback on frame pacing, camera and board contact.",
+  "execution_environment": "Mac Chrome, 844 × 390 emulation, Node simulations, existing Netlify production site",
+  "verification_status": "passed"
+}

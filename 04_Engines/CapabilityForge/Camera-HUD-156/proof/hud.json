@@ -1,0 +1,53 @@
+{
+  "angles": [
+    "chase",
+    "low",
+    "director",
+    "aerial",
+    "hero",
+    "reverse",
+    "reveal",
+    "glacier",
+    "duel",
+    "pair",
+    "overhead",
+    "profile"
+  ],
+  "log": [
+    [
+      "versus",
+      false,
+      "gates",
+      true,
+      "Aerial"
+    ],
+    [
+      "free",
+      false,
+      "free",
+      false,
+      "Aerial"
+    ],
+    [
+      "freestyle",
+      false,
+      "freestyle",
+      false,
+      "Aerial"
+    ],
+    [
+      "reversal",
+      true,
+      "gates",
+      false,
+      "Aerial"
+    ]
+  ],
+  "pop": {
+    "x": 339.1953125,
+    "y": 12,
+    "width": 165.609375,
+    "height": 30.46875
+  },
+  "errors": []
+}

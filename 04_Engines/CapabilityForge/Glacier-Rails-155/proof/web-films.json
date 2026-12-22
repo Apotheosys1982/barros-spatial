@@ -1,0 +1,60 @@
+[
+  {
+    "name": "first",
+    "s": 253.52354867443375,
+    "version": 11,
+    "grab": "Weddle",
+    "hold": 1,
+    "v": 47.59685644363406,
+    "move": "F Weddle · M Melon",
+    "vs": "male",
+    "w": 844
+  },
+  {
+    "name": "second",
+    "s": 695.0632782415727,
+    "version": 11,
+    "grab": "Stalefish",
+    "hold": 1,
+    "v": 41.00894823393651,
+    "move": "F Stalefish · M Indy",
+    "vs": "male",
+    "w": 844
+  },
+  {
+    "name": "rails",
+    "s": 1335.0571696029033,
+    "version": 11,
+    "grind": 1,
+    "grab": "Indy",
+    "hold": 0,
+    "v": 48,
+    "move": "F 50-50 · M 50-50",
+    "vs": "male",
+    "w": 844
+  },
+  {
+    "name": "exit",
+    "s": 1468.3213527239095,
+    "version": 11,
+    "grind": 1,
+    "grab": "Indy",
+    "hold": 0,
+    "v": 48,
+    "move": "F 50-50 · M 50-50",
+    "vs": "male",
+    "w": 844
+  },
+  {
+    "name": "drop",
+    "s": 3810.2997703260835,
+    "version": 11,
+    "grind": 0,
+    "grab": "Stalefish",
+    "hold": 1,
+    "v": 47.83291471356179,
+    "move": "F Stalefish · M Stalefish",
+    "vs": "male",
+    "w": 844
+  }
+]

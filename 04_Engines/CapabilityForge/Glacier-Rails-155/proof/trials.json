@@ -1,0 +1,713 @@
+{
+  "lengths": {
+    "ridge": 2115,
+    "kestrel": 2030,
+    "basin": 1920,
+    "park": 2240,
+    "air": 2325,
+    "crown": 4000
+  },
+  "films": [
+    [
+      "ridge",
+      "expert",
+      "female",
+      6811,
+      66,
+      18
+    ],
+    [
+      "ridge",
+      "challengers",
+      "male",
+      6855,
+      65,
+      17
+    ],
+    [
+      "ridge",
+      "expert4",
+      "female",
+      8527,
+      66,
+      21
+    ],
+    [
+      "ridge",
+      "expert5",
+      "female",
+      6802,
+      66,
+      19
+    ],
+    [
+      "ridge",
+      "expert6",
+      "female",
+      6802,
+      66,
+      19
+    ],
+    [
+      "ridge",
+      "expert7",
+      "female",
+      6811,
+      66,
+      18
+    ],
+    [
+      "kestrel",
+      "expert",
+      "female",
+      5614,
+      48,
+      16
+    ],
+    [
+      "kestrel",
+      "challengers",
+      "male",
+      5624,
+      48,
+      15
+    ],
+    [
+      "kestrel",
+      "expert4",
+      "female",
+      7485,
+      51,
+      21
+    ],
+    [
+      "kestrel",
+      "expert5",
+      "female",
+      5840,
+      51,
+      20
+    ],
+    [
+      "kestrel",
+      "expert6",
+      "female",
+      5840,
+      51,
+      20
+    ],
+    [
+      "kestrel",
+      "expert7",
+      "female",
+      5857,
+      51,
+      18
+    ],
+    [
+      "basin",
+      "expert",
+      "female",
+      5385,
+      45,
+      15
+    ],
+    [
+      "basin",
+      "challengers",
+      "male",
+      5414,
+      45,
+      14
+    ],
+    [
+      "basin",
+      "expert4",
+      "female",
+      8066,
+      51,
+      21
+    ],
+    [
+      "basin",
+      "expert5",
+      "female",
+      5891,
+      51,
+      20
+    ],
+    [
+      "basin",
+      "expert6",
+      "female",
+      5891,
+      51,
+      20
+    ],
+    [
+      "basin",
+      "expert7",
+      "female",
+      5927,
+      51,
+      18
+    ],
+    [
+      "park",
+      "expert",
+      "female",
+      6165,
+      53,
+      18
+    ],
+    [
+      "park",
+      "challengers",
+      "male",
+      6247,
+      53,
+      16
+    ],
+    [
+      "park",
+      "expert4",
+      "female",
+      7401,
+      51,
+      21
+    ],
+    [
+      "park",
+      "expert5",
+      "female",
+      5743,
+      51,
+      20
+    ],
+    [
+      "park",
+      "expert6",
+      "female",
+      5743,
+      51,
+      20
+    ],
+    [
+      "park",
+      "expert7",
+      "female",
+      5805,
+      51,
+      18
+    ],
+    [
+      "air",
+      "expert",
+      "female",
+      6812,
+      45,
+      15
+    ],
+    [
+      "air",
+      "challengers",
+      "male",
+      6922,
+      45,
+      12
+    ],
+    [
+      "air",
+      "expert6",
+      "female",
+      6101,
+      42,
+      14
+    ],
+    [
+      "air",
+      "expert7",
+      "female",
+      6156,
+      42,
+      14
+    ],
+    [
+      "crown",
+      "expert",
+      "female",
+      11413,
+      42,
+      19
+    ],
+    [
+      "crown",
+      "challengers",
+      "male",
+      11425,
+      42,
+      21
+    ]
+  ],
+  "trials": [
+    {
+      "athlete": "male",
+      "pace": "cruise",
+      "mode": "gates",
+      "trick": 0,
+      "seconds": 5.1,
+      "margin": 152.24262770040423
+    },
+    {
+      "athlete": "male",
+      "pace": "cruise",
+      "mode": "gates",
+      "trick": 1,
+      "seconds": 5.45,
+      "margin": 60.22027124633678
+    },
+    {
+      "athlete": "male",
+      "pace": "cruise",
+      "mode": "gates",
+      "trick": -1,
+      "seconds": 5.45,
+      "margin": 60.22027124633678
+    },
+    {
+      "athlete": "male",
+      "pace": "cruise",
+      "mode": "free",
+      "trick": 0,
+      "seconds": 5.1,
+      "margin": 152.24262770040423
+    },
+    {
+      "athlete": "male",
+      "pace": "cruise",
+      "mode": "free",
+      "trick": 1,
+      "seconds": 5.45,
+      "margin": 60.22027124633678
+    },
+    {
+      "athlete": "male",
+      "pace": "cruise",
+      "mode": "free",
+      "trick": -1,
+      "seconds": 5.45,
+      "margin": 60.22027124633678
+    },
+    {
+      "athlete": "male",
+      "pace": "cruise",
+      "mode": "freestyle",
+      "trick": 0,
+      "seconds": 5.1,
+      "margin": 152.24262770040423
+    },
+    {
+      "athlete": "male",
+      "pace": "cruise",
+      "mode": "freestyle",
+      "trick": 1,
+      "seconds": 5.45,
+      "margin": 60.22027124633678
+    },
+    {
+      "athlete": "male",
+      "pace": "cruise",
+      "mode": "freestyle",
+      "trick": -1,
+      "seconds": 5.45,
+      "margin": 60.22027124633678
+    },
+    {
+      "athlete": "male",
+      "pace": "sport",
+      "mode": "gates",
+      "trick": 0,
+      "seconds": 5.1,
+      "margin": 152.15625824908784
+    },
+    {
+      "athlete": "male",
+      "pace": "sport",
+      "mode": "gates",
+      "trick": 1,
+      "seconds": 5.45,
+      "margin": 60.185854993087105
+    },
+    {
+      "athlete": "male",
+      "pace": "sport",
+      "mode": "gates",
+      "trick": -1,
+      "seconds": 5.45,
+      "margin": 60.185854993087105
+    },
+    {
+      "athlete": "male",
+      "pace": "sport",
+      "mode": "free",
+      "trick": 0,
+      "seconds": 5.1,
+      "margin": 152.15625824908784
+    },
+    {
+      "athlete": "male",
+      "pace": "sport",
+      "mode": "free",
+      "trick": 1,
+      "seconds": 5.45,
+      "margin": 60.185854993087105
+    },
+    {
+      "athlete": "male",
+      "pace": "sport",
+      "mode": "free",
+      "trick": -1,
+      "seconds": 5.45,
+      "margin": 60.185854993087105
+    },
+    {
+      "athlete": "male",
+      "pace": "sport",
+      "mode": "freestyle",
+      "trick": 0,
+      "seconds": 5.1,
+      "margin": 152.15625824908784
+    },
+    {
+      "athlete": "male",
+      "pace": "sport",
+      "mode": "freestyle",
+      "trick": 1,
+      "seconds": 5.45,
+      "margin": 60.185854993087105
+    },
+    {
+      "athlete": "male",
+      "pace": "sport",
+      "mode": "freestyle",
+      "trick": -1,
+      "seconds": 5.45,
+      "margin": 60.185854993087105
+    },
+    {
+      "athlete": "male",
+      "pace": "expert",
+      "mode": "gates",
+      "trick": 0,
+      "seconds": 5.1,
+      "margin": 152.18015369838213
+    },
+    {
+      "athlete": "male",
+      "pace": "expert",
+      "mode": "gates",
+      "trick": 1,
+      "seconds": 5.45,
+      "margin": 60.51335200188487
+    },
+    {
+      "athlete": "male",
+      "pace": "expert",
+      "mode": "gates",
+      "trick": -1,
+      "seconds": 5.45,
+      "margin": 60.51335200188487
+    },
+    {
+      "athlete": "male",
+      "pace": "expert",
+      "mode": "free",
+      "trick": 0,
+      "seconds": 5.1,
+      "margin": 152.18015369838213
+    },
+    {
+      "athlete": "male",
+      "pace": "expert",
+      "mode": "free",
+      "trick": 1,
+      "seconds": 5.45,
+      "margin": 60.51335200188487
+    },
+    {
+      "athlete": "male",
+      "pace": "expert",
+      "mode": "free",
+      "trick": -1,
+      "seconds": 5.45,
+      "margin": 60.51335200188487
+    },
+    {
+      "athlete": "male",
+      "pace": "expert",
+      "mode": "freestyle",
+      "trick": 0,
+      "seconds": 5.1,
+      "margin": 152.18015369838213
+    },
+    {
+      "athlete": "male",
+      "pace": "expert",
+      "mode": "freestyle",
+      "trick": 1,
+      "seconds": 5.45,
+      "margin": 60.51335200188487
+    },
+    {
+      "athlete": "male",
+      "pace": "expert",
+      "mode": "freestyle",
+      "trick": -1,
+      "seconds": 5.45,
+      "margin": 60.51335200188487
+    },
+    {
+      "athlete": "female",
+      "pace": "cruise",
+      "mode": "gates",
+      "trick": 0,
+      "seconds": 5.1,
+      "margin": 152.24262770040423
+    },
+    {
+      "athlete": "female",
+      "pace": "cruise",
+      "mode": "gates",
+      "trick": 1,
+      "seconds": 5.45,
+      "margin": 60.22027124633678
+    },
+    {
+      "athlete": "female",
+      "pace": "cruise",
+      "mode": "gates",
+      "trick": -1,
+      "seconds": 5.45,
+      "margin": 60.22027124633678
+    },
+    {
+      "athlete": "female",
+      "pace": "cruise",
+      "mode": "free",
+      "trick": 0,
+      "seconds": 5.1,
+      "margin": 152.24262770040423
+    },
+    {
+      "athlete": "female",
+      "pace": "cruise",
+      "mode": "free",
+      "trick": 1,
+      "seconds": 5.45,
+      "margin": 60.22027124633678
+    },
+    {
+      "athlete": "female",
+      "pace": "cruise",
+      "mode": "free",
+      "trick": -1,
+      "seconds": 5.45,
+      "margin": 60.22027124633678
+    },
+    {
+      "athlete": "female",
+      "pace": "cruise",
+      "mode": "freestyle",
+      "trick": 0,
+      "seconds": 5.1,
+      "margin": 152.24262770040423
+    },
+    {
+      "athlete": "female",
+      "pace": "cruise",
+      "mode": "freestyle",
+      "trick": 1,
+      "seconds": 5.45,
+      "margin": 60.22027124633678
+    },
+    {
+      "athlete": "female",
+      "pace": "cruise",
+      "mode": "freestyle",
+      "trick": -1,
+      "seconds": 5.45,
+      "margin": 60.22027124633678
+    },
+    {
+      "athlete": "female",
+      "pace": "sport",
+      "mode": "gates",
+      "trick": 0,
+      "seconds": 5.1,
+      "margin": 152.15625824908784
+    },
+    {
+      "athlete": "female",
+      "pace": "sport",
+      "mode": "gates",
+      "trick": 1,
+      "seconds": 5.45,
+      "margin": 60.185854993087105
+    },
+    {
+      "athlete": "female",
+      "pace": "sport",
+      "mode": "gates",
+      "trick": -1,
+      "seconds": 5.45,
+      "margin": 60.185854993087105
+    },
+    {
+      "athlete": "female",
+      "pace": "sport",
+      "mode": "free",
+      "trick": 0,
+      "seconds": 5.1,
+      "margin": 152.15625824908784
+    },
+    {
+      "athlete": "female",
+      "pace": "sport",
+      "mode": "free",
+      "trick": 1,
+      "seconds": 5.45,
+      "margin": 60.185854993087105
+    },
+    {
+      "athlete": "female",
+      "pace": "sport",
+      "mode": "free",
+      "trick": -1,
+      "seconds": 5.45,
+      "margin": 60.185854993087105
+    },
+    {
+      "athlete": "female",
+      "pace": "sport",
+      "mode": "freestyle",
+      "trick": 0,
+      "seconds": 5.1,
+      "margin": 152.15625824908784
+    },
+    {
+      "athlete": "female",
+      "pace": "sport",
+      "mode": "freestyle",
+      "trick": 1,
+      "seconds": 5.45,
+      "margin": 60.185854993087105
+    },
+    {
+      "athlete": "female",
+      "pace": "sport",
+      "mode": "freestyle",
+      "trick": -1,
+      "seconds": 5.45,
+      "margin": 60.185854993087105
+    },
+    {
+      "athlete": "female",
+      "pace": "expert",
+      "mode": "gates",
+      "trick": 0,
+      "seconds": 5.1,
+      "margin": 152.18015369838213
+    },
+    {
+      "athlete": "female",
+      "pace": "expert",
+      "mode": "gates",
+      "trick": 1,
+      "seconds": 5.45,
+      "margin": 60.51335200188487
+    },
+    {
+      "athlete": "female",
+      "pace": "expert",
+      "mode": "gates",
+      "trick": -1,
+      "seconds": 5.45,
+      "margin": 60.51335200188487
+    },
+    {
+      "athlete": "female",
+      "pace": "expert",
+      "mode": "free",
+      "trick": 0,
+      "seconds": 5.1,
+      "margin": 152.18015369838213
+    },
+    {
+      "athlete": "female",
+      "pace": "expert",
+      "mode": "free",
+      "trick": 1,
+      "seconds": 5.45,
+      "margin": 60.51335200188487
+    },
+    {
+      "athlete": "female",
+      "pace": "expert",
+      "mode": "free",
+      "trick": -1,
+      "seconds": 5.45,
+      "margin": 60.51335200188487
+    },
+    {
+      "athlete": "female",
+      "pace": "expert",
+      "mode": "freestyle",
+      "trick": 0,
+      "seconds": 5.1,
+      "margin": 152.18015369838213
+    },
+    {
+      "athlete": "female",
+      "pace": "expert",
+      "mode": "freestyle",
+      "trick": 1,
+      "seconds": 5.45,
+      "margin": 60.51335200188487
+    },
+    {
+      "athlete": "female",
+      "pace": "expert",
+      "mode": "freestyle",
+      "trick": -1,
+      "seconds": 5.45,
+      "margin": 60.51335200188487
+    }
+  ],
+  "routes": [
+    {
+      "x": -10,
+      "lane": -1,
+      "time": 67.10833333333333
+    },
+    {
+      "x": -4,
+      "lane": -1,
+      "time": 64.85833333333333
+    },
+    {
+      "x": 0,
+      "lane": -1,
+      "time": 62.69166666666667
+    },
+    {
+      "x": 6,
+      "lane": 1,
+      "time": 61.28333333333333
+    },
+    {
+      "x": 10,
+      "lane": 1,
+      "time": 61.38333333333333
+    }
+  ]
+}

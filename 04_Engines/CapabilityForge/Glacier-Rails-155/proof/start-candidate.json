@@ -1,0 +1,72 @@
+[
+  {
+    "mode": "gates",
+    "clickMs": 1,
+    "first": 6,
+    "p95": 18,
+    "max": 21,
+    "over50": 0,
+    "first10": [
+      6,
+      9,
+      21,
+      11,
+      16,
+      17,
+      15,
+      17,
+      17,
+      17
+    ],
+    "warm": [
+      "course",
+      "riders",
+      "duel"
+    ]
+  },
+  {
+    "mode": "versus",
+    "clickMs": 81,
+    "first": 86,
+    "p95": 18,
+    "max": 19,
+    "over50": 0,
+    "first10": [
+      86,
+      9,
+      19,
+      6,
+      15,
+      18,
+      15,
+      19,
+      16,
+      17
+    ],
+    "warm": [
+      "course",
+      "riders",
+      "duel"
+    ]
+  },
+  {
+    "mode": "duelFilm",
+    "clickMs": 11,
+    "first": 17,
+    "p95": 20,
+    "max": 54,
+    "over50": 1,
+    "first10": [
+      17,
+      11,
+      9,
+      16,
+      54,
+      3,
+      6,
+      19,
+      16,
+      16
+    ]
+  }
+]

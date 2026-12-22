@@ -1,5 +1,7 @@
 # Recover one production
 
+For ALPINE 1.5.6, follow the [current source overlay instructions](04_Engines/CapabilityForge/Camera-HUD-156/README.md) after recovering the archived profile.
+
 Start with a private Git checkout on a machine with adequate headroom. Use Git, GitHub CLI authenticated to the private repository, and Python 3.14 with the standard Zstandard module. Verify the repo owner and remote before installing or running code. No LFS client, hosted inference or paid reconstruction is involved.
 
 ```sh

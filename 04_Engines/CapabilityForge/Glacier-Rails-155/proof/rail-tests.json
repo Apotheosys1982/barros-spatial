@@ -1,0 +1,2592 @@
+{
+  "wins": {
+    "male": 16,
+    "female": 15,
+    "tie": 1
+  },
+  "sides": {
+    "female": [
+      1,
+      1,
+      1,
+      1,
+      -1,
+      -1,
+      -1,
+      1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      1,
+      1,
+      -1,
+      -1,
+      1,
+      -1,
+      1,
+      -1,
+      1,
+      -1
+    ],
+    "male": [
+      -1,
+      -1,
+      -1,
+      -1,
+      1,
+      1,
+      1,
+      -1,
+      1,
+      1,
+      1,
+      -1,
+      1,
+      -1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      -1,
+      -1,
+      1,
+      1,
+      -1,
+      1,
+      -1,
+      1,
+      -1,
+      1
+    ]
+  },
+  "runs": [
+    {
+      "id": "ridge",
+      "female": {
+        "time": 58.766666666666666,
+        "score": 65,
+        "hits": 17,
+        "grabs": [
+          "Indy",
+          "Melon",
+          "Weddle",
+          "Stalefish",
+          "Indy",
+          "Weddle",
+          "Stalefish",
+          "Melon",
+          "Indy",
+          "Weddle",
+          "Stalefish",
+          "Melon",
+          "Indy",
+          "Stalefish",
+          "Melon",
+          "Weddle",
+          "Stalefish",
+          "Indy"
+        ]
+      },
+      "male": {
+        "time": 59.475,
+        "score": 65,
+        "hits": 17,
+        "grabs": [
+          "Indy",
+          "Weddle",
+          "Stalefish",
+          "Melon",
+          "Melon",
+          "Indy",
+          "Weddle",
+          "Stalefish",
+          "Indy",
+          "Weddle",
+          "Melon",
+          "Stalefish",
+          "Melon",
+          "Indy",
+          "Stalefish",
+          "Weddle",
+          "Melon",
+          "Weddle"
+        ]
+      },
+      "winner": "female"
+    },
+    {
+      "id": "ridge",
+      "female": {
+        "time": 61.49166666666667,
+        "score": 64,
+        "hits": 17,
+        "grabs": [
+          "Melon",
+          "Indy",
+          "Weddle",
+          "Stalefish",
+          "Indy",
+          "Melon",
+          "Weddle",
+          "Stalefish",
+          "Indy",
+          "Weddle",
+          "Melon",
+          "Stalefish",
+          "Stalefish",
+          "Melon",
+          "Weddle",
+          "Indy",
+          "Indy",
+          "Melon"
+        ]
+      },
+      "male": {
+        "time": 59.68333333333333,
+        "score": 65,
+        "hits": 17,
+        "grabs": [
+          "Melon",
+          "Weddle",
+          "Stalefish",
+          "Indy",
+          "Indy",
+          "Weddle",
+          "Melon",
+          "Stalefish",
+          "Weddle",
+          "Indy",
+          "Stalefish",
+          "Melon",
+          "Indy",
+          "Melon",
+          "Stalefish",
+          "Weddle",
+          "Stalefish",
+          "Melon"
+        ]
+      },
+      "winner": "male"
+    },
+    {
+      "id": "ridge",
+      "female": {
+        "time": 58.175,
+        "score": 66,
+        "hits": 16,
+        "grabs": [
+          "Stalefish",
+          "Weddle",
+          "Melon",
+          "Indy",
+          "Melon",
+          "Indy",
+          "Stalefish",
+          "Weddle",
+          "Stalefish",
+          "Indy",
+          "Melon",
+          "Weddle",
+          "Stalefish",
+          "Weddle",
+          "Melon",
+          "Indy",
+          "Weddle",
+          "Indy"
+        ]
+      },
+      "male": {
+        "time": 60.88333333333333,
+        "score": 64,
+        "hits": 17,
+        "grabs": [
+          "Indy",
+          "Melon",
+          "Weddle",
+          "Stalefish",
+          "Indy",
+          "Stalefish",
+          "Melon",
+          "Weddle",
+          "Melon",
+          "Stalefish",
+          "Weddle",
+          "Indy",
+          "Weddle",
+          "Indy",
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Weddle"
+        ]
+      },
+      "winner": "female"
+    },
+    {
+      "id": "ridge",
+      "female": {
+        "time": 61.291666666666664,
+        "score": 64,
+        "hits": 17,
+        "grabs": [
+          "Melon",
+          "Indy",
+          "Weddle",
+          "Stalefish",
+          "Melon",
+          "Indy",
+          "Weddle",
+          "Stalefish",
+          "Indy",
+          "Weddle",
+          "Stalefish",
+          "Melon",
+          "Indy",
+          "Stalefish",
+          "Melon",
+          "Weddle",
+          "Indy",
+          "Weddle"
+        ]
+      },
+      "male": {
+        "time": 59.21666666666667,
+        "score": 65,
+        "hits": 18,
+        "grabs": [
+          "Indy",
+          "Melon",
+          "Stalefish",
+          "Weddle",
+          "Indy",
+          "Weddle",
+          "Stalefish",
+          "Melon",
+          "Stalefish",
+          "Weddle",
+          "Melon",
+          "Indy",
+          "Weddle",
+          "Melon",
+          "Indy",
+          "Stalefish",
+          "Stalefish",
+          "Melon"
+        ]
+      },
+      "winner": "male"
+    },
+    {
+      "id": "kestrel",
+      "female": {
+        "time": 47.275,
+        "score": 48,
+        "hits": 15,
+        "grabs": [
+          "Indy",
+          "Melon",
+          "Weddle",
+          "Stalefish",
+          "Melon",
+          "Indy",
+          "Weddle",
+          "Stalefish",
+          "Weddle",
+          "Indy",
+          "Melon",
+          "Stalefish",
+          "Melon",
+          "Stalefish",
+          "Weddle",
+          "Indy",
+          "Melon"
+        ]
+      },
+      "male": {
+        "time": 49.425,
+        "score": 47,
+        "hits": 16,
+        "grabs": [
+          "Melon",
+          "Weddle",
+          "Indy",
+          "Stalefish",
+          "Melon",
+          "Weddle",
+          "Stalefish",
+          "Indy",
+          "Indy",
+          "Weddle",
+          "Melon",
+          "Stalefish",
+          "Stalefish",
+          "Melon",
+          "Weddle",
+          "Indy",
+          "Melon"
+        ]
+      },
+      "winner": "female"
+    },
+    {
+      "id": "kestrel",
+      "female": {
+        "time": 48.13333333333333,
+        "score": 47,
+        "hits": 17,
+        "grabs": [
+          "Stalefish",
+          "Weddle",
+          "Melon",
+          "Indy",
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Weddle",
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Weddle",
+          "Indy",
+          "Stalefish",
+          "Melon",
+          "Weddle",
+          "Indy"
+        ]
+      },
+      "male": {
+        "time": 49.11666666666667,
+        "score": 47,
+        "hits": 16,
+        "grabs": [
+          "Stalefish",
+          "Indy",
+          "Weddle",
+          "Melon",
+          "Indy",
+          "Melon",
+          "Weddle",
+          "Stalefish",
+          "Indy",
+          "Melon",
+          "Stalefish",
+          "Weddle",
+          "Indy",
+          "Stalefish",
+          "Weddle",
+          "Melon",
+          "Indy"
+        ]
+      },
+      "winner": "female"
+    },
+    {
+      "id": "kestrel",
+      "female": {
+        "time": 48.65,
+        "score": 47,
+        "hits": 15,
+        "grabs": [
+          "Indy",
+          "Melon",
+          "Stalefish",
+          "Weddle",
+          "Melon",
+          "Stalefish",
+          "Weddle",
+          "Indy",
+          "Melon",
+          "Indy",
+          "Weddle",
+          "Stalefish",
+          "Stalefish",
+          "Weddle",
+          "Melon",
+          "Indy",
+          "Weddle"
+        ]
+      },
+      "male": {
+        "time": 46.875,
+        "score": 48,
+        "hits": 15,
+        "grabs": [
+          "Indy",
+          "Weddle",
+          "Stalefish",
+          "Melon",
+          "Melon",
+          "Indy",
+          "Weddle",
+          "Stalefish",
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Weddle",
+          "Indy",
+          "Weddle",
+          "Melon",
+          "Stalefish",
+          "Melon"
+        ]
+      },
+      "winner": "male"
+    },
+    {
+      "id": "kestrel",
+      "female": {
+        "time": 51.475,
+        "score": 46,
+        "hits": 14,
+        "grabs": [
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Weddle",
+          "Indy",
+          "Melon",
+          "Stalefish",
+          "Weddle",
+          "Stalefish",
+          "Melon",
+          "Weddle",
+          "Indy",
+          "Weddle",
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Indy"
+        ]
+      },
+      "male": {
+        "time": 47.21666666666667,
+        "score": 48,
+        "hits": 15,
+        "grabs": [
+          "Stalefish",
+          "Weddle",
+          "Indy",
+          "Melon",
+          "Melon",
+          "Stalefish",
+          "Weddle",
+          "Indy",
+          "Indy",
+          "Melon",
+          "Weddle",
+          "Stalefish",
+          "Weddle",
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Indy"
+        ]
+      },
+      "winner": "male"
+    },
+    {
+      "id": "basin",
+      "female": {
+        "time": 45.11666666666667,
+        "score": 45,
+        "hits": 15,
+        "grabs": [
+          "Indy",
+          "Stalefish",
+          "Weddle",
+          "Melon",
+          "Stalefish",
+          "Melon",
+          "Weddle",
+          "Indy",
+          "Stalefish",
+          "Weddle",
+          "Indy",
+          "Melon",
+          "Indy",
+          "Weddle",
+          "Melon",
+          "Stalefish"
+        ]
+      },
+      "male": {
+        "time": 46.80833333333333,
+        "score": 44,
+        "hits": 15,
+        "grabs": [
+          "Weddle",
+          "Indy",
+          "Melon",
+          "Stalefish",
+          "Stalefish",
+          "Indy",
+          "Melon",
+          "Weddle",
+          "Stalefish",
+          "Indy",
+          "Weddle",
+          "Melon",
+          "Melon",
+          "Indy",
+          "Stalefish",
+          "Weddle"
+        ]
+      },
+      "winner": "female"
+    },
+    {
+      "id": "basin",
+      "female": {
+        "time": 45.025,
+        "score": 45,
+        "hits": 15,
+        "grabs": [
+          "Stalefish",
+          "Melon",
+          "Weddle",
+          "Indy",
+          "Stalefish",
+          "Weddle",
+          "Indy",
+          "Melon",
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Weddle",
+          "Stalefish",
+          "Indy",
+          "Melon",
+          "Weddle"
+        ]
+      },
+      "male": {
+        "time": 46.96666666666667,
+        "score": 44,
+        "hits": 15,
+        "grabs": [
+          "Weddle",
+          "Stalefish",
+          "Melon",
+          "Indy",
+          "Melon",
+          "Stalefish",
+          "Weddle",
+          "Indy",
+          "Stalefish",
+          "Weddle",
+          "Melon",
+          "Indy",
+          "Weddle",
+          "Stalefish",
+          "Melon",
+          "Indy"
+        ]
+      },
+      "winner": "female"
+    },
+    {
+      "id": "basin",
+      "female": {
+        "time": 47.208333333333336,
+        "score": 44,
+        "hits": 15,
+        "grabs": [
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Weddle",
+          "Indy",
+          "Weddle",
+          "Melon",
+          "Stalefish",
+          "Stalefish",
+          "Weddle",
+          "Melon",
+          "Indy",
+          "Stalefish",
+          "Melon",
+          "Indy",
+          "Weddle"
+        ]
+      },
+      "male": {
+        "time": 45.325,
+        "score": 45,
+        "hits": 14,
+        "grabs": [
+          "Weddle",
+          "Stalefish",
+          "Melon",
+          "Indy",
+          "Indy",
+          "Melon",
+          "Weddle",
+          "Stalefish",
+          "Stalefish",
+          "Weddle",
+          "Indy",
+          "Melon",
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Weddle"
+        ]
+      },
+      "winner": "male"
+    },
+    {
+      "id": "basin",
+      "female": {
+        "time": 45.19166666666667,
+        "score": 45,
+        "hits": 15,
+        "grabs": [
+          "Stalefish",
+          "Melon",
+          "Weddle",
+          "Indy",
+          "Weddle",
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Weddle",
+          "Stalefish",
+          "Indy",
+          "Melon",
+          "Melon",
+          "Weddle",
+          "Stalefish",
+          "Indy"
+        ]
+      },
+      "male": {
+        "time": 44.93333333333333,
+        "score": 45,
+        "hits": 14,
+        "grabs": [
+          "Weddle",
+          "Indy",
+          "Stalefish",
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Melon",
+          "Weddle",
+          "Weddle",
+          "Indy",
+          "Melon",
+          "Stalefish",
+          "Stalefish",
+          "Melon",
+          "Indy",
+          "Weddle"
+        ]
+      },
+      "winner": "male"
+    },
+    {
+      "id": "park",
+      "female": {
+        "time": 51.65,
+        "score": 53,
+        "hits": 17,
+        "grabs": [
+          "Indy",
+          "Weddle",
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Stalefish",
+          "Weddle",
+          "Melon",
+          "Weddle",
+          "Stalefish",
+          "Indy",
+          "Melon",
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Weddle",
+          "Stalefish",
+          "Melon",
+          "Weddle"
+        ]
+      },
+      "male": {
+        "time": 54.59166666666667,
+        "score": 52,
+        "hits": 15,
+        "grabs": [
+          "Melon",
+          "Weddle",
+          "Indy",
+          "Stalefish",
+          "Melon",
+          "Weddle",
+          "Stalefish",
+          "Indy",
+          "Indy",
+          "Stalefish",
+          "Weddle",
+          "Melon",
+          "Weddle",
+          "Indy",
+          "Stalefish",
+          "Melon",
+          "Indy",
+          "Stalefish",
+          "Melon"
+        ]
+      },
+      "winner": "female"
+    },
+    {
+      "id": "park",
+      "female": {
+        "time": 51.45,
+        "score": 53,
+        "hits": 17,
+        "grabs": [
+          "Indy",
+          "Stalefish",
+          "Melon",
+          "Weddle",
+          "Indy",
+          "Weddle",
+          "Melon",
+          "Stalefish",
+          "Weddle",
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Stalefish",
+          "Weddle",
+          "Melon",
+          "Indy",
+          "Weddle",
+          "Melon",
+          "Stalefish"
+        ]
+      },
+      "male": {
+        "time": 53.13333333333333,
+        "score": 52,
+        "hits": 18,
+        "grabs": [
+          "Stalefish",
+          "Melon",
+          "Indy",
+          "Weddle",
+          "Melon",
+          "Indy",
+          "Stalefish",
+          "Weddle",
+          "Stalefish",
+          "Melon",
+          "Indy",
+          "Weddle",
+          "Melon",
+          "Indy",
+          "Stalefish",
+          "Weddle",
+          "Weddle",
+          "Melon",
+          "Stalefish"
+        ]
+      },
+      "winner": "female"
+    },
+    {
+      "id": "park",
+      "female": {
+        "time": 53.28333333333333,
+        "score": 52,
+        "hits": 18,
+        "grabs": [
+          "Indy",
+          "Melon",
+          "Stalefish",
+          "Weddle",
+          "Indy",
+          "Weddle",
+          "Stalefish",
+          "Melon",
+          "Melon",
+          "Indy",
+          "Weddle",
+          "Stalefish",
+          "Melon",
+          "Indy",
+          "Weddle",
+          "Stalefish",
+          "Melon",
+          "Stalefish",
+          "Indy"
+        ]
+      },
+      "male": {
+        "time": 53.2,
+        "score": 52,
+        "hits": 18,
+        "grabs": [
+          "Stalefish",
+          "Weddle",
+          "Melon",
+          "Indy",
+          "Weddle",
+          "Indy",
+          "Melon",
+          "Stalefish",
+          "Melon",
+          "Indy",
+          "Stalefish",
+          "Weddle",
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Weddle",
+          "Weddle",
+          "Stalefish",
+          "Melon"
+        ]
+      },
+      "winner": "male"
+    },
+    {
+      "id": "park",
+      "female": {
+        "time": 55.3,
+        "score": 51,
+        "hits": 18,
+        "grabs": [
+          "Melon",
+          "Stalefish",
+          "Weddle",
+          "Indy",
+          "Indy",
+          "Weddle",
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Weddle",
+          "Stalefish",
+          "Melon",
+          "Indy",
+          "Melon",
+          "Weddle",
+          "Stalefish",
+          "Indy",
+          "Stalefish",
+          "Weddle"
+        ]
+      },
+      "male": {
+        "time": 53.50833333333333,
+        "score": 52,
+        "hits": 18,
+        "grabs": [
+          "Indy",
+          "Melon",
+          "Stalefish",
+          "Weddle",
+          "Weddle",
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Indy",
+          "Weddle",
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Weddle",
+          "Stalefish",
+          "Melon",
+          "Weddle",
+          "Melon",
+          "Indy"
+        ]
+      },
+      "winner": "male"
+    },
+    {
+      "id": "air",
+      "female": {
+        "time": 57.46666666666667,
+        "score": 45,
+        "hits": 13,
+        "grabs": [
+          "Melon",
+          "Weddle",
+          "Indy",
+          "Stalefish",
+          "Indy",
+          "Melon",
+          "Stalefish",
+          "Weddle",
+          "Stalefish",
+          "Melon",
+          "Weddle",
+          "Indy",
+          "Weddle",
+          "Indy",
+          "Melon"
+        ]
+      },
+      "male": {
+        "time": 58.84166666666667,
+        "score": 45,
+        "hits": 11,
+        "grabs": [
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Weddle",
+          "Stalefish",
+          "Indy",
+          "Melon",
+          "Weddle",
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Weddle",
+          "Stalefish",
+          "Indy",
+          "Melon"
+        ]
+      },
+      "winner": "female"
+    },
+    {
+      "id": "air",
+      "female": {
+        "time": 56.858333333333334,
+        "score": 45,
+        "hits": 15,
+        "grabs": [
+          "Indy",
+          "Weddle",
+          "Stalefish",
+          "Melon",
+          "Indy",
+          "Weddle",
+          "Stalefish",
+          "Melon",
+          "Weddle",
+          "Melon",
+          "Indy",
+          "Stalefish",
+          "Melon",
+          "Stalefish",
+          "Indy"
+        ]
+      },
+      "male": {
+        "time": 57.266666666666666,
+        "score": 45,
+        "hits": 13,
+        "grabs": [
+          "Stalefish",
+          "Weddle",
+          "Melon",
+          "Indy",
+          "Indy",
+          "Melon",
+          "Weddle",
+          "Stalefish",
+          "Indy",
+          "Stalefish",
+          "Melon",
+          "Weddle",
+          "Indy",
+          "Melon",
+          "Stalefish"
+        ]
+      },
+      "winner": "female"
+    },
+    {
+      "id": "air",
+      "female": {
+        "time": 57.13333333333333,
+        "score": 45,
+        "hits": 14,
+        "grabs": [
+          "Indy",
+          "Stalefish",
+          "Weddle",
+          "Melon",
+          "Weddle",
+          "Stalefish",
+          "Melon",
+          "Indy",
+          "Stalefish",
+          "Indy",
+          "Melon",
+          "Weddle",
+          "Stalefish",
+          "Indy",
+          "Melon"
+        ]
+      },
+      "male": {
+        "time": 57.75,
+        "score": 45,
+        "hits": 12,
+        "grabs": [
+          "Weddle",
+          "Indy",
+          "Stalefish",
+          "Melon",
+          "Indy",
+          "Melon",
+          "Stalefish",
+          "Weddle",
+          "Weddle",
+          "Stalefish",
+          "Melon",
+          "Indy",
+          "Stalefish",
+          "Melon",
+          "Weddle"
+        ]
+      },
+      "winner": "female"
+    },
+    {
+      "id": "air",
+      "female": {
+        "time": 56.55,
+        "score": 45,
+        "hits": 15,
+        "grabs": [
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Weddle",
+          "Stalefish",
+          "Weddle",
+          "Melon",
+          "Indy",
+          "Stalefish",
+          "Indy",
+          "Weddle",
+          "Melon",
+          "Indy",
+          "Stalefish",
+          "Melon"
+        ]
+      },
+      "male": {
+        "time": 57.36666666666667,
+        "score": 45,
+        "hits": 14,
+        "grabs": [
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Weddle",
+          "Weddle",
+          "Stalefish",
+          "Indy",
+          "Melon",
+          "Weddle",
+          "Stalefish",
+          "Indy",
+          "Melon",
+          "Indy",
+          "Stalefish",
+          "Weddle"
+        ]
+      },
+      "winner": "female"
+    },
+    {
+      "id": "crown",
+      "female": {
+        "time": 94.975,
+        "score": 42,
+        "hits": 21,
+        "grabs": [
+          "Melon",
+          "Weddle",
+          "Stalefish",
+          "Indy",
+          "Weddle",
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Melon",
+          "Indy"
+        ],
+        "side": 1,
+        "metres": 221.7153204202291,
+        "enter": 44.67007572160702,
+        "exit": 48
+      },
+      "male": {
+        "time": 95.5,
+        "score": 42,
+        "hits": 19,
+        "grabs": [
+          "Indy",
+          "Melon",
+          "Weddle",
+          "Stalefish",
+          "Indy",
+          "Melon",
+          "Weddle",
+          "Stalefish",
+          "Stalefish",
+          "Weddle"
+        ],
+        "side": -1,
+        "metres": 216.14610760628557,
+        "enter": 44.277849466418274,
+        "exit": 44.277849466418274
+      },
+      "winner": "female"
+    },
+    {
+      "id": "crown",
+      "female": {
+        "time": 95.23333333333333,
+        "score": 42,
+        "hits": 21,
+        "grabs": [
+          "Stalefish",
+          "Weddle",
+          "Indy",
+          "Melon",
+          "Weddle",
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Melon",
+          "Weddle"
+        ],
+        "side": 1,
+        "metres": 222.83758079624704,
+        "enter": 44.714940966872454,
+        "exit": 48
+      },
+      "male": {
+        "time": 95.53333333333333,
+        "score": 42,
+        "hits": 19,
+        "grabs": [
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Weddle",
+          "Indy",
+          "Weddle",
+          "Stalefish",
+          "Melon",
+          "Melon",
+          "Weddle"
+        ],
+        "side": -1,
+        "metres": 215.19640955364548,
+        "enter": 44.22888434266064,
+        "exit": 44.22888434266064
+      },
+      "winner": "female"
+    },
+    {
+      "id": "crown",
+      "female": {
+        "time": 95.175,
+        "score": 42,
+        "hits": 21,
+        "grabs": [
+          "Melon",
+          "Indy",
+          "Stalefish",
+          "Weddle",
+          "Weddle",
+          "Indy",
+          "Melon",
+          "Stalefish",
+          "Weddle",
+          "Stalefish"
+        ],
+        "side": 1,
+        "metres": 222.44764181410255,
+        "enter": 44.68138648887447,
+        "exit": 48
+      },
+      "male": {
+        "time": 95.375,
+        "score": 42,
+        "hits": 19,
+        "grabs": [
+          "Weddle",
+          "Indy",
+          "Stalefish",
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Weddle",
+          "Melon",
+          "Melon",
+          "Stalefish"
+        ],
+        "side": -1,
+        "metres": 214.67568386761468,
+        "enter": 44.19466749797704,
+        "exit": 44.19466749797704
+      },
+      "winner": "female"
+    },
+    {
+      "id": "crown",
+      "female": {
+        "time": 95.325,
+        "score": 42,
+        "hits": 21,
+        "grabs": [
+          "Melon",
+          "Weddle",
+          "Stalefish",
+          "Indy",
+          "Indy",
+          "Stalefish",
+          "Melon",
+          "Weddle",
+          "Weddle",
+          "Indy"
+        ],
+        "side": 1,
+        "metres": 220.94085561911493,
+        "enter": 44.60557176342245,
+        "exit": 48
+      },
+      "male": {
+        "time": 95.375,
+        "score": 42,
+        "hits": 19,
+        "grabs": [
+          "Melon",
+          "Stalefish",
+          "Weddle",
+          "Indy",
+          "Indy",
+          "Weddle",
+          "Stalefish",
+          "Melon",
+          "Weddle",
+          "Melon"
+        ],
+        "side": -1,
+        "metres": 214.02280960271287,
+        "enter": 44.207610208359704,
+        "exit": 44.207610208359704
+      },
+      "winner": "female"
+    },
+    {
+      "id": "crown",
+      "female": {
+        "time": 95.59166666666667,
+        "score": 42,
+        "hits": 19,
+        "grabs": [
+          "Stalefish",
+          "Weddle",
+          "Melon",
+          "Indy",
+          "Indy",
+          "Melon",
+          "Stalefish",
+          "Weddle",
+          "Melon",
+          "Weddle"
+        ],
+        "side": -1,
+        "metres": 216.4614137611436,
+        "enter": 44.268962072070806,
+        "exit": 44.268962072070806
+      },
+      "male": {
+        "time": 94.99166666666666,
+        "score": 42,
+        "hits": 21,
+        "grabs": [
+          "Weddle",
+          "Indy",
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Melon",
+          "Stalefish",
+          "Weddle",
+          "Weddle",
+          "Melon"
+        ],
+        "side": 1,
+        "metres": 227.52295428920752,
+        "enter": 43.94050315609141,
+        "exit": 48
+      },
+      "winner": "male"
+    },
+    {
+      "id": "crown",
+      "female": {
+        "time": 95.70833333333333,
+        "score": 42,
+        "hits": 19,
+        "grabs": [
+          "Weddle",
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Indy",
+          "Stalefish",
+          "Melon",
+          "Weddle",
+          "Melon",
+          "Stalefish"
+        ],
+        "side": -1,
+        "metres": 217.1167380330728,
+        "enter": 44.33084633120265,
+        "exit": 44.33084633120265
+      },
+      "male": {
+        "time": 95.19166666666666,
+        "score": 42,
+        "hits": 21,
+        "grabs": [
+          "Weddle",
+          "Melon",
+          "Indy",
+          "Stalefish",
+          "Stalefish",
+          "Indy",
+          "Weddle",
+          "Melon",
+          "Indy",
+          "Stalefish"
+        ],
+        "side": 1,
+        "metres": 222.11360284467378,
+        "enter": 44.71469116585257,
+        "exit": 48
+      },
+      "winner": "male"
+    },
+    {
+      "id": "crown",
+      "female": {
+        "time": 95.35833333333333,
+        "score": 42,
+        "hits": 19,
+        "grabs": [
+          "Indy",
+          "Weddle",
+          "Melon",
+          "Stalefish",
+          "Melon",
+          "Weddle",
+          "Stalefish",
+          "Indy",
+          "Weddle",
+          "Stalefish"
+        ],
+        "side": -1,
+        "metres": 217.19538594268806,
+        "enter": 44.34720359415477,
+        "exit": 44.34720359415477
+      },
+      "male": {
+        "time": 95.09166666666667,
+        "score": 42,
+        "hits": 21,
+        "grabs": [
+          "Weddle",
+          "Stalefish",
+          "Indy",
+          "Melon",
+          "Stalefish",
+          "Weddle",
+          "Indy",
+          "Melon",
+          "Stalefish",
+          "Weddle"
+        ],
+        "side": 1,
+        "metres": 221.31870749644168,
+        "enter": 44.62656362132888,
+        "exit": 48
+      },
+      "winner": "male"
+    },
+    {
+      "id": "crown",
+      "female": {
+        "time": 94.975,
+        "score": 42,
+        "hits": 21,
+        "grabs": [
+          "Stalefish",
+          "Melon",
+          "Indy",
+          "Weddle",
+          "Stalefish",
+          "Melon",
+          "Indy",
+          "Weddle",
+          "Melon",
+          "Indy"
+        ],
+        "side": 1,
+        "metres": 221.7198896871596,
+        "enter": 44.6756369645809,
+        "exit": 48
+      },
+      "male": {
+        "time": 95.55833333333334,
+        "score": 42,
+        "hits": 19,
+        "grabs": [
+          "Melon",
+          "Weddle",
+          "Indy",
+          "Stalefish",
+          "Weddle",
+          "Stalefish",
+          "Indy",
+          "Melon",
+          "Melon",
+          "Indy"
+        ],
+        "side": -1,
+        "metres": 216.56717517575407,
+        "enter": 44.291012729641935,
+        "exit": 44.291012729641935
+      },
+      "winner": "female"
+    },
+    {
+      "id": "crown",
+      "female": {
+        "time": 95.28333333333333,
+        "score": 42,
+        "hits": 19,
+        "grabs": [
+          "Melon",
+          "Weddle",
+          "Indy",
+          "Stalefish",
+          "Weddle",
+          "Indy",
+          "Stalefish",
+          "Melon",
+          "Melon",
+          "Indy"
+        ],
+        "side": -1,
+        "metres": 216.1640235324653,
+        "enter": 44.28158506915575,
+        "exit": 44.28158506915575
+      },
+      "male": {
+        "time": 94.99166666666666,
+        "score": 42,
+        "hits": 21,
+        "grabs": [
+          "Indy",
+          "Stalefish",
+          "Weddle",
+          "Melon",
+          "Weddle",
+          "Stalefish",
+          "Melon",
+          "Indy",
+          "Weddle",
+          "Melon"
+        ],
+        "side": 1,
+        "metres": 224.4466547196614,
+        "enter": 43.68578235270851,
+        "exit": 48
+      },
+      "winner": "male"
+    },
+    {
+      "id": "crown",
+      "female": {
+        "time": 95.7,
+        "score": 42,
+        "hits": 19,
+        "grabs": [
+          "Indy",
+          "Weddle",
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Melon",
+          "Stalefish",
+          "Weddle",
+          "Indy",
+          "Stalefish"
+        ],
+        "side": -1,
+        "metres": 215.22891996376097,
+        "enter": 44.23567010366476,
+        "exit": 44.23567010366476
+      },
+      "male": {
+        "time": 94.975,
+        "score": 42,
+        "hits": 21,
+        "grabs": [
+          "Weddle",
+          "Stalefish",
+          "Melon",
+          "Indy",
+          "Indy",
+          "Stalefish",
+          "Weddle",
+          "Melon",
+          "Stalefish",
+          "Indy"
+        ],
+        "side": 1,
+        "metres": 223.24563549149525,
+        "enter": 44.76946673101073,
+        "exit": 48
+      },
+      "winner": "male"
+    },
+    {
+      "id": "crown",
+      "female": {
+        "time": 95.45,
+        "score": 42,
+        "hits": 19,
+        "grabs": [
+          "Melon",
+          "Weddle",
+          "Stalefish",
+          "Indy",
+          "Stalefish",
+          "Melon",
+          "Weddle",
+          "Indy",
+          "Weddle",
+          "Melon"
+        ],
+        "side": -1,
+        "metres": 216.54746881979713,
+        "enter": 44.286896132050956,
+        "exit": 44.286896132050956
+      },
+      "male": {
+        "time": 94.975,
+        "score": 42,
+        "hits": 21,
+        "grabs": [
+          "Indy",
+          "Weddle",
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Melon",
+          "Weddle",
+          "Stalefish",
+          "Melon",
+          "Weddle"
+        ],
+        "side": 1,
+        "metres": 223.24122057223917,
+        "enter": 44.76432530284536,
+        "exit": 48
+      },
+      "winner": "male"
+    },
+    {
+      "id": "crown",
+      "female": {
+        "time": 95.3,
+        "score": 42,
+        "hits": 19,
+        "grabs": [
+          "Weddle",
+          "Stalefish",
+          "Indy",
+          "Melon",
+          "Indy",
+          "Melon",
+          "Stalefish",
+          "Weddle",
+          "Indy",
+          "Stalefish"
+        ],
+        "side": -1,
+        "metres": 216.27955287382474,
+        "enter": 44.30573226464281,
+        "exit": 44.30573226464281
+      },
+      "male": {
+        "time": 95.8,
+        "score": 42,
+        "hits": 18,
+        "grabs": [
+          "Stalefish",
+          "Melon",
+          "Indy",
+          "Weddle",
+          "Indy",
+          "Weddle",
+          "Melon",
+          "Stalefish",
+          "Melon",
+          "Indy"
+        ],
+        "side": -1,
+        "metres": 216.07719226433414,
+        "enter": 44.26344878565259,
+        "exit": 44.26344878565259
+      },
+      "winner": "female"
+    },
+    {
+      "id": "crown",
+      "female": {
+        "time": 95.30833333333334,
+        "score": 42,
+        "hits": 19,
+        "grabs": [
+          "Indy",
+          "Melon",
+          "Weddle",
+          "Stalefish",
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Weddle",
+          "Melon",
+          "Weddle"
+        ],
+        "side": -1,
+        "metres": 240.08716755299656,
+        "enter": 46.442515705757735,
+        "exit": 46.442515705757735
+      },
+      "male": {
+        "time": 95.30833333333334,
+        "score": 42,
+        "hits": 21,
+        "grabs": [
+          "Weddle",
+          "Indy",
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Weddle",
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Melon"
+        ],
+        "side": 1,
+        "metres": 222.0600471993132,
+        "enter": 44.649873908513875,
+        "exit": 48
+      },
+      "winner": "tie"
+    },
+    {
+      "id": "crown",
+      "female": {
+        "time": 95.01666666666667,
+        "score": 42,
+        "hits": 21,
+        "grabs": [
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Weddle",
+          "Weddle",
+          "Melon",
+          "Indy",
+          "Stalefish",
+          "Indy",
+          "Weddle"
+        ],
+        "side": 1,
+        "metres": 223.59850031991732,
+        "enter": 44.758488229916836,
+        "exit": 48
+      },
+      "male": {
+        "time": 95.09166666666667,
+        "score": 42,
+        "hits": 19,
+        "grabs": [
+          "Weddle",
+          "Indy",
+          "Melon",
+          "Stalefish",
+          "Weddle",
+          "Melon",
+          "Indy",
+          "Stalefish",
+          "Melon",
+          "Indy"
+        ],
+        "side": -1,
+        "metres": 240.05983307629913,
+        "enter": 46.43731145214297,
+        "exit": 46.43731145214297
+      },
+      "winner": "female"
+    },
+    {
+      "id": "crown",
+      "female": {
+        "time": 95.58333333333333,
+        "score": 42,
+        "hits": 19,
+        "grabs": [
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Weddle",
+          "Melon",
+          "Weddle",
+          "Stalefish",
+          "Indy",
+          "Melon",
+          "Stalefish"
+        ],
+        "side": -1,
+        "metres": 214.31855389323937,
+        "enter": 44.19467541646068,
+        "exit": 44.19467541646068
+      },
+      "male": {
+        "time": 94.98333333333333,
+        "score": 42,
+        "hits": 21,
+        "grabs": [
+          "Weddle",
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Melon",
+          "Stalefish",
+          "Weddle",
+          "Indy",
+          "Melon",
+          "Weddle"
+        ],
+        "side": 1,
+        "metres": 222.43445352795516,
+        "enter": 44.66562363521287,
+        "exit": 48
+      },
+      "winner": "male"
+    },
+    {
+      "id": "crown",
+      "female": {
+        "time": 95.48333333333333,
+        "score": 42,
+        "hits": 19,
+        "grabs": [
+          "Weddle",
+          "Stalefish",
+          "Indy",
+          "Melon",
+          "Weddle",
+          "Stalefish",
+          "Melon",
+          "Indy",
+          "Stalefish",
+          "Indy"
+        ],
+        "side": -1,
+        "metres": 214.92398357295792,
+        "enter": 44.24677616325313,
+        "exit": 44.24677616325313
+      },
+      "male": {
+        "time": 96.99166666666666,
+        "score": 41,
+        "hits": 21,
+        "grabs": [
+          "Indy",
+          "Melon",
+          "Stalefish",
+          "Weddle",
+          "Stalefish",
+          "Indy",
+          "Weddle",
+          "Melon",
+          "Weddle",
+          "Stalefish"
+        ],
+        "side": 1,
+        "metres": 225.19015272667957,
+        "enter": 44.91828394961137,
+        "exit": 48
+      },
+      "winner": "female"
+    },
+    {
+      "id": "crown",
+      "female": {
+        "time": 95.63333333333334,
+        "score": 42,
+        "hits": 19,
+        "grabs": [
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Weddle",
+          "Weddle",
+          "Stalefish",
+          "Indy",
+          "Melon",
+          "Melon",
+          "Weddle"
+        ],
+        "side": -1,
+        "metres": 214.23778529173273,
+        "enter": 44.17767735364482,
+        "exit": 44.17767735364482
+      },
+      "male": {
+        "time": 95.24166666666666,
+        "score": 42,
+        "hits": 21,
+        "grabs": [
+          "Weddle",
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Stalefish",
+          "Indy",
+          "Melon",
+          "Weddle",
+          "Indy",
+          "Stalefish"
+        ],
+        "side": 1,
+        "metres": 220.14307909630566,
+        "enter": 44.50860643303239,
+        "exit": 48
+      },
+      "winner": "male"
+    },
+    {
+      "id": "crown",
+      "female": {
+        "time": 95.45,
+        "score": 42,
+        "hits": 19,
+        "grabs": [
+          "Weddle",
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Weddle",
+          "Stalefish",
+          "Indy",
+          "Melon",
+          "Indy",
+          "Stalefish"
+        ],
+        "side": -1,
+        "metres": 217.34185091091445,
+        "enter": 44.303130979836844,
+        "exit": 44.303130979836844
+      },
+      "male": {
+        "time": 95.20833333333333,
+        "score": 42,
+        "hits": 21,
+        "grabs": [
+          "Stalefish",
+          "Indy",
+          "Weddle",
+          "Melon",
+          "Stalefish",
+          "Weddle",
+          "Indy",
+          "Melon",
+          "Indy",
+          "Weddle"
+        ],
+        "side": 1,
+        "metres": 221.69337620196507,
+        "enter": 44.64320986020589,
+        "exit": 48
+      },
+      "winner": "male"
+    },
+    {
+      "id": "crown",
+      "female": {
+        "time": 95.56666666666666,
+        "score": 42,
+        "hits": 19,
+        "grabs": [
+          "Stalefish",
+          "Weddle",
+          "Indy",
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Weddle",
+          "Melon",
+          "Melon",
+          "Stalefish"
+        ],
+        "side": -1,
+        "metres": 216.161726600237,
+        "enter": 44.281122962834516,
+        "exit": 44.281122962834516
+      },
+      "male": {
+        "time": 95.04166666666667,
+        "score": 42,
+        "hits": 21,
+        "grabs": [
+          "Stalefish",
+          "Indy",
+          "Weddle",
+          "Melon",
+          "Stalefish",
+          "Melon",
+          "Weddle",
+          "Indy",
+          "Stalefish",
+          "Melon"
+        ],
+        "side": 1,
+        "metres": 221.32360896198475,
+        "enter": 44.63262927058322,
+        "exit": 48
+      },
+      "winner": "male"
+    },
+    {
+      "id": "crown",
+      "female": {
+        "time": 95.25,
+        "score": 42,
+        "hits": 19,
+        "grabs": [
+          "Indy",
+          "Weddle",
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Melon",
+          "Stalefish",
+          "Weddle",
+          "Melon",
+          "Stalefish"
+        ],
+        "side": -1,
+        "metres": 239.83036635313147,
+        "enter": 46.39229120774012,
+        "exit": 46.39229120774012
+      },
+      "male": {
+        "time": 95.40833333333333,
+        "score": 42,
+        "hits": 21,
+        "grabs": [
+          "Indy",
+          "Weddle",
+          "Stalefish",
+          "Melon",
+          "Stalefish",
+          "Weddle",
+          "Indy",
+          "Melon",
+          "Indy",
+          "Stalefish"
+        ],
+        "side": 1,
+        "metres": 223.2214847544235,
+        "enter": 44.74108038257378,
+        "exit": 48
+      },
+      "winner": "female"
+    },
+    {
+      "id": "crown",
+      "female": {
+        "time": 95.6,
+        "score": 42,
+        "hits": 19,
+        "grabs": [
+          "Melon",
+          "Weddle",
+          "Indy",
+          "Stalefish",
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Weddle",
+          "Melon",
+          "Weddle"
+        ],
+        "side": -1,
+        "metres": 217.45854602950885,
+        "enter": 43.52311944817317,
+        "exit": 43.52311944817317
+      },
+      "male": {
+        "time": 95.11666666666666,
+        "score": 42,
+        "hits": 21,
+        "grabs": [
+          "Melon",
+          "Indy",
+          "Weddle",
+          "Stalefish",
+          "Melon",
+          "Stalefish",
+          "Weddle",
+          "Indy",
+          "Indy",
+          "Melon"
+        ],
+        "side": 1,
+        "metres": 222.09103176149733,
+        "enter": 44.68736723352264,
+        "exit": 48
+      },
+      "winner": "male"
+    },
+    {
+      "id": "crown",
+      "female": {
+        "time": 95.65,
+        "score": 42,
+        "hits": 19,
+        "grabs": [
+          "Weddle",
+          "Indy",
+          "Melon",
+          "Stalefish",
+          "Stalefish",
+          "Melon",
+          "Weddle",
+          "Indy",
+          "Weddle",
+          "Melon"
+        ],
+        "side": -1,
+        "metres": 216.46960050871257,
+        "enter": 44.270649914486405,
+        "exit": 44.270649914486405
+      },
+      "male": {
+        "time": 95.25833333333334,
+        "score": 42,
+        "hits": 21,
+        "grabs": [
+          "Weddle",
+          "Indy",
+          "Melon",
+          "Stalefish",
+          "Melon",
+          "Weddle",
+          "Stalefish",
+          "Indy",
+          "Indy",
+          "Weddle"
+        ],
+        "side": 1,
+        "metres": 222.08805082649155,
+        "enter": 44.68373358643783,
+        "exit": 48
+      },
+      "winner": "male"
+    },
+    {
+      "id": "crown",
+      "female": {
+        "time": 94.90833333333333,
+        "score": 42,
+        "hits": 21,
+        "grabs": [
+          "Melon",
+          "Stalefish",
+          "Weddle",
+          "Indy",
+          "Stalefish",
+          "Melon",
+          "Weddle",
+          "Indy",
+          "Stalefish",
+          "Indy"
+        ],
+        "side": 1,
+        "metres": 224.020556086356,
+        "enter": 44.827549760472806,
+        "exit": 48
+      },
+      "male": {
+        "time": 95.675,
+        "score": 42,
+        "hits": 19,
+        "grabs": [
+          "Melon",
+          "Indy",
+          "Weddle",
+          "Stalefish",
+          "Stalefish",
+          "Indy",
+          "Melon",
+          "Weddle",
+          "Weddle",
+          "Stalefish"
+        ],
+        "side": -1,
+        "metres": 217.1211736425712,
+        "enter": 43.52614044696194,
+        "exit": 43.52614044696194
+      },
+      "winner": "female"
+    },
+    {
+      "id": "crown",
+      "female": {
+        "time": 95.06666666666666,
+        "score": 42,
+        "hits": 21,
+        "grabs": [
+          "Melon",
+          "Weddle",
+          "Indy",
+          "Stalefish",
+          "Indy",
+          "Weddle",
+          "Stalefish",
+          "Melon",
+          "Weddle",
+          "Indy"
+        ],
+        "side": 1,
+        "metres": 227.5118990166966,
+        "enter": 43.92911553016056,
+        "exit": 48
+      },
+      "male": {
+        "time": 95.225,
+        "score": 42,
+        "hits": 19,
+        "grabs": [
+          "Melon",
+          "Stalefish",
+          "Weddle",
+          "Indy",
+          "Indy",
+          "Weddle",
+          "Melon",
+          "Stalefish",
+          "Stalefish",
+          "Indy"
+        ],
+        "side": -1,
+        "metres": 239.95074615633143,
+        "enter": 46.41596579352825,
+        "exit": 46.41596579352825
+      },
+      "winner": "female"
+    },
+    {
+      "id": "crown",
+      "female": {
+        "time": 95.25,
+        "score": 42,
+        "hits": 19,
+        "grabs": [
+          "Weddle",
+          "Melon",
+          "Indy",
+          "Stalefish",
+          "Weddle",
+          "Indy",
+          "Melon",
+          "Stalefish",
+          "Stalefish",
+          "Indy"
+        ],
+        "side": -1,
+        "metres": 240.11892357755255,
+        "enter": 46.37503762089096,
+        "exit": 46.37503762089096
+      },
+      "male": {
+        "time": 95.15,
+        "score": 42,
+        "hits": 21,
+        "grabs": [
+          "Weddle",
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Weddle",
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Melon",
+          "Stalefish"
+        ],
+        "side": 1,
+        "metres": 227.87620304486154,
+        "enter": 43.93750802650424,
+        "exit": 48
+      },
+      "winner": "male"
+    },
+    {
+      "id": "crown",
+      "female": {
+        "time": 95.39166666666667,
+        "score": 42,
+        "hits": 19,
+        "grabs": [
+          "Indy",
+          "Stalefish",
+          "Weddle",
+          "Melon",
+          "Indy",
+          "Melon",
+          "Weddle",
+          "Stalefish",
+          "Melon",
+          "Stalefish"
+        ],
+        "side": -1,
+        "metres": 213.99875956694768,
+        "enter": 44.202577757391246,
+        "exit": 44.202577757391246
+      },
+      "male": {
+        "time": 97.025,
+        "score": 41,
+        "hits": 21,
+        "grabs": [
+          "Stalefish",
+          "Melon",
+          "Weddle",
+          "Indy",
+          "Indy",
+          "Weddle",
+          "Melon",
+          "Stalefish",
+          "Melon",
+          "Indy"
+        ],
+        "side": 1,
+        "metres": 224.0504894300027,
+        "enter": 44.86190756887748,
+        "exit": 48
+      },
+      "winner": "female"
+    },
+    {
+      "id": "crown",
+      "female": {
+        "time": 97.11666666666666,
+        "score": 41,
+        "hits": 21,
+        "grabs": [
+          "Weddle",
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Indy",
+          "Weddle",
+          "Stalefish",
+          "Melon",
+          "Weddle",
+          "Stalefish"
+        ],
+        "side": 1,
+        "metres": 225.2054094293676,
+        "enter": 44.93544723092611,
+        "exit": 48
+      },
+      "male": {
+        "time": 95.68333333333334,
+        "score": 42,
+        "hits": 19,
+        "grabs": [
+          "Stalefish",
+          "Weddle",
+          "Melon",
+          "Indy",
+          "Melon",
+          "Stalefish",
+          "Weddle",
+          "Indy",
+          "Stalefish",
+          "Weddle"
+        ],
+        "side": -1,
+        "metres": 215.30322112530212,
+        "enter": 44.251280917515565,
+        "exit": 44.251280917515565
+      },
+      "winner": "male"
+    },
+    {
+      "id": "crown",
+      "female": {
+        "time": 95.425,
+        "score": 42,
+        "hits": 19,
+        "grabs": [
+          "Stalefish",
+          "Melon",
+          "Weddle",
+          "Indy",
+          "Stalefish",
+          "Weddle",
+          "Melon",
+          "Indy",
+          "Stalefish",
+          "Indy"
+        ],
+        "side": -1,
+        "metres": 240.0937349230171,
+        "enter": 46.370223515410245,
+        "exit": 46.370223515410245
+      },
+      "male": {
+        "time": 95.03333333333333,
+        "score": 42,
+        "hits": 21,
+        "grabs": [
+          "Melon",
+          "Weddle",
+          "Indy",
+          "Stalefish",
+          "Weddle",
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Weddle",
+          "Stalefish"
+        ],
+        "side": 1,
+        "metres": 221.70388968559837,
+        "enter": 44.6560649582649,
+        "exit": 48
+      },
+      "winner": "male"
+    },
+    {
+      "id": "crown",
+      "female": {
+        "time": 95.24166666666666,
+        "score": 42,
+        "hits": 21,
+        "grabs": [
+          "Indy",
+          "Stalefish",
+          "Weddle",
+          "Melon",
+          "Stalefish",
+          "Weddle",
+          "Indy",
+          "Melon",
+          "Indy",
+          "Weddle"
+        ],
+        "side": 1,
+        "metres": 221.67503970299504,
+        "enter": 44.62081948312692,
+        "exit": 48
+      },
+      "male": {
+        "time": 95.39166666666667,
+        "score": 42,
+        "hits": 19,
+        "grabs": [
+          "Stalefish",
+          "Indy",
+          "Weddle",
+          "Melon",
+          "Melon",
+          "Stalefish",
+          "Weddle",
+          "Indy",
+          "Melon",
+          "Weddle"
+        ],
+        "side": -1,
+        "metres": 217.2373854634618,
+        "enter": 43.549872686635354,
+        "exit": 43.549872686635354
+      },
+      "winner": "female"
+    },
+    {
+      "id": "crown",
+      "female": {
+        "time": 95.33333333333333,
+        "score": 42,
+        "hits": 19,
+        "grabs": [
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Weddle",
+          "Indy",
+          "Weddle",
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Weddle"
+        ],
+        "side": -1,
+        "metres": 213.36684677205312,
+        "enter": 44.14465004895921,
+        "exit": 44.14465004895921
+      },
+      "male": {
+        "time": 97.05,
+        "score": 41,
+        "hits": 21,
+        "grabs": [
+          "Melon",
+          "Indy",
+          "Stalefish",
+          "Weddle",
+          "Melon",
+          "Indy",
+          "Stalefish",
+          "Weddle",
+          "Weddle",
+          "Indy"
+        ],
+        "side": 1,
+        "metres": 224.4198287228021,
+        "enter": 44.86895247640434,
+        "exit": 48
+      },
+      "winner": "female"
+    },
+    {
+      "id": "crown",
+      "female": {
+        "time": 95.19166666666666,
+        "score": 42,
+        "hits": 21,
+        "grabs": [
+          "Weddle",
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Weddle",
+          "Indy",
+          "Melon",
+          "Stalefish",
+          "Weddle",
+          "Stalefish"
+        ],
+        "side": 1,
+        "metres": 221.67937000989855,
+        "enter": 44.62608315628007,
+        "exit": 48
+      },
+      "male": {
+        "time": 95.44166666666666,
+        "score": 42,
+        "hits": 19,
+        "grabs": [
+          "Weddle",
+          "Indy",
+          "Stalefish",
+          "Melon",
+          "Melon",
+          "Stalefish",
+          "Indy",
+          "Weddle",
+          "Indy",
+          "Melon"
+        ],
+        "side": -1,
+        "metres": 216.97721676001083,
+        "enter": 44.30181541292691,
+        "exit": 44.30181541292691
+      },
+      "winner": "female"
+    },
+    {
+      "id": "crown",
+      "female": {
+        "time": 95.375,
+        "score": 42,
+        "hits": 19,
+        "grabs": [
+          "Weddle",
+          "Stalefish",
+          "Indy",
+          "Melon",
+          "Melon",
+          "Weddle",
+          "Stalefish",
+          "Indy",
+          "Indy",
+          "Stalefish"
+        ],
+        "side": -1,
+        "metres": 215.75183844060666,
+        "enter": 44.27025317021987,
+        "exit": 44.27025317021987
+      },
+      "male": {
+        "time": 95.05833333333334,
+        "score": 42,
+        "hits": 21,
+        "grabs": [
+          "Weddle",
+          "Indy",
+          "Stalefish",
+          "Melon",
+          "Melon",
+          "Indy",
+          "Stalefish",
+          "Weddle",
+          "Weddle",
+          "Stalefish"
+        ],
+        "side": 1,
+        "metres": 222.11223176275075,
+        "enter": 44.71301083695375,
+        "exit": 48
+      },
+      "winner": "male"
+    }
+  ],
+  "checks": 37854
+}

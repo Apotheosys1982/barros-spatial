@@ -1,5 +1,9 @@
 # Changes
 
+## ALPINE 1.5.6 · 2026-12-21 Pacific
+
+[Camera HUD and recovery](04_Engines/CapabilityForge/Camera-HUD-156/README.md) adds a top-center pop cue and twelve camera choices. [Glacier Rails](04_Engines/CapabilityForge/Glacier-Rails-155/README.md) added race planning, heel grabs and menu preparation. The archive inventory for 1.5.4 remains historical. Consult the versioned BLACKBOX records for measured results and remaining physical-device checks.
+
 ## BS-REPOSITORY-001 · 2026-12-20
 
 Established a private canonical repository from local spatial history. Added selective recovery, asset indexing, operating instructions and a bounded archive process. Original ALPINE production and published games remain separate. Consult 13_Archive for actual verification and retention status.
