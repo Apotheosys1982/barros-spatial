@@ -16,7 +16,7 @@ const d=$('draw'),ink=renderer(),sheet=exportsFor(ink),ctx=d.getContext('2d'),tm
 const narrow=matchMedia('(max-width:680px),(max-height:510px)')
 function responsive(){const label=document.querySelector('.profile');if(narrow.matches)$('profileSlot').append(label);else $('inspect').before(label)}
 responsive();narrow.onchange=responsive
-let p,list,mode=1,state,view,playing=false,sequence=false,percent=0,interval=.95,loop=true,comparison='',pan=false,edits={},lastMap={},autoFrame=true,dirty=true
+let p,list,mode=2,state,view,playing=false,sequence=false,percent=0,interval=.95,loop=true,comparison='',pan=false,edits={},lastMap={},autoFrame=true,dirty=true
 let hands={},studySide='',transition=null
 const opts=()=>({edits,hands,profile:$('profile').value||null,correct:$('correct').checked})
 const dur=()=>interval*(list.length-1)
@@ -177,7 +177,7 @@ $('sites').onchange=()=>dirty=true
 $('canonical').onclick=()=>{
  region('');studySide='';$('hand').value='';$('joint').value='Cervical'
  $('sites').checked=false;$('correct').checked=true;$('camera').value='Front'
- select(poses[0]);compare('off');pass(1);fit(true);$('close').click()
+ select(poses[0]);compare('off');fit(true);$('close').click()
 }
 $('passes').onclick=e=>{if(e.target.dataset.mode)pass(+e.target.dataset.mode)}
 $('profile').onchange=()=>{frame();if(autoFrame)fit()}
@@ -279,7 +279,7 @@ function save(kind){
  if(json)setTimeout(()=>URL.revokeObjectURL(url),30000)
 }
 $('export').onclick=()=>{stop();menu('Export reference',{single:'Current angle · PNG',views:'Six views · PNG',passes:'Three passes · PNG',family:'Posture family · PNG',sequence:'Sequence · PNG',pose:'Posture definition · JSON',points:'Landmarks · JSON'},save)}
-select(poses[0]);$('loading').remove()
+select(poses[0]);pass(mode);$('loading').remove()
 let stamp=performance.now(),startTime=stamp,ticks=0
 function loopFrame(now){
  if(transition){

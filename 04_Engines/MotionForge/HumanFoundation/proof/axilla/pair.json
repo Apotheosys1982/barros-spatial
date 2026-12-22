@@ -1,0 +1,12 @@
+{
+  "matchedFrames": 240,
+  "passes": [
+    "Skeletal",
+    "Structural"
+  ],
+  "views": [
+    "Front",
+    "Rear"
+  ],
+  "metric": "All projected landmarks identical within each frame pair."
+}

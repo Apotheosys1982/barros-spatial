@@ -1,8 +1,12 @@
-# MotionForge Human Foundation Lab · 1.2.0
+# What’s new in MotionForge Human Foundation Lab 1.2.1
+
+The lab opens in **Skeletal**. Watch the arm lift in [two synchronized views](proof/axilla/Shoulders.mp4), follow [55 seconds of skeletal movement](proof/axilla/Skeletal.mp4) or zoom into [all 49 poses](proof/axilla/Atlas.png). Neutral reset keeps your selected view.
+
+The underarm fold now stays closer to the shoulder during a side raise. [Compare the surfaces](proof/axilla/Comparison.png) and [read the inspection findings](docs/Shoulder-review.md). Full overhead reach still shows a crease.
 
 **Inspect the body as one connected rig.** Follow the shoulders and spine during a reach, inspect toe roll during takeoff and compare a snowboard grab side by side with C03. The same 49 anchors and 16 side-specific hand selections remain available. Eight movement studies now include floor, wall, seat and board contact.
 
-[Open the offline lab](HumanFoundationLab.html) · [Watch the demonstration](proof/integrity/Movement.mp4) · [Review all 49 poses](proof/integrity/Postures.png) · [See the changes](proof/integrity/C03.png)
+[Open the offline lab](HumanFoundationLab.html) · [Previous movement film · 1.2.0](proof/integrity/Movement.mp4) · [Review all 49 poses](proof/integrity/Postures.png) · [See the changes](proof/integrity/C03.png)
 
 ![Orthographic turnaround rendered by the lab](proof/integrity/Turnaround.png)
 
@@ -16,6 +20,6 @@ Download the HTML and open it in a WebGL2 browser. The desktop launcher opens th
 4. Enable **Show contacts** in Structural or Skeletal. The cross marks the estimated mass center. Circles show nearby supports. Read the margin and side estimates in joint controls. The percentages describe a proximity heuristic. **Neutral reset** restores the full body.
 5. Export individual angles, passes, a family, a sequence or a JSON snapshot. Compare visual evidence with the measurements before deciding.
 
-[After-action report](docs/Integrity-AAR.md) · [Anatomical registry](docs/Integrity.md) · [Joint frames and constraints](proof/integrity/anatomy.json) · [Evidence](proof/BLACKBOX.json) · [Ledger](proof/ledger.jsonl) · [Recovery](docs/Integrity-recovery.md)
+[Previous report · 1.2.0](docs/Integrity-AAR.md) · [Anatomical registry](docs/Integrity.md) · [Joint frames and constraints](proof/integrity/anatomy.json) · [Evidence](proof/BLACKBOX.json) · [Ledger](proof/ledger.jsonl) · [Recovery](docs/Integrity-recovery.md)
 
 The private candidate awaits physical iPhone and human anatomical review. Earlier C03 documentation and evidence remain historical records.

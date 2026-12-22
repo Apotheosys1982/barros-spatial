@@ -60,7 +60,7 @@
         ]
       ]
     },
-    "comparisonPixelDelta": 7884
+    "comparisonPixelDelta": 5475
   },
   "chromeTouchEmulation": {
     "version": "159.0.8154.113",
@@ -123,6 +123,6 @@
         ]
       ]
     },
-    "comparisonPixelDelta": 2018
+    "comparisonPixelDelta": 1836
   }
 }

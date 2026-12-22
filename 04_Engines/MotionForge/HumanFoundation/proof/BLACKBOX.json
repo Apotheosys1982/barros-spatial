@@ -1,8 +1,8 @@
 {
   "order": "MF-HUMAN-INTEGRITY-001",
-  "version": "1.2.0",
-  "timestamp": "2026-12-22T19:10:55.676675+00:00",
-  "supersedes": "0718648ec38fecae9db93182a3054b411f97187e",
+  "version": "1.2.1",
+  "timestamp": "2026-12-22T19:35:02.626172+00:00",
+  "supersedes": "e3258643b8f1d21f75c52e872a17c343590c16c8",
   "classification": [
     "Implemented",
     "AutomaticallyVerifiedWithinScope",
@@ -14,8 +14,8 @@
   "productionPromotion": false,
   "physicalPhoneAcceptance": null,
   "geometry": [
-    165482,
-    331008,
+    166734,
+    333512,
     1
   ],
   "hierarchy": "63 inherited, 113 total including helper frames and tips",
@@ -38,7 +38,10 @@
   ],
   "samples": 5711,
   "movingMeshSamples": 283,
-  "criteria": "tools/integrity-gate.py",
+  "criteria": [
+    "tools/integrity-gate.py",
+    "tools/axilla-gate.py"
+  ],
   "diagnostics": {
     "browser": "159.0.8154.113",
     "Turnaround": {
@@ -63,8 +66,8 @@
     },
     "errors": []
   },
-  "sampling": "One 12.25 s moving request. See proof/integrity/performance.json.",
-  "findings": "docs/Integrity-AAR.md",
+  "sampling": "No benchmark in 1.2.1",
+  "findings": "docs/Shoulder-review.md",
   "deferred": [
     "Production geometry and identity",
     "Operator anatomical acceptance",
@@ -74,19 +77,86 @@
     "Public release"
   ],
   "limits": [
-    "25.89 FPS",
+    "No new performance sample. Previous target missed.",
     "Capsule screening and sampled vertices",
     "Heuristic board loads and negative margins",
-    "Inspect shoulder and crossed leg deformation"
+    "Inspect shoulder and crossed leg deformation",
+    "Sharp crease in extreme forward overhead reach. Physical iPhone untested."
   ],
-  "historical": "proof/C03-receipt.json and proof/C03-scope.json refer to the predecessor tree. Current evidence lives in proof/integrity.",
+  "historical": "C03 receipts and 1.2.0 performance, recovery and original Movement film remain historical. Rechecked contact, diagnostic sheets, whole-body and UI. Unchanged rig evidence inherited.",
+  "surface": {
+    "base": "e3258643b8f1d21f75c52e872a17c343590c16c8",
+    "at": "2026-12-22T19:29:35.262Z",
+    "units": "mm. Structural screen depth from lowest opaque silhouette pixel at x = \u00b1210 mm on the 90 degree side raise. World y up. Centerline arm height minus local silhouette floor.",
+    "runs": [
+      {
+        "measurements": [
+          {
+            "side": "Left",
+            "y": 309,
+            "pixelsPerMetre": 784.6153846153846,
+            "depth": 167.82870967106936
+          },
+          {
+            "side": "Right",
+            "y": 310,
+            "pixelsPerMetre": 784.6153846153846,
+            "depth": 169.1032194749909
+          }
+        ],
+        "triangles": 331008,
+        "islands": 1
+      },
+      {
+        "measurements": [
+          {
+            "side": "Left",
+            "y": 219,
+            "pixelsPerMetre": 784.6153846153846,
+            "depth": 53.122827318128174
+          },
+          {
+            "side": "Right",
+            "y": 220,
+            "pixelsPerMetre": 784.6153846153846,
+            "depth": 54.39733712204974
+          }
+        ],
+        "triangles": 333512,
+        "islands": 1
+      }
+    ],
+    "matchedProjectionPairs": 4
+  },
+  "lift": {
+    "matchedFrames": 240,
+    "passes": [
+      "Skeletal",
+      "Structural"
+    ],
+    "views": [
+      "Front",
+      "Rear"
+    ],
+    "metric": "All projected landmarks identical within each frame pair."
+  },
+  "skeletalFilm": {
+    "width": 900,
+    "height": 1080,
+    "r_frame_rate": "24/1",
+    "duration": "55.500000",
+    "nb_frames": "1332",
+    "side_data_list": [
+      {}
+    ]
+  },
   "pinned": {
     "HandProfiles.json": "9e97320918e2583a4b7f3c12698b6be97fe2f42aed1518cd43aca7827f35dd28",
-    "HumanFoundationLab.html": "8a64d15273668cdc31921abf5258652cea97cf8da10b3b6dd0adc90647171fa1",
+    "HumanFoundationLab.html": "15c674f9574262e511376cef6975c2bd5b12b223c5f9f61746fa102d2b1f369c",
     "MotionForge.mjs": "a358b9b6a2020e1a256daf94aee98434015d6780068b01bdf78eaa3198bf37ab",
     "Open Human Foundation.command": "f9255ee712c44199cf74d6332648ff739ff1aae08679cbfc72af78b0d6a75de6",
     "Postures.json": "64ac7f468f348982ca44fba77e806d9a5c358eccdefdc7fa759580c0cf529d72",
-    "README.md": "062b7f2ebecfdff5ba6f582390159f38da4ada715f27cac5fd4402473fc72b7f",
+    "README.md": "8163d656492344b07af4d434cd58e468ec59976bd32dc5206e9caed6ecda46d3",
     "baseline/anatomy.js": "b2c2f0deffc581d35e42a63a0f434cf9a289fb0bc4ed114aca3617e3f130874e",
     "baseline/contact.js": "43ef8c267f7e58a225af7064eb69b864134f5ab4c382411cce54fe440b0d4e92",
     "baseline/digits.js": "77ada7ced01f498421aa621f42cf21d38c255e597264a612bac019525e236f85",
@@ -98,6 +168,7 @@
     "docs/Integrity-AAR.md": "5f02b39e23797642b86236420768eb68b26bb024e90260c7ec9901daa7f3f0d8",
     "docs/Integrity-recovery.md": "77263d8bfa98ba3a8f1e48acdf087449306c8780dedb26e1cfc35898541e876d",
     "docs/Integrity.md": "96506abf613fdc42c21a66882203a9251cd292b4f909c9e360e3392613737ca7",
+    "docs/Shoulder-review.md": "996a27daac4a9a52e89e74ebd846f03dd560ca1667300a381611464ecf78a936",
     "docs/after-action.md": "2fd234acc84ac170949224493ce56bcda84fd10780648695d0a198bbc86230b5",
     "docs/architecture.md": "3756061c8fc14b2dea222aed6dc4a0852dc98bfc374fd86b920b30cb0ba84066",
     "docs/intermediate.md": "041e1858abdb16754436689f78c9706e6e8bcae7a8e02519e8a5086a911427ec",
@@ -197,6 +268,20 @@
     "proof/Wheel.png": "47edddef0290ce26f24855f7cfdfcd2e83527234c59120d006ded9847dfd43f2",
     "proof/Yoga.mp4": "6d2a00cf79e86cec250218c38efcf4843f480b7cef9b68a955f2c0483a74eb0a",
     "proof/Yoga.png": "43a7fc038361cdc460956d8ca41c0b219413bdf3268b513d8196e788e3e4df2a",
+    "proof/axilla/After.png": "5e91f9548ff94d69babd96ff1400cadb24cdd6dd6c12169ee20f11aa520d96c5",
+    "proof/axilla/Atlas.png": "a76f9994deb34e55d3dfe5c02853de7b81b23a0a29e591daeb088abf37252330",
+    "proof/axilla/Before.png": "641ed866bdf6acd49638adafc85b3bbd4c1b5fa1d1e4ed43ed35d942717f8780",
+    "proof/axilla/Comparison.png": "7bc0287edbb5d6ea6cb8cc97199204000ed806a7996da54b0558b26aebcef078",
+    "proof/axilla/Shoulders.mp4": "ead5c6dff2709ce54d45a71377af53c55e6a0a7eb4003b7a9be9d1b67757a28a",
+    "proof/axilla/Skeletal.mp4": "064b00a0c7b2eef21d0b07bf129a3b6b72eecfb3e6a58d68ea405256ac7976c1",
+    "proof/axilla/atlas.json": "5f704a75be05e3b576d4f5c9c3e480f9fde7dde74aeec7e6f66b00d03caf4628",
+    "proof/axilla/comparison.json": "5209265427d74de6ac3f24fe527586bae35f1b525f2ffa70cafc3d7bdecfe354",
+    "proof/axilla/framing.json": "8ccebaf0081c5404f5e42e7f267ac7f8f19962cc16a7d90d222581b4094979bb",
+    "proof/axilla/pair.json": "163b742408bf95c1159f85ffdfe0086f69ce78c02a1feffd30c1d3c89b3037e6",
+    "proof/axilla/prior-receipt.json": "be1b30685ca4c8e577291c156e232655bd101d6dc2fd65c8ad1f3cfba3a8389b",
+    "proof/axilla/sections.json": "56ad6919fe95c3a1d1702565858ea064a333147c1652e4acb4884e94d7497f08",
+    "proof/axilla/shoulder-video.json": "7e9146d5db33fc1f18fe6a02f2611bf9b7a53a0070dc5b072a5f56a69792d47c",
+    "proof/axilla/video.json": "7d65ff5ad8ffd03210500645cb4f3e2809a0be4e82f070bd6bca9f45425e8b6a",
     "proof/browser.json": "33446f1a0bb3cb3db0ecf8b6b163481a26a74d5e9850505948334040cc5200fd",
     "proof/comparison0.png": "ffa2a6a9a1ce36f59724277ab03e78f347da50d498781bf713534a6189e54cc0",
     "proof/comparison1.png": "8c301aca0a5ca804e42479223c8251e97651d4a658b8ad3d85ec8e5e22ec9df5",
@@ -208,18 +293,18 @@
     "proof/folds/rejected-weight-mask.png": "8c2ed065e9acaf7a62cd84c9755709324c559639427053c650e48faec740dff0",
     "proof/hand-ui.json": "60f51165145afe1a4799e8258c3f2edf764f4f95474ddfdbc185c9e41d1715f5",
     "proof/initial/clearance.log": "ca78f3561ff8e988e437e917f38aedaaf921bf82bc8f04299895cc0820f1b9c9",
-    "proof/integrity/C03.png": "6ce1d5ba51f898f4e1de339d6958c9ccab44d5552ae74feb47ae89f71870cb84",
-    "proof/integrity/Contacts.png": "e52c78d16de9934cbd262ee2d9fa5031844a7080dd913ce097ddc92491034ad6",
+    "proof/integrity/C03.png": "a984f06f90f7e127690803debf0b1369f0ccb4bda83f44587f3ab62368f33985",
+    "proof/integrity/Contacts.png": "8218be7399358eb3ef3d84d40627a98b4ddf7d08f9fdc6439c30a1737fd119d0",
     "proof/integrity/Movement.mp4": "c156d261a2f06667baa6f823c4af57617173104df0ca2a3d6fad585c9f12dcaa",
-    "proof/integrity/Postures.png": "9c036a5045ca471c5dffb05fd988f025776bfc34bdaba041c391aa52b94e4cd0",
-    "proof/integrity/Regions.png": "d7db198b2b8fc9c0e357b61c4cd8c30514c12394dcdb4d78ca1b3e6f5fb7e323",
-    "proof/integrity/Turnaround.png": "c116becdbb2265ab988b35f5088f19b3311eec25790f087ec4c2e95ce0a591fe",
+    "proof/integrity/Postures.png": "6548e5e8fcba16d6abe60eec98c57163f92e8228ecfcfddaad0a47bc4f08b27c",
+    "proof/integrity/Regions.png": "9dc3b86de0a5d5bab5c59f56fbe531ca29f01ff3ace8ff4031e460a070accd57",
+    "proof/integrity/Turnaround.png": "345ab082211500884cfe804712c9dbeaeb329bc0a0c128d377ea1c45e72380b7",
     "proof/integrity/anatomy.json": "b668ace7cfd212230d198f26da97f5d147ab89a183e768fc61eec578dbff2440",
-    "proof/integrity/browser.json": "611fa83a0660997ca0d636ac19c48f5ae64f768fcba71ab93303b3d98c32267d",
-    "proof/integrity/contact.json": "73879412fe8c377575c9d3c1a3fbb092aa75a6e75b3f465fcd8fd0a08fc039d0",
-    "proof/integrity/desktop-foot.png": "a1f12386ffa1ca6c18b276c7673194a0e5b0abd2cb3b141f3030920ace4b9dd9",
+    "proof/integrity/browser.json": "220fb0f870fdad19aba15cf08550564129f9d22da27fb4725bfdab3bc79c70dc",
+    "proof/integrity/contact.json": "342feb6f332b3867655114b0898f30089c8dc2b583d8437ba329ba9005d9aaa2",
+    "proof/integrity/desktop-foot.png": "08a66b73035503e6374d716fdca81748d7292f138930097f8ad818ac3e2c4efc",
     "proof/integrity/desktop-hand.png": "d7b335bddcebcb79d2b27c91716eea3ec6e541aa177a9be2cafcc9f97523d1f8",
-    "proof/integrity/desktop.png": "75f63058d487dc082d6c99a1b95281b7ce225be38d5bbfc895a3b32e4a5e1f9b",
+    "proof/integrity/desktop.png": "4f4b32578435d556530580fbb11fb2b4d8aa24ed9a67ea1a810026e2e2b4f38a",
     "proof/integrity/diagnostics.json": "2805fc90ef377832e9d51bfd1ef2b8e0df48f383cbd55aa2b9514337d3964091",
     "proof/integrity/digits.json": "c77303a80d248a9c63d851cb9d2651a2515f150bfa121746d1ae8f58b98e6893",
     "proof/integrity/frozen-check.txt": "842f577a851d848b6fd109937ae3f7d1e6a6973e7e1e96469e32b2a95859f7f4",
@@ -228,15 +313,16 @@
     "proof/integrity/pads.json": "b23b3b2d6da3dda9f77aeb2fbb810a201b15b9e4b8f88de173a07023c63331fe",
     "proof/integrity/performance.json": "63493d43c8cfc9c6eeb584bbde0a95e451c97b63758b2adcf40b4849ece5f02d",
     "proof/integrity/phone-hand.png": "5f4ab33929a46f6816413f913eabb0a0728f1e9beafd03cb54c623beae23cd8c",
-    "proof/integrity/phone.png": "bdb3a9c26ac5888be291fd3312365208f1ca6d608879d3afbcbefeae55a210a7",
+    "proof/integrity/phone.png": "51e8ae5d8eb9fa69a096a12f27f119f8e1ee58ee41dbcff2670fed64e1b36502",
     "proof/integrity/preflight.json": "aab13172372f5cea85040b0444c48f3c2b79ea912f085082cd6c4720ff7d491d",
-    "proof/integrity/study-ui.json": "19147c38b6fed8889696b418d03aa20f3f9acc3435754edaa06d8899134cba6a",
-    "proof/integrity/touch-foot.png": "0406c66180aada3feb947bded1bba1347e58a90ab1ff0ed6e964abd9a22e4fb7",
+    "proof/integrity/recovery.json": "32d632caf541f90c15b9bcb38f3a67cb023da85f8b79b61fa44461c08bce442c",
+    "proof/integrity/study-ui.json": "6a672cfc10420d1f1c15350d561fc4e2a9394a19606d3dea3f8ebbf2e20fe51a",
+    "proof/integrity/touch-foot.png": "79c514319afc677dca29fca49a5c02ad1b7ff2633033b56f898c467570b4f5b3",
     "proof/integrity/unloaded.json": "d65e75fa2f0c01f4f0286dfa0d91bc2b42bff6e50fc8b3c2bb9eb5cf7efec104",
     "proof/integrity/video.json": "f34c3fccedaad1f1d38fd3953fedfb9c6fc7c210df24ef360089ab4177608201",
-    "proof/integrity/whole-body.json": "05b3d858b2591fd053e0b160073383138a72ae31cfbae583688f65669b4bc5ea",
+    "proof/integrity/whole-body.json": "4d681609ce61a4761dc89601abfaf65db0550c74cd0652f81214680b0784ba4e",
     "proof/kinematics.json": "c7a966f624da5e13fe8e47ef4862210958cb3f3d928b35bf30048ee9f356c46d",
-    "proof/ledger.jsonl": "36a207d41e2eb258b54ea6aa9b1ec791eb36c9c6f50b0a5a3fff62575fca1984",
+    "proof/ledger.jsonl": "7f04350b3eb7a742d844c3aa044af8dd762f621682f6ff4dd8a4ffe4b2b90586",
     "proof/operator-reference.sha256": "68d408dad77f7092449feada6999782e896a31c635d4fc0ae360ab0d090a6578",
     "proof/pads.json": "b23b3b2d6da3dda9f77aeb2fbb810a201b15b9e4b8f88de173a07023c63331fe",
     "proof/performance.json": "52934af59671915827173c5f6d39a35010946f476426218c0b1a3f1f785edbd0",
@@ -290,13 +376,13 @@
     "proof/pre-C02/wrist.json": "9b34c405029fe1c1dd9fa2c62696b48e3523f919755a2a4271933cded77b9b60",
     "proof/preserved.json": "4bacb56e2477b99b667cf25da2dc322d653bc49f2e47f1d2861b473538d6a0b9",
     "proof/previous-scope": "1c9919460ecf622a6daed7a61aca341a4509a24eefca688f929a4a21b9ed3171",
-    "src/anatomy.js": "9f35b3d3b45adffc5885b7b46cb7b625356d632d3ced22f421b818fee8216e0f",
-    "src/app.js": "f1e119db494e295edec814470f3eae01a840fe12d523e36eac0245a78e2bcf60",
+    "src/anatomy.js": "a67d1c7cdd1fb9cf12d19b4917df5eccea1db23e8d2a95bcc101fdade7388d2b",
+    "src/app.js": "bdf16f57977b0e9dea2e3f4a465ba9e4e75789ccb38202574960b57f8774f1a0",
     "src/contact.js": "a45a658ca02c2490f543df5e8d0306bf05deebd0f68684c4f4694534fa973a63",
     "src/digits.js": "0e8a8a0c50e1d9f41701fdbb130204b119394f3df2acc500d0813df53e4339d1",
     "src/export.js": "ddb6737cd99111076e9b6e2e77882c45f2d168862b3a8322336bd692ba754b27",
     "src/feet.js": "d07ed38e0540faf57f7a4bd423ba902180e83096e57abb220e06b028e2ca8f06",
-    "src/ink.js": "cbaeb3cd6df871b937956a4165057aa6949c2094b39fe32fe1e6fc741c816948",
+    "src/ink.js": "ede1765421c225b0e01167356d80a012080b6d1d12e309bde02358e00874c5bc",
     "src/motion.js": "2c96825ae9823393a3cc02c068dcada94e52cfe19951396763ec979d4913f7b4",
     "src/page.html": "02b541fc79aab9e08fd91a7c7d8fcf5b53e6b6b471ba8ed6f39ce379fb0e39f0",
     "src/poses.js": "7aa9f89b40fd96b79a8301c87c2f1a44e2ce51b31f14c0df9ed227bc3743da4f",
@@ -304,6 +390,8 @@
     "src/style.css": "95d31bf977cd1c6d9a6f6f9d5bab69a87165645f61966b2890db33cc2cb4eb4a",
     "src/whole.js": "5882f8279b52e96cd76343484b1cf99e076b8fe0c0448421466b012e9f9ec914",
     "tools/angle.mjs": "abc3020e50216d09fb036bb1d1cdaa574d274264dfad8c833bd87f65c0b77914",
+    "tools/axilla-check.mjs": "454b4336582cce92ed8398e9f21c09bfb094998ecf6b34b3b531af031195a0d7",
+    "tools/axilla-gate.py": "de3c50dcbed8b0cbf12437d5b8aeb87c27849b5028e8105380221a5aa0324f0b",
     "tools/body.mjs": "9a2172268fbcdb6978a6f0685d54fc92a839023459b6834bddecc1f459c8ef41",
     "tools/check.mjs": "3a9d0f67e6f63673a35920c91bdc5c542248b47509a15377fd687544ac3bf58c",
     "tools/compile.mjs": "e6a7f8ca0a471d5dcadb37b3977ad29870de2603df5e8db84bd36ba04f236c3b",
@@ -311,7 +399,8 @@
     "tools/contact.mjs": "970a53b77dede86212e93c5a7237fac49928b8cabf37580de74d427a4ad94865",
     "tools/cylinderfit.mjs": "3762d89ce104f2a92c8b8c7821cc7449233517897aaba675e14984ba8fab7c09",
     "tools/demo.mjs": "0f8e88d05991b196e82db595239c94dd11699d090e3d8bbc413520ba7db887a1",
-    "tools/final-check.sh": "6fd6b0def01557a78ec1f1267aa5c455bd1b385e48ff07e6bb76a7f8f02c8cbc",
+    "tools/film-border.py": "8316827d92d015179b253b38b1a8f8064a238927f1a9432eb6a5d6363e1161a6",
+    "tools/final-check.sh": "ef2b2ebf9addd462a52bbc308b64ed951c0ba52788f1b1c33cf66a50c4460783",
     "tools/fingers.mjs": "4b42e50fb5c8df011bea500de20e9a6530dbe8b1e8a0cf52964e89c24ec43e36",
     "tools/fit-hand.mjs": "5a768b4857f4cd5525e37520bf15dfbc93ec61d14b09e14eaaf03a98e44558e9",
     "tools/free-axes.mjs": "04f326d12af1ea4a2cfd79b5a140ec8367d4008e6a87013d0f7729c7349b7e5a",
@@ -338,6 +427,10 @@
     "tools/profile.mjs": "8cf72381a60eb0efd531edf8cb725c42132fc8ca456da120e3c05abd10b2946e",
     "tools/qualify-hands.mjs": "aafbd704b3786ed88f9062b5796c35d808556bff248aa3b1c949cb691a51465b",
     "tools/schema.py": "5240ef1c5ce6660f0f9438f5411ed7842b5eae809aa52fcaff191e27cfc9794d",
+    "tools/shoulder-pair.mjs": "5ac1804e27cf185d6882e709f8b49437fcb393880fd1f08d42de6fbb438fe03b",
+    "tools/shoulder-view.mjs": "c1bb3e890f0eb746995a8617a4d6ab01c265c2caa4711c6a1599cdb781352b9d",
+    "tools/skeletal-film.mjs": "01f81cdd046cb24f28db6a2fa4d5963f0ca9a03056470d5817f60e30b4bc1635",
+    "tools/skeletal-sheet.mjs": "3940ed61660f41e0c60413fe655d7452a499a4da7537c9a2fd19db3ded39f317",
     "tools/study-audit.mjs": "5a7b98f82ce6d8ae97f4e9837de13cff14d65fd838d19d97be81d963194a5c40",
     "tools/study-hands.mjs": "ebe6d15f6f291a26e83ebd31fadef28bffd7e1c00b23e7b175cf0917c41e0c9d",
     "tools/study-ui.mjs": "80a424aa7351638cd5f2028b2196a49d8a69361ac357c9c2c6734f913a506530",

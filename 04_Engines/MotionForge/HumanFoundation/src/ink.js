@@ -26,7 +26,7 @@ export function renderer(){
  float s=dot(N,normalize(vec3(-.48,.8,.58)));
  float g=.67+.225*s+.065*max(N.z,0.)-.15*pow(1.-abs(N.z),3.);
  if(diagnostic==0)g=.094;
- if(diagnostic==2)g=.967;
+ if(diagnostic==2)g=.949+.035*s;
  col=vec4(vec3(g),1.);
  geom=vec4(N*.5+.5,log2(1.-(viewMatrix*vec4(p,1.)).z)/8.);
  label=vec4(0.,0.,0.,1.);
@@ -98,10 +98,10 @@ export function renderer(){
     for(const k of [1,-1]){
      ctx.lineTo(.72*u+.28*x-k*b*Math.sin(a),.72*v+.28*y+k*b*Math.cos(a));ctx.lineTo(...(k>0?[x,y]:[u,v]))
     }
-    ctx.fillStyle='#37393b';ctx.fill()
+    ctx.fillStyle='#24262a';ctx.fill()
    }
    for(const [key,[x,y]] of Object.entries(points)){
-    ctx.beginPath();ctx.arc(x,y,(key===selected?6:digitKey(key)&&!view.hand?1:3.15)*Math.min(size,1.55),0,Math.PI*2)
+    ctx.beginPath();ctx.arc(x,y,(key===selected?6:(digitKey(key)||/Toe|Hallux/.test(key))&&!view.hand?1.1:3.15)*Math.min(size,1.55),0,Math.PI*2)
     ctx.fillStyle=key===selected?'#151619':'white';ctx.fill();ctx.lineWidth=Math.min(1.7,size*1.45);ctx.strokeStyle='#1d2023';ctx.stroke()
    }
   }

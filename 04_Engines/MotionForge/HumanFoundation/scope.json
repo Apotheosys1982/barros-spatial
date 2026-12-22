@@ -22,14 +22,26 @@
     "Evidence",
     "Handoff",
     "Recovery",
+    "Underarm",
+    "SkeletalReview",
     "Acceptance"
   ],
   "pinned": {
-    "HumanFoundationLab.html": "8a64d15273668cdc31921abf5258652cea97cf8da10b3b6dd0adc90647171fa1",
+    "HumanFoundationLab.html": "15c674f9574262e511376cef6975c2bd5b12b223c5f9f61746fa102d2b1f369c",
     "MotionForge.mjs": "a358b9b6a2020e1a256daf94aee98434015d6780068b01bdf78eaa3198bf37ab",
     "Postures.json": "64ac7f468f348982ca44fba77e806d9a5c358eccdefdc7fa759580c0cf529d72",
-    "proof/BLACKBOX.json": "be1b30685ca4c8e577291c156e232655bd101d6dc2fd65c8ad1f3cfba3a8389b",
-    "proof/integrity/recovery.json": "32d632caf541f90c15b9bcb38f3a67cb023da85f8b79b61fa44461c08bce442c"
+    "proof/BLACKBOX.json": "94fcf507b47a4b2b87d1b0cfc0f3ce2ffa07140fd67326de98e34d9a0802f620",
+    "proof/integrity/recovery.json": "32d632caf541f90c15b9bcb38f3a67cb023da85f8b79b61fa44461c08bce442c",
+    "docs/Shoulder-review.md": "996a27daac4a9a52e89e74ebd846f03dd560ca1667300a381611464ecf78a936",
+    "proof/axilla/Comparison.png": "7bc0287edbb5d6ea6cb8cc97199204000ed806a7996da54b0558b26aebcef078",
+    "proof/axilla/comparison.json": "5209265427d74de6ac3f24fe527586bae35f1b525f2ffa70cafc3d7bdecfe354",
+    "proof/axilla/After.png": "5e91f9548ff94d69babd96ff1400cadb24cdd6dd6c12169ee20f11aa520d96c5",
+    "proof/axilla/Shoulders.mp4": "ead5c6dff2709ce54d45a71377af53c55e6a0a7eb4003b7a9be9d1b67757a28a",
+    "proof/axilla/Skeletal.mp4": "064b00a0c7b2eef21d0b07bf129a3b6b72eecfb3e6a58d68ea405256ac7976c1",
+    "proof/axilla/Atlas.png": "a76f9994deb34e55d3dfe5c02853de7b81b23a0a29e591daeb088abf37252330",
+    "proof/axilla/pair.json": "163b742408bf95c1159f85ffdfe0086f69ce78c02a1feffd30c1d3c89b3037e6",
+    "proof/axilla/atlas.json": "5f704a75be05e3b576d4f5c9c3e480f9fde7dde74aeec7e6f66b00d03caf4628",
+    "proof/axilla/framing.json": "8ccebaf0081c5404f5e42e7f267ac7f8f19962cc16a7d90d222581b4094979bb"
   },
   "requirements": [
     {
@@ -260,6 +272,37 @@
         "proof/integrity/recovery.json",
         "docs/Integrity-recovery.md"
       ]
+    },
+    {
+      "RequirementId": "Underarm",
+      "OriginalInstruction": "Reduce webbing on the shared body surface",
+      "AssignedResponsibility": "MotionForge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/axilla/Comparison.png",
+        "proof/axilla/comparison.json",
+        "proof/axilla/After.png"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "SkeletalReview",
+      "OriginalInstruction": "Show more transparent skeletal views and motion",
+      "AssignedResponsibility": "MotionForge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/axilla/Shoulders.mp4",
+        "proof/axilla/Skeletal.mp4",
+        "proof/axilla/Atlas.png",
+        "proof/axilla/pair.json",
+        "proof/axilla/atlas.json",
+        "proof/axilla/framing.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
     },
     {
       "RequirementId": "Acceptance",

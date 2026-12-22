@@ -1,0 +1,44 @@
+{
+  "base": "e3258643b8f1d21f75c52e872a17c343590c16c8",
+  "at": "2026-12-22T19:29:35.262Z",
+  "units": "mm. Structural screen depth from lowest opaque silhouette pixel at x = ±210 mm on the 90 degree side raise. World y up. Centerline arm height minus local silhouette floor.",
+  "runs": [
+    {
+      "measurements": [
+        {
+          "side": "Left",
+          "y": 309,
+          "pixelsPerMetre": 784.6153846153846,
+          "depth": 167.82870967106936
+        },
+        {
+          "side": "Right",
+          "y": 310,
+          "pixelsPerMetre": 784.6153846153846,
+          "depth": 169.1032194749909
+        }
+      ],
+      "triangles": 331008,
+      "islands": 1
+    },
+    {
+      "measurements": [
+        {
+          "side": "Left",
+          "y": 219,
+          "pixelsPerMetre": 784.6153846153846,
+          "depth": 53.122827318128174
+        },
+        {
+          "side": "Right",
+          "y": 220,
+          "pixelsPerMetre": 784.6153846153846,
+          "depth": 54.39733712204974
+        }
+      ],
+      "triangles": 333512,
+      "islands": 1
+    }
+  ],
+  "matchedProjectionPairs": 4
+}

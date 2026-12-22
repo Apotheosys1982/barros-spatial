@@ -1,0 +1,54 @@
+[
+  {
+    "section": "Raise",
+    "darkBorderFrameCount": 0,
+    "firstFrameInSection": []
+  },
+  {
+    "section": "Girdle",
+    "darkBorderFrameCount": 108,
+    "firstFrameInSection": [
+      0
+    ]
+  },
+  {
+    "section": "A",
+    "darkBorderFrameCount": 0,
+    "firstFrameInSection": []
+  },
+  {
+    "section": "B",
+    "darkBorderFrameCount": 0,
+    "firstFrameInSection": []
+  },
+  {
+    "section": "C",
+    "darkBorderFrameCount": 0,
+    "firstFrameInSection": []
+  },
+  {
+    "section": "D",
+    "darkBorderFrameCount": 0,
+    "firstFrameInSection": []
+  },
+  {
+    "section": "E",
+    "darkBorderFrameCount": 0,
+    "firstFrameInSection": []
+  },
+  {
+    "section": "Wheel",
+    "darkBorderFrameCount": 0,
+    "firstFrameInSection": []
+  },
+  {
+    "section": "G",
+    "darkBorderFrameCount": 0,
+    "firstFrameInSection": []
+  },
+  {
+    "section": "H",
+    "darkBorderFrameCount": 0,
+    "firstFrameInSection": []
+  }
+]

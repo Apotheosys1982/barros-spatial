@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "id": "MF-HUMAN-INTEGRITY-001",
-  "revision": "1.2.0",
+  "revision": "1.2.1",
   "issuing_authority": "BARROS Mission Control",
   "assigned_engine": "MotionForge",
   "objective": "Integrate and audit canonical whole-body articulation, movement and contact while preserving C03.",
@@ -48,6 +48,8 @@
     "Evidence",
     "Handoff",
     "Recovery",
+    "Underarm",
+    "SkeletalReview",
     "Acceptance"
   ],
   "resource_constraints": [
@@ -79,7 +81,17 @@
     "04_Engines/MotionForge/HumanFoundation/proof/integrity/Regions.png",
     "04_Engines/MotionForge/HumanFoundation/proof/integrity/Postures.png",
     "04_Engines/MotionForge/HumanFoundation/proof/integrity/C03.png",
-    "04_Engines/MotionForge/HumanFoundation/proof/integrity/Contacts.png"
+    "04_Engines/MotionForge/HumanFoundation/proof/integrity/Contacts.png",
+    "04_Engines/MotionForge/HumanFoundation/docs/Shoulder-review.md",
+    "04_Engines/MotionForge/HumanFoundation/proof/axilla/Comparison.png",
+    "04_Engines/MotionForge/HumanFoundation/proof/axilla/comparison.json",
+    "04_Engines/MotionForge/HumanFoundation/proof/axilla/After.png",
+    "04_Engines/MotionForge/HumanFoundation/proof/axilla/Shoulders.mp4",
+    "04_Engines/MotionForge/HumanFoundation/proof/axilla/Skeletal.mp4",
+    "04_Engines/MotionForge/HumanFoundation/proof/axilla/Atlas.png",
+    "04_Engines/MotionForge/HumanFoundation/proof/axilla/pair.json",
+    "04_Engines/MotionForge/HumanFoundation/proof/axilla/atlas.json",
+    "04_Engines/MotionForge/HumanFoundation/proof/axilla/framing.json"
   ],
   "verification_procedures": [
     "Offline headless Chrome",
@@ -121,8 +133,12 @@
       "reason": "Record time for operator-directed, isolated private work. Anatomical acceptance pending.",
       "evidence": [
         {
-          "path": "04_Engines/MotionForge/HumanFoundation/proof/BLACKBOX.json",
+          "path": "04_Engines/MotionForge/HumanFoundation/proof/axilla/prior-receipt.json",
           "sha256": "be1b30685ca4c8e577291c156e232655bd101d6dc2fd65c8ad1f3cfba3a8389b"
+        },
+        {
+          "path": "04_Engines/MotionForge/HumanFoundation/proof/BLACKBOX.json",
+          "sha256": "94fcf507b47a4b2b87d1b0cfc0f3ce2ffa07140fd67326de98e34d9a0802f620"
         }
       ]
     }

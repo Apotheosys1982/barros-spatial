@@ -47,13 +47,13 @@ export function body(){
  mass('Head',0,-.003,.100,.015,.029,.014,.009,14)
  for(const [s,name] of [[1,'Left'],[-1,'Right']]){
   const add=(key,x,y,z,a,b,c,k,t,r)=>mass(name+key,x*s,y,z,a,b,c,k,t,(r||0)*s)
-  mass('Thorax',s*.094,.146,-.033,.121,.031,.064,.023,0,-19*s)
+  mass('Thorax',s*.09,.144,-.031,.116,.030,.064,.023,0,-19*s)
   mass('Ribs',s*.080,.013,.053,.096,.067,.044,.018,5,5*s)
   add('Scapula',0,0,-.025,.061,.081,.026,.018)
-  add('Clavicle',.071,.005,.015,.087,.017,.021,.01,0,3)
-  add('Clavicle',.077,-.015,-.028,.109,.044,.052,.025,0,-4)
+  add('Clavicle',.060,.002,.011,.075,.014,.017,.012,0,3)
+  add('Clavicle',.066,-.022,-.028,.092,.039,.05,.023,0,-4)
   mass('Cervical',s*.032,.003,.039,.015,.063,.015,.009,-6,-18*s)
-  add('Shoulder',.003,-.035,0,.06,.087,.065,.031)
+  add('Shoulder',.003,-.035,0,.059,.090,.062,.020)
   add('Shoulder',.002,-.151,-.004,.049,.151,.054,.025)
   add('Shoulder',-.005,-.145,.026,.04,.095,.04,.017)
   add('Elbow',0,.006,-.005,.042,.057,.046,.017)
@@ -104,6 +104,28 @@ export function body(){
    })
   }
   mass('Head',s*.086,.008,-.002,.012,.031,.019,.006)
+ }
+ // Form the axillary recess in the shared bind surface, before extracting
+ // connectivity or diffusing skin weights. Keep the chest and arm walls
+ // distinct below the fold. Preserve anterior and posterior insertions.
+ for(let iz=lower(2,-.105);iz<=upper(2,.108);iz++){
+  const z=zs[iz]
+  const roof=1.349-3.8*(z+.006)**2
+  for(let iy=lower(1,1.13);iy<=upper(1,roof+.012);iy++){
+   const depth=roof-ys[iy],center=.16+.109*depth
+   const half=.005+.055*Math.max(0,depth)
+   for(const sign of [-1,1]){
+    const x=sign*center,hi=upper(0,x+half+.012)
+    for(let ix=lower(0,x-half-.012);ix<=hi;ix++){
+     const idx=ix+iy*nx+iz*m,r=Math.abs(xs[ix]-x)
+     const edge=half-Math.hypot(r,Math.min(0,depth))
+     const h=Math.max(0,.009-Math.abs(edge-field[idx]))
+     field[idx]=Math.max(field[idx],edge)+h*h/.036
+     if(depth>0&&Math.abs(xs[ix])>center&&Math.abs(xs[ix])<.24)owner[idx]=keys.indexOf(sign===1?'LeftShoulder':'RightShoulder')
+     if(depth>0&&Math.abs(xs[ix])<center&&keys[owner[idx]].endsWith('Shoulder'))owner[idx]=keys.indexOf('Thorax')
+    }
+   }
+  }
  }
  const stride=[1,nx,m],vox=new Int32Array(total).fill(-1),tri=[],coords=[],labels=[],neighbors=[]
  const offs=[0,1,nx,nx+1,m,m+1,m+nx,m+nx+1]
@@ -226,6 +248,22 @@ export function body(){
   wt.fill(0,i*4,i*4+4)
   chain.map((k,j)=>[keys.indexOf(k),weights[j]]).sort((a,b)=>b[1]-a[1]).forEach(([id,v],j)=>{ids[4*i+j]=id;wt[4*i+j]=v})
  }
+ // Blend a deltoid frame between the collar and upper arm around the
+ // shoulder pivot. Its rotation follows the arm without collapsing the cap.
+ const caps=['Left','Right'].map((side,j)=>{
+  const shoulder=keys.indexOf(side+'Shoulder'),clavicle=keys.indexOf(side+'Clavicle')
+  const origin=ref[shoulder].p,sign=j?-1:1,indices=[]
+  for(let i=0;i<count;i++){
+   const point=V().fromArray(smooth,i*3).sub(origin)
+   const x=point.x*sign,y=point.y,z=point.z
+   if(x<-.105||y<-.142||y>.106||Math.abs(z)>.122)continue
+   const influence=ease(x+.049,.053)*ease(y+.091,.049)*ease(.088-Math.abs(z),.041)
+   if(!influence)continue
+   const amount=.085+.27*ease(x-.007,.052)+.645*ease(-y-.034,.055)
+   indices.push([i,influence,amount])
+  }
+  return {shoulder,clavicle,origin,indices}
+ })
  const transforms=keys.map(()=>new T.Matrix4()),dq=keys.map(()=>Q()),dual=keys.map(()=>Q())
  const aux=Q(),sum=Q(),P=V(),U=V(),L=V(),R=V(),q=Q()
  const folds=[],temporary=new Float32Array(smooth.length)
@@ -233,6 +271,7 @@ export function body(){
   const y=smooth[3*i+1],x=Math.abs(smooth[3*i])
   if((y>1.19&&y<1.53&&x>.092)||(y>.82&&y<1.09)||(y>.438&&y<.59))folds.push(i)
  }
+ const deltoid=folds.filter(i=>smooth[3*i+1]>1.234&&Math.abs(smooth[3*i])>.094)
  const cuffs={LeftWrist:[],RightWrist:[]}
  for(let i=0;i<count;i++){
   const key=keys[ids[i*4]]
@@ -272,20 +311,38 @@ export function body(){
    }
    pos.setXYZ(i,L.x,L.y,L.z)
   }
+  for(const {shoulder,clavicle,origin,indices} of caps){
+   const a=dq[clavicle],b=dq[shoulder],pivot=state.nodes[keys[shoulder]].p
+   // Use the raised upper arm's axis to carry the pectoral insertion up
+   // and into the deltoid, from both frontal and lateral raises.
+   const dir=V(0,-1,0).applyQuaternion(state.nodes[keys[shoulder]].q).applyQuaternion(state.nodes.Thorax.q.clone().invert())
+   const lift=ease(dir.y-.32,.63)
+   const weight=ease(Math.abs(a.dot(b))-.055,.055)*Math.min(.41,state.correction)
+   const sign=origin.x>0?1:-1
+   const rise=V(sign*.012,.034,.013).applyQuaternion(state.nodes.Thorax.q).multiplyScalar(lift)
+   for(const [i,influence,amount] of indices){
+    q.copy(a).slerp(b,amount)
+    P.fromArray(smooth,3*i).sub(origin).applyQuaternion(q).add(pivot)
+    P.addScaledVector(rise,(1-amount)*ease(smooth[3*i+2]+.06,.06))
+    L.fromArray(pos.array,3*i).lerp(P,influence*weight)
+    pos.setXYZ(i,L.x,L.y,L.z)
+   }
+  }
   // Tangential relaxation of local crease bands. Stable connectivity and rest positions.
   if(state.correction>0){
    const s=pos.array
-   for(let pass=0;pass<3;pass++){
-    for(const i of folds){
+   for(let pass=0;pass<9;pass++){
+    const zone=pass<3?folds:deltoid
+    for(const i of zone){
      const nb=neighbors[i]
      for(let k=0;k<3;k++){
       let total=0
       for(let j=0;j<nb.length;j++)total+=s[3*nb[j]+k]
       const m=i*3+k
-      temporary[m]=s[m]+state.correction*.69*(total/nb.length-s[m])
+      temporary[m]=s[m]+(pass<3?state.correction*.69:.74)*(total/nb.length-s[m])
      }
     }
-    for(const i of folds){const m=i*3;s[m]=temporary[m];s[m+1]=temporary[m+1];s[m+2]=temporary[m+2]}
+    for(const i of zone){const m=i*3;s[m]=temporary[m];s[m+1]=temporary[m+1];s[m+2]=temporary[m+2]}
    }
   }
   // Distribute axial rotation along the forearm, retaining a rigid distal frame.

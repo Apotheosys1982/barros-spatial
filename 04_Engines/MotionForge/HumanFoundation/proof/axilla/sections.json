@@ -1,0 +1,52 @@
+[
+  {
+    "key": "Raise",
+    "frames": 144,
+    "minInset": 35.372193039854096
+  },
+  {
+    "key": "Girdle",
+    "frames": 108,
+    "minInset": null
+  },
+  {
+    "key": "A",
+    "frames": 156,
+    "minInset": 33.97705941215622
+  },
+  {
+    "key": "B",
+    "frames": 156,
+    "minInset": 34.635717654656105
+  },
+  {
+    "key": "C",
+    "frames": 192,
+    "minInset": 32.45065705717491
+  },
+  {
+    "key": "D",
+    "frames": 192,
+    "minInset": 12.052578662823635
+  },
+  {
+    "key": "E",
+    "frames": 192,
+    "minInset": 31.14357200921836
+  },
+  {
+    "key": "Wheel",
+    "frames": 84,
+    "minInset": 76.98247757055807
+  },
+  {
+    "key": "G",
+    "frames": 54,
+    "minInset": 36.22259516057261
+  },
+  {
+    "key": "H",
+    "frames": 54,
+    "minInset": 62.28224026641151
+  }
+]
