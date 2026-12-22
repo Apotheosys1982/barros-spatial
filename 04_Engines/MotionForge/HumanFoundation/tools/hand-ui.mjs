@@ -19,7 +19,7 @@ for(const mobile of [false,true])await open(async(p,errors)=>{
  assert.equal(await p.evaluate(()=>foundation.state.digitAngles.LeftIndexPIP[2]),61)
  if(mobile)await action('#close')
  await action('[data-mode="2"]');await action('[data-mode="1"]')
- await p.screenshot({path:'proof/'+key+'-hand.png'})
+ await p.screenshot({path:'proof/integrity/'+key+'-hand.png'})
  const lighting=await p.evaluate(()=>{
   const {ink,evaluate,canvas,poses}=foundation
   return ['Left','Right','Left','Right'].map(side=>{
@@ -33,8 +33,8 @@ for(const mobile of [false,true])await open(async(p,errors)=>{
  assert(lighting.every(n=>n>2400))
  await action('#export');const [d]=await Promise.all([p.waitForEvent('download'),action('#item-pose')])
  const data=JSON.parse(fs.readFileSync(await d.path()))
- assert.equal(Object.keys(data.local).length,63);assert.equal(data.local.LeftIndexPIP.anatomicalAngles[2],61)
+ assert.equal(Object.keys(data.local).length,113);assert.equal(data.local.LeftIndexPIP.anatomicalAngles[2],61)
  assert.equal(data.grasps.Right.engaged,true)
  out[key]={lighting,left:data.local.LeftIndexPIP.anatomicalAngles,right:data.grasps.Right,errors}
 },mobile)
-fs.writeFileSync('proof/hand-ui.json',JSON.stringify(out,null,2))
+fs.writeFileSync('proof/integrity/hand-ui.json',JSON.stringify(out,null,2))

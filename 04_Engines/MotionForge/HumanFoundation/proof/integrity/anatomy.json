@@ -1,0 +1,6860 @@
+{
+  "space": "metres, +Y up, +Z forward, anatomical left +X. Quaternion XYZW",
+  "units": "metres, degrees. Controls are bounded offsets. Child frames relative to parent. Pelvis is absolute. Driven frames inherit motion.",
+  "nodes": {
+    "Pelvis": {
+      "parent": null,
+      "position": [
+        0,
+        0.954,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        32,
+        56,
+        32
+      ],
+      "children": [
+        "Lumbar",
+        "LowerLumbar",
+        "LeftHip",
+        "RightHip"
+      ],
+      "landmark": [
+        0,
+        0.954,
+        0
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ]
+      ],
+      "baseline": {
+        "delta": [
+          12,
+          12,
+          12
+        ],
+        "range": [
+          0,
+          135
+        ]
+      }
+    },
+    "Lumbar": {
+      "parent": "Pelvis",
+      "position": [
+        0,
+        0.157,
+        -0.016
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        28,
+        23,
+        25
+      ],
+      "children": [
+        "Thorax"
+      ],
+      "landmark": [
+        0,
+        1.111,
+        -0.016
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ]
+      ],
+      "baseline": {
+        "delta": [
+          12,
+          12,
+          12
+        ],
+        "range": [
+          0,
+          38.52
+        ]
+      }
+    },
+    "Thorax": {
+      "parent": "Lumbar",
+      "position": [
+        0,
+        0.177,
+        0.016
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        35,
+        44,
+        28
+      ],
+      "children": [
+        "Cervical",
+        "UpperThorax",
+        "Ribs",
+        "LeftClavicle",
+        "RightClavicle"
+      ],
+      "landmark": [
+        0,
+        1.288,
+        0
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ]
+      ],
+      "baseline": {
+        "delta": [
+          12,
+          12,
+          12
+        ],
+        "range": [
+          0,
+          48.15
+        ]
+      }
+    },
+    "Cervical": {
+      "parent": "Thorax",
+      "position": [
+        0,
+        0.184,
+        -0.024
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        28,
+        36,
+        23
+      ],
+      "children": [
+        "Head",
+        "UpperCervical"
+      ],
+      "landmark": [
+        0,
+        1.472,
+        -0.024
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ]
+      ],
+      "baseline": {
+        "delta": [
+          12,
+          12,
+          12
+        ],
+        "range": [
+          0,
+          65
+        ]
+      }
+    },
+    "Head": {
+      "parent": "Cervical",
+      "position": [
+        0,
+        0.143,
+        0.04
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        39,
+        65,
+        27
+      ],
+      "children": [],
+      "landmark": [
+        0,
+        1.615,
+        0.016
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ]
+      ],
+      "baseline": {
+        "delta": [
+          12,
+          12,
+          12
+        ],
+        "range": [
+          0,
+          0.000001708
+        ]
+      }
+    },
+    "LowerLumbar": {
+      "parent": "Pelvis",
+      "position": [
+        0,
+        0.08,
+        -0.008
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        0
+      ],
+      "children": [],
+      "landmark": [
+        0,
+        1.034,
+        -0.008
+      ],
+      "axes": [
+        null,
+        null,
+        null
+      ],
+      "baseline": null
+    },
+    "UpperThorax": {
+      "parent": "Thorax",
+      "position": [
+        0,
+        0.1,
+        -0.013
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        0
+      ],
+      "children": [],
+      "landmark": [
+        0,
+        1.388,
+        -0.013
+      ],
+      "axes": [
+        null,
+        null,
+        null
+      ],
+      "baseline": null
+    },
+    "UpperCervical": {
+      "parent": "Cervical",
+      "position": [
+        0,
+        0.074,
+        0.02
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        0
+      ],
+      "children": [],
+      "landmark": [
+        0,
+        1.546,
+        -0.004
+      ],
+      "axes": [
+        null,
+        null,
+        null
+      ],
+      "baseline": null
+    },
+    "Ribs": {
+      "parent": "Thorax",
+      "position": [
+        0,
+        0.043,
+        0.021
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        0
+      ],
+      "children": [],
+      "landmark": [
+        0,
+        1.331,
+        0.021
+      ],
+      "axes": [
+        null,
+        null,
+        null
+      ],
+      "baseline": null
+    },
+    "LeftHip": {
+      "parent": "Pelvis",
+      "position": [
+        0.094,
+        0,
+        0
+      ],
+      "rotation": [
+        -0.037971984,
+        0,
+        0.031635126,
+        0.998777927
+      ],
+      "editLimits": [
+        78,
+        48,
+        46
+      ],
+      "children": [
+        "LeftKnee"
+      ],
+      "landmark": [
+        0.094,
+        0.954,
+        0
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ]
+      ],
+      "baseline": {
+        "delta": [
+          12,
+          12,
+          12
+        ],
+        "range": [
+          0.454838949,
+          147.720049307
+        ]
+      }
+    },
+    "LeftKnee": {
+      "parent": "LeftHip",
+      "position": [
+        0,
+        -0.44,
+        0
+      ],
+      "rotation": [
+        0.076340511,
+        0.007110461,
+        -0.005382441,
+        0.997041923
+      ],
+      "editLimits": [
+        165,
+        14,
+        0
+      ],
+      "children": [
+        "LeftAnkle"
+      ],
+      "landmark": [
+        0.12180489,
+        0.516149534,
+        0.03337451
+      ],
+      "axes": [
+        [
+          {
+            "travel": 8.778277658,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        [
+          {
+            "travel": 1.463046276,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 1.463046276,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        null
+      ],
+      "baseline": {
+        "delta": [
+          12,
+          0,
+          0
+        ],
+        "range": [
+          6.087749277,
+          168.316004659
+        ]
+      }
+    },
+    "LeftAnkle": {
+      "parent": "LeftKnee",
+      "position": [
+        0,
+        -0.435,
+        0
+      ],
+      "rotation": [
+        -0.038162617,
+        -0.009312431,
+        -0.025895686,
+        0.99889254
+      ],
+      "editLimits": [
+        40,
+        24,
+        20
+      ],
+      "children": [
+        "LeftHeel",
+        "LeftMidfoot",
+        "LeftToe"
+      ],
+      "landmark": [
+        0.144,
+        0.083,
+        0
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": [
+              "Left sole"
+            ]
+          },
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": [
+              "Left sole"
+            ]
+          }
+        ],
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        [
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": [
+              "Left sole"
+            ]
+          },
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": [
+              "Left sole"
+            ]
+          }
+        ]
+      ],
+      "baseline": {
+        "delta": [
+          12,
+          12,
+          12
+        ],
+        "range": [
+          0.221884535,
+          106.423347652
+        ]
+      }
+    },
+    "LeftHeel": {
+      "parent": "LeftAnkle",
+      "position": [
+        0,
+        -0.034,
+        -0.022
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        0
+      ],
+      "children": [],
+      "landmark": [
+        0.144,
+        0.049,
+        -0.022
+      ],
+      "axes": [
+        null,
+        null,
+        null
+      ],
+      "baseline": null
+    },
+    "LeftMidfoot": {
+      "parent": "LeftAnkle",
+      "position": [
+        0,
+        -0.032,
+        0.044
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        12,
+        6,
+        10
+      ],
+      "children": [
+        "LeftForefoot"
+      ],
+      "landmark": [
+        0.144,
+        0.051,
+        0.044
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": [
+              "Left sole"
+            ]
+          }
+        ],
+        [
+          {
+            "travel": 6,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 6,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        [
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": [
+              "Left sole"
+            ]
+          },
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": [
+              "Left sole"
+            ]
+          }
+        ]
+      ],
+      "baseline": null
+    },
+    "LeftForefoot": {
+      "parent": "LeftMidfoot",
+      "position": [
+        0,
+        -0.024,
+        0.074
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        15,
+        6,
+        9
+      ],
+      "children": [
+        "LeftHalluxMTP",
+        "LeftSecondToeMTP",
+        "LeftThirdToeMTP",
+        "LeftFourthToeMTP",
+        "LeftFifthToeMTP"
+      ],
+      "landmark": [
+        0.144,
+        0.027,
+        0.118
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": [
+              "Left sole"
+            ]
+          }
+        ],
+        [
+          {
+            "travel": 6,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 6,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        [
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": [
+              "Left sole"
+            ]
+          },
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": [
+              "Left sole"
+            ]
+          }
+        ]
+      ],
+      "baseline": null
+    },
+    "LeftToe": {
+      "parent": "LeftAnkle",
+      "position": [
+        0,
+        -0.044,
+        0.159
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        55,
+        0,
+        0
+      ],
+      "children": [],
+      "landmark": [
+        0.144,
+        0.039,
+        0.159
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": [
+              "Left sole"
+            ]
+          }
+        ],
+        null,
+        null
+      ],
+      "baseline": {
+        "delta": [
+          12,
+          0,
+          0
+        ],
+        "range": [
+          0,
+          0.000001708
+        ]
+      }
+    },
+    "LeftHalluxMTP": {
+      "parent": "LeftForefoot",
+      "position": [
+        -0.036,
+        -0.013,
+        0.023
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        66,
+        3,
+        0
+      ],
+      "children": [
+        "LeftHalluxIP"
+      ],
+      "landmark": [
+        0.108,
+        0.014,
+        0.141
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": [
+              "Left sole"
+            ]
+          }
+        ],
+        [
+          {
+            "travel": 3,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 3,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        null
+      ],
+      "baseline": null
+    },
+    "LeftHalluxIP": {
+      "parent": "LeftHalluxMTP",
+      "position": [
+        0,
+        0,
+        0.031
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        55,
+        0,
+        0
+      ],
+      "children": [
+        "LeftHalluxTip"
+      ],
+      "landmark": [
+        0.108,
+        0.014,
+        0.172
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": [
+              "Left sole"
+            ]
+          }
+        ],
+        null,
+        null
+      ],
+      "baseline": null
+    },
+    "LeftHalluxTip": {
+      "parent": "LeftHalluxIP",
+      "position": [
+        0,
+        0,
+        0.023
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        0
+      ],
+      "children": [],
+      "landmark": [
+        0.108,
+        0.014,
+        0.195
+      ],
+      "axes": [
+        null,
+        null,
+        null
+      ],
+      "baseline": null
+    },
+    "LeftSecondToeMTP": {
+      "parent": "LeftForefoot",
+      "position": [
+        -0.01,
+        -0.016,
+        0.026
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        66,
+        3,
+        0
+      ],
+      "children": [
+        "LeftSecondToePIP"
+      ],
+      "landmark": [
+        0.134,
+        0.011,
+        0.144
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": [
+              "Left sole"
+            ]
+          }
+        ],
+        [
+          {
+            "travel": 3,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 3,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        null
+      ],
+      "baseline": null
+    },
+    "LeftSecondToePIP": {
+      "parent": "LeftSecondToeMTP",
+      "position": [
+        0,
+        0,
+        0.024
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        55,
+        0,
+        0
+      ],
+      "children": [
+        "LeftSecondToeDIP"
+      ],
+      "landmark": [
+        0.134,
+        0.011,
+        0.168
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": [
+              "Left sole"
+            ]
+          }
+        ],
+        null,
+        null
+      ],
+      "baseline": null
+    },
+    "LeftSecondToeDIP": {
+      "parent": "LeftSecondToePIP",
+      "position": [
+        0,
+        0,
+        0.015
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        55,
+        0,
+        0
+      ],
+      "children": [
+        "LeftSecondToeTip"
+      ],
+      "landmark": [
+        0.134,
+        0.011,
+        0.183
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": [
+              "Left sole"
+            ]
+          }
+        ],
+        null,
+        null
+      ],
+      "baseline": null
+    },
+    "LeftSecondToeTip": {
+      "parent": "LeftSecondToeDIP",
+      "position": [
+        0,
+        0,
+        0.012
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        0
+      ],
+      "children": [],
+      "landmark": [
+        0.134,
+        0.011,
+        0.195
+      ],
+      "axes": [
+        null,
+        null,
+        null
+      ],
+      "baseline": null
+    },
+    "LeftThirdToeMTP": {
+      "parent": "LeftForefoot",
+      "position": [
+        0.0115,
+        -0.0169,
+        0.023
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        66,
+        3,
+        0
+      ],
+      "children": [
+        "LeftThirdToePIP"
+      ],
+      "landmark": [
+        0.1555,
+        0.0101,
+        0.141
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": [
+              "Left sole"
+            ]
+          }
+        ],
+        [
+          {
+            "travel": 3,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 3,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        null
+      ],
+      "baseline": null
+    },
+    "LeftThirdToePIP": {
+      "parent": "LeftThirdToeMTP",
+      "position": [
+        0,
+        0,
+        0.022
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        55,
+        0,
+        0
+      ],
+      "children": [
+        "LeftThirdToeDIP"
+      ],
+      "landmark": [
+        0.1555,
+        0.0101,
+        0.163
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": [
+              "Left sole"
+            ]
+          }
+        ],
+        null,
+        null
+      ],
+      "baseline": null
+    },
+    "LeftThirdToeDIP": {
+      "parent": "LeftThirdToePIP",
+      "position": [
+        0,
+        0,
+        0.014
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        55,
+        0,
+        0
+      ],
+      "children": [
+        "LeftThirdToeTip"
+      ],
+      "landmark": [
+        0.1555,
+        0.0101,
+        0.177
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": [
+              "Left sole"
+            ]
+          }
+        ],
+        null,
+        null
+      ],
+      "baseline": null
+    },
+    "LeftThirdToeTip": {
+      "parent": "LeftThirdToeDIP",
+      "position": [
+        0,
+        0,
+        0.011
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        0
+      ],
+      "children": [],
+      "landmark": [
+        0.1555,
+        0.0101,
+        0.188
+      ],
+      "axes": [
+        null,
+        null,
+        null
+      ],
+      "baseline": null
+    },
+    "LeftFourthToeMTP": {
+      "parent": "LeftForefoot",
+      "position": [
+        0.031,
+        -0.0176,
+        0.018
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        66,
+        3,
+        0
+      ],
+      "children": [
+        "LeftFourthToePIP"
+      ],
+      "landmark": [
+        0.175,
+        0.0094,
+        0.136
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": [
+              "Left sole"
+            ]
+          }
+        ],
+        [
+          {
+            "travel": 3,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 3,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        null
+      ],
+      "baseline": null
+    },
+    "LeftFourthToePIP": {
+      "parent": "LeftFourthToeMTP",
+      "position": [
+        0,
+        0,
+        0.02
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        55,
+        0,
+        0
+      ],
+      "children": [
+        "LeftFourthToeDIP"
+      ],
+      "landmark": [
+        0.175,
+        0.0094,
+        0.156
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": [
+              "Left sole"
+            ]
+          }
+        ],
+        null,
+        null
+      ],
+      "baseline": null
+    },
+    "LeftFourthToeDIP": {
+      "parent": "LeftFourthToePIP",
+      "position": [
+        0,
+        0,
+        0.012
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        55,
+        0,
+        0
+      ],
+      "children": [
+        "LeftFourthToeTip"
+      ],
+      "landmark": [
+        0.175,
+        0.0094,
+        0.168
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": [
+              "Left sole"
+            ]
+          }
+        ],
+        null,
+        null
+      ],
+      "baseline": null
+    },
+    "LeftFourthToeTip": {
+      "parent": "LeftFourthToeDIP",
+      "position": [
+        0,
+        0,
+        0.01
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        0
+      ],
+      "children": [],
+      "landmark": [
+        0.175,
+        0.0094,
+        0.178
+      ],
+      "axes": [
+        null,
+        null,
+        null
+      ],
+      "baseline": null
+    },
+    "LeftFifthToeMTP": {
+      "parent": "LeftForefoot",
+      "position": [
+        0.0485,
+        -0.0181,
+        0.009
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        66,
+        3,
+        0
+      ],
+      "children": [
+        "LeftFifthToePIP"
+      ],
+      "landmark": [
+        0.1925,
+        0.0089,
+        0.127
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": [
+              "Left sole"
+            ]
+          }
+        ],
+        [
+          {
+            "travel": 3,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 3,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        null
+      ],
+      "baseline": null
+    },
+    "LeftFifthToePIP": {
+      "parent": "LeftFifthToeMTP",
+      "position": [
+        0,
+        0,
+        0.0175
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        55,
+        0,
+        0
+      ],
+      "children": [
+        "LeftFifthToeDIP"
+      ],
+      "landmark": [
+        0.1925,
+        0.0089,
+        0.1445
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": [
+              "Left sole"
+            ]
+          }
+        ],
+        null,
+        null
+      ],
+      "baseline": null
+    },
+    "LeftFifthToeDIP": {
+      "parent": "LeftFifthToePIP",
+      "position": [
+        0,
+        0,
+        0.011
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        55,
+        0,
+        0
+      ],
+      "children": [
+        "LeftFifthToeTip"
+      ],
+      "landmark": [
+        0.1925,
+        0.0089,
+        0.1555
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": [
+              "Left sole"
+            ]
+          }
+        ],
+        null,
+        null
+      ],
+      "baseline": null
+    },
+    "LeftFifthToeTip": {
+      "parent": "LeftFifthToeDIP",
+      "position": [
+        0,
+        0,
+        0.009
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        0
+      ],
+      "children": [],
+      "landmark": [
+        0.1925,
+        0.0089,
+        0.1645
+      ],
+      "axes": [
+        null,
+        null,
+        null
+      ],
+      "baseline": null
+    },
+    "LeftClavicle": {
+      "parent": "Thorax",
+      "position": [
+        0.032,
+        0.127,
+        0.059
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        12,
+        21,
+        21
+      ],
+      "children": [
+        "LeftScapula",
+        "LeftShoulder"
+      ],
+      "landmark": [
+        0.032,
+        1.415,
+        0.059
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ]
+      ],
+      "baseline": {
+        "delta": [
+          12,
+          12,
+          12
+        ],
+        "range": [
+          0,
+          30.531801417
+        ]
+      }
+    },
+    "LeftScapula": {
+      "parent": "LeftClavicle",
+      "position": [
+        0.082,
+        -0.056,
+        -0.12
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        0
+      ],
+      "children": [],
+      "landmark": [
+        0.114,
+        1.359,
+        -0.061
+      ],
+      "axes": [
+        null,
+        null,
+        null
+      ],
+      "baseline": null
+    },
+    "LeftShoulder": {
+      "parent": "LeftClavicle",
+      "position": [
+        0.154,
+        -0.024,
+        -0.06
+      ],
+      "rotation": [
+        0,
+        0,
+        0.104528463,
+        0.994521895
+      ],
+      "editLimits": [
+        105,
+        73,
+        103
+      ],
+      "children": [
+        "LeftElbow"
+      ],
+      "landmark": [
+        0.186,
+        1.391,
+        -0.001
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ]
+      ],
+      "baseline": {
+        "delta": [
+          12,
+          12,
+          12
+        ],
+        "range": [
+          7,
+          180
+        ]
+      }
+    },
+    "LeftElbow": {
+      "parent": "LeftShoulder",
+      "position": [
+        0,
+        -0.305,
+        0
+      ],
+      "rotation": [
+        -0.052335956,
+        0,
+        0,
+        0.998629535
+      ],
+      "editLimits": [
+        146,
+        85,
+        0
+      ],
+      "children": [
+        "LeftWrist"
+      ],
+      "landmark": [
+        0.249413066,
+        1.092664982,
+        -0.001
+      ],
+      "axes": [
+        [
+          {
+            "travel": 6,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        null
+      ],
+      "baseline": {
+        "delta": [
+          12,
+          12,
+          0
+        ],
+        "range": [
+          0,
+          125.508095627
+        ]
+      }
+    },
+    "LeftWrist": {
+      "parent": "LeftElbow",
+      "position": [
+        0,
+        -0.259,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        26,
+        0,
+        70
+      ],
+      "children": [
+        "LeftHand"
+      ],
+      "landmark": [
+        0.302967202,
+        0.840712577,
+        0.026072872
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        null,
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ]
+      ],
+      "baseline": {
+        "delta": [
+          12,
+          0,
+          12
+        ],
+        "range": [
+          0,
+          81.607118894
+        ]
+      }
+    },
+    "LeftHand": {
+      "parent": "LeftWrist",
+      "position": [
+        0,
+        -0.048,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        "LeftThumbCMC",
+        "LeftIndexMCP",
+        "LeftMiddleMCP",
+        "LeftRingMCP",
+        "LeftLittleMCP"
+      ],
+      "landmark": [
+        0.312892293,
+        0.794018696,
+        0.031090238
+      ],
+      "axes": [
+        [
+          {
+            "travel": 8,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 8,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        null,
+        [
+          {
+            "travel": 8,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 8,
+            "bounded": true,
+            "rejected": []
+          }
+        ]
+      ],
+      "baseline": {
+        "delta": [
+          8,
+          0,
+          8
+        ],
+        "range": [
+          0,
+          0.000002415
+        ]
+      }
+    },
+    "LeftThumbCMC": {
+      "parent": "LeftHand",
+      "position": [
+        -0.003,
+        0.013,
+        0.026
+      ],
+      "rotation": [
+        -0.406736643,
+        0,
+        0,
+        0.913545458
+      ],
+      "editLimits": [
+        42,
+        70,
+        56
+      ],
+      "digitBounds": [
+        [
+          -42,
+          42
+        ],
+        [
+          -12,
+          70
+        ],
+        [
+          0,
+          56
+        ]
+      ],
+      "anatomicalAngles": [
+        0,
+        0,
+        0
+      ],
+      "children": [
+        "LeftThumbMCP"
+      ],
+      "landmark": [
+        0.306704755,
+        0.808699571,
+        0.055588937
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": [
+              "Left"
+            ]
+          }
+        ],
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        [
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ]
+      ],
+      "baseline": {
+        "delta": [
+          12,
+          12,
+          12
+        ],
+        "range": [
+          20.651166999,
+          48.451035044
+        ]
+      }
+    },
+    "LeftThumbMCP": {
+      "parent": "LeftThumbCMC",
+      "position": [
+        0,
+        -0.041,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        70
+      ],
+      "digitBounds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          -12,
+          70
+        ]
+      ],
+      "anatomicalAngles": [
+        0,
+        0,
+        0
+      ],
+      "children": [
+        "LeftThumbIP"
+      ],
+      "landmark": [
+        0.31171526,
+        0.785127001,
+        0.088758634
+      ],
+      "axes": [
+        null,
+        null,
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ]
+      ],
+      "baseline": {
+        "delta": [
+          0,
+          0,
+          12
+        ],
+        "range": [
+          0,
+          35.5
+        ]
+      }
+    },
+    "LeftThumbIP": {
+      "parent": "LeftThumbMCP",
+      "position": [
+        0,
+        -0.031,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        70
+      ],
+      "digitBounds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          70
+        ]
+      ],
+      "anatomicalAngles": [
+        0,
+        0,
+        0
+      ],
+      "children": [
+        "LeftThumbTip"
+      ],
+      "landmark": [
+        0.31550369,
+        0.767303838,
+        0.113838161
+      ],
+      "axes": [
+        null,
+        null,
+        [
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ]
+      ],
+      "baseline": {
+        "delta": [
+          0,
+          0,
+          12
+        ],
+        "range": [
+          0,
+          64.5
+        ]
+      }
+    },
+    "LeftThumbTip": {
+      "parent": "LeftThumbIP",
+      "position": [
+        0,
+        -0.024,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        0
+      ],
+      "digitBounds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "anatomicalAngles": [
+        0,
+        0,
+        0
+      ],
+      "children": [],
+      "landmark": [
+        0.318436668,
+        0.753505261,
+        0.133254569
+      ],
+      "axes": [
+        null,
+        null,
+        null
+      ],
+      "baseline": {
+        "delta": [
+          0,
+          0,
+          0
+        ],
+        "range": [
+          0,
+          0.000002415
+        ]
+      }
+    },
+    "LeftIndexMCP": {
+      "parent": "LeftHand",
+      "position": [
+        -0.005,
+        -0.043,
+        0.03
+      ],
+      "rotation": [
+        -0.052335956,
+        0,
+        0,
+        0.998629535
+      ],
+      "editLimits": [
+        18,
+        0,
+        90
+      ],
+      "digitBounds": [
+        [
+          -18,
+          18
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          -12,
+          90
+        ]
+      ],
+      "anatomicalAngles": [
+        0,
+        0,
+        0
+      ],
+      "children": [
+        "LeftIndexPIP"
+      ],
+      "landmark": [
+        0.316240802,
+        0.754216529,
+        0.065420619
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": [
+              "Left"
+            ]
+          }
+        ],
+        null,
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ]
+      ],
+      "baseline": {
+        "delta": [
+          0,
+          0,
+          12
+        ],
+        "range": [
+          6,
+          13.445973163
+        ]
+      }
+    },
+    "LeftIndexPIP": {
+      "parent": "LeftIndexMCP",
+      "position": [
+        0,
+        -0.04,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        105
+      ],
+      "digitBounds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          105
+        ]
+      ],
+      "anatomicalAngles": [
+        0,
+        0,
+        0
+      ],
+      "children": [
+        "LeftIndexDIP"
+      ],
+      "landmark": [
+        0.324375535,
+        0.71594562,
+        0.073737087
+      ],
+      "axes": [
+        null,
+        null,
+        [
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ]
+      ],
+      "baseline": {
+        "delta": [
+          0,
+          0,
+          12
+        ],
+        "range": [
+          0,
+          74
+        ]
+      }
+    },
+    "LeftIndexDIP": {
+      "parent": "LeftIndexPIP",
+      "position": [
+        0,
+        -0.024,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        78
+      ],
+      "digitBounds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          78
+        ]
+      ],
+      "anatomicalAngles": [
+        0,
+        0,
+        0
+      ],
+      "children": [
+        "LeftIndexTip"
+      ],
+      "landmark": [
+        0.329256375,
+        0.692983075,
+        0.078726967
+      ],
+      "axes": [
+        null,
+        null,
+        [
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ]
+      ],
+      "baseline": {
+        "delta": [
+          0,
+          0,
+          12
+        ],
+        "range": [
+          0,
+          38
+        ]
+      }
+    },
+    "LeftIndexTip": {
+      "parent": "LeftIndexDIP",
+      "position": [
+        0,
+        -0.018,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        0
+      ],
+      "digitBounds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "anatomicalAngles": [
+        0,
+        0,
+        0
+      ],
+      "children": [],
+      "landmark": [
+        0.332917004,
+        0.675761165,
+        0.082469378
+      ],
+      "axes": [
+        null,
+        null,
+        null
+      ],
+      "baseline": {
+        "delta": [
+          0,
+          0,
+          0
+        ],
+        "range": [
+          0,
+          0.000003415
+        ]
+      }
+    },
+    "LeftMiddleMCP": {
+      "parent": "LeftHand",
+      "position": [
+        -0.005,
+        -0.047,
+        0.0095
+      ],
+      "rotation": [
+        -0.008726535,
+        0,
+        0,
+        0.999961923
+      ],
+      "editLimits": [
+        18,
+        0,
+        90
+      ],
+      "digitBounds": [
+        [
+          -18,
+          18
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          -12,
+          90
+        ]
+      ],
+      "anatomicalAngles": [
+        0,
+        0,
+        0
+      ],
+      "children": [
+        "LeftMiddlePIP"
+      ],
+      "landmark": [
+        0.317513413,
+        0.748229365,
+        0.045451034
+      ],
+      "axes": [
+        [
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": [
+              "Left"
+            ]
+          },
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": [
+              "Left"
+            ]
+          }
+        ],
+        null,
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ]
+      ],
+      "baseline": {
+        "delta": [
+          0,
+          0,
+          12
+        ],
+        "range": [
+          1,
+          12.041442683
+        ]
+      }
+    },
+    "LeftMiddlePIP": {
+      "parent": "LeftMiddleMCP",
+      "position": [
+        0,
+        -0.044,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        105
+      ],
+      "digitBounds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          105
+        ]
+      ],
+      "anatomicalAngles": [
+        0,
+        0,
+        0
+      ],
+      "children": [
+        "LeftMiddleDIP"
+      ],
+      "landmark": [
+        0.326593339,
+        0.705511673,
+        0.050813285
+      ],
+      "axes": [
+        null,
+        null,
+        [
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ]
+      ],
+      "baseline": {
+        "delta": [
+          0,
+          0,
+          12
+        ],
+        "range": [
+          0,
+          83
+        ]
+      }
+    },
+    "LeftMiddleDIP": {
+      "parent": "LeftMiddlePIP",
+      "position": [
+        0,
+        -0.026,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        78
+      ],
+      "digitBounds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          78
+        ]
+      ],
+      "anatomicalAngles": [
+        0,
+        0,
+        0
+      ],
+      "children": [
+        "LeftMiddleTip"
+      ],
+      "landmark": [
+        0.33195875,
+        0.6802694,
+        0.053981888
+      ],
+      "axes": [
+        null,
+        null,
+        [
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ]
+      ],
+      "baseline": {
+        "delta": [
+          0,
+          0,
+          12
+        ],
+        "range": [
+          0,
+          38
+        ]
+      }
+    },
+    "LeftMiddleTip": {
+      "parent": "LeftMiddleDIP",
+      "position": [
+        0,
+        -0.019,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        0
+      ],
+      "digitBounds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "anatomicalAngles": [
+        0,
+        0,
+        0
+      ],
+      "children": [],
+      "landmark": [
+        0.335879627,
+        0.661823124,
+        0.056297406
+      ],
+      "axes": [
+        null,
+        null,
+        null
+      ],
+      "baseline": {
+        "delta": [
+          0,
+          0,
+          0
+        ],
+        "range": [
+          0,
+          0.000001708
+        ]
+      }
+    },
+    "LeftRingMCP": {
+      "parent": "LeftHand",
+      "position": [
+        -0.005,
+        -0.043,
+        -0.011
+      ],
+      "rotation": [
+        0.034899497,
+        0,
+        0,
+        0.999390827
+      ],
+      "editLimits": [
+        18,
+        0,
+        90
+      ],
+      "digitBounds": [
+        [
+          -18,
+          18
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          -12,
+          90
+        ]
+      ],
+      "anatomicalAngles": [
+        0,
+        0,
+        0
+      ],
+      "children": [
+        "LeftRingPIP"
+      ],
+      "landmark": [
+        0.317131842,
+        0.750024514,
+        0.024645221
+      ],
+      "axes": [
+        [
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": [
+              "Left"
+            ]
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": [
+              "Left"
+            ]
+          }
+        ],
+        null,
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ]
+      ],
+      "baseline": {
+        "delta": [
+          12,
+          0,
+          12
+        ],
+        "range": [
+          4,
+          10.980100371
+        ]
+      }
+    },
+    "LeftRingPIP": {
+      "parent": "LeftRingMCP",
+      "position": [
+        0,
+        -0.041,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        105
+      ],
+      "digitBounds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          105
+        ]
+      ],
+      "anatomicalAngles": [
+        0,
+        0,
+        0
+      ],
+      "children": [
+        "LeftRingDIP"
+      ],
+      "landmark": [
+        0.325651029,
+        0.709944893,
+        0.026076101
+      ],
+      "axes": [
+        null,
+        null,
+        [
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ]
+      ],
+      "baseline": {
+        "delta": [
+          0,
+          0,
+          12
+        ],
+        "range": [
+          0,
+          77
+        ]
+      }
+    },
+    "LeftRingDIP": {
+      "parent": "LeftRingPIP",
+      "position": [
+        0,
+        -0.024,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        78
+      ],
+      "digitBounds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          78
+        ]
+      ],
+      "anatomicalAngles": [
+        0,
+        0,
+        0
+      ],
+      "children": [
+        "LeftRingTip"
+      ],
+      "landmark": [
+        0.33063787,
+        0.686483651,
+        0.026913689
+      ],
+      "axes": [
+        null,
+        null,
+        [
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ]
+      ],
+      "baseline": {
+        "delta": [
+          0,
+          0,
+          12
+        ],
+        "range": [
+          0,
+          34
+        ]
+      }
+    },
+    "LeftRingTip": {
+      "parent": "LeftRingDIP",
+      "position": [
+        0,
+        -0.018,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        0
+      ],
+      "digitBounds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "anatomicalAngles": [
+        0,
+        0,
+        0
+      ],
+      "children": [],
+      "landmark": [
+        0.334378,
+        0.66888772,
+        0.02754188
+      ],
+      "axes": [
+        null,
+        null,
+        null
+      ],
+      "baseline": {
+        "delta": [
+          0,
+          0,
+          0
+        ],
+        "range": [
+          0,
+          0.000002415
+        ]
+      }
+    },
+    "LeftLittleMCP": {
+      "parent": "LeftHand",
+      "position": [
+        -0.005,
+        -0.034,
+        -0.03
+      ],
+      "rotation": [
+        0.104528463,
+        0,
+        0,
+        0.994521895
+      ],
+      "editLimits": [
+        18,
+        0,
+        90
+      ],
+      "digitBounds": [
+        [
+          -18,
+          18
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          -12,
+          90
+        ]
+      ],
+      "anatomicalAngles": [
+        0,
+        0,
+        0
+      ],
+      "children": [
+        "LeftLittlePIP"
+      ],
+      "landmark": [
+        0.315683809,
+        0.756836976,
+        0.004808549
+      ],
+      "axes": [
+        [
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": [
+              "Left"
+            ]
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        null,
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ]
+      ],
+      "baseline": {
+        "delta": [
+          12,
+          0,
+          12
+        ],
+        "range": [
+          12,
+          21.442049552
+        ]
+      }
+    },
+    "LeftLittlePIP": {
+      "parent": "LeftLittleMCP",
+      "position": [
+        0,
+        -0.034,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        105
+      ],
+      "digitBounds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          105
+        ]
+      ],
+      "anatomicalAngles": [
+        0,
+        0,
+        0
+      ],
+      "children": [
+        "LeftLittleDIP"
+      ],
+      "landmark": [
+        0.322714082,
+        0.723762143,
+        0.001254581
+      ],
+      "axes": [
+        null,
+        null,
+        [
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ]
+      ],
+      "baseline": {
+        "delta": [
+          0,
+          0,
+          12
+        ],
+        "range": [
+          0,
+          59
+        ]
+      }
+    },
+    "LeftLittleDIP": {
+      "parent": "LeftLittlePIP",
+      "position": [
+        0,
+        -0.019,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        78
+      ],
+      "digitBounds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          78
+        ]
+      ],
+      "anatomicalAngles": [
+        0,
+        0,
+        0
+      ],
+      "children": [
+        "LeftLittleTip"
+      ],
+      "landmark": [
+        0.326642764,
+        0.705279148,
+        -0.000731459
+      ],
+      "axes": [
+        null,
+        null,
+        [
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ]
+      ],
+      "baseline": {
+        "delta": [
+          0,
+          0,
+          12
+        ],
+        "range": [
+          0,
+          30
+        ]
+      }
+    },
+    "LeftLittleTip": {
+      "parent": "LeftLittleDIP",
+      "position": [
+        0,
+        -0.016,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        0
+      ],
+      "digitBounds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "anatomicalAngles": [
+        0,
+        0,
+        0
+      ],
+      "children": [],
+      "landmark": [
+        0.329951127,
+        0.689714521,
+        -0.002403915
+      ],
+      "axes": [
+        null,
+        null,
+        null
+      ],
+      "baseline": {
+        "delta": [
+          0,
+          0,
+          0
+        ],
+        "range": [
+          0,
+          0.000002415
+        ]
+      }
+    },
+    "RightHip": {
+      "parent": "Pelvis",
+      "position": [
+        -0.094,
+        0,
+        0
+      ],
+      "rotation": [
+        -0.037971984,
+        0,
+        -0.031635126,
+        0.998777927
+      ],
+      "editLimits": [
+        78,
+        48,
+        46
+      ],
+      "children": [
+        "RightKnee"
+      ],
+      "landmark": [
+        -0.094,
+        0.954,
+        0
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ]
+      ],
+      "baseline": {
+        "delta": [
+          12,
+          12,
+          12
+        ],
+        "range": [
+          0.454838949,
+          147.720049307
+        ]
+      }
+    },
+    "RightKnee": {
+      "parent": "RightHip",
+      "position": [
+        0,
+        -0.44,
+        0
+      ],
+      "rotation": [
+        0.076340511,
+        -0.007110461,
+        0.005382441,
+        0.997041923
+      ],
+      "editLimits": [
+        165,
+        14,
+        0
+      ],
+      "children": [
+        "RightAnkle"
+      ],
+      "landmark": [
+        -0.12180489,
+        0.516149534,
+        0.03337451
+      ],
+      "axes": [
+        [
+          {
+            "travel": 8.778277658,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        [
+          {
+            "travel": 1.463046276,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 1.463046276,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        null
+      ],
+      "baseline": {
+        "delta": [
+          12,
+          0,
+          0
+        ],
+        "range": [
+          6.087749277,
+          166.402070933
+        ]
+      }
+    },
+    "RightAnkle": {
+      "parent": "RightKnee",
+      "position": [
+        0,
+        -0.435,
+        0
+      ],
+      "rotation": [
+        -0.038162617,
+        0.009312431,
+        0.025895686,
+        0.99889254
+      ],
+      "editLimits": [
+        40,
+        24,
+        20
+      ],
+      "children": [
+        "RightHeel",
+        "RightMidfoot",
+        "RightToe"
+      ],
+      "landmark": [
+        -0.144,
+        0.083,
+        0
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": [
+              "Right sole"
+            ]
+          },
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": [
+              "Right sole"
+            ]
+          }
+        ],
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        [
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": [
+              "Right sole"
+            ]
+          },
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": [
+              "Right sole"
+            ]
+          }
+        ]
+      ],
+      "baseline": {
+        "delta": [
+          12,
+          12,
+          12
+        ],
+        "range": [
+          0.221884535,
+          105.90327618
+        ]
+      }
+    },
+    "RightHeel": {
+      "parent": "RightAnkle",
+      "position": [
+        0,
+        -0.034,
+        -0.022
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        0
+      ],
+      "children": [],
+      "landmark": [
+        -0.144,
+        0.049,
+        -0.022
+      ],
+      "axes": [
+        null,
+        null,
+        null
+      ],
+      "baseline": null
+    },
+    "RightMidfoot": {
+      "parent": "RightAnkle",
+      "position": [
+        0,
+        -0.032,
+        0.044
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        12,
+        6,
+        10
+      ],
+      "children": [
+        "RightForefoot"
+      ],
+      "landmark": [
+        -0.144,
+        0.051,
+        0.044
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": [
+              "Right sole"
+            ]
+          }
+        ],
+        [
+          {
+            "travel": 6,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 6,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        [
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": [
+              "Right sole"
+            ]
+          },
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": [
+              "Right sole"
+            ]
+          }
+        ]
+      ],
+      "baseline": null
+    },
+    "RightForefoot": {
+      "parent": "RightMidfoot",
+      "position": [
+        0,
+        -0.024,
+        0.074
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        15,
+        6,
+        9
+      ],
+      "children": [
+        "RightHalluxMTP",
+        "RightSecondToeMTP",
+        "RightThirdToeMTP",
+        "RightFourthToeMTP",
+        "RightFifthToeMTP"
+      ],
+      "landmark": [
+        -0.144,
+        0.027,
+        0.118
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": [
+              "Right sole"
+            ]
+          }
+        ],
+        [
+          {
+            "travel": 6,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 6,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        [
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": [
+              "Right sole"
+            ]
+          },
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": [
+              "Right sole"
+            ]
+          }
+        ]
+      ],
+      "baseline": null
+    },
+    "RightToe": {
+      "parent": "RightAnkle",
+      "position": [
+        0,
+        -0.044,
+        0.159
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        55,
+        0,
+        0
+      ],
+      "children": [],
+      "landmark": [
+        -0.144,
+        0.039,
+        0.159
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": [
+              "Right sole"
+            ]
+          }
+        ],
+        null,
+        null
+      ],
+      "baseline": {
+        "delta": [
+          12,
+          0,
+          0
+        ],
+        "range": [
+          0,
+          0
+        ]
+      }
+    },
+    "RightHalluxMTP": {
+      "parent": "RightForefoot",
+      "position": [
+        0.036,
+        -0.013,
+        0.023
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        66,
+        3,
+        0
+      ],
+      "children": [
+        "RightHalluxIP"
+      ],
+      "landmark": [
+        -0.108,
+        0.014,
+        0.141
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": [
+              "Right sole"
+            ]
+          }
+        ],
+        [
+          {
+            "travel": 3,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 3,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        null
+      ],
+      "baseline": null
+    },
+    "RightHalluxIP": {
+      "parent": "RightHalluxMTP",
+      "position": [
+        0,
+        0,
+        0.031
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        55,
+        0,
+        0
+      ],
+      "children": [
+        "RightHalluxTip"
+      ],
+      "landmark": [
+        -0.108,
+        0.014,
+        0.172
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": [
+              "Right sole"
+            ]
+          }
+        ],
+        null,
+        null
+      ],
+      "baseline": null
+    },
+    "RightHalluxTip": {
+      "parent": "RightHalluxIP",
+      "position": [
+        0,
+        0,
+        0.023
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        0
+      ],
+      "children": [],
+      "landmark": [
+        -0.108,
+        0.014,
+        0.195
+      ],
+      "axes": [
+        null,
+        null,
+        null
+      ],
+      "baseline": null
+    },
+    "RightSecondToeMTP": {
+      "parent": "RightForefoot",
+      "position": [
+        0.01,
+        -0.016,
+        0.026
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        66,
+        3,
+        0
+      ],
+      "children": [
+        "RightSecondToePIP"
+      ],
+      "landmark": [
+        -0.134,
+        0.011,
+        0.144
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": [
+              "Right sole"
+            ]
+          }
+        ],
+        [
+          {
+            "travel": 3,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 3,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        null
+      ],
+      "baseline": null
+    },
+    "RightSecondToePIP": {
+      "parent": "RightSecondToeMTP",
+      "position": [
+        0,
+        0,
+        0.024
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        55,
+        0,
+        0
+      ],
+      "children": [
+        "RightSecondToeDIP"
+      ],
+      "landmark": [
+        -0.134,
+        0.011,
+        0.168
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": [
+              "Right sole"
+            ]
+          }
+        ],
+        null,
+        null
+      ],
+      "baseline": null
+    },
+    "RightSecondToeDIP": {
+      "parent": "RightSecondToePIP",
+      "position": [
+        0,
+        0,
+        0.015
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        55,
+        0,
+        0
+      ],
+      "children": [
+        "RightSecondToeTip"
+      ],
+      "landmark": [
+        -0.134,
+        0.011,
+        0.183
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": [
+              "Right sole"
+            ]
+          }
+        ],
+        null,
+        null
+      ],
+      "baseline": null
+    },
+    "RightSecondToeTip": {
+      "parent": "RightSecondToeDIP",
+      "position": [
+        0,
+        0,
+        0.012
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        0
+      ],
+      "children": [],
+      "landmark": [
+        -0.134,
+        0.011,
+        0.195
+      ],
+      "axes": [
+        null,
+        null,
+        null
+      ],
+      "baseline": null
+    },
+    "RightThirdToeMTP": {
+      "parent": "RightForefoot",
+      "position": [
+        -0.0115,
+        -0.0169,
+        0.023
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        66,
+        3,
+        0
+      ],
+      "children": [
+        "RightThirdToePIP"
+      ],
+      "landmark": [
+        -0.1555,
+        0.0101,
+        0.141
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": [
+              "Right sole"
+            ]
+          }
+        ],
+        [
+          {
+            "travel": 3,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 3,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        null
+      ],
+      "baseline": null
+    },
+    "RightThirdToePIP": {
+      "parent": "RightThirdToeMTP",
+      "position": [
+        0,
+        0,
+        0.022
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        55,
+        0,
+        0
+      ],
+      "children": [
+        "RightThirdToeDIP"
+      ],
+      "landmark": [
+        -0.1555,
+        0.0101,
+        0.163
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": [
+              "Right sole"
+            ]
+          }
+        ],
+        null,
+        null
+      ],
+      "baseline": null
+    },
+    "RightThirdToeDIP": {
+      "parent": "RightThirdToePIP",
+      "position": [
+        0,
+        0,
+        0.014
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        55,
+        0,
+        0
+      ],
+      "children": [
+        "RightThirdToeTip"
+      ],
+      "landmark": [
+        -0.1555,
+        0.0101,
+        0.177
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": [
+              "Right sole"
+            ]
+          }
+        ],
+        null,
+        null
+      ],
+      "baseline": null
+    },
+    "RightThirdToeTip": {
+      "parent": "RightThirdToeDIP",
+      "position": [
+        0,
+        0,
+        0.011
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        0
+      ],
+      "children": [],
+      "landmark": [
+        -0.1555,
+        0.0101,
+        0.188
+      ],
+      "axes": [
+        null,
+        null,
+        null
+      ],
+      "baseline": null
+    },
+    "RightFourthToeMTP": {
+      "parent": "RightForefoot",
+      "position": [
+        -0.031,
+        -0.0176,
+        0.018
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        66,
+        3,
+        0
+      ],
+      "children": [
+        "RightFourthToePIP"
+      ],
+      "landmark": [
+        -0.175,
+        0.0094,
+        0.136
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": [
+              "Right sole"
+            ]
+          }
+        ],
+        [
+          {
+            "travel": 3,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 3,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        null
+      ],
+      "baseline": null
+    },
+    "RightFourthToePIP": {
+      "parent": "RightFourthToeMTP",
+      "position": [
+        0,
+        0,
+        0.02
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        55,
+        0,
+        0
+      ],
+      "children": [
+        "RightFourthToeDIP"
+      ],
+      "landmark": [
+        -0.175,
+        0.0094,
+        0.156
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": [
+              "Right sole"
+            ]
+          }
+        ],
+        null,
+        null
+      ],
+      "baseline": null
+    },
+    "RightFourthToeDIP": {
+      "parent": "RightFourthToePIP",
+      "position": [
+        0,
+        0,
+        0.012
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        55,
+        0,
+        0
+      ],
+      "children": [
+        "RightFourthToeTip"
+      ],
+      "landmark": [
+        -0.175,
+        0.0094,
+        0.168
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": [
+              "Right sole"
+            ]
+          }
+        ],
+        null,
+        null
+      ],
+      "baseline": null
+    },
+    "RightFourthToeTip": {
+      "parent": "RightFourthToeDIP",
+      "position": [
+        0,
+        0,
+        0.01
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        0
+      ],
+      "children": [],
+      "landmark": [
+        -0.175,
+        0.0094,
+        0.178
+      ],
+      "axes": [
+        null,
+        null,
+        null
+      ],
+      "baseline": null
+    },
+    "RightFifthToeMTP": {
+      "parent": "RightForefoot",
+      "position": [
+        -0.0485,
+        -0.0181,
+        0.009
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        66,
+        3,
+        0
+      ],
+      "children": [
+        "RightFifthToePIP"
+      ],
+      "landmark": [
+        -0.1925,
+        0.0089,
+        0.127
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": [
+              "Right sole"
+            ]
+          }
+        ],
+        [
+          {
+            "travel": 3,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 3,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        null
+      ],
+      "baseline": null
+    },
+    "RightFifthToePIP": {
+      "parent": "RightFifthToeMTP",
+      "position": [
+        0,
+        0,
+        0.0175
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        55,
+        0,
+        0
+      ],
+      "children": [
+        "RightFifthToeDIP"
+      ],
+      "landmark": [
+        -0.1925,
+        0.0089,
+        0.1445
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": [
+              "Right sole"
+            ]
+          }
+        ],
+        null,
+        null
+      ],
+      "baseline": null
+    },
+    "RightFifthToeDIP": {
+      "parent": "RightFifthToePIP",
+      "position": [
+        0,
+        0,
+        0.011
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        55,
+        0,
+        0
+      ],
+      "children": [
+        "RightFifthToeTip"
+      ],
+      "landmark": [
+        -0.1925,
+        0.0089,
+        0.1555
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": [
+              "Right sole"
+            ]
+          }
+        ],
+        null,
+        null
+      ],
+      "baseline": null
+    },
+    "RightFifthToeTip": {
+      "parent": "RightFifthToeDIP",
+      "position": [
+        0,
+        0,
+        0.009
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        0
+      ],
+      "children": [],
+      "landmark": [
+        -0.1925,
+        0.0089,
+        0.1645
+      ],
+      "axes": [
+        null,
+        null,
+        null
+      ],
+      "baseline": null
+    },
+    "RightClavicle": {
+      "parent": "Thorax",
+      "position": [
+        -0.032,
+        0.127,
+        0.059
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        12,
+        21,
+        21
+      ],
+      "children": [
+        "RightScapula",
+        "RightShoulder"
+      ],
+      "landmark": [
+        -0.032,
+        1.415,
+        0.059
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ]
+      ],
+      "baseline": {
+        "delta": [
+          12,
+          12,
+          12
+        ],
+        "range": [
+          0,
+          30.531801417
+        ]
+      }
+    },
+    "RightScapula": {
+      "parent": "RightClavicle",
+      "position": [
+        -0.082,
+        -0.056,
+        -0.12
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        0
+      ],
+      "children": [],
+      "landmark": [
+        -0.114,
+        1.359,
+        -0.061
+      ],
+      "axes": [
+        null,
+        null,
+        null
+      ],
+      "baseline": null
+    },
+    "RightShoulder": {
+      "parent": "RightClavicle",
+      "position": [
+        -0.154,
+        -0.024,
+        -0.06
+      ],
+      "rotation": [
+        0,
+        0,
+        -0.104528463,
+        0.994521895
+      ],
+      "editLimits": [
+        105,
+        73,
+        103
+      ],
+      "children": [
+        "RightElbow"
+      ],
+      "landmark": [
+        -0.186,
+        1.391,
+        -0.001
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ]
+      ],
+      "baseline": {
+        "delta": [
+          12,
+          12,
+          12
+        ],
+        "range": [
+          7,
+          180
+        ]
+      }
+    },
+    "RightElbow": {
+      "parent": "RightShoulder",
+      "position": [
+        0,
+        -0.305,
+        0
+      ],
+      "rotation": [
+        -0.052335956,
+        0,
+        0,
+        0.998629535
+      ],
+      "editLimits": [
+        146,
+        85,
+        0
+      ],
+      "children": [
+        "RightWrist"
+      ],
+      "landmark": [
+        -0.249413066,
+        1.092664982,
+        -0.001
+      ],
+      "axes": [
+        [
+          {
+            "travel": 6,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        null
+      ],
+      "baseline": {
+        "delta": [
+          12,
+          12,
+          0
+        ],
+        "range": [
+          0,
+          125.508095627
+        ]
+      }
+    },
+    "RightWrist": {
+      "parent": "RightElbow",
+      "position": [
+        0,
+        -0.259,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        26,
+        0,
+        70
+      ],
+      "children": [
+        "RightHand"
+      ],
+      "landmark": [
+        -0.302967202,
+        0.840712577,
+        0.026072872
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        null,
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ]
+      ],
+      "baseline": {
+        "delta": [
+          12,
+          0,
+          12
+        ],
+        "range": [
+          0,
+          81.607118894
+        ]
+      }
+    },
+    "RightHand": {
+      "parent": "RightWrist",
+      "position": [
+        0,
+        -0.048,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        8,
+        0,
+        8
+      ],
+      "children": [
+        "RightThumbCMC",
+        "RightIndexMCP",
+        "RightMiddleMCP",
+        "RightRingMCP",
+        "RightLittleMCP"
+      ],
+      "landmark": [
+        -0.312892293,
+        0.794018696,
+        0.031090238
+      ],
+      "axes": [
+        [
+          {
+            "travel": 8,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 8,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        null,
+        [
+          {
+            "travel": 8,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 8,
+            "bounded": true,
+            "rejected": []
+          }
+        ]
+      ],
+      "baseline": {
+        "delta": [
+          8,
+          0,
+          8
+        ],
+        "range": [
+          0,
+          0.000002415
+        ]
+      }
+    },
+    "RightThumbCMC": {
+      "parent": "RightHand",
+      "position": [
+        0.003,
+        0.013,
+        0.026
+      ],
+      "rotation": [
+        -0.406736643,
+        0,
+        0,
+        0.913545458
+      ],
+      "editLimits": [
+        42,
+        70,
+        56
+      ],
+      "digitBounds": [
+        [
+          -42,
+          42
+        ],
+        [
+          -12,
+          70
+        ],
+        [
+          0,
+          56
+        ]
+      ],
+      "anatomicalAngles": [
+        0,
+        0,
+        0
+      ],
+      "children": [
+        "RightThumbMCP"
+      ],
+      "landmark": [
+        -0.306704755,
+        0.808699571,
+        0.055588937
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": [
+              "Right"
+            ]
+          }
+        ],
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        [
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ]
+      ],
+      "baseline": {
+        "delta": [
+          12,
+          12,
+          12
+        ],
+        "range": [
+          20.651166999,
+          48.451035044
+        ]
+      }
+    },
+    "RightThumbMCP": {
+      "parent": "RightThumbCMC",
+      "position": [
+        0,
+        -0.041,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        70
+      ],
+      "digitBounds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          -12,
+          70
+        ]
+      ],
+      "anatomicalAngles": [
+        0,
+        0,
+        0
+      ],
+      "children": [
+        "RightThumbIP"
+      ],
+      "landmark": [
+        -0.31171526,
+        0.785127001,
+        0.088758634
+      ],
+      "axes": [
+        null,
+        null,
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ]
+      ],
+      "baseline": {
+        "delta": [
+          0,
+          0,
+          12
+        ],
+        "range": [
+          0,
+          35.5
+        ]
+      }
+    },
+    "RightThumbIP": {
+      "parent": "RightThumbMCP",
+      "position": [
+        0,
+        -0.031,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        70
+      ],
+      "digitBounds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          70
+        ]
+      ],
+      "anatomicalAngles": [
+        0,
+        0,
+        0
+      ],
+      "children": [
+        "RightThumbTip"
+      ],
+      "landmark": [
+        -0.31550369,
+        0.767303838,
+        0.113838161
+      ],
+      "axes": [
+        null,
+        null,
+        [
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ]
+      ],
+      "baseline": {
+        "delta": [
+          0,
+          0,
+          12
+        ],
+        "range": [
+          0,
+          64.5
+        ]
+      }
+    },
+    "RightThumbTip": {
+      "parent": "RightThumbIP",
+      "position": [
+        0,
+        -0.024,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        0
+      ],
+      "digitBounds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "anatomicalAngles": [
+        0,
+        0,
+        0
+      ],
+      "children": [],
+      "landmark": [
+        -0.318436668,
+        0.753505261,
+        0.133254569
+      ],
+      "axes": [
+        null,
+        null,
+        null
+      ],
+      "baseline": {
+        "delta": [
+          0,
+          0,
+          0
+        ],
+        "range": [
+          0,
+          0.000002415
+        ]
+      }
+    },
+    "RightIndexMCP": {
+      "parent": "RightHand",
+      "position": [
+        0.005,
+        -0.043,
+        0.03
+      ],
+      "rotation": [
+        -0.052335956,
+        0,
+        0,
+        0.998629535
+      ],
+      "editLimits": [
+        18,
+        0,
+        90
+      ],
+      "digitBounds": [
+        [
+          -18,
+          18
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          -12,
+          90
+        ]
+      ],
+      "anatomicalAngles": [
+        0,
+        0,
+        0
+      ],
+      "children": [
+        "RightIndexPIP"
+      ],
+      "landmark": [
+        -0.316240802,
+        0.754216529,
+        0.065420619
+      ],
+      "axes": [
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": [
+              "Right"
+            ]
+          }
+        ],
+        null,
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ]
+      ],
+      "baseline": {
+        "delta": [
+          0,
+          0,
+          12
+        ],
+        "range": [
+          6,
+          13.445973163
+        ]
+      }
+    },
+    "RightIndexPIP": {
+      "parent": "RightIndexMCP",
+      "position": [
+        0,
+        -0.04,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        105
+      ],
+      "digitBounds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          105
+        ]
+      ],
+      "anatomicalAngles": [
+        0,
+        0,
+        0
+      ],
+      "children": [
+        "RightIndexDIP"
+      ],
+      "landmark": [
+        -0.324375535,
+        0.71594562,
+        0.073737087
+      ],
+      "axes": [
+        null,
+        null,
+        [
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ]
+      ],
+      "baseline": {
+        "delta": [
+          0,
+          0,
+          12
+        ],
+        "range": [
+          0,
+          74
+        ]
+      }
+    },
+    "RightIndexDIP": {
+      "parent": "RightIndexPIP",
+      "position": [
+        0,
+        -0.024,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        78
+      ],
+      "digitBounds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          78
+        ]
+      ],
+      "anatomicalAngles": [
+        0,
+        0,
+        0
+      ],
+      "children": [
+        "RightIndexTip"
+      ],
+      "landmark": [
+        -0.329256375,
+        0.692983075,
+        0.078726967
+      ],
+      "axes": [
+        null,
+        null,
+        [
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ]
+      ],
+      "baseline": {
+        "delta": [
+          0,
+          0,
+          12
+        ],
+        "range": [
+          0,
+          38
+        ]
+      }
+    },
+    "RightIndexTip": {
+      "parent": "RightIndexDIP",
+      "position": [
+        0,
+        -0.018,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        0
+      ],
+      "digitBounds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "anatomicalAngles": [
+        0,
+        0,
+        0
+      ],
+      "children": [],
+      "landmark": [
+        -0.332917004,
+        0.675761165,
+        0.082469378
+      ],
+      "axes": [
+        null,
+        null,
+        null
+      ],
+      "baseline": {
+        "delta": [
+          0,
+          0,
+          0
+        ],
+        "range": [
+          0,
+          0.000003415
+        ]
+      }
+    },
+    "RightMiddleMCP": {
+      "parent": "RightHand",
+      "position": [
+        0.005,
+        -0.047,
+        0.0095
+      ],
+      "rotation": [
+        -0.008726535,
+        0,
+        0,
+        0.999961923
+      ],
+      "editLimits": [
+        18,
+        0,
+        90
+      ],
+      "digitBounds": [
+        [
+          -18,
+          18
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          -12,
+          90
+        ]
+      ],
+      "anatomicalAngles": [
+        0,
+        0,
+        0
+      ],
+      "children": [
+        "RightMiddlePIP"
+      ],
+      "landmark": [
+        -0.317513413,
+        0.748229365,
+        0.045451034
+      ],
+      "axes": [
+        [
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": [
+              "Right"
+            ]
+          },
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": [
+              "Right"
+            ]
+          }
+        ],
+        null,
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ]
+      ],
+      "baseline": {
+        "delta": [
+          0,
+          0,
+          12
+        ],
+        "range": [
+          1,
+          12.041442683
+        ]
+      }
+    },
+    "RightMiddlePIP": {
+      "parent": "RightMiddleMCP",
+      "position": [
+        0,
+        -0.044,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        105
+      ],
+      "digitBounds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          105
+        ]
+      ],
+      "anatomicalAngles": [
+        0,
+        0,
+        0
+      ],
+      "children": [
+        "RightMiddleDIP"
+      ],
+      "landmark": [
+        -0.326593339,
+        0.705511673,
+        0.050813285
+      ],
+      "axes": [
+        null,
+        null,
+        [
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ]
+      ],
+      "baseline": {
+        "delta": [
+          0,
+          0,
+          12
+        ],
+        "range": [
+          0,
+          83
+        ]
+      }
+    },
+    "RightMiddleDIP": {
+      "parent": "RightMiddlePIP",
+      "position": [
+        0,
+        -0.026,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        78
+      ],
+      "digitBounds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          78
+        ]
+      ],
+      "anatomicalAngles": [
+        0,
+        0,
+        0
+      ],
+      "children": [
+        "RightMiddleTip"
+      ],
+      "landmark": [
+        -0.33195875,
+        0.6802694,
+        0.053981888
+      ],
+      "axes": [
+        null,
+        null,
+        [
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ]
+      ],
+      "baseline": {
+        "delta": [
+          0,
+          0,
+          12
+        ],
+        "range": [
+          0,
+          38
+        ]
+      }
+    },
+    "RightMiddleTip": {
+      "parent": "RightMiddleDIP",
+      "position": [
+        0,
+        -0.019,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        0
+      ],
+      "digitBounds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "anatomicalAngles": [
+        0,
+        0,
+        0
+      ],
+      "children": [],
+      "landmark": [
+        -0.335879627,
+        0.661823124,
+        0.056297406
+      ],
+      "axes": [
+        null,
+        null,
+        null
+      ],
+      "baseline": {
+        "delta": [
+          0,
+          0,
+          0
+        ],
+        "range": [
+          0,
+          0.000001708
+        ]
+      }
+    },
+    "RightRingMCP": {
+      "parent": "RightHand",
+      "position": [
+        0.005,
+        -0.043,
+        -0.011
+      ],
+      "rotation": [
+        0.034899497,
+        0,
+        0,
+        0.999390827
+      ],
+      "editLimits": [
+        18,
+        0,
+        90
+      ],
+      "digitBounds": [
+        [
+          -18,
+          18
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          -12,
+          90
+        ]
+      ],
+      "anatomicalAngles": [
+        0,
+        0,
+        0
+      ],
+      "children": [
+        "RightRingPIP"
+      ],
+      "landmark": [
+        -0.317131842,
+        0.750024514,
+        0.024645221
+      ],
+      "axes": [
+        [
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": [
+              "Right"
+            ]
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": [
+              "Right"
+            ]
+          }
+        ],
+        null,
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ]
+      ],
+      "baseline": {
+        "delta": [
+          12,
+          0,
+          12
+        ],
+        "range": [
+          4,
+          10.980100371
+        ]
+      }
+    },
+    "RightRingPIP": {
+      "parent": "RightRingMCP",
+      "position": [
+        0,
+        -0.041,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        105
+      ],
+      "digitBounds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          105
+        ]
+      ],
+      "anatomicalAngles": [
+        0,
+        0,
+        0
+      ],
+      "children": [
+        "RightRingDIP"
+      ],
+      "landmark": [
+        -0.325651029,
+        0.709944893,
+        0.026076101
+      ],
+      "axes": [
+        null,
+        null,
+        [
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ]
+      ],
+      "baseline": {
+        "delta": [
+          0,
+          0,
+          12
+        ],
+        "range": [
+          0,
+          77
+        ]
+      }
+    },
+    "RightRingDIP": {
+      "parent": "RightRingPIP",
+      "position": [
+        0,
+        -0.024,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        78
+      ],
+      "digitBounds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          78
+        ]
+      ],
+      "anatomicalAngles": [
+        0,
+        0,
+        0
+      ],
+      "children": [
+        "RightRingTip"
+      ],
+      "landmark": [
+        -0.33063787,
+        0.686483651,
+        0.026913689
+      ],
+      "axes": [
+        null,
+        null,
+        [
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ]
+      ],
+      "baseline": {
+        "delta": [
+          0,
+          0,
+          12
+        ],
+        "range": [
+          0,
+          34
+        ]
+      }
+    },
+    "RightRingTip": {
+      "parent": "RightRingDIP",
+      "position": [
+        0,
+        -0.018,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        0
+      ],
+      "digitBounds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "anatomicalAngles": [
+        0,
+        0,
+        0
+      ],
+      "children": [],
+      "landmark": [
+        -0.334378,
+        0.66888772,
+        0.02754188
+      ],
+      "axes": [
+        null,
+        null,
+        null
+      ],
+      "baseline": {
+        "delta": [
+          0,
+          0,
+          0
+        ],
+        "range": [
+          0,
+          0.000002415
+        ]
+      }
+    },
+    "RightLittleMCP": {
+      "parent": "RightHand",
+      "position": [
+        0.005,
+        -0.034,
+        -0.03
+      ],
+      "rotation": [
+        0.104528463,
+        0,
+        0,
+        0.994521895
+      ],
+      "editLimits": [
+        18,
+        0,
+        90
+      ],
+      "digitBounds": [
+        [
+          -18,
+          18
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          -12,
+          90
+        ]
+      ],
+      "anatomicalAngles": [
+        0,
+        0,
+        0
+      ],
+      "children": [
+        "RightLittlePIP"
+      ],
+      "landmark": [
+        -0.315683809,
+        0.756836976,
+        0.004808549
+      ],
+      "axes": [
+        [
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": [
+              "Right"
+            ]
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ],
+        null,
+        [
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ]
+      ],
+      "baseline": {
+        "delta": [
+          12,
+          0,
+          12
+        ],
+        "range": [
+          12,
+          21.442049552
+        ]
+      }
+    },
+    "RightLittlePIP": {
+      "parent": "RightLittleMCP",
+      "position": [
+        0,
+        -0.034,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        105
+      ],
+      "digitBounds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          105
+        ]
+      ],
+      "anatomicalAngles": [
+        0,
+        0,
+        0
+      ],
+      "children": [
+        "RightLittleDIP"
+      ],
+      "landmark": [
+        -0.322714082,
+        0.723762143,
+        0.001254581
+      ],
+      "axes": [
+        null,
+        null,
+        [
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ]
+      ],
+      "baseline": {
+        "delta": [
+          0,
+          0,
+          12
+        ],
+        "range": [
+          0,
+          59
+        ]
+      }
+    },
+    "RightLittleDIP": {
+      "parent": "RightLittlePIP",
+      "position": [
+        0,
+        -0.019,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        78
+      ],
+      "digitBounds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          78
+        ]
+      ],
+      "anatomicalAngles": [
+        0,
+        0,
+        0
+      ],
+      "children": [
+        "RightLittleTip"
+      ],
+      "landmark": [
+        -0.326642764,
+        0.705279148,
+        -0.000731459
+      ],
+      "axes": [
+        null,
+        null,
+        [
+          {
+            "travel": 0,
+            "bounded": true,
+            "rejected": []
+          },
+          {
+            "travel": 12,
+            "bounded": true,
+            "rejected": []
+          }
+        ]
+      ],
+      "baseline": {
+        "delta": [
+          0,
+          0,
+          12
+        ],
+        "range": [
+          0,
+          30
+        ]
+      }
+    },
+    "RightLittleTip": {
+      "parent": "RightLittleDIP",
+      "position": [
+        0,
+        -0.016,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "editLimits": [
+        0,
+        0,
+        0
+      ],
+      "digitBounds": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "anatomicalAngles": [
+        0,
+        0,
+        0
+      ],
+      "children": [],
+      "landmark": [
+        -0.329951127,
+        0.689714521,
+        -0.002403915
+      ],
+      "axes": [
+        null,
+        null,
+        null
+      ],
+      "baseline": {
+        "delta": [
+          0,
+          0,
+          0
+        ],
+        "range": [
+          0,
+          0.000002415
+        ]
+      }
+    }
+  }
+}

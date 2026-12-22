@@ -1,0 +1,24 @@
+{
+  "browser": "159.0.8154.113",
+  "Turnaround": {
+    "panels": 18,
+    "matchingProjectionPairs": 12
+  },
+  "Regions": {
+    "panels": 18,
+    "matchingProjectionPairs": 12
+  },
+  "Postures": {
+    "panels": 49,
+    "matchingProjectionPairs": 0
+  },
+  "C03": {
+    "panels": 8,
+    "matchingProjectionPairs": 0
+  },
+  "Contacts": {
+    "panels": 9,
+    "matchingProjectionPairs": 0
+  },
+  "errors": []
+}

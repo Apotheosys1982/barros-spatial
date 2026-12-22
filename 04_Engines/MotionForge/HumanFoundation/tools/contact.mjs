@@ -56,5 +56,5 @@ for(const i of [34,44,47,26,27,28,29]){
 const reject=evaluate(poses[44],undefined,0,{solver:new ContactSolver({support:35})})
 assert(reject.contacts.filter(c=>c.normal).every(c=>!c.result.locked&&c.result.angle<35.001))
 report.limitRejection=true
-fs.writeFileSync('proof/contact.json',JSON.stringify(report,null,2))
+fs.writeFileSync('proof/integrity/contact.json',JSON.stringify(report,null,2))
 for(const r of Object.values(report.motion))assert(!r.failures&&r.reach<1e-6&&r.drift<1e-6&&(r.lowestJoint??1)>=0&&(r.low??1)>=0&&r.min>-.00001&&r.peakGap<.001)

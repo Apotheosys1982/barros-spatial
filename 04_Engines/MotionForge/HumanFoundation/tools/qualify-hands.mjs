@@ -56,5 +56,5 @@ for(const i of [0,8,26,27,28,29,34,38,44,47]){
  assert(row.min>=0,p.id);r.min=Math.min(r.min,row.min)
 }
 console.log('checked',r.tests.length,Object.keys(r.cases).length,r.min)
-fs.writeFileSync('proof/digits.json',JSON.stringify(r,null,2))
+fs.writeFileSync('proof/integrity/digits.json',JSON.stringify(r,null,2))
 fs.writeFileSync('HandProfiles.json',JSON.stringify({digits,gestures,units:'metres and degrees',fields:['base flexion','second flexion','third flexion','spread delta','thumb opposition']},null,2))

@@ -26,5 +26,5 @@ await open(async(p,errors,version)=>{
  })}finally{clearTimeout(timer)}
 })
 info.after=system()
-fs.writeFileSync('proof/performance.json',JSON.stringify(info,null,2))
+fs.writeFileSync('proof/integrity/performance.json',JSON.stringify(info,null,2))
 delete info.sample.intervals;console.log(info)

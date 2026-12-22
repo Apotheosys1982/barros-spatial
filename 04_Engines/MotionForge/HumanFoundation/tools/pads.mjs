@@ -24,4 +24,4 @@ for(let i of [44,40,41,47,48,26,27,28,29]){
 }
 console.log(results)
 for(const row of Object.values(results))for(const value of Object.values(row))assert(Math.abs(value)<=.00005)
-fs.writeFileSync('proof/pads.json',JSON.stringify(results,null,2))
+fs.writeFileSync('proof/integrity/pads.json',JSON.stringify(results,null,2))

@@ -1,3 +1,7 @@
+import {toes,joints,footKey,footLimits,autoBone,appendFoot,sole} from './feet.js'
+import {inspect,center} from './whole.js'
+export * from './feet.js'
+export * from './whole.js'
 import {digitKey,ranges,buildDigits,clearance,digits} from './digits.js'
 export * from './digits.js'
 import {contactSolver} from './contact.js'
@@ -6,6 +10,7 @@ import * as T from 'three'
 import {twoBone} from '../../two-bone.mjs'
 import {poses,profiles,path} from './poses.js'
 export * from './poses.js'
+export * from './sequences.js'
 export const V=(...a)=>new T.Vector3(...a),Q=()=>new T.Quaternion(),rad=Math.PI/180
 const X=V(1,0,0),Y=V(0,1,0),Z=V(0,0,1),down=V(0,-1,0)
 const rot=(x=0,y=0,z=0)=>Q().setFromEuler(new T.Euler(x*rad,y*rad,z*rad,'YXZ'))
@@ -17,9 +22,9 @@ export const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x))
 export const smooth=x=>x*x*(3-2*x)
 const sides=['Left','Right']
 export const lengths={thigh:.44,shin:.435,arm:.305,forearm:.259,hand:.048}
-const properties={Pelvis:[32,56,32],Lumbar:[28,23,25],Thorax:[35,44,28],Cervical:[28,36,23],Head:[39,65,27],Hip:[78,48,46],Knee:[149,0,0],Ankle:[40,24,20],Clavicle:[12,21,21],Shoulder:[105,73,103],Elbow:[146,85,0],Wrist:[26,0,70],Hand:[8,0,8],Toe:[30,0,0]}
+export const properties={Pelvis:[32,56,32],Lumbar:[28,23,25],Thorax:[35,44,28],Cervical:[28,36,23],Head:[39,65,27],Hip:[78,48,46],Knee:[165,14,0],Ankle:[40,24,20],Clavicle:[12,21,21],Shoulder:[105,73,103],Elbow:[146,85,0],Wrist:[26,0,70],Hand:[8,0,8],Toe:[30,0,0]}
 const suffix=k=>k.replace(/^(Left|Right)/,'')
-export const limits=key=>digitKey(key)?ranges(key).map(([lo,hi])=>Math.max(-lo,hi)):properties[suffix(key)]
+export const limits=key=>footKey(key)||autoBone(key)?footLimits(key):digitKey(key)?ranges(key).map(([lo,hi])=>Math.max(-lo,hi)):properties[suffix(key)]
 function chain(base,target,pole,a,b,max){
  const delta=target.clone().sub(base),r=delta.length(),min=Math.sqrt(a*a+b*b+2*a*b*Math.cos(max*rad))
  if(r<1e-6)delta.copy(down)
@@ -38,31 +43,71 @@ export function evaluate(a,b=a,t=0,opt={}){
   const [lean,flex=0,yaw=0,roll=0,nod=0]=p.spine
   return rot(lean+flex*u+(head?nod:0),yaw*u+(head?p.look||0:0),roll*u)
  }
- const pelvis=put('Pelvis',null,V(...lerp(a.root,b.root,t)),qMix(p=>spine(p,0)))
- rel('Lumbar','Pelvis',[0,.157,-.016],qMix(p=>spine(p,.36)))
- rel('Thorax','Lumbar',[0,.177,.016],qMix(p=>spine(p,.81)))
- rel('Cervical','Thorax',[0,.184,-.024],qMix(p=>spine(p,1,true)))
- rel('Head','Cervical',[0,.143,.04],qMix(p=>spine(p,1,true)))
+ const control=opt.edits||{}
+ const orient=(k,q)=>{const edit=control[k];return edit?q.multiply(rot(...edit.map((v,i)=>clamp(v,-limits(k)[i],limits(k)[i])))):q}
+ const root=V(...lerp(a.root,b.root,t)).add(V(...(opt.rootOffset||[0,0,0])))
+ // A low prone transfer needs horizontal space for both fixed-length leg arcs.
+ if((a.prone||b.prone)&&root.y<.51){
+  const ankle=lerp(a.feet[0],b.feet[0],t)
+  const ankleY=Math.max(ankle[1],sole(qMix(p=>rot(...p.feet[0].slice(3))),0))
+  const run=(length,dy)=>Math.sqrt(Math.max(0,length**2-dy**2))
+  const min=ankle[2]+run(lengths.thigh,root.y-.064)+run(lengths.shin,ankleY-.064)-.00045
+  root.z+=Math.max(0,min-root.z)*smooth(clamp((.51-root.y)/.075))
+ }
+ const pelvis=put('Pelvis',null,root,orient('Pelvis',qMix(p=>spine(p,0))))
+ const axial=(u,key)=>{
+  const q=qMix(p=>spine(p,u))
+  for(const [name,gain] of [['Pelvis',1],['Lumbar',1],['Thorax',key==='Lumbar'?.23:1]]){
+   if(control[name])q.multiply(rot(...control[name].map((v,i)=>gain*clamp(v,-limits(name)[i],limits(name)[i]))))
+  }
+  return q
+ }
+ rel('Lumbar','Pelvis',[0,.157,-.016],axial(.36,'Lumbar'))
+ rel('Thorax','Lumbar',[0,.177,.016],axial(.81,'Thorax'))
+ const baseNeck=axial(1,'Cervical')
+ const gaze=qMix(p=>rot(p.spine[4]||0,p.look||0))
+ const neck=orient('Cervical',baseNeck.clone().multiply(Q().slerp(gaze,.57)))
+ rel('Cervical','Thorax',[0,.184,-.024],neck)
+ rel('Head','Cervical',[0,.143,.04],orient('Head',neck.clone().multiply(Q().slerp(gaze,.43))))
  const chest=nodes.Thorax.q
+ // Intermediate deformation frames keep the established control hierarchy intact.
+ for(const [id,parent,next,offset] of [['LowerLumbar','Pelvis','Lumbar',[0,.08,-.008]],['UpperThorax','Thorax','Cervical',[0,.10,-.013]],['UpperCervical','Cervical','Head',[0,.074,.02]],['Ribs','Thorax','Cervical',[0,.043,.021]]]){
+  rel(id,parent,offset,nodes[parent].q.clone().slerp(nodes[next].q,id==='Ribs'?.16:.5))
+ }
  sides.forEach((side,i)=>{
   const s=i?-1:1,add=(k,parent,p,q)=>put(side+k,k==='Hip'||k==='Clavicle'?parent:side+parent,p,q)
   const hip=at(pelvis,nodes.Pelvis.q,s*.094,0,0)
   const foot=p=>V(...p.feet[i].slice(0,3)),goal=foot(a).lerp(foot(b),t)
   const footQ=qMix(p=>rot(...p.feet[i].slice(3)))
-  // Roll over the ball of the foot while changing between sole and instep supports.
-  goal.y=Math.max(goal.y,-V(0,-.053,.131).applyQuaternion(footQ).y+.029,-V(0,-.053,.177).applyQuaternion(footQ).y+.018)
+  const roll=p=>p.board?0:-Math.min(56,Math.max(0,p.feet[i][3]||0))*clamp((.31-p.feet[i][1])/.1)
+  const flex=mix(roll(a),roll(b),t)
+  const minimum=sole(footQ,flex)
+  goal.y=Math.max(goal.y,minimum)
   const pole=V(...lerp(a.poles[i],b.poles[i],t))
   const [knee,ankle]=chain(hip,goal,pole,lengths.thigh,lengths.shin,prof[1])
   const upper=unit(down,knee.clone().sub(hip)),lower=unit(down,ankle.clone().sub(knee))
+  const kneeBend=knee.clone().sub(hip).angleTo(ankle.clone().sub(knee))
+  lower.multiply(rot(0,s*7*Math.sin(kneeBend)))
   add('Hip','Pelvis',hip,upper);add('Knee','Hip',knee,lower);add('Ankle','Knee',ankle,footQ)
-  add('Toe','Ankle',at(ankle,footQ,0,-.044,.159),footQ)
-  contacts.push({joint:side+'Ankle',goal,kind:a.board?'binding':goal.y<=.084?'plant':'target'})
+  appendFoot(s,side,add,footQ,ankle,at,rot,flex)
+  contacts.push({joint:side+'Ankle',goal,kind:a.board?'binding':goal.y<=minimum+.005?'plant':'target'})
   const lift=mix(a.clav,b.clav,t)
   const clav=at(nodes.Thorax.p,chest,s*.032,.127,.059)
-  const clavQ=chest.clone().multiply(rot(0,0,s*lift*19))
+  // Clavicle response is derived from humeral elevation and forward reach.
+  const rhythm=p=>{
+   const [f,r]=p.arms[i]
+   const v=down.clone().applyQuaternion(rot(-f,0,s*r))
+   const elevation=Math.acos(clamp(-v.y,-1,1))/rad
+   return [smooth(clamp((elevation-25)/145)),v.z]
+  }
+  const [over,reach]=lerp(rhythm(a),rhythm(b),t)
+  const manual=(control[side+'Shoulder']||[0,0,0]).map((v,k)=>clamp(v,-properties.Shoulder[k],properties.Shoulder[k]))
+  const extra=clamp((Math.abs(manual[0])+Math.abs(manual[2]))/145)
+  const rise=clamp(Math.max(over,extra,lift))
+  const clavQ=orient(side+'Clavicle',chest.clone().multiply(rot(0,-s*(8*reach-4*clamp(manual[0]/90,-1,1)),s*(14*rise+3*lift))))
   const shoulder=at(clav,clavQ,s*.154,-.024,-.060)
   const weight=mix(+!!a.hands[i],+!!b.hands[i],t)
-  if(weight){
+  if(weight&&!a.forearm){
    // Scapular excursion: swing the clavicle about its medial end only as reach runs out.
    const target=V(...lerp(a.hands[i]||b.hands[i],b.hands[i]||a.hands[i],t).slice(0,3))
    const axis=shoulder.clone().sub(clav).cross(target.clone().sub(clav)).normalize()
@@ -76,6 +121,8 @@ export function evaluate(a,b=a,t=0,opt={}){
    }
   }
   add('Clavicle','Thorax',clav,clavQ)
+  const blade=clavQ.clone().multiply(rot(-6*reach,-s*reach*11,s*rise*28))
+  add('Scapula','Clavicle',at(clav,clavQ,s*.082,-.056,-.12),blade)
   const arm=p=>{
    const [f,r,bend,tw=0,w=0]=p.arms[i]
    return [rot(-f,0,s*r).multiply(rot(0,s*tw)),rot(-Math.min(bend,prof[2])),rot(w)]
@@ -98,7 +145,14 @@ export function evaluate(a,b=a,t=0,opt={}){
    const unedge=rot(-(end.edge||0))
    const to=k=>unedge.clone().multiply(anchor[side+k].q)
    qa.slerp(to('Shoulder'),amt);qb.slerp(to('Elbow'),amt);qh.slerp(to('Wrist'),end.board?amt:smooth(clamp(amt/.79)))
-   if(!end.board){
+   if(end.board){
+    // Clear the knee on the chosen edge before closing the grip.
+    const heel=end.hands[i][2]<0,u=Math.sin(Math.PI*amt)
+    const sweep=rot((heel?-87:-65)*u,0,s*(heel?0:15)*u)
+    qa.premultiply(sweep)
+    const rollAway=heel?rot(-30*u,0,s*15*u).multiply(sweep):sweep
+    qb.premultiply(rollAway);qh.premultiply(rollAway)
+   }else{
     // Stage the palm before loading it. Arc the entire arm upward on approach
     // and release, while preserving elbow flexion and both segment lengths.
     const arc=rot(-27*amt*amt*(1-amt))
@@ -107,8 +161,13 @@ export function evaluate(a,b=a,t=0,opt={}){
    elbow=at(shoulder,qa,0,-lengths.arm,0);wrist=at(elbow,qb,0,-lengths.forearm,0)
   }else if(amt){
    const values=lerp(ha||hb,hb||ha,t),aim=V(...values.slice(0,3))
+   if(a.forearm&&b.forearm){
+    const dz=Math.sqrt(Math.max(0,lengths.arm**2-(shoulder.y-.042)**2))
+    aim.set(shoulder.x,.024,shoulder.z+dz+Math.sqrt(lengths.forearm**2-.018**2))
+    values.splice(0,3,...aim.toArray())
+   }
    const solver=opt.solver||contactSolver,target=solver.target(values,a.board)
-   const [e,w]=chain(shoulder,aim,a.board?V(s*.64,-.36,-.95):V(s*.24,-.18,-1),lengths.arm,lengths.forearm,prof[2])
+   const [e,w]=chain(shoulder,aim,(a.forearm||a.wall)?V(0,-1,0):a.board?V(...(a.guide||[.64,-.36,-.95])).multiply(V(s,1,1)):V(s*.24,-.18,-1),lengths.arm,lengths.forearm,prof[2])
    const {arm:roll,hand,twistDeg,limit}=solver.solve(s,e,w,target)
    rolls[side+'Wrist']=twistDeg
    qa=unit(down,e.clone().sub(shoulder));qb=roll;qh=hand
@@ -124,7 +183,7 @@ export function evaluate(a,b=a,t=0,opt={}){
  for(const n of Object.values(nodes)){world(n.p);n.q.premultiply(global)}
  const edits=opt.edits||{}
  for(const [key,n] of Object.entries(nodes)){
-  if(!edits[key]||digitKey(key))continue
+  if(!edits[key]||digitKey(key)||autoBone(key)||['Pelvis','Lumbar','Thorax','Clavicle','Cervical','Head'].includes(suffix(key)))continue
   const v=edits[key].map((x,i)=>clamp(x,-limits(key)[i],limits(key)[i]))
   if(key.endsWith('Knee')||key.endsWith('Elbow')){
    const isK=key.endsWith('Knee'),u=n.p.clone().sub(nodes[n.parent].p).normalize(),d=down.clone().applyQuaternion(n.q)
@@ -132,11 +191,24 @@ export function evaluate(a,b=a,t=0,opt={}){
    if(axis.lengthSq()<1e-8)axis.copy(X).multiplyScalar(isK?1:-1)
    const change=clamp(angle+v[0],0,isK?prof[1]:prof[2])-angle
    apply(Q().setFromAxisAngle(axis.normalize(),change*rad))
+   if(isK&&v[1])apply(Q().setFromAxisAngle(d,v[1]*rad*clamp((angle+change)/72)))
    if(!isK&&v[1]){
     const wrist=key.replace('Elbow','Wrist')
     apply(Q().setFromAxisAngle(nodes[wrist].p.clone().sub(n.p).normalize(),v[1]*rad))
     rolls[wrist]+=v[1]
    }
+  }else if(key.endsWith('Toe')){
+   const side=key.slice(0,-3)
+   for(const [name] of toes){
+    const joint=nodes[side+name+'MTP']
+    const q=joint.q.clone().multiply(rot(v[0])).multiply(joint.q.clone().invert())
+    for(const k of joints(name)){
+     const part=nodes[side+name+k]
+     if(part!==joint)part.p.sub(joint.p).applyQuaternion(q).add(joint.p)
+     part.q.premultiply(q)
+    }
+   }
+   n.q.multiply(rot(v[0]))
   }else apply(n.q.clone().multiply(rot(...v)).multiply(n.q.clone().invert()))
   function apply(delta){
    for(const [id,node] of Object.entries(nodes)){
@@ -168,7 +240,38 @@ export function evaluate(a,b=a,t=0,opt={}){
   const grasp=(opt.solver||contactSolver).grasp(side,g,nodes,digits)
   if(grasp)grasps[side]=grasp
  }
- return {nodes,grasps,blocked,digitAngles,rolls,contacts,correction:opt.correct===false?0:prof[0],board:a.board,air,edge}
+ const state={nodes,grasps,blocked,digitAngles,rolls,contacts,correction:opt.correct===false?0:prof[0],board:a.board,air,edge}
+ // One bounded root compensation for sideways single-foot balance. Re-solve both legs.
+ if(!opt.rootOffset&&!opt.unbalanced&&(a.balance||b.balance)){
+  const target=nodes[(a.balance||b.balance)+'Ankle'].p,com=center(nodes)
+  const w=mix(+!!a.balance,+!!b.balance,t),shift=clamp((target.x-com.x)*1.1,-.135,.135)*w
+  const forward=clamp((target.z+.062-com.z)*1.1,-.16,.16)*w
+  const reach=Math.hypot(pelvis.x+shift-target.x+((a.balance||b.balance)==='Left'?.094:-.094),pelvis.z+forward-target.z)
+  const drop=clamp(pelvis.y-target.y-Math.sqrt(Math.max(0,.874**2-reach**2)),0,.055)
+  return evaluate(a,b,t,{...opt,rootOffset:[shift,-drop*w,forward]})
+ }
+ // Reject an edited distal chain that newly pushes a planted pad through its support.
+ const editedFeet=Object.keys(edits).filter(k=>footKey(k)||k.endsWith('Ankle'))
+ if(editedFeet.length){
+  const plane=Y.clone().applyQuaternion(global)
+  const excluded=Object.fromEntries(Object.entries(edits).filter(([k])=>!editedFeet.includes(k)))
+  for(const side of sides){
+   const k=side+'Ankle'
+   if(!editedFeet.some(key=>key.startsWith(side)))continue
+   const level=air*plane.y
+   const gap=(name,r)=>nodes[side+name].p.dot(plane)-r-level
+   if(gap('Heel',.048)<-.004||gap('Forefoot',.027)<-.004||toes.some(([toe,,,,r])=>joints(toe).some(id=>gap(toe+id,r)<-.004))){
+    const safe=evaluate(a,b,t,{...opt,edits:excluded})
+    safe.blocked.push(side+' sole')
+    return safe
+   }
+  }
+ }
+ const seat=mix(a.seat||0,b.seat||0,t)
+ state.support=inspect(state,{seat,wall:a.wall??b.wall})
+ state.support.seatZ=mix(a.seatZ||0,b.seatZ||0,t)
+ state.support.rootOffset=opt.rootOffset||[0,0,0]
+ return state
 }
 export function sample(list,x,opt={}){
  const v=clamp(x)*(list.length-1),i=Math.min(list.length-2,Math.floor(v)),t=smooth(v-i)
@@ -183,5 +286,5 @@ export function serialize(state,pose,list,profile){
   landmarks[k]=n.p.toArray()
  }
  const i=list.indexOf(pose)
- return {schema:'MotionForge/HumanFoundation/2',id:pose.id,family:pose.family,profile:profile||pose.profile,bodyScale:1,space:'metres, +Y up, +Z forward, anatomical left +X. Quaternion XYZW',local,landmarks,grasps:state.grasps,blocked:state.blocked,contacts:state.contacts,movementEnvelope:profiles[profile||pose.profile].slice(0,3),entry:list[(i+list.length-1)%list.length]?.id,exit:list[(i+1)%list.length]?.id}
+ return {schema:'MotionForge/HumanFoundation/3',id:pose.id,family:pose.family,profile:profile||pose.profile,bodyScale:1,space:'metres, +Y up, +Z forward, anatomical left +X. Quaternion XYZW',local,landmarks,support:state.support,grasps:state.grasps,blocked:state.blocked,contacts:state.contacts,movementEnvelope:profiles[profile||pose.profile].slice(0,3),entry:list[(i+list.length-1)%list.length]?.id,exit:list[(i+1)%list.length]?.id}
 }

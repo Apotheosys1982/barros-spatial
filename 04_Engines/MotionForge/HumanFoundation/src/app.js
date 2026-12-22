@@ -1,3 +1,8 @@
+import * as old from '../baseline/motion.js'
+import {renderer as legacy} from '../baseline/ink.js'
+import {studies,studyNames} from './sequences.js'
+let previous,study=''
+const baseline=()=>previous??=legacy()
 import {V,rad,poses,byId,library,profiles,sequences,limits,rest,evaluate,path,sample,serialize,clamp,digitKey,handStudy,smooth} from './motion.js'
 import {angles,modes,renderer} from './ink.js'
 import {exportsFor,canvas} from './export.js'
@@ -25,8 +30,8 @@ function fit(reset=false){
  if(studySide){view=ink.handView(state,studySide,yaw,tilt,ratio);dirty=true;autoFrame=true;return}
  view=ink.fit(state,yaw,tilt,ratio)
  if(sequence||comparison==='rest'){
-  const yoga=p.family==='Yoga'
-  view.ctr.set(0,yoga?1.05:1.03,yoga?.26:0)
+  const yoga=study==='E'||(!study&&p.family==='Yoga')
+  view.ctr.set(0,yoga?1.05:1.03,yoga?.26:study==='C'?-.12:0)
   view.span=Math.max(2.34,(yoga?2.32:1.96)/ratio)
  }
  if(comparison)view.span*=1.09
@@ -37,10 +42,10 @@ function render(){
  if(d.width!==w||d.height!==h){d.width=w;d.height=h;if(autoFrame)fit()}
  const cw=comparison?Math.floor(w/2):w
  if(tmp.width!==cw||tmp.height!==h){tmp.width=cw;tmp.height=h}
- const row=(s,m,x)=>{
+ const row=(s,m,x,engine=ink)=>{
   const g=tmp.getContext('2d')
   const spec=studySide?{...view,ctr:ink.handView(s,studySide).ctr.add(view.offset||V())}:view
-  const map=ink.draw(g,s,m,spec,cw,h,$('joint').value)
+  const map=engine.draw(g,s,m,spec,cw,h,$('joint').value,$('sites').checked)
   ctx.drawImage(tmp,x,0)
   return map
  }
@@ -48,15 +53,27 @@ function render(){
   const first=comparison==='rest'?rest:comparison==='correct'?{...state,correction:0}:state
   const left=comparison==='skeleton'?2:comparison==='structure'?1:mode
   const right=['skeleton','structure'].includes(comparison)?0:mode
-  row(first,left,0);lastMap=row(state,right,cw)
+  if(comparison==='baseline'){
+   const config={...opts(),edits:Object.fromEntries(Object.entries(edits).filter(([k])=>k in old.rest.nodes))}
+   // Compare supported C03 anchors exactly, carry the same timeline for derived anchors.
+   const original=v=>poses.includes(v)?old.byId[v.id]:v
+   const prior=sequence?old.sample(list.map(original),percent,config):old.evaluate(original(p),undefined,0,config)
+   row(prior,left,0,baseline())
+  }else row(first,left,0);
+  lastMap=row(state,right,cw)
  }else lastMap=row(state,mode,0)
+ const {warnings,samples,margin,loads}=state.support
+ const count=samples.filter(p=>p.active).length
+ $('report').textContent=(warnings.length?'Check '+warnings.join(' · '):count+' support samples')+' · '+(margin==null?'No support polygon':Math.round(1000*margin)+' mm balance margin')+' · '+Object.entries(loads).map(([k,v])=>k+' '+Math.round(v*100)+'%').join(' ')
+ $('flag').hidden=!warnings.length&&!$('sites').checked
+ $('flag').textContent=warnings.length?'Check '+warnings[0]:count+' contacts · '+(margin==null?'Unsupported':Math.round(1000*margin)+' mm margin')
  const q=current(),sec=percent*dur()
  $('time').textContent=sec.toFixed(2);$('duration').textContent=dur().toFixed(2)+' s';$('seek').value=percent;progress($('seek'),percent)
  $('current').textContent=sequence&&state.t>.015&&state.t<.985?state.a.name+' → '+state.b.name:q.name
  $('active').textContent=names(opts().profile||q.profile)+' · '+modes[mode]
  $('handInfo').hidden=!studySide&&!state.blocked.length
  const c=state.contacts.find(c=>c.joint===studySide+'Wrist')
- $('handInfo').textContent=state.blocked.length?'Edit blocked · digits would intersect':c?Object.values(c.digits).filter(d=>d.engaged).length+' / 5 digit targets · '+(c.result.locked?'Wrist locked':'Wrist released'):'15 digit joints · 5 fingertips'
+ $('handInfo').textContent=state.blocked.length?'Edit blocked · '+state.blocked.join(', ')+' contact conflict':c?Object.values(c.digits).filter(d=>d.engaged).length+' / 5 digit targets · '+(c.result.locked?'Wrist locked':'Wrist released'):'15 digit joints · 5 fingertips'
  dirty=false
 }
 const stop=()=>{playing=false;$('play').innerHTML=icon('play');$('play').title='Play';$('play').ariaLabel='Play'}
@@ -84,7 +101,8 @@ function axes(){
  })
  dirty=true
 }
-function select(q){
+function select(q,key=''){
+ study=key
  stop();sequence=false;p=q;edits={};hands={};transition=null;$('gesture').value='';percent=0
  $('family').value=p.family
  const all=library(p.family)
@@ -95,6 +113,13 @@ function select(q){
  if(!list.some(item=>item.id===p.id))list=[list[0],p,list[0]]
  const ix=list.findIndex(item=>item.id===p.id)
  percent=Math.max(ix,0)/(list.length-1)
+ if(key){
+  $('family').value='Studies'
+  fill('pose',Object.entries(studyNames).map(([k,v])=>[k,k+' · '+v]))
+  $('pose').value=key;list=studies[key];sequence=true;percent=0
+  $('count').textContent='8 studies'
+  if(comparison==='baseline'&&['G','H'].includes(key))compare('off')
+ }
  $('ticks').innerHTML=list.map((q,i)=>`<i style="left:${100*i/(list.length-1)}%"></i>`).join('')
  axes();frame();fit()
 }
@@ -104,7 +129,7 @@ function pass(i){
 }
 fill('gesture',[['','Auto'],...handStudy.map(k=>[k,names(k)])])
 function handFocus(side){
- studySide=side;$('hand').value=side
+ if($('region').value)region('');studySide=side;$('hand').value=side
  $('gesture').value=typeof hands[side]==='string'?hands[side]:''
  $('joint').value=side?side+'IndexMCP':'Cervical'
  if(side) $('camera').value='Front'
@@ -126,10 +151,34 @@ $('gesture').onchange=e=>{
  }
  frame()
 }
-fill('joint',Object.keys(rest.nodes).filter(k=>!k.endsWith('Tip')).map(k=>[k,names(k)]));$('joint').value='Cervical'
+const groups={'Head & neck':'Head|Cervical','Spine & pelvis':'Lumbar|Thorax|Pelvis|Ribs','Shoulders':'Shoulder|Clavicle|Scapula','Arms':'Elbow|Wrist','Hands':'Hand|Thumb|Index|Middle|Ring|Little','Legs':'Hip|Knee|Ankle','Left foot':'^Left(Hallux|.*Toe|Heel|Midfoot|Forefoot|Ankle)','Right foot':'^Right(Hallux|.*Toe|Heel|Midfoot|Forefoot|Ankle)'}
+function region(key){
+ $('region').value=key
+ fill('joint',Object.keys(rest.nodes).filter(k=>!k.endsWith('Tip')&&(!key||new RegExp(groups[key]).test(k))).map(k=>[k,names(k)]))
+}
+region('');$('joint').value='Cervical'
 fill('camera',Object.keys(angles).concat('Orbit').map(k=>[k,k]))
-fill('family',Object.keys(sequences).map(k=>[k,k==='Snowboard'?'Snowboarding':k]))
-$('pose').onchange=e=>select(byId[e.target.value]);$('family').onchange=e=>select(library(e.target.value)[0])
+fill('family',[...Object.keys(sequences).map(k=>[k,k==='Snowboard'?'Snowboarding':k]),['Studies','Movement studies']])
+const studyAt=k=>select(studies[k][0],k)
+$('pose').onchange=e=>study?studyAt(e.target.value):select(byId[e.target.value])
+$('family').onchange=e=>e.target.value==='Studies'?studyAt('A'):select(library(e.target.value)[0])
+fill('region',[['','All regions'],...Object.keys(groups).map(k=>[k,k])])
+$('region').onchange=e=>{
+ const key=e.target.value
+ if(studySide)handFocus('')
+ region(key);axes();fit()
+ if(key.endsWith('foot')){
+  const side=key.split(' ')[0]
+  view.ctr.copy(state.nodes[side+'Forefoot'].p).lerp(state.nodes[side+'Ankle'].p,.32)
+  view.span=Math.max(.36,.23*layout()[1]/layout()[0]);view.yaw=side==='Left'?15:-15;view.tilt=69;autoFrame=false;$('camera').value='Orbit'
+ }
+}
+$('sites').onchange=()=>dirty=true
+$('canonical').onclick=()=>{
+ region('');studySide='';$('hand').value='';$('joint').value='Cervical'
+ $('sites').checked=false;$('correct').checked=true;$('camera').value='Front'
+ select(poses[0]);compare('off');pass(1);fit(true);$('close').click()
+}
 $('passes').onclick=e=>{if(e.target.dataset.mode)pass(+e.target.dataset.mode)}
 $('profile').onchange=()=>{frame();if(autoFrame)fit()}
 $('joint').onchange=axes;$('correct').onchange=frame
@@ -175,7 +224,7 @@ d.onpointerup=e=>{
   const z=Math.hypot((e.x-r.x)*scale-x,(e.y-r.y)*scale)
   if(z<best){target=k;best=z}
  }
- if(target?.endsWith('Tip'))target=target.slice(0,-3)+(target.includes('Thumb')?'IP':'DIP');if(target){$('joint').value=target;axes();if(narrow.matches)$('inspect').click()}
+ if(target?.endsWith('Tip'))target=target.slice(0,-3)+(/Thumb|Hallux/.test(target)?'IP':'DIP');if(target){region('');$('joint').value=target;axes();if(narrow.matches)$('inspect').click()}
 }
 d.onwheel=e=>{e.preventDefault();zoom(Math.exp(e.deltaY*.0015))}
 window.addEventListener('keydown',e=>{
@@ -203,13 +252,13 @@ function compare(id){
  comparison=id==='off'?'':id
  const cap=$('captions');cap.hidden=!comparison
  if(comparison){
-  const labels={rest:['Neutral','Current'],correct:['Linear blend','Corrected'],skeleton:['Skeletal','Silhouette'],structure:['Structural','Silhouette']}[id]
+  const labels={baseline:['C03','Integrity 01'],rest:['Neutral','Current'],correct:['Linear blend','Corrected'],skeleton:['Skeletal','Silhouette'],structure:['Structural','Silhouette']}[id]
   cap.firstChild.textContent=labels[0];cap.lastChild.textContent=labels[1]
   if(id==='correct'){$('correct').checked=true;frame()}
  }
  $('compare').ariaPressed=String(!!comparison);fit()
 }
-$('compare').onclick=()=>menu('Compare',{off:'Single view',rest:'Neutral and current',correct:'Before and after correction',skeleton:'Skeletal and silhouette',structure:'Structural and silhouette'},compare)
+$('compare').onclick=()=>menu('Compare',{off:'Single view',...(['G','H'].includes(study)?{}:{baseline:'C03 and current'}),rest:'Neutral and current',correct:'Before and after correction',skeleton:'Skeletal and silhouette',structure:'Structural and silhouette'},compare)
 function definition(){
  const value=serialize(state,current(),library(p.family),opts().profile)
  return {...value,edits,hands,volumeCorrection:state.correction,sequence:sequence?{from:state.a.id,to:state.b.id,t:state.t,progress:percent}:null}
@@ -253,5 +302,5 @@ function loopFrame(now){
 }
 new ResizeObserver(()=>{dirty=true;if(autoFrame)fit()}).observe(d)
 render()
-window.foundation={handStudy,handFocus,ink,sheet,select,pass,compare,show,stop,render,frame,fit,definition,poses,evaluate,sample,path,angles,canvas,rest,get state(){return state},get view(){return view},get list(){return list},get t(){return percent}}
+window.foundation={studies,studyNames,studyAt,baseline,old,handStudy,handFocus,ink,sheet,select,pass,compare,show,stop,render,frame,fit,definition,poses,evaluate,sample,path,angles,canvas,rest,get state(){return state},get view(){return view},get list(){return list},get t(){return percent}}
 requestAnimationFrame(loopFrame)

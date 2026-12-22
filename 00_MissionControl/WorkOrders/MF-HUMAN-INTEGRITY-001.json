@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "id": "MF-HUMAN-INTEGRITY-001",
+  "revision": "1.2.0",
+  "issuing_authority": "BARROS Mission Control",
+  "assigned_engine": "MotionForge",
+  "objective": "Integrate and audit canonical whole-body articulation, movement and contact while preserving C03.",
+  "authorized_scope": [
+    "Private isolated implementation, evidence, verification and recovery. Operator review required before promotion."
+  ],
+  "required_inputs": [
+    "04_Engines/MotionForge/two-bone.mjs",
+    "04_Engines/MotionForge/attachments.mjs",
+    "04_Engines/InkForge/src/post.glsl",
+    "04_Engines/InkForge/src/vertex.glsl"
+  ],
+  "source_authority": [
+    "04_Engines/MotionForge/HumanFoundation/docs/Integrity.md",
+    "04_Engines/MotionForge/HumanFoundation/proof/integrity/preflight.json"
+  ],
+  "dependencies": [
+    "WebGL2",
+    "Three.js",
+    "esbuild",
+    "Chrome",
+    "Playwright Core",
+    "Node.js",
+    "Python 3",
+    "ffmpeg"
+  ],
+  "implementation_stages": [
+    "Authority",
+    "Preserve",
+    "Anatomy",
+    "Skeleton",
+    "Axial",
+    "Arms",
+    "Hands",
+    "Legs",
+    "Contacts",
+    "Hybrid",
+    "Postures",
+    "Motion",
+    "Passes",
+    "Views",
+    "Lab",
+    "Performance",
+    "Evidence",
+    "Handoff",
+    "Recovery",
+    "Acceptance"
+  ],
+  "resource_constraints": [
+    "No paid acquisition, frozen changes, public release, character production or extended benchmarking"
+  ],
+  "acceptance_criteria": [
+    "Inspect three passes and continuity",
+    "Reference generation",
+    "Explicit operator review",
+    "15 digit bones per hand. Preserve anatomical function across all three passes.",
+    "Preserve all 49 body anchors, eight gestures per hand, 30 finger joints and historical characters",
+    "Review whole-body sequences, feet, support contacts, limits and unresolved findings",
+    "Independent private recovery and operator decision"
+  ],
+  "deliverables": [
+    "04_Engines/MotionForge/HumanFoundation/HumanFoundationLab.html",
+    "04_Engines/MotionForge/HumanFoundation/MotionForge.mjs",
+    "04_Engines/MotionForge/HumanFoundation/Postures.json",
+    "04_Engines/MotionForge/HumanFoundation/HandProfiles.json",
+    "04_Engines/MotionForge/HumanFoundation/docs/Integrity.md",
+    "04_Engines/MotionForge/HumanFoundation/docs/Integrity-AAR.md",
+    "04_Engines/MotionForge/HumanFoundation/docs/Integrity-recovery.md",
+    "04_Engines/MotionForge/HumanFoundation/proof/ledger.jsonl",
+    "04_Engines/MotionForge/HumanFoundation/proof/BLACKBOX.json",
+    "04_Engines/MotionForge/HumanFoundation/proof/integrity/anatomy.json",
+    "04_Engines/MotionForge/HumanFoundation/proof/integrity/whole-body.json",
+    "04_Engines/MotionForge/HumanFoundation/proof/integrity/Movement.mp4",
+    "04_Engines/MotionForge/HumanFoundation/proof/integrity/Turnaround.png",
+    "04_Engines/MotionForge/HumanFoundation/proof/integrity/Regions.png",
+    "04_Engines/MotionForge/HumanFoundation/proof/integrity/Postures.png",
+    "04_Engines/MotionForge/HumanFoundation/proof/integrity/C03.png",
+    "04_Engines/MotionForge/HumanFoundation/proof/integrity/Contacts.png"
+  ],
+  "verification_procedures": [
+    "Offline headless Chrome",
+    "Pose and contact sampling",
+    "Matched views and human review"
+  ],
+  "release_authorization": null,
+  "scope_approval": "John P. Barros III, MF-HUMAN-INTEGRITY-001",
+  "state": "verification_pending",
+  "history": [
+    {
+      "timestamp": "2026-12-22T19:11:27.091400+00:00",
+      "from": "draft",
+      "to": "authorized",
+      "reason": "Record time for operator-directed, isolated private work. Anatomical acceptance pending.",
+      "evidence": [
+        {
+          "path": "04_Engines/MotionForge/HumanFoundation/proof/integrity/preflight.json",
+          "sha256": "aab13172372f5cea85040b0444c48f3c2b79ea912f085082cd6c4720ff7d491d"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-22T19:11:27.091628+00:00",
+      "from": "authorized",
+      "to": "in_progress",
+      "reason": "Record time for operator-directed, isolated private work. Anatomical acceptance pending.",
+      "evidence": [
+        {
+          "path": "04_Engines/MotionForge/HumanFoundation/src/motion.js",
+          "sha256": "2c96825ae9823393a3cc02c068dcada94e52cfe19951396763ec979d4913f7b4"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-22T19:11:27.091676+00:00",
+      "from": "in_progress",
+      "to": "verification_pending",
+      "reason": "Record time for operator-directed, isolated private work. Anatomical acceptance pending.",
+      "evidence": [
+        {
+          "path": "04_Engines/MotionForge/HumanFoundation/proof/BLACKBOX.json",
+          "sha256": "be1b30685ca4c8e577291c156e232655bd101d6dc2fd65c8ad1f3cfba3a8389b"
+        }
+      ]
+    }
+  ]
+}

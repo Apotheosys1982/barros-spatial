@@ -690,31 +690,38 @@
     },
     "motion.human-foundation": {
       "engine": "MotionForge",
-      "version": "1.1.0",
-      "contract": "04_Engines/MotionForge/HumanFoundation/docs/architecture.md",
+      "version": "1.2.0",
+      "contract": "04_Engines/MotionForge/HumanFoundation/docs/Integrity.md",
       "receipt": "04_Engines/MotionForge/HumanFoundation/proof/BLACKBOX.json",
-      "verified_scope": "Connected surface and 63 nodes. Private review, human acceptance pending."
+      "verified_scope": "113 nodes, one continuous surface. Private technical review. Human acceptance pending."
     },
     "motion.poseforge": {
       "engine": "MotionForge",
-      "version": "1.1.0",
-      "contract": "04_Engines/MotionForge/HumanFoundation/docs/architecture.md",
+      "version": "1.2.0",
+      "contract": "04_Engines/MotionForge/HumanFoundation/docs/Integrity.md",
       "receipt": "04_Engines/MotionForge/HumanFoundation/proof/BLACKBOX.json",
-      "verified_scope": "49 poses and eight independent hand shapes. Private review, human acceptance pending."
+      "verified_scope": "49 canonical poses and eight coordinated studies. Private technical review. Human acceptance pending."
     },
     "motion.contact-solver": {
       "engine": "MotionForge",
-      "version": "1.1.0",
-      "contract": "04_Engines/MotionForge/HumanFoundation/docs/architecture.md",
+      "version": "1.2.0",
+      "contract": "04_Engines/MotionForge/HumanFoundation/docs/Integrity.md",
       "receipt": "04_Engines/MotionForge/HumanFoundation/proof/BLACKBOX.json",
-      "verified_scope": "Palm, wrist and digit targets on local floor and board supports. Private review, human acceptance pending."
+      "verified_scope": "Floor, board, wall and seat proxies. Private technical review. Human acceptance pending."
     },
     "motion.canonical-hands": {
       "engine": "MotionForge",
-      "version": "1.1.0",
-      "contract": "04_Engines/MotionForge/HumanFoundation/docs/C03.md",
+      "version": "1.2.0",
+      "contract": "04_Engines/MotionForge/HumanFoundation/docs/Integrity.md",
       "receipt": "04_Engines/MotionForge/HumanFoundation/proof/BLACKBOX.json",
-      "verified_scope": "15 articulation bones and five tips per hand. Private review, human acceptance pending."
+      "verified_scope": "C03 retained, 30 independent digit joints. Private technical review. Human acceptance pending."
+    },
+    "motion.whole-body-integrity": {
+      "engine": "MotionForge",
+      "version": "1.2.0",
+      "contract": "04_Engines/MotionForge/HumanFoundation/docs/Integrity.md",
+      "receipt": "04_Engines/MotionForge/HumanFoundation/proof/BLACKBOX.json",
+      "verified_scope": "Ten articulated toes, axial and limb coupling, sampled balance and motion. Private technical review. Human acceptance pending."
     }
   }
 }

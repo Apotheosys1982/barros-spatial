@@ -1,0 +1,128 @@
+{
+  "desktop": {
+    "version": "159.0.8154.113",
+    "studies": [
+      [
+        10,
+        [],
+        "Turning → Standing"
+      ],
+      [
+        10,
+        [],
+        "Push off → Takeoff"
+      ],
+      [
+        13,
+        [],
+        "Plank → Quadruped"
+      ],
+      [
+        13,
+        [],
+        "Airborne Extension → Weddle"
+      ],
+      [
+        12,
+        [],
+        "Downward Facing Dog"
+      ],
+      [
+        5,
+        [],
+        "Overhead Reach → Rear reach"
+      ],
+      [
+        2,
+        [],
+        "Wall brace → Wall lean"
+      ],
+      [
+        2,
+        [],
+        "Forearm support → Supported shift"
+      ]
+    ],
+    "errors": [],
+    "toe": {
+      "initial": [
+        0.013999999999999962,
+        []
+      ],
+      "extended": [
+        0.04798330111669118,
+        []
+      ],
+      "blocked": [
+        0.013999999999999962,
+        [
+          "Left sole"
+        ]
+      ]
+    },
+    "comparisonPixelDelta": 7884
+  },
+  "chromeTouchEmulation": {
+    "version": "159.0.8154.113",
+    "studies": [
+      [
+        10,
+        [],
+        "Turning → Standing"
+      ],
+      [
+        10,
+        [],
+        "Push off → Takeoff"
+      ],
+      [
+        13,
+        [],
+        "Plank → Quadruped"
+      ],
+      [
+        13,
+        [],
+        "Airborne Extension → Weddle"
+      ],
+      [
+        12,
+        [],
+        "Downward Facing Dog"
+      ],
+      [
+        5,
+        [],
+        "Overhead Reach → Rear reach"
+      ],
+      [
+        2,
+        [],
+        "Wall brace → Wall lean"
+      ],
+      [
+        2,
+        [],
+        "Forearm support → Supported shift"
+      ]
+    ],
+    "errors": [],
+    "toe": {
+      "initial": [
+        0.013999999999999962,
+        []
+      ],
+      "extended": [
+        0.04798330111669118,
+        []
+      ],
+      "blocked": [
+        0.013999999999999962,
+        [
+          "Left sole"
+        ]
+      ]
+    },
+    "comparisonPixelDelta": 2018
+  }
+}

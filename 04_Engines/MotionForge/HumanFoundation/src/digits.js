@@ -54,7 +54,7 @@ export function buildDigits(side,s,nodes,add,rot,at,options,support,grip){
  return semantic
 }
 // Segment distance in world metres. Adjacent metacarpal roots share the palm.
-function gap(a,b,c,d){
+export function gap(a,b,c,d){
  const u=b.clone().sub(a),v=d.clone().sub(c),w=a.clone().sub(c)
  const A=u.lengthSq(),B=u.dot(v),C=v.lengthSq(),D=u.dot(w),E=v.dot(w)
  const sat=x=>Math.max(0,Math.min(1,x))

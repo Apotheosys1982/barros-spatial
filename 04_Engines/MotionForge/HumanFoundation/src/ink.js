@@ -58,7 +58,7 @@ export function renderer(){
   if(state.board){l=Math.max(l,.81+Math.abs(ctr.x));h=Math.max(h,Math.abs(ctr.y-state.air)+.06)}
   return {ctr,span:Math.max(.65,h,(all?Math.max(l,r):l)/ratio)*2.2,yaw,tilt}
  }
- function draw(ctx,s,mode,view,w,h,selected=''){
+ function draw(ctx,s,mode,view,w,h,selected='',support=false){
   prepare(s)
   const {span,yaw,tilt,ctr}=view
   const ratio=w/h
@@ -103,6 +103,20 @@ export function renderer(){
    for(const [key,[x,y]] of Object.entries(points)){
     ctx.beginPath();ctx.arc(x,y,(key===selected?6:digitKey(key)&&!view.hand?1:3.15)*Math.min(size,1.55),0,Math.PI*2)
     ctx.fillStyle=key===selected?'#151619':'white';ctx.fill();ctx.lineWidth=Math.min(1.7,size*1.45);ctx.strokeStyle='#1d2023';ctx.stroke()
+   }
+  }
+  if(support&&!view.hand&&mode!==0&&s.support){
+   ctx.lineWidth=1.6;ctx.strokeStyle='#111';ctx.fillStyle='white'
+   for(const v of s.support.samples)if(v.active){
+    ctx.beginPath();ctx.arc(...xy(v.site),Math.min(5,3*size),0,Math.PI*2);ctx.fill();ctx.stroke()
+   }
+   const [x,y]=xy(s.support.com)
+   ctx.fillStyle='#141414';ctx.fillRect(x-7,y-1,14,2);ctx.fillRect(x-1,y-7,2,14)
+   if(s.support.wall||s.support.seat){
+    const wall=s.support.wall
+    ctx.setLineDash([5,4]);ctx.beginPath()
+    for(const [a,b] of [[-1,0],[1,0],[1,1],[-1,1],[-1,0]])ctx.lineTo(...xy(wall?V(.35*a,1.1+.64*b,wall):V(.25*a,s.support.seat,s.support.seatZ-.65+.37*b)))
+    ctx.stroke()
    }
   }
   ctx.restore();return points

@@ -35,3 +35,4 @@ footer{padding:4px 12px 9px}.timeline{gap:8px}.transport{display:flex;justify-co
 .handTools select{width:100%;padding:0 18px 0 8px;background-position:right 4px center;font-size:13px}
 #handInfo{font-size:12px;color:#56595c}#axes .digit{grid-template-columns:66px 1fr 41px;font-size:12px}
 @media(min-width:681px) and (min-height:511px) and (max-height:750px){aside section,#edit{gap:7px;padding:10px 18px}aside select{height:32px}#axes .axis{height:26px}}
+.extras,.extras label{display:flex;align-items:center;gap:5px;font-size:12px}.extras{justify-content:space-between}.extras button{background:transparent;font-size:12px;padding:0}#report,#flag{font:12px/1.45 system-ui;color:#555}#flag{position:absolute;top:6px;left:10px;max-width:70%;background:#ffffffde;border:1px solid #ddd;border-radius:6px;padding:4px 8px;pointer-events:none}#report{padding-bottom:9px}

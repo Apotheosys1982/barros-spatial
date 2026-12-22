@@ -1,214 +1,275 @@
 {
-  "order": "MF-FOUNDATION-002",
-  "continues": "IF-FOUNDATION-001",
+  "order": "MF-HUMAN-INTEGRITY-001",
+  "continues": "MF-FOUNDATION-002-C03",
   "build": "HumanFoundationLab.html",
   "inventory": [
+    "Authority",
+    "Preserve",
     "Anatomy",
     "Skeleton",
-    "Profiles",
-    "InkForge",
+    "Axial",
+    "Arms",
+    "Hands",
+    "Legs",
+    "Contacts",
+    "Hybrid",
     "Postures",
-    "Specialization",
-    "Transitions",
+    "Motion",
+    "Passes",
+    "Views",
     "Lab",
-    "Exports",
-    "C01",
-    "C02",
+    "Performance",
     "Evidence",
-    "C03",
+    "Handoff",
     "Recovery",
     "Acceptance"
   ],
   "pinned": {
-    "HumanFoundationLab.html": "ff51bb10614201d77c3a8ea812b0df8aeeb0273be583278c602b4fc206f7e33d",
-    "proof/BLACKBOX.json": "28944e4311192d017f89eafe0d74d5700d1f74c63b711d64056693b969d4b0a2",
-    "Postures.json": "47f861cb6c41af2bee01f916d478cec1edc7dc428dae49d9e8ddf0238b63d3ac",
-    "MotionForge.mjs": "b5d38325e4cc5fe0e653d7f116ab87ddfaad31812fd87160c9813057dd6ef68b",
-    "HandProfiles.json": "9e97320918e2583a4b7f3c12698b6be97fe2f42aed1518cd43aca7827f35dd28"
+    "HumanFoundationLab.html": "8a64d15273668cdc31921abf5258652cea97cf8da10b3b6dd0adc90647171fa1",
+    "MotionForge.mjs": "a358b9b6a2020e1a256daf94aee98434015d6780068b01bdf78eaa3198bf37ab",
+    "Postures.json": "64ac7f468f348982ca44fba77e806d9a5c358eccdefdc7fa759580c0cf529d72",
+    "proof/BLACKBOX.json": "be1b30685ca4c8e577291c156e232655bd101d6dc2fd65c8ad1f3cfba3a8389b"
   },
   "requirements": [
     {
-      "RequirementId": "Anatomy",
-      "OriginalInstruction": "Connected neutral mannequin",
+      "RequirementId": "Authority",
+      "OriginalInstruction": "Recover C03 and isolate the successor",
       "AssignedResponsibility": "MotionForge",
       "ImplementationStatus": "Implemented",
       "VerificationStatus": "Verified",
-      "EvidencePath": [
-        "proof/Turnaround.png"
-      ],
       "OutstandingWork": "",
-      "BlockerWhereApplicable": ""
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/integrity/preflight.json"
+      ]
+    },
+    {
+      "RequirementId": "Preserve",
+      "OriginalInstruction": "Verify historical assets and source integrity",
+      "AssignedResponsibility": "MotionForge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/integrity/frozen-check.txt"
+      ]
+    },
+    {
+      "RequirementId": "Anatomy",
+      "OriginalInstruction": "Audit 21 regions and document corrections",
+      "AssignedResponsibility": "MotionForge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "docs/Integrity.md"
+      ]
     },
     {
       "RequirementId": "Skeleton",
-      "OriginalInstruction": "Canonical landmarks and joints",
+      "OriginalInstruction": "Record identifiers, parent frames, limits and DOFs",
       "AssignedResponsibility": "MotionForge",
       "ImplementationStatus": "Implemented",
       "VerificationStatus": "Verified",
-      "EvidencePath": [
-        "proof/kinematics.json"
-      ],
       "OutstandingWork": "",
-      "BlockerWhereApplicable": ""
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/integrity/anatomy.json"
+      ]
     },
     {
-      "RequirementId": "Profiles",
-      "OriginalInstruction": "Compatible movement profiles",
+      "RequirementId": "Axial",
+      "OriginalInstruction": "Coordinate neck, spine, ribs, scapulae and shoulders",
       "AssignedResponsibility": "MotionForge",
       "ImplementationStatus": "Implemented",
       "VerificationStatus": "Verified",
-      "EvidencePath": [
-        "docs/architecture.md"
-      ],
       "OutstandingWork": "",
-      "BlockerWhereApplicable": ""
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/integrity/unloaded.json"
+      ]
     },
     {
-      "RequirementId": "InkForge",
-      "OriginalInstruction": "Three synchronized passes",
+      "RequirementId": "Arms",
+      "OriginalInstruction": "Preserve wrist and hand contact",
       "AssignedResponsibility": "MotionForge",
       "ImplementationStatus": "Implemented",
       "VerificationStatus": "Verified",
-      "EvidencePath": [
-        "proof/Passes.png"
-      ],
       "OutstandingWork": "",
-      "BlockerWhereApplicable": ""
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/integrity/contact.json"
+      ]
+    },
+    {
+      "RequirementId": "Hands",
+      "OriginalInstruction": "Retain all 30 finger joints and 16 cases",
+      "AssignedResponsibility": "MotionForge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/integrity/digits.json"
+      ]
+    },
+    {
+      "RequirementId": "Legs",
+      "OriginalInstruction": "Integrate pelvis, knees, foot support and toe motion",
+      "AssignedResponsibility": "MotionForge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/integrity/whole-body.json"
+      ]
+    },
+    {
+      "RequirementId": "Contacts",
+      "OriginalInstruction": "Sample simultaneous contacts, extremes and release",
+      "AssignedResponsibility": "MotionForge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/integrity/Contacts.png"
+      ]
+    },
+    {
+      "RequirementId": "Hybrid",
+      "OriginalInstruction": "Preserve FK, IK and specialized anchors",
+      "AssignedResponsibility": "MotionForge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "src/motion.js"
+      ]
     },
     {
       "RequirementId": "Postures",
-      "OriginalInstruction": "49 pose definitions",
+      "OriginalInstruction": "Recheck all 49 postures",
       "AssignedResponsibility": "MotionForge",
       "ImplementationStatus": "Implemented",
       "VerificationStatus": "Verified",
-      "EvidencePath": [
-        "Postures.json"
-      ],
       "OutstandingWork": "",
-      "BlockerWhereApplicable": ""
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/integrity/Postures.png"
+      ]
     },
     {
-      "RequirementId": "Specialization",
-      "OriginalInstruction": "Corrective deformation comparison",
+      "RequirementId": "Motion",
+      "OriginalInstruction": "Sample five sequences and supplemental studies",
       "AssignedResponsibility": "MotionForge",
       "ImplementationStatus": "Implemented",
       "VerificationStatus": "Verified",
-      "EvidencePath": [
-        "proof/browser.json"
-      ],
       "OutstandingWork": "",
-      "BlockerWhereApplicable": ""
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/integrity/Movement.mp4"
+      ]
     },
     {
-      "RequirementId": "Transitions",
-      "OriginalInstruction": "Movement and rig blending",
+      "RequirementId": "Passes",
+      "OriginalInstruction": "Retain three matched diagnostic modes",
       "AssignedResponsibility": "MotionForge",
       "ImplementationStatus": "Implemented",
       "VerificationStatus": "Verified",
-      "EvidencePath": [
-        "proof/Yoga.mp4"
-      ],
       "OutstandingWork": "",
-      "BlockerWhereApplicable": ""
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/integrity/diagnostics.json"
+      ]
+    },
+    {
+      "RequirementId": "Views",
+      "OriginalInstruction": "Six cameras and regional studies",
+      "AssignedResponsibility": "MotionForge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/integrity/Regions.png"
+      ]
     },
     {
       "RequirementId": "Lab",
-      "OriginalInstruction": "Offline controls and simulated touch",
+      "OriginalInstruction": "Offline desktop and mobile emulation, compare C03",
       "AssignedResponsibility": "MotionForge",
       "ImplementationStatus": "Implemented",
       "VerificationStatus": "Verified",
-      "EvidencePath": [
-        "proof/browser.json"
-      ],
       "OutstandingWork": "",
-      "BlockerWhereApplicable": ""
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "proof/integrity/study-ui.json"
+      ]
     },
     {
-      "RequirementId": "Exports",
-      "OriginalInstruction": "Reference sheets and JSON",
+      "RequirementId": "Performance",
+      "OriginalInstruction": "One short moving sample",
       "AssignedResponsibility": "MotionForge",
       "ImplementationStatus": "Implemented",
       "VerificationStatus": "Verified",
-      "EvidencePath": [
-        "proof/Reference.png"
-      ],
       "OutstandingWork": "",
-      "BlockerWhereApplicable": ""
-    },
-    {
-      "RequirementId": "C01",
-      "OriginalInstruction": "Canonical neck and shoulder changes",
-      "AssignedResponsibility": "MotionForge",
-      "ImplementationStatus": "Implemented",
-      "VerificationStatus": "Verified",
+      "BlockerWhereApplicable": "",
       "EvidencePath": [
-        "proof/comparison0.png"
-      ],
-      "OutstandingWork": "",
-      "BlockerWhereApplicable": ""
-    },
-    {
-      "RequirementId": "C02",
-      "OriginalInstruction": "Oriented mitt support and grip",
-      "AssignedResponsibility": "MotionForge",
-      "ImplementationStatus": "Implemented",
-      "VerificationStatus": "Verified",
-      "EvidencePath": [
-        "proof/contact.json"
-      ],
-      "OutstandingWork": "",
-      "BlockerWhereApplicable": ""
+        "proof/integrity/performance.json"
+      ]
     },
     {
       "RequirementId": "Evidence",
-      "OriginalInstruction": "Preservation and failure history",
+      "OriginalInstruction": "Record failures, correction and technical receipts",
       "AssignedResponsibility": "MotionForge",
       "ImplementationStatus": "Implemented",
       "VerificationStatus": "Verified",
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": "",
       "EvidencePath": [
         "proof/BLACKBOX.json"
-      ],
-      "OutstandingWork": "",
-      "BlockerWhereApplicable": ""
+      ]
     },
     {
-      "RequirementId": "C03",
-      "OriginalInstruction": "Independent fingers, thumb and wrist authority",
+      "RequirementId": "Handoff",
+      "OriginalInstruction": "Document review and restoration procedure",
       "AssignedResponsibility": "MotionForge",
       "ImplementationStatus": "Implemented",
       "VerificationStatus": "Verified",
-      "EvidencePath": [
-        "proof/digits.json",
-        "proof/hand-ui.json",
-        "proof/pads.json",
-        "proof/Digits.mp4"
-      ],
       "OutstandingWork": "",
-      "BlockerWhereApplicable": ""
+      "BlockerWhereApplicable": "",
+      "EvidencePath": [
+        "docs/Integrity-recovery.md"
+      ]
     },
     {
       "RequirementId": "Recovery",
-      "OriginalInstruction": "Verify private checkpoint",
+      "OriginalInstruction": "Establish independently verified private checkpoint",
       "AssignedResponsibility": "MotionForge",
       "ImplementationStatus": "Implemented",
       "VerificationStatus": "Pending",
+      "OutstandingWork": "Separate post-push receipt required for immutable commit identity",
+      "BlockerWhereApplicable": "",
       "EvidencePath": [
-        "tools/verify.py"
-      ],
-      "OutstandingWork": "Compare GitHub download against local digest and see independent post-push receipt",
-      "BlockerWhereApplicable": ""
+        "docs/Integrity-recovery.md"
+      ]
     },
     {
       "RequirementId": "Acceptance",
-      "OriginalInstruction": "Physical and anatomical review",
+      "OriginalInstruction": "Require operator assessment and withhold promotion",
       "AssignedResponsibility": "Operator",
       "ImplementationStatus": "Pending",
       "VerificationStatus": "Pending",
+      "OutstandingWork": "John must review anatomy, motion and physical phone. No promotion.",
+      "BlockerWhereApplicable": "",
       "EvidencePath": [
-        "docs/after-action.md"
-      ],
-      "OutstandingWork": "Await operator anatomical review and physical device acceptance",
-      "BlockerWhereApplicable": ""
+        "docs/Integrity-AAR.md"
+      ]
     }
   ]
 }

@@ -1,5 +1,5 @@
 import * as T from 'three'
-import {rest,V,Q,rad,digits,stages} from './motion.js'
+import {rest,V,Q,rad,digits,stages,toes,joints} from './motion.js'
 // A single continuous surface net over the union of anatomical fields in the rest frame.
 export function body(){
  const keys=Object.keys(rest.nodes),ref=Object.values(rest.nodes)
@@ -8,8 +8,8 @@ export function body(){
   const x=origin+i*.008,divisions=refine(x)
   return Array.from({length:divisions},(_,j)=>x+.008*j/divisions)
  }).flat()
- const xs=grid(100,-.396,x=>Math.abs(x)>.24&&Math.abs(x)<.383?2:1)
- const ys=grid(242,-.063,y=>y>.625&&y<.85?2:1),zs=grid(62,-.198,z=>z>-.045&&z<.15?3:1)
+ const xs=grid(100,-.396,x=>Math.abs(x)>.084&&Math.abs(x)<.205?4:Math.abs(x)>.24&&Math.abs(x)<.383?2:1)
+ const ys=grid(242,-.063,y=>y<.06?2:y>.625&&y<.85?2:1),zs=grid(62,-.198,z=>z>-.045&&z<.211?3:1)
  const nx=xs.length,ny=ys.length,nz=zs.length,m=nx*ny,total=m*nz
  const field=new Float32Array(total).fill(1),owner=new Uint8Array(total)
  const value=(a,i)=>a[Math.floor(i)]+(i%1)*(a[Math.ceil(i)]-a[Math.floor(i)])
@@ -36,8 +36,10 @@ export function body(){
  mass('Pelvis',0,.046,0,.163,.151,.117)
  mass('Lumbar',0,.056,.016,.136,.228,.103,.05)
  mass('Thorax',0,.002,-.001,.176,.178,.116,.038)
- mass('Thorax',0,.078,-.014,.193,.08,.099)
+ mass('UpperThorax',0,-.022,-.001,.193,.08,.099)
 
+ mass('LowerLumbar',0,0,.003,.135,.086,.102,.018)
+ mass('UpperCervical',0,.001,-.008,.049,.062,.049,.009)
  mass('Cervical',0,.027,.003,.054,.118,.057,.023,7)
  mass('Head',0,.036,-.012,.086,.107,.102,.014)
  mass('Head',0,-.003,.032,.075,.079,.073,.012)
@@ -46,7 +48,8 @@ export function body(){
  for(const [s,name] of [[1,'Left'],[-1,'Right']]){
   const add=(key,x,y,z,a,b,c,k,t,r)=>mass(name+key,x*s,y,z,a,b,c,k,t,(r||0)*s)
   mass('Thorax',s*.094,.146,-.033,.121,.031,.064,.023,0,-19*s)
-  mass('Thorax',s*.080,.056,.074,.096,.067,.044,.018,5,5*s)
+  mass('Ribs',s*.080,.013,.053,.096,.067,.044,.018,5,5*s)
+  add('Scapula',0,0,-.025,.061,.081,.026,.018)
   add('Clavicle',.071,.005,.015,.087,.017,.021,.01,0,3)
   add('Clavicle',.077,-.015,-.028,.109,.044,.052,.025,0,-4)
   mass('Cervical',s*.032,.003,.039,.015,.063,.015,.009,-6,-18*s)
@@ -90,9 +93,16 @@ export function body(){
   add('Knee',0,-.209,.001,.042,.191,.046,.024)
   add('Knee',0,-.339,-.006,.032,.111,.034,.018)
   add('Ankle',0,.012,0,.036,.065,.041,.014)
-  add('Ankle',0,-.034,-.011,.04,.047,.059,.011)
-  add('Ankle',0,-.039,.056,.046,.041,.096,.013,9)
-  add('Ankle',0,-.054,.129,.055,.029,.069,.012)
+  add('Heel',0,0,.011,.04,.047,.059,.011)
+  add('Midfoot',0,-.007,.012,.046,.041,.084,.013,9)
+  add('Forefoot',0,0,-.003,.058,.027,.050,.009)
+  for(const [digit,x,z,lengths,r] of toes){
+   let offset=z-.118
+   lengths.forEach((l,i)=>{
+    add('Forefoot',x,-.026+r,offset+l*.5,r*.91,r,l*.5+r*.88,.0007)
+    offset+=l
+   })
+  }
   mass('Head',s*.086,.008,-.002,.012,.031,.019,.006)
  }
  const stride=[1,nx,m],vox=new Int32Array(total).fill(-1),tri=[],coords=[],labels=[],neighbors=[]
@@ -201,6 +211,20 @@ export function body(){
    wt.fill(0,i*4,i*4+4)
    rank.forEach(([id,v],k)=>{ids[4*i+k]=id;wt[4*i+k]=v/total})
   }
+ }
+ // Independent toe skin. Separate the surface branches distal to the metatarsal pad.
+ for(let i=0;i<count;i++){
+  if(smooth[3*i+1]>.065||smooth[3*i+2]<.109)continue
+  const side=smooth[3*i]>0?'Left':'Right'
+  const x=Math.abs(smooth[3*i])-.144
+  const [name,,z,l]=toes.reduce((a,b)=>Math.abs(x-a[1])<Math.abs(x-b[1])?a:b)
+  const t=smooth[3*i+2]-z
+  if(t<-.016)continue
+  const chain=[side+'Forefoot',...joints(name).slice(0,-1).map(k=>side+name+k)]
+  const b=ease(t,.016),c=ease(t-l[0],.008),d=l.length>2?ease(t-l[0]-l[1],.006):0
+  const weights=[1-b,b-c,c-d,d]
+  wt.fill(0,i*4,i*4+4)
+  chain.map((k,j)=>[keys.indexOf(k),weights[j]]).sort((a,b)=>b[1]-a[1]).forEach(([id,v],j)=>{ids[4*i+j]=id;wt[4*i+j]=v})
  }
  const transforms=keys.map(()=>new T.Matrix4()),dq=keys.map(()=>Q()),dual=keys.map(()=>Q())
  const aux=Q(),sum=Q(),P=V(),U=V(),L=V(),R=V(),q=Q()
@@ -317,7 +341,11 @@ export function body(){
     pos.setXYZ(i,P.x,P.y,P.z)
    }
   }
+  // Model compliant pads only within 6 mm. Leave larger intersections measurable.
+  if(!state.board)for(let i=1;i<pos.array.length;i+=3){
+   const y=pos.array[i]; if(y<0&&y>-.012)pos.array[i]=y*Math.max(0,(-y-.006)/.006)
+  }
   pos.needsUpdate=true;geo.computeVertexNormals();geo.computeBoundingBox();return geo
  }
- return {geo,region,keys,cuffs,deform,count,islands,triangles:tri.length/3}
+ return {geo,ids,wt,region,keys,cuffs,deform,count,islands,triangles:tri.length/3}
 }

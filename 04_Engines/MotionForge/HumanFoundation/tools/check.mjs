@@ -7,7 +7,7 @@ for(const mobile of [false,true])await open(async(p,errors,version)=>{
  const click=id=>mobile?p.tap(id):p.click(id)
  const data=()=>p.evaluate(()=>JSON.stringify([foundation.definition(),foundation.view]))
  const drag=async n=>p.evaluate(n=>{const el=document.querySelector('#'+n[0]);el.value=n[1];el.dispatchEvent(new Event('input'))},n)
- await p.screenshot({path:'proof/'+key+'.png'})
+ await p.screenshot({path:'proof/integrity/'+key+'.png'})
  assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth))
  await p.selectOption('#family','Yoga');await p.selectOption('#pose','Yoga.Wheel')
  const init=await data()
@@ -64,4 +64,4 @@ for(const mobile of [false,true])await open(async(p,errors,version)=>{
  r.errors=errors
  console.log(key,JSON.stringify(r))
 },mobile)
-fs.writeFileSync('proof/browser.json',JSON.stringify(result,null,2))
+fs.writeFileSync('proof/integrity/browser.json',JSON.stringify(result,null,2))

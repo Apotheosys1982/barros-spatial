@@ -111,7 +111,8 @@
         "motion.human-foundation",
         "motion.poseforge",
         "motion.contact-solver",
-        "motion.canonical-hands"
+        "motion.canonical-hands",
+        "motion.whole-body-integrity"
       ]
     },
     "CharacterForge": {

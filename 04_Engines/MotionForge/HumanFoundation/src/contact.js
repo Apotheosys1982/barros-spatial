@@ -5,7 +5,7 @@ export const pad=.024
 export class ContactSolver{
  constructor(limits={}){this.limits={support:93,grip:73,...limits}}
  target(v,board){
-  const position=new V(...v.slice(0,3)),normal=board?new V(0,0,-Math.sign(position.z)):new V(0,-1,0)
+  const position=new V(...v.slice(0,3)),normal=v[6]===1?new V(0,0,1):board?new V(0,0,-Math.sign(position.z)):new V(0,-1,0)
   const distal=new V(...v.slice(3)).projectOnPlane(normal).normalize()
   if(distal.lengthSq()<.99||normal.lengthSq()<.99)throw RangeError('Invalid hand frame')
   const kind=board?'grip':'support',depth=board?.103:.08
@@ -53,7 +53,7 @@ export class ContactSolver{
    const x=v.dot(c.normal),z=v.dot(c.distal),top=name==='Thumb'
    const distance=c.kind==='support'?-x:top?-z:z-.012
    const gap=distance-r[2]*.905
-   return [name,{surface:c.kind==='support'?'floor':top?'board top':'board underside',gap,engaged:(c.kind==='support'||x>0)&&Math.abs(gap)<.003}]
+   return [name,{surface:c.kind==='support'?(c.normal.z>.99?'wall':'floor'):top?'board top':'board underside',gap,engaged:(c.kind==='support'||x>0)&&Math.abs(gap)<.003}]
   }))
  }
  measure(c,nodes){

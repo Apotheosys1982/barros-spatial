@@ -1,0 +1,399 @@
+{
+  "anchor": "Athletic.AirborneExtension",
+  "axial": "General.NeutralStanding",
+  "result": {
+    "LeftAnkle2": [
+      {
+        "sign": -1,
+        "degrees": 10,
+        "movement": 9.999999999999984,
+        "blocked": []
+      },
+      {
+        "sign": 1,
+        "degrees": 10,
+        "movement": 9.999999999999984,
+        "blocked": []
+      }
+    ],
+    "LeftMidfoot2": [
+      {
+        "sign": -1,
+        "degrees": 9,
+        "movement": 9.00000000000002,
+        "blocked": []
+      },
+      {
+        "sign": 1,
+        "degrees": 9,
+        "movement": 9.00000000000002,
+        "blocked": []
+      }
+    ],
+    "LeftForefoot2": [
+      {
+        "sign": -1,
+        "degrees": 8,
+        "movement": 8.000000000000083,
+        "blocked": []
+      },
+      {
+        "sign": 1,
+        "degrees": 8,
+        "movement": 8.000000000000083,
+        "blocked": []
+      }
+    ],
+    "LeftMiddleMCP0": [
+      {
+        "sign": -1,
+        "degrees": 1,
+        "movement": 1.0000000000011828,
+        "blocked": []
+      },
+      {
+        "sign": 1,
+        "degrees": 1,
+        "movement": 1.0000000000011828,
+        "blocked": []
+      }
+    ],
+    "LeftToe0": [
+      {
+        "sign": -1,
+        "degrees": 15,
+        "movement": 15.000000000000027,
+        "blocked": []
+      },
+      {
+        "sign": 1,
+        "degrees": 15,
+        "movement": 15.000000000000123,
+        "blocked": []
+      }
+    ],
+    "LeftElbow1": [
+      {
+        "sign": -1,
+        "degrees": 35,
+        "movement": 35.00000000000008,
+        "blocked": []
+      },
+      {
+        "sign": 1,
+        "degrees": 35,
+        "movement": 35.00000000000008,
+        "blocked": []
+      }
+    ],
+    "LeftWrist0": [
+      {
+        "sign": -1,
+        "degrees": 12,
+        "movement": 12.000000000000174,
+        "blocked": []
+      },
+      {
+        "sign": 1,
+        "degrees": 12,
+        "movement": 12.000000000000417,
+        "blocked": []
+      }
+    ],
+    "LeftClavicle1": [
+      {
+        "sign": -1,
+        "degrees": 15,
+        "movement": 15.000000000000123,
+        "blocked": []
+      },
+      {
+        "sign": 1,
+        "degrees": 15,
+        "movement": 15.000000000000027,
+        "blocked": []
+      }
+    ],
+    "LeftClavicle2": [
+      {
+        "sign": -1,
+        "degrees": 13,
+        "movement": 13.000000000000043,
+        "blocked": []
+      },
+      {
+        "sign": 1,
+        "degrees": 13,
+        "movement": 13.000000000000043,
+        "blocked": []
+      }
+    ],
+    "LeftHip1": [
+      {
+        "sign": -1,
+        "degrees": 20,
+        "movement": 19.999999999999734,
+        "blocked": []
+      },
+      {
+        "sign": 1,
+        "degrees": 20,
+        "movement": 19.999999999999734,
+        "blocked": []
+      }
+    ],
+    "LeftKnee1": [
+      {
+        "sign": -1,
+        "degrees": 9,
+        "movement": 1.7170760607778541,
+        "blocked": []
+      },
+      {
+        "sign": 1,
+        "degrees": 9,
+        "movement": 1.717076060776156,
+        "blocked": []
+      }
+    ],
+    "RightAnkle2": [
+      {
+        "sign": -1,
+        "degrees": 10,
+        "movement": 9.999999999999984,
+        "blocked": []
+      },
+      {
+        "sign": 1,
+        "degrees": 10,
+        "movement": 9.999999999999984,
+        "blocked": []
+      }
+    ],
+    "RightMidfoot2": [
+      {
+        "sign": -1,
+        "degrees": 9,
+        "movement": 9.00000000000002,
+        "blocked": []
+      },
+      {
+        "sign": 1,
+        "degrees": 9,
+        "movement": 9.00000000000002,
+        "blocked": []
+      }
+    ],
+    "RightForefoot2": [
+      {
+        "sign": -1,
+        "degrees": 8,
+        "movement": 8.000000000000083,
+        "blocked": []
+      },
+      {
+        "sign": 1,
+        "degrees": 8,
+        "movement": 8.000000000000083,
+        "blocked": []
+      }
+    ],
+    "RightMiddleMCP0": [
+      {
+        "sign": -1,
+        "degrees": 1,
+        "movement": 1.0000000000011828,
+        "blocked": []
+      },
+      {
+        "sign": 1,
+        "degrees": 1,
+        "movement": 1.0000000000011828,
+        "blocked": []
+      }
+    ],
+    "RightToe0": [
+      {
+        "sign": -1,
+        "degrees": 15,
+        "movement": 15.000000000000027,
+        "blocked": []
+      },
+      {
+        "sign": 1,
+        "degrees": 15,
+        "movement": 15.000000000000123,
+        "blocked": []
+      }
+    ],
+    "RightElbow1": [
+      {
+        "sign": -1,
+        "degrees": 35,
+        "movement": 35.00000000000008,
+        "blocked": []
+      },
+      {
+        "sign": 1,
+        "degrees": 35,
+        "movement": 35.00000000000008,
+        "blocked": []
+      }
+    ],
+    "RightWrist0": [
+      {
+        "sign": -1,
+        "degrees": 12,
+        "movement": 12.000000000000174,
+        "blocked": []
+      },
+      {
+        "sign": 1,
+        "degrees": 12,
+        "movement": 12.000000000000417,
+        "blocked": []
+      }
+    ],
+    "RightClavicle1": [
+      {
+        "sign": -1,
+        "degrees": 15,
+        "movement": 15.000000000000027,
+        "blocked": []
+      },
+      {
+        "sign": 1,
+        "degrees": 15,
+        "movement": 15.000000000000123,
+        "blocked": []
+      }
+    ],
+    "RightClavicle2": [
+      {
+        "sign": -1,
+        "degrees": 13,
+        "movement": 13.000000000000043,
+        "blocked": []
+      },
+      {
+        "sign": 1,
+        "degrees": 13,
+        "movement": 13.000000000000043,
+        "blocked": []
+      }
+    ],
+    "RightHip1": [
+      {
+        "sign": -1,
+        "degrees": 20,
+        "movement": 19.999999999999734,
+        "blocked": []
+      },
+      {
+        "sign": 1,
+        "degrees": 20,
+        "movement": 19.999999999999734,
+        "blocked": []
+      }
+    ],
+    "RightKnee1": [
+      {
+        "sign": -1,
+        "degrees": 9,
+        "movement": 1.717076060776156,
+        "blocked": []
+      },
+      {
+        "sign": 1,
+        "degrees": 9,
+        "movement": 1.7170760607778541,
+        "blocked": []
+      }
+    ],
+    "Head": [
+      {
+        "axis": 0,
+        "delta": 10.999999999999941,
+        "head": 10.999999999999941
+      },
+      {
+        "axis": 1,
+        "delta": 10.999999999999941,
+        "head": 10.999999999999941
+      },
+      {
+        "axis": 2,
+        "delta": 10.999999999999941,
+        "head": 10.999999999999941
+      }
+    ],
+    "Cervical": [
+      {
+        "axis": 0,
+        "delta": 10.999999999999941,
+        "head": 10.999999999999941
+      },
+      {
+        "axis": 1,
+        "delta": 10.999999999999941,
+        "head": 10.999999999999941
+      },
+      {
+        "axis": 2,
+        "delta": 10.999999999999941,
+        "head": 10.999999999999941
+      }
+    ],
+    "Lumbar": [
+      {
+        "axis": 0,
+        "delta": 10.999999999999941,
+        "head": 10.999999999999941
+      },
+      {
+        "axis": 1,
+        "delta": 10.999999999999941,
+        "head": 10.999999999999941
+      },
+      {
+        "axis": 2,
+        "delta": 10.999999999999941,
+        "head": 10.999999999999941
+      }
+    ],
+    "Thorax": [
+      {
+        "axis": 0,
+        "delta": 10.999999999999941,
+        "head": 10.999999999999941
+      },
+      {
+        "axis": 1,
+        "delta": 10.999999999999941,
+        "head": 10.999999999999941
+      },
+      {
+        "axis": 2,
+        "delta": 10.999999999999941,
+        "head": 10.999999999999941
+      }
+    ],
+    "Pelvis": [
+      {
+        "axis": 0,
+        "delta": 10.999999999999941,
+        "head": 10.999999999999941
+      },
+      {
+        "axis": 1,
+        "delta": 10.999999999999941,
+        "head": 10.999999999999941
+      },
+      {
+        "axis": 2,
+        "delta": 10.999999999999941,
+        "head": 10.999999999999941
+      }
+    ]
+  }
+}

@@ -1,0 +1,2690 @@
+{
+  "at": "2026-12-22T19:07:16.037Z",
+  "library": {
+    "General.NeutralStanding": {
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    "General.Walking": {
+      "lengthError": 1.3877787807814457e-16,
+      "maxConstraintError": 6.938893903907228e-17,
+      "maxContactError": 6.938893903907228e-17,
+      "maxKnee": 38.15588905779168,
+      "maxElbow": 17.000000000000007
+    },
+    "General.Running": {
+      "lengthError": 1.942890293094024e-16,
+      "maxConstraintError": 5.551115123125783e-17,
+      "maxKnee": 75.7957799876239,
+      "maxElbow": 85.00000000000001
+    },
+    "General.Crouching": {
+      "lengthError": 1.1102230246251565e-16,
+      "maxConstraintError": 7.97218214573518e-17,
+      "maxContactError": 7.97218214573518e-17,
+      "maxKnee": 112.6570393901302,
+      "maxElbow": 17.000000000000007
+    },
+    "General.Sitting": {
+      "lengthError": 1.6653345369377348e-16,
+      "maxConstraintError": 5.721958498152797e-17,
+      "maxContactError": 5.721958498152797e-17,
+      "maxKnee": 89.28273629335636,
+      "maxElbow": 74
+    },
+    "General.Kneeling": {
+      "lengthError": 1.3877787807814457e-16,
+      "maxConstraintError": 2.7755575615628914e-17,
+      "maxKnee": 94.01158652473366,
+      "maxElbow": 13.000000000000025
+    },
+    "General.Reaching": {
+      "lengthError": 2.220446049250313e-16,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 10.608663420266398,
+      "maxElbow": 9.000000000000025
+    },
+    "General.Turning": {
+      "lengthError": 1.6653345369377348e-16,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 10.608663420266398,
+      "maxElbow": 46.99999999999999
+    },
+    "Athletic.AthleticReadyStance": {
+      "lengthError": 2.220446049250313e-16,
+      "maxConstraintError": 4.3885418357208765e-17,
+      "maxContactError": 4.3885418357208765e-17,
+      "maxKnee": 82.62761291343669,
+      "maxElbow": 86.00000000000007
+    },
+    "Athletic.DeepCompression": {
+      "lengthError": 1.6653345369377348e-16,
+      "maxConstraintError": 1.3877787807814457e-17,
+      "maxContactError": 1.3877787807814457e-17,
+      "maxKnee": 136.5547551029769,
+      "maxElbow": 2.0000000000001297
+    },
+    "Athletic.ForwardLunge": {
+      "lengthError": 1.6653345369377348e-16,
+      "maxConstraintError": 1.3877787807814457e-16,
+      "maxContactError": 1.3877787807814457e-17,
+      "maxKnee": 90.50501165928853,
+      "maxElbow": 10.99999999999996
+    },
+    "Athletic.LateralLunge": {
+      "lengthError": 1.6653345369377348e-16,
+      "maxConstraintError": 6.938893903907228e-17,
+      "maxContactError": 6.938893903907228e-17,
+      "maxKnee": 105.61344140390517,
+      "maxElbow": 75.00000000000003
+    },
+    "Athletic.JumpPreparation": {
+      "lengthError": 1.6653345369377348e-16,
+      "maxConstraintError": 7.97218214573518e-17,
+      "maxContactError": 7.97218214573518e-17,
+      "maxKnee": 112.6570393901302,
+      "maxElbow": 6.99999999999992
+    },
+    "Athletic.Takeoff": {
+      "lengthError": 3.3306690738754696e-16,
+      "maxConstraintError": 1.389512421408389e-16,
+      "maxKnee": 18.449600123951424,
+      "maxElbow": 14.999999999999995
+    },
+    "Athletic.AirborneExtension": {
+      "lengthError": 2.3592239273284576e-16,
+      "maxConstraintError": 1.3877787807814457e-17,
+      "maxKnee": 13.73660848621455,
+      "maxElbow": 4.999999999999992
+    },
+    "Athletic.LandingPreparation": {
+      "lengthError": 9.71445146547012e-17,
+      "maxConstraintError": 6.206335383118183e-17,
+      "maxKnee": 23.923785988683193,
+      "maxElbow": 6.9999999999999725
+    },
+    "Athletic.LandingCompression": {
+      "lengthError": 1.6653345369377348e-16,
+      "maxConstraintError": 7.97218214573518e-17,
+      "maxContactError": 7.97218214573518e-17,
+      "maxKnee": 112.6570393901302,
+      "maxElbow": 18.00000000000001
+    },
+    "Athletic.Recovery": {
+      "lengthError": 1.3877787807814457e-16,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 45.762366385740684,
+      "maxElbow": 18.999999999999993
+    },
+    "Snowboard.NeutralRiding": {
+      "lengthError": 1.942890293094024e-16,
+      "maxConstraintError": 2.7755575615628914e-17,
+      "maxContactError": 2.7755575615628914e-17,
+      "maxKnee": 57.679594459499846,
+      "maxElbow": 17.000000000000007
+    },
+    "Snowboard.HeelSideCarve": {
+      "lengthError": 2.220446049250313e-16,
+      "maxConstraintError": 2.8609792490763984e-17,
+      "maxContactError": 2.8609792490763984e-17,
+      "maxKnee": 81.07315834696857,
+      "maxElbow": 17.000000000000007
+    },
+    "Snowboard.ToeSideCarve": {
+      "lengthError": 2.220446049250313e-16,
+      "maxConstraintError": 2.964296775167217e-17,
+      "maxContactError": 2.964296775167217e-17,
+      "maxKnee": 75.83246107288736,
+      "maxElbow": 17.000000000000007
+    },
+    "Snowboard.Tuck": {
+      "lengthError": 1.6653345369377348e-16,
+      "maxConstraintError": 2.7755575615628914e-17,
+      "maxContactError": 2.7755575615628914e-17,
+      "maxKnee": 116.4048044428475,
+      "maxElbow": 26.000000000000007
+    },
+    "Snowboard.Brake": {
+      "lengthError": 2.7755575615628914e-16,
+      "maxConstraintError": 2.8609792490763984e-17,
+      "maxContactError": 2.8609792490763984e-17,
+      "maxKnee": 90.30753934227609,
+      "maxElbow": 17.000000000000007
+    },
+    "Snowboard.PreJumpCompression": {
+      "lengthError": 1.6653345369377348e-16,
+      "maxConstraintError": 8.326672684688674e-17,
+      "maxContactError": 8.326672684688674e-17,
+      "maxKnee": 122.13681509634235,
+      "maxElbow": 6.9999999999999725
+    },
+    "Snowboard.TakeoffExtension": {
+      "lengthError": 1.942890293094024e-16,
+      "maxConstraintError": 2.7755575615628914e-17,
+      "maxContactError": 2.7755575615628914e-17,
+      "maxKnee": 16.784406245138612,
+      "maxElbow": 17.000000000000007
+    },
+    "Snowboard.AirborneExtension": {
+      "lengthError": 1.6653345369377348e-16,
+      "maxConstraintError": 1.6711069443220838e-16,
+      "maxContactError": 1.6711069443220838e-16,
+      "maxKnee": 49.8315623090502,
+      "maxElbow": 17.000000000000007
+    },
+    "Snowboard.Weddle": {
+      "lengthError": 1.6653345369377348e-16,
+      "maxConstraintError": 1.734723475976807e-17,
+      "maxContactError": 1.734723475976807e-17,
+      "maxKnee": 135.92309357479883,
+      "maxElbow": 48.59837122600717
+    },
+    "Snowboard.Indy": {
+      "lengthError": 1.9081958235744878e-16,
+      "maxConstraintError": 1.0408340855860843e-17,
+      "maxContactError": 1.0408340855860843e-17,
+      "maxKnee": 135.92309357479883,
+      "maxElbow": 48.59837122600717
+    },
+    "Snowboard.Melon": {
+      "lengthError": 2.7755575615628914e-16,
+      "maxConstraintError": 1.2118257228641695e-16,
+      "maxContactError": 1.2118257228641695e-16,
+      "maxKnee": 127.2963004858144,
+      "maxElbow": 17.000000000000007
+    },
+    "Snowboard.Stalefish": {
+      "lengthError": 1.6653345369377348e-16,
+      "maxConstraintError": 1.1123893155135927e-16,
+      "maxContactError": 1.1123893155135927e-16,
+      "maxKnee": 127.29630048581443,
+      "maxElbow": 17.000000000000007
+    },
+    "Snowboard.TrickRelease": {
+      "lengthError": 2.220446049250313e-16,
+      "maxConstraintError": 0,
+      "maxContactError": 0,
+      "maxKnee": 99.84310991676769,
+      "maxElbow": 17.000000000000007
+    },
+    "Snowboard.LandingPreparation": {
+      "lengthError": 2.498001805406602e-16,
+      "maxConstraintError": 2.7755575615628914e-17,
+      "maxContactError": 2.7755575615628914e-17,
+      "maxKnee": 60.751391034648776,
+      "maxElbow": 17.000000000000007
+    },
+    "Snowboard.LandingCompression": {
+      "lengthError": 1.1102230246251565e-16,
+      "maxConstraintError": 2.7755575615628914e-17,
+      "maxContactError": 2.7755575615628914e-17,
+      "maxKnee": 124.97221987846093,
+      "maxElbow": 17.00000000000003
+    },
+    "Snowboard.ReturnToNeutral": {
+      "lengthError": 1.942890293094024e-16,
+      "maxConstraintError": 2.7755575615628914e-17,
+      "maxContactError": 2.7755575615628914e-17,
+      "maxKnee": 57.679594459499846,
+      "maxElbow": 17.000000000000007
+    },
+    "Yoga.Mountain": {
+      "lengthError": 1.1102230246251565e-16,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 10.758031326160483,
+      "maxElbow": 0.9999999999999002
+    },
+    "Yoga.Chair": {
+      "lengthError": 1.6653345369377348e-16,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 90.78252781580296,
+      "maxElbow": 0.9999999999999002
+    },
+    "Yoga.WarriorOne": {
+      "lengthError": 2.220446049250313e-16,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 63.601060525245124,
+      "maxElbow": 4.000000000000224
+    },
+    "Yoga.WarriorTwo": {
+      "lengthError": 1.3877787807814457e-16,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 70.18407143664253,
+      "maxElbow": 0
+    },
+    "Yoga.WarriorThree": {
+      "lengthError": 1.6653345369377348e-16,
+      "maxConstraintError": 6.938893903907228e-17,
+      "maxContactError": 6.938893903907228e-17,
+      "maxKnee": 69.05050915498752,
+      "maxElbow": 0
+    },
+    "Yoga.Tree": {
+      "lengthError": 3.3306690738754696e-16,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 136.89396709344604,
+      "maxElbow": 6.000000000000026
+    },
+    "Yoga.DownwardFacingDog": {
+      "lengthError": 1.1102230246251565e-16,
+      "maxConstraintError": 1.5265566588595902e-16,
+      "maxContactError": 1.5265566588595902e-16,
+      "maxKnee": 6.082459901467577,
+      "maxElbow": 15.321105888851347
+    },
+    "Yoga.Cobra": {
+      "lengthError": 1.1102230246251565e-16,
+      "maxConstraintError": 2.0816681711721685e-17,
+      "maxContactError": 2.0816681711721685e-17,
+      "maxKnee": 8.855421700850975,
+      "maxElbow": 92.3565311030468
+    },
+    "Yoga.SeatedForwardFold": {
+      "lengthError": 1.6653345369377348e-16,
+      "maxConstraintError": 0,
+      "maxKnee": 7.976970137983634,
+      "maxElbow": 3.9999999999998583
+    },
+    "Yoga.Bridge": {
+      "lengthError": 1.6653345369377348e-16,
+      "maxConstraintError": 1.3877787807814457e-17,
+      "maxContactError": 1.3877787807814457e-17,
+      "maxKnee": 117.60004691167377,
+      "maxElbow": 4.000000000000224
+    },
+    "Yoga.Wheel": {
+      "lengthError": 2.7755575615628914e-16,
+      "maxConstraintError": 6.938893903907228e-17,
+      "maxContactError": 6.938893903907228e-17,
+      "maxKnee": 57.91967662300409,
+      "maxElbow": 33.96865317301433
+    },
+    "Yoga.Lotus": {
+      "lengthError": 1.6653345369377348e-16,
+      "maxConstraintError": 8.326672684688674e-17,
+      "maxKnee": 115.41700633051217,
+      "maxElbow": 66
+    },
+    "General.OverheadReach": {
+      "lengthError": 3.885780586188048e-16,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 10.608663420266398,
+      "maxElbow": 1.9999999999999472
+    },
+    "Yoga.Plank": {
+      "lengthError": 1.1102230246251565e-16,
+      "maxConstraintError": 1.1443916996305594e-16,
+      "maxContactError": 1.1443916996305594e-16,
+      "maxKnee": 22.863615480676188,
+      "maxElbow": 15.32118711004501
+    },
+    "Yoga.Quadruped": {
+      "lengthError": 1.1796119636642288e-16,
+      "maxConstraintError": 6.206335383118183e-17,
+      "maxContactError": 2.0816681711721685e-17,
+      "maxKnee": 93.13711917154622,
+      "maxElbow": 42.44068068226121
+    }
+  },
+  "sequences": {
+    "General.NeutralStanding": {
+      "frames": 1080,
+      "poses": [
+        "Neutral Standing",
+        "Walking",
+        "Neutral Standing",
+        "Running",
+        "Sitting",
+        "Kneeling",
+        "Crouching",
+        "Reaching",
+        "Turning",
+        "Neutral Standing"
+      ],
+      "lengthError": 4.440892098500626e-16,
+      "maxConstraintError": 1.6883057536160649e-16,
+      "maxContactError": 1.6653345369377348e-16,
+      "maxKnee": 138.51166842136848,
+      "maxElbow": 85.00000000000001,
+      "delta": 0.015564796866058453,
+      "at": [
+        "RightRingTip",
+        797,
+        "Crouching"
+      ],
+      "angle": 2.109503405755383,
+      "where": [
+        "LeftHip",
+        544,
+        "Sitting"
+      ]
+    },
+    "Athletic.AthleticReadyStance": {
+      "frames": 840,
+      "poses": [
+        "Athletic Ready Stance",
+        "Jump Preparation",
+        "Takeoff",
+        "Airborne Extension",
+        "Landing Preparation",
+        "Landing Compression",
+        "Recovery",
+        "Athletic Ready Stance"
+      ],
+      "lengthError": 6.106226635438361e-16,
+      "maxConstraintError": 1.6939998869943826e-16,
+      "maxContactError": 1.5577778178957092e-16,
+      "maxKnee": 112.6570393901302,
+      "maxElbow": 85.99999999999999,
+      "delta": 0.041094292027502685,
+      "at": [
+        "LeftMiddleTip",
+        189,
+        "Jump Preparation"
+      ],
+      "angle": 2.870933517544047,
+      "where": [
+        "LeftThumbCMC",
+        181,
+        "Jump Preparation"
+      ]
+    },
+    "Snowboard.Weddle": {
+      "frames": 1080,
+      "poses": [
+        "Neutral Riding",
+        "Pre Jump Compression",
+        "Takeoff Extension",
+        "Airborne Extension",
+        "Weddle",
+        "Weddle hold",
+        "Trick Release",
+        "Landing Preparation",
+        "Landing Compression",
+        "Return To Neutral"
+      ],
+      "lengthError": 4.0245584642661925e-16,
+      "maxConstraintError": 1.6711069443220838e-16,
+      "maxContactError": 1.6711069443220838e-16,
+      "maxKnee": 135.92309357479886,
+      "maxElbow": 48.598371226007266,
+      "delta": 0.0317815872931452,
+      "at": [
+        "LeftIndexDIP",
+        442,
+        "Airborne Extension"
+      ],
+      "angle": 3.9292449725775622,
+      "where": [
+        "LeftMiddleDIP",
+        442,
+        "Airborne Extension"
+      ]
+    },
+    "Snowboard.Indy": {
+      "frames": 1080,
+      "poses": [
+        "Neutral Riding",
+        "Pre Jump Compression",
+        "Takeoff Extension",
+        "Airborne Extension",
+        "Indy",
+        "Indy hold",
+        "Trick Release",
+        "Landing Preparation",
+        "Landing Compression",
+        "Return To Neutral"
+      ],
+      "lengthError": 4.3021142204224816e-16,
+      "maxConstraintError": 1.6711069443220838e-16,
+      "maxContactError": 1.6711069443220838e-16,
+      "maxKnee": 135.92309357479886,
+      "maxElbow": 48.59837122600725,
+      "delta": 0.03217432928542795,
+      "at": [
+        "RightIndexTip",
+        442,
+        "Airborne Extension"
+      ],
+      "angle": 3.7498574853019506,
+      "where": [
+        "RightMiddleDIP",
+        443,
+        "Airborne Extension"
+      ]
+    },
+    "Snowboard.Melon": {
+      "frames": 1080,
+      "poses": [
+        "Neutral Riding",
+        "Pre Jump Compression",
+        "Takeoff Extension",
+        "Airborne Extension",
+        "Melon",
+        "Melon hold",
+        "Trick Release",
+        "Landing Preparation",
+        "Landing Compression",
+        "Return To Neutral"
+      ],
+      "lengthError": 4.718447854656915e-16,
+      "maxConstraintError": 1.6711069443220838e-16,
+      "maxContactError": 1.6711069443220838e-16,
+      "maxKnee": 127.29630048581443,
+      "maxElbow": 18.341092564894126,
+      "delta": 0.033604256814140775,
+      "at": [
+        "LeftMiddlePIP",
+        445,
+        "Airborne Extension"
+      ],
+      "angle": 4.58010225290242,
+      "where": [
+        "LeftRingDIP",
+        398,
+        "Airborne Extension"
+      ]
+    },
+    "Snowboard.Stalefish": {
+      "frames": 1080,
+      "poses": [
+        "Neutral Riding",
+        "Pre Jump Compression",
+        "Takeoff Extension",
+        "Airborne Extension",
+        "Stalefish",
+        "Stalefish hold",
+        "Trick Release",
+        "Landing Preparation",
+        "Landing Compression",
+        "Return To Neutral"
+      ],
+      "lengthError": 4.440892098500626e-16,
+      "maxConstraintError": 1.6711069443220838e-16,
+      "maxContactError": 1.6711069443220838e-16,
+      "maxKnee": 127.29630048581443,
+      "maxElbow": 19.71367918484899,
+      "delta": 0.03942535720374846,
+      "at": [
+        "RightRingDIP",
+        443,
+        "Airborne Extension"
+      ],
+      "angle": 4.036368446100815,
+      "where": [
+        "RightLittleDIP",
+        683,
+        "Stalefish hold"
+      ]
+    },
+    "Yoga.Mountain": {
+      "frames": 1320,
+      "poses": [
+        "Mountain",
+        "Chair",
+        "Tree",
+        "Mountain",
+        "Chair",
+        "Floor Entry",
+        "Downward Facing Dog",
+        "Cobra",
+        "Downward Facing Dog",
+        "Floor Entry",
+        "Chair",
+        "Mountain"
+      ],
+      "lengthError": 4.996003610813204e-16,
+      "maxConstraintError": 0.00009689406670591203,
+      "maxContactError": 0.00009689406670591203,
+      "maxKnee": 136.89396709344607,
+      "maxElbow": 92.3565311030468,
+      "delta": 0.026258730107537383,
+      "at": [
+        "RightMiddleTip",
+        306,
+        "Tree"
+      ],
+      "angle": 3.240392816883325,
+      "where": [
+        "LeftClavicle",
+        1067,
+        "Downward Facing Dog"
+      ]
+    },
+    "Yoga.WarriorThree": {
+      "frames": 1320,
+      "poses": [
+        "Mountain",
+        "Chair",
+        "Warrior Three",
+        "Mountain",
+        "Chair",
+        "Floor Entry",
+        "Downward Facing Dog",
+        "Cobra",
+        "Downward Facing Dog",
+        "Floor Entry",
+        "Chair",
+        "Mountain"
+      ],
+      "lengthError": 4.440892098500626e-16,
+      "maxConstraintError": 0.0014621545703661963,
+      "maxContactError": 0.0014621545703661963,
+      "maxKnee": 123.85567391966677,
+      "maxElbow": 92.3565311030468,
+      "delta": 0.022817493112106,
+      "at": [
+        "LeftMiddleTip",
+        536,
+        "Chair"
+      ],
+      "angle": 3.240392816883325,
+      "where": [
+        "LeftClavicle",
+        1067,
+        "Downward Facing Dog"
+      ]
+    },
+    "Yoga.Wheel": {
+      "frames": 240,
+      "poses": [
+        "Lower arch",
+        "Wheel",
+        "Lower arch"
+      ],
+      "lengthError": 2.7755575615628914e-16,
+      "maxConstraintError": 1.6243534171511178e-16,
+      "maxContactError": 1.6243534171511178e-16,
+      "maxKnee": 66.632648397352,
+      "maxElbow": 53.10399714700019,
+      "delta": 0.0005899620980808118,
+      "at": [
+        "LeftElbow",
+        70,
+        "Lower arch"
+      ],
+      "angle": 0.13264858890501494,
+      "where": [
+        "LeftElbow",
+        70,
+        "Lower arch"
+      ]
+    },
+    "Yoga.Plank": {
+      "frames": 480,
+      "poses": [
+        "Hover",
+        "Quadruped",
+        "Plank",
+        "Quadruped",
+        "Hover"
+      ],
+      "lengthError": 2.220446049250313e-16,
+      "maxConstraintError": 1.3877787807814457e-16,
+      "maxKnee": 93.13711917154622,
+      "maxElbow": 75.00000000000001,
+      "angle": 2.0541642921784766,
+      "where": [
+        "LeftThumbCMC",
+        54,
+        "Hover"
+      ],
+      "delta": 0.005946187097407829,
+      "at": [
+        "LeftHeel",
+        168,
+        "Quadruped"
+      ],
+      "maxContactError": 1.3877787807814457e-16
+    }
+  },
+  "checks": [
+    {
+      "joint": "Pelvis",
+      "angle": 30,
+      "lengthError": 1.8041124150158794e-16,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 6.000000000000026
+    },
+    {
+      "joint": "Pelvis",
+      "angle": -30,
+      "lengthError": 1.6653345369377348e-16,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 6.000000000000147
+    },
+    {
+      "joint": "Lumbar",
+      "angle": 30,
+      "lengthError": 1.3877787807814457e-16,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 6.000000000000026
+    },
+    {
+      "joint": "Lumbar",
+      "angle": -30,
+      "lengthError": 1.8041124150158794e-16,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 6.000000000000026
+    },
+    {
+      "joint": "Thorax",
+      "angle": 30,
+      "lengthError": 1.6653345369377348e-16,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 6.000000000000026
+    },
+    {
+      "joint": "Thorax",
+      "angle": -30,
+      "lengthError": 1.3877787807814457e-16,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 6.000000000000147
+    },
+    {
+      "joint": "Cervical",
+      "angle": 30,
+      "lengthError": 1.3877787807814457e-17,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "Cervical",
+      "angle": -30,
+      "lengthError": 8.326672684688674e-17,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "Head",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "Head",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LowerLumbar",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LowerLumbar",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "UpperThorax",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "UpperThorax",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "UpperCervical",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "UpperCervical",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "Ribs",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "Ribs",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftHip",
+      "angle": 30,
+      "lengthError": 1.457167719820518e-16,
+      "maxConstraintError": 0.4515972033527121,
+      "maxContactError": 0.4515972033527121,
+      "maxKnee": 8.778277658263908,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftHip",
+      "angle": -30,
+      "lengthError": 2.498001805406602e-16,
+      "maxConstraintError": 0.4515972033527121,
+      "maxContactError": 0.4515972033527121,
+      "maxKnee": 8.778277658263951,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftKnee",
+      "angle": 30,
+      "lengthError": 9.71445146547012e-17,
+      "maxConstraintError": 0.22517256923919302,
+      "maxContactError": 0.22517256923919302,
+      "maxKnee": 38.778277658263924,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftKnee",
+      "angle": -30,
+      "lengthError": 6.245004513516506e-17,
+      "maxConstraintError": 0.06658111935485449,
+      "maxContactError": 0.06658111935485449,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftAnkle",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftAnkle",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftHeel",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftHeel",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftMidfoot",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftMidfoot",
+      "angle": -30,
+      "lengthError": 6.591949208711867e-17,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftForefoot",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftForefoot",
+      "angle": -30,
+      "lengthError": 2.42861286636753e-17,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftToe",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftToe",
+      "angle": -30,
+      "lengthError": 2.6020852139652106e-17,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftHalluxMTP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftHalluxMTP",
+      "angle": -30,
+      "lengthError": 1.3877787807814457e-17,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftHalluxIP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftHalluxIP",
+      "angle": -30,
+      "lengthError": 6.938893903907228e-18,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftHalluxTip",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftHalluxTip",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftSecondToeMTP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftSecondToeMTP",
+      "angle": -30,
+      "lengthError": 1.734723475976807e-17,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftSecondToePIP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftSecondToePIP",
+      "angle": -30,
+      "lengthError": 1.0408340855860843e-17,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftSecondToeDIP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftSecondToeDIP",
+      "angle": -30,
+      "lengthError": 1.0408340855860843e-17,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftSecondToeTip",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftSecondToeTip",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftThirdToeMTP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftThirdToeMTP",
+      "angle": -30,
+      "lengthError": 1.3877787807814457e-17,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftThirdToePIP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftThirdToePIP",
+      "angle": -30,
+      "lengthError": 8.673617379884035e-18,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftThirdToeDIP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftThirdToeDIP",
+      "angle": -30,
+      "lengthError": 8.673617379884035e-18,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftThirdToeTip",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftThirdToeTip",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftFourthToeMTP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftFourthToeMTP",
+      "angle": -30,
+      "lengthError": 1.214306433183765e-17,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftFourthToePIP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftFourthToePIP",
+      "angle": -30,
+      "lengthError": 1.9081958235744878e-17,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftFourthToeDIP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftFourthToeDIP",
+      "angle": -30,
+      "lengthError": 5.204170427930421e-18,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftFourthToeTip",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftFourthToeTip",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftFifthToeMTP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftFifthToeMTP",
+      "angle": -30,
+      "lengthError": 2.6020852139652106e-17,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftFifthToePIP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftFifthToePIP",
+      "angle": -30,
+      "lengthError": 8.673617379884035e-18,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftFifthToeDIP",
+      "angle": 30,
+      "lengthError": 3.469446951953614e-18,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftFifthToeDIP",
+      "angle": -30,
+      "lengthError": 3.469446951953614e-18,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftFifthToeTip",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftFifthToeTip",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftClavicle",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftClavicle",
+      "angle": -30,
+      "lengthError": 2.7755575615628914e-17,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftScapula",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftScapula",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftShoulder",
+      "angle": 30,
+      "lengthError": 1.6653345369377348e-16,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 6.000000000000026
+    },
+    {
+      "joint": "LeftShoulder",
+      "angle": -30,
+      "lengthError": 2.220446049250313e-16,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftElbow",
+      "angle": 30,
+      "lengthError": 7.979727989493313e-17,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 36
+    },
+    {
+      "joint": "LeftElbow",
+      "angle": -30,
+      "lengthError": 1.1796119636642288e-16,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftWrist",
+      "angle": 30,
+      "lengthError": 7.632783294297951e-17,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftWrist",
+      "angle": -30,
+      "lengthError": 9.367506770274758e-17,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftHand",
+      "angle": 30,
+      "lengthError": 7.979727989493313e-17,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftHand",
+      "angle": -30,
+      "lengthError": 7.632783294297951e-17,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftThumbCMC",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftThumbCMC",
+      "angle": -30,
+      "lengthError": 4.85722573273506e-17,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftThumbMCP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftThumbMCP",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftThumbIP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftThumbIP",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftThumbTip",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftThumbTip",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftIndexMCP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftIndexMCP",
+      "angle": -30,
+      "lengthError": 8.326672684688674e-17,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftIndexPIP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftIndexPIP",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftIndexDIP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftIndexDIP",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftIndexTip",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftIndexTip",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftMiddleMCP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftMiddleMCP",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftMiddlePIP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftMiddlePIP",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftMiddleDIP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftMiddleDIP",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftMiddleTip",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftMiddleTip",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftRingMCP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftRingMCP",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftRingPIP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftRingPIP",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftRingDIP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftRingDIP",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftRingTip",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftRingTip",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftLittleMCP",
+      "angle": 30,
+      "lengthError": 4.5102810375396984e-17,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftLittleMCP",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftLittlePIP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftLittlePIP",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftLittleDIP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftLittleDIP",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftLittleTip",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "LeftLittleTip",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightHip",
+      "angle": 30,
+      "lengthError": 1.457167719820518e-16,
+      "maxConstraintError": 0.4515972033527121,
+      "maxContactError": 0.4515972033527121,
+      "maxKnee": 8.778277658263908,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightHip",
+      "angle": -30,
+      "lengthError": 2.498001805406602e-16,
+      "maxConstraintError": 0.4515972033527121,
+      "maxContactError": 0.4515972033527121,
+      "maxKnee": 8.778277658263951,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightKnee",
+      "angle": 30,
+      "lengthError": 9.71445146547012e-17,
+      "maxConstraintError": 0.22517256923919302,
+      "maxContactError": 0.22517256923919302,
+      "maxKnee": 38.778277658263924,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightKnee",
+      "angle": -30,
+      "lengthError": 6.245004513516506e-17,
+      "maxConstraintError": 0.06658111935485449,
+      "maxContactError": 0.06658111935485449,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightAnkle",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightAnkle",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightHeel",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightHeel",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightMidfoot",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightMidfoot",
+      "angle": -30,
+      "lengthError": 6.591949208711867e-17,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightForefoot",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightForefoot",
+      "angle": -30,
+      "lengthError": 2.42861286636753e-17,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightToe",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightToe",
+      "angle": -30,
+      "lengthError": 2.6020852139652106e-17,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightHalluxMTP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightHalluxMTP",
+      "angle": -30,
+      "lengthError": 1.3877787807814457e-17,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightHalluxIP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightHalluxIP",
+      "angle": -30,
+      "lengthError": 6.938893903907228e-18,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightHalluxTip",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightHalluxTip",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightSecondToeMTP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightSecondToeMTP",
+      "angle": -30,
+      "lengthError": 1.734723475976807e-17,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightSecondToePIP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightSecondToePIP",
+      "angle": -30,
+      "lengthError": 1.0408340855860843e-17,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightSecondToeDIP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightSecondToeDIP",
+      "angle": -30,
+      "lengthError": 1.0408340855860843e-17,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightSecondToeTip",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightSecondToeTip",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightThirdToeMTP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightThirdToeMTP",
+      "angle": -30,
+      "lengthError": 1.3877787807814457e-17,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightThirdToePIP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightThirdToePIP",
+      "angle": -30,
+      "lengthError": 8.673617379884035e-18,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightThirdToeDIP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightThirdToeDIP",
+      "angle": -30,
+      "lengthError": 8.673617379884035e-18,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightThirdToeTip",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightThirdToeTip",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightFourthToeMTP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightFourthToeMTP",
+      "angle": -30,
+      "lengthError": 1.214306433183765e-17,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightFourthToePIP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightFourthToePIP",
+      "angle": -30,
+      "lengthError": 1.9081958235744878e-17,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightFourthToeDIP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightFourthToeDIP",
+      "angle": -30,
+      "lengthError": 5.204170427930421e-18,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightFourthToeTip",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightFourthToeTip",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightFifthToeMTP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightFifthToeMTP",
+      "angle": -30,
+      "lengthError": 2.6020852139652106e-17,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightFifthToePIP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightFifthToePIP",
+      "angle": -30,
+      "lengthError": 8.673617379884035e-18,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightFifthToeDIP",
+      "angle": 30,
+      "lengthError": 3.469446951953614e-18,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightFifthToeDIP",
+      "angle": -30,
+      "lengthError": 3.469446951953614e-18,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightFifthToeTip",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightFifthToeTip",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightClavicle",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightClavicle",
+      "angle": -30,
+      "lengthError": 2.7755575615628914e-17,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightScapula",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightScapula",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightShoulder",
+      "angle": 30,
+      "lengthError": 1.6653345369377348e-16,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 6.000000000000026
+    },
+    {
+      "joint": "RightShoulder",
+      "angle": -30,
+      "lengthError": 2.220446049250313e-16,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightElbow",
+      "angle": 30,
+      "lengthError": 7.979727989493313e-17,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 36
+    },
+    {
+      "joint": "RightElbow",
+      "angle": -30,
+      "lengthError": 1.1796119636642288e-16,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightWrist",
+      "angle": 30,
+      "lengthError": 7.632783294297951e-17,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightWrist",
+      "angle": -30,
+      "lengthError": 9.367506770274758e-17,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightHand",
+      "angle": 30,
+      "lengthError": 7.979727989493313e-17,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightHand",
+      "angle": -30,
+      "lengthError": 7.632783294297951e-17,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightThumbCMC",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightThumbCMC",
+      "angle": -30,
+      "lengthError": 4.85722573273506e-17,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightThumbMCP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightThumbMCP",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightThumbIP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightThumbIP",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightThumbTip",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightThumbTip",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightIndexMCP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightIndexMCP",
+      "angle": -30,
+      "lengthError": 8.326672684688674e-17,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightIndexPIP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightIndexPIP",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightIndexDIP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightIndexDIP",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightIndexTip",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightIndexTip",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightMiddleMCP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightMiddleMCP",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightMiddlePIP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightMiddlePIP",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightMiddleDIP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightMiddleDIP",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightMiddleTip",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightMiddleTip",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightRingMCP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightRingMCP",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightRingPIP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightRingPIP",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightRingDIP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightRingDIP",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightRingTip",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightRingTip",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightLittleMCP",
+      "angle": 30,
+      "lengthError": 4.5102810375396984e-17,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightLittleMCP",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightLittlePIP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightLittlePIP",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightLittleDIP",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightLittleDIP",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightLittleTip",
+      "angle": 30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    },
+    {
+      "joint": "RightLittleTip",
+      "angle": -30,
+      "lengthError": 0,
+      "maxConstraintError": 4.163336342344337e-17,
+      "maxContactError": 4.163336342344337e-17,
+      "maxKnee": 8.778277658263866,
+      "maxElbow": 5.999999999999904
+    }
+  ],
+  "nodes": 113
+}

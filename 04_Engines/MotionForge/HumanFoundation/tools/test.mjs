@@ -53,5 +53,5 @@ for(const [key,v] of Object.entries(rest.nodes)){
  const x=evaluate(poses[0],undefined,0,{edits:{[key]:[angle,0,0]}})
  const c={joint:key,angle};check(x,c);output.checks.push(c)
  }}
-fs.writeFileSync('proof/kinematics.json',JSON.stringify(output,null,2))
+fs.writeFileSync('proof/integrity/kinematics.json',JSON.stringify(output,null,2))
 fs.writeFileSync('Postures.json',JSON.stringify({profiles,rest:defs[0],poses:defs}))

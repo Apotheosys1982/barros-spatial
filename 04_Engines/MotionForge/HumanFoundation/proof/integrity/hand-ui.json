@@ -1,0 +1,42 @@
+{
+  "desktop": {
+    "lighting": [
+      22382,
+      22378,
+      22382,
+      22378
+    ],
+    "left": [
+      0,
+      0,
+      61
+    ],
+    "right": {
+      "surface": "pinch",
+      "separation": 0.016910152521039643,
+      "gap": 0.00011015252103964424,
+      "engaged": true
+    },
+    "errors": []
+  },
+  "phone": {
+    "lighting": [
+      22382,
+      22378,
+      22382,
+      22378
+    ],
+    "left": [
+      0,
+      0,
+      61
+    ],
+    "right": {
+      "surface": "pinch",
+      "separation": 0.016910152521039643,
+      "gap": 0.00011015252103964424,
+      "engaged": true
+    },
+    "errors": []
+  }
+}

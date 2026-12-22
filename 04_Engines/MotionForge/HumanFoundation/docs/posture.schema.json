@@ -18,7 +18,7 @@
   ],
   "properties": {
     "schema": {
-      "const": "MotionForge/HumanFoundation/2"
+      "const": "MotionForge/HumanFoundation/3"
     },
     "id": {
       "type": "string"

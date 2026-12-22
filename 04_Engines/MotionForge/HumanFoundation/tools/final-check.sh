@@ -1,15 +1,9 @@
 #!/bin/bash
-set -e
+set -euo pipefail
+# Run in a scratch checkout. No timed benchmark here.
+node build.mjs
 node tools/test.mjs
 python3 -B tools/schema.py
-node tools/qualify-hands.mjs
-node tools/contact.mjs
-node tools/pads.mjs
-node tools/hand-ui.mjs
-node tools/check.mjs
-node tools/wrist.mjs Fingers
-node tools/profile.mjs
-node tools/contact-plates.mjs
-node tools/plates.mjs
-node tools/demo.mjs
-python3 -B tools/freeze.py
+for file in integrity free-axes qualify-hands contact pads hand-ui check study-ui plates-integrity whole-film;do node tools/$file.mjs;done
+ffprobe -v error -show_entries stream=width,height,duration,nb_frames,r_frame_rate -of json proof/integrity/Movement.mp4 >proof/integrity/video.json
+python3 -B tools/integrity-gate.py

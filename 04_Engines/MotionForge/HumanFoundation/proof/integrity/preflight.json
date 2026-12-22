@@ -1,0 +1,3066 @@
+{
+  "date": "2026-12-22T18:51:40.384Z",
+  "base": "0718648ec38fecae9db93182a3054b411f97187e",
+  "scopeOnlyLocalDifference": "scope.json held the post-push verification",
+  "ids": [
+    "General.NeutralStanding",
+    "General.Walking",
+    "General.Running",
+    "General.Crouching",
+    "General.Sitting",
+    "General.Kneeling",
+    "General.Reaching",
+    "General.Turning",
+    "Athletic.AthleticReadyStance",
+    "Athletic.DeepCompression",
+    "Athletic.ForwardLunge",
+    "Athletic.LateralLunge",
+    "Athletic.JumpPreparation",
+    "Athletic.Takeoff",
+    "Athletic.AirborneExtension",
+    "Athletic.LandingPreparation",
+    "Athletic.LandingCompression",
+    "Athletic.Recovery",
+    "Snowboard.NeutralRiding",
+    "Snowboard.HeelSideCarve",
+    "Snowboard.ToeSideCarve",
+    "Snowboard.Tuck",
+    "Snowboard.Brake",
+    "Snowboard.PreJumpCompression",
+    "Snowboard.TakeoffExtension",
+    "Snowboard.AirborneExtension",
+    "Snowboard.Weddle",
+    "Snowboard.Indy",
+    "Snowboard.Melon",
+    "Snowboard.Stalefish",
+    "Snowboard.TrickRelease",
+    "Snowboard.LandingPreparation",
+    "Snowboard.LandingCompression",
+    "Snowboard.ReturnToNeutral",
+    "Yoga.Mountain",
+    "Yoga.Chair",
+    "Yoga.WarriorOne",
+    "Yoga.WarriorTwo",
+    "Yoga.WarriorThree",
+    "Yoga.Tree",
+    "Yoga.DownwardFacingDog",
+    "Yoga.Cobra",
+    "Yoga.SeatedForwardFold",
+    "Yoga.Bridge",
+    "Yoga.Wheel",
+    "Yoga.Lotus",
+    "General.OverheadReach",
+    "Yoga.Plank",
+    "Yoga.Quadruped"
+  ],
+  "reference": {
+    "schema": "MotionForge/HumanFoundation/2",
+    "id": "General.NeutralStanding",
+    "family": "General",
+    "profile": "HumanBase",
+    "bodyScale": 1,
+    "space": "metres, +Y up, +Z forward, anatomical left +X. Quaternion XYZW",
+    "local": {
+      "Pelvis": {
+        "parent": null,
+        "position": [
+          0,
+          0.954,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "editLimits": [
+          32,
+          56,
+          32
+        ]
+      },
+      "Lumbar": {
+        "parent": "Pelvis",
+        "position": [
+          0,
+          0.15700000000000003,
+          -0.016
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "editLimits": [
+          28,
+          23,
+          25
+        ]
+      },
+      "Thorax": {
+        "parent": "Lumbar",
+        "position": [
+          0,
+          0.17700000000000005,
+          0.016
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "editLimits": [
+          35,
+          44,
+          28
+        ]
+      },
+      "Cervical": {
+        "parent": "Thorax",
+        "position": [
+          0,
+          0.18399999999999994,
+          -0.024
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "editLimits": [
+          28,
+          36,
+          23
+        ]
+      },
+      "Head": {
+        "parent": "Cervical",
+        "position": [
+          0,
+          0.14300000000000002,
+          0.04
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "editLimits": [
+          39,
+          65,
+          27
+        ]
+      },
+      "LeftHip": {
+        "parent": "Pelvis",
+        "position": [
+          0.094,
+          0,
+          0
+        ],
+        "rotation": [
+          -0.03797198385524723,
+          0,
+          0.031635126256042624,
+          0.9987779268830791
+        ],
+        "editLimits": [
+          78,
+          48,
+          46
+        ]
+      },
+      "LeftKnee": {
+        "parent": "LeftHip",
+        "position": [
+          -3.2526065174565133e-18,
+          -0.44000000000000006,
+          -8.538092108323347e-18
+        ],
+        "rotation": [
+          0.0762870168184813,
+          -0.0021846224747560502,
+          -0.0060938797212328755,
+          0.9970648841071091
+        ],
+        "editLimits": [
+          149,
+          0,
+          0
+        ]
+      },
+      "LeftAnkle": {
+        "parent": "LeftKnee",
+        "position": [
+          -2.4530074152484538e-18,
+          -0.4349999999999999,
+          3.3881317890172014e-18
+        ],
+        "rotation": [
+          -0.038402367631918934,
+          0,
+          -0.025538795388888338,
+          0.9989359479417824
+        ],
+        "editLimits": [
+          40,
+          24,
+          20
+        ]
+      },
+      "LeftToe": {
+        "parent": "LeftAnkle",
+        "position": [
+          0,
+          -0.044,
+          0.159
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "editLimits": [
+          30,
+          0,
+          0
+        ]
+      },
+      "LeftClavicle": {
+        "parent": "Thorax",
+        "position": [
+          0.032,
+          0.127,
+          0.059
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "editLimits": [
+          12,
+          21,
+          21
+        ]
+      },
+      "LeftShoulder": {
+        "parent": "LeftClavicle",
+        "position": [
+          0.154,
+          -0.02400000000000002,
+          -0.06
+        ],
+        "rotation": [
+          0,
+          0,
+          0.1045284632676535,
+          0.9945218953682735
+        ],
+        "editLimits": [
+          105,
+          73,
+          103
+        ]
+      },
+      "LeftElbow": {
+        "parent": "LeftShoulder",
+        "position": [
+          7.806255641895632e-18,
+          -0.305,
+          0
+        ],
+        "rotation": [
+          -0.05233595624294387,
+          0,
+          0,
+          0.9986295347545745
+        ],
+        "editLimits": [
+          146,
+          85,
+          0
+        ]
+      },
+      "LeftWrist": {
+        "parent": "LeftElbow",
+        "position": [
+          1.8431436932253575e-17,
+          -0.259,
+          -1.5178830414797062e-18
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1.0000000000000009
+        ],
+        "editLimits": [
+          26,
+          0,
+          70
+        ]
+      },
+      "LeftHand": {
+        "parent": "LeftWrist",
+        "position": [
+          -1.7997756063259374e-17,
+          -0.04800000000000005,
+          -6.762711050878334e-18
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1.0000000000000009
+        ],
+        "editLimits": [
+          8,
+          0,
+          8
+        ]
+      },
+      "LeftThumbCMC": {
+        "parent": "LeftHand",
+        "position": [
+          -0.0029999999999999975,
+          0.012999999999999944,
+          0.025999999999999992
+        ],
+        "rotation": [
+          -0.40673664307580054,
+          7.806255641895632e-18,
+          -2.7755575615628914e-17,
+          0.9135454576426018
+        ],
+        "editLimits": [
+          42,
+          70,
+          56
+        ],
+        "digitBounds": [
+          [
+            -42,
+            42
+          ],
+          [
+            -12,
+            70
+          ],
+          [
+            0,
+            56
+          ]
+        ],
+        "anatomicalAngles": [
+          0,
+          0,
+          0
+        ]
+      },
+      "LeftThumbMCP": {
+        "parent": "LeftThumbCMC",
+        "position": [
+          -4.7704895589362195e-18,
+          -0.04100000000000006,
+          -5.2305978558847555e-17
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1.0000000000000009
+        ],
+        "editLimits": [
+          0,
+          0,
+          70
+        ],
+        "digitBounds": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -12,
+            70
+          ]
+        ],
+        "anatomicalAngles": [
+          0,
+          0,
+          0
+        ]
+      },
+      "LeftThumbIP": {
+        "parent": "LeftThumbMCP",
+        "position": [
+          -4.7704895589362195e-18,
+          -0.030999999999999993,
+          4.1917966493720815e-17
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1.0000000000000009
+        ],
+        "editLimits": [
+          0,
+          0,
+          70
+        ],
+        "digitBounds": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            70
+          ]
+        ],
+        "anatomicalAngles": [
+          0,
+          0,
+          0
+        ]
+      },
+      "LeftThumbTip": {
+        "parent": "LeftThumbIP",
+        "position": [
+          -2.927345865710862e-17,
+          -0.024000000000000046,
+          -2.2842784521553972e-17
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1.0000000000000009
+        ],
+        "editLimits": [
+          0,
+          0,
+          0
+        ],
+        "digitBounds": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "anatomicalAngles": [
+          0,
+          0,
+          0
+        ]
+      },
+      "LeftIndexMCP": {
+        "parent": "LeftHand",
+        "position": [
+          -0.004999999999999994,
+          -0.04300000000000001,
+          0.029999999999999995
+        ],
+        "rotation": [
+          -0.05233595624294386,
+          -8.673617379884035e-19,
+          -1.3877787807814457e-17,
+          0.9986295347545746
+        ],
+        "editLimits": [
+          18,
+          0,
+          90
+        ],
+        "digitBounds": [
+          [
+            -18,
+            18
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -12,
+            90
+          ]
+        ],
+        "anatomicalAngles": [
+          0,
+          0,
+          0
+        ]
+      },
+      "LeftIndexPIP": {
+        "parent": "LeftIndexMCP",
+        "position": [
+          -9.812029660993815e-18,
+          -0.04000000000000001,
+          -4.052205619664573e-18
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1.0000000000000007
+        ],
+        "editLimits": [
+          0,
+          0,
+          105
+        ],
+        "digitBounds": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            105
+          ]
+        ],
+        "anatomicalAngles": [
+          0,
+          0,
+          0
+        ]
+      },
+      "LeftIndexDIP": {
+        "parent": "LeftIndexPIP",
+        "position": [
+          1.417594340524797e-17,
+          -0.02399999999999997,
+          2.8663594935085523e-18
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1.0000000000000007
+        ],
+        "editLimits": [
+          0,
+          0,
+          78
+        ],
+        "digitBounds": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            78
+          ]
+        ],
+        "anatomicalAngles": [
+          0,
+          0,
+          0
+        ]
+      },
+      "LeftIndexTip": {
+        "parent": "LeftIndexDIP",
+        "position": [
+          1.8350121769317163e-17,
+          -0.018000000000000002,
+          -7.548757625930325e-18
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1.0000000000000007
+        ],
+        "editLimits": [
+          0,
+          0,
+          0
+        ],
+        "digitBounds": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "anatomicalAngles": [
+          0,
+          0,
+          0
+        ]
+      },
+      "LeftMiddleMCP": {
+        "parent": "LeftHand",
+        "position": [
+          -0.004999999999999984,
+          -0.047,
+          0.009499999999999998
+        ],
+        "rotation": [
+          -0.008726535498373952,
+          0,
+          1.3877787807814457e-17,
+          0.999961923064172
+        ],
+        "editLimits": [
+          18,
+          0,
+          90
+        ],
+        "digitBounds": [
+          [
+            -18,
+            18
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -12,
+            90
+          ]
+        ],
+        "anatomicalAngles": [
+          0,
+          0,
+          0
+        ]
+      },
+      "LeftMiddlePIP": {
+        "parent": "LeftMiddleMCP",
+        "position": [
+          -1.610040226140974e-17,
+          -0.04399999999999998,
+          3.3881317890172014e-18
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1.0000000000000007
+        ],
+        "editLimits": [
+          0,
+          0,
+          105
+        ],
+        "digitBounds": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            105
+          ]
+        ],
+        "anatomicalAngles": [
+          0,
+          0,
+          0
+        ]
+      },
+      "LeftMiddleDIP": {
+        "parent": "LeftMiddlePIP",
+        "position": [
+          -1.8458541986565713e-17,
+          -0.026000000000000023,
+          -4.743384504624082e-19
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1.0000000000000007
+        ],
+        "editLimits": [
+          0,
+          0,
+          78
+        ],
+        "digitBounds": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            78
+          ]
+        ],
+        "anatomicalAngles": [
+          0,
+          0,
+          0
+        ]
+      },
+      "LeftMiddleTip": {
+        "parent": "LeftMiddleDIP",
+        "position": [
+          -1.2603850255143989e-17,
+          -0.019000000000000013,
+          -3.537209587733958e-18
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1.0000000000000007
+        ],
+        "editLimits": [
+          0,
+          0,
+          0
+        ],
+        "digitBounds": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "anatomicalAngles": [
+          0,
+          0,
+          0
+        ]
+      },
+      "LeftRingMCP": {
+        "parent": "LeftHand",
+        "position": [
+          -0.004999999999999987,
+          -0.042999999999999976,
+          -0.011
+        ],
+        "rotation": [
+          0.034899496702501,
+          0,
+          1.3904892862126594e-17,
+          0.9993908270190965
+        ],
+        "editLimits": [
+          18,
+          0,
+          90
+        ],
+        "digitBounds": [
+          [
+            -18,
+            18
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -12,
+            90
+          ]
+        ],
+        "anatomicalAngles": [
+          0,
+          0,
+          0
+        ]
+      },
+      "LeftRingPIP": {
+        "parent": "LeftRingMCP",
+        "position": [
+          -1.2088854223213374e-17,
+          -0.04100000000000002,
+          -2.202285662861181e-19
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1.0000000000000009
+        ],
+        "editLimits": [
+          0,
+          0,
+          105
+        ],
+        "digitBounds": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            105
+          ]
+        ],
+        "anatomicalAngles": [
+          0,
+          0,
+          0
+        ]
+      },
+      "LeftRingDIP": {
+        "parent": "LeftRingPIP",
+        "position": [
+          1.997642502804542e-17,
+          -0.02400000000000002,
+          -8.165397611531455e-19
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1.0000000000000009
+        ],
+        "editLimits": [
+          0,
+          0,
+          78
+        ],
+        "digitBounds": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            78
+          ]
+        ],
+        "anatomicalAngles": [
+          0,
+          0,
+          0
+        ]
+      },
+      "LeftRingTip": {
+        "parent": "LeftRingDIP",
+        "position": [
+          -6.085084693074894e-18,
+          -0.01799999999999998,
+          -2.236166980751353e-19
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1.0000000000000009
+        ],
+        "editLimits": [
+          0,
+          0,
+          0
+        ],
+        "digitBounds": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "anatomicalAngles": [
+          0,
+          0,
+          0
+        ]
+      },
+      "LeftLittleMCP": {
+        "parent": "LeftHand",
+        "position": [
+          -0.00499999999999999,
+          -0.03400000000000006,
+          -0.030000000000000006
+        ],
+        "rotation": [
+          0.10452846326765355,
+          -8.673617379884035e-19,
+          5.421010862427522e-20,
+          0.9945218953682741
+        ],
+        "editLimits": [
+          18,
+          0,
+          90
+        ],
+        "digitBounds": [
+          [
+            -18,
+            18
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -12,
+            90
+          ]
+        ],
+        "anatomicalAngles": [
+          0,
+          0,
+          0
+        ]
+      },
+      "LeftLittlePIP": {
+        "parent": "LeftLittleMCP",
+        "position": [
+          1.1546753136970622e-17,
+          -0.034000000000000044,
+          3.645629804982509e-18
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1.0000000000000009
+        ],
+        "editLimits": [
+          0,
+          0,
+          105
+        ],
+        "digitBounds": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            105
+          ]
+        ],
+        "anatomicalAngles": [
+          0,
+          0,
+          0
+        ]
+      },
+      "LeftLittleDIP": {
+        "parent": "LeftLittlePIP",
+        "position": [
+          -6.220609964635582e-18,
+          -0.01899999999999996,
+          -4.086086937554745e-18
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1.0000000000000009
+        ],
+        "editLimits": [
+          0,
+          0,
+          78
+        ],
+        "digitBounds": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            78
+          ]
+        ],
+        "anatomicalAngles": [
+          0,
+          0,
+          0
+        ]
+      },
+      "LeftLittleTip": {
+        "parent": "LeftLittleDIP",
+        "position": [
+          -2.3079953746785176e-17,
+          -0.01600000000000001,
+          8.91078660511524e-19
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1.0000000000000009
+        ],
+        "editLimits": [
+          0,
+          0,
+          0
+        ],
+        "digitBounds": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "anatomicalAngles": [
+          0,
+          0,
+          0
+        ]
+      },
+      "RightHip": {
+        "parent": "Pelvis",
+        "position": [
+          -0.094,
+          0,
+          0
+        ],
+        "rotation": [
+          -0.03797198385524723,
+          0,
+          -0.031635126256042624,
+          0.9987779268830791
+        ],
+        "editLimits": [
+          78,
+          48,
+          46
+        ]
+      },
+      "RightKnee": {
+        "parent": "RightHip",
+        "position": [
+          3.2526065174565133e-18,
+          -0.44000000000000006,
+          -8.538092108323347e-18
+        ],
+        "rotation": [
+          0.0762870168184813,
+          0.0021846224747560502,
+          0.0060938797212328755,
+          0.9970648841071091
+        ],
+        "editLimits": [
+          149,
+          0,
+          0
+        ]
+      },
+      "RightAnkle": {
+        "parent": "RightKnee",
+        "position": [
+          2.4530074152484538e-18,
+          -0.4349999999999999,
+          3.3881317890172014e-18
+        ],
+        "rotation": [
+          -0.038402367631918934,
+          0,
+          0.025538795388888338,
+          0.9989359479417824
+        ],
+        "editLimits": [
+          40,
+          24,
+          20
+        ]
+      },
+      "RightToe": {
+        "parent": "RightAnkle",
+        "position": [
+          0,
+          -0.044,
+          0.159
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "editLimits": [
+          30,
+          0,
+          0
+        ]
+      },
+      "RightClavicle": {
+        "parent": "Thorax",
+        "position": [
+          -0.032,
+          0.127,
+          0.059
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "editLimits": [
+          12,
+          21,
+          21
+        ]
+      },
+      "RightShoulder": {
+        "parent": "RightClavicle",
+        "position": [
+          -0.154,
+          -0.02400000000000002,
+          -0.06
+        ],
+        "rotation": [
+          0,
+          0,
+          -0.1045284632676535,
+          0.9945218953682735
+        ],
+        "editLimits": [
+          105,
+          73,
+          103
+        ]
+      },
+      "RightElbow": {
+        "parent": "RightShoulder",
+        "position": [
+          -7.806255641895632e-18,
+          -0.305,
+          0
+        ],
+        "rotation": [
+          -0.05233595624294387,
+          0,
+          0,
+          0.9986295347545745
+        ],
+        "editLimits": [
+          146,
+          85,
+          0
+        ]
+      },
+      "RightWrist": {
+        "parent": "RightElbow",
+        "position": [
+          -1.8431436932253575e-17,
+          -0.259,
+          -1.5178830414797062e-18
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1.0000000000000009
+        ],
+        "editLimits": [
+          26,
+          0,
+          70
+        ]
+      },
+      "RightHand": {
+        "parent": "RightWrist",
+        "position": [
+          1.7997756063259374e-17,
+          -0.04800000000000005,
+          -6.762711050878334e-18
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1.0000000000000009
+        ],
+        "editLimits": [
+          8,
+          0,
+          8
+        ]
+      },
+      "RightThumbCMC": {
+        "parent": "RightHand",
+        "position": [
+          0.0029999999999999975,
+          0.012999999999999944,
+          0.025999999999999992
+        ],
+        "rotation": [
+          -0.40673664307580054,
+          -7.806255641895632e-18,
+          2.7755575615628914e-17,
+          0.9135454576426018
+        ],
+        "editLimits": [
+          42,
+          70,
+          56
+        ],
+        "digitBounds": [
+          [
+            -42,
+            42
+          ],
+          [
+            -12,
+            70
+          ],
+          [
+            0,
+            56
+          ]
+        ],
+        "anatomicalAngles": [
+          0,
+          0,
+          0
+        ]
+      },
+      "RightThumbMCP": {
+        "parent": "RightThumbCMC",
+        "position": [
+          4.7704895589362195e-18,
+          -0.04100000000000006,
+          -5.2305978558847555e-17
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1.0000000000000009
+        ],
+        "editLimits": [
+          0,
+          0,
+          70
+        ],
+        "digitBounds": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -12,
+            70
+          ]
+        ],
+        "anatomicalAngles": [
+          0,
+          0,
+          0
+        ]
+      },
+      "RightThumbIP": {
+        "parent": "RightThumbMCP",
+        "position": [
+          4.7704895589362195e-18,
+          -0.030999999999999993,
+          4.1917966493720815e-17
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1.0000000000000009
+        ],
+        "editLimits": [
+          0,
+          0,
+          70
+        ],
+        "digitBounds": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            70
+          ]
+        ],
+        "anatomicalAngles": [
+          0,
+          0,
+          0
+        ]
+      },
+      "RightThumbTip": {
+        "parent": "RightThumbIP",
+        "position": [
+          2.927345865710862e-17,
+          -0.024000000000000046,
+          -2.2842784521553972e-17
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1.0000000000000009
+        ],
+        "editLimits": [
+          0,
+          0,
+          0
+        ],
+        "digitBounds": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "anatomicalAngles": [
+          0,
+          0,
+          0
+        ]
+      },
+      "RightIndexMCP": {
+        "parent": "RightHand",
+        "position": [
+          0.004999999999999994,
+          -0.04300000000000001,
+          0.029999999999999995
+        ],
+        "rotation": [
+          -0.05233595624294386,
+          8.673617379884035e-19,
+          1.3877787807814457e-17,
+          0.9986295347545746
+        ],
+        "editLimits": [
+          18,
+          0,
+          90
+        ],
+        "digitBounds": [
+          [
+            -18,
+            18
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -12,
+            90
+          ]
+        ],
+        "anatomicalAngles": [
+          0,
+          0,
+          0
+        ]
+      },
+      "RightIndexPIP": {
+        "parent": "RightIndexMCP",
+        "position": [
+          9.812029660993815e-18,
+          -0.04000000000000001,
+          -4.052205619664573e-18
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1.0000000000000007
+        ],
+        "editLimits": [
+          0,
+          0,
+          105
+        ],
+        "digitBounds": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            105
+          ]
+        ],
+        "anatomicalAngles": [
+          0,
+          0,
+          0
+        ]
+      },
+      "RightIndexDIP": {
+        "parent": "RightIndexPIP",
+        "position": [
+          -1.417594340524797e-17,
+          -0.02399999999999997,
+          2.8663594935085523e-18
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1.0000000000000007
+        ],
+        "editLimits": [
+          0,
+          0,
+          78
+        ],
+        "digitBounds": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            78
+          ]
+        ],
+        "anatomicalAngles": [
+          0,
+          0,
+          0
+        ]
+      },
+      "RightIndexTip": {
+        "parent": "RightIndexDIP",
+        "position": [
+          -1.8350121769317163e-17,
+          -0.018000000000000002,
+          -7.548757625930325e-18
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1.0000000000000007
+        ],
+        "editLimits": [
+          0,
+          0,
+          0
+        ],
+        "digitBounds": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "anatomicalAngles": [
+          0,
+          0,
+          0
+        ]
+      },
+      "RightMiddleMCP": {
+        "parent": "RightHand",
+        "position": [
+          0.004999999999999984,
+          -0.047,
+          0.009499999999999998
+        ],
+        "rotation": [
+          -0.008726535498373952,
+          0,
+          -1.3877787807814457e-17,
+          0.999961923064172
+        ],
+        "editLimits": [
+          18,
+          0,
+          90
+        ],
+        "digitBounds": [
+          [
+            -18,
+            18
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -12,
+            90
+          ]
+        ],
+        "anatomicalAngles": [
+          0,
+          0,
+          0
+        ]
+      },
+      "RightMiddlePIP": {
+        "parent": "RightMiddleMCP",
+        "position": [
+          1.610040226140974e-17,
+          -0.04399999999999998,
+          3.3881317890172014e-18
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1.0000000000000007
+        ],
+        "editLimits": [
+          0,
+          0,
+          105
+        ],
+        "digitBounds": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            105
+          ]
+        ],
+        "anatomicalAngles": [
+          0,
+          0,
+          0
+        ]
+      },
+      "RightMiddleDIP": {
+        "parent": "RightMiddlePIP",
+        "position": [
+          1.8458541986565713e-17,
+          -0.026000000000000023,
+          -4.743384504624082e-19
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1.0000000000000007
+        ],
+        "editLimits": [
+          0,
+          0,
+          78
+        ],
+        "digitBounds": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            78
+          ]
+        ],
+        "anatomicalAngles": [
+          0,
+          0,
+          0
+        ]
+      },
+      "RightMiddleTip": {
+        "parent": "RightMiddleDIP",
+        "position": [
+          1.2603850255143989e-17,
+          -0.019000000000000013,
+          -3.537209587733958e-18
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1.0000000000000007
+        ],
+        "editLimits": [
+          0,
+          0,
+          0
+        ],
+        "digitBounds": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "anatomicalAngles": [
+          0,
+          0,
+          0
+        ]
+      },
+      "RightRingMCP": {
+        "parent": "RightHand",
+        "position": [
+          0.004999999999999987,
+          -0.042999999999999976,
+          -0.011
+        ],
+        "rotation": [
+          0.034899496702501,
+          0,
+          -1.3904892862126594e-17,
+          0.9993908270190965
+        ],
+        "editLimits": [
+          18,
+          0,
+          90
+        ],
+        "digitBounds": [
+          [
+            -18,
+            18
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -12,
+            90
+          ]
+        ],
+        "anatomicalAngles": [
+          0,
+          0,
+          0
+        ]
+      },
+      "RightRingPIP": {
+        "parent": "RightRingMCP",
+        "position": [
+          1.2088854223213374e-17,
+          -0.04100000000000002,
+          -2.202285662861181e-19
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1.0000000000000009
+        ],
+        "editLimits": [
+          0,
+          0,
+          105
+        ],
+        "digitBounds": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            105
+          ]
+        ],
+        "anatomicalAngles": [
+          0,
+          0,
+          0
+        ]
+      },
+      "RightRingDIP": {
+        "parent": "RightRingPIP",
+        "position": [
+          -1.997642502804542e-17,
+          -0.02400000000000002,
+          -8.165397611531455e-19
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1.0000000000000009
+        ],
+        "editLimits": [
+          0,
+          0,
+          78
+        ],
+        "digitBounds": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            78
+          ]
+        ],
+        "anatomicalAngles": [
+          0,
+          0,
+          0
+        ]
+      },
+      "RightRingTip": {
+        "parent": "RightRingDIP",
+        "position": [
+          6.085084693074894e-18,
+          -0.01799999999999998,
+          -2.236166980751353e-19
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1.0000000000000009
+        ],
+        "editLimits": [
+          0,
+          0,
+          0
+        ],
+        "digitBounds": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "anatomicalAngles": [
+          0,
+          0,
+          0
+        ]
+      },
+      "RightLittleMCP": {
+        "parent": "RightHand",
+        "position": [
+          0.00499999999999999,
+          -0.03400000000000006,
+          -0.030000000000000006
+        ],
+        "rotation": [
+          0.10452846326765355,
+          8.673617379884035e-19,
+          -5.421010862427522e-20,
+          0.9945218953682741
+        ],
+        "editLimits": [
+          18,
+          0,
+          90
+        ],
+        "digitBounds": [
+          [
+            -18,
+            18
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            -12,
+            90
+          ]
+        ],
+        "anatomicalAngles": [
+          0,
+          0,
+          0
+        ]
+      },
+      "RightLittlePIP": {
+        "parent": "RightLittleMCP",
+        "position": [
+          -1.1546753136970622e-17,
+          -0.034000000000000044,
+          3.645629804982509e-18
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1.0000000000000009
+        ],
+        "editLimits": [
+          0,
+          0,
+          105
+        ],
+        "digitBounds": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            105
+          ]
+        ],
+        "anatomicalAngles": [
+          0,
+          0,
+          0
+        ]
+      },
+      "RightLittleDIP": {
+        "parent": "RightLittlePIP",
+        "position": [
+          6.220609964635582e-18,
+          -0.01899999999999996,
+          -4.086086937554745e-18
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1.0000000000000009
+        ],
+        "editLimits": [
+          0,
+          0,
+          78
+        ],
+        "digitBounds": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            78
+          ]
+        ],
+        "anatomicalAngles": [
+          0,
+          0,
+          0
+        ]
+      },
+      "RightLittleTip": {
+        "parent": "RightLittleDIP",
+        "position": [
+          2.3079953746785176e-17,
+          -0.01600000000000001,
+          8.91078660511524e-19
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1.0000000000000009
+        ],
+        "editLimits": [
+          0,
+          0,
+          0
+        ],
+        "digitBounds": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        "anatomicalAngles": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "landmarks": {
+      "Pelvis": [
+        0,
+        0.954,
+        0
+      ],
+      "Lumbar": [
+        0,
+        1.111,
+        -0.016
+      ],
+      "Thorax": [
+        0,
+        1.288,
+        0
+      ],
+      "Cervical": [
+        0,
+        1.472,
+        -0.024
+      ],
+      "Head": [
+        0,
+        1.615,
+        0.016
+      ],
+      "LeftHip": [
+        0.094,
+        0.954,
+        0
+      ],
+      "LeftKnee": [
+        0.12180488992045135,
+        0.5161495344386021,
+        0.033374509796831785
+      ],
+      "LeftAnkle": [
+        0.144,
+        0.08299999999999996,
+        0
+      ],
+      "LeftToe": [
+        0.144,
+        0.038999999999999965,
+        0.159
+      ],
+      "LeftClavicle": [
+        0.032,
+        1.415,
+        0.059
+      ],
+      "LeftShoulder": [
+        0.186,
+        1.391,
+        -0.0010000000000000009
+      ],
+      "LeftElbow": [
+        0.24941306569941663,
+        1.0926649817761893,
+        -0.0010000000000000009
+      ],
+      "LeftWrist": [
+        0.3029672024641335,
+        0.8407125774657755,
+        0.02607287198632227
+      ],
+      "LeftHand": [
+        0.3128922934475559,
+        0.7940186955858533,
+        0.03109023822316964
+      ],
+      "LeftThumbCMC": [
+        0.30670475524272706,
+        0.808699571093607,
+        0.05558893748026525
+      ],
+      "LeftThumbMCP": [
+        0.3117152596940438,
+        0.7851270009882665,
+        0.08875863424963812
+      ],
+      "LeftThumbIP": [
+        0.3155036898889418,
+        0.767303838225692,
+        0.11383816107526151
+      ],
+      "LeftThumbTip": [
+        0.3184366681043467,
+        0.7535052606030537,
+        0.13325456894026028
+      ],
+      "LeftIndexMCP": [
+        0.31624080209710603,
+        0.7542165292476102,
+        0.06542061900472694
+      ],
+      "LeftIndexPIP": [
+        0.32437553495862204,
+        0.7159456200947582,
+        0.07373708663743732
+      ],
+      "LeftIndexDIP": [
+        0.32925637467553165,
+        0.692983074603047,
+        0.07872696721706354
+      ],
+      "LeftIndexTip": [
+        0.3329170044632139,
+        0.6757611654842636,
+        0.08246937765178321
+      ],
+      "LeftMiddleMCP": [
+        0.3175134131478907,
+        0.7482293649804336,
+        0.045451034002747956
+      ],
+      "LeftMiddlePIP": [
+        0.32659333888639663,
+        0.7055116729592302,
+        0.05081328511257445
+      ],
+      "LeftMiddleDIP": [
+        0.3319587495500592,
+        0.6802694004012464,
+        0.05398188804110829
+      ],
+      "LeftMiddleTip": [
+        0.33587962657350495,
+        0.6618231243011813,
+        0.05629740556580609
+      ],
+      "LeftRingMCP": [
+        0.317131842368105,
+        0.7500245143599107,
+        0.024645221294627737
+      ],
+      "LeftRingPIP": [
+        0.32565102887007025,
+        0.7099448930345025,
+        0.02607610065943028
+      ],
+      "LeftRingDIP": [
+        0.33063786974926945,
+        0.686483651283044,
+        0.026913688580290304
+      ],
+      "LeftRingTip": [
+        0.33437800040866883,
+        0.6688877199694502,
+        0.02754187952093532
+      ],
+      "LeftLittleMCP": [
+        0.31568380890990794,
+        0.7568369761668767,
+        0.0048085491132216635
+      ],
+      "LeftLittlePIP": [
+        0.3227140816898322,
+        0.7237621431685984,
+        0.0012545813621214425
+      ],
+      "LeftLittleDIP": [
+        0.3266427635374369,
+        0.7052791482577959,
+        -0.0007314594399639752
+      ],
+      "LeftLittleTip": [
+        0.32995112719857767,
+        0.6897145209644885,
+        -0.0024039148522464323
+      ],
+      "RightHip": [
+        -0.094,
+        0.954,
+        0
+      ],
+      "RightKnee": [
+        -0.12180488992045135,
+        0.5161495344386021,
+        0.033374509796831785
+      ],
+      "RightAnkle": [
+        -0.144,
+        0.08299999999999996,
+        0
+      ],
+      "RightToe": [
+        -0.144,
+        0.038999999999999965,
+        0.159
+      ],
+      "RightClavicle": [
+        -0.032,
+        1.415,
+        0.059
+      ],
+      "RightShoulder": [
+        -0.186,
+        1.391,
+        -0.0010000000000000009
+      ],
+      "RightElbow": [
+        -0.24941306569941663,
+        1.0926649817761893,
+        -0.0010000000000000009
+      ],
+      "RightWrist": [
+        -0.3029672024641335,
+        0.8407125774657755,
+        0.02607287198632227
+      ],
+      "RightHand": [
+        -0.3128922934475559,
+        0.7940186955858533,
+        0.03109023822316964
+      ],
+      "RightThumbCMC": [
+        -0.30670475524272706,
+        0.808699571093607,
+        0.05558893748026525
+      ],
+      "RightThumbMCP": [
+        -0.3117152596940438,
+        0.7851270009882665,
+        0.08875863424963812
+      ],
+      "RightThumbIP": [
+        -0.3155036898889418,
+        0.767303838225692,
+        0.11383816107526151
+      ],
+      "RightThumbTip": [
+        -0.3184366681043467,
+        0.7535052606030537,
+        0.13325456894026028
+      ],
+      "RightIndexMCP": [
+        -0.31624080209710603,
+        0.7542165292476102,
+        0.06542061900472694
+      ],
+      "RightIndexPIP": [
+        -0.32437553495862204,
+        0.7159456200947582,
+        0.07373708663743732
+      ],
+      "RightIndexDIP": [
+        -0.32925637467553165,
+        0.692983074603047,
+        0.07872696721706354
+      ],
+      "RightIndexTip": [
+        -0.3329170044632139,
+        0.6757611654842636,
+        0.08246937765178321
+      ],
+      "RightMiddleMCP": [
+        -0.3175134131478907,
+        0.7482293649804336,
+        0.045451034002747956
+      ],
+      "RightMiddlePIP": [
+        -0.32659333888639663,
+        0.7055116729592302,
+        0.05081328511257445
+      ],
+      "RightMiddleDIP": [
+        -0.3319587495500592,
+        0.6802694004012464,
+        0.05398188804110829
+      ],
+      "RightMiddleTip": [
+        -0.33587962657350495,
+        0.6618231243011813,
+        0.05629740556580609
+      ],
+      "RightRingMCP": [
+        -0.317131842368105,
+        0.7500245143599107,
+        0.024645221294627737
+      ],
+      "RightRingPIP": [
+        -0.32565102887007025,
+        0.7099448930345025,
+        0.02607610065943028
+      ],
+      "RightRingDIP": [
+        -0.33063786974926945,
+        0.686483651283044,
+        0.026913688580290304
+      ],
+      "RightRingTip": [
+        -0.33437800040866883,
+        0.6688877199694502,
+        0.02754187952093532
+      ],
+      "RightLittleMCP": [
+        -0.31568380890990794,
+        0.7568369761668767,
+        0.0048085491132216635
+      ],
+      "RightLittlePIP": [
+        -0.3227140816898322,
+        0.7237621431685984,
+        0.0012545813621214425
+      ],
+      "RightLittleDIP": [
+        -0.3266427635374369,
+        0.7052791482577959,
+        -0.0007314594399639752
+      ],
+      "RightLittleTip": [
+        -0.32995112719857767,
+        0.6897145209644885,
+        -0.0024039148522464323
+      ]
+    },
+    "grasps": {},
+    "blocked": [],
+    "contacts": [
+      {
+        "joint": "LeftAnkle",
+        "goal": {
+          "x": 0.144,
+          "y": 0.083,
+          "z": 0
+        },
+        "kind": "plant",
+        "error": 4.163336342344337e-17
+      },
+      {
+        "joint": "RightAnkle",
+        "goal": {
+          "x": -0.144,
+          "y": 0.083,
+          "z": 0
+        },
+        "kind": "plant",
+        "error": 4.163336342344337e-17
+      }
+    ],
+    "movementEnvelope": [
+      0.44,
+      105,
+      100
+    ],
+    "entry": "General.OverheadReach",
+    "exit": "General.Walking"
+  },
+  "observations": {
+    "Pelvis": {
+      "delta": [
+        12,
+        12,
+        12
+      ],
+      "range": [
+        0,
+        135
+      ]
+    },
+    "Lumbar": {
+      "delta": [
+        12,
+        12,
+        12
+      ],
+      "range": [
+        0,
+        38.51999999999999
+      ]
+    },
+    "Thorax": {
+      "delta": [
+        12,
+        12,
+        12
+      ],
+      "range": [
+        0,
+        48.149999999999984
+      ]
+    },
+    "Cervical": {
+      "delta": [
+        12,
+        12,
+        12
+      ],
+      "range": [
+        0,
+        65
+      ]
+    },
+    "Head": {
+      "delta": [
+        12,
+        12,
+        12
+      ],
+      "range": [
+        0,
+        0.0000017075472925031877
+      ]
+    },
+    "LeftHip": {
+      "delta": [
+        12,
+        12,
+        12
+      ],
+      "range": [
+        0.45483894894384536,
+        147.72004930665875
+      ]
+    },
+    "LeftKnee": {
+      "delta": [
+        12,
+        0,
+        0
+      ],
+      "range": [
+        6.0877492773494355,
+        168.31600465865853
+      ]
+    },
+    "LeftAnkle": {
+      "delta": [
+        12,
+        12,
+        12
+      ],
+      "range": [
+        0.2218845353435959,
+        106.42334765248862
+      ]
+    },
+    "LeftToe": {
+      "delta": [
+        12,
+        0,
+        0
+      ],
+      "range": [
+        0,
+        0.0000017075472925031877
+      ]
+    },
+    "LeftClavicle": {
+      "delta": [
+        12,
+        12,
+        12
+      ],
+      "range": [
+        0,
+        30.531801416650318
+      ]
+    },
+    "LeftShoulder": {
+      "delta": [
+        12,
+        12,
+        12
+      ],
+      "range": [
+        6.999999999999685,
+        180
+      ]
+    },
+    "LeftElbow": {
+      "delta": [
+        12,
+        12,
+        0
+      ],
+      "range": [
+        0,
+        125.50809562664139
+      ]
+    },
+    "LeftWrist": {
+      "delta": [
+        12,
+        0,
+        12
+      ],
+      "range": [
+        0,
+        81.60711889412563
+      ]
+    },
+    "LeftHand": {
+      "delta": [
+        8,
+        0,
+        8
+      ],
+      "range": [
+        0,
+        0.0000024148365394514667
+      ]
+    },
+    "LeftThumbCMC": {
+      "delta": [
+        12,
+        12,
+        12
+      ],
+      "range": [
+        20.651166999276864,
+        48.45103504431444
+      ]
+    },
+    "LeftThumbMCP": {
+      "delta": [
+        0,
+        0,
+        12
+      ],
+      "range": [
+        0,
+        35.500000000000085
+      ]
+    },
+    "LeftThumbIP": {
+      "delta": [
+        0,
+        0,
+        12
+      ],
+      "range": [
+        0,
+        64.50000000000003
+      ]
+    },
+    "LeftThumbTip": {
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "range": [
+        0,
+        0.0000024148365394514667
+      ]
+    },
+    "LeftIndexMCP": {
+      "delta": [
+        0,
+        0,
+        12
+      ],
+      "range": [
+        5.999999999997658,
+        13.445973162699236
+      ]
+    },
+    "LeftIndexPIP": {
+      "delta": [
+        0,
+        0,
+        12
+      ],
+      "range": [
+        0,
+        74
+      ]
+    },
+    "LeftIndexDIP": {
+      "delta": [
+        0,
+        0,
+        12
+      ],
+      "range": [
+        0,
+        38.000000000000064
+      ]
+    },
+    "LeftIndexTip": {
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "range": [
+        0,
+        0.0000034150945850063755
+      ]
+    },
+    "LeftMiddleMCP": {
+      "delta": [
+        0,
+        0,
+        12
+      ],
+      "range": [
+        0.999999999986604,
+        12.041442683385162
+      ]
+    },
+    "LeftMiddlePIP": {
+      "delta": [
+        0,
+        0,
+        12
+      ],
+      "range": [
+        0,
+        83.00000000000001
+      ]
+    },
+    "LeftMiddleDIP": {
+      "delta": [
+        0,
+        0,
+        12
+      ],
+      "range": [
+        0,
+        38.00000000000003
+      ]
+    },
+    "LeftMiddleTip": {
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "range": [
+        0,
+        0.0000017075472925031877
+      ]
+    },
+    "LeftRingMCP": {
+      "delta": [
+        12,
+        0,
+        12
+      ],
+      "range": [
+        3.999999999996614,
+        10.980100371279022
+      ]
+    },
+    "LeftRingPIP": {
+      "delta": [
+        0,
+        0,
+        12
+      ],
+      "range": [
+        0,
+        77.00000000000001
+      ]
+    },
+    "LeftRingDIP": {
+      "delta": [
+        0,
+        0,
+        12
+      ],
+      "range": [
+        0,
+        33.999999999999936
+      ]
+    },
+    "LeftRingTip": {
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "range": [
+        0,
+        0.0000024148365394514667
+      ]
+    },
+    "LeftLittleMCP": {
+      "delta": [
+        12,
+        0,
+        12
+      ],
+      "range": [
+        11.999999999998957,
+        21.44204955206591
+      ]
+    },
+    "LeftLittlePIP": {
+      "delta": [
+        0,
+        0,
+        12
+      ],
+      "range": [
+        0,
+        59.00000000000004
+      ]
+    },
+    "LeftLittleDIP": {
+      "delta": [
+        0,
+        0,
+        12
+      ],
+      "range": [
+        0,
+        29.99999999999994
+      ]
+    },
+    "LeftLittleTip": {
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "range": [
+        0,
+        0.0000024148365394514667
+      ]
+    },
+    "RightHip": {
+      "delta": [
+        12,
+        12,
+        12
+      ],
+      "range": [
+        0.45483894894384536,
+        147.72004930665875
+      ]
+    },
+    "RightKnee": {
+      "delta": [
+        12,
+        0,
+        0
+      ],
+      "range": [
+        6.0877492773494355,
+        166.40207093296206
+      ]
+    },
+    "RightAnkle": {
+      "delta": [
+        12,
+        12,
+        12
+      ],
+      "range": [
+        0.2218845353435959,
+        105.90327618013853
+      ]
+    },
+    "RightToe": {
+      "delta": [
+        12,
+        0,
+        0
+      ],
+      "range": [
+        0,
+        0
+      ]
+    },
+    "RightClavicle": {
+      "delta": [
+        12,
+        12,
+        12
+      ],
+      "range": [
+        0,
+        30.531801416650318
+      ]
+    },
+    "RightShoulder": {
+      "delta": [
+        12,
+        12,
+        12
+      ],
+      "range": [
+        6.999999999999685,
+        180
+      ]
+    },
+    "RightElbow": {
+      "delta": [
+        12,
+        12,
+        0
+      ],
+      "range": [
+        0,
+        125.50809562664139
+      ]
+    },
+    "RightWrist": {
+      "delta": [
+        12,
+        0,
+        12
+      ],
+      "range": [
+        0,
+        81.60711889412563
+      ]
+    },
+    "RightHand": {
+      "delta": [
+        8,
+        0,
+        8
+      ],
+      "range": [
+        0,
+        0.0000024148365394514667
+      ]
+    },
+    "RightThumbCMC": {
+      "delta": [
+        12,
+        12,
+        12
+      ],
+      "range": [
+        20.651166999276935,
+        48.45103504431444
+      ]
+    },
+    "RightThumbMCP": {
+      "delta": [
+        0,
+        0,
+        12
+      ],
+      "range": [
+        0,
+        35.50000000000013
+      ]
+    },
+    "RightThumbIP": {
+      "delta": [
+        0,
+        0,
+        12
+      ],
+      "range": [
+        0,
+        64.50000000000006
+      ]
+    },
+    "RightThumbTip": {
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "range": [
+        0,
+        0.0000024148365394514667
+      ]
+    },
+    "RightIndexMCP": {
+      "delta": [
+        0,
+        0,
+        12
+      ],
+      "range": [
+        5.999999999997658,
+        13.445973162699236
+      ]
+    },
+    "RightIndexPIP": {
+      "delta": [
+        0,
+        0,
+        12
+      ],
+      "range": [
+        0,
+        74.00000000000003
+      ]
+    },
+    "RightIndexDIP": {
+      "delta": [
+        0,
+        0,
+        12
+      ],
+      "range": [
+        0,
+        38.00000000000003
+      ]
+    },
+    "RightIndexTip": {
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "range": [
+        0,
+        0.0000034150945850063755
+      ]
+    },
+    "RightMiddleMCP": {
+      "delta": [
+        0,
+        0,
+        12
+      ],
+      "range": [
+        0.999999999986604,
+        12.041442683385162
+      ]
+    },
+    "RightMiddlePIP": {
+      "delta": [
+        0,
+        0,
+        12
+      ],
+      "range": [
+        0,
+        83.00000000000001
+      ]
+    },
+    "RightMiddleDIP": {
+      "delta": [
+        0,
+        0,
+        12
+      ],
+      "range": [
+        0,
+        38.00000000000003
+      ]
+    },
+    "RightMiddleTip": {
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "range": [
+        0,
+        0.0000017075472925031877
+      ]
+    },
+    "RightRingMCP": {
+      "delta": [
+        12,
+        0,
+        12
+      ],
+      "range": [
+        3.999999999996614,
+        10.980100371279022
+      ]
+    },
+    "RightRingPIP": {
+      "delta": [
+        0,
+        0,
+        12
+      ],
+      "range": [
+        0,
+        76.99999999999996
+      ]
+    },
+    "RightRingDIP": {
+      "delta": [
+        0,
+        0,
+        12
+      ],
+      "range": [
+        0,
+        33.999999999999936
+      ]
+    },
+    "RightRingTip": {
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "range": [
+        0,
+        0.0000024148365394514667
+      ]
+    },
+    "RightLittleMCP": {
+      "delta": [
+        12,
+        0,
+        12
+      ],
+      "range": [
+        11.999999999998957,
+        21.44204955206591
+      ]
+    },
+    "RightLittlePIP": {
+      "delta": [
+        0,
+        0,
+        12
+      ],
+      "range": [
+        0,
+        59
+      ]
+    },
+    "RightLittleDIP": {
+      "delta": [
+        0,
+        0,
+        12
+      ],
+      "range": [
+        0,
+        29.99999999999994
+      ]
+    },
+    "RightLittleTip": {
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      "range": [
+        0,
+        0.0000024148365394514667
+      ]
+    }
+  }
+}
