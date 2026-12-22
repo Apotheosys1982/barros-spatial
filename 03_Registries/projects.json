@@ -68,6 +68,14 @@
       "contract": "04_Engines/CapabilityForge/MF-ALP-013/README.md",
       "status": "Published by operator request. Artistic review open.",
       "checkpoint": "09_Verification/receipts/MF-ALP-013.json"
+    },
+    {
+      "id": "MF-PRESERVATION-002",
+      "name": "MotionForge Studio",
+      "engine": "MotionForge",
+      "contract": "08_EngineeringKnowledge/MF-PRESERVATION-002.md",
+      "status": "Independent private v0.1.0 checkpoint and public proof. Operator review open.",
+      "checkpoint": "09_Verification/receipts/MF-PRESERVATION-002.json"
     }
   ]
 }

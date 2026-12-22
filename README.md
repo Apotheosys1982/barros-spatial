@@ -13,6 +13,10 @@
 
 <p align="center"><a href="13_Archive/productions.json">Productions</a> &nbsp; · &nbsp; <a href="AGENTS.md">Agent guide</a> &nbsp; · &nbsp; <a href="https://github.com/Apotheosys1982/barros-spatial/releases">Releases</a></p>
 
+## What’s new in MotionForge Studio v0.1.0
+
+[Open Studio](https://barros-motionforge.netlify.app/) to inspect 49 poses, switch between three synchronized views and play movement sequences. [Private checkpoint and recovery](08_EngineeringKnowledge/MF-PRESERVATION-002.md) preserve Human Foundation 1.2.1 independently. Human anatomical review remains open.
+
 ## Inside the worlds
 
 Follow each scene into the code that powers it.
