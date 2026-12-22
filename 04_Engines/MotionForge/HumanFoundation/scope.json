@@ -1,0 +1,197 @@
+{
+  "order": "MF-FOUNDATION-002",
+  "continues": "IF-FOUNDATION-001",
+  "build": "HumanFoundationLab.html",
+  "inventory": [
+    "Anatomy",
+    "Skeleton",
+    "Profiles",
+    "InkForge",
+    "Postures",
+    "Specialization",
+    "Transitions",
+    "Lab",
+    "Exports",
+    "C01",
+    "C02",
+    "Evidence",
+    "Recovery",
+    "Acceptance"
+  ],
+  "pinned": {
+    "HumanFoundationLab.html": "1b3336867757451379cbc2bb09eb3becca8ee1616109052459232ca4a226b804",
+    "proof/BLACKBOX.json": "f04f075ad0b50cddf081188b54ff707ee855079d7e611f8101f220f1ed2899a6",
+    "Postures.json": "1b76f6a3e8193cf12d730bb0c52e7de21beeec82fe5982222fa85f0538a08cd5",
+    "MotionForge.mjs": "aa129e49f53c476b0141faee575bbdc2fdec327d3c3d1b2a85b0271b4731bcc8"
+  },
+  "requirements": [
+    {
+      "RequirementId": "Anatomy",
+      "OriginalInstruction": "Connected neutral mannequin",
+      "AssignedResponsibility": "MotionForge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/Turnaround.png"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Skeleton",
+      "OriginalInstruction": "Canonical landmarks and joints",
+      "AssignedResponsibility": "MotionForge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/kinematics.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Profiles",
+      "OriginalInstruction": "Compatible movement profiles",
+      "AssignedResponsibility": "MotionForge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "docs/architecture.md"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "InkForge",
+      "OriginalInstruction": "Three synchronized passes",
+      "AssignedResponsibility": "MotionForge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/Passes.png"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Postures",
+      "OriginalInstruction": "49 pose definitions",
+      "AssignedResponsibility": "MotionForge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "Postures.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Specialization",
+      "OriginalInstruction": "Corrective deformation comparison",
+      "AssignedResponsibility": "MotionForge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/browser.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Transitions",
+      "OriginalInstruction": "Movement and rig blending",
+      "AssignedResponsibility": "MotionForge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/Yoga.mp4"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Lab",
+      "OriginalInstruction": "Offline controls and simulated touch",
+      "AssignedResponsibility": "MotionForge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/browser.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Exports",
+      "OriginalInstruction": "Reference sheets and JSON",
+      "AssignedResponsibility": "MotionForge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/Reference.png"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "C01",
+      "OriginalInstruction": "Canonical neck and shoulder changes",
+      "AssignedResponsibility": "MotionForge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/comparison0.png"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "C02",
+      "OriginalInstruction": "Oriented mitt support and grip",
+      "AssignedResponsibility": "MotionForge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/contact.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Evidence",
+      "OriginalInstruction": "Preservation and failure history",
+      "AssignedResponsibility": "MotionForge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Verified",
+      "EvidencePath": [
+        "proof/BLACKBOX.json"
+      ],
+      "OutstandingWork": "",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Recovery",
+      "OriginalInstruction": "Verify private checkpoint",
+      "AssignedResponsibility": "MotionForge",
+      "ImplementationStatus": "Implemented",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "tools/verify.py"
+      ],
+      "OutstandingWork": "Compare GitHub download against local digest and see independent post-push receipt",
+      "BlockerWhereApplicable": ""
+    },
+    {
+      "RequirementId": "Acceptance",
+      "OriginalInstruction": "Physical and anatomical review",
+      "AssignedResponsibility": "Operator",
+      "ImplementationStatus": "Pending",
+      "VerificationStatus": "Pending",
+      "EvidencePath": [
+        "docs/after-action.md"
+      ],
+      "OutstandingWork": "Await operator anatomical review and physical device acceptance",
+      "BlockerWhereApplicable": ""
+    }
+  ]
+}

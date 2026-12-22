@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "id": "MF-FOUNDATION-002",
+  "revision": "1.0.0",
+  "issuing_authority": "BARROS Mission Control",
+  "assigned_engine": "MotionForge",
+  "objective": "Establish identity-independent human movement, cervical and shoulder correction and oriented mitt contact.",
+  "authorized_scope": [
+    "Private anatomical inspection and export, C01, C02 and engineering recovery"
+  ],
+  "required_inputs": [
+    "04_Engines/MotionForge/two-bone.mjs",
+    "04_Engines/MotionForge/attachments.mjs",
+    "04_Engines/InkForge/src/post.glsl",
+    "04_Engines/InkForge/src/vertex.glsl"
+  ],
+  "source_authority": [
+    "04_Engines/MotionForge/HumanFoundation/docs/review.md",
+    "04_Engines/MotionForge/HumanFoundation/proof/operator-reference.sha256"
+  ],
+  "dependencies": [
+    "WebGL2",
+    "Three.js",
+    "esbuild",
+    "Chrome",
+    "Playwright Core",
+    "Node.js",
+    "Python 3",
+    "ffmpeg"
+  ],
+  "implementation_stages": [
+    "Anatomy",
+    "Skeleton",
+    "Profiles",
+    "InkForge",
+    "Postures",
+    "Specialization",
+    "Transitions",
+    "Lab",
+    "Exports",
+    "C01",
+    "C02",
+    "Evidence",
+    "Recovery",
+    "Acceptance"
+  ],
+  "resource_constraints": [
+    "No paid acquisition, frozen changes, public release, character production or extended benchmarking"
+  ],
+  "acceptance_criteria": [
+    "Inspect three passes and continuity",
+    "Reference generation",
+    "Explicit operator review"
+  ],
+  "deliverables": [
+    "04_Engines/MotionForge/HumanFoundation/HumanFoundationLab.html",
+    "04_Engines/MotionForge/HumanFoundation/MotionForge.mjs",
+    "04_Engines/MotionForge/HumanFoundation/Postures.json",
+    "04_Engines/MotionForge/HumanFoundation/proof/Wheel.png",
+    "04_Engines/MotionForge/HumanFoundation/proof/Contact.mp4",
+    "04_Engines/MotionForge/HumanFoundation/docs/architecture.md",
+    "04_Engines/MotionForge/HumanFoundation/docs/after-action.md",
+    "04_Engines/MotionForge/HumanFoundation/proof/BLACKBOX.json"
+  ],
+  "verification_procedures": [
+    "Offline headless Chrome",
+    "Pose and contact sampling",
+    "Matched views and human review"
+  ],
+  "release_authorization": null,
+  "scope_approval": "John P. Barros III, MF-FOUNDATION-002 and C01 and C02",
+  "state": "verification_pending",
+  "history": [
+    {
+      "timestamp": "2026-12-22T18:24:05.539448+00:00",
+      "from": "draft",
+      "to": "authorized",
+      "reason": "Consolidated record of isolated work based on operator work order and local evidence. Timestamp is record time.",
+      "evidence": [
+        {
+          "path": "04_Engines/MotionForge/HumanFoundation/docs/review.md",
+          "sha256": "cb9318e6e1e6b50661677a36d418e97b0ab74ce8279dda5eca854fff40efaf3d"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-22T18:24:05.539596+00:00",
+      "from": "authorized",
+      "to": "in_progress",
+      "reason": "Consolidated record of isolated work based on operator work order and local evidence. Timestamp is record time.",
+      "evidence": [
+        {
+          "path": "04_Engines/MotionForge/HumanFoundation/src/contact.js",
+          "sha256": "92796fbcffee534c47e5583382aeea1b8c2323ff2608d0ff92eccd3af535fa2a"
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-22T18:24:05.539634+00:00",
+      "from": "in_progress",
+      "to": "verification_pending",
+      "reason": "Consolidated record of isolated work based on operator work order and local evidence. Timestamp is record time.",
+      "evidence": [
+        {
+          "path": "04_Engines/MotionForge/HumanFoundation/proof/BLACKBOX.json",
+          "sha256": "f04f075ad0b50cddf081188b54ff707ee855079d7e611f8101f220f1ed2899a6"
+        }
+      ]
+    }
+  ]
+}

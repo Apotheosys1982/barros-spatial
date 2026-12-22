@@ -1,0 +1,5 @@
+---
+name: human-foundation
+description: Inspect and export canonical MotionForge mannequin poses and check floor or equipment contacts before character production.
+---
+Read the latest work order, the lab README and proof/BLACKBOX.json. Work in 04_Engines/MotionForge/HumanFoundation. Validate the pinned files with python3 tools/verify.py. Keep old evidence intact and use a scratch checkout. Use PoseForge IDs in Postures.json. Resolve stance and edge through the MotionForge attachment helper. Review a fixed camera in all three modes and export a multiview sheet. For a wrist defect inspect the local axes and the full transition, compare the pad gap, normal, distal tangent, angular limit and surface-relative drift, and check silhouette and structure visually. Run node tools/test.mjs, node tools/contact.mjs and node tools/check.mjs on a rebuilt candidate. Preserve earlier failures, reference hashes, scope and operator decisions separately. Never infer professional or operator approval or run extended benchmarks. Keep production and identity changes out of the lab.

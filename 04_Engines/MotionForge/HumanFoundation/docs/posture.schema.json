@@ -1,0 +1,188 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MotionForge canonical pose snapshot",
+  "type": "object",
+  "required": [
+    "schema",
+    "id",
+    "family",
+    "profile",
+    "space",
+    "local",
+    "landmarks",
+    "contacts",
+    "bodyScale",
+    "movementEnvelope",
+    "entry",
+    "exit"
+  ],
+  "properties": {
+    "schema": {
+      "const": "MotionForge/HumanFoundation/1"
+    },
+    "id": {
+      "type": "string"
+    },
+    "family": {
+      "enum": [
+        "General",
+        "Athletic",
+        "Snowboard",
+        "Yoga"
+      ]
+    },
+    "profile": {
+      "enum": [
+        "HumanBase",
+        "HumanAthletic",
+        "HumanFlexion",
+        "HumanExtension",
+        "HumanGrounded",
+        "HumanContact",
+        "HumanAcrobatic"
+      ]
+    },
+    "space": {
+      "type": "string"
+    },
+    "bodyScale": {
+      "const": 1
+    },
+    "movementEnvelope": {
+      "$ref": "#/$defs/vec"
+    },
+    "landmarks": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/$defs/vec"
+      },
+      "required": [
+        "Pelvis",
+        "Lumbar",
+        "Thorax",
+        "Cervical",
+        "Head",
+        "LeftHip",
+        "LeftKnee",
+        "LeftAnkle",
+        "LeftToe",
+        "LeftClavicle",
+        "LeftShoulder",
+        "LeftElbow",
+        "LeftWrist",
+        "LeftHand",
+        "RightHip",
+        "RightKnee",
+        "RightAnkle",
+        "RightToe",
+        "RightClavicle",
+        "RightShoulder",
+        "RightElbow",
+        "RightWrist",
+        "RightHand"
+      ]
+    },
+    "local": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "parent",
+          "rotation",
+          "position",
+          "editLimits"
+        ],
+        "properties": {
+          "parent": {
+            "type": [
+              "null",
+              "string"
+            ]
+          },
+          "position": {
+            "$ref": "#/$defs/vec"
+          },
+          "editLimits": {
+            "$ref": "#/$defs/vec"
+          },
+          "rotation": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "minItems": 4,
+            "maxItems": 4
+          }
+        }
+      },
+      "required": [
+        "Pelvis",
+        "Lumbar",
+        "Thorax",
+        "Cervical",
+        "Head",
+        "LeftHip",
+        "LeftKnee",
+        "LeftAnkle",
+        "LeftToe",
+        "LeftClavicle",
+        "LeftShoulder",
+        "LeftElbow",
+        "LeftWrist",
+        "LeftHand",
+        "RightHip",
+        "RightKnee",
+        "RightAnkle",
+        "RightToe",
+        "RightClavicle",
+        "RightShoulder",
+        "RightElbow",
+        "RightWrist",
+        "RightHand"
+      ]
+    },
+    "contacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "kind",
+          "joint",
+          "goal",
+          "error"
+        ],
+        "properties": {
+          "kind": {
+            "enum": [
+              "target",
+              "binding",
+              "plant",
+              "support",
+              "grip"
+            ]
+          },
+          "error": {
+            "type": "number",
+            "minimum": 0
+          }
+        }
+      }
+    },
+    "entry": {
+      "type": "string"
+    },
+    "exit": {
+      "type": "string"
+    }
+  },
+  "$defs": {
+    "vec": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "minItems": 3,
+      "maxItems": 3
+    }
+  }
+}

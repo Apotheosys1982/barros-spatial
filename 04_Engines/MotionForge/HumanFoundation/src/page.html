@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#ffffff"><title>MotionForge · Human Foundation Lab</title><link rel="icon" href="data:,"><style>/*CSS*/</style></head>
+<body><header><svg viewBox="0 0 42 30" width="37" height="29" fill="currentColor" aria-hidden="true"><path d="M0 27 13 3h7L7 27zm11 0L24 3h7L18 27zm11 0L35 3h7L29 27z"/></svg><strong>MotionForge</strong><span class="lab">Human Foundation Lab</span><div class="spacer"></div><output id="fps">— FPS</output><button class="solid" id="export" data-i="export">Export</button></header>
+<main>
+<section id="stage">
+<div class="toolbar"><div class="segment" id="passes"><button data-mode="0">Silhouette</button><button data-mode="1" aria-pressed="true">Structural</button><button data-mode="2">Skeletal</button></div>
+<button id="compare" class="border" data-i="split" title="Compare synchronized views"><span>Compare</span></button></div>
+<div id="views"><canvas id="draw" aria-label="Interactive mannequin. Drag to orbit. Pinch or scroll to zoom."></canvas><div id="loading">Building anatomical surface…</div><div id="captions" hidden><span></span><span></span></div></div>
+<div class="camera"><div class="group"><label class="picker" data-i="cube"><select aria-label="Camera" id="camera"></select></label><button data-i="home" id="home" title="Reset camera"></button></div><div class="group"><button id="pan" data-i="pan" title="Pan instead of orbit" aria-pressed="false"></button><button id="minus" data-i="minus" title="Zoom out"></button><button id="plus" data-i="plus" title="Zoom in"></button></div></div>
+</section>
+<aside>
+<section class="controls">
+<h2>Posture library <small id="count"></small></h2>
+<label>Family<select id="family"></select></label>
+<label>Posture<select id="pose"></select></label>
+<label class="profile">Rig profile<select id="profile"></select></label>
+<button class="mobile border" data-i="tune" id="inspect" title="Joint controls"></button>
+</section>
+<section id="edit">
+<h2>Joint controls<button id="reset" title="Reset posture" data-i="reset">Reset</button><button class="mobile" id="close" data-i="close" title="Close controls"></button></h2>
+<div id="profileSlot"></div>
+<label class="joint"><select id="joint" aria-label="Joint"></select></label>
+<div id="axes"></div><label id="correctLabel"><input id="correct" type="checkbox" checked>Volume correction</label>
+</section></aside>
+</main>
+<footer>
+<div class="timeline"><span id="time">0.00</span><div class="track"><div id="ticks"></div><input aria-label="Timeline" type="range" id="seek" min="0" max="1" value="0" step="any"></div><span id="duration"></span></div>
+<div class="transport">
+<div class="now"><strong id="current"></strong><small id="active"></small></div>
+<div class="keys"><button id="restart" data-i="reset" title="Restart"></button><button data-i="back" id="prev" title="Previous frame"></button><button class="solid" data-i="play" id="play" title="Play"></button><button data-i="next" id="next" title="Next frame"></button><button data-i="loop" id="loop" aria-pressed="true" title="Loop"></button></div>
+<div class="settings"><label class="picker"><select id="speed" aria-label="Speed"><option value=".25">0.25×</option><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select></label><button id="timing" data-i="time" title="Sequence settings"></button></div>
+</div>
+</footer>
+<dialog id="modal"><form method="dialog"><h2><span id="title"></span><button data-i="close" aria-label="Close"></button></h2></form><div id="options"></div></dialog>
+<script>/*APP*/</script></body></html>

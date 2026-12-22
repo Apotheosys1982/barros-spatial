@@ -1,0 +1,129 @@
+import * as T from 'three'
+import {twoBone} from '../../two-bone.mjs'
+import {poses,profiles,path} from './poses.js'
+export * from './poses.js'
+export const V=(...a)=>new T.Vector3(...a),Q=()=>new T.Quaternion(),rad=Math.PI/180
+const X=V(1,0,0),Y=V(0,1,0),Z=V(0,0,1),down=V(0,-1,0)
+const rot=(x=0,y=0,z=0)=>Q().setFromEuler(new T.Euler(x*rad,y*rad,z*rad,'YXZ'))
+const unit=(v,w)=>Q().setFromUnitVectors(v,w.clone().normalize())
+const at=(a,q,x,y,z)=>V(x,y,z).applyQuaternion(q).add(a)
+const mix=(a,b,t)=>a+(b-a)*t
+const lerp=(a,b,t)=>a.map((v,i)=>mix(v,b[i]??0,t))
+export const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x))
+export const smooth=x=>x*x*(3-2*x)
+const sides=['Left','Right']
+export const lengths={thigh:.44,shin:.435,arm:.305,forearm:.259,hand:.146}
+const properties={Pelvis:[32,56,32],Lumbar:[28,23,25],Thorax:[35,44,28],Cervical:[28,36,23],Head:[39,65,27],Hip:[78,48,46],Knee:[149,0,0],Ankle:[40,24,20],Clavicle:[12,21,21],Shoulder:[105,73,103],Elbow:[146,0,0],Wrist:[57,55,37],Hand:[8,0,8],Toe:[30,0,0]}
+const suffix=k=>k.replace(/^(Left|Right)/,'')
+export const limits=key=>properties[suffix(key)]
+function chain(base,target,pole,a,b,max){
+ const delta=target.clone().sub(base),r=delta.length(),min=Math.sqrt(a*a+b*b+2*a*b*Math.cos(max*rad))
+ if(r<1e-6)delta.copy(down)
+ const tip=base.clone().addScaledVector(delta.normalize(),clamp(r,min,a+b-.00018))
+ const guide=pole.clone().normalize()
+ if(guide.clone().cross(delta).lengthSq()<.00001)guide.copy(Math.abs(delta.z)<.8?Z:X)
+ return [twoBone(base,tip,guide,a,b),tip]
+}
+export function evaluate(a,b=a,t=0,opt={}){
+ const nodes={},contacts=[],pa=profiles[opt.profile||a.profile],pb=profiles[opt.profile||b.profile]
+ const prof=pa.slice(0,3).map((v,i)=>mix(v,pb[i],t)),qMix=(f)=>f(a).slerp(f(b),t)
+ const air=mix(a.air||0,b.air||0,t),edge=mix(a.edge||0,b.edge||0,t),global=rot(edge)
+ const put=(k,parent,p,q=Q())=>{nodes[k]={p,q,parent};return p}
+ const rel=(k,parent,xyz,q)=>put(k,parent,at(nodes[parent].p,nodes[parent].q,...xyz),q)
+ const spine=(p,u,head=false)=>{
+  const [lean,flex=0,yaw=0,roll=0,nod=0]=p.spine
+  return rot(lean+flex*u+(head?nod:0),yaw*u+(head?p.look||0:0),roll*u)
+ }
+ const pelvis=put('Pelvis',null,V(...lerp(a.root,b.root,t)),qMix(p=>spine(p,0)))
+ rel('Lumbar','Pelvis',[0,.157,-.016],qMix(p=>spine(p,.36)))
+ rel('Thorax','Lumbar',[0,.177,.016],qMix(p=>spine(p,.81)))
+ rel('Cervical','Thorax',[0,.217,-.018],qMix(p=>spine(p,1,true)))
+ rel('Head','Cervical',[0,.09,.023],qMix(p=>spine(p,1,true)))
+ const chest=nodes.Thorax.q
+ sides.forEach((side,i)=>{
+  const s=i?-1:1,add=(k,parent,p,q)=>put(side+k,k==='Hip'||k==='Clavicle'?parent:side+parent,p,q)
+  const hip=at(pelvis,nodes.Pelvis.q,s*.094,0,0)
+  const foot=p=>V(...p.feet[i].slice(0,3)),goal=foot(a).lerp(foot(b),t)
+  const pole=V(...lerp(a.poles[i],b.poles[i],t))
+  const [knee,ankle]=chain(hip,goal,pole,lengths.thigh,lengths.shin,prof[1])
+  const upper=unit(down,knee.clone().sub(hip)),lower=unit(down,ankle.clone().sub(knee))
+  const footQ=qMix(p=>rot(...p.feet[i].slice(3)))
+  add('Hip','Pelvis',hip,upper);add('Knee','Hip',knee,lower);add('Ankle','Knee',ankle,footQ)
+  add('Toe','Ankle',at(ankle,footQ,0,-.044,.159),footQ)
+  contacts.push({joint:side+'Ankle',goal,kind:a.board?'binding':goal.y<=.084?'plant':'target'})
+  const lift=mix(a.clav,b.clav,t)
+  const clav=at(nodes.Thorax.p,chest,s*.042,.165,.026)
+  const clavQ=chest.clone().multiply(rot(0,0,s*lift*15))
+  const shoulder=at(clav,clavQ,s*.153,-.011,-.026)
+  add('Clavicle','Thorax',clav,clavQ)
+  const arm=p=>{
+   const [f,r,bend,tw=0,w=0]=p.arms[i]
+   return [rot(-f,0,s*r).multiply(rot(0,tw)),rot(-Math.min(bend,prof[2])),rot(w)]
+  }
+  let qa=chest.clone().multiply(qMix(p=>arm(p)[0])),qb=qa.clone().multiply(qMix(p=>arm(p)[1]))
+  let elbow=at(shoulder,qa,0,-lengths.arm,0),wrist=at(elbow,qb,0,-lengths.forearm,0)
+  let qh=qb.clone().multiply(qMix(p=>arm(p)[2]))
+  const ha=a.hands[i],hb=b.hands[i]
+  const amt=mix(+!!ha,+!!hb,t)
+  if(amt>0&&amt<1){
+   // Blend from a fixed endpoint, avoiding ambiguous rotating target directions.
+   const end=ha?a:b,anchor=evaluate(end,end,0,{profile:opt.profile}).nodes
+   const free=ha?b:a
+   const coordinates=arm(free)
+   qa=spine(free,.81).multiply(coordinates[0])
+   qb=qa.clone().multiply(coordinates[1])
+   qh=qb.clone().multiply(coordinates[2])
+   const unedge=rot(-(end.edge||0))
+   const to=k=>unedge.clone().multiply(anchor[side+k].q)
+   qa.slerp(to('Shoulder'),amt);qb.slerp(to('Elbow'),amt);qh.slerp(to('Wrist'),amt)
+   elbow=at(shoulder,qa,0,-lengths.arm,0);wrist=at(elbow,qb,0,-lengths.forearm,0)
+  }else if(amt){
+   const values=lerp(ha||hb,hb||ha,t),aim=V(...values.slice(0,3))
+   const [e,w]=chain(shoulder,aim,V(s*.64,-.36,-.95),lengths.arm,lengths.forearm,prof[2])
+   const aq=unit(down,e.clone().sub(shoulder)),bq=unit(down,w.clone().sub(e))
+   qa.slerp(aq,amt);qb.slerp(bq,amt)
+   elbow=at(shoulder,qa,0,-lengths.arm,0);wrist=at(elbow,qb,0,-lengths.forearm,0)
+   qh.slerp(unit(down,V(...values.slice(3))),amt)
+   if(amt>=.999999)contacts.push({joint:side+'Wrist',goal:aim,kind:a.board?'grip':'support'})
+  }
+  add('Shoulder','Clavicle',shoulder,qa);add('Elbow','Shoulder',elbow,qb);add('Wrist','Elbow',wrist,qh)
+  add('Hand','Wrist',at(wrist,qh,0,-lengths.hand,0),qh)
+ })
+ const world=v=>v.applyQuaternion(global).addScaledVector(Y,air)
+ for(const n of Object.values(nodes)){world(n.p);n.q.premultiply(global)}
+ const edits=opt.edits||{}
+ for(const [key,n] of Object.entries(nodes)){
+  if(!edits[key])continue
+  const v=edits[key].map((x,i)=>clamp(x,-limits(key)[i],limits(key)[i]))
+  if(key.endsWith('Knee')||key.endsWith('Elbow')){
+   const isK=key.endsWith('Knee'),u=n.p.clone().sub(nodes[n.parent].p).normalize(),d=down.clone().applyQuaternion(n.q)
+   const axis=u.clone().cross(d),angle=u.angleTo(d)/rad
+   if(axis.lengthSq()<1e-8)axis.copy(X).multiplyScalar(isK?1:-1)
+   const change=clamp(angle+v[0],0,isK?prof[1]:prof[2])-angle
+   apply(Q().setFromAxisAngle(axis.normalize(),change*rad))
+  }else apply(n.q.clone().multiply(rot(...v)).multiply(n.q.clone().invert()))
+  function apply(delta){
+   for(const [id,node] of Object.entries(nodes)){
+    let k=id;while(k&&k!==key)k=nodes[k].parent
+    if(k){node.p.sub(n.p).applyQuaternion(delta).add(n.p);node.q.premultiply(delta)}
+   }
+  }
+ }
+ for(const c of contacts){world(c.goal);c.error=nodes[c.joint].p.distanceTo(c.goal)}
+ return {nodes,contacts,correction:opt.correct===false?0:prof[0],board:a.board,air,edge}
+}
+export function sample(list,x,opt={}){
+ const v=clamp(x)*(list.length-1),i=Math.min(list.length-2,Math.floor(v)),t=smooth(v-i)
+ return {...evaluate(list[i],list[i+1],t,opt),a:list[i],b:list[i+1],t}
+}
+export const rest=evaluate(poses[0])
+export function serialize(state,pose,list,profile){
+ const local={},landmarks={}
+ for(const [k,n] of Object.entries(state.nodes)){
+  const p=state.nodes[n.parent],q=p?p.q.clone().invert():Q()
+  local[k]={parent:n.parent,position:n.p.clone().sub(p?p.p:V()).applyQuaternion(q).toArray(),rotation:q.multiply(n.q).toArray(),editLimits:limits(k)}
+  landmarks[k]=n.p.toArray()
+ }
+ const i=list.indexOf(pose)
+ return {schema:'MotionForge/HumanFoundation/1',id:pose.id,family:pose.family,profile:profile||pose.profile,bodyScale:1,space:'metres, +Y up, +Z forward, anatomical left +X. Quaternion XYZW',local,landmarks,contacts:state.contacts,movementEnvelope:profiles[profile||pose.profile].slice(0,3),entry:list[(i+list.length-1)%list.length]?.id,exit:list[(i+1)%list.length]?.id}
+}

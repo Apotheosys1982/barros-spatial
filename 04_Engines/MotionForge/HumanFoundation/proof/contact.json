@@ -1,0 +1,276 @@
+{
+  "date": "2026-12-22T18:21:06.851Z",
+  "mesh": [
+    41608,
+    83212,
+    1
+  ],
+  "cases": {
+    "Wheel": [
+      {
+        "joint": "LeftWrist",
+        "twist": 91.99546962986754,
+        "angle": 81.60711889412563,
+        "error": 2.0816681711721685e-17,
+        "alignment": 1,
+        "direction": 1,
+        "locked": true,
+        "gap": 0,
+        "end": 0,
+        "pad": 121
+      },
+      {
+        "joint": "RightWrist",
+        "twist": -91.99546962986754,
+        "angle": 81.60711889412563,
+        "error": 2.0816681711721685e-17,
+        "alignment": 1,
+        "direction": 1,
+        "locked": true,
+        "gap": 0,
+        "end": 0,
+        "pad": 121
+      }
+    ],
+    "Downward Facing Dog": [
+      {
+        "joint": "LeftWrist",
+        "twist": 89.31549494299502,
+        "angle": 44.56634369972521,
+        "error": 2.0816681711721685e-17,
+        "alignment": 1,
+        "direction": 1,
+        "locked": true,
+        "gap": 0,
+        "end": 0,
+        "pad": 122
+      },
+      {
+        "joint": "RightWrist",
+        "twist": -89.31549494299502,
+        "angle": 44.56634369972521,
+        "error": 2.0816681711721685e-17,
+        "alignment": 1,
+        "direction": 1,
+        "locked": true,
+        "gap": 0,
+        "end": 0,
+        "pad": 121
+      }
+    ],
+    "Cobra": [
+      {
+        "joint": "LeftWrist",
+        "twist": 96.54361459648163,
+        "angle": 47.458388733493,
+        "error": 7.632783294297951e-17,
+        "alignment": 1,
+        "direction": 1,
+        "locked": true,
+        "gap": 0,
+        "end": 0,
+        "pad": 122
+      },
+      {
+        "joint": "RightWrist",
+        "twist": -96.54361459648163,
+        "angle": 47.458388733493,
+        "error": 7.632783294297951e-17,
+        "alignment": 1,
+        "direction": 1,
+        "locked": true,
+        "gap": 0,
+        "end": 0,
+        "pad": 121
+      }
+    ],
+    "Plank": [
+      {
+        "joint": "LeftWrist",
+        "twist": 89.83736414784521,
+        "angle": 71.79336015572069,
+        "error": 2.0816681711721685e-17,
+        "alignment": 1,
+        "direction": 1,
+        "locked": true,
+        "gap": 0,
+        "end": 0,
+        "pad": 123
+      },
+      {
+        "joint": "RightWrist",
+        "twist": -89.83736414784521,
+        "angle": 71.79336015572069,
+        "error": 2.0816681711721685e-17,
+        "alignment": 1,
+        "direction": 1,
+        "locked": true,
+        "gap": 0,
+        "end": 0,
+        "pad": 121
+      }
+    ],
+    "Quadruped": [
+      {
+        "joint": "LeftWrist",
+        "twist": 92.2887252433815,
+        "angle": 58.96008649975766,
+        "error": 2.0816681711721685e-17,
+        "alignment": 1,
+        "direction": 1,
+        "locked": true,
+        "gap": 0,
+        "end": 0,
+        "pad": 123
+      },
+      {
+        "joint": "RightWrist",
+        "twist": -92.2887252433815,
+        "angle": 58.96008649975766,
+        "error": 2.0816681711721685e-17,
+        "alignment": 1,
+        "direction": 1,
+        "locked": true,
+        "gap": 0,
+        "end": 0,
+        "pad": 121
+      }
+    ],
+    "Weddle": [
+      {
+        "joint": "LeftWrist",
+        "twist": 90,
+        "angle": 63.63289756633374,
+        "error": 2.775607521149367e-17,
+        "alignment": 1.0000000000000002,
+        "direction": 1,
+        "locked": true,
+        "gap": -1.1182572334702406e-8,
+        "end": -7.148742334640162e-9,
+        "pad": 108
+      }
+    ],
+    "Indy": [
+      {
+        "joint": "RightWrist",
+        "twist": -90,
+        "angle": 63.63289756633376,
+        "error": 2.775607521149367e-17,
+        "alignment": 1.0000000000000002,
+        "direction": 1,
+        "locked": true,
+        "gap": -1.0931573680983409e-8,
+        "end": -4.990699018544292e-9,
+        "pad": 115
+      }
+    ],
+    "Melon": [
+      {
+        "joint": "LeftWrist",
+        "twist": -90,
+        "angle": 48.49151148284006,
+        "error": 7.174816296640074e-18,
+        "alignment": 0.9999999999999998,
+        "direction": 0.9999999999999999,
+        "locked": true,
+        "gap": -1.2952000655146179e-8,
+        "end": -7.246437499748917e-9,
+        "pad": 123
+      }
+    ],
+    "Stalefish": [
+      {
+        "joint": "RightWrist",
+        "twist": 90,
+        "angle": 48.49151148284005,
+        "error": 1.1158853032310964e-16,
+        "alignment": 0.9999999999999998,
+        "direction": 0.9999999999999999,
+        "locked": true,
+        "gap": -1.313977373781916e-8,
+        "end": -1.183590103508679e-8,
+        "pad": 123
+      }
+    ],
+    "Overhead Reach": []
+  },
+  "motion": {
+    "Mountain": {
+      "steps": 132,
+      "locked": 136,
+      "failures": 0,
+      "reach": 7.632783294297951e-17,
+      "bend": 53.53462912142396,
+      "drift": 1.1102230246251565e-16,
+      "min": 0,
+      "peakGap": 0,
+      "low": 0,
+      "lowestJoint": 0.008557843887781164
+    },
+    "Wheel": {
+      "steps": 66,
+      "locked": 132,
+      "failures": 0,
+      "reach": 1.3183898417423734e-16,
+      "bend": 81.60711889412563,
+      "drift": 1.1102230246251565e-16,
+      "min": 0,
+      "peakGap": 0,
+      "low": 0,
+      "lowestJoint": 0.023999999999999966
+    },
+    "Plank": {
+      "steps": 132,
+      "locked": 136,
+      "failures": 0,
+      "reach": 2.0816681711721685e-17,
+      "bend": 72.39547706617279,
+      "drift": 0,
+      "min": 0,
+      "peakGap": 0,
+      "low": 0,
+      "lowestJoint": 0.02400000000000002
+    },
+    "Weddle": {
+      "steps": 99,
+      "locked": 35,
+      "failures": 0,
+      "reach": 1.1467086406723104e-16,
+      "bend": 63.63289756633377,
+      "drift": 8.777083671441753e-17,
+      "min": -1.2632862159134284e-8,
+      "peakGap": 4.805267095689403e-10
+    },
+    "Indy": {
+      "steps": 99,
+      "locked": 35,
+      "failures": 0,
+      "reach": 1.1480762216162405e-16,
+      "bend": 63.63289756633377,
+      "drift": 8.777083671441753e-17,
+      "min": -1.2358404702372816e-8,
+      "peakGap": 4.2991996399531496e-10
+    },
+    "Melon": {
+      "steps": 99,
+      "locked": 35,
+      "failures": 0,
+      "reach": 2.2394578499236697e-16,
+      "bend": 48.49151148284009,
+      "drift": 1.1443916996305594e-16,
+      "min": -1.309840626066705e-8,
+      "peakGap": -1.6723933954267828e-9
+    },
+    "Stalefish": {
+      "steps": 99,
+      "locked": 35,
+      "failures": 0,
+      "reach": 1.1449735842658352e-16,
+      "bend": 48.49151148284009,
+      "drift": 1.1443916996305594e-16,
+      "min": -1.3453718497764833e-8,
+      "peakGap": -1.2471148430354823e-9
+    }
+  },
+  "limitRejection": true
+}

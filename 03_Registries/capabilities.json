@@ -687,6 +687,27 @@
       "verification": "04_Engines/CapabilityForge/Avalanche-Crown/src/regression.mjs",
       "receipt": "09_Verification/receipts/ALPINE-AVALANCHE-CROWN-001.json",
       "verified_scope": "ALPINE 1.5.0 live and recorded crossing, independent rival timing and post-finish carve in Chrome"
+    },
+    "motion.human-foundation": {
+      "engine": "MotionForge",
+      "version": "1.0.0",
+      "contract": "04_Engines/MotionForge/HumanFoundation/docs/architecture.md",
+      "receipt": "04_Engines/MotionForge/HumanFoundation/proof/BLACKBOX.json",
+      "verified_scope": "Connected diagnostic rest surface and 23 landmarks in private review. Human acceptance pending."
+    },
+    "motion.poseforge": {
+      "engine": "MotionForge",
+      "version": "1.0.0",
+      "contract": "04_Engines/MotionForge/HumanFoundation/docs/architecture.md",
+      "receipt": "04_Engines/MotionForge/HumanFoundation/proof/BLACKBOX.json",
+      "verified_scope": "49 posture definitions with 7 compatible profiles in private review. Human acceptance pending."
+    },
+    "motion.contact-solver": {
+      "engine": "MotionForge",
+      "version": "1.0.0",
+      "contract": "04_Engines/MotionForge/HumanFoundation/docs/architecture.md",
+      "receipt": "04_Engines/MotionForge/HumanFoundation/proof/BLACKBOX.json",
+      "verified_scope": "Sampled floor and moving board mitt contact in private review. Human acceptance pending."
     }
   }
 }
