@@ -1,6 +1,6 @@
 # BARROS Spatial architecture
 
-The numbered roots preserve existing relative imports and historical contracts. The current Git branch includes a curated source snapshot. The private release preserves original byte streams from before the migration, including older versions of README, AGENTS and the 13 skills. Keep the checkout and any reconstructed originals separate.
+The numbered roots preserve existing relative imports and historical contracts. The current Git branch includes a curated source snapshot. The public recovery release preserves original byte streams from before the migration, including older versions of README, AGENTS and the 13 skills. Keep the checkout and any reconstructed originals separate.
 
 | Responsibility | Authoritative locations | Handoff |
 | --- | --- | --- |

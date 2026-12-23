@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Read the lab's existing registries and hydrate an explicitly selected private snapshot."""
+"""Read the lab's existing registries and hydrate an explicitly selected public snapshot."""
 import argparse,os,sys,json,hashlib,subprocess,shutil
 from pathlib import Path as P
 sys.dont_write_bytecode=True
@@ -42,7 +42,7 @@ if c=='storage':
   if (D/f).exists():print((D/f).read_text())
  sys.exit()
 if c=='archive':
- print('Private archive inventory • no upload or deletion')
+ print('Public archive inventory • no upload or deletion')
  print(json.dumps(read('full-recovery'),indent=2) if (D/'full-recovery.json').exists() else 'Migration not yet sealed')
  print('See CONTRIBUTING.md for controlled archival.');sys.exit()
 if c in ('hydrate','verify') and args.profile=='minimal':

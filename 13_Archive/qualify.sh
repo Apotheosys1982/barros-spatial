@@ -1,12 +1,12 @@
 #!/bin/sh
-# Run from an independently acquired private checkout on an approved recovery host.
+# Run from an independently acquired public checkout on an approved recovery host.
 set -eu
 cd "$(dirname "$0")/.."
 : "${RECOVERY:?Set RECOVERY to a fresh directory on approved external or remote storage}"
 case "$RECOVERY" in /*) ;; *) echo 'Use an absolute recovery path' >&2; exit 2;; esac
 test ! -e "$RECOVERY"
-test "$(gh api repos/Apotheosys1982/barros-spatial --jq .private)" = true
-test "$(git rev-parse HEAD)" = "$(gh api repos/Apotheosys1982/barros-spatial/commits/main --jq .sha)"
+upstream=$(GIT_TERMINAL_PROMPT=0 git -c credential.helper= ls-remote https://github.com/Apotheosys1982/barros-spatial.git refs/heads/main)
+test "$(git rev-parse HEAD)" = "$(printf '%s' "$upstream" | cut -f1)"
 git diff --exit-code --quiet HEAD
 ./barros doctor
 python3 -B 13_Archive/check.py

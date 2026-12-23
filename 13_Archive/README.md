@@ -1,6 +1,6 @@
 # Recovery ledger
 
-The source, skills and operational records live on main. The private release uses Zstandard-compressed tar parts with an uncompressed payload budget of 96 MiB per part. A member name is the SHA-256 of a whole file plus its byte offset. The compact manifest maps original paths to length, digest and POSIX mode. Asset records also retain GitHub IDs, part digests and ordered members. The reader verifies each compressed part and each reassembled file before reporting success. Identical files retain separate path records.
+The source, skills and operational records live on main. The [public release](https://github.com/Apotheosys1982/barros-spatial/releases/tag/spatial-2026-12-20) uses Zstandard-compressed tar parts with an uncompressed payload budget of 96 MiB per part. A member name is the SHA-256 of a whole file plus its byte offset. The compact manifest maps original paths to length, digest and POSIX mode. Asset records also retain GitHub IDs, part digests and ordered members. The reader verifies each compressed part and each reassembled file before reporting success. Identical files retain separate path records.
 
 - [Continuity](continuity.json) identifies the original branches, reviewed vendors, public product tips and independent recovery history.
 - [Capabilities](capabilities.json), [productions](productions.json), [technology](technologies.json), [dependencies](dependencies.json) and [license evidence](licenses.json) identify source owners and recovered tools.
@@ -10,7 +10,7 @@ The source, skills and operational records live on main. The private release use
 
 ## Restore only what you need
 
-Run commands from the checkout root. Authenticate gh outside the project. The snapshot represents original file contents from before the cache and clip cleanup. The retention ledger tracks the paths that were later removed from the working disk. Browser cache identifiers are excluded.
+Run commands from the checkout root. Use the downloader on main. It reads release assets directly over HTTPS without a token. The snapshot represents original file contents from before the cache and clip cleanup. The retention ledger tracks the paths that were later removed from the working disk. Browser cache identifiers are excluded.
 
 ```sh
 ./barros asset --prefix 04_Engines/CapabilityForge/Heel-Grabs-153/archive/M01.glb
@@ -27,7 +27,7 @@ Use a new empty destination each time. Verify it before using a file. Use origin
 * Run `python3 -B 13_Archive/check.py` offline to verify the ledger, part mappings and profile coverage. It does not contact GitHub.
 * Run `python3 -B 13_Archive/smoke.py` to stream historical and current ALPINE simulations and run the four captured Node suites. This uses Node 22 VM modules with a memory-backed report writer. Only execute trusted saved code. No browser or fresh dependency install is involved.
 * The four links under Heel-Grabs-153/masters originally pointed to temporary GLBs removed by src/prepare.sh. The authoritative compressed archive survives. To reproduce in a hydrated study, make local/decoded and run `node src/decode.mjs M01` for each key M01, M02, S01 and S02 using the preserved Three.js dependency. Compare the decoded digests with heel-masters.json. Do not spend reconstruction credits.
-* For an independent test, use a separate approved machine with authenticated gh, Python 3.14, Node 22 and npm. Obtain the private checkout there with `gh repo clone Apotheosys1982/barros-spatial`. Set RECOVERY to a new absolute directory on that machine and run `sh 13_Archive/qualify.sh`. This opt-in test installs only the selected locked npm dependencies and checks ALPINE and Salt Hall output. Keep the verification.json output, console log and tested commit together. Inspect differences before qualifying. Do not run on a metered host without verified capacity.
+* For an independent test, use a separate approved machine with Git, Python 3.14, Node 22 and npm. Obtain the checkout there with `git clone https://github.com/Apotheosys1982/barros-spatial.git`. Set RECOVERY to a new absolute directory on that machine and run `sh 13_Archive/qualify.sh`. This opt-in test installs only the selected locked npm dependencies and checks ALPINE and Salt Hall output. Keep the verification.json output, console log and tested commit together. Inspect differences before qualifying. Do not run on a metered host without verified capacity.
 * Restore installed tools from approved suppliers. Installed Blender.app, package trees, credentials, updater files and machine preferences are outside the vault. Restore the archived Blender DMG before rerunning the installer-specific BlenderForge checksum test. Restore the project files alone for editing with the installed Blender.
 
 ## Snapshot 01

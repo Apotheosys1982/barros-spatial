@@ -4,6 +4,10 @@ Every new or updated BARROS GitHub repository requires **ShieldCN** from **shiel
 
 For each release, lead with the main user-facing changes and keep the usual technical notes below them. Follow the [release notes standard](01_Protocols/github-presentation.md#release-notes-for-every-barros-update).
 
+# Public recovery
+
+GitHub is the recovery source for published work. Use [the full restore instructions](QUICKSTART.md) from main with a separate empty destination. The checkout contains newer work than the historical asset snapshot. Keep both. Preserve every required source path, asset, dependency version, license notice, and restore procedure when shipping new work. Confirm the published versions can be fetched without credentials and verified against their manifests before considering any local removal. Record gaps explicitly. Never infer cleanup permission from a successful verification.
+
 # Recovery preflight · BS-REPOSITORY-001
 
 1. Read QUICKSTART.md, ARCHITECTURE.md, 13_Archive/README.md and the current work order. Run `./barros doctor`, `./barros catalog` and `python3 -B lab.py resume`. Compare the older checkpoint with the latest work orders, local changes, receipts and BLACKBOX events. Do not reset the worktree.

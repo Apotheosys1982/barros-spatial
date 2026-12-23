@@ -13,6 +13,10 @@
 
 <p align="center"><a href="13_Archive/productions.json">Productions</a> &nbsp; · &nbsp; <a href="AGENTS.md">Agent guide</a> &nbsp; · &nbsp; <a href="https://github.com/Apotheosys1982/barros-spatial/releases">Releases</a></p>
 
+## Latest update · Public recovery
+
+Clone this repository and recover the archived assets without signing in. [Full restore instructions](QUICKSTART.md) cover all 228 packages and individual projects. Run `./barros hydrate --all --plan` to see the space and download requirements before fetching anything. Use the current checkout for newer source including ALPINE 1.5.6.
+
 ## Inside the worlds
 
 Follow each scene into the code that powers it.
@@ -30,7 +34,7 @@ Follow each scene into the code that powers it.
 
 ## Engineering guide
 
-This private collection includes source, tests, skills and dependency locks. Use the [recovery guide](13_Archive/README.md) to retrieve specific models, recordings or frozen builds. Check the [verification receipt](13_Archive/BLACKBOX.json) before relying on a clean rebuild.
+This public collection includes source, tests, skills and dependency locks. Use the [recovery guide](13_Archive/README.md) to retrieve specific models, recordings or frozen builds. Check the [verification receipt](13_Archive/BLACKBOX.json) before relying on a clean rebuild.
 
 | Start with | Implementation | Evidence |
 | --- | --- | --- |

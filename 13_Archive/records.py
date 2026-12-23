@@ -2,7 +2,7 @@
 import json,shlex
 from pathlib import Path
 from collections import defaultdict
-from restore import REPO
+from restore import asset_url
 HERE=Path(__file__).parent
 def read(k):return json.loads((HERE/(k+'.json')).read_text())
 def under(k,p):return p==k or k.startswith(p+'/')
@@ -10,7 +10,7 @@ def records(m,prefix=''):
     packages=defaultdict(list)
     for a in m['assets']:
         for h in set(a['members']):
-            packages[h].append(dict(url='https://api.github.com/repos/'+REPO+'/releases/assets/'+str(a['id']),
+            packages[h].append(dict(url=asset_url(a),
                 name=a['name'],digest=a['digest']))
     productions=read('productions')
     caps=read('capabilities')
@@ -43,7 +43,7 @@ def records(m,prefix=''):
         yield dict(AssetID='sha256:'+h,CapabilityOwner=engine,ProductionOwner=family,
             AssetType=p.suffix.lower()[1:] or 'extensionless',OriginalPath=k,CanonicalPath=canonical[h],
             SHA256=h,SizeBytes=n,Mode=oct(mode),SourceProvenance='BS-REPOSITORY-001 / '+k,
-            License={'policy':'Private recovery only. Confirm terms before reuse.','nearby_notices':nearest(terms,[])},
+            License={'policy':'Review source notices and rights before reuse or redistribution.','nearby_notices':nearest(terms,[])},
             StorageTier=tier,RemoteLocation=packages[h],RequiredDependencies=['13_Archive/dependencies.json',*['./barros catalog '+f for f in family if f in productions]],
             RehydrationProcedure='./barros hydrate --prefix '+shlex.quote(k)+' --to "$RECOVERY/new"',
             VerificationStatus='SHA-256 checked after release download',

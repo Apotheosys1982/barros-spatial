@@ -1,16 +1,32 @@
-# Recover one production
+# Recover BARROS Spatial
 
 For ALPINE 1.5.6, follow the [current source overlay instructions](04_Engines/CapabilityForge/Camera-HUD-156/README.md) after recovering the archived profile.
 
-Start with a private Git checkout on a machine with adequate headroom. Use Git, GitHub CLI authenticated to the private repository, and Python 3.14 with the standard Zstandard module. Verify the repo owner and remote before installing or running code. No LFS client, hosted inference or paid reconstruction is involved.
+Use Git and Python 3.14 with the standard Zstandard module. The current downloader works without GitHub CLI, sign-in or tokens. Use main for the restore tools. Historical tags may still require authentication. Verify the repo owner and remote before installing or running code. No LFS client, hosted inference or paid reconstruction is involved.
 
 ```sh
-gh repo clone Apotheosys1982/barros-spatial
+git clone https://github.com/Apotheosys1982/barros-spatial.git
 cd barros-spatial
 ./barros doctor
 ./barros catalog alpine
 ./barros archive
 ```
+
+## Full recovery
+
+Keep the Git checkout for the current code and restore the sealed 2026-12-20 snapshot alongside it. The snapshot contains 28,590 files in 228 packages. Allow 19.47 GB of download traffic and more than 38.27 GB of free space for the extracted files, plus space for the checkout, dependencies and filesystem overhead.
+
+```sh
+./barros hydrate --all --plan
+./barros hydrate --all --to "$HOME/SpatialRecovery/full"
+./barros verify --all --workspace "$HOME/SpatialRecovery/full"
+```
+
+The full plan counts every restored path. The archive stores 14,283 distinct contents (22.85 GB before compression) and reconstructs all 28,590 file paths, including duplicate copies in historical releases. Actual disk allocation depends on the filesystem. For comparison, the ALPINE production profile writes about 114 MB and downloads about 280 MB from shared packages.
+
+The destination must be empty. Keep the snapshot separate so its older source files never overwrite newer work. Use the version-specific overlay instructions above to rebuild ALPINE 1.5.6. Consult the [dependency inventory](13_Archive/dependencies.json) and [limits](13_Archive/limitations.json) for installed tools, external services and local settings excluded from this snapshot. A file verification checks the archived bytes and symlinks. Application builds need their own tests.
+
+## One production
 
 The checkout is the **minimal** profile. It includes the original version history, and current source and control records. A sealed archive receipt is required for retrieval. Run the following on an external recovery host. All destination directories must be fresh. Set RECOVERY to a spacious destination outside the checkout.
 

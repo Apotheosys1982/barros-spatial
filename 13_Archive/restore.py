@@ -1,35 +1,42 @@
 #!/usr/bin/env python3
 """Stream a BARROS Spatial release into a fresh folder, or verify without writing files."""
-import argparse,hashlib,io,json,os,shutil,stat,subprocess,sys,tarfile,time,urllib.parse
+import argparse,hashlib,io,json,os,shutil,tarfile,time,urllib.parse
 from pathlib import Path
 from compression import zstd
-from http.client import HTTPSConnection
+from http.client import HTTPSConnection,HTTPException
 
 HERE=Path(__file__).resolve().parent
 REPO='Apotheosys1982/barros-spatial'
+TAG='spatial-2026-12-20'
+
 def sha(data):return hashlib.sha256(data).hexdigest()
+def asset_url(item):
+    return f"https://github.com/{REPO}/releases/download/{TAG}/"+urllib.parse.quote(item['name'],safe='')
+
 def fetch(item):
-    token=subprocess.check_output(['gh','auth','token','--hostname','github.com'],text=True).strip()
+    # Use the public release URL. No local credential or API quota is required.
     for attempt in range(6):
         try:
-            c=HTTPSConnection('api.github.com',timeout=120)
-            c.request('GET',f"/repos/{REPO}/releases/assets/{int(item['id'])}",headers={
-                'Accept':'application/octet-stream','Authorization':'Bearer '+token,'User-Agent':'BARROS-Spatial'})
-            r=c.getresponse()
-            if r.status in (301,302,303,307,308):
-                u=urllib.parse.urlsplit(r.getheader('location'))
-                c.close()
-                if u.scheme!='https' or not u.hostname.endswith(('.githubusercontent.com','.github.com')):
+            url=asset_url(item)
+            for _ in range(4):
+                u=urllib.parse.urlsplit(url)
+                if u.scheme!='https' or not (u.hostname=='github.com' or (u.hostname or '').endswith(('.githubusercontent.com','.github.com'))):
                     raise ValueError('Unexpected asset host')
                 c=HTTPSConnection(u.hostname,timeout=120)
-                c.request('GET',u.path+'?'+u.query,headers={'User-Agent':'BARROS-Spatial'})
-                r=c.getresponse()
-            if r.status!=200:raise OSError('GitHub status '+str(r.status))
-            data=r.read()
-            c.close()
-            if len(data)!=item['size'] or 'sha256:'+sha(data)!=item['digest']:raise ValueError('Asset hash mismatch')
-            return data
-        except Exception as e:
+                try:
+                    c.request('GET',u.path+('?'+u.query if u.query else ''),headers={'User-Agent':'BARROS-Spatial'})
+                    r=c.getresponse()
+                    if r.status in (301,302,303,307,308):
+                        url=urllib.parse.urljoin(url,r.getheader('location'))
+                        continue
+                    if r.status!=200:raise OSError('GitHub status '+str(r.status))
+                    data=r.read(item['size']+1)
+                finally:
+                    c.close()
+                if len(data)!=item['size'] or 'sha256:'+sha(data)!=item['digest']:raise ValueError('Asset hash mismatch')
+                return data
+            raise ValueError('Too many redirects')
+        except (OSError,ValueError,HTTPException) as e:
             if attempt==5:raise RuntimeError('Cannot fetch '+item['name']+' ('+type(e).__name__+')') from None
             time.sleep(3+attempt*4)
 def safe(k):

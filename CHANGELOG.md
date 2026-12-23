@@ -1,5 +1,9 @@
 # Changes
 
+## Public recovery · 2026-12-23 UTC
+
+The current checkout can fetch and verify public GitHub release assets without a GitHub token. [Quickstart](QUICKSTART.md) includes a complete snapshot restore and selective recovery. The release remains the original 2026-12-20 snapshot. Later work lives in Git. Historical migration receipts describe the original private configuration.
+
 ## ALPINE 1.5.6 · 2026-12-21 Pacific
 
 [Camera HUD and recovery](04_Engines/CapabilityForge/Camera-HUD-156/README.md) adds a top-center pop cue and twelve camera choices. [Glacier Rails](04_Engines/CapabilityForge/Glacier-Rails-155/README.md) added race planning, heel grabs and menu preparation. The archive inventory for 1.5.4 remains historical. Consult the versioned BLACKBOX records for measured results and remaining physical-device checks.
