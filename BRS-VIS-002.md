@@ -19,3 +19,9 @@ The named baseline roles are fixed to the recovered control. For every other sce
 Visual review remains open. Four builds share 14 view settings. Eight groups have at least one material-name mismatch. Broad groups can overstate coverage even when a material name matches. Kitchen, terrace and garden diagnostic images were traced independently at the final revision only. Their simplified materials and noisy output cannot pass the full physical review. The efforts do not count as three independently accepted rounds. Keep all historical references and production releases unchanged.
 
 [Open the public review build](https://vis-002--barros-residence-001.netlify.app/) · [Compare all four builds](https://vis-002--barros-residence-001.netlify.app/compare/) · [Delivery verification](VIS-002-PREVIEW.json). The alias serves a non-production deployment. Anonymous Chrome desktop and touch emulation passed. Physical iPhone and photographic approval remain open.
+
+## Mobile delivery and pacing follow-up
+
+[Balanced](https://vis-002--barros-residence-001.netlify.app/?quality=balanced) · [Native](https://vis-002--barros-residence-001.netlify.app/) · [Updated receipt](VIS-002-PACING.json). The prior preview receipt is historical. The same alias now serves compressed parts with bounded retries, a link to the images and an explicit Balanced profile. Native remains the default. The gallery retains the earlier four builds.
+
+WebKit and Chrome exercised the new preview. Both gallery links entered walk mode. Measurements cover the opening segment only. Native static views matched eight prior captures. Exposure timing changed the six moving samples. The separate historic input exercised its own local controls, without editing the original project. No claim of photographic acceptance, physical iPhone access or production promotion follows.

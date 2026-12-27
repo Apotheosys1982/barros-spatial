@@ -439,7 +439,7 @@
     },
     "RenderForge": {
       "status": "bounded-evaluation",
-      "visualReview": {"order":"BRS-VIS-002","state":"open","evidence":"BRS-VIS-002.md","recovery":"09_Verification/Arroyo-Preflight/recovery/rebuild.py","gate":"photographic.py","reviewReceipt":"VIS-002-REVIEW.json","reviewEngine":"b6b6467ad7a2030f663aeef86c3c8f69c96efc03","reviewKit":"34af7c1a222f293ec1286f49302afdb0c7cf3100","promotion":false},
+      "visualReview": {"order":"BRS-VIS-002","state":"open","evidence":"BRS-VIS-002.md","recovery":"09_Verification/Arroyo-Preflight/recovery/rebuild.py","gate":"photographic.py","reviewReceipt":"VIS-002-REVIEW.json","pacingReceipt":"VIS-002-PACING.json","pacingEngine":"3edf8a7cea00d0fb473226f3b743d18c2f18dc13","pacingKit":"aa7bffc38503ad433cc68105defce170b9e49bd7","reviewEngine":"b6b6467ad7a2030f663aeef86c3c8f69c96efc03","reviewKit":"34af7c1a222f293ec1286f49302afdb0c7cf3100","promotion":false},
       "repository": "https://github.com/Apotheosys1982/barros-renderforge",
       "audit": {
         "sourceCandidates": 1497,

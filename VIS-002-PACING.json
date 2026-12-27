@@ -1,0 +1,532 @@
+{
+  "order": "BRS-VIS-002",
+  "approval": false,
+  "production": false,
+  "preview": "https://vis-002--barros-residence-001.netlify.app/?quality=balanced",
+  "deploy": "6b30b6e248c881002dc119ef",
+  "engine": "3edf8a7cea00d0fb473226f3b743d18c2f18dc13",
+  "kit": "aa7bffc38503ad433cc68105defce170b9e49bd7",
+  "lock": "2d4e6dec7e549bc535186f35bcf2c21353aef89a2ebe2091b7925d652c5ccabc",
+  "loader": {
+    "files": [
+      "scene-b230b42d62903c9d-0.bin",
+      "scene-b230b42d62903c9d-1.bin",
+      "scene-b230b42d62903c9d-2.bin",
+      "scene-b230b42d62903c9d-3.bin",
+      "scene-b230b42d62903c9d-4.bin",
+      "scene-b230b42d62903c9d-5.bin",
+      "scene-b230b42d62903c9d-6.bin",
+      "scene-b230b42d62903c9d-7.bin",
+      "scene-b230b42d62903c9d-8.bin",
+      "scene-b230b42d62903c9d-9.bin"
+    ],
+    "size": 23607183,
+    "sha": "93c162a89c186119adef12ae473737ba7f09dbbacea6468940b0fdb831c37e2a",
+    "gzip": true,
+    "tags": "<link rel=\"icon\" href=\"data:,\"><title>Residence 001 \u00b7 BARROS Spatial</title>"
+  },
+  "recoveredOffline": "f810ea035d8cdf389a1a930b34bf0e88e43bc37e17eaef87cb0a90eaacb7bf68",
+  "control": {
+    "status": "review",
+    "order": "BRS-VIS-002",
+    "sha256": "068fd3df12e17ebf0749a14d8f59df490c68be3606fb03ebdfcd9284984cfea9",
+    "graph": "b953754a5e2cadf3a9d793ec7c8fb0830673c9a88fe225475952c962c72df52d"
+  },
+  "mobileEmulation": {
+    "width": 390,
+    "height": 844,
+    "dpr": 3,
+    "physicalDevice": false,
+    "method": "Guided tour from the start, 600 ms warmup, timed animation callbacks during movement. Three.js metering read timing includes GPU queue waits. Milliseconds. Brief samples, no sustained thermal qualification.",
+    "webkitBlankFps": 29.98,
+    "priorWebkit": [
+      {
+        "mode": "native",
+        "sizes": [
+          1170,
+          2532
+        ],
+        "ms": 3626,
+        "fps": 27.03,
+        "draws": 99,
+        "times": {
+          "n": 98,
+          "avg": 37,
+          "p95": 71
+        },
+        "reads": {
+          "n": 28,
+          "avg": 48.89,
+          "p95": 77
+        },
+        "triangles": {
+          "n": 99,
+          "avg": 1273379.61,
+          "p95": 1351039
+        },
+        "calls": {
+          "n": 99,
+          "avg": 101.54,
+          "p95": 117
+        }
+      },
+      {
+        "mode": "balanced",
+        "sizes": [
+          1170,
+          2532
+        ],
+        "ms": 3640,
+        "fps": 26.1,
+        "draws": 96,
+        "times": {
+          "n": 95,
+          "avg": 38.32,
+          "p95": 77
+        },
+        "reads": {
+          "n": 27,
+          "avg": 52.67,
+          "p95": 78
+        },
+        "triangles": {
+          "n": 96,
+          "avg": 1283606.17,
+          "p95": 1351039
+        },
+        "calls": {
+          "n": 96,
+          "avg": 105.02,
+          "p95": 118
+        }
+      },
+      {
+        "mode": "limit",
+        "sizes": [
+          652,
+          1410
+        ],
+        "ms": 3603,
+        "fps": 29.98,
+        "draws": 109,
+        "times": {
+          "n": 108,
+          "avg": 33.36,
+          "p95": 37
+        },
+        "reads": {
+          "n": 27,
+          "avg": 22.48,
+          "p95": 27
+        },
+        "triangles": {
+          "n": 109,
+          "avg": 1283933.07,
+          "p95": 1351039
+        },
+        "calls": {
+          "n": 109,
+          "avg": 105.69,
+          "p95": 119
+        }
+      },
+      {
+        "mode": "native",
+        "sizes": [
+          1170,
+          2532
+        ],
+        "ms": 3602,
+        "fps": 26.65,
+        "draws": 97,
+        "times": {
+          "n": 96,
+          "avg": 37.52,
+          "p95": 77
+        },
+        "reads": {
+          "n": 26,
+          "avg": 51.81,
+          "p95": 75
+        },
+        "triangles": {
+          "n": 97,
+          "avg": 1281869.39,
+          "p95": 1351039
+        },
+        "calls": {
+          "n": 97,
+          "avg": 104.72,
+          "p95": 117
+        }
+      }
+    ],
+    "priorChromeOffline": [
+      {
+        "mode": "native",
+        "sizes": [
+          1170,
+          2532
+        ],
+        "ms": 3033.2,
+        "fps": 25.72,
+        "draws": 79,
+        "times": {
+          "n": 78,
+          "avg": 38.89,
+          "p95": 100
+        },
+        "reads": {
+          "n": 22,
+          "avg": 94.04,
+          "p95": 114.1
+        },
+        "triangles": {
+          "n": 79,
+          "avg": 1283519.81,
+          "p95": 1351533
+        },
+        "calls": {
+          "n": 79,
+          "avg": 102.42,
+          "p95": 114
+        }
+      },
+      {
+        "mode": "balanced",
+        "sizes": [
+          1170,
+          2532
+        ],
+        "ms": 3016.5999999999995,
+        "fps": 25.53,
+        "draws": 78,
+        "times": {
+          "n": 77,
+          "avg": 39.18,
+          "p95": 116.6
+        },
+        "reads": {
+          "n": 22,
+          "avg": 94.1,
+          "p95": 118.5
+        },
+        "triangles": {
+          "n": 78,
+          "avg": 1285968.51,
+          "p95": 1351533
+        },
+        "calls": {
+          "n": 78,
+          "avg": 102.77,
+          "p95": 114
+        }
+      },
+      {
+        "mode": "native",
+        "sizes": [
+          1170,
+          2532
+        ],
+        "ms": 3016.5,
+        "fps": 24.86,
+        "draws": 76,
+        "times": {
+          "n": 75,
+          "avg": 40.22,
+          "p95": 116.6
+        },
+        "reads": {
+          "n": 22,
+          "avg": 96.34,
+          "p95": 113.7
+        },
+        "triangles": {
+          "n": 76,
+          "avg": 1284018.5,
+          "p95": 1351533
+        },
+        "calls": {
+          "n": 76,
+          "avg": 102.47,
+          "p95": 114
+        }
+      },
+      {
+        "mode": "balanced",
+        "sizes": [
+          1170,
+          2532
+        ],
+        "ms": 3099.8999999999996,
+        "fps": 24.52,
+        "draws": 77,
+        "times": {
+          "n": 76,
+          "avg": 40.79,
+          "p95": 116.7
+        },
+        "reads": {
+          "n": 22,
+          "avg": 101.88,
+          "p95": 123.8
+        },
+        "triangles": {
+          "n": 77,
+          "avg": 1285032.32,
+          "p95": 1351039
+        },
+        "calls": {
+          "n": 77,
+          "avg": 102.53,
+          "p95": 114
+        }
+      }
+    ],
+    "liveChrome": [
+      {
+        "mode": "balanced",
+        "sizes": [
+          653,
+          1412
+        ],
+        "ms": 3849.7999999999997,
+        "fps": 46.76,
+        "draws": 181,
+        "times": {
+          "n": 180,
+          "avg": 21.39,
+          "p95": 49.9
+        },
+        "reads": {
+          "n": 0,
+          "avg": null,
+          "p95": null
+        },
+        "triangles": {
+          "n": 181,
+          "avg": 1279123.02,
+          "p95": 1351039
+        },
+        "calls": {
+          "n": 181,
+          "avg": 105.29,
+          "p95": 120
+        }
+      },
+      {
+        "mode": "native",
+        "sizes": [
+          1170,
+          2532
+        ],
+        "ms": 3850,
+        "fps": 26.49,
+        "draws": 103,
+        "times": {
+          "n": 102,
+          "avg": 37.75,
+          "p95": 83.4
+        },
+        "reads": {
+          "n": 0,
+          "avg": null,
+          "p95": null
+        },
+        "triangles": {
+          "n": 103,
+          "avg": 1280769.27,
+          "p95": 1351039
+        },
+        "calls": {
+          "n": 103,
+          "avg": 105.29,
+          "p95": 120
+        }
+      },
+      {
+        "mode": "balanced",
+        "sizes": [
+          653,
+          1412
+        ],
+        "ms": 3816.499999999998,
+        "fps": 50.31,
+        "draws": 193,
+        "times": {
+          "n": 192,
+          "avg": 19.88,
+          "p95": 50
+        },
+        "reads": {
+          "n": 0,
+          "avg": null,
+          "p95": null
+        },
+        "triangles": {
+          "n": 193,
+          "avg": 1279895.51,
+          "p95": 1351039
+        },
+        "calls": {
+          "n": 193,
+          "avg": 105.34,
+          "p95": 120
+        }
+      }
+    ],
+    "liveWebKit": [
+      {
+        "mode": "balanced",
+        "sizes": [
+          653,
+          1412
+        ],
+        "ms": 3828,
+        "fps": 30.04,
+        "draws": 116,
+        "times": {
+          "n": 115,
+          "avg": 33.29,
+          "p95": 37
+        },
+        "reads": {
+          "n": 0,
+          "avg": null,
+          "p95": null
+        },
+        "triangles": {
+          "n": 116,
+          "avg": 1281596.81,
+          "p95": 1351039
+        },
+        "calls": {
+          "n": 116,
+          "avg": 106.84,
+          "p95": 123
+        }
+      },
+      {
+        "mode": "native",
+        "sizes": [
+          1170,
+          2532
+        ],
+        "ms": 3839,
+        "fps": 27.87,
+        "draws": 108,
+        "times": {
+          "n": 107,
+          "avg": 35.88,
+          "p95": 49
+        },
+        "reads": {
+          "n": 0,
+          "avg": null,
+          "p95": null
+        },
+        "triangles": {
+          "n": 108,
+          "avg": 1280944.43,
+          "p95": 1351039
+        },
+        "calls": {
+          "n": 108,
+          "avg": 105.81,
+          "p95": 122
+        }
+      }
+    ]
+  },
+  "identicalNativeStaticFrames": [
+    "front",
+    "arrival",
+    "bed",
+    "kitchen",
+    "glass",
+    "lounge",
+    "garden",
+    "night"
+  ],
+  "remoteSHA256": {
+    "index.html": "45af94c55a867b422a12a8cb7beee4ee8b5e28623843016d61668e9f3e7dfc83",
+    "open-graph-v1.jpg": "44eef1ed78880228b34d7534abc58262be51371f0ce4516cd7a73a548e8fe5c5",
+    "scene-b230b42d62903c9d-9.bin": "5e2233dec88f1a3cb657e9cd5a3cedf56bfaf67ab6d7a377b265e1fb13a95a7b",
+    "scene-b230b42d62903c9d-8.bin": "c53a25f7f2349738374bb0424629e5d52d0a1c344d262186886a993cf259e0ce",
+    "scene-b230b42d62903c9d-6.bin": "efd339bee0f6891e08414e73b5e2584cc815f75baa76c04bf2efbb97e7375016",
+    "scene-b230b42d62903c9d-7.bin": "025f4326eef4ee9424ecfa026a30185f3d91d683113dd0609cadc6e986a53eec",
+    "scene-b230b42d62903c9d-5.bin": "5d7512ebfc39f63f53f531932648b60f47841ba7bda49f9765a6b7f68ca88fbf",
+    "scene-b230b42d62903c9d-4.bin": "70519289be4294b0c6291bd654de5a544fb8532c3ea301bf74a0eadf9bc750ca",
+    "scene-b230b42d62903c9d-0.bin": "90f5101cb9ab6b4c65701ad560b93dcea624a4e656cfa9320643fc640770d09e",
+    "scene-b230b42d62903c9d-1.bin": "19053ea040a41efaeea531236beae1eb0a6067b9e2bb203275f3a907b6af0093",
+    "scene-b230b42d62903c9d-3.bin": "b40faff347dbe51db772d8c68bcd5676233180ba736c6d212b8b4d3fd117281e",
+    "scene-b230b42d62903c9d-2.bin": "8b68e5c08edf888accc89035a34026274241a3656bd92cad71c3a56dbf2b8373",
+    "compare/index.html": "2b285ff34200714977ebb0ce999bd748a7ddc29a35c96a2a5a5c313c0db798ca",
+    "reference3/ref-walk-24.png": "09dd90f913ec7f70934c025b3a3059bd86445580940996487a3bd82db56b2a20",
+    "reference3/ref-kitchen.png": "2ea1e49b05b010d02814600e7f72d1dd8f6de867a4205b899f4c1db3b7256bad",
+    "reference3/ref-walk-17.png": "eb44f5d9fac63bbdbce838ca81bf2bd09bc56fe4ca2f2c2092210392222019e5",
+    "evidence/third/walk-0.jpg": "61a2bdca92afda3faeaa4d0bebd18136143fe17c6ac0e1277a9b743705c883fb",
+    "evidence/third/walk-13.jpg": "c36c1491372314d9513245458ce8780941b0a9ccc0e6855bc5db2bc7cb5bf554",
+    "evidence/third/lounge.jpg": "1d7852c903d51daf0aedc6cf89452269d43eecb973bd858a7f24314154667be7",
+    "evidence/third/walk-7.jpg": "58f256a7e88c8b1244f9486ae8b7f760d8019b1b18215fa174f3d13fa0efad20",
+    "evidence/third/walk-17.jpg": "ba0f0b6a8fe1946f72d138c442cfa90d7f4ae9620dae2d86f5a28bbfee90a278",
+    "evidence/third/arrival.jpg": "5633a050ccaa3cefa8b26ab10e2a260468ec326f169806855edb59505a07a334",
+    "evidence/third/bed.jpg": "5e6e29f8a0e0bc08bbf0108f7ba2e54f2dc8980444029433c58394f65833a04c",
+    "evidence/third/garden.jpg": "ba1d5de85f0557b670bd56386e4e03d6f415cfc2ff32cf02a4b27fb8bf25a753",
+    "evidence/third/kitchen.jpg": "0dd8765a9459b605fb41a8971f800edc827de94ad2145c6a3ebad98907fd1cd2",
+    "evidence/third/walk-24.jpg": "4883b782e47067a3361b7c1fa2be0e93e5c1b4338080dc8459b05ff8a0c388b4",
+    "evidence/third/glass.jpg": "6ba80d30cbc49dd4f6cf8767410496fbbdaa25f19eb5dcf5e138fcd17f4a667a",
+    "evidence/third/night.jpg": "bd8f16ec18960ce5f9e362680bf01a2e02efead206185c9584feb99f8654cebd",
+    "evidence/third/walk-20.jpg": "e3960761b2cbcdf0a216398730d78057ffb32576d452dd29ef44c6b51d29ae4a",
+    "evidence/third/front.jpg": "ddca7f2ef846cf6ca3cb5aa6834fef985f38de259aaa7cf78006692614dd1a48",
+    "evidence/second/walk-0.jpg": "073d12141ee049a4ce5fd02e5aa5770d13baef107fab95c3f7063682a9e172bc",
+    "evidence/second/walk-13.jpg": "baf12a0365a423decfd2bca64bbdf62ba1b5900c4d32f740c286c2ece7d88247",
+    "evidence/second/lounge.jpg": "616d54815194ce76a41c24bdf48decb25b351cb89d3244f318ef47a05bb4437e",
+    "evidence/second/walk-7.jpg": "7dab0d84b2898585f9f4277be91e29649152af78091492a3f8302a487b6528e5",
+    "evidence/second/walk-17.jpg": "d05c40e36387315c3cac219816b295a4075f2b4bf4d9447e7768974cdce0a9bb",
+    "evidence/second/arrival.jpg": "f00b3105066e80454acf5eb709e3651daebd21dfb19554475e05742016800ac0",
+    "evidence/second/bed.jpg": "8ff97e36d1b9a742a1617634dcc22b4fba011e9bbac4463aa0929557193ec56f",
+    "evidence/second/garden.jpg": "478514161ca5cfcf782a9c49b58159341edc49279d5e0248aab571acd150b877",
+    "evidence/second/kitchen.jpg": "b2fc463af6b718dcd47d7885c413fa45e95dc7c214c8619251f05c075a8fe85b",
+    "evidence/second/walk-24.jpg": "19c380875f9aad80b908a2c963d343cfe7a719c26154e3aacef9a2500efe27dd",
+    "evidence/second/glass.jpg": "954fc17fed1b5a63467fe2935b2ab66751158a2d960e436d943e5868e9d33d12",
+    "evidence/second/night.jpg": "80c448db637931ae918d01ac764e11e2560471c16b8ff2a387c1e4e635a1d7e0",
+    "evidence/second/walk-20.jpg": "e46ccbf7f2e537ae13679c09c8193956558cc5367e3711d7b4ed353230a09c97",
+    "evidence/second/front.jpg": "e988db697ca1b31ec27811e8b60d8a54b9761edc01450f9453b1e205fc40b4ba",
+    "evidence/finish/walk-0.jpg": "614f3ce580f6c6217c7c0c2023d9f40340eadf83420bcbd0c865275ec0e775a6",
+    "evidence/finish/walk-13.jpg": "2a4d4f9458135803ddd2cece94a7c7514c59017b9935df2e188ec36284c963f8",
+    "evidence/finish/lounge.jpg": "60cd3b8f296755393312b014aa9a5d5d2b9ac7c91add3c0198a2e987fa0a0cc1",
+    "evidence/finish/walk-7.jpg": "fc1fae9f5f1279a578103f3f8e3e5615c93cef630603d2729289c56e3e572970",
+    "evidence/finish/walk-17.jpg": "4957ce8380273205b987ee867bb850b76cbed6a7b259b66d752e93758479df1c",
+    "evidence/finish/arrival.jpg": "290a0ed98ac193cc0230810514cd3b102326e4f3d71126fa403e8fd03da1d2b6",
+    "evidence/finish/bed.jpg": "f77f71405f7ccf29668050075da1b2e51d6cff1d91fad73fff0b34053971f33c",
+    "evidence/finish/garden.jpg": "a1fc129993cf72db11417dec750f3d1ae6da4624e51898d0cb88a5cb1c77c66a",
+    "evidence/finish/kitchen.jpg": "d13c53980122ab7d4f8b6311627cc43cdcaec0eae1e4935b0000ff1b7946933e",
+    "evidence/finish/walk-24.jpg": "996eab72525c31e6bce2703f7086e31c2037b37a9e9db8fbbfa4ebdae7633fd3",
+    "evidence/finish/glass.jpg": "814808a57fa5a2479ebd899a1bec30b8872bdbc27859f61bffcb3a095eac0468",
+    "evidence/finish/night.jpg": "73ba63d7ae618a52a11cd187da8e3de8666ffc46027f2d723912a796217dc2eb",
+    "evidence/finish/walk-20.jpg": "6aabeb88c88d0969a2a01be132db0a04501a6eeded5bc9401adc5b02f1519f63",
+    "evidence/finish/front.jpg": "ad484cd1220d32d4c4011071c0e2fdc0a96e8b8dd141d2cbc2d3ec419624ef5b",
+    "evidence/first-shared/walk-0.jpg": "edbfb0553eebb6e97be16379c369b8203c847581a1a5e4fd5773bf85ae717106",
+    "evidence/first-shared/walk-13.jpg": "329b49a696598ea7b1164e596dcd20213a3c31c223d0f6a044b35bf041872641",
+    "evidence/first-shared/lounge.jpg": "24c84ce0aa3cf91574dd1e28044b1bb34016c50583dfd249467e8582350f147a",
+    "evidence/first-shared/walk-7.jpg": "1e465e88da35ef359544665050f6b05313135a5d944c4d52fb13e1379b9c4bfc",
+    "evidence/first-shared/walk-17.jpg": "79cbe20a9ad709245d86285cf16c6e1096338f666a085c51412d11879b65b08f",
+    "evidence/first-shared/arrival.jpg": "1f5b5f4703ff4c14b5502d36ddd940d3e1bfc87c696b9a3a2b07e932132d15b1",
+    "evidence/first-shared/bed.jpg": "dc8929a22cf2f5aade664ea4386928dec1ba49b74b6f5822aaced22f44a51cbd",
+    "evidence/first-shared/garden.jpg": "f4c6067ad5e916ba936ee7fd18862049d2db00ca7488bd72fc740ce93f031528",
+    "evidence/first-shared/kitchen.jpg": "7bbc25277ae4dcb703dbd60ba6837663c3c3acd356a8babb544b72000a684d63",
+    "evidence/first-shared/walk-24.jpg": "023e0950c485497de7b471d86c72e70d7af724caec253e792a57efb73c25729e",
+    "evidence/first-shared/glass.jpg": "6e8104c91332cdd37239f4ec7d5ba723a8a58f6ecfdd996fa4031cf3aa8e982e",
+    "evidence/first-shared/night.jpg": "01cb8347c5aa0e9b891e285fcddbff45d5c219b2d16cd9c3871af7b6252fd13f",
+    "evidence/first-shared/walk-20.jpg": "2c12e2e036414a988a0ab0eca0822c93c7ee6d9cb105fa6fdb9fa0df2ac056ae",
+    "evidence/first-shared/front.jpg": "6c92f9fd9b0e8a4d142451bc32bdf29160045d9fb42bb2002cf549fae38bb092"
+  },
+  "limitations": [
+    "Exposure is asynchronous after the first measurement. All six sampled traversal images differ. Photographic approval remains withheld.",
+    "The previous phone load failure was reported, not reproduced on that device. The gallery preserves prior assembly rounds.",
+    "Local packaging and first recovery retry encountered ENOSPC. Verified disposable stage outputs removed. Both offline artifacts then reproduced exactly.",
+    "Old gallery smoke selector matched two links. Separate entry checks passed.",
+    "Physical iPhone untested. No fixed FPS guarantee."
+  ]
+}
