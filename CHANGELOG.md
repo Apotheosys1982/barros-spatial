@@ -1,5 +1,9 @@
 # Changes
 
+## Adaptive walk · Evaluation checkpoint
+
+[Inspect the rendering study](VIS-001.md) and [verification receipt](VIS-001.json). New optical controls, hybrid plant rendering and a wall clearance check are available for evaluation. Historical qualified pins remain unchanged.
+
 ## Public recovery · 2026-12-23 UTC
 
 The current checkout can fetch and verify public GitHub release assets without a GitHub token. [Quickstart](QUICKSTART.md) includes a complete snapshot restore and selective recovery. The release remains the original 2026-12-20 snapshot. Later work lives in Git. Historical migration receipts describe the original private configuration.

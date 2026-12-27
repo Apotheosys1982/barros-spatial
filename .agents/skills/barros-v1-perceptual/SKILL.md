@@ -47,3 +47,8 @@ Use `./barros hydrate --prefix 04_Engines/PerceptualForge --to /path/to/new-work
 Run `python3 -B lab.py resume` as an initial check. Isolate near-field contact from background quality. Compare camera-matched frames and record time on target hardware. Run ALPINE Node tests only from the built 1.5.4 directory with its archived test dependencies. Source discovery and catalog queries establish availability only. Artist approval, live service access and performance on a new device remain unqualified until checked independently.
 
 Related skills in this pack include render, performance.
+
+## BARROS engineering · Cumulative Architectural Inheritance · EIL-134
+
+For BARROS engineering only, recover → resolve → consume → extend → verify → propagate. At initialization, recovery, upgrade and delivery changes, use the [Ledger reviewer contract](https://github.com/Apotheosys1982/barros-intervention-ledger/blob/v1.4.0/docs/INHERITANCE.md) and eil-architectural-inheritance. Identify the owner, pin source and dependency digests, separate content, and prove the loaded implementation affects results in two independent projects with unseen input and preserved controls. Reject unauthorized replacements, ignored outputs, stale receipts and lost features. Document limitations, propagate verified upgrades and retest each consumer before closing a capability claim. Demo success alone cannot authorize closure. Preserve existing access limits and approval requirements.
+For live spatial scenes test actual rooted geometry, wall clearance including alternative representations and wind, activation and removal of optical passes, and matched camera controls before promotion.

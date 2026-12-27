@@ -265,6 +265,18 @@
       "url": "https://github.com/Apotheosys1982/barros-lightforge/releases/download/v0.2.1-rc.1/barros-lightforge-0.2.1-rc.1.tgz",
       "sourceHashes": {
         "src/index.js": "0c67ee7bdda5a98eb8ddff060bb54103f901d5d164ae351218351537fb763868"
+      },
+      "evaluationCandidate": {
+        "order": "BRS-VIS-001",
+        "version": "0.3.0-rc.1",
+        "revision": "a9fca3fc6f9c1b0a4f8f6d6e149a3c5913387ec7",
+        "sha256": "81796ac2d6eafe3f6b95d89c3cfc890d39405b90ced58c5b4d635065680a5db5",
+        "url": "https://github.com/Apotheosys1982/barros-lightforge/releases/download/v0.3.0-rc.1/barros-lightforge-0.3.0-rc.1.tgz",
+        "sourceHashes": {
+          "src/index.js": "ba9613c2d8fe8e7bbeee103cfa7bba2dd923d3e10f8923843caaad9f562fb2ba"
+        },
+        "receipt": "94038d4b35d457580885ba698620b98e17a846e45dacb7de7df78ec3c4101553",
+        "scope": "bounded evaluation, visual acceptance open"
       }
     },
     "MaterialForge": {
@@ -325,7 +337,17 @@
       },
       "consumers": [],
       "dependencies": [],
-      "qualifiedVersion": null
+      "qualifiedVersion": null,
+      "evaluationModule": {
+        "host": "RenderForge",
+        "version": "0.1.0",
+        "revision": "5119b7cc042083c75bda0ad75e5cf865ba16c566",
+        "symbols": [
+          "allocate",
+          "observer"
+        ],
+        "status": "experimental, one live property, no standalone release"
+      }
     },
     "PocketForge": {
       "status": "historical-review",
@@ -474,6 +496,48 @@
         "kit/furniture.js": "9f9a1810c8ba02b03a9f96fbe2cbb38025ea9ac7d470f7c95700ec8df123d83c",
         "native/run.mjs": "6e32a5a0fd382e7bbd91b97ee588a877f40a3914edeffbf7ce71ee3b4c7b3d5e",
         "native/transport.cpp": "ba8668714623d1c68d28d6685ccfed734413b70e3fba057d59e07c82c5b38036"
+      },
+      "evaluationCandidate": {
+        "order": "BRS-VIS-001",
+        "version": "2.1.0-rc.5",
+        "revision": "5119b7cc042083c75bda0ad75e5cf865ba16c566",
+        "sha256": "61c3ca454c289786083b8057827b663a7063111819740b97e461090901d82832",
+        "url": "https://github.com/Apotheosys1982/barros-renderforge/releases/download/v2.1.0-rc.5/barros-renderforge-2.1.0-rc.5.tgz",
+        "sourceHashes": {
+          "src/backend.js": "ceaa6e64ed0fb3703d6b0d2ae88d7352363086977228c547f77cf5202a08a44a",
+          "src/contract.js": "5c51d66a98ba52e3a44d01687211692cfa913233b3dd22fff5f452ae6865a86d",
+          "src/day.js": "61097d1f44c5ad57cc9c2fb0919e67573628d1c7ac59640597ddcea4dbf1402d",
+          "src/decode.js": "21e437c1f6fe7819c3ec123a414be92206959f5ae5f6ea06984203d741fc8585",
+          "src/emit.js": "e27e6b5b31b985181d7315567b9e234f91739bee831c0734bc0854573a9553fe",
+          "src/encode.js": "74bf93f3422c0a37d8fb3dda0385c038713a88e475d5f66ce4f13172e1312740",
+          "src/facade.js": "9c6c90e26ed1b829c9913bfbb44f54b6ad2e5c424f93757a609eb4bf2e9e37e0",
+          "src/index.js": "5a3192bba46403d49f5bc579aa9a0be4ee1595eb5d97dec0eda682d0942df03c",
+          "src/kit.js": "8d5c937cd7b11e2a442cfbc09ddb0e2a817926effec09ed1bad8f5676cd79fb2",
+          "src/layout.js": "19ddfb5bb8334458664d1b4d94f8bd49cf2df0dbdaba9129ce7e31ee58998d7d",
+          "src/lighting.js": "b0002f4f124594317bd34510192e14e6cf47985f69c6b9aa8974abec73d92451",
+          "src/look.js": "39777352ed340ddc25ff12052ff1f859a83de6e76bbd9ea559a3a537d3cd4ae0",
+          "src/materials.js": "fe51635d5e8764acd2e62d7200d5f7b83179e1b9e7f337da3da532ef7688f438",
+          "src/optics.js": "e3c0e114bafc966a1bccd58f36e1913516d300c8ff1b457046d8412d4154f63d",
+          "src/pane.js": "62ec2f19f3ec5dcf122a96048dd3c148d12dc6237b8e54bd25339c6800744cb3",
+          "src/probes.js": "cea0cdfb7c45261d2763c31ef1c7934b5710b7438d7a3822f6667ce055a281ae",
+          "src/recipes.json": "fa0bbd9083eafb6356e8196ea684037a85f8f71c8bbedd1f06c9c9c3bd2e4dff",
+          "src/residency.js": "fc4f408c642ce0ee9aeae59099d15e6e2851bf2c124de7eda6c36718d4b97edc",
+          "src/streams.js": "f72470a6bdf9ef3385932227762e268c2ba90c2ebe238fe788f2bc7eef7374e5",
+          "src/tiers.json": "3e0306ec12ac90c7d34cfa531442839cfff044e5906b17455ae8134b505185b6",
+          "kit/furniture.js": "9f9a1810c8ba02b03a9f96fbe2cbb38025ea9ac7d470f7c95700ec8df123d83c",
+          "kit/planting.js": "547c0fb3d5da4ca40b13fc765315e524d44a008acc3e703593acdefb22b9d99c",
+          "native/run.mjs": "6e32a5a0fd382e7bbd91b97ee588a877f40a3914edeffbf7ce71ee3b4c7b3d5e",
+          "native/transport.cpp": "ba8668714623d1c68d28d6685ccfed734413b70e3fba057d59e07c82c5b38036",
+          "src/hybrid.js": "ce51de06d88b6c64999501bd220a9fc470afadeea2619fdb5392054d4d7e1cf9",
+          "src/perceptual.js": "478ce820cf85ca8752033992aa10651177cb2937976af6fefbbd5635377ae279",
+          "src/finish.js": "d9a5ae7e0619c9593092148039f3f46a698d0b88445aafa44c267d845ad0f900",
+          "src/vision.js": "a5003b84438290fa36d05d6f7f66dbfa41a1f486f7c257489eff2619d1af7d1b",
+          "kit/clearance.js": "f944cfa19e4418196bd3a267ee76fedf496d323d73999468dbf935ffd21e29ff",
+          "kit/meadow.js": "f833d3b5d214521f39fa2af7cdb39e8a112c6b3b809cf495606ae3872e23a08a",
+          "kit/ashlar.js": "3d770374a38cddf34b4ac49ce3ef1d33093650a4c26d1f056d79296f54f56fc0"
+        },
+        "receipt": "74b23b8c7b4b462d72a4fb897846df8ee71fb6bc5ad6ba1c276ca076815e1da3",
+        "scope": "bounded evaluation, visual acceptance open"
       }
     },
     "ReplayForge": {

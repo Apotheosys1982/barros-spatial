@@ -13,6 +13,10 @@
 
 <p align="center"><a href="13_Archive/productions.json">Productions</a> &nbsp; · &nbsp; <a href="AGENTS.md">Agent guide</a> &nbsp; · &nbsp; <a href="https://github.com/Apotheosys1982/barros-spatial/releases">Releases</a></p>
 
+## Adaptive walk · Evaluation checkpoint
+
+[Inspect the rendering study](VIS-001.md) and [verification receipt](VIS-001.json). New optical controls, hybrid plant rendering and a wall clearance check are available for evaluation. Historical qualified pins remain unchanged.
+
 ## Latest update · Public recovery
 
 Clone this repository and recover the archived assets without signing in. [Full restore instructions](QUICKSTART.md) cover all 228 packages and individual projects. Run `./barros hydrate --all --plan` to see the space and download requirements before fetching anything. Use the current checkout for newer source including ALPINE 1.5.6.

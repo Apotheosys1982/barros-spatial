@@ -1,0 +1,137 @@
+{
+  "order": "BRS-VIS-001",
+  "status": "partial",
+  "base": "BRS-ARCH-002",
+  "review": "EIL-134",
+  "pins": {
+    "LightForge": "81796ac2d6eafe3f6b95d89c3cfc890d39405b90ced58c5b4d635065680a5db5",
+    "RenderForge": "61c3ca454c289786083b8057827b663a7063111819740b97e461090901d82832"
+  },
+  "controlProfile": "1280x720",
+  "matchedViews": 14,
+  "observations": {
+    "build": "e5d4b9a89677eb3c2ca9685365e072ae8bb914283f12a812ade85de228475d0f",
+    "chrome": "159.0.8154.113",
+    "sampleFrames": 251,
+    "fpsIncludingSnapshots": 49.8355427090601,
+    "peakTreeKiB": 1537936,
+    "distance": 6.509845000000031,
+    "rootClearance": 0.2306507242131779,
+    "perception": "opt in",
+    "reducedMotionEmulation": true,
+    "hybrid": {
+      "probe": "3f62d54e272f791b8140879ed5748ad1d983bb2bcfcc7e058dbc55a079f94a07",
+      "release": "e5d4b9a89677eb3c2ca9685365e072ae8bb914283f12a812ade85de228475d0f",
+      "runs": [
+        {
+          "mode": "mixed",
+          "h": {
+            "frames": 39,
+            "draws": 665,
+            "mesh": 15,
+            "gaussian": 2,
+            "hybrid": 9,
+            "used": 77869,
+            "sectorBytes": 566320
+          },
+          "fps": 50.00833472245373,
+          "digest": "7e274d8785490552cb6d6e8fb7a0e032e603e8ad36131e63ab09cf11d379f8ef"
+        },
+        {
+          "mode": "mesh",
+          "h": {
+            "frames": 39,
+            "draws": 0,
+            "mesh": 26,
+            "gaussian": 0,
+            "hybrid": 0,
+            "used": 0,
+            "sectorBytes": 0
+          },
+          "fps": 51.43151037202124,
+          "digest": "982fdbcb7875c951b554847c3f8e6b63e8b680f3c48cc7e662bb6d5d0fbc9b2f"
+        },
+        {
+          "mode": "mesh",
+          "h": {
+            "frames": 39,
+            "draws": 0,
+            "mesh": 26,
+            "gaussian": 0,
+            "hybrid": 0,
+            "used": 0,
+            "sectorBytes": 0
+          },
+          "fps": 50,
+          "digest": "982fdbcb7875c951b554847c3f8e6b63e8b680f3c48cc7e662bb6d5d0fbc9b2f"
+        },
+        {
+          "mode": "mixed",
+          "h": {
+            "frames": 39,
+            "draws": 665,
+            "mesh": 15,
+            "gaussian": 2,
+            "hybrid": 9,
+            "used": 77869,
+            "sectorBytes": 566320
+          },
+          "fps": 56.25351584474028,
+          "digest": "7e274d8785490552cb6d6e8fb7a0e032e603e8ad36131e63ab09cf11d379f8ef"
+        }
+      ],
+      "changedPixels": 33332
+    },
+    "affectedPixels": {
+      "solar": {
+        "pixels": 200947,
+        "mae": 13.525732421875,
+        "sha": "d1f2df473638b97a7b50ea4b57452ac1d0bbe8e6eb16f71700104d65cffe0e0d"
+      },
+      "indirect": {
+        "pixels": 888465,
+        "mae": 27.013333333333332,
+        "sha": "57530102ebbde0fc85c08339639ee23e63061ca6281728f118abbc06f2267593"
+      },
+      "planar": {
+        "pixels": 144653,
+        "mae": 2.1513353587962962,
+        "sha": "7e5ebfd1f10b0bcff34339d1322117c17f1c1c53caf7e54a97bb37ee818726b7"
+      },
+      "splats": {
+        "pixels": 22389,
+        "mae": 0.41464445891203705,
+        "sha": "1e4b15de58f0023783931f98dd0c5fcba017bfd68a5b26bccf9445bf343931e0"
+      },
+      "horizon": {
+        "pixels": 11707,
+        "mae": 0.9184002459490741,
+        "sha": "3d7362dc4cd79d4496c198a6c30eb4bb0de38d51189c1669c4981482a0e96f42"
+      }
+    },
+    "sharedDisplayNegativeControl": {
+      "residence": {
+        "artifact": "e5d4b9a89677eb3c2ca9685365e072ae8bb914283f12a812ade85de228475d0f",
+        "n": 1,
+        "pixels": 906796,
+        "redDrop": 61.98552083333333,
+        "baseline": "682ba47a01e88ab7ff98cc435e582bbc328edbeecebe34f03da354a8817a1d35",
+        "intervention": "5c8a06d7281476d00a54bf18df6fb65d00cf7a96d51b0495872e292d14cb0628"
+      },
+      "arroyo": {
+        "artifact": "3e2cc3dc6cf816257b4cc19bb9080c34bff5f2f9f67bdbee82c033fd6bc6bed2",
+        "n": 1,
+        "pixels": 921534,
+        "redDrop": 80.34903211805556,
+        "baseline": "33b3c4e1f101e4d9bbae951d30686e0711765fe16d02581b98295355f71a3ebe",
+        "intervention": "31d4efb58ee96c997b72d7bcbe7616fd260ca7357b19cf6d0df9f2870bed9d2b"
+      }
+    }
+  },
+  "limitations": [
+    "Historical open and closed transport equality carried forward with unchanged solver. New structural bakes exclude surface finishes and planting. Night scales evening indirect.",
+    "The hero facade has planar reflections. Other glass uses probes. Five previously reported unresolved probe entries per field remain under review.",
+    "Arroyo exercises the preserved path. Residence exercises the new modules. No full visual acceptance, physical phone, sustained load or universal portability claim.",
+    "A prior foreground wall intersection and an intermediate stale capture failed review. Both are excluded from acceptance."
+  ]
+}
