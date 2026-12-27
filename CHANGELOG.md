@@ -1,5 +1,9 @@
 # Changes
 
+## Residence 001 · Private mobile review
+
+The interactive walkthrough is now available to reviewers through a private link. The [production receipt](VIS-001-NETLIFY.json) records the deployed build, browser trials and access limits. Physical iPhone and visual approval remain open.
+
 ## Adaptive walk · Evaluation checkpoint
 
 [Inspect the rendering study](VIS-001.md) and [verification receipt](VIS-001.json). New optical controls, hybrid plant rendering and a wall clearance check are available for evaluation. Historical qualified pins remain unchanged.

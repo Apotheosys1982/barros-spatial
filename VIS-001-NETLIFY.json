@@ -1,0 +1,55 @@
+{
+  "root": "https://barros-residence-001.netlify.app",
+  "sha": "e5d4b9a89677eb3c2ca9685365e072ae8bb914283f12a812ade85de228475d0f",
+  "runs": [
+    {
+      "name": "webkit",
+      "version": "27.2",
+      "mobile": true,
+      "errors": [],
+      "gate": "Private preview. Open the full review link to enter.",
+      "ms": 4335,
+      "rendered": "2.1.0-rc.5",
+      "arrival": "517e3b4c413f3c9cc907404c4f309d808956ef51a17eac607f6b9cd877d55e75",
+      "inside": "d4a92fc581df37b11a3baa051632450e3e0966adc062eb4f15a9df839b0edb87",
+      "distance": 6.203099999999977,
+      "wall": "6bd2b08649fbbdee96445d33ba31a3c32ee8e82fa555f5ad5112368866b466ec",
+      "done": true
+    },
+    {
+      "name": "chromium",
+      "version": "159.0.8154.113",
+      "mobile": false,
+      "errors": [],
+      "gate": "Private preview. Open the full review link to enter.",
+      "badLinkDenied": true,
+      "ms": 2537,
+      "rendered": "2.1.0-rc.5",
+      "arrival": "4e33ba3389e812087747dbe2a8b9ca02af0d2a1d19c3f90220f25c6f62573a58",
+      "inside": "81f9621ad318e6d26005852ccdd170acc2d6186c5ee7f6b358189606f5e3d34b",
+      "distance": 6.2255750000000205,
+      "wall": "b885a5d34a8bf23075827d60459dc883459c65762dd21397a271b44db6d3193c",
+      "done": true
+    }
+  ],
+  "order": "BRS-VIS-001",
+  "version": "1.1.0-rc.1",
+  "source": "45707f952386ab4b317fba9d1017151d805dea99",
+  "access": "Private review via complete bearer link. No public scene or source release.",
+  "deployment": "6b309c3785caa624df7dd332",
+  "transport": "ae073943352b5992b8f56f7bb6617cea8c0770ccab49a4acb55b919fe9b3bf96",
+  "loader": "1d23afe010f35c8dc2c229a50e38227ebe10e9a4c9a80070bc852b4eb2b9efdd",
+  "served": "ff608c0cd5681dda033822b2558abe45a50d7331a6ac3801298f9b8f80f26e4e",
+  "observedDifferences": [
+    "Netlify hosting comment",
+    "Netlify HUD tag"
+  ],
+  "prior": [
+    "Unpublished site returned 404",
+    "Initial draft blocked WebAssembly. Follow-up test referenced the previous draft. Corrected and verified both clean production browser sessions."
+  ],
+  "limitations": [
+    "WebKit mobile viewport and tap controls with simulated held pointer. No physical iPhone acceptance.",
+    "Visual review remains open."
+  ]
+}
