@@ -1,0 +1,159 @@
+{
+  "release": "vis-001-v1.0.3",
+  "source": "6905273c50d78a37ef50f7517ff5ae3b67702b0d",
+  "previousOfflineSource": "45707f952386ab4b317fba9d1017151d805dea99",
+  "deployment": "6b309f92bba9912501b689dc",
+  "webArchive": "Residence-001-web-v1.0.3.zip",
+  "sha256": "afecf72410a1cbbbb75911b287b3b67547c82ae864936edaad009bb652609dd4",
+  "files": {
+    "index.html": "a875a71ffd398ed242ab04195f3a515871cd3955ab518d9593b6cdf84cd80fb1",
+    "_headers": "e5f4a2d7997a634f10a34ff4d306ffa05eb4f1f965d68c223a71980a9e2b2230",
+    "scene-6f56c930783a4d24-0.bin": "14dc38e30a9d10eb3de3dcd9dcad37b39e43ab8a06ab70bbd01d69902580b446",
+    "scene-6f56c930783a4d24-1.bin": "9a9cc2aa0958a1481a189942681b59cba917fc323356cd731b89ff4c23446aec",
+    "scene-6f56c930783a4d24-2.bin": "3570ee4ec603730a49bb43e77b676f09540deb921ea3bd3ad1f3a4ed1be11ebf",
+    "scene-6f56c930783a4d24-3.bin": "a94817d7915639fa40cf2afb30ac87a773f076ef61dd3e9f45eb6dec6809ec7c",
+    "scene-6f56c930783a4d24-4.bin": "f29d0866a4b494e50cd519933e47074192ca743463cac440fd2e208bfcc1308a",
+    "scene-6f56c930783a4d24-5.bin": "021ea0889131a6e9099d2c351d0d0bc961ba104b2500c42c90ffa417198a7a80",
+    "scene-6f56c930783a4d24-6.bin": "c54c51a499c4e5bc5f304c411230dea2f8fa673db2392c85949c13c7525f7fa9",
+    "arrival.webp": "eb3a0f631f8c3fadcf5286382451ea698e2813cf7f86b53e19b0875cc522fcd5"
+  },
+  "arroyo": {
+    "ref": "50833b27b8d5d6a14bac548033ccf13a0e69553f",
+    "packer": "4d60d7b8319e2a22128d5af124b153b561b8746f93e3afc8034e3a1d23fc2379",
+    "loaderBeforeAdaptation": "080032e31bf71244e47f3841730de8660041cd306220d76865eef8e962586801",
+    "changes": "Residence metadata and status, 30 s per attempt, exposed verified digest, gzip and seven content-addressed parts"
+  },
+  "textures": {
+    "maps/oak.png": {
+      "original": "d906aeea7861a857ace865acdf171da6192c8b8635dc058324748aab48264879",
+      "web": "6cf2c1f122213b7d805e7dc7136249a59a47283151473fa16061077ac04371a3"
+    },
+    "maps/mineral.png": {
+      "original": "ce87b23e6f68d0bc46634d80af8617fd4ef8c2a8e47e92a3ee58b2be8cc73462",
+      "web": "459f1e7ee192395cdd8878e4395a9c4823d3a182bb6444c0afb4c2a4e51348dd"
+    },
+    "maps/woven.png": {
+      "original": "812b07f735587ed6f0a4d2b6d24760c7530a72eb0cd6ae6a95d3a0d9c240c366",
+      "web": "a864c2e2a34cd5bc9a4ebc7e0ebd6bdb3280d4ff7a19c38aecc18e23d4dff64a"
+    },
+    "maps/garden.png": {
+      "original": "a7bf7ab6194fcbb71b1c239892e6fa12a0154c6447de0d34a2305511495cae4b",
+      "web": "ead82319b60fabbcce596ceab96380caee6adc11fe5a8388637a6f15043744b2"
+    },
+    "materials/oak.png": {
+      "original": "322d2fea82fdc77dc33e53ee85f2293899ac1e17046e08fdf1b0b969a32b9b96",
+      "web": "b19b48ba15c37a974626cb817462bb76b3cd272898942aa7f54575acc961df97"
+    },
+    "materials/boucle.png": {
+      "original": "320cd90014a78632d8bfe56e6231543f19d3c83ff485c601ee28256414c4e288",
+      "web": "abe78dad7ed561d03e3056919c48f33e5c387dfed54ae628aded1262466a7af1"
+    }
+  },
+  "mobile": "Balanced ink, 2048 shadow map, 1.35 max pixel ratio and 1.5 MP cap. Desktop uses native ink and 4096 shadows.",
+  "verified": {
+    "launchScriptMatched": true,
+    "assets": {
+      "scene-6f56c930783a4d24-0.bin": "14dc38e30a9d10eb3de3dcd9dcad37b39e43ab8a06ab70bbd01d69902580b446",
+      "scene-6f56c930783a4d24-1.bin": "9a9cc2aa0958a1481a189942681b59cba917fc323356cd731b89ff4c23446aec",
+      "scene-6f56c930783a4d24-2.bin": "3570ee4ec603730a49bb43e77b676f09540deb921ea3bd3ad1f3a4ed1be11ebf",
+      "scene-6f56c930783a4d24-3.bin": "a94817d7915639fa40cf2afb30ac87a773f076ef61dd3e9f45eb6dec6809ec7c",
+      "scene-6f56c930783a4d24-4.bin": "f29d0866a4b494e50cd519933e47074192ca743463cac440fd2e208bfcc1308a",
+      "scene-6f56c930783a4d24-5.bin": "021ea0889131a6e9099d2c351d0d0bc961ba104b2500c42c90ffa417198a7a80",
+      "scene-6f56c930783a4d24-6.bin": "c54c51a499c4e5bc5f304c411230dea2f8fa673db2392c85949c13c7525f7fa9",
+      "arrival.webp": "eb3a0f631f8c3fadcf5286382451ea698e2813cf7f86b53e19b0875cc522fcd5"
+    },
+    "transportBytes": 9225988,
+    "decodedBytes": 16099454,
+    "scene": "11a06629a9410920b8e3fc5a149206723d5dae5b0a80c82477abf50a9eb2c601"
+  },
+  "browsers": {
+    "root": "https://barros-residence-001.netlify.app",
+    "sha": "11a06629a9410920b8e3fc5a149206723d5dae5b0a80c82477abf50a9eb2c601",
+    "runs": [
+      {
+        "name": "webkit",
+        "version": "27.2",
+        "mobile": true,
+        "errors": [],
+        "direct": true,
+        "ms": 3284,
+        "compact": true,
+        "rendered": "2.1.0-rc.5",
+        "arrival": "e5be50b5edc178d8ffe63d83de0913e1379a02e56a0676ef7b2adedfbb04e4b9",
+        "inside": "8cc88533a0a80b94135871cd96e79e3366f2a3f9dfb8da3bd15ff927053bf7e8",
+        "distance": 6.226349999999978,
+        "wall": "a7343ea8b5be161efb881d4505b38e21a3778aeb0a201c964d29e76c390eb1bf",
+        "done": true
+      },
+      {
+        "name": "chromium",
+        "version": "159.0.8154.113",
+        "mobile": false,
+        "errors": [],
+        "direct": true,
+        "ms": 2706,
+        "compact": false,
+        "rendered": "2.1.0-rc.5",
+        "arrival": "a6a3bdc452af8cb99fd55e8f1c68a8f5f4c1a5b191e3be1f3abb793de845af93",
+        "inside": "3ce805ab3ebc6b8dcb7d2aae5ea7ebc47a007845860f473f874167f469336769",
+        "distance": 6.225420000000034,
+        "wall": "18002f69247357be5efe1c476600df996cc10b7afa6c94b84d05315a40a4462c",
+        "done": true
+      }
+    ]
+  },
+  "forcedLocalRetry": true,
+  "throttledChrome": {
+    "url": "https://barros-residence-001.netlify.app/",
+    "profile": {
+      "offline": false,
+      "latency": 130,
+      "downloadThroughput": 700000,
+      "uploadThroughput": 500000
+    },
+    "sha": "11a06629a9410920b8e3fc5a149206723d5dae5b0a80c82477abf50a9eb2c601",
+    "retried": true,
+    "stages": [
+      {
+        "stage": "Loading scene\u2026",
+        "ms": 328
+      },
+      {
+        "stage": "Loading scene \u00b7 14%",
+        "ms": 4558
+      },
+      {
+        "stage": "Loading scene \u00b7 43%",
+        "ms": 8361
+      },
+      {
+        "stage": "Loading scene \u00b7 57%",
+        "ms": 10898
+      },
+      {
+        "stage": "Loading scene \u00b7 71%",
+        "ms": 11743
+      },
+      {
+        "stage": "Preparing materials and lighting\u2026",
+        "ms": 13921
+      },
+      {
+        "stage": "Rendering the first view\u2026",
+        "ms": 15623
+      },
+      {
+        "stage": "1",
+        "ms": 16046
+      }
+    ],
+    "walk": true
+  },
+  "controls": "15 destinations, replay and both light field inputs verified",
+  "limits": [
+    "No physical iPhone trial",
+    "Phone stall cause unconfirmed",
+    "Pre-existing dark angular silhouette above roof in portrait twilight view",
+    "Photographic acceptance outstanding"
+  ]
+}

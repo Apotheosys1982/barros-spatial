@@ -1,5 +1,13 @@
 # Changes
 
+## What’s new in BARROS Spatial v1.0.3 · Residence 001
+
+[Walk through Residence 001](https://barros-residence-001.netlify.app/). The public address opens directly. Progress appears during transfer, and an interrupted part can retry without starting over. Open the controls guide, select Adaptive walk and hold the up arrow to cross the terrace.
+
+The hosted edition now uses the [Arroyo packaging pipeline](https://github.com/Apotheosys1982/solace-arroyo/tree/50833b27b8d5d6a14bac548033ccf13a0e69553f/hosting) with seven compressed parts totaling 9.23 MB. The full offline original remains separate. Touch and narrow screens use balanced texture resolution, a 2048 shadow map and a capped render scale. Both profiles load RenderForge 2.1.0-rc.5 and the same daylight and twilight fields.
+
+[Verification receipt](https://github.com/Apotheosys1982/barros-spatial/blob/vis-001-v1.0.3/VIS-001-MOBILE.json) · Mobile WebKit emulation and desktop Chrome both crossed the terrace. Throttled Chrome recovered from an interrupted transfer. The original phone stall remains unconfirmed on physical hardware. The dark ridge visible at twilight and photographic quality remain open for visual review.
+
 ## What’s new in BARROS Spatial v1.0.2 · Residence 001
 
 [Open the public Residence 001 walkthrough](https://barros-residence-001.netlify.app/). The scene opens directly on desktop and mobile without an invitation or sign-in. For the terrace, open the controls guide, choose Adaptive walk and hold the up arrow.
