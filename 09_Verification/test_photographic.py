@@ -19,11 +19,19 @@ class TestQualification(unittest.TestCase):
         build=self.write()
         record=dict(shared=shared,scene=scene['sha256'],build=build['sha256'],exercised=True,negativeControlRejected=True)
         item=dict(name=name,scene=scene,build=build,runtime=self.write(json.dumps(record).encode()),dimensions={k:self.write() for k in gate.DIMENSIONS},rounds=[])
+        item['roles']={role:dict(decision='reviewed adaptation',reason='synthetic fixture',build=build['sha256'],finding=self.write()) for role in gate.ROLES}
+        before=self.write()
         for n in range(1,4):
             camera=self.write()
             def frame():
                 return dict(self.image(),camera=camera['sha256'],scene=scene['sha256'],build=build['sha256'])
             item['rounds'].append(dict(round=n,critic='fixture',defect='fixture',observation='fixture',correction='fixture',reference=self.image(),camera=camera,change=self.write(),before=frame(),after=frame(),physical=frame()))
+            r=item['rounds'][-1]
+            after=build if n==3 else self.write()
+            r.update(inputArtifact=before,outputArtifact=after)
+            r['before']['build']=before['sha256']
+            r['after']['build']=r['physical']['build']=after['sha256']
+            before=after
         self.doc['projects'].append(item)
     self.packet=self.root/'09_Verification/receipts/VIS-fixture-1.0.0.visual.json'
     self.approval=self.root/'00_MissionControl/Approvals/VIS-fixture-1.0.0.visual.json'
@@ -69,3 +77,18 @@ class TestQualification(unittest.TestCase):
  def test_intake(self):
     self.order['verification_procedures']=[]
     with self.assertRaises(ValueError):gate.validate_order(self.order)
+
+ def test_omitted_role(self):
+    del self.doc['projects'][1]['roles']['rooms/bath']
+    with self.assertRaisesRegex(ValueError,'roles'):self.verify()
+ def test_claim_without_disposition(self):
+    self.doc['projects'][2]['roles']['house/floor']['decision']='group exists'
+    with self.assertRaisesRegex(ValueError,'unreviewed'):self.verify()
+ def test_same_artifact_new_pixels(self):
+    r=self.doc['projects'][1]['rounds'][0]
+    r['inputArtifact']=r['outputArtifact']
+    r['before']['build']=r['after']['build']
+    with self.assertRaisesRegex(ValueError,'refinement'):self.verify()
+ def test_wrong_reference_revision(self):
+    self.doc['projects'][1]['rounds'][1]['physical']['build']='unrelated'
+    with self.assertRaisesRegex(ValueError,'refinement'):self.verify()

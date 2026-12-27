@@ -3,6 +3,7 @@ from pathlib import Path
 from hashlib import sha256
 import json,re
 
+ROLES=set(['garden/path', 'garden/planting', 'garden/terrain', 'house/deck', 'house/fins', 'house/floor', 'house/portal', 'house/roof', 'house/screen', 'house/shell', 'house/windows', 'rooms/bath', 'rooms/bedroom', 'rooms/kitchen', 'rooms/living'])
 DIMENSIONS=set('geometry materials illumination optics vegetation hybrid perception movement progressive interactive'.split())
 def needs_review(order):
     text=' '.join([order['objective'],*order['authorized_scope'],*order['deliverables']])
@@ -53,7 +54,16 @@ def verify(order,lab):
                 observed['exercised'] is True and observed['negativeControlRejected'] is True,'runtime provenance')
         require(set(project['dimensions'])==DIMENSIONS,'incomplete coverage')
         for item in project['dimensions'].values(): evidence(item)
+        # Applicability is reviewed per role. A broad assembly match is not proof.
+        if name!='solace arroyo':
+            roles=project.get('roles',{})
+            require(set(roles)==ROLES,'unresolved production roles')
+            for item in roles.values():
+                require(item.get('decision') in ('inherited','reviewed adaptation','inapplicable') and
+                        item.get('reason','').strip() and item.get('build')==build,'unreviewed production role')
+                evidence(item['finding'])
         previous=None
+        revisions=set()
         require(len(project['rounds'])>=3,'three refinement rounds required')
         seen=set()
         for n,r in enumerate(project['rounds'],1):
@@ -69,7 +79,13 @@ def verify(order,lab):
             require(evidence(r['reference'],True) not in frames,'photograph cannot be a render')
             require(evidence(r['change']) not in seen,'repeated change')
             seen.update((frames[1],r['change']['sha256']))
-            previous=r['after']['build']
+            left=evidence(r['inputArtifact'])
+            right=evidence(r['outputArtifact'])
+            require(left==r['before']['build'] and right==r['after']['build']==r['physical']['build'] and
+                    left!=right and right not in revisions and (previous is None or left==previous),
+                    'repeated, disconnected or stale refinement')
+            revisions.update((left,right))
+            previous=right
         require(previous==build,'final comparison from stale build')
     require({'solace arroyo','residence 001'}<=names and len(names)>=3,'two controls and an unrelated third scene required')
     path=lab.safe_file(lab.ROOT,'00_MissionControl/Approvals/'+stem+'.visual.json')

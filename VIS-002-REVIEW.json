@@ -1,0 +1,394 @@
+{
+  "order": "BRS-VIS-002",
+  "state": "rejected earlier output, successor under review",
+  "approval": false,
+  "promotion": false,
+  "previous": "1bc8911d8c6cbfb2bc5bee536694804d1cfee207",
+  "engine": "b6b6467ad7a2030f663aeef86c3c8f69c96efc03",
+  "kit": "34af7c1a222f293ec1286f49302afdb0c7cf3100",
+  "pins": "67edc62be8fde4a8873ad662abe447044259d9809af4531aa799bbcbd90c3904",
+  "historicalInputReview": {
+    "status": "review",
+    "order": "BRS-VIS-002",
+    "sha256": "80ee9e0c6072ae2e9fd4f9c65ef9df1e58c1a26dc2d9354b33e56a95c3ccda48",
+    "graph": "027e5ad6be99f68dbf718e3585c69e70d72acf941a7920eec32f6c1bc5e3d8b3"
+  },
+  "reviewBuilds": [
+    {
+      "build": "df2565b1bf604515ef1718bbe0fa3eb2ee5327af32c835c1c474049bcfd914d3",
+      "sequence": "07ca9738dc16d29066d51a601b6e58661143da162528a68dae2ce1c9a8efc419",
+      "frames": {
+        "front": "ad484cd1220d32d4c4011071c0e2fdc0a96e8b8dd141d2cbc2d3ec419624ef5b",
+        "arrival": "290a0ed98ac193cc0230810514cd3b102326e4f3d71126fa403e8fd03da1d2b6",
+        "bed": "f77f71405f7ccf29668050075da1b2e51d6cff1d91fad73fff0b34053971f33c",
+        "kitchen": "d13c53980122ab7d4f8b6311627cc43cdcaec0eae1e4935b0000ff1b7946933e",
+        "glass": "814808a57fa5a2479ebd899a1bec30b8872bdbc27859f61bffcb3a095eac0468",
+        "lounge": "60cd3b8f296755393312b014aa9a5d5d2b9ac7c91add3c0198a2e987fa0a0cc1",
+        "garden": "a1fc129993cf72db11417dec750f3d1ae6da4624e51898d0cb88a5cb1c77c66a",
+        "night": "73ba63d7ae618a52a11cd187da8e3de8666ffc46027f2d723912a796217dc2eb",
+        "walk-0": "614f3ce580f6c6217c7c0c2023d9f40340eadf83420bcbd0c865275ec0e775a6",
+        "walk-7": "fc1fae9f5f1279a578103f3f8e3e5615c93cef630603d2729289c56e3e572970",
+        "walk-13": "2a4d4f9458135803ddd2cece94a7c7514c59017b9935df2e188ec36284c963f8",
+        "walk-17": "4957ce8380273205b987ee867bb850b76cbed6a7b259b66d752e93758479df1c",
+        "walk-20": "6aabeb88c88d0969a2a01be132db0a04501a6eeded5bc9401adc5b02f1519f63",
+        "walk-24": "996eab72525c31e6bce2703f7086e31c2037b37a9e9db8fbbfa4ebdae7633fd3"
+      }
+    },
+    {
+      "build": "fcb809d42133fe956596ba0848ad9a50a6a0db7279b238e463aca89a2b70c0b6",
+      "sequence": "0596284673d0ea49657bf9678a064ef903d3b6c161b439c8b6ddfe6726ba436f",
+      "frames": {
+        "front": "6c92f9fd9b0e8a4d142451bc32bdf29160045d9fb42bb2002cf549fae38bb092",
+        "arrival": "1f5b5f4703ff4c14b5502d36ddd940d3e1bfc87c696b9a3a2b07e932132d15b1",
+        "bed": "dc8929a22cf2f5aade664ea4386928dec1ba49b74b6f5822aaced22f44a51cbd",
+        "kitchen": "7bbc25277ae4dcb703dbd60ba6837663c3c3acd356a8babb544b72000a684d63",
+        "glass": "6e8104c91332cdd37239f4ec7d5ba723a8a58f6ecfdd996fa4031cf3aa8e982e",
+        "lounge": "24c84ce0aa3cf91574dd1e28044b1bb34016c50583dfd249467e8582350f147a",
+        "garden": "f4c6067ad5e916ba936ee7fd18862049d2db00ca7488bd72fc740ce93f031528",
+        "night": "01cb8347c5aa0e9b891e285fcddbff45d5c219b2d16cd9c3871af7b6252fd13f",
+        "walk-0": "edbfb0553eebb6e97be16379c369b8203c847581a1a5e4fd5773bf85ae717106",
+        "walk-7": "1e465e88da35ef359544665050f6b05313135a5d944c4d52fb13e1379b9c4bfc",
+        "walk-13": "329b49a696598ea7b1164e596dcd20213a3c31c223d0f6a044b35bf041872641",
+        "walk-17": "79cbe20a9ad709245d86285cf16c6e1096338f666a085c51412d11879b65b08f",
+        "walk-20": "2c12e2e036414a988a0ab0eca0822c93c7ee6d9cb105fa6fdb9fa0df2ac056ae",
+        "walk-24": "023e0950c485497de7b471d86c72e70d7af724caec253e792a57efb73c25729e"
+      }
+    },
+    {
+      "build": "fbe7d1d4b78c2398705dcee128325e05afc3774ec59b5332d603374e15eb757a",
+      "sequence": "14bac39d8d447b26997ed4324e57d17e72f3a4338b81b58a4812ed4ced237538",
+      "frames": {
+        "front": "e988db697ca1b31ec27811e8b60d8a54b9761edc01450f9453b1e205fc40b4ba",
+        "arrival": "f00b3105066e80454acf5eb709e3651daebd21dfb19554475e05742016800ac0",
+        "bed": "8ff97e36d1b9a742a1617634dcc22b4fba011e9bbac4463aa0929557193ec56f",
+        "kitchen": "b2fc463af6b718dcd47d7885c413fa45e95dc7c214c8619251f05c075a8fe85b",
+        "glass": "954fc17fed1b5a63467fe2935b2ab66751158a2d960e436d943e5868e9d33d12",
+        "lounge": "616d54815194ce76a41c24bdf48decb25b351cb89d3244f318ef47a05bb4437e",
+        "garden": "478514161ca5cfcf782a9c49b58159341edc49279d5e0248aab571acd150b877",
+        "night": "80c448db637931ae918d01ac764e11e2560471c16b8ff2a387c1e4e635a1d7e0",
+        "walk-0": "073d12141ee049a4ce5fd02e5aa5770d13baef107fab95c3f7063682a9e172bc",
+        "walk-7": "7dab0d84b2898585f9f4277be91e29649152af78091492a3f8302a487b6528e5",
+        "walk-13": "baf12a0365a423decfd2bca64bbdf62ba1b5900c4d32f740c286c2ece7d88247",
+        "walk-17": "d05c40e36387315c3cac219816b295a4075f2b4bf4d9447e7768974cdce0a9bb",
+        "walk-20": "e46ccbf7f2e537ae13679c09c8193956558cc5367e3711d7b4ed353230a09c97",
+        "walk-24": "19c380875f9aad80b908a2c963d343cfe7a719c26154e3aacef9a2500efe27dd"
+      }
+    },
+    {
+      "build": "0fed6acaad025ebc1610d7f599065fceb15bbd8cf9493585ead495510038d33a",
+      "sequence": "a1d2670c00dfc187cfaef55ab04554d1125b69aa9be54800c72f50c91c612655",
+      "frames": {
+        "front": "ddca7f2ef846cf6ca3cb5aa6834fef985f38de259aaa7cf78006692614dd1a48",
+        "arrival": "5633a050ccaa3cefa8b26ab10e2a260468ec326f169806855edb59505a07a334",
+        "bed": "5e6e29f8a0e0bc08bbf0108f7ba2e54f2dc8980444029433c58394f65833a04c",
+        "kitchen": "0dd8765a9459b605fb41a8971f800edc827de94ad2145c6a3ebad98907fd1cd2",
+        "glass": "6ba80d30cbc49dd4f6cf8767410496fbbdaa25f19eb5dcf5e138fcd17f4a667a",
+        "lounge": "1d7852c903d51daf0aedc6cf89452269d43eecb973bd858a7f24314154667be7",
+        "garden": "ba1d5de85f0557b670bd56386e4e03d6f415cfc2ff32cf02a4b27fb8bf25a753",
+        "night": "bd8f16ec18960ce5f9e362680bf01a2e02efead206185c9584feb99f8654cebd",
+        "walk-0": "61a2bdca92afda3faeaa4d0bebd18136143fe17c6ac0e1277a9b743705c883fb",
+        "walk-7": "58f256a7e88c8b1244f9486ae8b7f760d8019b1b18215fa174f3d13fa0efad20",
+        "walk-13": "c36c1491372314d9513245458ce8780941b0a9ccc0e6855bc5db2bc7cb5bf554",
+        "walk-17": "ba0f0b6a8fe1946f72d138c442cfa90d7f4ae9620dae2d86f5a28bbfee90a278",
+        "walk-20": "e3960761b2cbcdf0a216398730d78057ffb32576d452dd29ef44c6b51d29ae4a",
+        "walk-24": "4883b782e47067a3361b7c1fa2be0e93e5c1b4338080dc8459b05ff8a0c388b4"
+      }
+    }
+  ],
+  "checks": {
+    "historic3/evidence/desktop": {
+      "url": "offline",
+      "browser": "159.0.8154.113",
+      "mobile": false,
+      "metrics": {
+        "loads": [
+          "house",
+          "rooms",
+          "garden"
+        ],
+        "resources": 74,
+        "geometry": 171
+      },
+      "from": [
+        0,
+        1.16,
+        10
+      ],
+      "to": [
+        0,
+        1.16,
+        8.913441999999996
+      ],
+      "errors": []
+    },
+    "third/evidence/desktop": {
+      "url": "offline",
+      "browser": "159.0.8154.113",
+      "mobile": false,
+      "metrics": {
+        "loads": [
+          "house",
+          "rooms",
+          "garden"
+        ],
+        "resources": 135,
+        "geometry": 273
+      },
+      "from": [
+        5,
+        1.56,
+        12.3
+      ],
+      "to": [
+        4.771520225699323,
+        1.56,
+        11.237569049501776
+      ],
+      "errors": []
+    },
+    "third/evidence/mobile": {
+      "url": "loader",
+      "browser": "159.0.8154.113",
+      "mobile": true,
+      "metrics": {
+        "loads": [
+          "house",
+          "rooms",
+          "garden"
+        ],
+        "resources": 160,
+        "geometry": 273
+      },
+      "from": [
+        5,
+        1.56,
+        12.3
+      ],
+      "to": [
+        4.760142501825328,
+        1.56,
+        11.18466263348773
+      ],
+      "errors": []
+    }
+  },
+  "roles": {
+    "rooms/kitchen": {
+      "destination": "interior",
+      "scope": "direct fitted assembly",
+      "meshes": 16,
+      "instances": 16,
+      "missing": [],
+      "visualAcceptance": false
+    },
+    "rooms/living": {
+      "destination": "interior",
+      "scope": "containing group only",
+      "meshes": 146,
+      "instances": 146,
+      "missing": [],
+      "visualAcceptance": false
+    },
+    "rooms/bedroom": {
+      "destination": "interior",
+      "scope": "containing group only",
+      "meshes": 146,
+      "instances": 146,
+      "missing": [],
+      "visualAcceptance": false
+    },
+    "rooms/bath": {
+      "destination": "interior",
+      "scope": "containing group only",
+      "meshes": 146,
+      "instances": 146,
+      "missing": [
+        "Vanity mirror",
+        "glass"
+      ],
+      "visualAcceptance": false
+    },
+    "house/shell": {
+      "destination": "home",
+      "scope": "containing group only",
+      "meshes": 23,
+      "instances": 23,
+      "missing": [
+        "cedar"
+      ],
+      "visualAcceptance": false
+    },
+    "house/floor": {
+      "destination": "floor",
+      "scope": "containing group only",
+      "meshes": 4,
+      "instances": 4,
+      "missing": [
+        "walnut"
+      ],
+      "visualAcceptance": false
+    },
+    "house/windows": {
+      "destination": "northPane",
+      "scope": "containing group only",
+      "meshes": 1,
+      "instances": 1,
+      "missing": [
+        "EPDM",
+        "bronze",
+        "iron",
+        "linen",
+        "travertine"
+      ],
+      "visualAcceptance": false
+    },
+    "house/fins": {
+      "destination": "home",
+      "scope": "containing group only",
+      "meshes": 23,
+      "instances": 23,
+      "missing": [
+        "cedar"
+      ],
+      "visualAcceptance": false
+    },
+    "house/screen": {
+      "destination": "home",
+      "scope": "containing group only",
+      "meshes": 23,
+      "instances": 23,
+      "missing": [],
+      "visualAcceptance": false
+    },
+    "house/portal": {
+      "destination": "home",
+      "scope": "containing group only",
+      "meshes": 23,
+      "instances": 23,
+      "missing": [],
+      "visualAcceptance": false
+    },
+    "house/roof": {
+      "destination": "roof",
+      "scope": "containing group only",
+      "meshes": 5,
+      "instances": 5,
+      "missing": [
+        "bronze",
+        "cedar",
+        "walnut"
+      ],
+      "visualAcceptance": false
+    },
+    "house/deck": {
+      "destination": "home",
+      "scope": "containing group only",
+      "meshes": 23,
+      "instances": 23,
+      "missing": [
+        "cedar",
+        "clay"
+      ],
+      "visualAcceptance": false
+    },
+    "garden/terrain": {
+      "destination": "ground",
+      "scope": "containing group only",
+      "meshes": 15,
+      "instances": 15,
+      "missing": [
+        "Backlot foliage",
+        "Granite grains",
+        "bronze",
+        "cedar",
+        "iron",
+        "walnut"
+      ],
+      "visualAcceptance": false
+    },
+    "garden/path": {
+      "destination": "site",
+      "scope": "containing group only",
+      "meshes": 16,
+      "instances": 16,
+      "missing": [],
+      "visualAcceptance": false
+    },
+    "garden/planting": {
+      "destination": "grove",
+      "scope": "containing group only",
+      "meshes": 40,
+      "instances": 7497,
+      "missing": [],
+      "visualAcceptance": false
+    }
+  },
+  "flaggedForMaterialComparison": [
+    "rooms/bath",
+    "house/shell",
+    "house/floor",
+    "house/windows",
+    "house/fins",
+    "house/roof",
+    "house/deck",
+    "garden/terrain"
+  ],
+  "fields": {
+    "Day": {
+      "field": "ed17f42de90653233ee6904a253481e3315f1f2a9175c4502e62714baeb7edd7",
+      "geometry": "d9bcf62d141a90f82eb5f5b9e11c0a3dd41c38db47ce4a6c41969502f8b4662e",
+      "bounces": 4,
+      "spp": 128
+    },
+    "Twilight": {
+      "field": "9fe0bc7296a54c134f7b24108c62c76525d07e121f4d219b3a204d71ef4a4bea",
+      "geometry": "d8746ab5970955b916ccdd82393eb7d143ea44fb9a2e67793c30ca3a4f40e8fa",
+      "bounces": 4,
+      "spp": 128
+    }
+  },
+  "physicalDiagnostics": {
+    "kitchen": {
+      "artifact": "0fed6acaad025ebc1610d7f599065fceb15bbd8cf9493585ead495510038d33a",
+      "phase": "Day",
+      "seconds": 31.141508583998075,
+      "peakBytes": 208945152,
+      "spp": 64,
+      "triangles": 1744519,
+      "engine": "3.9.1",
+      "mesh": "158608fc756b0ecba9c4c101d3de4217e2f45a8d10aafbd146ad7b27c22f3d9d",
+      "image": "2ea1e49b05b010d02814600e7f72d1dd8f6de867a4205b899f4c1db3b7256bad"
+    },
+    "walk-17": {
+      "artifact": "0fed6acaad025ebc1610d7f599065fceb15bbd8cf9493585ead495510038d33a",
+      "phase": "Day",
+      "seconds": 7.993246209007339,
+      "peakBytes": 206389248,
+      "spp": 24,
+      "triangles": 1744519,
+      "engine": "3.9.1",
+      "mesh": "158608fc756b0ecba9c4c101d3de4217e2f45a8d10aafbd146ad7b27c22f3d9d",
+      "image": "eb44f5d9fac63bbdbce838ca81bf2bd09bc56fe4ca2f2c2092210392222019e5"
+    },
+    "walk-24": {
+      "artifact": "0fed6acaad025ebc1610d7f599065fceb15bbd8cf9493585ead495510038d33a",
+      "phase": "Day",
+      "seconds": 11.5471286670072,
+      "peakBytes": 245727232,
+      "spp": 24,
+      "triangles": 1744519,
+      "engine": "3.9.1",
+      "mesh": "158608fc756b0ecba9c4c101d3de4217e2f45a8d10aafbd146ad7b27c22f3d9d",
+      "image": "09dd90f913ec7f70934c025b3a3059bd86445580940996487a3bd82db56b2a20"
+    }
+  },
+  "loader": "2bc71b74b681407f7b23d2c1a7510579cbfb83a635f28f59b24eb43fb761a4d5",
+  "limits": [
+    "14 views, eight static and six route samples. Neither matched cameras nor group inventories certify visual quality.",
+    "Only the fitted assembly has direct whole group reuse in the new inventory. Other bindings can share groups. Vegetation also uses individual stock instances.",
+    "Different material names require investigation. Missing names can reflect valid design choices. No equivalence claim.",
+    "Mitsuba scalar diagnostic uses simplified shading, no animated canopy, averaged diffuse reflectance and a constant sky. LLVM initialization warning observed. Noise persists.",
+    "Local Chrome and emulated touch only. Lighting includes day and twilight static fields. Night reuses twilight. Direct accent controls differ from the bake.",
+    "Unrelated third property, complete cumulative inheritance, historical feature parity, continuous performance, independent criticism and operator acceptance outstanding."
+  ]
+}
