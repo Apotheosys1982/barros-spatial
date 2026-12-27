@@ -108,6 +108,8 @@ def check_orders(root):
         (root / subject).mkdir(parents=True)
     shutil.copytree(ROOT / "01_Protocols/schemas", root / "01_Protocols/schemas", dirs_exist_ok=True)
     shutil.copyfile(ROOT / "03_Registries/engines.json", root / "03_Registries/engines.json")
+    shutil.copyfile(ROOT / "inheritance.py", root / "inheritance.py")
+    shutil.copyfile(ROOT / "03_Registries/spatial-components.json", root / "03_Registries/spatial-components.json")
     order_ref = "00_MissionControl/WorkOrders/TS-AF-001.json"
     approval_ref = "00_MissionControl/Approvals/fixture.json"
     receipt_ref = "09_Verification/receipts/fixture.json"
@@ -138,6 +140,9 @@ def check_orders(root):
     move("released",approval_ref,error="Approval does not match")
     release_ref = "00_MissionControl/Approvals/release.json"
     write(root / release_ref,dict(approval,kind="release",scope=["Fixture distribution"]))
+    move("released",release_ref,error="missing file")
+    from inheritance_fixture import fixture
+    fixture(root,order)
     require(move("released",release_ref)["release_authorization"] == release_ref,"Release approval lost")
     CHECKS.append("Work-order state machine accepts scoped approval and matching receipts, rejects skipped gates and wrong approvals")
     journal=root / "12_BlackBox/events.jsonl"

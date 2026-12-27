@@ -1,0 +1,480 @@
+{
+  "order": "BRS-ARCH-001",
+  "scope": "Bounded component releases. Portfolio portability remains partial.",
+  "componentRegistry": "8738b89d953bce492b35d7d185a290101226748b5c9796ebef1d378bc4b21078",
+  "legacy": {
+    "receipt": [
+      "8 JSON Schemas conform to Draft 2020-12",
+      "Checkpoint, work orders, referenced digests, receipts and BlackBox journal validate",
+      "SpatialICS YAML, declared image, digests, component ID and synthetic approval verified",
+      "SpatialICS rejects a corrupted file, invalid image, duplicate YAML key, mismatched revision and nonlocal path",
+      "Work-order state machine accepts scoped approval and matching receipts, rejects skipped gates and wrong approvals",
+      "BlackBox accepts a validated record, rejects out-of-order timestamp and preserves journal bytes",
+      "Analytic 1\u00d72\u00d73 cuboid measures 6 m\u00b3, missing face has three boundary edges, invalid OBJ index is rejected",
+      "ZIP manifest verifies controlled bytes and rejects a tampered entry",
+      "All engine, capability and experiment identities reconcile with the directive and evidence references",
+      "Hardware WebGL1/WebGL2 receipts and both passing clean-session skill invocations verified"
+    ],
+    "initialFailures": [
+      "Source only lacked three archive files",
+      "47 owner reverse links missing"
+    ],
+    "additionalFiles": [
+      "09_Verification/art-gate-tests.log",
+      "04_Engines/RenderForge/Zenith/evidence/scope-tests.log",
+      "10_Releases/FG-RES-003/before.html"
+    ],
+    "reconciled": [
+      [
+        "verification.scope",
+        "VerificationForge"
+      ],
+      [
+        "render.semantic-assembly",
+        "RenderForge"
+      ],
+      [
+        "render.probe-volume",
+        "RenderForge"
+      ],
+      [
+        "verification.matched-transport",
+        "RenderForge"
+      ],
+      [
+        "renderforge.spatial-ir",
+        "RenderForge"
+      ],
+      [
+        "renderforge.incremental",
+        "RenderForge"
+      ],
+      [
+        "renderforge.assembly-kit",
+        "RenderForge"
+      ],
+      [
+        "renderforge.correspondence",
+        "RenderForge"
+      ],
+      [
+        "renderforge.look-development",
+        "RenderForge"
+      ],
+      [
+        "renderforge.irradiance-pair",
+        "RenderForge"
+      ],
+      [
+        "renderforge.planar-vanity",
+        "RenderForge"
+      ],
+      [
+        "renderforge.progressive-reference",
+        "RenderForge"
+      ],
+      [
+        "renderforge.solstice.mesh2",
+        "RenderForge"
+      ],
+      [
+        "renderforge.solstice.resident-canopy",
+        "RenderForge"
+      ],
+      [
+        "renderforge.solstice.packed-orchard",
+        "RenderForge"
+      ],
+      [
+        "renderforge.solstice.wet-room",
+        "RenderForge"
+      ],
+      [
+        "renderforge.solstice.surface-textile",
+        "RenderForge"
+      ],
+      [
+        "renderforge.solstice.boundary-probes",
+        "RenderForge"
+      ],
+      [
+        "renderforge.solstice.streamed-zone",
+        "RenderForge"
+      ],
+      [
+        "renderforge.solstice.detail-reference",
+        "RenderForge"
+      ],
+      [
+        "renderforge.whiteout.interactive",
+        "RenderForge"
+      ],
+      [
+        "renderforge.whiteout.kinetic.touch",
+        "RenderForge"
+      ],
+      [
+        "renderforge.whiteout.kinetic.foreground",
+        "RenderForge"
+      ],
+      [
+        "renderforge.whiteout.kinetic.cues",
+        "RenderForge"
+      ],
+      [
+        "renderforge.whiteout.kinetic.damage",
+        "RenderForge"
+      ],
+      [
+        "renderforge.whiteout.kinetic.wrecks",
+        "RenderForge"
+      ],
+      [
+        "renderforge.whiteout.kinetic.director",
+        "RenderForge"
+      ],
+      [
+        "renderforge.whiteout.kinetic.effects",
+        "RenderForge"
+      ],
+      [
+        "meshforge.tripo.components",
+        "MeshForge"
+      ],
+      [
+        "blenderforge.athlete.assembly",
+        "BlenderForge"
+      ],
+      [
+        "capabilityforge.athlete.comparison",
+        "CapabilityForge"
+      ],
+      [
+        "motionforge.two-bone",
+        "MotionForge"
+      ],
+      [
+        "replayforge.commands",
+        "ReplayForge"
+      ],
+      [
+        "motionforge.attachment",
+        "MotionForge"
+      ],
+      [
+        "motionforge.poseatlas",
+        "MotionForge"
+      ],
+      [
+        "motionforge.character-identity-lock",
+        "MotionForge"
+      ],
+      [
+        "renderforge.alpine-intro",
+        "RenderForge"
+      ],
+      [
+        "replayforge.alpine-capture",
+        "ReplayForge"
+      ],
+      [
+        "tripo.preset-discovery",
+        "MeshForge"
+      ],
+      [
+        "blenderforge.rigify-fixture",
+        "BlenderForge"
+      ],
+      [
+        "blenderforge.native-animation-probes",
+        "BlenderForge"
+      ],
+      [
+        "motionforge.rokoko-walk",
+        "MotionForge"
+      ],
+      [
+        "motionforge.dual-athlete",
+        "MotionForge"
+      ],
+      [
+        "motionforge.combined-flips",
+        "MotionForge"
+      ],
+      [
+        "replayforge.versus",
+        "ReplayForge"
+      ],
+      [
+        "renderforge.board-trace",
+        "RenderForge"
+      ],
+      [
+        "motion.finish-forge",
+        "MotionForge"
+      ]
+    ]
+  },
+  "gate": {
+    "realConsumers": [
+      "Arroyo compact",
+      "Residence 001 local recovery"
+    ],
+    "rejectedControls": [
+      "package",
+      "build",
+      "capture",
+      "profile",
+      "revision",
+      "consumer",
+      "execution",
+      "source map"
+    ]
+  },
+  "limitations": [
+    "Field parity uses the original exported geometry. It does not prove procedural regeneration of every scene.",
+    "Residence glazing uses reflection probes. A facade or mirror pass needs separate coplanar assemblies.",
+    "No equivalence claim for different scenes, texture sets, hardware, thermal limits or human approval.",
+    "Replay and World examples are synthetic. Light shafts compiled in WebGL2. Salt Hall was not migrated."
+  ],
+  "packages": {
+    "LightForge": {
+      "commit": "6a7011dd2610405965b3994370379de9a7eb025c",
+      "sha256": "5a8721ca4630159ad14e1dc2a1dd9f290b9b770232d5335726015f325dbfaecc",
+      "recovered": true
+    },
+    "RenderForge": {
+      "commit": "7728aa887be9359184da2af4f52a21352a0c035f",
+      "sha256": "5071cb6a2fb33eb33ac2f814ec5aade4e1f96ad35ba779a891ed925a8d4460d9",
+      "recovered": true
+    },
+    "ReplayForge": {
+      "commit": "f9bb159c2b8348057b80c046b3a44d9d4efdcb58",
+      "sha256": "03af036108220cb90ea388d4e51b91e4c3c1d28316b54ad91c45f550b90a1bc3",
+      "recovered": true
+    },
+    "WorldForge": {
+      "commit": "42fb5c71754ba64b5e64593abad42750cc959932",
+      "sha256": "6f8230eedbdd399e0bb2679b0e4aea81ec467740085233fd82bbb5a228ff220a",
+      "recovered": true
+    }
+  },
+  "matchedArroyo": {
+    "full": {
+      "control": "54756b9e689b28a7fdfc2f622cc29db99bd9bdbd3f9f33f2120799b62654d8b8",
+      "consumer": "ea187101082f24eb6f730e0f59e60d8dcaceadd5fc3dd9a83f07afb076596be2",
+      "zeroError": 7
+    },
+    "-compact": {
+      "control": "4bf40cf79ce623fcff5b538f28a06626c9d601795fd01b37ffd07b2537fece42",
+      "consumer": "c6b580842966a42420d488bb000ede714ebfd2f34b8cbe743fa731f073cf2ab8",
+      "zeroError": 7
+    }
+  },
+  "benchmark": {
+    "scope": "Compact edition. Chrome, 1280 x 720. Two alternating-order runs per build, five poses each, five warm draws per pose and blocking pixel readback. No inference to other devices.",
+    "browser": "159.0.8154.113",
+    "results": {
+      "control": {
+        "startupMs": [
+          2022.3068750000002,
+          2030.0582920000006
+        ],
+        "medianReadbackDrawMs": [
+          18.400000005960464,
+          16.700000002980232
+        ]
+      },
+      "consumer": {
+        "startupMs": [
+          2093.2377909999996,
+          2061.757875000001
+        ],
+        "medianReadbackDrawMs": [
+          17.899999991059303,
+          16.700000002980232
+        ]
+      }
+    }
+  },
+  "native": {
+    "closed": {
+      "xyz": [
+        36,
+        10,
+        22
+      ],
+      "spp": 128,
+      "bounces": 4,
+      "threads": 3,
+      "flags": [
+        "-std=c++17",
+        "-O3",
+        "-ffp-contract=off",
+        "-DRF_X=36",
+        "-DRF_Y=10",
+        "-DRF_Z=22"
+      ],
+      "geometry": "c7a04087512e9e9f90402f3a0a1f1790d4f02f4418ca2fcf47d984fe48ca7791",
+      "solver": "76ac3bcfc8598b2ad0ed9945afcd1191f6cdf01f5db30877955cfc8de3da3c16",
+      "source": "ba8668714623d1c68d28d6685ccfed734413b70e3fba057d59e07c82c5b38036",
+      "field": "69d5de380d3c1f54f712dcc982145d4f64d9d3f53c79b8f9f01d003b87d1f3cc",
+      "ms": 252202,
+      "target": "69d5de380d3c1f54f712dcc982145d4f64d9d3f53c79b8f9f01d003b87d1f3cc"
+    },
+    "open": {
+      "xyz": [
+        36,
+        10,
+        22
+      ],
+      "spp": 48,
+      "bounces": 4,
+      "threads": 3,
+      "flags": [
+        "-std=c++17",
+        "-O3",
+        "-ffp-contract=off",
+        "-DRF_X=36",
+        "-DRF_Y=10",
+        "-DRF_Z=22"
+      ],
+      "geometry": "07810ad8e7338f449cdc3de584530f62e874f3c8c034b7cefb163458b9eb2aed",
+      "solver": "76ac3bcfc8598b2ad0ed9945afcd1191f6cdf01f5db30877955cfc8de3da3c16",
+      "source": "ba8668714623d1c68d28d6685ccfed734413b70e3fba057d59e07c82c5b38036",
+      "field": "2fa6c8add35b493a5381b7ef81f5b63d9b0569a264595592d8da299c8937c447",
+      "ms": 91301,
+      "target": "2fa6c8add35b493a5381b7ef81f5b63d9b0569a264595592d8da299c8937c447"
+    },
+    "residence": {
+      "xyz": [
+        48,
+        10,
+        38
+      ],
+      "spp": 128,
+      "bounces": 4,
+      "threads": 3,
+      "flags": [
+        "-std=c++17",
+        "-O3",
+        "-ffp-contract=off",
+        "-DRF_X=48",
+        "-DRF_Y=10",
+        "-DRF_Z=38"
+      ],
+      "geometry": "f9dd677ea78f358891a2139d39a5501bca371e322be01b8e87047dd6ddec62a4",
+      "solver": "91e6fdb22271efb6f765a1c14fc268e3c86bf484748794c55399c9771d1d5dfb",
+      "source": "ba8668714623d1c68d28d6685ccfed734413b70e3fba057d59e07c82c5b38036",
+      "field": "0de3b70df09b4b152e3633526ab97c9455b03593539ca7bab280bb2cceef6d7a",
+      "ms": 214430
+    }
+  },
+  "runtime": {
+    "browser": "159.0.8154.113",
+    "scenes": [
+      {
+        "source": "e1fc3eb7905bc0458b50db742b343e86decd191d59ae42f0ff395abab76c8512",
+        "release": {
+          "geometries": 3,
+          "materials": 3,
+          "textures": 0
+        },
+        "replay": 20,
+        "shader": true,
+        "seed": 5,
+        "program": "657465d53a6a455ef19a10b3ed03395c4df870fa1277a32105afe5c07d53b293"
+      },
+      {
+        "source": "9f68ed7633ceeb566bee76dadd95969cab037700d4a09229bfa17b363115db6f",
+        "release": {
+          "geometries": 3,
+          "materials": 3,
+          "textures": 0
+        },
+        "replay": 364,
+        "shader": true,
+        "seed": 91,
+        "program": "ce0312600d9cfbe2a594f5b02b4b9be9d300136639a49a67776236f040923a66"
+      }
+    ],
+    "runtime": {
+      "version": "2.0.0-rc.2",
+      "stats": [
+        {
+          "invalid": 8,
+          "blocked": 17372,
+          "filtered": 86653,
+          "nonfinite": 0,
+          "edges": 8031,
+          "repaired": 3,
+          "unresolved": 5
+        },
+        {
+          "invalid": 8,
+          "blocked": 17372,
+          "filtered": 86653,
+          "nonfinite": 0,
+          "edges": 8031,
+          "repaired": 3,
+          "unresolved": 5
+        }
+      ],
+      "counts": [
+        48,
+        10,
+        38
+      ],
+      "assemblies": [
+        "interior",
+        "home",
+        "header",
+        "floor",
+        "roof",
+        "ground",
+        "site",
+        "grove"
+      ]
+    },
+    "consumer": "b5a8d1e7c3ea7defe74ba7f349bcf1909101f500aa2197042669a1e5f3d351e1"
+  },
+  "live": [
+    {
+      "url": "https://barros-intervention-ledger.netlify.app/",
+      "entry": "17390e632c7f95579f3c5717f116e88c9bceb010caa4932bd2222b6d7ccf1bd3",
+      "errors": [],
+      "hostCommentSHA": "0f41bdbb740efb03c93df0c79ca87319c75587c3f4e8e54444e18bae4fb81982",
+      "files": 28
+    },
+    {
+      "url": "https://barros-arroyo.netlify.app/",
+      "entry": "560fccb978774c5827316112eccb32ae3d0e4b913a958fc1a9be3cf1df8b7c02",
+      "errors": [],
+      "runtime": {
+        "engine": "2.0.0-rc.2",
+        "error": 0,
+        "probes": [
+          {
+            "invalid": 15,
+            "blocked": 4388,
+            "filtered": 40312,
+            "nonfinite": 0,
+            "edges": 4197,
+            "repaired": 12,
+            "unresolved": 3
+          },
+          {
+            "invalid": 15,
+            "blocked": 4570,
+            "filtered": 40130,
+            "nonfinite": 0,
+            "edges": 4261,
+            "repaired": 12,
+            "unresolved": 3
+          }
+        ],
+        "assemblies": 15
+      }
+    }
+  ]
+}

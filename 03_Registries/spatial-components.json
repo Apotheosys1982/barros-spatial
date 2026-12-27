@@ -1,0 +1,1050 @@
+{
+  "schema": 1,
+  "order": "BRS-ARCH-001",
+  "policy": [
+    "Recover",
+    "Resolve",
+    "Consume",
+    "Extend",
+    "Verify",
+    "Propagate"
+  ],
+  "inventoryBoundary": "Candidate files after excluding bundled runtime and reference folders. Full byte hashes. Review signals scan first 2 MiB per file. Matching bytes include legitimate archives. These are leads, not a count of defects or qualified capabilities.",
+  "engines": {
+    "AssetForge": {
+      "status": "no-executable-established",
+      "repository": "https://github.com/Apotheosys1982/barros-spatial",
+      "audit": {
+        "sourceCandidates": 0,
+        "records": 0,
+        "sameBytesElsewhere": 0,
+        "sourceDigest": null,
+        "signals": {}
+      },
+      "consumers": [],
+      "dependencies": [],
+      "qualifiedVersion": null
+    },
+    "BlackBox": {
+      "status": "no-executable-established",
+      "repository": "https://github.com/Apotheosys1982/barros-spatial",
+      "audit": {
+        "sourceCandidates": 0,
+        "records": 0,
+        "sameBytesElsewhere": 0,
+        "sourceDigest": null,
+        "signals": {}
+      },
+      "consumers": [],
+      "dependencies": [],
+      "qualifiedVersion": null
+    },
+    "BrowserForge": {
+      "status": "no-executable-established",
+      "repository": "https://github.com/Apotheosys1982/barros-spatial",
+      "audit": {
+        "sourceCandidates": 0,
+        "records": 0,
+        "sameBytesElsewhere": 0,
+        "sourceDigest": null,
+        "signals": {}
+      },
+      "consumers": [],
+      "dependencies": [],
+      "qualifiedVersion": null
+    },
+    "CapabilityForge": {
+      "status": "historical-review",
+      "repository": "https://github.com/Apotheosys1982/barros-spatial",
+      "audit": {
+        "sourceCandidates": 1893,
+        "records": 687,
+        "sameBytesElsewhere": 1397,
+        "sourceDigest": "39e4a8644acc7b3d92e67ec1475e247c53e159682509caaf64c7a12bd75f6081",
+        "signals": {
+          "dom": 453,
+          "inline-shader": 164,
+          "dimension-review": 166,
+          "external-url": 109,
+          "relative-engine": 189,
+          "render-owner": 68,
+          "fixed-budget": 64,
+          "scene-name": 1
+        }
+      },
+      "consumers": [],
+      "dependencies": [],
+      "qualifiedVersion": null,
+      "scope": "Qualification campaigns include local working copies, production assets and vendor tools. Not a single redistributable package."
+    },
+    "CharacterForge": {
+      "status": "historical-review",
+      "repository": "https://github.com/Apotheosys1982/barros-spatial",
+      "audit": {
+        "sourceCandidates": 15,
+        "records": 0,
+        "sameBytesElsewhere": 1,
+        "sourceDigest": "2e807484b78c7c02bebf5b9822054557d42b4ef23d5b723dedf9cd7312faaa55",
+        "signals": {
+          "dom": 8,
+          "external-url": 1,
+          "relative-engine": 3,
+          "scene-name": 3,
+          "render-owner": 3,
+          "fixed-budget": 1,
+          "dimension-review": 2
+        }
+      },
+      "consumers": [],
+      "dependencies": [],
+      "qualifiedVersion": null
+    },
+    "Frontier-Party": {
+      "status": "historical-review",
+      "repository": "https://github.com/Apotheosys1982/barros-spatial",
+      "audit": {
+        "sourceCandidates": 176,
+        "records": 1,
+        "sameBytesElsewhere": 166,
+        "sourceDigest": "1251fa3bdf01e224d0fba407e3a00859d7c7a76695673843bb95ca45b252d541",
+        "signals": {
+          "scene-name": 17,
+          "relative-engine": 24,
+          "dimension-review": 19,
+          "dom": 75,
+          "render-owner": 12,
+          "external-url": 2,
+          "fixed-budget": 4,
+          "inline-shader": 2
+        }
+      },
+      "consumers": [],
+      "dependencies": [],
+      "qualifiedVersion": null
+    },
+    "Frontier-Performance": {
+      "status": "historical-review",
+      "repository": "https://github.com/Apotheosys1982/barros-spatial",
+      "audit": {
+        "sourceCandidates": 170,
+        "records": 2,
+        "sameBytesElsewhere": 167,
+        "sourceDigest": "53bde29461d9da1787f58aea39ad4e45cc7647a87c1bd5a377afd531be48bee5",
+        "signals": {
+          "scene-name": 17,
+          "relative-engine": 23,
+          "dimension-review": 19,
+          "dom": 74,
+          "render-owner": 12,
+          "external-url": 2,
+          "fixed-budget": 4,
+          "inline-shader": 2
+        }
+      },
+      "consumers": [],
+      "dependencies": [],
+      "qualifiedVersion": null
+    },
+    "Frontier-Recreation": {
+      "status": "historical-review",
+      "repository": "https://github.com/Apotheosys1982/barros-spatial",
+      "audit": {
+        "sourceCandidates": 154,
+        "records": 5,
+        "sameBytesElsewhere": 137,
+        "sourceDigest": "fbacd31273eecde92d3e035d3f45258a2bae430dc29f5e2f3fadc719266f2b37",
+        "signals": {
+          "scene-name": 17,
+          "relative-engine": 24,
+          "dimension-review": 19,
+          "dom": 66,
+          "external-url": 2,
+          "render-owner": 7,
+          "fixed-budget": 4,
+          "inline-shader": 2
+        }
+      },
+      "consumers": [],
+      "dependencies": [],
+      "qualifiedVersion": null
+    },
+    "GameAudioForge": {
+      "status": "historical-review",
+      "repository": "https://github.com/Apotheosys1982/barros-spatial",
+      "audit": {
+        "sourceCandidates": 4,
+        "records": 0,
+        "sameBytesElsewhere": 0,
+        "sourceDigest": "f8f4b9f98be5b431e909e6128a1a3440d996a9ded9b0904f5f152875c89647c7",
+        "signals": {
+          "external-url": 1,
+          "relative-engine": 2,
+          "dom": 1
+        }
+      },
+      "consumers": [],
+      "dependencies": [],
+      "qualifiedVersion": null
+    },
+    "GeometryForge": {
+      "status": "historical-review",
+      "repository": "https://github.com/Apotheosys1982/barros-spatial",
+      "audit": {
+        "sourceCandidates": 1,
+        "records": 0,
+        "sameBytesElsewhere": 0,
+        "sourceDigest": "3e5303856e3175885163125d4579b69ec4330ab254727cb7d470b12d9adb72d3",
+        "signals": {}
+      },
+      "consumers": [],
+      "dependencies": [],
+      "qualifiedVersion": null
+    },
+    "ImageForge": {
+      "status": "no-executable-established",
+      "repository": "https://github.com/Apotheosys1982/barros-spatial",
+      "audit": {
+        "sourceCandidates": 0,
+        "records": 0,
+        "sameBytesElsewhere": 0,
+        "sourceDigest": null,
+        "signals": {}
+      },
+      "consumers": [],
+      "dependencies": [],
+      "qualifiedVersion": null
+    },
+    "InkForge": {
+      "status": "historical-review",
+      "repository": "https://github.com/Apotheosys1982/barros-spatial",
+      "audit": {
+        "sourceCandidates": 96,
+        "records": 49,
+        "sameBytesElsewhere": 59,
+        "sourceDigest": "c6903118148ecf95ac41d053c8020e65888c1f311ee3d3edab6a8ea80158e747",
+        "signals": {
+          "dom": 52,
+          "inline-shader": 12,
+          "dimension-review": 3,
+          "external-url": 8,
+          "fixed-budget": 3,
+          "relative-engine": 54,
+          "render-owner": 4
+        }
+      },
+      "consumers": [],
+      "dependencies": [],
+      "qualifiedVersion": null
+    },
+    "LightForge": {
+      "status": "bounded-evaluation",
+      "repository": "https://github.com/Apotheosys1982/barros-lightforge",
+      "audit": {
+        "sourceCandidates": 14,
+        "records": 4,
+        "sameBytesElsewhere": 0,
+        "sourceDigest": "691ef4fbf80b6c5a286da43119f94d4b9bbfac435171e40c15f3dd6b6e4aad7a",
+        "signals": {
+          "relative-engine": 7,
+          "dom": 7,
+          "render-owner": 4,
+          "external-url": 1,
+          "inline-shader": 2
+        }
+      },
+      "consumers": [
+        "Two shader parameter fixtures"
+      ],
+      "dependencies": {},
+      "qualifiedVersion": "0.2.1-rc.1",
+      "revision": "6a7011dd2610405965b3994370379de9a7eb025c",
+      "package": "@barros/lightforge",
+      "entry": "src/index.js",
+      "scope": "Aperture shaft shader source. Compile checks only",
+      "sha256": "5a8721ca4630159ad14e1dc2a1dd9f290b9b770232d5335726015f325dbfaecc",
+      "url": "https://github.com/Apotheosys1982/barros-lightforge/releases/download/v0.2.1-rc.1/barros-lightforge-0.2.1-rc.1.tgz",
+      "sourceHashes": {
+        "src/index.js": "0c67ee7bdda5a98eb8ddff060bb54103f901d5d164ae351218351537fb763868"
+      }
+    },
+    "MaterialForge": {
+      "status": "no-executable-established",
+      "repository": "https://github.com/Apotheosys1982/barros-spatial",
+      "audit": {
+        "sourceCandidates": 0,
+        "records": 0,
+        "sameBytesElsewhere": 0,
+        "sourceDigest": null,
+        "signals": {}
+      },
+      "consumers": [],
+      "dependencies": [],
+      "qualifiedVersion": null
+    },
+    "MotionForge": {
+      "status": "existing-owner-not-requalified",
+      "repository": "https://github.com/Apotheosys1982/barros-motionforge",
+      "audit": {
+        "sourceCandidates": 90,
+        "records": 27,
+        "sameBytesElsewhere": 5,
+        "sourceDigest": "045a37b832f9d204a747ab6a65ee075b8498094bcaf9343d89d01d49c10e988d",
+        "signals": {
+          "dom": 14,
+          "inline-shader": 4,
+          "external-url": 4,
+          "relative-engine": 11,
+          "render-owner": 3,
+          "fixed-budget": 2,
+          "dimension-review": 1
+        }
+      },
+      "consumers": [
+        "WorldForge navigation (relative lab imports)"
+      ],
+      "dependencies": [],
+      "qualifiedVersion": null,
+      "historicalVersion": "0.3.0"
+    },
+    "PerceptualForge": {
+      "status": "historical-review",
+      "repository": "https://github.com/Apotheosys1982/barros-spatial",
+      "audit": {
+        "sourceCandidates": 116,
+        "records": 44,
+        "sameBytesElsewhere": 94,
+        "sourceDigest": "bcabbd2c082a7bab212cc5d206b290793e292bfef16a6b9281661aef90ff16ca",
+        "signals": {
+          "relative-engine": 8,
+          "dom": 28,
+          "render-owner": 12,
+          "inline-shader": 9,
+          "dimension-review": 5,
+          "fixed-budget": 8
+        }
+      },
+      "consumers": [],
+      "dependencies": [],
+      "qualifiedVersion": null
+    },
+    "PocketForge": {
+      "status": "historical-review",
+      "repository": "https://github.com/Apotheosys1982/barros-spatial",
+      "audit": {
+        "sourceCandidates": 57,
+        "records": 3,
+        "sameBytesElsewhere": 48,
+        "sourceDigest": "8db0c0ca28c918abdb95cad4d4c749c984039b1458cf5446af4a5ba8bbfd911f",
+        "signals": {
+          "dom": 17,
+          "external-url": 1,
+          "dimension-review": 3,
+          "render-owner": 3,
+          "inline-shader": 2,
+          "fixed-budget": 2
+        }
+      },
+      "consumers": [],
+      "dependencies": [],
+      "qualifiedVersion": null
+    },
+    "PocketForge-Grove": {
+      "status": "historical-review",
+      "repository": "https://github.com/Apotheosys1982/barros-spatial",
+      "audit": {
+        "sourceCandidates": 84,
+        "records": 2,
+        "sameBytesElsewhere": 60,
+        "sourceDigest": "62b631b3fce26ed15abc2df28e7ff1da4cdf9ba5de381bb28ba581731bcdf765",
+        "signals": {
+          "dom": 26,
+          "scene-name": 1,
+          "external-url": 1,
+          "relative-engine": 1,
+          "dimension-review": 2,
+          "render-owner": 2,
+          "inline-shader": 1,
+          "fixed-budget": 1
+        }
+      },
+      "consumers": [],
+      "dependencies": [],
+      "qualifiedVersion": null
+    },
+    "PocketForge-Roam": {
+      "status": "historical-review",
+      "repository": "https://github.com/Apotheosys1982/barros-spatial",
+      "audit": {
+        "sourceCandidates": 59,
+        "records": 1,
+        "sameBytesElsewhere": 55,
+        "sourceDigest": "c6b76d1b7b8135636544842aa2e4f7b42da69e80b5bd0dc4ab14a9785a8a1c00",
+        "signals": {
+          "dom": 17,
+          "external-url": 1,
+          "relative-engine": 1,
+          "dimension-review": 2,
+          "render-owner": 2,
+          "inline-shader": 1,
+          "fixed-budget": 1
+        }
+      },
+      "consumers": [],
+      "dependencies": [],
+      "qualifiedVersion": null
+    },
+    "PocketForge-Trail": {
+      "status": "historical-review",
+      "repository": "https://github.com/Apotheosys1982/barros-spatial",
+      "audit": {
+        "sourceCandidates": 70,
+        "records": 2,
+        "sameBytesElsewhere": 63,
+        "sourceDigest": "9dbca8f271114f3b23d014bb26c397df4dc02eb9aa9bc9eea6c9c11bf90af87a",
+        "signals": {
+          "dom": 22,
+          "external-url": 1,
+          "relative-engine": 1,
+          "dimension-review": 2,
+          "render-owner": 2,
+          "inline-shader": 1,
+          "fixed-budget": 1
+        }
+      },
+      "consumers": [],
+      "dependencies": [],
+      "qualifiedVersion": null
+    },
+    "RenderForge": {
+      "status": "bounded-evaluation",
+      "repository": "https://github.com/Apotheosys1982/barros-renderforge",
+      "audit": {
+        "sourceCandidates": 1497,
+        "records": 519,
+        "sameBytesElsewhere": 1133,
+        "sourceDigest": "826839bd41dbca4659b3af2486623d552c70ff0b52a7f16021ef004c90aa9eaa",
+        "signals": {
+          "dom": 586,
+          "dimension-review": 189,
+          "scene-name": 143,
+          "render-owner": 101,
+          "fixed-budget": 79,
+          "inline-shader": 137,
+          "external-url": 20,
+          "relative-engine": 2
+        }
+      },
+      "consumers": [
+        "Solace Arroyo",
+        "Residence 001 (local evaluation)"
+      ],
+      "dependencies": {
+        "three": "0.187.0",
+        "meshoptimizer": "1.3.0"
+      },
+      "qualifiedVersion": "2.0.0-rc.2",
+      "revision": "7728aa887be9359184da2af4f52a21352a0c035f",
+      "package": "@barros/renderforge",
+      "entry": "src/index.js",
+      "scope": "Architectural HDR, transport, material library, probes, optics, codec, visibility and optional asset kits",
+      "sha256": "5071cb6a2fb33eb33ac2f814ec5aade4e1f96ad35ba779a891ed925a8d4460d9",
+      "url": "https://github.com/Apotheosys1982/barros-renderforge/releases/download/v2.0.0-rc.2/barros-renderforge-2.0.0-rc.2.tgz",
+      "sourceHashes": {
+        "src/residency.js": "fc4f408c642ce0ee9aeae59099d15e6e2851bf2c124de7eda6c36718d4b97edc",
+        "src/materials.js": "fe51635d5e8764acd2e62d7200d5f7b83179e1b9e7f337da3da532ef7688f438",
+        "src/look.js": "39777352ed340ddc25ff12052ff1f859a83de6e76bbd9ea559a3a537d3cd4ae0",
+        "src/recipes.json": "fa0bbd9083eafb6356e8196ea684037a85f8f71c8bbedd1f06c9c9c3bd2e4dff",
+        "src/layout.js": "19ddfb5bb8334458664d1b4d94f8bd49cf2df0dbdaba9129ce7e31ee58998d7d",
+        "src/lighting.js": "b0002f4f124594317bd34510192e14e6cf47985f69c6b9aa8974abec73d92451",
+        "src/facade.js": "9c6c90e26ed1b829c9913bfbb44f54b6ad2e5c424f93757a609eb4bf2e9e37e0",
+        "src/kit.js": "8d5c937cd7b11e2a442cfbc09ddb0e2a817926effec09ed1bad8f5676cd79fb2",
+        "src/index.js": "24501d90f1ff146e060c93bb8814728e3d0da454c570f9d01ffd6cd9f506522f",
+        "src/encode.js": "74bf93f3422c0a37d8fb3dda0385c038713a88e475d5f66ce4f13172e1312740",
+        "src/streams.js": "f72470a6bdf9ef3385932227762e268c2ba90c2ebe238fe788f2bc7eef7374e5",
+        "src/backend.js": "81a93e146c6b68eb938de74c3ca7a45e9b7eeb9ed28fa5a007cfe2e2d401de94",
+        "src/contract.js": "5c51d66a98ba52e3a44d01687211692cfa913233b3dd22fff5f452ae6865a86d",
+        "src/decode.js": "21e437c1f6fe7819c3ec123a414be92206959f5ae5f6ea06984203d741fc8585",
+        "src/emit.js": "e27e6b5b31b985181d7315567b9e234f91739bee831c0734bc0854573a9553fe",
+        "src/probes.js": "cea0cdfb7c45261d2763c31ef1c7934b5710b7438d7a3822f6667ce055a281ae",
+        "src/optics.js": "e3c0e114bafc966a1bccd58f36e1913516d300c8ff1b457046d8412d4154f63d",
+        "src/day.js": "93115d736db82a3f5c29557d2da022b9cea4faf72562b3268955c98c92d3f897",
+        "src/tiers.json": "3e0306ec12ac90c7d34cfa531442839cfff044e5906b17455ae8134b505185b6",
+        "src/pane.js": "62ec2f19f3ec5dcf122a96048dd3c148d12dc6237b8e54bd25339c6800744cb3",
+        "kit/planting.js": "547c0fb3d5da4ca40b13fc765315e524d44a008acc3e703593acdefb22b9d99c",
+        "kit/furniture.js": "9f9a1810c8ba02b03a9f96fbe2cbb38025ea9ac7d470f7c95700ec8df123d83c",
+        "native/run.mjs": "6e32a5a0fd382e7bbd91b97ee588a877f40a3914edeffbf7ce71ee3b4c7b3d5e",
+        "native/transport.cpp": "ba8668714623d1c68d28d6685ccfed734413b70e3fba057d59e07c82c5b38036"
+      }
+    },
+    "ReplayForge": {
+      "status": "bounded-evaluation",
+      "repository": "https://github.com/Apotheosys1982/barros-replayforge",
+      "audit": {
+        "sourceCandidates": 1,
+        "records": 0,
+        "sameBytesElsewhere": 0,
+        "sourceDigest": "e672526a308b833c55ab01876d190127058809566206eb6ddd3a8d90822bf835",
+        "signals": {}
+      },
+      "consumers": [
+        "Residence circulation check",
+        "Two synthetic environment checks"
+      ],
+      "dependencies": {},
+      "qualifiedVersion": "0.1.0",
+      "revision": "f9bb159c2b8348057b80c046b3a44d9d4efdcb58",
+      "package": "@barros/replayforge",
+      "entry": "src/index.js",
+      "scope": "Held inputs and deterministic timeline",
+      "sha256": "03af036108220cb90ea388d4e51b91e4c3c1d28316b54ad91c45f550b90a1bc3",
+      "url": "https://github.com/Apotheosys1982/barros-replayforge/releases/download/v0.1.0/barros-replayforge-0.1.0.tgz",
+      "sourceHashes": {
+        "src/timeline.mjs": "85e98b1bd4aded975ed0bfcd9cf26aeca84c81840ca93536196f341f021416c0",
+        "src/index.js": "e42c18ca0822f37e18bae9ed49f443b51b8debafcb061c892bb8ffaf4002a5bf"
+      }
+    },
+    "RigForge": {
+      "status": "no-executable-established",
+      "repository": "https://github.com/Apotheosys1982/barros-spatial",
+      "audit": {
+        "sourceCandidates": 0,
+        "records": 0,
+        "sameBytesElsewhere": 0,
+        "sourceDigest": null,
+        "signals": {}
+      },
+      "consumers": [],
+      "dependencies": [],
+      "qualifiedVersion": null
+    },
+    "ScultaForge": {
+      "status": "historical-review",
+      "repository": "https://github.com/Apotheosys1982/barros-spatial",
+      "audit": {
+        "sourceCandidates": 1,
+        "records": 2,
+        "sameBytesElsewhere": 0,
+        "sourceDigest": "64ae3edeb09f3c614f7889b31e353c483e697d167b3c08bd47d38cf049595208",
+        "signals": {
+          "relative-engine": 1
+        }
+      },
+      "consumers": [],
+      "dependencies": [],
+      "qualifiedVersion": null
+    },
+    "SimulationForge": {
+      "status": "no-executable-established",
+      "repository": "https://github.com/Apotheosys1982/barros-spatial",
+      "audit": {
+        "sourceCandidates": 0,
+        "records": 0,
+        "sameBytesElsewhere": 0,
+        "sourceDigest": null,
+        "signals": {}
+      },
+      "consumers": [],
+      "dependencies": [],
+      "qualifiedVersion": null,
+      "scope": "Declared in the legacy registry. No general implementation located in its engine folder."
+    },
+    "VectorForge": {
+      "status": "no-executable-established",
+      "repository": "https://github.com/Apotheosys1982/barros-spatial",
+      "audit": {
+        "sourceCandidates": 0,
+        "records": 0,
+        "sameBytesElsewhere": 0,
+        "sourceDigest": null,
+        "signals": {}
+      },
+      "consumers": [],
+      "dependencies": [],
+      "qualifiedVersion": null
+    },
+    "VerificationForge": {
+      "status": "no-executable-established",
+      "repository": "https://github.com/Apotheosys1982/barros-spatial",
+      "audit": {
+        "sourceCandidates": 0,
+        "records": 0,
+        "sameBytesElsewhere": 0,
+        "sourceDigest": null,
+        "signals": {}
+      },
+      "consumers": [],
+      "dependencies": [],
+      "qualifiedVersion": null
+    },
+    "WorldForge": {
+      "status": "bounded-evaluation",
+      "repository": "https://github.com/Apotheosys1982/barros-worldforge",
+      "audit": {
+        "sourceCandidates": 118,
+        "records": 1,
+        "sameBytesElsewhere": 106,
+        "sourceDigest": "ad250135ae465226eae282034613a7434bbfbccdf3e896513264a6dd05b7f0c4",
+        "signals": {
+          "scene-name": 15,
+          "relative-engine": 17,
+          "dimension-review": 15,
+          "dom": 50,
+          "external-url": 1,
+          "render-owner": 3,
+          "fixed-budget": 2,
+          "inline-shader": 2
+        }
+      },
+      "consumers": [
+        "Two synthetic environment checks"
+      ],
+      "dependencies": {
+        "three": "0.187.0"
+      },
+      "qualifiedVersion": "0.2.1-rc.1",
+      "revision": "42fb5c71754ba64b5e64593abad42750cc959932",
+      "package": "@barros/worldforge",
+      "entry": "src/index.js",
+      "scope": "Atmosphere, horizon and owned disposal only",
+      "sha256": "6f8230eedbdd399e0bb2679b0e4aea81ec467740085233fd82bbb5a228ff220a",
+      "url": "https://github.com/Apotheosys1982/barros-worldforge/releases/download/v0.2.1-rc.1/barros-worldforge-0.2.1-rc.1.tgz",
+      "sourceHashes": {
+        "src/index.js": "900985bdf31166cfe9487d788f1f7602fb8ea15e22c22e6d4b42c707fe8d6691",
+        "src/atmosphere.js": "b5c871a41809beede4f69c30fc01986790d2511cf15b544d1cb1cfa5dd44ff58",
+        "src/resources.js": "f44697a4c686d0d9e7446ba2491e580caaf6153a6020a66790a97b2295852693"
+      }
+    },
+    "BlenderForge": {
+      "status": "historical-review",
+      "repository": "https://github.com/Apotheosys1982/barros-spatial",
+      "audit": {
+        "sourceCandidates": 19,
+        "records": 17,
+        "sameBytesElsewhere": 0,
+        "sourceDigest": "e6f3008fc736a6a96ddb9b12a5d2559351673e8dadfbe50840e1f17da35acc38",
+        "signals": {
+          "dom": 7,
+          "fixed-budget": 3,
+          "relative-engine": 3,
+          "external-url": 1,
+          "dimension-review": 2,
+          "render-owner": 1
+        }
+      },
+      "consumers": [],
+      "dependencies": [],
+      "qualifiedVersion": null,
+      "scope": "CapabilityForge production recipes and Blender bridge. Isolate subprocess paths and output roots before packaging."
+    },
+    "MeshForge": {
+      "status": "historical-review",
+      "repository": "https://github.com/Apotheosys1982/barros-spatial",
+      "audit": {
+        "sourceCandidates": 35,
+        "records": 27,
+        "sameBytesElsewhere": 10,
+        "sourceDigest": "ebd101a0ea8af856471f4612dc8d0fb3ec9ce9468318359a959316bba42e8e7b",
+        "signals": {
+          "relative-engine": 7,
+          "external-url": 2,
+          "dom": 6,
+          "dimension-review": 2,
+          "render-owner": 3,
+          "fixed-budget": 3,
+          "inline-shader": 2
+        }
+      },
+      "consumers": [],
+      "dependencies": [],
+      "qualifiedVersion": null,
+      "scope": "Multiple image reconstruction trials and vendor environments. Tool and model licenses remain with their owners."
+    },
+    "MeshForge-V0.2": {
+      "status": "historical-review",
+      "repository": "https://github.com/Apotheosys1982/barros-spatial",
+      "audit": {
+        "sourceCandidates": 5,
+        "records": 2,
+        "sameBytesElsewhere": 0,
+        "sourceDigest": "39ccc5318bdbe24c7b4bec1e26d1d6d2488b826ae9fdc73bb646c80e3943acab",
+        "signals": {
+          "relative-engine": 3,
+          "external-url": 1
+        }
+      },
+      "consumers": [],
+      "dependencies": [],
+      "qualifiedVersion": null
+    },
+    "MeshForge-V0.4": {
+      "status": "historical-review",
+      "repository": "https://github.com/Apotheosys1982/barros-spatial",
+      "audit": {
+        "sourceCandidates": 17,
+        "records": 18,
+        "sameBytesElsewhere": 5,
+        "sourceDigest": "2cafd8d58caba10cfc218a912029a450bd613c969e46fc5f22b692b62a693248",
+        "signals": {
+          "external-url": 1,
+          "relative-engine": 4,
+          "dom": 1,
+          "dimension-review": 1,
+          "render-owner": 1,
+          "fixed-budget": 1
+        }
+      },
+      "consumers": [],
+      "dependencies": [],
+      "qualifiedVersion": null
+    },
+    "SurfaceInk": {
+      "status": "embedded-subsystem",
+      "owner": "RenderForge",
+      "repository": "https://github.com/Apotheosys1982/barros-renderforge",
+      "entry": "src/materials.js",
+      "qualifiedVersion": "2.0.0-rc.2",
+      "consumers": [
+        "Solace Arroyo",
+        "Residence 001 (local evaluation)"
+      ],
+      "dependencies": [
+        "RenderForge"
+      ]
+    },
+    "LookForge": {
+      "status": "embedded-subsystem",
+      "owner": "RenderForge",
+      "repository": "https://github.com/Apotheosys1982/barros-renderforge",
+      "entry": "src/look.js",
+      "qualifiedVersion": "2.0.0-rc.2",
+      "consumers": [
+        "Solace Arroyo",
+        "Residence 001 (local evaluation)"
+      ],
+      "dependencies": [
+        "RenderForge"
+      ]
+    },
+    "Spatial Agent Kit": {
+      "status": "authoring-tools",
+      "repository": "https://github.com/Apotheosys1982/barros-spatial-agent-kit",
+      "consumers": [
+        "New project bootstrap"
+      ],
+      "dependencies": [
+        "Python 3.10+"
+      ],
+      "baseline": "9b210dbe12e6c1fe16dbbdf2be20cd10168d81b0"
+    }
+  },
+  "renderCampaigns": {
+    "Atelier": {
+      "sourceCandidates": 44,
+      "records": 2,
+      "sameBytesElsewhere": 41,
+      "sourceDigest": "65c8152612c4b215f9af35e61e7b83ac450dd0e31f7d81a0772cf20e86502496",
+      "signals": {
+        "dom": 22,
+        "dimension-review": 11,
+        "scene-name": 2,
+        "render-owner": 3,
+        "fixed-budget": 3,
+        "inline-shader": 6,
+        "external-url": 1
+      }
+    },
+    "Whiteout": {
+      "sourceCandidates": 60,
+      "records": 21,
+      "sameBytesElsewhere": 37,
+      "sourceDigest": "5c882c0f4c4b95a01260e5105350d324ffc017b18020b507c1c9a0cc7ec614b4",
+      "signals": {
+        "dom": 22,
+        "dimension-review": 3,
+        "inline-shader": 5,
+        "external-url": 1,
+        "fixed-budget": 2,
+        "scene-name": 1,
+        "render-owner": 1
+      }
+    },
+    "Whiteout-Ashera": {
+      "sourceCandidates": 103,
+      "records": 31,
+      "sameBytesElsewhere": 89,
+      "sourceDigest": "c23384a6ceca2e0e331cab59353108be24c380cf68ec884b7256d4bf883294db",
+      "signals": {
+        "dom": 35,
+        "dimension-review": 6,
+        "inline-shader": 12,
+        "scene-name": 16,
+        "fixed-budget": 2,
+        "external-url": 2,
+        "render-owner": 7
+      }
+    },
+    "Whiteout-Burst": {
+      "sourceCandidates": 53,
+      "records": 15,
+      "sameBytesElsewhere": 39,
+      "sourceDigest": "dc524d7451b99da417d00c6962ac45cde373e6a39052ba4986de623ab1d014fe",
+      "signals": {
+        "dom": 19,
+        "dimension-review": 3,
+        "inline-shader": 3,
+        "scene-name": 3,
+        "fixed-budget": 2,
+        "render-owner": 1,
+        "external-url": 1
+      }
+    },
+    "Whiteout-Kinetic": {
+      "sourceCandidates": 70,
+      "records": 31,
+      "sameBytesElsewhere": 59,
+      "sourceDigest": "703e21fe2b02d5b2a628a9ab0a1610dacf87ac4f7e52512cec0bc2823a8c458a",
+      "signals": {
+        "dom": 30,
+        "dimension-review": 5,
+        "inline-shader": 4,
+        "scene-name": 7,
+        "fixed-budget": 2,
+        "external-url": 2,
+        "render-owner": 3
+      }
+    },
+    "Summit": {
+      "sourceCandidates": 25,
+      "records": 4,
+      "sameBytesElsewhere": 22,
+      "sourceDigest": "0f37d91953ec4b4bbed827cbba0feffc508659e9f4f347a6dd5d69e68f540780",
+      "signals": {
+        "dom": 12,
+        "scene-name": 1,
+        "dimension-review": 7,
+        "render-owner": 3,
+        "inline-shader": 4,
+        "fixed-budget": 1
+      }
+    },
+    "AtelierStudy": {
+      "sourceCandidates": 44,
+      "records": 2,
+      "sameBytesElsewhere": 42,
+      "sourceDigest": "aff542f7af2150a5576d4b00879fe379ccb2a1dba2ba1eaf6450ae71bf83fc64",
+      "signals": {
+        "dom": 22,
+        "dimension-review": 12,
+        "scene-name": 2,
+        "render-owner": 3,
+        "fixed-budget": 3,
+        "inline-shader": 6,
+        "external-url": 1
+      }
+    },
+    "Whiteout-Ridge": {
+      "sourceCandidates": 54,
+      "records": 17,
+      "sameBytesElsewhere": 43,
+      "sourceDigest": "371342e6e2b847017dee8b0e067db02547638fe0efa9b6b917d00531e73ffa64",
+      "signals": {
+        "dom": 22,
+        "dimension-review": 3,
+        "inline-shader": 4,
+        "scene-name": 5,
+        "fixed-budget": 2,
+        "render-owner": 2,
+        "external-url": 1
+      }
+    },
+    "Whiteout-Arc": {
+      "sourceCandidates": 112,
+      "records": 34,
+      "sameBytesElsewhere": 97,
+      "sourceDigest": "af59380063d5cb35edfb063f88772eee0ef3011529c3a43e4e2ad10d907197c3",
+      "signals": {
+        "dom": 37,
+        "dimension-review": 6,
+        "inline-shader": 13,
+        "scene-name": 17,
+        "fixed-budget": 2,
+        "external-url": 2,
+        "render-owner": 9
+      }
+    },
+    "Aether": {
+      "sourceCandidates": 16,
+      "records": 5,
+      "sameBytesElsewhere": 10,
+      "sourceDigest": "4c7520ac6faf71af0b5f238c5c2ba34fb3170e762186bfaf54d1c6c0042296b9",
+      "signals": {
+        "scene-name": 1,
+        "dom": 6,
+        "dimension-review": 3,
+        "inline-shader": 3,
+        "render-owner": 1,
+        "fixed-budget": 1
+      }
+    },
+    "Solace": {
+      "sourceCandidates": 37,
+      "records": 20,
+      "sameBytesElsewhere": 8,
+      "sourceDigest": "8e4e93dc4af8a59e225db481d78b2d6dd3876bced7fd918606c205331bf19f14",
+      "signals": {
+        "dom": 12,
+        "dimension-review": 3,
+        "render-owner": 3,
+        "fixed-budget": 7,
+        "inline-shader": 5,
+        "scene-name": 3
+      }
+    },
+    "Ceiling": {
+      "sourceCandidates": 99,
+      "records": 66,
+      "sameBytesElsewhere": 66,
+      "sourceDigest": "5c7d51d73867db9841947f51976452818389cdc78c45483864cbf3e871c35d88",
+      "signals": {
+        "dom": 36,
+        "dimension-review": 12,
+        "render-owner": 6,
+        "fixed-budget": 8,
+        "inline-shader": 4,
+        "relative-engine": 2,
+        "external-url": 1,
+        "scene-name": 11
+      }
+    },
+    "V2": {
+      "sourceCandidates": 77,
+      "records": 86,
+      "sameBytesElsewhere": 40,
+      "sourceDigest": "33c20c4d557804afa34b426a7e04a96f16357163f4e649d7b75bbaf3bed20c68",
+      "signals": {
+        "dom": 30,
+        "dimension-review": 9,
+        "render-owner": 6,
+        "fixed-budget": 8,
+        "inline-shader": 3,
+        "scene-name": 7
+      }
+    },
+    "Zenith": {
+      "sourceCandidates": 79,
+      "records": 13,
+      "sameBytesElsewhere": 70,
+      "sourceDigest": "6d80ff34c7353182447b49a2201aa84e248cf053b363f71b44f243a336ca2a2a",
+      "signals": {
+        "dom": 40,
+        "dimension-review": 21,
+        "scene-name": 4,
+        "render-owner": 8,
+        "inline-shader": 9,
+        "fixed-budget": 7
+      }
+    },
+    "Meridian": {
+      "sourceCandidates": 54,
+      "records": 4,
+      "sameBytesElsewhere": 42,
+      "sourceDigest": "e42f075a25ba67ac6e8feb62ad4d0a89dc72ea60f4c41a381c0c52d9466c6487",
+      "signals": {
+        "dom": 29,
+        "dimension-review": 17,
+        "scene-name": 2,
+        "render-owner": 5,
+        "fixed-budget": 5,
+        "inline-shader": 6
+      }
+    },
+    "Radiance": {
+      "sourceCandidates": 39,
+      "records": 3,
+      "sameBytesElsewhere": 31,
+      "sourceDigest": "2a5f228418be2c48222d8c523e3eead843238085d54e5677a6da4175448c1f90",
+      "signals": {
+        "dom": 19,
+        "dimension-review": 11,
+        "scene-name": 2,
+        "render-owner": 3,
+        "fixed-budget": 3,
+        "inline-shader": 6,
+        "external-url": 1
+      }
+    },
+    "Whiteout-Flow": {
+      "sourceCandidates": 88,
+      "records": 26,
+      "sameBytesElsewhere": 79,
+      "sourceDigest": "22d11660302d8343ef61ecfdcccc27f86953c1d418f75c0494ddf33f0c6f169d",
+      "signals": {
+        "dom": 33,
+        "dimension-review": 6,
+        "inline-shader": 8,
+        "scene-name": 11,
+        "fixed-budget": 2,
+        "external-url": 2,
+        "render-owner": 5
+      }
+    },
+    "Whiteout-Beyond": {
+      "sourceCandidates": 117,
+      "records": 31,
+      "sameBytesElsewhere": 85,
+      "sourceDigest": "f1a961d4796587d66ab593376c3ba8b77f980fec2c9ad3f4c1aab3d3a71cc398",
+      "signals": {
+        "dom": 41,
+        "dimension-review": 9,
+        "inline-shader": 12,
+        "scene-name": 16,
+        "fixed-budget": 2,
+        "external-url": 3,
+        "render-owner": 8
+      }
+    },
+    "Whiteout-Windup": {
+      "sourceCandidates": 106,
+      "records": 33,
+      "sameBytesElsewhere": 102,
+      "sourceDigest": "73976def84258b8391c0e422a120409b4bd078d2e0a1ad7278d76209240b233c",
+      "signals": {
+        "dom": 36,
+        "dimension-review": 7,
+        "inline-shader": 12,
+        "scene-name": 16,
+        "fixed-budget": 2,
+        "external-url": 2,
+        "render-owner": 8
+      }
+    },
+    "Ascendant": {
+      "sourceCandidates": 108,
+      "records": 19,
+      "sameBytesElsewhere": 68,
+      "sourceDigest": "63703fd25703fe020d7318a8c8b1aa0561ea7687530f4050f0ce075c09da7969",
+      "signals": {
+        "dom": 47,
+        "scene-name": 5,
+        "dimension-review": 23,
+        "render-owner": 10,
+        "fixed-budget": 7,
+        "inline-shader": 8
+      }
+    },
+    "Photo": {
+      "sourceCandidates": 111,
+      "records": 56,
+      "sameBytesElsewhere": 63,
+      "sourceDigest": "ee982c83eb04e8248b9fc6e261fdf901826bf00eaff117547b7266c8480fb264",
+      "signals": {
+        "dom": 36,
+        "dimension-review": 12,
+        "render-owner": 6,
+        "fixed-budget": 8,
+        "inline-shader": 4,
+        "scene-name": 11
+      }
+    }
+  }
+}

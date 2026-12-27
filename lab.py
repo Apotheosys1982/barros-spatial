@@ -234,6 +234,9 @@ def transition(path, target, reason, evidence):
                 raise ValueError("Approval does not match work-order ID, revision and action")
             if kind == "scope" and approval["scope"] != order["authorized_scope"]:
                 raise ValueError("Scope approval must match the work-order scope")
+            if kind == "release":
+                from inheritance import verify
+                verify(ROOT, order)
             order["release_authorization" if kind == "release" else "scope_approval"] = approval_path.relative_to(ROOT).as_posix()
         if target in {"passed", "rejected"}:
             if evidence_path.parent != RECEIPTS:

@@ -38,7 +38,36 @@
       "qualified_capabilities": [
         "render.webgl",
         "render.aether",
-        "art.surface-ink-v1"
+        "art.surface-ink-v1",
+        "render.semantic-assembly",
+        "render.probe-volume",
+        "verification.matched-transport",
+        "renderforge.spatial-ir",
+        "renderforge.incremental",
+        "renderforge.assembly-kit",
+        "renderforge.correspondence",
+        "renderforge.look-development",
+        "renderforge.irradiance-pair",
+        "renderforge.planar-vanity",
+        "renderforge.progressive-reference",
+        "renderforge.solstice.mesh2",
+        "renderforge.solstice.resident-canopy",
+        "renderforge.solstice.packed-orchard",
+        "renderforge.solstice.wet-room",
+        "renderforge.solstice.surface-textile",
+        "renderforge.solstice.boundary-probes",
+        "renderforge.solstice.streamed-zone",
+        "renderforge.solstice.detail-reference",
+        "renderforge.whiteout.interactive",
+        "renderforge.whiteout.kinetic.touch",
+        "renderforge.whiteout.kinetic.foreground",
+        "renderforge.whiteout.kinetic.cues",
+        "renderforge.whiteout.kinetic.damage",
+        "renderforge.whiteout.kinetic.wrecks",
+        "renderforge.whiteout.kinetic.director",
+        "renderforge.whiteout.kinetic.effects",
+        "renderforge.alpine-intro",
+        "renderforge.board-trace"
       ]
     },
     "SimulationForge": {
@@ -68,7 +97,8 @@
       "qualified_capabilities": [
         "verification.contracts",
         "render.webgl",
-        "verification.art-evidence"
+        "verification.art-evidence",
+        "verification.scope"
       ]
     },
     "BlackBox": {
@@ -105,7 +135,15 @@
         "motion.fixed-step-player",
         "motion.multimode-camera",
         "motion.input-effects",
-        "motion.character-attachment"
+        "motion.character-attachment",
+        "motionforge.two-bone",
+        "motionforge.attachment",
+        "motionforge.poseatlas",
+        "motionforge.character-identity-lock",
+        "motionforge.rokoko-walk",
+        "motionforge.dual-athlete",
+        "motionforge.combined-flips",
+        "motion.finish-forge"
       ]
     },
     "CharacterForge": {
@@ -146,7 +184,8 @@
         "intelligence.intake",
         "spatial.drop-notes",
         "motion.html-clip",
-        "verification.concept-to-runtime"
+        "verification.concept-to-runtime",
+        "capabilityforge.athlete.comparison"
       ]
     },
     "ImageForge": {
@@ -155,6 +194,35 @@
       "contract": "08_EngineeringKnowledge/SurfaceInk.md",
       "qualified_capabilities": [
         "image.surface-driven"
+      ]
+    },
+    "MeshForge": {
+      "status": "historical_scope_only",
+      "mission": "Component reconstruction, source acquisition and vendor preset discovery",
+      "contract": "04_Engines/CapabilityForge/MF-ALP-002/knowledge/contract.md",
+      "qualified_capabilities": [
+        "meshforge.tripo.components",
+        "tripo.preset-discovery"
+      ]
+    },
+    "BlenderForge": {
+      "status": "historical_scope_only",
+      "mission": "Scene and asset assembly, inspection and round-trip validation",
+      "contract": "04_Engines/CapabilityForge/MF-ALP-002/knowledge/contract.md",
+      "qualified_capabilities": [
+        "blenderforge.athlete.assembly",
+        "blenderforge.rigify-fixture",
+        "blenderforge.native-animation-probes"
+      ]
+    },
+    "ReplayForge": {
+      "status": "historical_scope_only",
+      "mission": "Deterministic input, capture and reconstruction",
+      "contract": "04_Engines/ReplayForge/README.md",
+      "qualified_capabilities": [
+        "replayforge.commands",
+        "replayforge.alpine-capture",
+        "replayforge.versus"
       ]
     }
   }

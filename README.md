@@ -78,3 +78,7 @@ The registry preserves defined engine responsibilities without empty executable 
 ---
 
 <sub>John Barros · BARROS Spatial &nbsp; / &nbsp; <a href="docs/badges/sources.txt">ShieldCN artwork</a> · <a href="docs/gallery/README.md">Capture credits</a> · <a href="01_Protocols/github-presentation.md">Repository standard</a></sub>
+
+## Engine ownership
+
+[Spatial inheritance and release limits](ARCH-001.md) · [Qualification receipt](ARCH-001.json)
