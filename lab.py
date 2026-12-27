@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Local TERMINUS Spatial contract validation, state recovery and exchange."""
 import argparse
+import sys
+import photographic
 from datetime import datetime, timezone
 import fcntl
 import hashlib
@@ -75,6 +77,7 @@ def validate(contract, value):
     if contract == "work-order":
         if value["assigned_engine"] not in read_json(ENGINES)["engines"]:
             raise ValueError(f"Unknown assigned engine: {value['assigned_engine']}")
+        photographic.validate_order(value)
         previous = "draft"
         for event in value["history"]:
             if event["from"] != previous or event["to"] not in TRANSITIONS.get(previous, set()):
@@ -220,6 +223,10 @@ def transition(path, target, reason, evidence):
     with (ORDERS / ".transition.lock").open("a", encoding="utf-8") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX)
         order = validate("work-order", read_json(path))
+        if target in {"authorized", "in_progress", "verification_pending", "passed", "released"}:
+            photographic.intake(order)
+        if target in {"passed", "released"}:
+            photographic.verify(order, sys.modules[__name__])
         source = order["state"]
         if target not in TRANSITIONS.get(source, set()):
             raise ValueError(f"Transition not allowed: {source} → {target}")

@@ -32,3 +32,7 @@ Recover → Resolve → Consume → Extend → Verify → Propagate.
 ### Check actual release contents
 
 Download each bounded-evaluation tarball from its registry URL into a single folder. Run `python3 -B 09_Verification/packages.py /path/to/downloads`. The verifier reads each package without extracting it, validates its digest, package identity, complete source paths, content hashes and runtime dependencies, exercises the cache, and corrupts only a temporary copy to confirm rejection. This preflight is separate from consumer execution.
+
+## Architectural properties · BRS-VIS-002
+
+Start with the existing Solace Arroyo Photo compiler, material conversion, entry point, controls, compression, lighting and delivery process. Resolve the published engine lock and recover the exact historical consumer before changing the shared implementation. Keep property dimensions, furnishing, route, sources, light fields and spatial constraints in their owner profile. Never fork a player to avoid a binding problem. Recover the shared template through the Spatial Agent Kit. Compare results visually across baseline, candidate and an unrelated third scene. Require three documented refinement rounds and independent operator judgment. Build reproducibility, feature execution and photographic acceptance are separate. This review branch grants no permission to deploy.

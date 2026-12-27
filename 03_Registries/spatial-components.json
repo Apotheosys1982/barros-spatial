@@ -439,6 +439,7 @@
     },
     "RenderForge": {
       "status": "bounded-evaluation",
+      "visualReview": {"order":"BRS-VIS-002","state":"open","evidence":"BRS-VIS-002.md","recovery":"09_Verification/Arroyo-Preflight/recovery/rebuild.py","gate":"photographic.py","promotion":false},
       "repository": "https://github.com/Apotheosys1982/barros-renderforge",
       "audit": {
         "sourceCandidates": 1497,
