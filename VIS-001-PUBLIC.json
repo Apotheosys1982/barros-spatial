@@ -1,0 +1,40 @@
+{
+  "root": "https://barros-residence-001.netlify.app",
+  "sha": "e5d4b9a89677eb3c2ca9685365e072ae8bb914283f12a812ade85de228475d0f",
+  "runs": [
+    {
+      "name": "webkit",
+      "version": "27.2",
+      "mobile": true,
+      "errors": [],
+      "direct": true,
+      "ms": 4810,
+      "rendered": "2.1.0-rc.5",
+      "arrival": "1c5841f71d3ba8b0ef9ff1bdad2c63abe39f404d87b9dd788e25c76d0de3328e",
+      "inside": "4b2e844c796c0e96801be3775f79525b8b4196f59dc405f37727390e6a6cf4e2",
+      "distance": 6.249599999999978,
+      "wall": "a02d08381f86616281c7edaacad7e79c234de2921f0439a0fdb4d00ac63d7219",
+      "done": true
+    },
+    {
+      "name": "chromium",
+      "version": "159.0.8154.113",
+      "mobile": false,
+      "errors": [],
+      "direct": true,
+      "ms": 5695,
+      "rendered": "2.1.0-rc.5",
+      "arrival": "9a4fc0ede88961b4d51ba00ff69cb013a93d28fea2e96cbba5bc8383eca66db8",
+      "inside": "8040e9647093663527a1911cab7f0c36f43ba73b69e94934d8c7f82c705a6768",
+      "distance": 6.225420000000006,
+      "wall": "ce68d77eefc22c678c62b220098ba5a20d720d201c381267529676cc744132e0",
+      "done": true
+    }
+  ],
+  "shaServed": "85fa240fd803a685c95faa67c7b680c0241e7fb9a1f810881f20312264bd0ef6",
+  "normalization": "Netlify hosting comment and HUD tag only",
+  "deployment": "6b309dd71d144dead95cb876",
+  "access": "Public, direct URL. No invitation, sign-in or fragment.",
+  "source": "45707f952386ab4b317fba9d1017151d805dea99",
+  "device": "Mobile WebKit emulation, physical iPhone unverified"
+}

@@ -13,9 +13,11 @@
 
 <p align="center"><a href="13_Archive/productions.json">Productions</a> &nbsp; · &nbsp; <a href="AGENTS.md">Agent guide</a> &nbsp; · &nbsp; <a href="https://github.com/Apotheosys1982/barros-spatial/releases">Releases</a></p>
 
-## Residence 001 · Private mobile review
+## What’s new in BARROS Spatial v1.0.2 · Residence 001
 
-The interactive walkthrough is now available to reviewers through a private link. The [production receipt](VIS-001-NETLIFY.json) records the deployed build, browser trials and access limits. Physical iPhone and visual approval remain open.
+[Open the public Residence 001 walkthrough](https://barros-residence-001.netlify.app/). The scene opens directly on desktop and mobile without an invitation or sign-in. For the terrace, open the controls guide, choose Adaptive walk and hold the up arrow.
+
+The [live verification receipt](VIS-001-PUBLIC.json) covers a fresh mobile WebKit session and desktop Chrome. Both crossed the terrace opening with RenderForge 2.1.0-rc.5. Physical iPhone performance and photographic acceptance remain open. The earlier private preview is superseded. Working records and source archives remain separate.
 
 ## Adaptive walk · Evaluation checkpoint
 
