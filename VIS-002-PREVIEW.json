@@ -1,0 +1,178 @@
+{
+  "order": "BRS-VIS-002",
+  "candidate": "d75e4a6dad1bb3505d9d5a79374d03e2a536ed59",
+  "preview": "https://vis-002--barros-residence-001.netlify.app/",
+  "gallery": "https://vis-002--barros-residence-001.netlify.app/compare/",
+  "deploy": "6b30b2dc74100bfeb23a36cc",
+  "productionUnchanged": "6b309f92bba9912501b689dc",
+  "approved": false,
+  "physicalPhoneTested": false,
+  "chrome": [
+    {
+      "name": "phone",
+      "url": "loader",
+      "browser": "159.0.8154.113",
+      "mobile": true,
+      "errors": [],
+      "from": [
+        5,
+        1.56,
+        12.3
+      ],
+      "to": [
+        4.754419369635691,
+        1.56,
+        11.15805006880596
+      ],
+      "rooms": [
+        "Arrival",
+        "Foyer",
+        "Living",
+        "Dining",
+        "Kitchen",
+        "Primary suite",
+        "Ensuite",
+        "Wardrobe",
+        "Bedroom 02",
+        "Guest studio",
+        "Bath",
+        "Powder",
+        "Mudroom",
+        "Garage",
+        "Terrace"
+      ],
+      "time": "0.73",
+      "route": [],
+      "metrics": {
+        "loads": [
+          "house",
+          "rooms",
+          "garden"
+        ],
+        "resources": 157,
+        "geometry": 273
+      },
+      "engine": [
+        "2.1.0-rc.5",
+        "walk",
+        true
+      ]
+    },
+    {
+      "name": "phone",
+      "url": "loader",
+      "browser": "159.0.8154.113",
+      "mobile": false,
+      "errors": [],
+      "from": [
+        5,
+        1.56,
+        12.3
+      ],
+      "to": [
+        4.77155449595195,
+        1.56,
+        11.23772840617649
+      ],
+      "rooms": [
+        "Arrival",
+        "Foyer",
+        "Living",
+        "Dining",
+        "Kitchen",
+        "Primary suite",
+        "Ensuite",
+        "Wardrobe",
+        "Bedroom 02",
+        "Guest studio",
+        "Bath",
+        "Powder",
+        "Mudroom",
+        "Garage",
+        "Terrace"
+      ],
+      "time": "0.78",
+      "route": [],
+      "metrics": {
+        "loads": [
+          "house",
+          "rooms",
+          "garden"
+        ],
+        "resources": 126,
+        "geometry": 273
+      },
+      "engine": [
+        "2.1.0-rc.5",
+        "walk",
+        true
+      ]
+    }
+  ],
+  "comparisonImagesDecoded": 59,
+  "matchedSHA256": {
+    "index.html": "8d6eb201b5bd97ec9739618349cfe79770dce0cc1d3e5157832a5f5f113a9044",
+    "app-2bc71b74b6.bin": "2bc71b74b681407f7b23d2c1a7510579cbfb83a635f28f59b24eb43fb761a4d5",
+    "open-graph-v1.jpg": "44eef1ed78880228b34d7534abc58262be51371f0ce4516cd7a73a548e8fe5c5",
+    "compare/index.html": "7f74f36d96958374e854e9c84a4414af2423d7399f143388509dade2736afe52",
+    "reference3/ref-walk-24.png": "09dd90f913ec7f70934c025b3a3059bd86445580940996487a3bd82db56b2a20",
+    "reference3/ref-kitchen.png": "2ea1e49b05b010d02814600e7f72d1dd8f6de867a4205b899f4c1db3b7256bad",
+    "reference3/ref-walk-17.png": "eb44f5d9fac63bbdbce838ca81bf2bd09bc56fe4ca2f2c2092210392222019e5",
+    "evidence/third/walk-0.jpg": "61a2bdca92afda3faeaa4d0bebd18136143fe17c6ac0e1277a9b743705c883fb",
+    "evidence/third/walk-13.jpg": "c36c1491372314d9513245458ce8780941b0a9ccc0e6855bc5db2bc7cb5bf554",
+    "evidence/third/lounge.jpg": "1d7852c903d51daf0aedc6cf89452269d43eecb973bd858a7f24314154667be7",
+    "evidence/third/walk-7.jpg": "58f256a7e88c8b1244f9486ae8b7f760d8019b1b18215fa174f3d13fa0efad20",
+    "evidence/third/walk-17.jpg": "ba0f0b6a8fe1946f72d138c442cfa90d7f4ae9620dae2d86f5a28bbfee90a278",
+    "evidence/third/arrival.jpg": "5633a050ccaa3cefa8b26ab10e2a260468ec326f169806855edb59505a07a334",
+    "evidence/third/bed.jpg": "5e6e29f8a0e0bc08bbf0108f7ba2e54f2dc8980444029433c58394f65833a04c",
+    "evidence/third/garden.jpg": "ba1d5de85f0557b670bd56386e4e03d6f415cfc2ff32cf02a4b27fb8bf25a753",
+    "evidence/third/kitchen.jpg": "0dd8765a9459b605fb41a8971f800edc827de94ad2145c6a3ebad98907fd1cd2",
+    "evidence/third/walk-24.jpg": "4883b782e47067a3361b7c1fa2be0e93e5c1b4338080dc8459b05ff8a0c388b4",
+    "evidence/third/glass.jpg": "6ba80d30cbc49dd4f6cf8767410496fbbdaa25f19eb5dcf5e138fcd17f4a667a",
+    "evidence/third/night.jpg": "bd8f16ec18960ce5f9e362680bf01a2e02efead206185c9584feb99f8654cebd",
+    "evidence/third/walk-20.jpg": "e3960761b2cbcdf0a216398730d78057ffb32576d452dd29ef44c6b51d29ae4a",
+    "evidence/third/front.jpg": "ddca7f2ef846cf6ca3cb5aa6834fef985f38de259aaa7cf78006692614dd1a48",
+    "evidence/second/walk-0.jpg": "073d12141ee049a4ce5fd02e5aa5770d13baef107fab95c3f7063682a9e172bc",
+    "evidence/second/walk-13.jpg": "baf12a0365a423decfd2bca64bbdf62ba1b5900c4d32f740c286c2ece7d88247",
+    "evidence/second/lounge.jpg": "616d54815194ce76a41c24bdf48decb25b351cb89d3244f318ef47a05bb4437e",
+    "evidence/second/walk-7.jpg": "7dab0d84b2898585f9f4277be91e29649152af78091492a3f8302a487b6528e5",
+    "evidence/second/walk-17.jpg": "d05c40e36387315c3cac219816b295a4075f2b4bf4d9447e7768974cdce0a9bb",
+    "evidence/second/arrival.jpg": "f00b3105066e80454acf5eb709e3651daebd21dfb19554475e05742016800ac0",
+    "evidence/second/bed.jpg": "8ff97e36d1b9a742a1617634dcc22b4fba011e9bbac4463aa0929557193ec56f",
+    "evidence/second/garden.jpg": "478514161ca5cfcf782a9c49b58159341edc49279d5e0248aab571acd150b877",
+    "evidence/second/kitchen.jpg": "b2fc463af6b718dcd47d7885c413fa45e95dc7c214c8619251f05c075a8fe85b",
+    "evidence/second/walk-24.jpg": "19c380875f9aad80b908a2c963d343cfe7a719c26154e3aacef9a2500efe27dd",
+    "evidence/second/glass.jpg": "954fc17fed1b5a63467fe2935b2ab66751158a2d960e436d943e5868e9d33d12",
+    "evidence/second/night.jpg": "80c448db637931ae918d01ac764e11e2560471c16b8ff2a387c1e4e635a1d7e0",
+    "evidence/second/walk-20.jpg": "e46ccbf7f2e537ae13679c09c8193956558cc5367e3711d7b4ed353230a09c97",
+    "evidence/second/front.jpg": "e988db697ca1b31ec27811e8b60d8a54b9761edc01450f9453b1e205fc40b4ba",
+    "evidence/finish/walk-0.jpg": "614f3ce580f6c6217c7c0c2023d9f40340eadf83420bcbd0c865275ec0e775a6",
+    "evidence/finish/walk-13.jpg": "2a4d4f9458135803ddd2cece94a7c7514c59017b9935df2e188ec36284c963f8",
+    "evidence/finish/lounge.jpg": "60cd3b8f296755393312b014aa9a5d5d2b9ac7c91add3c0198a2e987fa0a0cc1",
+    "evidence/finish/walk-7.jpg": "fc1fae9f5f1279a578103f3f8e3e5615c93cef630603d2729289c56e3e572970",
+    "evidence/finish/walk-17.jpg": "4957ce8380273205b987ee867bb850b76cbed6a7b259b66d752e93758479df1c",
+    "evidence/finish/arrival.jpg": "290a0ed98ac193cc0230810514cd3b102326e4f3d71126fa403e8fd03da1d2b6",
+    "evidence/finish/bed.jpg": "f77f71405f7ccf29668050075da1b2e51d6cff1d91fad73fff0b34053971f33c",
+    "evidence/finish/garden.jpg": "a1fc129993cf72db11417dec750f3d1ae6da4624e51898d0cb88a5cb1c77c66a",
+    "evidence/finish/kitchen.jpg": "d13c53980122ab7d4f8b6311627cc43cdcaec0eae1e4935b0000ff1b7946933e",
+    "evidence/finish/walk-24.jpg": "996eab72525c31e6bce2703f7086e31c2037b37a9e9db8fbbfa4ebdae7633fd3",
+    "evidence/finish/glass.jpg": "814808a57fa5a2479ebd899a1bec30b8872bdbc27859f61bffcb3a095eac0468",
+    "evidence/finish/night.jpg": "73ba63d7ae618a52a11cd187da8e3de8666ffc46027f2d723912a796217dc2eb",
+    "evidence/finish/walk-20.jpg": "6aabeb88c88d0969a2a01be132db0a04501a6eeded5bc9401adc5b02f1519f63",
+    "evidence/finish/front.jpg": "ad484cd1220d32d4c4011071c0e2fdc0a96e8b8dd141d2cbc2d3ec419624ef5b",
+    "evidence/first-shared/walk-0.jpg": "edbfb0553eebb6e97be16379c369b8203c847581a1a5e4fd5773bf85ae717106",
+    "evidence/first-shared/walk-13.jpg": "329b49a696598ea7b1164e596dcd20213a3c31c223d0f6a044b35bf041872641",
+    "evidence/first-shared/lounge.jpg": "24c84ce0aa3cf91574dd1e28044b1bb34016c50583dfd249467e8582350f147a",
+    "evidence/first-shared/walk-7.jpg": "1e465e88da35ef359544665050f6b05313135a5d944c4d52fb13e1379b9c4bfc",
+    "evidence/first-shared/walk-17.jpg": "79cbe20a9ad709245d86285cf16c6e1096338f666a085c51412d11879b65b08f",
+    "evidence/first-shared/arrival.jpg": "1f5b5f4703ff4c14b5502d36ddd940d3e1bfc87c696b9a3a2b07e932132d15b1",
+    "evidence/first-shared/bed.jpg": "dc8929a22cf2f5aade664ea4386928dec1ba49b74b6f5822aaced22f44a51cbd",
+    "evidence/first-shared/garden.jpg": "f4c6067ad5e916ba936ee7fd18862049d2db00ca7488bd72fc740ce93f031528",
+    "evidence/first-shared/kitchen.jpg": "7bbc25277ae4dcb703dbd60ba6837663c3c3acd356a8babb544b72000a684d63",
+    "evidence/first-shared/walk-24.jpg": "023e0950c485497de7b471d86c72e70d7af724caec253e792a57efb73c25729e",
+    "evidence/first-shared/glass.jpg": "6e8104c91332cdd37239f4ec7d5ba723a8a58f6ecfdd996fa4031cf3aa8e982e",
+    "evidence/first-shared/night.jpg": "01cb8347c5aa0e9b891e285fcddbff45d5c219b2d16cd9c3871af7b6252fd13f",
+    "evidence/first-shared/walk-20.jpg": "2c12e2e036414a988a0ab0eca0822c93c7ee6d9cb105fa6fdb9fa0df2ac056ae",
+    "evidence/first-shared/front.jpg": "6c92f9fd9b0e8a4d142451bc32bdf29160045d9fb42bb2002cf549fae38bb092"
+  }
+}
